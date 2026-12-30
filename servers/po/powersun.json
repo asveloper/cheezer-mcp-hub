@@ -1,0 +1,23 @@
+{
+  "name": "PowerSun",
+  "description": "Buy energy and bandwidth for cheaper transactions on the TRON blockchain, sell your own and swap tokens.",
+  "publisher": "PowerSun",
+  "website": "https://powersun.vip/",
+  "repository": "https://github.com/Hovsteder/powersun-tron-mcp",
+  "url": "https://powersun.vip/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "PowerSun API key",
+      "hint": "Prices need none, buying and selling do. The server gives you one when you register your wallet.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["powersun-tron"]
+}

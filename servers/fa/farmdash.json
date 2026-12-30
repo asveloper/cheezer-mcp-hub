@@ -1,0 +1,10 @@
+{
+  "name": "FarmDash",
+  "description": "See which crypto projects reward their users, on which blockchains, and what tokens cost. It only reads.",
+  "publisher": "FarmDash",
+  "website": "https://www.farmdash.one/",
+  "url": "https://www.farmdash.one/api/mcp?profile=public-research",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["farmdash"]
+}

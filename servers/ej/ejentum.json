@@ -1,0 +1,22 @@
+{
+  "name": "Ejentum",
+  "description": "Give your assistant checklists for reasoning, for writing code and for finding its own mistakes.",
+  "publisher": "Ejentum",
+  "website": "https://ejentum.com/",
+  "repository": "https://github.com/ejentum/ejentum-mcp",
+  "url": "https://api.ejentum.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Ejentum API key",
+      "hint": "At ejentum.com, where the first 30 days are free.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["ejentum"]
+}

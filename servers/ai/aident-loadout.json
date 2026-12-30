@@ -1,0 +1,10 @@
+{
+  "name": "Aident Loadout",
+  "description": "Connect your apps once and let your assistant work in more than 1,000 of them.",
+  "publisher": "Aident AI",
+  "website": "https://aident.ai/",
+  "url": "https://loadout.aident.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "aliases": ["aident"]
+}

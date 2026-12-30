@@ -1,0 +1,11 @@
+{
+  "name": "Segnals",
+  "description": "Watch your trading bots for forex and crypto at Segnals and change how they work.",
+  "publisher": "Segnals",
+  "website": "https://segnals.com/",
+  "repository": "https://github.com/eidostein/segnals-mcp",
+  "url": "https://mcp.segnals.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "aliases": ["segnals"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ProfitSpot",
+  "description": "Compare yields and risks of crypto lending and trading pools on 86 blockchains.",
+  "publisher": "ProfitSpot",
+  "repository": "https://github.com/omniologynow-rgb/profitspot-mcp",
+  "url": "https://profitspotmcp.mcpize.run/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["profitspot"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Alertio",
+  "description": "Check a wallet's crypto loans at Aave, Morpho, Kamino and others for the risk of being sold off. It only reads.",
+  "publisher": "Alertio",
+  "website": "https://www.alertio.io/",
+  "repository": "https://github.com/alertio/alertio-mcp",
+  "url": "https://www.alertio.io/api/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["alertio"]
+}

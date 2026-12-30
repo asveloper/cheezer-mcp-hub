@@ -1,0 +1,22 @@
+{
+  "name": "SocialMediaScraper",
+  "description": "Read public profiles, posts, comments and video transcripts of social networks. You pay for the data in advance.",
+  "publisher": "SocialMediaScraper",
+  "website": "https://socialmediascraper.org/",
+  "url": "https://socialmediascraper.org/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "SocialMediaScraper API key",
+      "hint": "In your account at socialmediascraper.org.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["socialmediascraper"]
+}

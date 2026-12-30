@@ -1,0 +1,22 @@
+{
+  "name": "AltoRank",
+  "description": "Check how well your website can be found, look for search terms and write articles that wait for your yes.",
+  "publisher": "AltoRank",
+  "website": "https://altorank.co/",
+  "url": "https://app.altorank.co/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "AltoRank API key",
+      "hint": "In your AltoRank account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["altorank"]
+}

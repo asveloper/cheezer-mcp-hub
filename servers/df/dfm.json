@@ -1,0 +1,22 @@
+{
+  "name": "DFM",
+  "description": "Look at funds of tokens on the Solana blockchain, what is in them and what they cost. It only reads.",
+  "publisher": "DFM",
+  "website": "https://dfm.finance/",
+  "url": "https://app.dfm.finance/api/v2/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "DFM key",
+      "hint": "In the DFM app. Only your own positions need it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["dfm"]
+}

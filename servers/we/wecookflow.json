@@ -1,0 +1,11 @@
+{
+  "name": "WeCookFlow",
+  "description": "Compare what websites ask for a guest post on several marketplaces and find sites by topic and price.",
+  "publisher": "WeCookFlow",
+  "website": "https://wecookflow.com/",
+  "repository": "https://github.com/WeCookFlow/mcp",
+  "url": "https://wecookflow.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "aliases": ["wecookflow"]
+}

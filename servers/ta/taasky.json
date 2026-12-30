@@ -1,0 +1,11 @@
+{
+  "name": "Taasky",
+  "description": "Settle a time, a price or other terms with somebody else. Nothing is agreed until both of you say yes.",
+  "publisher": "Taasky",
+  "website": "https://taasky.ai/",
+  "repository": "https://github.com/taasky/mcp",
+  "url": "https://mcp.taasky.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "aliases": ["taasky"]
+}

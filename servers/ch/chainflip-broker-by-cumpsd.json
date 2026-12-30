@@ -1,0 +1,11 @@
+{
+  "name": "Chainflip Broker by CumpsD",
+  "description": "Swap coins between blockchains, such as Bitcoin for Ethereum, through Chainflip: it tells you where to send yours.",
+  "publisher": "CumpsD",
+  "website": "https://chainflip-broker.io/",
+  "repository": "https://github.com/CumpsD/broker-as-a-service",
+  "url": "https://chainflip-broker.io/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["chainflip-baas"]
+}

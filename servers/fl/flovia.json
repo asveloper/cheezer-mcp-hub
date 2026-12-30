@@ -1,0 +1,10 @@
+{
+  "name": "Flovia",
+  "description": "Search the web, read pages and look up crypto data from several services with one account.",
+  "publisher": "Flovia",
+  "website": "https://flovia.dev/",
+  "url": "https://api.flovia.dev/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "aliases": ["flovia"]
+}
