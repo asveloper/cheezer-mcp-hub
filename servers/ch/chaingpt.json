@@ -1,0 +1,616 @@
+{
+  "name": "ChainGPT",
+  "description": "Research tokens, check smart contracts and prepare swaps and loans on many blockchains with ChainGPT. You sign them in your own wallet.",
+  "publisher": "ChainGPT",
+  "website": "https://www.chaingpt.org/",
+  "repository": "https://github.com/ChainGPT-org/chaingpt-claude-skill",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "chaingpt_api_key",
+      "label": "ChainGPT API key",
+      "hint": "In your ChainGPT account, under API Dashboard. Only ChainGPT's own services need it, and they cost credits.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "CHAINGPT_API_KEY"
+    },
+    {
+      "id": "etherscan_api_key",
+      "label": "Etherscan API key",
+      "hint": "At etherscan.io, under API Keys. Only lookups of contracts and transactions need it.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ETHERSCAN_API_KEY"
+    },
+    {
+      "id": "moralis_api_key",
+      "label": "Moralis API key",
+      "hint": "At moralis.com. Only a wallet's tokens, positions and profits need it.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "MORALIS_API_KEY"
+    },
+    {
+      "id": "oneinch_api_key",
+      "label": "1inch API key",
+      "hint": "At 1inch.dev. Only swaps over 1inch need it.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ONEINCH_API_KEY"
+    }
+  ],
+  "aliases": ["chaingpt"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 7,
+  "excludeTools": [
+    "chaingpt_dashboard_serve",
+    "chaingpt_drift_markets",
+    "chaingpt_drift_market",
+    "chaingpt_drift_orderbook",
+    "chaingpt_drift_funding",
+    "chaingpt_drift_user",
+    "chaingpt_pm_place_order_payload",
+    "chaingpt_pm_submit_signed_order"
+  ],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "ChainGPT-org/chaingpt-claude-skill",
+      "commit": "66e41b3d0b66c9f97fdc551c1a707dce3a633d13",
+      "before": "2026-12-30T00:00:00.000Z",
+      "folder": "mcp-server",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["dist/index.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 518537216
+  },
+  "tools": [
+    {
+      "name": "chaingpt_chat",
+      "description": "Send a question to ChainGPT Web3 AI LLM. Returns crypto/blockchain answers with live on-chain data including token prices, wallet analysis, whale tracking, DeFi positions, and more. Costs 0.5 credits…"
+    },
+    {
+      "name": "chaingpt_chat_with_context",
+      "description": "Chat with ChainGPT using custom context injection — the AI will answer as if it is your project's assistant, with knowledge of your company, token, and branding. Costs 0.5 credits (1.0 with chat…"
+    },
+    {
+      "name": "chaingpt_chat_history",
+      "description": "Retrieve chat conversation history for a given session. Requires a session ID that was used in previous chat calls."
+    },
+    {
+      "name": "chaingpt_nft_generate_image",
+      "description": "Generate an AI image from a text prompt using ChainGPT NFT Generator. Returns base64-encoded image data. Costs 1 credit base (+ upscale/model surcharges). Models: velogen (fast, 1-4 steps)…"
+    },
+    {
+      "name": "chaingpt_nft_enhance_prompt",
+      "description": "Enhance a text prompt using AI for better NFT/image generation results. Returns an improved, detailed prompt. Costs 0.5 credits."
+    },
+    {
+      "name": "chaingpt_nft_get_chains",
+      "description": "List all blockchain networks supported for NFT minting, with their chain IDs. Free (0 credits)."
+    },
+    {
+      "name": "chaingpt_nft_generate_and_mint",
+      "description": "Full pipeline: generate an NFT image from a prompt, queue it for on-chain minting, poll for completion, and prepare mint metadata. Returns collection ID and IPFS metadata. Requires wallet address and…"
+    },
+    {
+      "name": "chaingpt_nft_surprise_me",
+      "description": "Get a random creative AI-generated prompt suggestion for NFT art. Free (0 credits). Great for inspiration."
+    },
+    {
+      "name": "chaingpt_nft_generate_multiple",
+      "description": "Generate multiple AI images from a single prompt. Returns an array of base64-encoded images. Cost scales per image."
+    },
+    {
+      "name": "chaingpt_nft_get_collections",
+      "description": "List NFT collections associated with your API key. Filter by wallet, mint status, visibility, name, or symbol. Free (0 credits)."
+    },
+    {
+      "name": "chaingpt_audit_contract",
+      "description": "Audit a Solidity smart contract for security vulnerabilities, gas inefficiencies, access control issues, reentrancy, integer overflow, and more. Returns a scored audit report (0-100%) with…"
+    },
+    {
+      "name": "chaingpt_audit_history",
+      "description": "Retrieve audit conversation history for a given session. Requires a session ID from previous audit calls."
+    },
+    {
+      "name": "chaingpt_generate_contract",
+      "description": "Generate a Solidity smart contract from a natural language description. Supports ERC-20 tokens, ERC-721 NFTs, staking, vesting, DAOs, DEX, multisig, and any EVM-compatible contract. Uses OpenZeppelin…"
+    },
+    {
+      "name": "chaingpt_generate_history",
+      "description": "Retrieve smart contract generation conversation history for a given session."
+    },
+    {
+      "name": "chaingpt_news_fetch",
+      "description": "Fetch AI-curated crypto and blockchain news articles. Supports filtering by category, blockchain, token, search text, and date. Costs 1 credit per 10 records returned (rounded up). Use…"
+    },
+    {
+      "name": "chaingpt_news_categories",
+      "description": "Get the complete reference list of all category IDs, blockchain IDs, and token IDs for use with chaingpt_news_fetch. Free (0 credits)."
+    },
+    {
+      "name": "chaingpt_signals_feed",
+      "description": "Fetch recent ChainGPT AI crypto-alert signals (the feed behind https://app.chaingpt.org/ai-crypto-alerts): anomaly-driven pump/dump/neutral alerts with sentiment and narration per token. Optionally…"
+    },
+    {
+      "name": "chaingpt_estimate_credits",
+      "description": "Estimate the credit cost for a ChainGPT API operation before executing it. Returns credit cost and USD equivalent. 1 credit = $0.01 USD."
+    },
+    {
+      "name": "chaingpt_check_balance",
+      "description": "Get instructions for checking your ChainGPT API credit balance and topping up. The balance is not available via API — this returns the dashboard URL."
+    },
+    {
+      "name": "chaingpt_wallet_balances",
+      "description": "Get native + ERC-20 token balances for a wallet address across multiple chains. Returns symbol, balance, USD value (when available), contract address per token. Authenticated ERC-20 balance pages…"
+    },
+    {
+      "name": "chaingpt_wallet_positions",
+      "description": "Get DeFi positions (liquidity, lending, staking, farming) for a wallet across protocols. Returns protocol name, position type, deposited/borrowed amounts, USD value, APY where available. Requires…"
+    },
+    {
+      "name": "chaingpt_wallet_pnl",
+      "description": "Get profit/loss summary for a wallet on a given chain. Returns realized + unrealized P&L, total invested, current value, top winning/losing positions. Requires MORALIS_API_KEY. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_research_token",
+      "description": "Look up live market data for a token by contract address or symbol search. Returns price, 24h volume, liquidity, market cap, FDV, top trading pair, and primary DEX. Multi-chain. Powered by…"
+    },
+    {
+      "name": "chaingpt_research_pairs",
+      "description": "List trading pairs (pools) for a token contract address on a given chain. Returns up to 10 pairs sorted by liquidity, with DEX, quote token, price, 24h volume, and pool URL. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_research_trending",
+      "description": "Get the currently trending / boosted tokens on DexScreener. Useful for surfacing what is moving across chains right now. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_risk_token",
+      "description": "Run a token-security check via GoPlus Labs. Flags honeypot, mintable, blacklist functions, ownership concentration, hidden buy/sell tax, anti-whale traps, proxy contracts, and more. Returns a…"
+    },
+    {
+      "name": "chaingpt_risk_honeypot",
+      "description": "Simulate a buy + sell of a token via Honeypot.is to detect honeypots, hidden taxes, and gas-bomb transfer functions. Returns simulation result, buy tax %, sell tax %, transfer tax %, and verdict…"
+    },
+    {
+      "name": "chaingpt_risk_address",
+      "description": "Check whether a wallet or contract address is flagged for malicious behavior via GoPlus: sanctions, phishing, scam labels, mixer use, blacklist membership. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_risk_contract_source",
+      "description": "Fetch the verified source code, ABI, and compiler settings for a contract from Etherscan v2 (works across all major EVM chains via a single endpoint). Returns whether the contract is verified, its…"
+    },
+    {
+      "name": "chaingpt_onchain_tx",
+      "description": "Look up a transaction by hash. Returns status (success/failed/pending), from/to, value, gas used, effective gas price, method signature (if known), and block/timestamp. Works across all major EVM…"
+    },
+    {
+      "name": "chaingpt_onchain_address",
+      "description": "Get the recent transaction history for an address on an EVM chain. Returns up to 25 most-recent native-token transfers with timestamp, counterparty, value, method, and status. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_onchain_gas",
+      "description": "Get current gas prices for an EVM chain. Returns safe / standard / fast gwei estimates plus the current base fee. Uses Etherscan gas tracker where available, falls back to eth_gasPrice via public…"
+    },
+    {
+      "name": "chaingpt_onchain_block",
+      "description": "Get a block by number, or the latest block. Returns timestamp, miner/proposer, tx count, gas used, base fee. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_intel_token",
+      "description": "AI-enriched token research. Composes: live market data (DexScreener) + security flags (GoPlus) + recent ChainGPT crypto news mentioning the token + AI signals bullishness when available. This is the…"
+    },
+    {
+      "name": "chaingpt_intel_wallet",
+      "description": "AI-enriched wallet research. Pulls portfolio holdings, risk-rates the top tokens via GoPlus, and surfaces any ChainGPT AI signals on those tokens. Use this as the \"is this wallet safe to interact…"
+    },
+    {
+      "name": "chaingpt_deploy_compile",
+      "description": "Compile Solidity source code (single file or multi-contract) using solc 0.8.x. Returns bytecode, ABI, compiler version, and any warnings. The first step of any deploy flow. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_deploy_estimate",
+      "description": "Estimate the gas cost (in gas units + USD) of deploying a contract on a given network. MAINNET is the default; pass network to override. Returns gas units, current gas price (gwei), total cost in…"
+    },
+    {
+      "name": "chaingpt_deploy_build_tx",
+      "description": "Build an UNSIGNED deployment transaction object for the user's wallet to sign + broadcast. MAINNET is the default; pass network to override. NEVER takes a private key. Returns: chainId, to=null…"
+    },
+    {
+      "name": "chaingpt_deploy_verify",
+      "description": "Submit verified-source publication to Etherscan v2 for an already-deployed contract. Works across all major EVM mainnets + testnets via one endpoint. Returns a verification GUID; poll with…"
+    },
+    {
+      "name": "chaingpt_deploy_verify_status",
+      "description": "Poll the status of a verification submission. Returns success/pending/failed plus the explorer link once verified. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_dex_quote",
+      "description": "Get a live DEX swap quote across all major EVM mainnets. Returns expected output amount, price impact, route summary, and estimated gas. Powered by OpenOcean (no key). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_dex_build_swap_tx",
+      "description": "Build an UNSIGNED swap transaction object for the user to sign + broadcast. MAINNET only — testnets are not supported by the aggregator. Refuses unless acknowledgeMainnet: true. The user MUST hold…"
+    },
+    {
+      "name": "chaingpt_dex_approve_tx",
+      "description": "Build an UNSIGNED ERC-20 approval transaction so the OpenOcean router (or another spender) can pull tokens for a swap. Returns the approval tx + the current allowance for the wallet. MAINNET…"
+    },
+    {
+      "name": "chaingpt_dex_jupiter_quote",
+      "description": "Get a live Solana DEX swap quote via Jupiter v6. Returns expected output, price impact, and route plan. Works on Solana mainnet. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_dex_jupiter_build_swap_tx",
+      "description": "Build a serialized Solana swap transaction via Jupiter v6 ready for the user's wallet to sign and broadcast. Returns base64-encoded transaction. Requires acknowledgeMainnet: true — Solana mainnet is…"
+    },
+    {
+      "name": "chaingpt_defi_aave_health",
+      "description": "Read an account's Aave V3 health-factor and position summary on a given chain. Returns total collateral, total debt, available to borrow, LTV, liquidation threshold, and health factor (1.0 =…"
+    },
+    {
+      "name": "chaingpt_defi_aave_supply_tx",
+      "description": "Build an UNSIGNED Aave V3 supply transaction. Requires acknowledgeMainnet: true. The user must have approved the Aave Pool to spend the asset first (use chaingpt_dex_approve_tx with spender= ). 0…"
+    },
+    {
+      "name": "chaingpt_defi_aave_borrow_tx",
+      "description": "Build an UNSIGNED Aave V3 borrow transaction. Requires sufficient collateral + health factor. Requires acknowledgeMainnet: true. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_defi_aave_repay_tx",
+      "description": "Build an UNSIGNED Aave V3 repay transaction. Pass amount=\"max\" for full repayment. Requires acknowledgeMainnet: true. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_defi_aave_withdraw_tx",
+      "description": "Build an UNSIGNED Aave V3 withdraw transaction. Pass amount=\"max\" for full withdrawal of the supplied amount. Requires acknowledgeMainnet: true. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_defi_lido_stake_tx",
+      "description": "Build an UNSIGNED Lido stETH staking transaction on Ethereum mainnet. Sends native ETH; receives stETH (1:1 minus protocol fee). Requires acknowledgeMainnet: true. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_defi_eigenlayer_deposit_tx",
+      "description": "Build an UNSIGNED EigenLayer deposit transaction (restake an LST like stETH / rETH / cbETH into a StrategyManager strategy). Ethereum mainnet only. Requires acknowledgeMainnet: true and the user must…"
+    },
+    {
+      "name": "chaingpt_hl_markets",
+      "description": "List Hyperliquid perpetual + spot markets (assets, max leverage, decimals). Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_hl_mids",
+      "description": "Get live mid prices for all Hyperliquid assets in one call. Useful for quick portfolio mark-to-market. Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_hl_orderbook",
+      "description": "Get the L2 orderbook for a Hyperliquid asset (best bids + asks, by price level). Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_hl_account",
+      "description": "Get the full Hyperliquid account state for a wallet: USDC balance, margin used, account value, leverage, open positions, and open orders. Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_hl_fills",
+      "description": "Recent fill history for a Hyperliquid account. Returns side, coin, price, size, fee, PnL per fill. Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_hl_funding",
+      "description": "Funding-rate history for a Hyperliquid perp asset. Returns the last 24h of hourly funding rates. Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_hl_place_order_payload",
+      "description": "Build the action + EIP-712 typed-data payload for a Hyperliquid limit order. The plugin does NOT sign — it returns the typed data for the user's wallet to sign externally. Then call…"
+    },
+    {
+      "name": "chaingpt_hl_cancel_order_payload",
+      "description": "Build the action + EIP-712 typed-data payload for a Hyperliquid order cancel. Cancels do not require acknowledgeMainnet (cancels can only remove orders, not lose money). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_hl_submit_signed_action",
+      "description": "POST a signed Hyperliquid action to /exchange. Takes the action object + nonce returned by a *_payload tool plus the signature the user produced from their wallet. Returns the Hyperliquid response…"
+    },
+    {
+      "name": "chaingpt_pm_markets",
+      "description": "List Polymarket prediction markets, sorted by 24h volume. Filter by search query, category, or closing window. Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_pm_market",
+      "description": "Get details on one Polymarket market by slug or condition id: question, end date, current odds, YES/NO token addresses (which are the CLOB token IDs), 24h volume, liquidity. Read-only. 0 ChainGPT…"
+    },
+    {
+      "name": "chaingpt_pm_orderbook",
+      "description": "Get the L2 orderbook for one Polymarket outcome token. The tokenId is the per-outcome asset id (get it from chaingpt_pm_market). Also shows the book version, neg_risk, tick size and minimum order…"
+    },
+    {
+      "name": "chaingpt_pm_trades",
+      "description": "Get recent fills on a Polymarket outcome token. Useful for confirming a market is liquid and seeing where size is going. Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_strategy_dca_plan",
+      "description": "Build a dollar-cost-average plan for one token. Given a total budget, number of buys, and cadence, returns the list of swaps Claude should execute via chaingpt_dex_quote + chaingpt_dex_build_swap_tx…"
+    },
+    {
+      "name": "chaingpt_strategy_grid_plan",
+      "description": "Build a grid-trading ladder of limit orders between a lower and upper bound. Returns evenly-spaced buy + sell levels with sizes scaled to the total budget. Useful for range-bound markets. Output is a…"
+    },
+    {
+      "name": "chaingpt_strategy_funding_arb_plan",
+      "description": "Suggest a Hyperliquid funding-rate arbitrage position. Given the current funding rate for a coin, returns: which side to take (long if funding 0), expected hourly carry, annualized rate, suggested…"
+    },
+    {
+      "name": "chaingpt_strategy_copy_plan",
+      "description": "Build a copy-trading plan: given a target wallet, fetch its recent DEX swaps and propose mirrored trades sized to a budget. Output is a plan only — Claude executes via chaingpt_dex_build_swap_tx with…"
+    },
+    {
+      "name": "chaingpt_backtest_dca",
+      "description": "Backtest a DCA strategy against historical price data from CoinGecko. Replays buys at fixed intervals and computes final P&L vs a buy-and-hold baseline. No keys required. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_backtest_grid",
+      "description": "Backtest a grid-trading strategy against historical prices. Replays a fixed buy/sell ladder between priceLow and priceHigh through the full window, tracking trades triggered, average fill, final…"
+    },
+    {
+      "name": "chaingpt_bridge_quote",
+      "description": "Get a cross-chain bridge quote via Across Protocol v3. Returns fees (capital + gas + LP), estimated fill time, and SpokePool addresses. Covers all major EVM mainnets (Ethereum, Base, Arbitrum…"
+    },
+    {
+      "name": "chaingpt_bridge_build_deposit_tx",
+      "description": "Build an UNSIGNED Across V3 depositV3 transaction for the user's wallet to sign + broadcast on the origin chain. Pre-requisite: the user must have approved the SpokePool contract to spend the input…"
+    },
+    {
+      "name": "chaingpt_bridge_status",
+      "description": "Check the status of an Across bridge deposit by transaction hash. Returns whether the deposit was observed on origin chain and whether the corresponding fill landed on destination. Read-only. 0…"
+    },
+    {
+      "name": "chaingpt_dex_1inch_quote",
+      "description": "Get a swap quote from 1inch v6. Generally better routing than OpenOcean on Ethereum + L2s for large pairs. Requires ONEINCH_API_KEY (free tier at https://1inch.dev). Read-only. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_dex_1inch_swap_tx",
+      "description": "Build an UNSIGNED 1inch v6 swap transaction. Requires ONEINCH_API_KEY + acknowledgeMainnet=true. The user must approve the 1inch router to spend the input token first (use chaingpt_dex_approve_tx…"
+    },
+    {
+      "name": "chaingpt_dex_cow_create_order",
+      "description": "Create a CoW Protocol swap order. CoW uses an intent model: instead of returning a tx, this returns the order shape + EIP-712 typed data the user signs. CoW solvers then settle the swap on-chain…"
+    },
+    {
+      "name": "chaingpt_dex_cow_submit_signed_order",
+      "description": "Submit a signed CoW Protocol order. The user signs the order returned by chaingpt_dex_cow_create_order externally (eth_signTypedData_v4), then passes the order + signature here. Returns the order UID…"
+    },
+    {
+      "name": "chaingpt_defi_pendle_markets",
+      "description": "List active Pendle yield-trading markets on a chain. Each market lets you split a yield-bearing asset (e.g. stETH, sUSDe, USR) into PT (fixed-yield, redeemable at maturity) and YT (pure yield…"
+    },
+    {
+      "name": "chaingpt_defi_pendle_market",
+      "description": "Get a single Pendle market in detail: maturity, current PT/YT prices, fixed vs implied APY spread, liquidity, underlying yield source. Use after chaingpt_defi_pendle_markets to drill into a…"
+    },
+    {
+      "name": "chaingpt_defi_morpho_markets",
+      "description": "List active Morpho Blue lending markets. Each market is a (loan_token, collateral_token, oracle, lltv) tuple with isolated risk. Returns: market id, asset pair, LLTV (max loan-to-value), supply APY…"
+    },
+    {
+      "name": "chaingpt_defi_morpho_vaults",
+      "description": "List MetaMorpho vaults — curated baskets of Morpho Blue markets run by professional risk curators (Gauntlet, Steakhouse, MEV Capital, Re7). For passive lenders: pick a vault rather than a raw market…"
+    },
+    {
+      "name": "chaingpt_defi_morpho_position",
+      "description": "Get a user's Morpho Blue positions: which markets they're lending/borrowing in, sizes, health factors. Returns positions across all markets and any MetaMorpho vault shares. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_portfolio_snapshot",
+      "description": "Multi-protocol portfolio snapshot for one user. Fans out in parallel to Hyperliquid, Polymarket, Morpho Blue, and (if a Solana address is given) Drift. Returns a consolidated view: total exposure…"
+    },
+    {
+      "name": "chaingpt_defi_marginfi_banks",
+      "description": "List Marginfi / Project 0 lending banks on Solana mainnet. Each bank is a single-asset pool with utilization-driven supply/borrow APYs. Returns: bank address, asset symbol, supply APY, borrow APY…"
+    },
+    {
+      "name": "chaingpt_defi_marginfi_account",
+      "description": "Get a user's Marginfi / Project 0 account state: deposits per bank, borrows per bank, equity and health factor. An empty account may have no health factor. The user is identified by their Solana…"
+    },
+    {
+      "name": "chaingpt_defi_kamino_markets",
+      "description": "List Kamino lending markets on Solana mainnet. Each market is a curated pool of assets with their own supply / borrow APYs. Returns: market address, name, total supplied USD, total borrowed USD, top…"
+    },
+    {
+      "name": "chaingpt_defi_kamino_vaults",
+      "description": "List Kamino vault strategies on Solana mainnet (Kamino Multiply, automated yield strategies). Returns: strategy name, type when available, asset pair, current APY, TVL. Use for passive yield…"
+    },
+    {
+      "name": "chaingpt_defi_marginfi_deposit_tx",
+      "description": "Build an UNSIGNED Marginfi v2 deposit transaction (Solana mainnet, custody-free). Lends a token into a Marginfi bank from the user's existing Marginfi account. The instruction is encoded by…"
+    },
+    {
+      "name": "chaingpt_defi_marginfi_withdraw_tx",
+      "description": "Build an UNSIGNED Marginfi v2 withdraw transaction (Solana mainnet, custody-free). Withdraws a previously deposited token from a Marginfi bank back to the user. Encoded by Marginfi's SDK + simulated…"
+    },
+    {
+      "name": "chaingpt_defi_kamino_deposit_tx",
+      "description": "Build an UNSIGNED Kamino Lending deposit transaction (Solana mainnet, custody-free). Lends/supplies a token into a Kamino reserve. The instructions are encoded by Kamino's own SDK (correct…"
+    },
+    {
+      "name": "chaingpt_defi_kamino_withdraw_tx",
+      "description": "Build an UNSIGNED Kamino Lending withdraw transaction (Solana mainnet, custody-free). Withdraws a previously supplied token from a Kamino reserve back to the user. Encoded by Kamino's SDK + simulated…"
+    },
+    {
+      "name": "chaingpt_x402_decode",
+      "description": "Decode an x402 challenge or header into human-readable terms. Accepts either a 402 response BODY (JSON with an accepts[] list of PaymentRequirements), or a base64 X-PAYMENT / X-PAYMENT-RESPONSE…"
+    },
+    {
+      "name": "chaingpt_x402_build_payment",
+      "description": "Build the UNSIGNED EIP-712 authorization for an x402 \"exact\" payment (EIP-3009 transferWithAuthorization, e.g. USDC on Base). Pass the chosen PaymentRequirements (from a 402 body) plus the payer…"
+    },
+    {
+      "name": "chaingpt_x402_facilitator",
+      "description": "Call an x402 facilitator endpoint over HTTP: \"supported\" (list chains/tokens/schemes), \"verify\" (check a payment payload against requirements), or \"settle\" (broadcast the authorization). The…"
+    },
+    {
+      "name": "chaingpt_x402_fetch",
+      "description": "Fetch an x402-protected (HTTP 402) resource, custody-free. 2xx → returns the body. 402 → decodes the PaymentRequirements and (when from is given) builds the UNSIGNED EIP-3009 typed data the user…"
+    },
+    {
+      "name": "chaingpt_x402_create_requirements",
+      "description": "Server-side helper: build a PaymentRequirements object + a complete 402 response body to monetize your own API endpoint with x402. You give price + recipient + network; it returns the JSON to serve…"
+    },
+    {
+      "name": "chaingpt_base_resolve_name",
+      "description": "Resolve a Basename (name.base.eth) on Base. Forward: name → address. Reverse: address → primary basename. Auto-detects direction from the input (a 0x address does reverse; a name does forward)…"
+    },
+    {
+      "name": "chaingpt_base_name_availability",
+      "description": "Check whether a Basename label is available to register and its price for a given duration (default 1 year). Read-only against Base. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_base_register_name_tx",
+      "description": "Build an UNSIGNED transaction to register a Basename via the RegistrarController (custody-free). Sets the resolver's address record to the owner and (optionally) a reverse record so the name resolves…"
+    },
+    {
+      "name": "chaingpt_miniapp_manifest",
+      "description": "Generate a Base / Farcaster Mini App manifest (/.well-known/farcaster.json). Produces the miniapp object (name, homeUrl, icon/splash, discovery metadata) ready to host at your domain root. Note: the…"
+    },
+    {
+      "name": "chaingpt_miniapp_embed",
+      "description": "Generate the fc:miniapp HTML tag that turns a page into a shareable Mini App embed (rich card with a launch button) in the Base App / Farcaster feed. Also emits the legacy fc:frame tag for backward…"
+    },
+    {
+      "name": "chaingpt_miniapp_validate",
+      "description": "Validate a Mini App manifest JSON (the miniapp/frame object or a full farcaster.json) against the spec: required fields, length limits, https URLs, valid category. Returns errors + warnings. No…"
+    },
+    {
+      "name": "chaingpt_erc8004_resolve_agent",
+      "description": "Resolve an ERC-8004 Trustless Agent by its agentId. Reads ownerOf + tokenURI from the Identity Registry (ERC-721) on the given chain, then decodes/fetches the agent's registration card (data: URI or…"
+    },
+    {
+      "name": "chaingpt_erc8004_registries",
+      "description": "Return the canonical ERC-8004 registry addresses (Identity + Reputation) and the chains they are deployed on. These are vanity-0x8004 singletons with the same address across chains. Reference info…"
+    },
+    {
+      "name": "chaingpt_erc8004_agentcard",
+      "description": "Generate an ERC-8004 agent registration card (the JSON served at the agent's tokenURI / /.well-known/agent-card.json). You provide name, description, services, trust models, x402 support; it emits…"
+    },
+    {
+      "name": "chaingpt_strategy_save_plan",
+      "description": "Save a strategy plan to local disk for later recall. Plans live in ~/.chaingpt-mcp/plans/ (or $CHAINGPT_PLAN_DIR). Use for multi-session strategies (DCA over weeks, grid rebalancing, etc.). No remote…"
+    },
+    {
+      "name": "chaingpt_strategy_load_plan",
+      "description": "Load a previously-saved strategy plan by name. Returns the full payload + metadata. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_strategy_list_plans",
+      "description": "List all saved strategy plans with metadata (name, type, created/updated dates, byte size). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_strategy_due_steps",
+      "description": "List the steps of a saved plan that are DUE now (atUnix has passed, within the lookahead window) and not yet executed. The heart of scheduled execution: a cron/scheduled agent calls this each tick…"
+    },
+    {
+      "name": "chaingpt_strategy_mark_step",
+      "description": "Record that a plan step was executed (or deliberately skipped) in the plan's execution journal. Call IMMEDIATELY after the action lands, with the tx hash. Idempotent: a step already marked is…"
+    },
+    {
+      "name": "chaingpt_strategy_delete_plan",
+      "description": "Delete a saved strategy plan by name. Requires confirm: true since this is irreversible. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_aa_session_build_grant",
+      "description": "Build the UNSIGNED payload that grants the agent's wallet a scoped ON-CHAIN session on the user's ERC-7579 smart account (Smart Sessions module): cumulative per-token spend caps + a required expiry…"
+    },
+    {
+      "name": "chaingpt_aa_session_build_revoke",
+      "description": "Build the UNSIGNED payload that revokes an on-chain session (removeSession(permissionId)) — the incident-response kill: after inclusion the session key can sign nothing, regardless of local state…"
+    },
+    {
+      "name": "chaingpt_aa_session_status",
+      "description": "Read a session's ON-CHAIN state: account kind, module installed?, permission enabled? Also lists the original per-token caps of a grant built on this machine. It does not read what was already spent…"
+    },
+    {
+      "name": "chaingpt_aa_userop_hash",
+      "description": "Compute the ERC-4337 v0.7 userOpHash — the digest that a smart-contract wallet's owner or session key signs. Hash = keccak256(keccak256(abi.encode(packedFields)) || entryPoint || chainId). Use this…"
+    },
+    {
+      "name": "chaingpt_aa_pack_userop",
+      "description": "Pack a v0.7 UserOperation into the wire-format PackedUserOperation struct that the EntryPoint expects on the wire (gas limits + gas fees concatenated into bytes32). Returns the packed struct, the…"
+    },
+    {
+      "name": "chaingpt_aa_estimate_userop",
+      "description": "Call eth_estimateUserOperationGas on a bundler RPC. The admin supplies the bundler URL (Pimlico / Alchemy AA / Stackup / Particle — all expose the same standard methods). Returns callGasLimit /…"
+    },
+    {
+      "name": "chaingpt_aa_userop_receipt",
+      "description": "Call eth_getUserOperationReceipt on a bundler RPC. Returns the receipt (tx hash, status, logs, gas used) for a previously submitted userOpHash, or null if not yet bundled. Use after…"
+    },
+    {
+      "name": "chaingpt_aa_submit_userop",
+      "description": "Submit a SIGNED userOperation to a bundler (eth_sendUserOperation). Custody-free: refuses when the signature field is empty — sign the userOpHash externally first (owner wallet for grants; the agent…"
+    },
+    {
+      "name": "chaingpt_solana_build_transfer_tx",
+      "description": "Build an UNSIGNED Solana transfer transaction (custody-free). Handles native SOL transfers when mint is omitted, and SPL token transfers (classic Token + Token-2022 auto-detected) when mint is…"
+    },
+    {
+      "name": "chaingpt_solana_decode_tx",
+      "description": "Decode an unsigned base64-encoded Solana VersionedTransaction for human review. Returns the payer, blockhash, instructions list (program id + key list + data length), and the address-lookup-table…"
+    },
+    {
+      "name": "chaingpt_tron_validate_address",
+      "description": "Validate a Tron base58 \"T…\" address and show its hex (41…) and EVM (0x…) forms. Pure/offline, 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_balances",
+      "description": "Read a Tron account's TRX balance + bandwidth/energy resources, plus TRC-20 balances for the given tokens (default USDT). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_token_balance",
+      "description": "Read a single TRC-20 balance (resolves symbol + decimals on-chain when not in the curated registry). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_account_resources",
+      "description": "Read a Tron account's bandwidth + energy (used/limit) and staked resources. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_tx_info",
+      "description": "Look up a Tron transaction receipt by id (fee, energy, result, block). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_research_token",
+      "description": "Market research for a Tron token via DexScreener (price, liquidity, 24h volume across SunSwap pairs). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_risk_token",
+      "description": "Security scan for a Tron TRC-20 via GoPlus (honeypot, mintable, owner privileges, tax). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_build_transfer_tx",
+      "description": "Build an UNSIGNED native TRX transfer (custody-free — sign externally or via the agent wallet). Mainnet requires acknowledgeMainnet:true. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_build_trc20_transfer_tx",
+      "description": "Build an UNSIGNED TRC-20 transfer (custody-free). Resolves token decimals from the registry or on-chain. Mainnet requires acknowledgeMainnet:true. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_dex_sunswap_quote",
+      "description": "Quote a SunSwap swap (read-only, via V2 getAmountsOut). Provide token symbols/addresses; TRX legs are auto-routed through WTRX. 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_lend_justlend_account",
+      "description": "Read a JustLend account: USD account liquidity / shortfall + per-market supplied/borrowed (TRX, USDT, USDD). 0 ChainGPT credits."
+    },
+    {
+      "name": "chaingpt_tron_lend_justlend_build_tx",
+      "description": "Build an UNSIGNED JustLend action (approve/supply/withdraw/borrow/repay) for a market (TRX/USDT/USDD). TRC-20 supply/repay need a prior approve. Mainnet requires acknowledgeMainnet:true. 0 ChainGPT…"
+    }
+  ]
+}
