@@ -6,6 +6,7 @@
   "url": "https://mcp.lingo.dev/main",
   "category": "development",
   "signIn": ["oauth"],
+  "aliases": ["lingo"],
   "reviewed": true,
   "known": 2,
   "searchText": "Lingo.dev MCP Server - World-class i18n implementation with ICU MessageFormat."

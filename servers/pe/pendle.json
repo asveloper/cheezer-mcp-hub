@@ -1,0 +1,12 @@
+{
+  "name": "Pendle",
+  "description": "Compare fixed yields on Pendle, see your positions and prepare trades that you sign in your own wallet.",
+  "publisher": "Pendle",
+  "website": "https://www.pendle.finance/",
+  "repository": "https://github.com/pendle-finance/pendle-ai",
+  "url": "https://api-v2.pendle.finance/core/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

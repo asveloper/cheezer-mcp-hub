@@ -17,6 +17,7 @@
       "template": "Bearer {value}"
     }
   ],
+  "aliases": ["thegraph-token-api"],
   "reviewed": true,
   "searchText": "Pinax MCP Server. Token, DEX, Polymarket and Hyperliquid data for AI agents, across Ethereum, Solana and more."
 }

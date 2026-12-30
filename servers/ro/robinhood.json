@@ -6,6 +6,7 @@
   "url": "https://agent.robinhood.com/mcp/trading",
   "category": "finance",
   "signIn": ["oauth"],
+  "aliases": ["robinhood-trading"],
   "reviewed": true,
   "known": 5
 }

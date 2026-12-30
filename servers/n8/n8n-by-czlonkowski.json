@@ -6,6 +6,7 @@
   "url": "https://api.n8n-mcp.com/mcp",
   "category": "development",
   "signIn": ["oauth"],
+  "aliases": ["n8n"],
   "reviewed": true,
   "known": 1
 }

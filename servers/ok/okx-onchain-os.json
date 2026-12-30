@@ -1,0 +1,23 @@
+{
+  "name": "OKX Onchain OS",
+  "description": "Look up tokens, prices and wallets on many blockchains with OKX and prepare swaps. Some lookups cost money.",
+  "publisher": "OKX",
+  "website": "https://web3.okx.com/onchainos",
+  "url": "https://web3.okx.com/api/v1/onchainos-mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "OKX Onchain OS API key",
+      "hint": "At web3.okx.com/onchainos, in the developer portal, under your project.",
+      "secret": true,
+      "in": "header",
+      "header": "OK-ACCESS-KEY",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["okx-onchainos"],
+  "reviewed": true,
+  "known": 5
+}

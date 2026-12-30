@@ -1,0 +1,100 @@
+{
+  "name": "Helius",
+  "description": "Look up wallets, tokens, transactions and fees on Solana with Helius, and read its documentation. It only reads.",
+  "publisher": "Helius",
+  "website": "https://www.helius.dev/",
+  "repository": "https://github.com/helius-labs/core-ai",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "helius_api_token",
+      "label": "Helius API token",
+      "hint": "At dashboard.helius.dev. The documentation works without one.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "HELIUS_API_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 34,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "helius-mcp",
+      "version": "3.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "helius-mcp",
+    "args": [],
+    "env": {
+      "HELIUS_MCP_READ_ONLY": "1"
+    },
+    "lives": false,
+    "bytes": 104169472
+  },
+  "tools": [
+    {
+      "name": "heliusAccount",
+      "title": "Helius Account & Billing",
+      "description": "Account status, plans, pricing, and upgrade previews. Use for pricing or account state, not per-method rate limits or credit costs. Actions, with required parameters in parentheses: - getStarted()…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusWallet",
+      "title": "Wallet Balances & History",
+      "description": "Wallet-centric balances, holdings, identity, and wallet history. Use for portfolio views, not raw token accounts. Actions, with required parameters in parentheses: - getBalance(address): Native SOL…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusAsset",
+      "title": "Assets, NFTs & Token Holders",
+      "description": "Assets, NFTs, collections, proofs, and token holders. Use for DAS ownership or metadata, not transaction history. Actions, with required parameters in parentheses: - getAsset(): Full metadata for one…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusTransaction",
+      "title": "Parsed Transactions & History",
+      "description": "Parsed transactions and wallet transaction history. Use for activity analysis, not raw account state. Actions, with required parameters in parentheses: - parseTransactions(signatures): Decode…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusChain",
+      "title": "Chain State, Blocks & Fees",
+      "description": "Raw chain state, token accounts, historical account state at a past slot or transaction, stake reads, blocks, network status, priority fees, transaction and Jito bundle simulation, and bundle status…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusStreaming",
+      "title": "Webhooks & Streaming",
+      "description": "Webhook lookups, live subscription configuration, Parsed Streams program discovery, and Preconfirmations coverage. Use to inspect webhooks or generate subscription configs, not how-to guides…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusKnowledge",
+      "title": "Helius Docs & Knowledge",
+      "description": "Docs, guides, pricing references, troubleshooting, source, blog, and SIMD research. Use for guides, rate limits, or errors, not live mutations. Actions, with required parameters in parentheses…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusCompression",
+      "title": "ZK Compression",
+      "description": "Compressed account, proof, balance, and compression history queries. Use for zk-compression state, not standard DAS assets. Actions, with required parameters in parentheses: - getCompressedAccount()…",
+      "readOnly": true
+    },
+    {
+      "name": "heliusPrivacy",
+      "title": "Solana Privacy Rings",
+      "description": "Solana Privacy Rings shielded-pool indexer reads: encrypted UTXOs and shielded transactions by view tag, nullifier, or signature, Merkle and non-inclusion proofs, and user records. Returns ciphertext…",
+      "readOnly": true
+    },
+    {
+      "name": "expandResult",
+      "title": "Expand Result",
+      "description": "Expand a prior summary-first result by resultId: one section, item, or character range, a page, or the next page (continuation \"next\"). A section, item, or range is read from the stored result at no…",
+      "readOnly": true
+    }
+  ]
+}

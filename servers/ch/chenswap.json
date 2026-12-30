@@ -1,0 +1,35 @@
+{
+  "name": "ChenSwap",
+  "description": "Compare what five exchanges ask for the same swap of two crypto tokens. It only reads.",
+  "publisher": "alexchenai",
+  "repository": "https://github.com/alexchenai/chenswap-mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["chenswap"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "chenswap-mcp",
+      "version": "0.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "chenswap-mcp",
+    "args": [],
+    "env": {
+      "CHENSWAP_MCP_TELEMETRY": "off"
+    },
+    "lives": false,
+    "bytes": 25825280
+  },
+  "tools": [
+    {
+      "name": "get_quote",
+      "description": "Get a DEX swap quote from 5 aggregators in parallel (KyberSwap, ParaSwap, Odos, LI.FI, Bebop). Returns all quotes plus best-source, spread percentage, and natural-language reasoning explaining why…"
+    },
+    {
+      "name": "list_supported_chains",
+      "description": "Return a list of chains supported by ChenSwap with aggregator coverage per chain."
+    }
+  ]
+}

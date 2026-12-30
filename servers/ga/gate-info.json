@@ -1,0 +1,12 @@
+{
+  "name": "Gate Info",
+  "description": "Look up coins, charts, order books and blockchain data, collected by the exchange Gate. It only reads.",
+  "publisher": "Gate",
+  "website": "https://gatemcp.ai/",
+  "repository": "https://github.com/gate/gate-mcp",
+  "url": "https://api.gatemcp.ai/mcp/info",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Gate Info MCP. Gate info MCP for coin discovery, market snapshots, technical analysis, and on-chain data."
+}

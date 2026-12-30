@@ -1,0 +1,84 @@
+{
+  "name": "EVM by mcpdotdirect",
+  "description": "Read balances, tokens, transactions and contracts on Ethereum and networks like it, and prepare payments that you approve in your own wallet.",
+  "publisher": "mcpdotdirect",
+  "repository": "https://github.com/mcpdotdirect/evm-mcp-server",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "etherscan_api_key",
+      "label": "Etherscan API key",
+      "hint": "At etherscan.io, under API Keys. Only some lookups of contracts need it.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ETHERSCAN_API_KEY"
+    }
+  ],
+  "aliases": ["evm"],
+  "stars": 380,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@mcpdotdirect/evm-mcp-server",
+      "version": "3.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "evm-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 128389120
+  },
+  "tools": [
+    {
+      "name": "chains",
+      "title": "Chains",
+      "description": "Lists the supported EVM chains, or for one chain shows its head block, gas price and RPC endpoint labels, or a block by number or hash. Endpoints appear only by label (EVM_RPC_8453#1, public), never…",
+      "readOnly": true
+    },
+    {
+      "name": "inspect",
+      "title": "Inspect an address",
+      "description": "Says what an address is on a chain: a wallet, a contract, or a wallet delegated to code (EIP-7702). For a contract, whether its code is published (verified), its proxy kind and implementation…",
+      "readOnly": true
+    },
+    {
+      "name": "token",
+      "title": "Token",
+      "description": "What an ERC-20 token is at one block: whether it is on the known-token list or only wears a symbol, whether its code is published, and its name, decimals and total supply. A name alone proves…",
+      "readOnly": true
+    },
+    {
+      "name": "balances",
+      "title": "Balances",
+      "description": "An owner's native balance and ERC-20 balances on one chain at one block, with allowances for a spender; or, for an NFT contract and token id, the ERC-721 owner and token URI, or the owner's ERC-1155…",
+      "readOnly": true
+    },
+    {
+      "name": "explain_tx",
+      "title": "Explain transaction",
+      "description": "What a transaction did: who called which function (named from the verified ABI when there is one), the ERC-20, ERC-721 and ERC-1155 transfers and approvals it logged, its fee, and, if it reverted…",
+      "readOnly": true
+    },
+    {
+      "name": "read",
+      "title": "Read a contract",
+      "description": "Calls view functions on a contract by name or signature, at one block. The ABI comes from the verified source, including a proxy's implementation and a Diamond's facets (as verified today, even for…",
+      "readOnly": true
+    },
+    {
+      "name": "source",
+      "title": "Verified source",
+      "description": "Shows the verified source code and ABI of a contract, from Etherscan (when ETHERSCAN_API_KEY is set), Sourcify or Blockscout. Reports when a contract is a proxy and names its implementation. Long…",
+      "readOnly": true
+    },
+    {
+      "name": "prepare",
+      "title": "Prepare transaction",
+      "description": "Builds an unsigned transfer (native or ERC-20), an ERC-20 approval or a contract call for a person to approve in their own wallet, and never signs or sends. The summary is written for the person: it…",
+      "readOnly": true
+    }
+  ]
+}
