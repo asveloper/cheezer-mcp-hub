@@ -1,0 +1,77 @@
+{
+  "name": "Toreador",
+  "description": "Create payment requests that customers pay in stablecoins to your own wallet, and see which were paid.",
+  "publisher": "Toreador",
+  "website": "https://toreador.io/",
+  "repository": "https://github.com/Logitale/toreador-mcp-server",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "toreador_api_key",
+      "label": "Toreador API key",
+      "hint": "In your Toreador dashboard, under API. A key that starts with tor_test_ works with test money.",
+      "secret": true,
+      "in": "env",
+      "variable": "TOREADOR_API_KEY"
+    }
+  ],
+  "aliases": ["toreador"],
+  "reviewed": true,
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@toreador/mcp-server",
+      "version": "0.3.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "toreador-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28520448
+  },
+  "tools": [
+    {
+      "name": "toreador_create_checkout",
+      "description": "Create a crypto payment request (checkout) for an invoice in USD or EUR. Returns a hosted payment page URL to give to the payer, who picks a stablecoin (USDC, USDT, EURC…) and a network there; funds…"
+    },
+    {
+      "name": "toreador_get_payment",
+      "description": "Get a payment by checkout id (co_…) or session id: status (open, pending, submitted, confirming, completed, expired, failed), token, chain, amount, transaction hash and timeline. Use it to know…"
+    },
+    {
+      "name": "toreador_list_payments",
+      "description": "List recent payment sessions (newest first) with status, token, chain, amount, transaction hash, reference-rate provenance (indicative rate, source, timestamp), checkout id, reference and…"
+    },
+    {
+      "name": "toreador_list_wallets",
+      "description": "List the receiving wallets registered on the merchant's account (address, label, family evm/solana/bitcoin, custodial or self-custodial, accepted token and network pairs). Call it before creating a…"
+    },
+    {
+      "name": "toreador_list_establishments",
+      "description": "List the establishments (points of sale) of the merchant's organization: id, name, default or not. Use an id to limit toreador_list_payments to one establishment, or to attach a new checkout to it…"
+    },
+    {
+      "name": "toreador_list_tokens",
+      "description": "List the payable (token, chain) pairs for this key's environment, with chain names, explorer link templates and stablecoin pegs. Use it to build a valid rails restriction or to answer which cryptos…"
+    },
+    {
+      "name": "toreador_get_account",
+      "description": "Account status of the key: plan, environment (live or test), subscription (trial or active), monthly quota (used, limit, remaining) and limits. Use it to explain a 402 (quota reached) or before a…"
+    },
+    {
+      "name": "toreador_generate_qr",
+      "description": "Generate a payment QR code for a native token (BTC, ETH, SOL, POL…) or a Solana SPL token (USDC on Solana): returns the on-chain payment URI (BIP-21, EIP-681, Solana Pay) and the QR image as a base64…"
+    },
+    {
+      "name": "toreador_create_session",
+      "description": "Advanced: create a payment session denominated in a specific stablecoin on a specific EVM chain (e.g. exactly 100 USDC on Base) with a hosted payment page. Funds go straight from the payer's wallet…"
+    },
+    {
+      "name": "toreador_screen_address",
+      "description": "Sanctions screening (OFAC, EU, UN) of a crypto address: clear, sanctioned or unknown. Use it before accepting a payer's address when the merchant asks for a compliance check."
+    }
+  ]
+}

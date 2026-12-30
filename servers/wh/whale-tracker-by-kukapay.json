@@ -1,0 +1,49 @@
+{
+  "name": "Whale Tracker by kukapay",
+  "description": "See the latest large transfers of crypto that Whale Alert found, and look one up.",
+  "publisher": "kukapay",
+  "repository": "https://github.com/kukapay/whale-tracker-mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "whale_alert_api_key",
+      "label": "Whale Alert API key",
+      "hint": "At developer.whale-alert.io.",
+      "secret": true,
+      "in": "env",
+      "variable": "WHALE_ALERT_API_KEY"
+    }
+  ],
+  "aliases": ["whale-tracker"],
+  "stars": 60,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "kukapay/whale-tracker-mcp",
+      "commit": "96218364c99e6e40c2965744ef93f8ad54236ece",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "python": "3.13",
+        "from": ".",
+        "with": ["mcp[cli]>=1.4.0,<2"]
+      }
+    },
+    "command": "python",
+    "args": ["whale-tracker.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 146321408
+  },
+  "tools": [
+    {
+      "name": "get_recent_transactions",
+      "description": "Fetch recent whale transactions, optionally filtered by blockchain and minimum value (USD)."
+    },
+    {
+      "name": "get_transaction_details",
+      "description": "Fetch details of a specific whale transaction by its ID."
+    }
+  ]
+}

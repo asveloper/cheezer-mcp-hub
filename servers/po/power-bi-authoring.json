@@ -6,6 +6,7 @@
   "url": "https://api.fabric.microsoft.com/v1/mcp/powerbi/authoring",
   "category": "data",
   "signIn": ["own_app"],
+  "aliases": ["power-bi-modeling"],
   "reviewed": true,
   "known": 7,
   "searchText": "Power BI Authoring MCP Server (Hosted). The Power BI Authoring MCP server lets an AI agent create and change Power BI semantic models."

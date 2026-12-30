@@ -1,0 +1,13 @@
+{
+  "name": "APIMatic ContextMatic",
+  "description": "Find out how to use well-known APIs in your code, with examples for their SDKs, from APIMatic.",
+  "publisher": "APIMatic",
+  "website": "https://www.apimatic.io/",
+  "repository": "https://github.com/apimatic/context-matic",
+  "url": "https://chatbotapi.apimatic.io/mcp/plugins",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["context-matic"],
+  "reviewed": true,
+  "known": 1
+}

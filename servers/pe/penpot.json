@@ -1,0 +1,12 @@
+{
+  "name": "Penpot",
+  "description": "Read and change a design in Penpot, the open-source design tool. The file has to be open in your browser.",
+  "publisher": "Penpot",
+  "website": "https://penpot.app/",
+  "repository": "https://github.com/penpot/penpot",
+  "url": "https://design.penpot.app/mcp/stream",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

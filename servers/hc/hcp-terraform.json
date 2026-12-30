@@ -18,6 +18,7 @@
       "template": "Bearer {value}"
     }
   ],
+  "aliases": ["terraform"],
   "reviewed": true,
   "known": 6,
   "stars": 1579

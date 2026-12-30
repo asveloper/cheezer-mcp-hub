@@ -1,0 +1,12 @@
+{
+  "name": "NVIDIA NemoClaw Docs",
+  "description": "Search NVIDIA's documentation for NemoClaw.",
+  "publisher": "NVIDIA",
+  "website": "https://docs.nvidia.com/nemoclaw/",
+  "url": "https://docs.nvidia.com/nemoclaw/_mcp/server",
+  "category": "development",
+  "signIn": ["none"],
+  "aliases": ["nemoclaw-docs"],
+  "reviewed": true,
+  "known": 5
+}

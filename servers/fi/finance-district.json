@@ -1,0 +1,10 @@
+{
+  "name": "Finance District",
+  "description": "Give your assistant a crypto wallet of its own, to hold, send and swap money with.",
+  "publisher": "Finance District",
+  "website": "https://fd.xyz/",
+  "url": "https://wallet-mcp.fd.xyz",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

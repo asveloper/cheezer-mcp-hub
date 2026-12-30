@@ -1,0 +1,56 @@
+{
+  "name": "Xbox Code Mode by 0xBreadguy",
+  "description": "Look up PlayFab's 763 interfaces and the documentation for Xbox games, and call PlayFab with a key of your own.",
+  "publisher": "0xBreadguy",
+  "repository": "https://github.com/0xBreadguy/xbox-codemode",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "playfab_title_id",
+      "label": "PlayFab title ID",
+      "hint": "In the PlayFab Game Manager, beside the name of your game.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "PLAYFAB_TITLE_ID"
+    },
+    {
+      "id": "playfab_secret_key",
+      "label": "PlayFab secret key",
+      "hint": "In the PlayFab Game Manager, under Settings, Secret Keys. The documentation works without one.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "PLAYFAB_SECRET_KEY"
+    }
+  ],
+  "aliases": ["xbox-codemode"],
+  "stars": 4,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "xbox-codemode",
+      "version": "0.1.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "xbox-codemode",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 45694976
+  },
+  "tools": [
+    {
+      "name": "search",
+      "title": "Search Xbox, PlayFab & GDK",
+      "description": "Run read-only JavaScript (async arrow function or body returning a value) against the Xbox & PlayFab catalog, docs, CLI reference, and local GDK environment. All helper calls are async (use await)…",
+      "readOnly": true
+    },
+    {
+      "name": "execute",
+      "title": "Execute Xbox & PlayFab Code Mode",
+      "description": "Execute JavaScript (async arrow function or body returning a value) with authenticated Xbox/PlayFab/CLI/GDK capabilities. Superset of search globals, plus: - playfab.request(path: string, body?…"
+    }
+  ]
+}

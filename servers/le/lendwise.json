@@ -1,0 +1,11 @@
+{
+  "name": "Lendwise",
+  "description": "Compare interest for lending and borrowing crypto at Aave, Morpho, Compound and Blend. It only reads.",
+  "publisher": "Lendwise",
+  "website": "https://lendwise.fi/",
+  "repository": "https://github.com/lendwise-fi/lendwise-mcp",
+  "url": "https://mcp.lendwise.fi/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true
+}

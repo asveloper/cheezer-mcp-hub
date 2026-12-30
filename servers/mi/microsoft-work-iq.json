@@ -1,0 +1,14 @@
+{
+  "name": "Microsoft Work IQ",
+  "description": "Ask about your meetings, emails, chats and files in Microsoft 365. Needs an app in Microsoft Entra and your company's yes.",
+  "publisher": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-365",
+  "repository": "https://github.com/microsoft/work-iq",
+  "url": "https://workiq.svc.cloud.microsoft/mcp",
+  "category": "productivity",
+  "signIn": ["own_app"],
+  "access": "company_admin",
+  "aliases": ["workiq"],
+  "reviewed": true,
+  "known": 7
+}

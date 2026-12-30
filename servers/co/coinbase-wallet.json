@@ -1,0 +1,12 @@
+{
+  "name": "Coinbase Wallet",
+  "description": "See what is in your Coinbase Wallet and send, swap and sign from it. You approve each payment yourself.",
+  "publisher": "Coinbase",
+  "website": "https://www.coinbase.com/wallet",
+  "url": "https://wallet-mcp.coinbase.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["base"],
+  "reviewed": true,
+  "known": 6
+}

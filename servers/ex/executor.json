@@ -1,0 +1,12 @@
+{
+  "name": "Executor",
+  "description": "Connect the services you use once in Executor and work in all of them through one server.",
+  "publisher": "Executor",
+  "website": "https://executor.sh/",
+  "repository": "https://github.com/RhysSullivan/executor",
+  "url": "https://mcp.executor.sh/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

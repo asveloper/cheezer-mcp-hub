@@ -6,6 +6,7 @@
   "url": "https://mcp.elastic.co/mcp",
   "category": "development",
   "signIn": ["oauth"],
+  "aliases": ["elastic-mcp"],
   "reviewed": true,
   "known": 6
 }
