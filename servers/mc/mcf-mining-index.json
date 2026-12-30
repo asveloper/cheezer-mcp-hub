@@ -1,0 +1,22 @@
+{
+  "name": "MCF Mining Index",
+  "description": "Look up mining claims, who holds them and when they end, in Australia, Canada and the U.S.",
+  "publisher": "Mining Capital Funds",
+  "website": "https://www.miningcapitalfunds.com.au/mining-index#mp-ai",
+  "url": "https://mcp.mcfminingindex.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MCF Mining Index API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "MCF Mining Index. Mining titles, holders, parent companies, changes and maps: Australia, Canada, US. Subscribers."
+}

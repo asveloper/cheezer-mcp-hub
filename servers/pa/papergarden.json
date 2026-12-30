@@ -1,0 +1,11 @@
+{
+  "name": "Papergarden",
+  "description": "Make a children's picture book in a chat and order it as a printed hardcover.",
+  "publisher": "ocluf",
+  "website": "https://papergarden.ai/",
+  "repository": "https://github.com/ocluf/papergarden-mcp",
+  "url": "https://papergarden.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

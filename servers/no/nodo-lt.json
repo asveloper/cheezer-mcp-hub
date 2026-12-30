@@ -1,0 +1,11 @@
+{
+  "name": "nodo.lt",
+  "description": "Look up what a law of Lithuania said on a certain day.",
+  "publisher": "nodo.lt",
+  "website": "https://nodo.lt/",
+  "url": "https://mcp.nodo.lt/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lietuvos teisės aktai - point-in-time Lithuanian legislation. What a Lithuanian act said on one given date, with its validity window and a register URL."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Xmlvalid",
+  "description": "Validate XML and e-invoices; write XRechnung, Peppol, ZUGFeRD, KSeF, FatturaPA, Facturae, e-SLOG.",
+  "publisher": "Xmlvalid",
+  "website": "https://xmlvalid.com/",
+  "repository": "https://github.com/xmlvalid/mcp",
+  "url": "https://xmlvalid.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

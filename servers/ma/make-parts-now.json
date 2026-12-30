@@ -1,0 +1,10 @@
+{
+  "name": "Make Parts Now",
+  "description": "3D printing and CNC machining quotes: instant price and ship date for custom parts from your CAD file (STL, STEP, 3MF, OBJ) in SLS nylon, FDM plastic, aluminum or brass, made in the US. Change the quote and get a checkout link to order.",
+  "publisher": "Make Parts Now",
+  "repository": "https://github.com/makepartsnow/makepartsnow-gemini",
+  "url": "https://makepartsnow.com/mcp/assistant",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

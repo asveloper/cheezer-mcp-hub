@@ -1,0 +1,12 @@
+{
+  "name": "OpenPost",
+  "description": "Write posts for your social networks in OpenPost and plan when they go out.",
+  "publisher": "OpenPost",
+  "website": "https://openpo.st/",
+  "repository": "https://github.com/getopenpost/openpost",
+  "url": "https://app.openpo.st/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenPost. Manage social publishing workflows through OpenPost"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "CourtsApp",
+  "description": "Get a free court for tennis, padel or pickleball, or a coach, and see which tournaments are on.",
+  "publisher": "CourtsApp",
+  "website": "https://courtsapp.com/",
+  "repository": "https://github.com/courtsapp/courtsapp-mcp",
+  "url": "https://api.courtsapp.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "CourtsApp. Find pickleball, tennis and padel courts, open play, coaches and tournaments, and book on CourtsApp."
+}

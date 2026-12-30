@@ -1,0 +1,10 @@
+{
+  "name": "Unfenced",
+  "description": "Fetch web pages through a real browser with source links. An approved Unfenced account is required during private preview.",
+  "publisher": "timeis-art",
+  "repository": "https://github.com/timeis-art/unfenced-agent-plugin",
+  "url": "https://unfenced.ai/api/mcp?profile=reading",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

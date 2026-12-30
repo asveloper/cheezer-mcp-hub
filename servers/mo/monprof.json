@@ -1,0 +1,10 @@
+{
+  "name": "MonProf",
+  "description": "MonProf — online training platform: sessions, attendance tracking (emargement), and Qualiopi compliance. Connect to MonProf training center data.",
+  "publisher": "nrephi",
+  "repository": "https://github.com/nrephi/monprof-gemini-extension",
+  "url": "https://monprof.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

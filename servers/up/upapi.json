@@ -1,0 +1,11 @@
+{
+  "name": "upAPI",
+  "description": "Web scraping, search, screenshots, PDF, OCR and more.",
+  "publisher": "DevinoSolutions",
+  "website": "https://upapi.io/docs",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.upapi.io/api/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

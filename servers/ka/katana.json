@@ -1,0 +1,11 @@
+{
+  "name": "Katana",
+  "description": "Manage stock, sales orders, purchases and production of your business in Katana.",
+  "publisher": "Katana Cloud Inventory",
+  "website": "https://www.katanamrp.com/",
+  "url": "https://mcp.katanamrp.com",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

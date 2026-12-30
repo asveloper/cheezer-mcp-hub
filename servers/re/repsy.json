@@ -1,0 +1,10 @@
+{
+  "name": "Repsy",
+  "description": "Look after your private package repositories for Maven, npm and Docker at Repsy.",
+  "publisher": "Repsy",
+  "website": "https://repsy.io/",
+  "url": "https://mcp.repsy.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

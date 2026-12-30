@@ -1,0 +1,22 @@
+{
+  "name": "Linq.es",
+  "description": "Manage Linq.es Link-in-Bio pages, Book Shelves, Property Cards, /s/ shortlinks, analytics & leads.",
+  "publisher": "giulianobr",
+  "website": "https://linq.es/",
+  "repository": "https://github.com/giulianobr/linqes-mcp",
+  "url": "https://linq.es/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "linqes_api_key",
+      "label": "Linqes API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Caliber",
+  "description": "Look at your training and progress in Caliber, a fitness coaching app.",
+  "publisher": "Caliber",
+  "website": "https://caliberstrong.com/",
+  "url": "https://api.caliberstrong.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

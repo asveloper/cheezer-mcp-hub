@@ -1,0 +1,10 @@
+{
+  "name": "AskNicely",
+  "description": "See what customers say about your service and your staff in AskNicely.",
+  "publisher": "AskNicely",
+  "website": "https://asknice.ly/",
+  "url": "https://mcp.asknice.ly/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

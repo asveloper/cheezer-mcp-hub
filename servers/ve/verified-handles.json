@@ -1,0 +1,24 @@
+{
+  "name": "Verified Handles",
+  "description": "Look up the official social media accounts of known people and organizations.",
+  "publisher": "Verified Handles",
+  "website": "https://verifiedhandles.org/",
+  "repository": "https://github.com/jameshaworthcs/verifiedhandles-mcp",
+  "url": "https://verifiedhandles.org/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Verified Handles API key",
+      "hint": "Leave it out to read with no key. How to make a key: verifiedhandles.org/developers/mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Verified Handles. Look up people, organisations and things, and their official social media accounts and identifiers."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "NOS",
+  "description": "Read and search the latest news from NOS, the Dutch public broadcaster.",
+  "publisher": "NOS",
+  "website": "https://www.nos.nl/",
+  "url": "https://mcp-app.nos.nl/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6
+}

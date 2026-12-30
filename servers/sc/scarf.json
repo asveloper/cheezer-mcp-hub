@@ -1,0 +1,11 @@
+{
+  "name": "Scarf",
+  "description": "See which companies download and use your open source software, with Scarf.",
+  "publisher": "Scarf",
+  "website": "https://scarf.sh/",
+  "url": "https://api.scarf.sh/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

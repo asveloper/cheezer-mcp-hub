@@ -1,0 +1,11 @@
+{
+  "name": "PayBox",
+  "description": "Work with your payments and shared collections in PayBox, a payment app in Israel.",
+  "publisher": "PayBox",
+  "website": "https://payboxapp.com/",
+  "url": "https://mcp.payboxapp.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

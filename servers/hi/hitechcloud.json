@@ -1,0 +1,10 @@
+{
+  "name": "HiTechCloud",
+  "description": "HiTechCloud: manage your services, VPS, domains, DNS, invoices and support tickets (OAuth) Skills and slash commands.",
+  "publisher": "hitechcloudvn",
+  "repository": "https://github.com/hitechcloudvn/hitechcloud-gemini",
+  "url": "https://mcp.hitechcloud.vn/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

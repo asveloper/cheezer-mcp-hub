@@ -1,0 +1,11 @@
+{
+  "name": "Pylon EU",
+  "description": "Search, answer and manage customer support issues in Pylon, for accounts in the EU.",
+  "publisher": "Pylon",
+  "website": "https://usepylon.com/",
+  "url": "https://mcp.eu.usepylon.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

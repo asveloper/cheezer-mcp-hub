@@ -1,0 +1,22 @@
+{
+  "name": "Compose Preview Catalogs",
+  "description": "Browse, inspect and render Jetpack Compose Material 3 and Wear component catalogs.",
+  "publisher": "yschimke",
+  "repository": "https://github.com/yschimke/compose-agent-plugins",
+  "url": "https://preview.coo.ee/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "compose_preview_token",
+      "label": "Compose Preview token",
+      "hint": "Access token for the hosted preview.coo.ee service.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Compose-Preview-Token",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

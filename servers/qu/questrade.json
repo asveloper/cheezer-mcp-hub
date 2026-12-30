@@ -1,0 +1,11 @@
+{
+  "name": "Questrade",
+  "description": "Check your Questrade portfolio, get live prices and look at possible trades.",
+  "publisher": "Questrade",
+  "website": "https://www.questrade.com/",
+  "url": "https://mcp.questrade.com/v1/brokerage/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

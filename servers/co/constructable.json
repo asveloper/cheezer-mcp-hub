@@ -1,0 +1,13 @@
+{
+  "name": "Constructable",
+  "description": "Manage construction projects in Constructable: questions, drawings, specs and daily logs.",
+  "publisher": "Constructable",
+  "website": "https://constructable.ai/",
+  "repository": "https://github.com/constructable-ai/mcp",
+  "url": "https://api.constructable.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Constructable. Construction project management for GCs: RFIs, submittals, drawings, specs, and daily logs."
+}

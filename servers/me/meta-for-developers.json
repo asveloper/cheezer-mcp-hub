@@ -1,0 +1,13 @@
+{
+  "name": "Meta for Developers",
+  "description": "Create, configure and check your Meta apps: webhooks, permissions, compliance and App Review.",
+  "publisher": "Meta",
+  "website": "https://facebook.com/",
+  "repository": "https://github.com/facebook/agentic-tools",
+  "url": "https://mcp.facebook.com/devtools",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Meta Social Technologies MCP. Manage Meta apps: creation, configuration, webhooks, permissions, compliance, and App Review."
+}

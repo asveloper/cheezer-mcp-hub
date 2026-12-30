@@ -1,0 +1,11 @@
+{
+  "name": "GoExtrovert LinkedIn",
+  "description": "Manage LinkedIn prospecting, campaigns, comments, and DMs via GoExtrovert.",
+  "publisher": "GoExtrovert",
+  "website": "https://www.goextrovert.com/",
+  "repository": "https://github.com/GoExtrovert/linkedin-mcp-server",
+  "url": "https://mcp.goextrovert.com",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

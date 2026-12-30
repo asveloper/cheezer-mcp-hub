@@ -1,0 +1,12 @@
+{
+  "name": "BeauticsLab",
+  "description": "Look up Korean cosmetics with their shops, prices and ingredients in BeauticsLab.",
+  "publisher": "BeauticsLab",
+  "website": "https://beauticslab.com/",
+  "repository": "https://github.com/websfactory/beauticslab-mcp",
+  "url": "https://mcp.beauticslab.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BeauticsLab. Search Korean cosmetics from Olive Young, Daiso, Naver, Coupang, 11st with EWG ingredient analysis."
+}

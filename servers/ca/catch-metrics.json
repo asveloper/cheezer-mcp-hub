@@ -1,0 +1,11 @@
+{
+  "name": "Catch Metrics",
+  "description": "See how fast pages load for real visitors and what slows them down in Catch Metrics.",
+  "publisher": "Catch Metrics",
+  "website": "https://catchmetrics.io/",
+  "url": "https://mcp.catchmetrics.io",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RUM platform for web performance analytics, Core Web Vitals, and third-party script monitoring."
+}

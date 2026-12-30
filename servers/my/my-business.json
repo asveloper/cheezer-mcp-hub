@@ -1,0 +1,10 @@
+{
+  "name": "My Business",
+  "description": "Look after customers, sales and invoices in the Israeli CRM My Business.",
+  "publisher": "My Business",
+  "website": "https://mbapps.co.il/",
+  "url": "https://mcp.mbapps.co.il/",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

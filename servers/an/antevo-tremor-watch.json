@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Tremor Watch",
+  "description": "How many market relationships stopped behaving this week: the Antevo Tremor Index, since 1997.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/tremor-watch/",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/tremor/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

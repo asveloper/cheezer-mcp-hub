@@ -1,0 +1,11 @@
+{
+  "name": "Concentriq LS",
+  "description": "Search and annotate digital pathology images in Proscia's Concentriq.",
+  "publisher": "Proscia",
+  "website": "https://proscia.com/",
+  "url": "https://ls-mcp.us.services.proscia.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

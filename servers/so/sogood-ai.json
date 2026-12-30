@@ -1,0 +1,11 @@
+{
+  "name": "SoGood AI",
+  "description": "Run your SoGood AI business: sales, products, site, ads, tasks. OAuth sign-in.",
+  "publisher": "SoGood AI",
+  "website": "https://sogood.ai/",
+  "repository": "https://github.com/sogoodai/ai-business-plugin",
+  "url": "https://mcp.sogood.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 5
+}

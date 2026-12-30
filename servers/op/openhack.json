@@ -1,0 +1,11 @@
+{
+  "name": "OpenHack",
+  "description": "See the weak spots in your software and which ones matter most, in OpenHack. It only reads.",
+  "publisher": "OpenHack",
+  "website": "https://openhack.com/",
+  "url": "https://mcp.openhack.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

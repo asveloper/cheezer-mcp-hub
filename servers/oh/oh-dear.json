@@ -1,0 +1,12 @@
+{
+  "name": "Oh Dear",
+  "description": "Watch websites for outages, broken links, certificates and failed jobs with Oh Dear.",
+  "publisher": "Oh Dear",
+  "website": "https://ohdear.app/",
+  "url": "https://ohdear.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Oh Dear. Website monitoring: uptime, SSL certificates, broken links, DNS, cron jobs and status pages."
+}

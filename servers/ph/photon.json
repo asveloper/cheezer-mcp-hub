@@ -1,0 +1,13 @@
+{
+  "name": "Photon",
+  "description": "Send and receive iMessage, WhatsApp, Telegram and SMS messages through Photon.",
+  "publisher": "Photon",
+  "website": "https://photon.codes/",
+  "repository": "https://github.com/photon-hq/mcp-server",
+  "url": "https://mcp.photon.codes/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Photon. Enterprise-ready messaging infrastructure for AI agents across iMessage, WhatsApp, Telegram and SMS."
+}

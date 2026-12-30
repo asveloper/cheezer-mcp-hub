@@ -1,0 +1,11 @@
+{
+  "name": "Deviantly",
+  "description": "E-commerce intelligence by Deviantly.ai: research trending TikTok Shop, dropshipping and print-on-demand products, niche saturation, viral videos and creators.",
+  "publisher": "deviationlab",
+  "repository": "https://github.com/deviationlab/deviantly-gemini-extension",
+  "url": "https://mcp.deviantly.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": ["search", "execute", "docs", "whoami", "submit_feedback"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Figma",
+  "description": "Read designs, components and variables from Figma files to turn them into code.",
+  "publisher": "Figma",
+  "website": "https://www.figma.com/",
+  "repository": "https://github.com/figma/mcp-server-guide",
+  "url": "https://mcp.figma.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "access": "approval",
+  "aliases": ["figma"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 2679,
+  "searchText": "Figma MCP Server. The Figma MCP server brings Figma design context directly into your AI workflow."
+}

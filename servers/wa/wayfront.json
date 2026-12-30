@@ -1,0 +1,12 @@
+{
+  "name": "Wayfront",
+  "description": "Work with clients, orders, projects, billing and tickets in Wayfront.",
+  "publisher": "Wayfront",
+  "website": "https://wayfront.com/",
+  "url": "https://mcp.wayfront.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Wayfront. Permission-aware access to Wayfront clients, orders, projects, billing, tickets, and more."
+}

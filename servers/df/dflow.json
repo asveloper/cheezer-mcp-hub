@@ -1,0 +1,11 @@
+{
+  "name": "dFlow",
+  "description": "Deploy apps, databases, and services in your dFlow workspace.",
+  "publisher": "dflow-sh",
+  "website": "https://dflow.sh/",
+  "repository": "https://github.com/dflow-sh/plugin",
+  "url": "https://app.dflow.sh/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

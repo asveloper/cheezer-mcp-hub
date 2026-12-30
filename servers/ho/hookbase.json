@@ -1,0 +1,10 @@
+{
+  "name": "Hookbase",
+  "description": "Receive webhooks, send them on and see what failed in Hookbase.",
+  "publisher": "Hookbase",
+  "website": "https://hookbase.app/",
+  "url": "https://mcp.hookbase.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

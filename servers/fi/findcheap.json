@@ -1,0 +1,23 @@
+{
+  "name": "Findcheap",
+  "description": "Find where a product costs least among many online shops with Findcheap.",
+  "publisher": "Findcheap",
+  "website": "https://findcheap.ai/",
+  "url": "https://mcp.findcheap.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Findcheap API key",
+      "hint": "Your Findcheap API key. Create one free at findcheap.ai/signin.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Findcheap. Connect AI agents to Findcheap to find products at lower prices and fetch product data.. e-commerce, ecommerce, online store"
+}

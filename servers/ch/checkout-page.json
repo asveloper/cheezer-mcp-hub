@@ -1,0 +1,11 @@
+{
+  "name": "Checkout Page",
+  "description": "Create and manage checkout pages, event ticketing, forms, customers, payments and subscriptions.",
+  "publisher": "Checkout Page",
+  "website": "https://checkoutpage.com/",
+  "repository": "https://github.com/checkout-page/claude-plugin",
+  "url": "https://mcp.checkoutpage.com",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

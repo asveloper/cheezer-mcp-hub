@@ -1,0 +1,11 @@
+{
+  "name": "CitedEvidence",
+  "description": "Search 250 million research papers and check citations.",
+  "publisher": "CitedEvidence",
+  "website": "https://citedevidence.com/integrations/ai-assistants",
+  "url": "https://citedevidence.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CitedEvidence. Search 250M scholarly papers, check citations, and use your CitedEvidence research account."
+}

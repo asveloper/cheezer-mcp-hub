@@ -1,0 +1,13 @@
+{
+  "name": "Plivo",
+  "description": "Send SMS and WhatsApp messages, make calls and manage phone numbers in Plivo.",
+  "publisher": "Plivo",
+  "website": "https://mcp.plivo.com/",
+  "repository": "https://github.com/plivo/mcp",
+  "url": "https://mcp.plivo.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Plivo. Send SMS and WhatsApp messages, make calls and manage phone numbers on your Plivo account."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "DIDWW",
+  "description": "Manage phone numbers, call routing, messages and bills in DIDWW.",
+  "publisher": "DIDWW",
+  "website": "https://doc.didww.com/",
+  "url": "https://api.didww.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DIDWW. Manage your DIDWW account — numbers, routing, messaging, billing, compliance — via MCP."
+}

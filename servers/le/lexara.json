@@ -1,0 +1,11 @@
+{
+  "name": "Lexara",
+  "description": "Search court decisions and laws of Turkey and read them with their source in Lexara. It only reads.",
+  "publisher": "Lexara",
+  "website": "https://lexara.com.tr/",
+  "url": "https://mcp.lexara.com.tr/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lexara. Türk hukukunda içtihat ve mevzuat araması: kararlar kaynağıyla, kanun maddeleri metniyle."
+}

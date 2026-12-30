@@ -1,0 +1,11 @@
+{
+  "name": "Figala",
+  "description": "European app platform: web, workers, cron, Postgres with restore, file storage and email.",
+  "publisher": "getfigala",
+  "website": "https://figala.dev/",
+  "repository": "https://github.com/getfigala/agent",
+  "url": "https://mcp.figala.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

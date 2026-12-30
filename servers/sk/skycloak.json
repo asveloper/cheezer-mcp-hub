@@ -1,0 +1,11 @@
+{
+  "name": "Skycloak",
+  "description": "Keycloak clusters, realms, apps, SSO, users, domains and audit.",
+  "publisher": "Skycloak",
+  "website": "https://skycloak.io/",
+  "repository": "https://github.com/sky-cloak/skycloak-mcp",
+  "url": "https://mcp.skycloak.io",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 5
+}

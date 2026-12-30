@@ -1,0 +1,11 @@
+{
+  "name": "FRED",
+  "description": "Look up figures on prices, jobs, interest rates and more in FRED and draw them as charts.",
+  "publisher": "Federal Reserve Bank of St. Louis",
+  "website": "https://stlouisfed.org/",
+  "url": "https://mcp.stlouisfed.org/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

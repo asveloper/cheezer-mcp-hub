@@ -1,0 +1,10 @@
+{
+  "name": "Telebee",
+  "description": "Have a phone call in the U.S. or Canada made for you, with the menus and the waiting.",
+  "publisher": "Telebee",
+  "website": "https://telebee.ai/",
+  "url": "https://api.telebee.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

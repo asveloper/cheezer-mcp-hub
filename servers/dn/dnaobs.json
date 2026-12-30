@@ -1,0 +1,10 @@
+{
+  "name": "DNAObs",
+  "description": "DNAObs genomics assistant: explore supported raw DNA upload formats (23andMe, AncestryDNA, VCF), check real-time analysis pipeline availability, navigate ancestry and trait reports, and review privacy guardrails.",
+  "publisher": "Guydesalomon",
+  "repository": "https://github.com/Guydesalomon/dnaobs-gemini-plugin",
+  "url": "https://dnaobs.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0
+}

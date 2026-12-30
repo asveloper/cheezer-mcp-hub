@@ -1,0 +1,11 @@
+{
+  "name": "Overlap",
+  "description": "Turn long videos into short clips with captions and publish them with Overlap.",
+  "publisher": "Overlap",
+  "website": "https://overlap.ai/",
+  "url": "https://mcp.overlap.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

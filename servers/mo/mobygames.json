@@ -1,0 +1,11 @@
+{
+  "name": "MobyGames",
+  "description": "Look up video games, who made them and when they came out, on MobyGames.",
+  "publisher": "Atari",
+  "website": "https://mobygames.com/",
+  "url": "https://mcp.mobygames.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

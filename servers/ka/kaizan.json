@@ -1,0 +1,12 @@
+{
+  "name": "Kaizan",
+  "description": "Ask how your agency's clients are doing, from what Kaizan knows of them. It only reads.",
+  "publisher": "Kaizan",
+  "website": "https://kaizan.ai/",
+  "url": "https://app.kaizan.ai/api/mcp/v1/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Kaizan. Read-only access to Kaizan client data."
+}

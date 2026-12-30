@@ -1,0 +1,10 @@
+{
+  "name": "8090 Software Factory",
+  "description": "Read the requirements, plans and work orders of your software projects in 8090 Software Factory.",
+  "publisher": "8090",
+  "website": "https://8090.dev/",
+  "url": "https://api.factory.8090.dev/v2/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

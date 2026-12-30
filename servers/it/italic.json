@@ -1,0 +1,11 @@
+{
+  "name": "Italic",
+  "description": "Search, sum up and edit your voice notes in Italic.",
+  "publisher": "Italic",
+  "website": "https://italic.com/",
+  "url": "https://app.italic.com/api/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

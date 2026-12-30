@@ -1,0 +1,12 @@
+{
+  "name": "FirstTouch",
+  "description": "Get in touch with people on LinkedIn, answer them there and keep HubSpot up to date.",
+  "publisher": "FirstTouch",
+  "website": "https://www.firsttouch.com/",
+  "repository": "https://github.com/First-Touch-Inc/mcp",
+  "url": "https://mcp.firsttouch.com",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FirstTouch. LinkedIn outreach for AI agents: connection requests, messages, inbox, HubSpot sync, approvals."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "SocialTap",
+  "description": "Social media data API. Live data from any public link, handle or search.",
+  "publisher": "SocialTap",
+  "website": "https://socialtap.dev/",
+  "repository": "https://github.com/SocialTapDev/socialtap-mcp",
+  "url": "https://socialtap.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Needed for every tool but find_endpoint, search_docs and read_doc.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

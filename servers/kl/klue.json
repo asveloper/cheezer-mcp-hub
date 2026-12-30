@@ -1,0 +1,11 @@
+{
+  "name": "Klue",
+  "description": "Look up competitors, battlecards and reasons for won and lost deals in Klue.",
+  "publisher": "Klue",
+  "website": "https://klue.com/",
+  "url": "https://mcp.app.klue.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

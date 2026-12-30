@@ -1,0 +1,11 @@
+{
+  "name": "Technogym",
+  "description": "Look up the workouts and training data of your Technogym Mywellness account.",
+  "publisher": "Technogym",
+  "website": "https://technogym.com/",
+  "url": "https://mcp.technogym.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

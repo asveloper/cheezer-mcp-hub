@@ -1,0 +1,11 @@
+{
+  "name": "Vantage",
+  "description": "See what your cloud services cost and where the money goes in Vantage.",
+  "publisher": "Vantage",
+  "website": "https://vantage.sh/",
+  "url": "https://mcp.vantage.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,14 @@
+{
+  "name": "KaiCalls",
+  "description": "Have a phone number at which Kai picks up for your business, or let Kai ring a company for you.",
+  "publisher": "KaiCalls",
+  "website": "https://www.kaicalls.com/",
+  "repository": "https://github.com/KaiCalls/kaicalls-mcp",
+  "url": "https://www.kaicalls.com/api/mcp/acquisition",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 2,
+  "searchText": "KaiCalls. A phone number for your business or your AI agent. Kai answers it and calls businesses for you."
+}

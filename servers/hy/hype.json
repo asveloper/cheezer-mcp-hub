@@ -1,0 +1,10 @@
+{
+  "name": "Hype",
+  "description": "Look up crypto tokens, follow wallets and trade in Hype.",
+  "publisher": "Hype",
+  "website": "https://hype.meme/",
+  "url": "https://mcp.hype.meme/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

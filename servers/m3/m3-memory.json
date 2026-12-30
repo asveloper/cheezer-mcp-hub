@@ -1,0 +1,48 @@
+{
+  "name": "M3 Memory",
+  "description": "Long-term memory searched by word, kept on the disk.",
+  "publisher": "skynetcmd",
+  "repository": "https://github.com/skynetcmd/m3-memory",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 34,
+  "excludeTools": ["chatlog_search"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "m3-memory",
+      "version": "2026.10.25.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "m3",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 362201088
+  },
+  "tools": [
+    {
+      "name": "m3_call",
+      "description": "Invoke ANY m3 catalog tool by name without loading its domain — the low-token path to the full tool surface, and the way to reach every tool not loaded at startup. Single call: pass tool (e.g…"
+    },
+    {
+      "name": "memory_write",
+      "description": "Store a new memory and, by default, embed it for semantic search. For a new fact; to replace a specific memory whose id you know use memory_supersede, and to edit one in place memory_update. An…"
+    },
+    {
+      "name": "memory_supersede",
+      "description": "Replace one specific memory, by its full id, with a new version. Use it when you know which memory a new fact replaces; memory_write's automatic contradiction check may link the wrong one or none…"
+    },
+    {
+      "name": "memory_search",
+      "description": "Find memories by meaning and keywords: hybrid by default; search_mode semantic (vector only) or keyword (lexical only). Returns the top k matches, ranked, with their ids; grade the ones you use with…",
+      "readOnly": true
+    },
+    {
+      "name": "memory_get",
+      "description": "Retrieves a full MemoryItem; accepts full UUID or 8-char prefix; ambiguous prefixes return an error.",
+      "readOnly": true
+    }
+  ]
+}

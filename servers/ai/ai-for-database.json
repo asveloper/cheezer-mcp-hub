@@ -1,0 +1,11 @@
+{
+  "name": "AI for Database",
+  "description": "Ask your databases questions in plain English, run read-only SQL and set up data alerts.",
+  "publisher": "barotdhrumil21",
+  "website": "https://www.aifordatabase.com/",
+  "repository": "https://github.com/barotdhrumil21/aifordatabase-gemini-extension",
+  "url": "https://mcp.aifordatabase.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

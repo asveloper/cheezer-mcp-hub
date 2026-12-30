@@ -1,0 +1,22 @@
+{
+  "name": "Plex Search",
+  "description": "Entity resolution, scientific search, AI-guided research analysis, and scripted API access.",
+  "publisher": "plex-research",
+  "repository": "https://github.com/plex-research/plex-search",
+  "url": "https://plexsearch.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "plex_api_key",
+      "label": "Plex API Key",
+      "hint": "API key for the Plex Search MCP server (Account Settings → API Keys → Generate MCP key).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

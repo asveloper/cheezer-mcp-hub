@@ -1,0 +1,13 @@
+{
+  "name": "Outlit",
+  "description": "Ask about a customer and see what your CRM, bills, support and product know about them.",
+  "publisher": "Outlit",
+  "website": "https://www.outlit.ai/",
+  "repository": "https://github.com/OutlitAI/outlit-sdk",
+  "url": "https://mcp.outlit.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Outlit. Ask about any customer and get one matched record across CRM, billing, support and product data."
+}

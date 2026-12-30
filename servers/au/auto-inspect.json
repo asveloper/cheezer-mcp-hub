@@ -1,0 +1,11 @@
+{
+  "name": "Auto Inspect",
+  "description": "South African vehicle checks: VIN, licence disc, number plate, roadworthy stations, report checks.",
+  "publisher": "Getkonnekted-AI",
+  "website": "https://autoinspect.co.za/api-docs/",
+  "repository": "https://github.com/Getkonnekted-AI/autoinspect-mcp",
+  "url": "https://autoinspect.co.za/api/mcp/vehicle",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

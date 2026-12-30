@@ -1,0 +1,10 @@
+{
+  "name": "AltumView Canada",
+  "description": "See alerts from the sensors of AltumView in Canada that watch over older people.",
+  "publisher": "AltumView",
+  "website": "https://altumview.ca/",
+  "url": "https://mcp.altumview.ca/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

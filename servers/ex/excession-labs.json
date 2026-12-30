@@ -1,0 +1,11 @@
+{
+  "name": "Excession Labs",
+  "description": "Search CVEs and source software/version evidence with free, read-only hosted tools.",
+  "publisher": "Excession Labs",
+  "website": "https://excessionlabs.ai/",
+  "repository": "https://github.com/Excession-Labs/mcp-servers",
+  "url": "https://excessionlabs.ai/mcp/cve",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

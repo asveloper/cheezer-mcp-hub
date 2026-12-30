@@ -1,0 +1,10 @@
+{
+  "name": "TransGull",
+  "description": "Arrange live translation for Zoom, Google Meet, and Microsoft Teams meetings with GullBot, now or at a scheduled time.",
+  "publisher": "TransGull",
+  "repository": "https://github.com/TransGull/transgull-plugin",
+  "url": "https://us2.transgull.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

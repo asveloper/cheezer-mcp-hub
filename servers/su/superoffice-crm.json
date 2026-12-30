@@ -1,0 +1,11 @@
+{
+  "name": "SuperOffice CRM",
+  "description": "Look up the companies, contacts and sales your team keeps in SuperOffice CRM.",
+  "publisher": "SuperOffice",
+  "website": "https://superoffice.com/",
+  "url": "https://mcp.superoffice.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

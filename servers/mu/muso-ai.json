@@ -1,0 +1,11 @@
+{
+  "name": "Muso.AI",
+  "description": "Look up who wrote, played and produced songs and albums in Muso's credits.",
+  "publisher": "Muso.AI",
+  "website": "https://muso.ai/",
+  "url": "https://mcp.muso.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

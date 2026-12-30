@@ -1,0 +1,23 @@
+{
+  "name": "GenerateSEPA",
+  "description": "Validate IBAN, SEPA creditor ID and SEPA XML, make GiroCodes; create pain.001/008 from your account.",
+  "publisher": "DavidPombar",
+  "website": "https://www.generatesepa.com/",
+  "repository": "https://github.com/DavidPombar/sepa-mcp",
+  "url": "https://www.generatesepa.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Of your GenerateSEPA account for account tools. Free tools work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

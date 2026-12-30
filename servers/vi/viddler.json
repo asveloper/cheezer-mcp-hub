@@ -1,0 +1,24 @@
+{
+  "name": "Viddler",
+  "description": "Manage videos and who may see them, and get proof of viewing in Viddler.",
+  "publisher": "Viddler",
+  "website": "https://viddler.com/for-agents",
+  "url": "https://mcp.viddler.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Viddler API key",
+      "hint": "Token: a Viddler Personal Access Token. Create one at viddler.com under account settings.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Viddler. Official Viddler MCP: list videos, manage access control, pull proof-of-viewing analytics."
+}

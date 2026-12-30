@@ -1,0 +1,13 @@
+{
+  "name": "Idescat",
+  "description": "Look up official statistics and tables of Catalonia from Idescat.",
+  "publisher": "Statistical Institute of Catalonia",
+  "website": "https://www.idescat.cat/",
+  "repository": "https://github.com/idescat/mcp",
+  "url": "https://api.idescat.cat/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Idescat MCP Server. Query official statistics of Catalonia (Idescat): tables, metadata and JSON-stat data via MCP."
+}

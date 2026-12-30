@@ -1,0 +1,10 @@
+{
+  "name": "uParcel",
+  "description": "Look after deliveries, stock and orders of your company in uParcel, for Singapore and Malaysia.",
+  "publisher": "uParcel",
+  "website": "https://uparcel.sg/",
+  "url": "https://mcp.uparcel.sg/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

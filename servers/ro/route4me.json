@@ -1,0 +1,22 @@
+{
+  "name": "Route4Me",
+  "description": "Plan delivery routes with many stops in Route4Me and look up orders, drivers and vehicles.",
+  "publisher": "Route4Me",
+  "website": "https://route4me.com/",
+  "url": "https://mcp.route4me.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Route4Me API key",
+      "hint": "In your Route4Me account, under Security. Its support has to switch the access on first.",
+      "secret": true,
+      "in": "header",
+      "header": "ROUTE4ME_API_KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Nostra WMS",
+  "description": "Look up the stock, orders and suppliers of your warehouse in Nostra from Brazil. It only reads.",
+  "publisher": "Nostradamus",
+  "website": "https://nostratec.io/",
+  "url": "https://mcp.nostratec.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ekubo Cloud Wallet",
+  "description": "Read a wallet, simulate and send transactions under rules you set.",
+  "publisher": "Ekubo",
+  "website": "https://cloud.ekubo.org/about",
+  "repository": "https://github.com/EkuboProtocol/cloud-wallet-mcp",
+  "url": "https://cloud.ekubo.org/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Cloud Wallet by Ekubo. EVM wallet reads, simulation, and transaction execution under user-defined authorization policies."
+}

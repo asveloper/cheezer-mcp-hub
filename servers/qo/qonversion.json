@@ -1,0 +1,11 @@
+{
+  "name": "Qonversion",
+  "description": "Look after the subscriptions, products and tests of your mobile app in Qonversion.",
+  "publisher": "Qonversion",
+  "website": "https://qonversion.io/",
+  "url": "https://mcp.qonversion.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

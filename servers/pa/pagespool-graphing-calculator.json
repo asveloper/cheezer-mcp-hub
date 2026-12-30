@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Graphing Calculator",
+  "description": "Graphing calculator: graph formulas with zeros, peaks and crossings marked, or a 3D surface.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/gnuplot/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 2
+}

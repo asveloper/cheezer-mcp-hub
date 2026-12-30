@@ -1,0 +1,11 @@
+{
+  "name": "Grain",
+  "description": "Search meeting recordings and transcripts and get account insights and coaching notes in Grain.",
+  "publisher": "Grain",
+  "website": "https://grain.com/",
+  "url": "https://api.grain.com/_/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

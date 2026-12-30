@@ -1,0 +1,12 @@
+{
+  "name": "Anythink",
+  "description": "Set up the database, sign-in and subscriptions of your app in one place in Anythink.",
+  "publisher": "Anythink",
+  "website": "https://anythink.cloud/",
+  "repository": "https://github.com/anythink-cloud/anythink-cli",
+  "url": "https://mcp.anythink.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Anythink all-in-one backend: data, auth, files, workflows, payments, APIs. Sick of stitched-together services? Anythink is the all-in-one backend, configured with AI."
+}

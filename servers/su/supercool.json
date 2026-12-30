@@ -1,0 +1,10 @@
+{
+  "name": "SuperCool",
+  "description": "Give tasks to your talking helper in SuperCool, which builds things and joins your meetings.",
+  "publisher": "SuperCool",
+  "website": "https://supercool.com/",
+  "url": "https://mcp.supercool.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

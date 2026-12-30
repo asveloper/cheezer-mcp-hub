@@ -1,0 +1,12 @@
+{
+  "name": "RTI Connext",
+  "description": "Ask how to build with RTI Connext, which lets machines and systems share data live.",
+  "publisher": "RTI",
+  "website": "https://rti.com/",
+  "url": "https://chatbot.rti.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Connext MCP. Integrate Connext AI into agentic workflows, enabling Connext product-aware assistance."
+}

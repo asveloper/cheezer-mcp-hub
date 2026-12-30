@@ -1,0 +1,10 @@
+{
+  "name": "Trussi AI",
+  "description": "Find projects, customers and schedules and log updates in the Trussi roofing CRM.",
+  "publisher": "Trussi AI",
+  "website": "https://trussi.ai/",
+  "url": "https://my.trussi.ai/api/mcp/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

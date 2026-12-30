@@ -1,0 +1,12 @@
+{
+  "name": "Quickchat AI",
+  "description": "Build a chatbot from your website that answers customers, and improve it, in Quickchat.",
+  "publisher": "Quickchat AI",
+  "website": "https://quickchat.ai/docs/manage-with-ai",
+  "url": "https://app.quickchat.ai/v1/api/mcp/rpc",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Quickchat AI. Build a customer support AI agent from your website, then analyze conversations and improve it."
+}

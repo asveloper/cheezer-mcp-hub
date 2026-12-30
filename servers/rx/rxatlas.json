@@ -1,0 +1,12 @@
+{
+  "name": "RxAtlas",
+  "description": "Look up medicines sold in the U.S. by name, substance or NDC number.",
+  "publisher": "RxAtlas",
+  "website": "https://rxatlas.dev/",
+  "repository": "https://github.com/vanja-ivancevic/all-db-system",
+  "url": "https://api.rxatlas.dev/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RxAtlas. US drug products at FDA product-NDC grain with source-linked enrichments."
+}

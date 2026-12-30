@@ -1,0 +1,23 @@
+{
+  "name": "Financial Portfolios AI",
+  "description": "Systematic model portfolios: allocations, holdings history, model-alignment arithmetic, research.",
+  "publisher": "Financial Portfolios AI",
+  "website": "https://financial-portfolios.ai/",
+  "repository": "https://github.com/Financial-Portfolios-AI/financial-portfolios-ai-marketplace",
+  "url": "https://financial-portfolios.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "financial_portfolios_api_token",
+      "label": "API token",
+      "hint": "Personal API token from financial-portfolios.ai/api-access (starts with aqat_v1_). Without one the server answers 401 and no portfolio is visible.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

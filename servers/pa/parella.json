@@ -1,0 +1,10 @@
+{
+  "name": "Parella",
+  "description": "See and fill the shared calendar and album of a couple in the Russian app Parella.",
+  "publisher": "Parella",
+  "website": "https://parella.app/",
+  "url": "https://mcp.parella.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Vinoc Omni",
+  "description": "Work with your Vinoc Omni business account: phone numbers, messages, calls, flows, campaigns, prices and reports.",
+  "publisher": "vinocmx",
+  "repository": "https://github.com/vinocmx/omni-gemini",
+  "url": "https://omni.vinoc.mx/mcp/store",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

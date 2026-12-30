@@ -1,0 +1,10 @@
+{
+  "name": "Groundbox",
+  "description": "Run your GitHub Actions on the machines of Groundbox and look after them.",
+  "publisher": "Groundbox",
+  "website": "https://groundbox.dev/",
+  "url": "https://mcp.groundbox.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

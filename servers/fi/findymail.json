@@ -1,0 +1,11 @@
+{
+  "name": "Findymail",
+  "description": "Find the work email addresses of business contacts and check them with Findymail.",
+  "publisher": "Findymail",
+  "website": "https://findymail.com/",
+  "url": "https://mcp.findymail.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

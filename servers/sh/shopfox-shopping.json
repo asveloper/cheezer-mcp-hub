@@ -1,0 +1,11 @@
+{
+  "name": "Shopfox Shopping",
+  "description": "US shopping research with real prices, sellers, and purchase links from Amazon, Best Buy, Walmart.",
+  "publisher": "shopfox-ai",
+  "website": "https://www.shopfox.ai/",
+  "repository": "https://github.com/shopfox-ai/shopfox-shopping-mcp-plugin",
+  "url": "https://mcp.shopfox.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 13
+}

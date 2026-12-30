@@ -1,0 +1,11 @@
+{
+  "name": "Unico",
+  "description": "Manage your Unico account and start Human Token identity verifications.",
+  "publisher": "acesso-io",
+  "website": "https://developer.unico.io/",
+  "repository": "https://github.com/acesso-io/unico-mcp-plugin",
+  "url": "https://mcp.unico.app/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

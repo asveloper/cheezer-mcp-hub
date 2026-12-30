@@ -1,0 +1,11 @@
+{
+  "name": "EzDIS",
+  "description": "Look after the charging stations, time clocks and GPS trackers of your company in EzDIS.",
+  "publisher": "EzDIS",
+  "website": "https://www.ezdis.net/",
+  "url": "https://www.ezdis.net/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "EzDIS MCP Server (ZKTeco, GPS & OCPP 1.6J). Free cloud MCP server for ZKTeco clocks, GPS fleets (+2,100 models) and OCPP 1.6J EV chargers."
+}

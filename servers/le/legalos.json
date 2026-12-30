@@ -1,0 +1,10 @@
+{
+  "name": "LegalOS",
+  "description": "See how your U.S. work visa or green card case is going and what is still missing, in LegalOS.",
+  "publisher": "LegalOS",
+  "website": "https://legalos.ai/",
+  "url": "https://mcp.legalos.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

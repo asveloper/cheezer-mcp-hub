@@ -1,0 +1,13 @@
+{
+  "name": "ArchLang",
+  "description": "Draw a floor plan from a description, have its mistakes found and get it as a picture.",
+  "publisher": "ArchLang",
+  "website": "https://archlang.uk/",
+  "repository": "https://github.com/ChanMeng666/archlang",
+  "url": "https://mcp.archlang.uk/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 490,
+  "searchText": "ArchLang. Floor plans as code: compile, describe, lint and repair ArchLang (.arch) plans (SVG, facts, lint)."
+}

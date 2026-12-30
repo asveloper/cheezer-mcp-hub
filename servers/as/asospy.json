@@ -1,0 +1,10 @@
+{
+  "name": "ASOSpy",
+  "description": "App Store and Google Play market intelligence: app search, installs and revenue estimates, top charts, keyword research, reviews and ads, with six research skills.",
+  "publisher": "ASOSpy",
+  "repository": "https://github.com/asospy/asospy-agent-skills",
+  "url": "https://mcp.asospy.dev/api",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

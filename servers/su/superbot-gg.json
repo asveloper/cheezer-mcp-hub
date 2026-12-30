@@ -1,0 +1,11 @@
+{
+  "name": "superbot.gg",
+  "description": "Hand tasks on your computer to an agent of your own.",
+  "publisher": "superbot.gg",
+  "website": "https://superbot.gg/chat",
+  "repository": "https://github.com/superbot-gg/superbot-mcp",
+  "url": "https://api.superbot.gg/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 6
+}

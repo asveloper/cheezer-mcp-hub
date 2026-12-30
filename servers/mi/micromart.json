@@ -1,0 +1,10 @@
+{
+  "name": "Micromart",
+  "description": "Read-only analytics for Micromart operators: sales trends, store and product rankings, planograms, stockouts, and restock planning.",
+  "publisher": "micromart-tech",
+  "repository": "https://github.com/micromart-tech/operator-mcp",
+  "url": "https://classic.micromart.com/api/enterprise/v1/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

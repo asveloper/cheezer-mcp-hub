@@ -1,0 +1,12 @@
+{
+  "name": "Squarespace",
+  "description": "Find a free domain name and manage orders, products and customers of your Squarespace store.",
+  "publisher": "Squarespace",
+  "website": "https://www.squarespace.com/",
+  "url": "https://mcp.squarespace.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "e-commerce, ecommerce, online store"
+}

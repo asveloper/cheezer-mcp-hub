@@ -1,0 +1,10 @@
+{
+  "name": "GovMarket",
+  "description": "Search open tenders of public offices in the UK and see who wins what on GovMarket.",
+  "publisher": "GovMarket",
+  "website": "https://govmarket.uk/",
+  "url": "https://mcp.govmarket.uk/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

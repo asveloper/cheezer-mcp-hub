@@ -1,0 +1,11 @@
+{
+  "name": "Traceway",
+  "description": "Look into the logs, traces and metrics of your apps in Traceway. It only reads.",
+  "publisher": "Traceway",
+  "website": "https://tracewayapp.com/",
+  "url": "https://cloud.tracewayapp.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

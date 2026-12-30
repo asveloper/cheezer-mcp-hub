@@ -1,0 +1,10 @@
+{
+  "name": "Gramatr",
+  "description": "Give your agent a lasting memory and better prepared prompts.",
+  "publisher": "Gramatr",
+  "repository": "https://github.com/gramatr/gemini-extension",
+  "url": "https://api.gramatr.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zoho Projects",
+  "description": "Manage projects, tasks, milestones and time in Zoho Projects.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://projects.zohomcp.com/mcp/message",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "project management, to-do lists, todo"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Dataset Filter & Transform",
+  "description": "Clean, filter and reshape JSON rows in one call: 26 transforms, 25 filters, sort, dedupe, limit.",
+  "publisher": "Nero-Engine",
+  "repository": "https://github.com/Nero-Engine/dataset-filter-transform-mcp",
+  "url": "https://dataset-filter-transform.nerolabs.workers.dev/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

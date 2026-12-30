@@ -1,0 +1,11 @@
+{
+  "name": "Tako",
+  "description": "Tako gives your agent premium live data from licensed, authoritative providers and web search in one call.",
+  "publisher": "TakoData",
+  "website": "https://tako.com/",
+  "repository": "https://github.com/TakoData/tako-mcp",
+  "url": "https://mcp.tako.com/mcp?tools=search,available_data,contents,graph_related,agent,company_agent,visualize",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 7
+}

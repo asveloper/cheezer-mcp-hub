@@ -1,0 +1,11 @@
+{
+  "name": "Oyen Homes",
+  "description": "List homes and answer buyers, or search homes, set alerts and contact sellers, on Oyen Homes.",
+  "publisher": "Oyen Homes",
+  "website": "https://oyenhomes.com/assistants",
+  "repository": "https://github.com/oyenhomes/oyen-homes-plugin",
+  "url": "https://mcp.oyenhomes.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

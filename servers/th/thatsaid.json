@@ -1,0 +1,11 @@
+{
+  "name": "thatsaid",
+  "description": "Read what was said in the meetings that thatsaid recorded on your Mac. It only reads.",
+  "publisher": "thatsaid",
+  "website": "https://thatsaid.app/",
+  "url": "https://mcp.thatsaid.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "thatsaid. Search and read your thatsaid meeting transcripts, summaries and action items. OAuth or token."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Mayrit Alta",
+  "description": "Your Mayrit sign-up (OAuth: Google, or a code by email, Telegram or WhatsApp).",
+  "publisher": "eurobono",
+  "repository": "https://github.com/eurobono/mayrit-plugin",
+  "url": "https://mayritlive.ai/mcp/directorio",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

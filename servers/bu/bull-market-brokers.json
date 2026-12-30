@@ -1,0 +1,10 @@
+{
+  "name": "Bull Market Brokers",
+  "description": "Ask about your shares, bonds and funds at the broker Bull Market in Argentina.",
+  "publisher": "Bull Market Brokers",
+  "website": "https://bullmarket.com.ar/",
+  "url": "https://mcp.bullmarket.com.ar/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

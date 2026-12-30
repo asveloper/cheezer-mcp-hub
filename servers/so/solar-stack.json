@@ -1,0 +1,11 @@
+{
+  "name": "Solar Stack",
+  "description": "Check whether solar panels in a row fit an inverter in the heat and cold of a place.",
+  "publisher": "Solar Stack",
+  "website": "https://www.solar-stack.com/",
+  "url": "https://mcp.solar-stack.com",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Solar Stack. Checks whether a string of solar panels works with an inverter at the site's extreme temperatures."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Microsoft Fabric",
+  "description": "Manage workspaces and items in Microsoft Fabric. Needs an app in Microsoft Entra for any organization.",
+  "publisher": "Microsoft",
+  "website": "https://www.microsoft.com/microsoft-fabric",
+  "url": "https://api.fabric.microsoft.com/v1/mcp/core",
+  "category": "data",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

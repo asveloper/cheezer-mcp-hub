@@ -1,0 +1,10 @@
+{
+  "name": "Temidy",
+  "description": "Search court decisions and laws of Lithuania in Temidy. It only reads.",
+  "publisher": "Temidy",
+  "website": "https://temidy.ai/",
+  "url": "https://mcp.temidy.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

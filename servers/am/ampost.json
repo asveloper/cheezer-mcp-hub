@@ -1,0 +1,11 @@
+{
+  "name": "Ampost",
+  "description": "Schedule and publish social media posts to Instagram, LinkedIn, X, YouTube and more.",
+  "publisher": "Ampost",
+  "website": "https://ampost.io/",
+  "repository": "https://github.com/ampost-io/ampost-mcp",
+  "url": "https://api.ampost.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

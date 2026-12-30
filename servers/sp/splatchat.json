@@ -1,0 +1,11 @@
+{
+  "name": "Splatchat",
+  "description": "Talk with your Splatchat AI characters and manage what they remember.",
+  "publisher": "splatchatdotcom",
+  "website": "https://splatchat.com/",
+  "repository": "https://github.com/splatchatdotcom/gemini-extension",
+  "url": "https://mcp.splatchat.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

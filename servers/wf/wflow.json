@@ -1,0 +1,11 @@
+{
+  "name": "wflow",
+  "description": "Approve invoices and follow what your company spends in wflow, from the Czech Republic.",
+  "publisher": "wflow",
+  "website": "https://wflow.com/",
+  "url": "https://mcp.wflow.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

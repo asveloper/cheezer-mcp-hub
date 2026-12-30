@@ -1,0 +1,11 @@
+{
+  "name": "My Doctor",
+  "description": "Book a doctor in Korea whom you talk to from home and see your bookings and payments in My Doctor.",
+  "publisher": "My Doctor",
+  "website": "https://my-doctor.io/",
+  "url": "https://mcp.my-doctor.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

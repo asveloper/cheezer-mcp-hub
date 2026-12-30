@@ -1,0 +1,11 @@
+{
+  "name": "Flourish Financial",
+  "description": "Look up client accounts and balances held at Flourish as a financial adviser.",
+  "publisher": "Flourish",
+  "website": "https://www.flourish.com/",
+  "url": "https://www.flourish.com/api/mcp/v2.0",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 1
+}

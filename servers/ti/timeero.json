@@ -1,0 +1,11 @@
+{
+  "name": "Timeero",
+  "description": "Keep track of your team's working hours, trips and schedules in Timeero.",
+  "publisher": "Timeero",
+  "website": "https://timeero.com/",
+  "url": "https://mcp.timeero.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "AgentFetch API",
+  "description": "Fetch public web pages live and get clean Markdown, text or HTML.",
+  "publisher": "agentfetch-live",
+  "website": "https://agentfetch.live/",
+  "repository": "https://github.com/agentfetch-live/cli",
+  "url": "https://agentfetch.live/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "agentfetch_api_key",
+      "label": "API key",
+      "hint": "Your AgentFetch API key, from agentfetch.live.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

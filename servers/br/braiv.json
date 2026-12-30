@@ -1,0 +1,11 @@
+{
+  "name": "Braiv",
+  "description": "Import, dub, clip and package videos from an AI assistant. Sign in with OAuth.",
+  "publisher": "Braiv",
+  "website": "https://www.braiv.co/",
+  "repository": "https://github.com/braiv/mcp",
+  "url": "https://mcp.braiv.co/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

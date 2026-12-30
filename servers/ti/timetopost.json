@@ -1,0 +1,11 @@
+{
+  "name": "TimeToPost",
+  "description": "Schedule posts to 17 social networks, run an SEO blog, read analytics.",
+  "publisher": "TimeToPost",
+  "website": "https://timetopost.co/",
+  "repository": "https://github.com/timetopost/timetopost-mcp",
+  "url": "https://api.timetopost.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

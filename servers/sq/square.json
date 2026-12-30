@@ -1,0 +1,12 @@
+{
+  "name": "Square",
+  "description": "Search and manage payments, orders, items and customers of your Square business.",
+  "publisher": "Square",
+  "website": "https://squareup.com/",
+  "url": "https://mcp.squareup.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "access": "approval",
+  "reviewed": true,
+  "known": 6
+}

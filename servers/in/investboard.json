@@ -1,0 +1,11 @@
+{
+  "name": "Investboard",
+  "description": "Investment strategy, portfolio intelligence and recorded reasoning for agentic systems.",
+  "publisher": "Investboard",
+  "website": "https://investboard.com/",
+  "repository": "https://github.com/Investboard/ai-toolkit",
+  "url": "https://app.investboard.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 3
+}

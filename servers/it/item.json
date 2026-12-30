@@ -1,0 +1,10 @@
+{
+  "name": "item",
+  "description": "Search and update customers, deals and follow-ups in the item CRM.",
+  "publisher": "item",
+  "website": "https://item.app/",
+  "url": "https://mcp.item.app/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

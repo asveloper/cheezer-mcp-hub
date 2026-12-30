@@ -1,0 +1,11 @@
+{
+  "name": "LetsFG",
+  "description": "Compare flights and hotels with the full cost of the trip and have them booked.",
+  "publisher": "LetsFG",
+  "website": "https://letsfg.co/",
+  "url": "https://letsfg.co/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

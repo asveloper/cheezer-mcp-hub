@@ -1,0 +1,10 @@
+{
+  "name": "Just Taste",
+  "description": "Your agent designs from real references: it searches the just-taste library of curated websites and sections (and your own saves), looks at the best matches and grounds its art direction in them. Comes.",
+  "publisher": "justAnArthur",
+  "repository": "https://github.com/justAnArthur/just-taste",
+  "url": "https://just-taste-three.vercel.app/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

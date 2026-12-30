@@ -1,0 +1,11 @@
+{
+  "name": "WhatsApp by TimelinesAI",
+  "description": "Read and answer your team's shared WhatsApp inbox.",
+  "publisher": "InitechSoftware",
+  "website": "https://timelines.ai/",
+  "repository": "https://github.com/InitechSoftware/whatsapp-mcp-by-timelinesai",
+  "url": "https://mcp.services.timelines.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 7
+}

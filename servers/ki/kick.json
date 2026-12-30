@@ -1,0 +1,12 @@
+{
+  "name": "Kick",
+  "description": "Search and categorize transactions and get reports from your Kick bookkeeping.",
+  "publisher": "Kick",
+  "website": "https://kick.co/",
+  "url": "https://use.kick.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "accounting, bookkeeping"
+}

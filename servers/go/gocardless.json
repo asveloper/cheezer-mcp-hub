@@ -1,0 +1,12 @@
+{
+  "name": "GoCardless",
+  "description": "Manage bank debit payments, mandates, subscriptions, refunds and payouts in GoCardless.",
+  "publisher": "GoCardless",
+  "website": "https://gocardless.com/",
+  "url": "https://mcp.gocardless.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "GoCardless MCP Server. Manage GoCardless payments, mandates, subscriptions, refunds and payouts via AI assistants."
+}

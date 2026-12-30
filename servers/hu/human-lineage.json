@@ -1,0 +1,12 @@
+{
+  "name": "Human Lineage",
+  "description": "Explore family trees and relatives of known people in history.",
+  "publisher": "Human Lineage",
+  "website": "https://humanlineage.org/",
+  "repository": "https://github.com/HumanLineage/WT",
+  "url": "https://humanlineage.org/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Human Lineage MCP server — search and query the public genealogical graph of all humanity"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Orion Sleep",
+  "description": "Set the temperature and schedule of your Orion bed and see how you slept.",
+  "publisher": "Orion",
+  "website": "https://orionsleep.com/",
+  "url": "https://mcp.orionsleep.com",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

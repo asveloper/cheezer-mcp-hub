@@ -1,0 +1,22 @@
+{
+  "name": "MrKeyword",
+  "description": "See your Google rankings, research keywords and check your website in MrKeyword.",
+  "publisher": "MrKeyword",
+  "website": "https://mrkeyword.io/developers",
+  "url": "https://app.mrkeyword.io/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MrKeyword API key",
+      "hint": "A MrKeyword personal access token (starts mk_). Create one in the app under Settings, Connections, API & MCP Tokens. It reads one workspace and is read-only unless created with the actions scope.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "MrKeyword SEO. Your MrKeyword SEO workspace: Search Console rankings, queries, site audits, briefs and reports.. SEO"
+}

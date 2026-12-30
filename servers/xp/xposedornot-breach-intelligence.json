@@ -1,0 +1,11 @@
+{
+  "name": "XposedOrNot Breach Intelligence",
+  "description": "Real-time data-breach lookup and analytics for emails and domains from XposedOrNot.",
+  "publisher": "XposedOrNot",
+  "website": "https://xposedornot.com/",
+  "repository": "https://github.com/XposedOrNot/XposedOrNot-API",
+  "url": "https://api.xposedornot.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 113
+}

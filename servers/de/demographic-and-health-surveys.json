@@ -1,0 +1,11 @@
+{
+  "name": "Demographic and Health Surveys",
+  "description": "Query survey data on population, health and nutrition from some 90 countries.",
+  "publisher": "ICF",
+  "website": "https://dhsprogram.com/",
+  "url": "https://api.dhsprogram.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

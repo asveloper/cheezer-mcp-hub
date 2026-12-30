@@ -1,0 +1,11 @@
+{
+  "name": "Klook",
+  "description": "Find tours, tickets, events and food for a trip on Klook.",
+  "publisher": "Klook",
+  "website": "https://klook.com/",
+  "url": "https://mcp.klook.com/v2/aiappsbff/public/openai/apps-mcp-server",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

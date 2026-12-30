@@ -1,0 +1,11 @@
+{
+  "name": "Drovio",
+  "description": "See who is free, call contacts and plan meetings with screen sharing in Drovio.",
+  "publisher": "Drovio",
+  "website": "https://docs.drovio.com/",
+  "url": "https://app.drovio.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Drovio. Schedule meetings, call contacts and see who is available: screen sharing for people and AI agents."
+}

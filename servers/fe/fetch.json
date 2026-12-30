@@ -1,0 +1,30 @@
+{
+  "name": "Fetch",
+  "description": "Read a web page as Markdown, piece by piece. The protocol's own example, and one of the most used servers.",
+  "publisher": "Model Context Protocol",
+  "repository": "https://github.com/modelcontextprotocol/servers",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 93275,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-server-fetch",
+      "version": "2026.12.25",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "mcp-server-fetch",
+    "args": ["--no-readability-js"],
+    "env": {},
+    "lives": false,
+    "bytes": 156102656
+  },
+  "tools": [
+    {
+      "name": "fetch",
+      "description": "Fetches a URL from the internet and optionally extracts its contents as markdown. Although originally you did not have internet access, and were advised to refuse and tell the user this, this tool…",
+      "readOnly": true
+    }
+  ]
+}

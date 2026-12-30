@@ -1,0 +1,55 @@
+{
+  "name": "Graph My Anything",
+  "description": "Keep numbers over time and ask about their trend, outliers and a forecast.",
+  "publisher": "casahome2000",
+  "repository": "https://github.com/casahome2000/graphmyanything",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["chart", "schedule"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "graphmyanything-mcp",
+      "version": "0.2.21",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "graphmyanything-mcp",
+    "args": [],
+    "env": {
+      "GRAPHMYANYTHING_MODE": "local"
+    },
+    "lives": false,
+    "bytes": 26189824
+  },
+  "tools": [
+    {
+      "name": "track",
+      "title": "Track",
+      "description": "Upsert time-series points (same metric+ts replaces). Bulk via points[], points_csv, or points_json in one call; optional tags. Use query, insight, or chart to read or visualize."
+    },
+    {
+      "name": "query",
+      "title": "Query",
+      "description": "Numeric summary (latest, min, max, mean, trend) and optional LTTB series within token_budget. Read-only; use chart for SVG and insight for prose analysis.",
+      "readOnly": true
+    },
+    {
+      "name": "insight",
+      "title": "Insight",
+      "description": "Plain-English trend, anomalies, and naive forecast for tracked metric(s). Read-only; use query for numbers and chart for SVG.",
+      "readOnly": true
+    },
+    {
+      "name": "forget",
+      "title": "Forget",
+      "description": "Delete stored points by ts, from/to range, or whole metric (irreversible). Whole metric needs all:true and confirm:true."
+    },
+    {
+      "name": "guide",
+      "title": "Guide",
+      "description": "Return markdown help (topic usage|chart|schedule; omit for all). Read-only docs.",
+      "readOnly": true
+    }
+  ]
+}

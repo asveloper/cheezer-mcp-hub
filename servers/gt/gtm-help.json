@@ -1,0 +1,11 @@
+{
+  "name": "gtm.help",
+  "description": "Your go-to-market plan, plays and opportunities from gtm.help.",
+  "publisher": "consultilycom-lang",
+  "website": "https://gtm.help/for-agents",
+  "repository": "https://github.com/consultilycom-lang/gtm-help-mcp",
+  "url": "https://gtm.help/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

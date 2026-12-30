@@ -1,0 +1,23 @@
+{
+  "name": "SignDocs Brasil",
+  "description": "Send documents to be signed with SignDocs in Brazil and see who has signed.",
+  "publisher": "SignDocs Brasil",
+  "website": "https://signdocs.com.br/",
+  "url": "https://mcp.signdocs.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SignDocs Brasil API key",
+      "hint": "API client secret, paired with X-SignDocs-Client-Id. Not needed when signing in with your SignDocs account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-SignDocs-Client-Secret",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Assinatura eletrônica no Brasil (ICP-Brasil): envie, assine e verifique com sua conta SignDocs."
+}

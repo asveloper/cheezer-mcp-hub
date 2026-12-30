@@ -1,0 +1,12 @@
+{
+  "name": "Jam",
+  "description": "Open Jam bug recordings with video, console and network logs to find and fix a problem.",
+  "publisher": "Jam",
+  "website": "https://jam.dev/",
+  "url": "https://mcp.jam.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Jam. Jam recordings (video, console, network) as context and proof of work for your coding agent."
+}

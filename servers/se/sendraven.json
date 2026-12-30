@@ -1,0 +1,11 @@
+{
+  "name": "SendRaven",
+  "description": "Email infrastructure: send, read replies as threads, campaigns, per-key limits.",
+  "publisher": "CommonNinja",
+  "website": "https://sendraven.ai/",
+  "repository": "https://github.com/CommonNinja/sendraven-mcp-server",
+  "url": "https://mcp.sendraven.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

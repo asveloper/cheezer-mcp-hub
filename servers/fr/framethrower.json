@@ -1,0 +1,12 @@
+{
+  "name": "FrameThrower",
+  "description": "Find reference shots from films, animation and commercials by light, lens or mood.",
+  "publisher": "FrameThrower",
+  "website": "https://framethrower.ai/",
+  "repository": "https://github.com/framethrower-ai/framethrower-mcp",
+  "url": "https://framethrower.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FrameThrower. 4.3M frames and clips from film, animation and nearly 36,000 commercials, for filmmakers."
+}

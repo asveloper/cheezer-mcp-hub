@@ -1,0 +1,43 @@
+{
+  "name": "PlantUML",
+  "description": "Draw diagrams from PlantUML text, such as sequence, class and state diagrams, and check that the text is right.",
+  "publisher": "PlantUML",
+  "website": "https://plantuml.com/",
+  "repository": "https://github.com/plantuml/plantuml",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 13496,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@plantuml/mcp-js",
+      "version": "0.2.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "plantuml-mcp-js",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 49565696
+  },
+  "tools": [
+    {
+      "name": "plantuml_version",
+      "description": "Returns the version of the embedded PlantUML library (TeaVM JS build)."
+    },
+    {
+      "name": "check_syntax",
+      "description": "Checks the syntax of a single PlantUML diagram without rendering it. Returns a JSON object containing: 'valid' (boolean), 'diagramType' (if valid), 'lineCount', 'warnings' (list of non-fatal…"
+    },
+    {
+      "name": "render_diagram",
+      "description": "Renders a single PlantUML diagram to a deterministic SVG. Returns a JSON object containing: 'valid' (boolean), and when valid 'diagramType', 'lineCount', 'warnings' (list of non-fatal warnings) and…"
+    },
+    {
+      "name": "explain_diagram",
+      "description": "Explains how a single PlantUML diagram is parsed, line by line. Returns a JSON array of objects, each containing: 'input' (the source line(s) that produced the explanation), 'explain' (a…"
+    }
+  ]
+}

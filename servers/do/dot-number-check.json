@@ -1,0 +1,24 @@
+{
+  "name": "DOT Number Check",
+  "description": "Check the insurance and safety record of a U.S. trucking company by its DOT number.",
+  "publisher": "DOT Number Check",
+  "website": "https://dotnumbercheck.com/",
+  "repository": "https://github.com/Lucida89/fmcsa-dot-lookup-mcp",
+  "url": "https://api.dotnumbercheck.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DOT Number Check API key",
+      "hint": "Free API key for 300 daily calls (omit for 20 keyless MCP calls/day)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "DOT Number Check — FMCSA USDOT & MC Lookup. Free keyless FMCSA USDOT/MC lookup, live Motus insurance & safety data for 4.54M+ US carriers."
+}

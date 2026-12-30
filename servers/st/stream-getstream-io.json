@@ -1,0 +1,11 @@
+{
+  "name": "Stream (getstream.io)",
+  "description": "Query and manage Stream Chat, Video, Feeds and Moderation apps.",
+  "publisher": "GetStream",
+  "website": "https://getstream.io/",
+  "repository": "https://github.com/GetStream/agent-skills",
+  "url": "https://mcp.getstream.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 37
+}

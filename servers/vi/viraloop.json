@@ -1,0 +1,10 @@
+{
+  "name": "Viraloop",
+  "description": "Edit reels: cut pauses, filler words and repeated phrases, in Russian.",
+  "publisher": "maximskorohod",
+  "repository": "https://github.com/maximskorohod/viraloop-mcp",
+  "url": "https://api.getviraloop.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

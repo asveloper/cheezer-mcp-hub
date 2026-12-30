@@ -1,0 +1,11 @@
+{
+  "name": "Fonno",
+  "description": "Bookkeeping for Norwegian companies: books, invoices and filings to Skatteetaten.",
+  "publisher": "NordserEng",
+  "website": "https://fonno.no/",
+  "repository": "https://github.com/NordserEng/fonno-gemini",
+  "url": "https://fonno.no/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RBLS",
+  "description": "Check whether an IP address is on a blacklist and compare its DNS answers with RBLS.",
+  "publisher": "Robtex",
+  "website": "https://rbls.org/",
+  "url": "https://mcp.rbls.org/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

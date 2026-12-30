@@ -1,0 +1,11 @@
+{
+  "name": "SofiaStage Events",
+  "description": "Find Bulgarian cultural events by category, city, performer, date and suitability for children.",
+  "publisher": "lordcris",
+  "website": "https://sofiastage.com/",
+  "repository": "https://github.com/lordcris/sofiastage-events",
+  "url": "https://api.sofiastage.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

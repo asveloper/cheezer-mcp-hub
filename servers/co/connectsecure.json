@@ -1,0 +1,10 @@
+{
+  "name": "ConnectSecure",
+  "description": "See the weak spots in the networks and computers of your clients in ConnectSecure.",
+  "publisher": "ConnectSecure",
+  "website": "https://myconnectsecure.com/",
+  "url": "https://mcp.myconnectsecure.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

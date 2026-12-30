@@ -1,0 +1,11 @@
+{
+  "name": "NexusMotive",
+  "description": "Search dealer vehicles and parts, check trade-in values, and request service or a test drive.",
+  "publisher": "NexusMotive",
+  "website": "https://mcp.nexusmotive.com/",
+  "repository": "https://github.com/nexusmotive/gemini-cli-extension",
+  "url": "https://mcp.nexusmotive.com/api/ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

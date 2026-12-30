@@ -1,0 +1,12 @@
+{
+  "name": "Suped",
+  "description": "Check that nobody sends false email in the name of your domains, with reports from Suped.",
+  "publisher": "Suped",
+  "website": "https://www.suped.com/",
+  "url": "https://www.suped.com/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Suped DMARC. DMARC monitoring, SPF/DKIM diagnostics, reports, domains and MSP client management with Suped."
+}

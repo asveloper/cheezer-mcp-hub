@@ -1,0 +1,63 @@
+{
+  "name": "OpenSciLang",
+  "description": "Solve science tasks, have the answers checked and get instructions for auditing a paper.",
+  "publisher": "Ephemeral6",
+  "repository": "https://github.com/Ephemeral6/OpenSciLang",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 5,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Ephemeral6/OpenSciLang",
+      "commit": "dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["plugins/openscilang/server/index.cjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 69111808
+  },
+  "tools": [
+    {
+      "name": "list_challenges",
+      "title": "List public challenges",
+      "description": "List ten bilingual science tasks. Filter by level 1–5. For a first offline experiment try mixed-samples at level 3.",
+      "readOnly": true
+    },
+    {
+      "name": "get_challenge",
+      "title": "Get a challenge",
+      "description": "Get the exact prompt for a graded task or a structured paper review. Work independently before asking for feedback. Paper tasks require separate source access.",
+      "readOnly": true
+    },
+    {
+      "name": "check_submission",
+      "title": "Check a submitted answer",
+      "description": "Check a finished get_challenge attempt. Only L1 is graded end to end. L2–L4 check the certificate, never the written proof. L5 checks report format only. Preserve first answers before retries.",
+      "readOnly": true
+    },
+    {
+      "name": "list_sources",
+      "title": "Find a source",
+      "description": "Browse the original 79 sources or choose readings for the website snapshot. Filter by title, year or source ID. A full DOI or arXiv identifier searches both collections exactly unless a collection is…",
+      "readOnly": true
+    },
+    {
+      "name": "audit_source",
+      "title": "Start an independent audit",
+      "description": "Get only a source citation and general audit instructions. Omit id to draw randomly. The server cannot fetch papers. Disclose missing access. These open audits are outside check_submission.",
+      "readOnly": true
+    },
+    {
+      "name": "audit_reference",
+      "title": "Review a paper by DOI or arXiv ID",
+      "description": "Generate a blind audit prompt for a supplied identifier, including papers outside the catalog. Preserve any arXiv version. If needsEdition is true, confirm the edition before comparing results…",
+      "readOnly": true
+    }
+  ]
+}

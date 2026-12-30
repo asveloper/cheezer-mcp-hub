@@ -1,0 +1,10 @@
+{
+  "name": "Voxworks",
+  "description": "Write what the phone voice of your Australian company says and read its calls in Voxworks.",
+  "publisher": "Voxworks",
+  "website": "https://voxworks.ai/",
+  "url": "https://mcp.voxworks.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

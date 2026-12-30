@@ -1,0 +1,10 @@
+{
+  "name": "Novus",
+  "description": "Novus skills: UX review and evidence-backed next-work and portfolio investment decisions.",
+  "publisher": "pendo-io",
+  "repository": "https://github.com/pendo-io/novus-plugin",
+  "url": "https://novus-api.pendo.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 5
+}

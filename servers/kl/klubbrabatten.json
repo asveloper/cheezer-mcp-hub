@@ -1,0 +1,11 @@
+{
+  "name": "Klubbrabatten",
+  "description": "Search current Swedish Klubbrabatten discounts and estimate potential savings.",
+  "publisher": "dennis476",
+  "repository": "https://github.com/dennis476/klubbrabatten-gemini-cli",
+  "url": "https://jjnqcfcelnykzxevbcva.supabase.co/functions/v1/ai-discovery",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["find_discounts", "estimate_savings"]
+}

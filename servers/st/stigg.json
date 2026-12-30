@@ -1,0 +1,22 @@
+{
+  "name": "Stigg",
+  "description": "Count what customers use of your product and manage plans and limits in Stigg.",
+  "publisher": "Stigg",
+  "website": "https://stigg.io/",
+  "url": "https://mcp.stigg.io/",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Stigg API key",
+      "hint": "In Stigg, the API key of your environment.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

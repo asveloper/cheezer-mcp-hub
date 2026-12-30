@@ -1,0 +1,24 @@
+{
+  "name": "60db",
+  "description": "Turn text into speech in 30 languages, speech into text, or copy a voice, with 60db.",
+  "publisher": "60db",
+  "website": "https://60db.ai/",
+  "repository": "https://github.com/60db-ai/mcp",
+  "url": "https://mcp.60db.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "60db API key",
+      "hint": "Token with your 60db API key from app.60db.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "60db. 60db voice AI: text-to-speech, speech-to-text, voice cloning and voice agent chat tools."
+}

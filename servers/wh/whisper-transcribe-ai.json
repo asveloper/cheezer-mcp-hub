@@ -1,0 +1,10 @@
+{
+  "name": "Whisper Transcribe AI",
+  "description": "Turn recordings of speech into text with Whisper Transcribe AI.",
+  "publisher": "Whisper Transcribe AI",
+  "website": "https://whispertranscribe.ai/",
+  "url": "https://mcp.whispertranscribe.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

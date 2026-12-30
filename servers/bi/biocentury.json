@@ -1,0 +1,11 @@
+{
+  "name": "BioCentury",
+  "description": "Look up biotech companies, their drugs and deals in the database of BioCentury.",
+  "publisher": "BioCentury",
+  "website": "https://biocentury.com/",
+  "url": "https://mcp.biocentury.com/",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

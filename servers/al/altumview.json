@@ -1,0 +1,10 @@
+{
+  "name": "AltumView",
+  "description": "See alerts from the sensors of AltumView that watch over older people, such as after a fall.",
+  "publisher": "AltumView",
+  "website": "https://altumview.com/",
+  "url": "https://mcp.altumview.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

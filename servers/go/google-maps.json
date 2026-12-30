@@ -1,0 +1,22 @@
+{
+  "name": "Google Maps",
+  "description": "Search places, plan routes and look up the weather with Google Maps. Needs your own key from Google.",
+  "publisher": "Google",
+  "url": "https://mapstools.googleapis.com/mcp",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Google Maps API key",
+      "hint": "In the Google Cloud Console, under Keys & Credentials. The project needs billing and the service Maps Experience agent tools. To try it for free, get a Maps Demo Key.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Goog-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Ground your AI applications with trusted geospatial data from Google Maps."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Repuso",
+  "description": "Read your reviews on Google, Trustpilot, Tripadvisor, G2 and over 50 other sites with Repuso.",
+  "publisher": "Repuso",
+  "website": "https://repuso.com/developers/",
+  "repository": "https://github.com/repuso-hq/claude-plugins",
+  "url": "https://api.repuso.com/public/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Google reviews API - fetch reviews from Google, Trustpilot, TripAdvisor, G2 + 50 platforms"
+}

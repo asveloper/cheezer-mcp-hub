@@ -1,0 +1,22 @@
+{
+  "name": "Jock Taxes Developer",
+  "description": "Pro athlete tax calculators for MLB, NBA, NFL and NHL. Requires a Jock Taxes API key.",
+  "publisher": "blackTieData",
+  "website": "https://jocktaxes.com/",
+  "repository": "https://github.com/blackTieData/jock-taxes-gemini-extension",
+  "url": "https://jocktaxes.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "jocktax_api_key",
+      "label": "Jock Taxes API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-jocktax-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

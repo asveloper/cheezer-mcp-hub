@@ -1,0 +1,12 @@
+{
+  "name": "VectoSolve",
+  "description": "Turn a PNG or JPG picture into a clean vector file for print or cutting machines.",
+  "publisher": "VectoSolve",
+  "website": "https://vectosolve.com/",
+  "repository": "https://github.com/Vectosolve/vectosolve-mcp",
+  "url": "https://vectosolve.com/api/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "VectoSolve. Convert PNG/JPG images to clean SVG, DXF or EPS vectors for cutting machines, laser and print."
+}

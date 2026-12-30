@@ -1,0 +1,10 @@
+{
+  "name": "Clipster",
+  "description": "Start campaigns in which creators share short clips for you, and follow the views in Clipster.",
+  "publisher": "Clipster",
+  "website": "https://clipster.com/",
+  "url": "https://mcp.clipster.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

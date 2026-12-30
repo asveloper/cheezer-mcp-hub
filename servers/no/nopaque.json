@@ -1,0 +1,22 @@
+{
+  "name": "Nopaque",
+  "description": "Let real test calls check the phone menus of your company and see what callers hear, with Nopaque.",
+  "publisher": "Nopaque",
+  "website": "https://nopaque.co.uk/",
+  "url": "https://mcp.nopaque.co.uk/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Nopaque API key",
+      "hint": "In the Nopaque web app under Workspace Settings, API Keys. It starts with nq_.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Nopaque TotalPath. Map, test and load-test IVRs and AI voice agents over real phone calls with TotalPath."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Airbyte",
+  "description": "Build and manage data pipelines and connectors in Airbyte and ask about your data.",
+  "publisher": "Airbyte",
+  "website": "https://airbyte.com/",
+  "repository": "https://github.com/airbytehq/PyAirbyte",
+  "url": "https://mcp.airbyte.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Airbyte. Build and manage data pipelines, add custom connectors, and chat with your data."
+}

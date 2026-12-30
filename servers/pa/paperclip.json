@@ -1,0 +1,11 @@
+{
+  "name": "Paperclip",
+  "description": "Search millions of scientific papers, clinical trials, FDA documents and patents.",
+  "publisher": "GXL",
+  "website": "https://paperclip.gxl.ai/",
+  "url": "https://paperclip.gxl.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Paperclip by GXL. Search and organize data over millions of full-text papers, trials, FDA documents, and patents. medicine, healthcare"
+}

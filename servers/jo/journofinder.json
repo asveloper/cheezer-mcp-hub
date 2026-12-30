@@ -1,0 +1,10 @@
+{
+  "name": "journofinder",
+  "description": "Find journalists who write about your subject, for your press work, in journofinder.",
+  "publisher": "journofinder",
+  "website": "https://journofinder.com/",
+  "url": "https://mcp.journofinder.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

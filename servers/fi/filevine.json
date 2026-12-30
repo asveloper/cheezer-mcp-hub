@@ -1,0 +1,11 @@
+{
+  "name": "Filevine",
+  "description": "Look up and update cases, contacts, documents and deadlines in Filevine.",
+  "publisher": "Filevine",
+  "website": "https://www.filevine.com/",
+  "url": "https://api.filevineapp.com/mcp/api-v2",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 3
+}

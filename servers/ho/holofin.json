@@ -1,0 +1,10 @@
+{
+  "name": "Holofin",
+  "description": "Get the data out of documents and see whether somebody changed them, with Holofin.",
+  "publisher": "Holofin",
+  "website": "https://holofin.ai/",
+  "url": "https://mcp.holofin.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

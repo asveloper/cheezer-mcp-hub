@@ -1,0 +1,10 @@
+{
+  "name": "Humainum",
+  "description": "Run your business's Humainum projects: build and change sites and apps, talk to Akil, manage your CRM.",
+  "publisher": "org-innoqa",
+  "repository": "https://github.com/org-innoqa/humainum-ai-plugins",
+  "url": "https://api.humainum.com/mcp/store",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

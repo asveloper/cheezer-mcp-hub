@@ -1,0 +1,11 @@
+{
+  "name": "ShopSavvy",
+  "description": "Product lookup, current prices across retailers, price history and buying guides. No key needed.",
+  "publisher": "ShopSavvy",
+  "website": "https://shopsavvy.com/agents",
+  "repository": "https://github.com/shopsavvy/shopsavvy-mcp-server",
+  "url": "https://api.shopsavvy.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 10
+}

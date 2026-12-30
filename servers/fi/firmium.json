@@ -1,0 +1,11 @@
+{
+  "name": "Firmium",
+  "description": "Look up European companies and their figures, find new customers and check VAT numbers.",
+  "publisher": "Firmium",
+  "website": "https://www.firmium.de/",
+  "url": "https://mcp.firmium.de/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Firmium. European company, sales and visitor intelligence: profiles, financials, prospecting, VAT, monitoring"
+}

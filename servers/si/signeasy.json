@@ -1,0 +1,11 @@
+{
+  "name": "Signeasy",
+  "description": "Follow the status, activity and signers of your contracts in Signeasy.",
+  "publisher": "Signeasy",
+  "website": "https://signeasy.com/",
+  "url": "https://mcp.signeasy.com/mcp/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ZeroBounce",
+  "description": "Validate, score and find emails, clean lists in bulk, run inbox placement tests and email warmup.",
+  "publisher": "ZeroBounce",
+  "website": "https://www.zerobounce.net/",
+  "repository": "https://github.com/zerobounce/zerobounce-mcp",
+  "url": "https://mcp.zerobounce.net/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 4
+}

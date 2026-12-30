@@ -1,0 +1,12 @@
+{
+  "name": "BuildPulse",
+  "description": "See what your builds cost and which tests fail by chance, and run code, on BuildPulse.",
+  "publisher": "BuildPulse",
+  "website": "https://platform.buildpulse.io/",
+  "repository": "https://github.com/BuildPulseLLC/buildpulse-mcp",
+  "url": "https://mcp.buildpulse.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BuildPulse. Agent sandboxes, CI runners and test analytics for AI agents: run code, CI cost, flaky tests."
+}

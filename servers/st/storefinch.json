@@ -1,0 +1,11 @@
+{
+  "name": "Storefinch",
+  "description": "Search 14.9 million businesses in the U.S. and export lists with their contact details.",
+  "publisher": "Storefinch",
+  "website": "https://storefinch.com/",
+  "url": "https://storefinch.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Storefinch. Search 14.9M US businesses and export leads to CSV. A low-cost Google Places API alternative."
+}

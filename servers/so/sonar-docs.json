@@ -1,0 +1,11 @@
+{
+  "name": "Sonar Docs",
+  "description": "Search the docs of SonarQube, which checks code for bugs and weak points.",
+  "publisher": "SonarSource",
+  "website": "https://sonarsource.com/",
+  "url": "https://docs.sonarsource.com/~gitbook/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

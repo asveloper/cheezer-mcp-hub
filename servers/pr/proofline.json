@@ -1,0 +1,11 @@
+{
+  "name": "Proofline",
+  "description": "Set up Proofline, read and change settings with admin approval, and read, request and fix reviews.",
+  "publisher": "Proofline",
+  "website": "https://proofline.sh/",
+  "repository": "https://github.com/prooflinedev/skills",
+  "url": "https://proofline.sh/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 4
+}

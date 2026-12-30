@@ -1,0 +1,12 @@
+{
+  "name": "Callin.io",
+  "description": "Look up your phone assistants, past calls and transcripts in Callin.io.",
+  "publisher": "Callin.io",
+  "website": "https://support.callin.io/Create-AI-Agent/Actions",
+  "url": "https://claude-mcp.callin.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Callin.io AI Voice Agents. Access your Callin.io AI phone agents, call history and transcripts from any AI assistant."
+}

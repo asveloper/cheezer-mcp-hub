@@ -1,0 +1,12 @@
+{
+  "name": "DeepLedger",
+  "description": "Record payments and run reports in your QuickBooks or Xero books through DeepLedger.",
+  "publisher": "DeepLedger",
+  "website": "https://deepledger.ai/",
+  "repository": "https://github.com/DeepLedger/deepledger-plugin",
+  "url": "https://mcp.deepledger.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DeepLedger. Connect QuickBooks, Xero, BILL and Stripe to Claude, ChatGPT, Grok: record transactions, run reports"
+}

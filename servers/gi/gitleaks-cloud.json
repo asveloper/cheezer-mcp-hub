@@ -1,0 +1,23 @@
+{
+  "name": "Gitleaks Cloud",
+  "description": "GitHub Secret Scanner - Find Leaked API Keys | Gitleaks.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/gitleaks-github-secret-scanner",
+  "repository": "https://github.com/AnshumanAtrey/gitleaks-github-secret-scanner",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/gitleaks-github-secret-scanner",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

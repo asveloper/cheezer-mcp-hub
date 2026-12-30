@@ -1,0 +1,25 @@
+{
+  "name": "mimet",
+  "description": "See where visitors of your website hesitate or give up, and get ideas to repair it.",
+  "publisher": "mimet",
+  "website": "https://mimet.dev/",
+  "repository": "https://github.com/capmasa/mimet-public",
+  "url": "https://mimet.dev/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "mimet API key",
+      "hint": "Token from mimet.dev/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "mimet. Stream production user hesitation and masked page copy into Cursor and Claude Code via Remote MCP."
+}

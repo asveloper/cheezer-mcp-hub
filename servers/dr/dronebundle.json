@@ -1,0 +1,11 @@
+{
+  "name": "DroneBundle",
+  "description": "Run your drone operation from chat: look up and update projects, jobs, flights, pilots and safety.",
+  "publisher": "DroneBundle",
+  "website": "https://dronebundle.com/",
+  "repository": "https://github.com/DroneBundle/dronebundle-mcp",
+  "url": "https://api.dronebundle.com/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

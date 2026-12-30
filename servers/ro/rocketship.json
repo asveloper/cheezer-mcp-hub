@@ -1,0 +1,12 @@
+{
+  "name": "Rocketship",
+  "description": "Find buyers, write to them from your Gmail and follow replies and deals.",
+  "publisher": "Rocketship",
+  "website": "https://deployrocketship.com/",
+  "repository": "https://github.com/CarlosJeer/rocketship-mcp",
+  "url": "https://deployrocketship.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rocketship. Your AI salesperson: find buyers, email them from your own Gmail and track replies and deals."
+}

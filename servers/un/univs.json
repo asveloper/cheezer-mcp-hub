@@ -1,0 +1,11 @@
+{
+  "name": "Univs",
+  "description": "Search universities, study programs and education agencies worldwide.",
+  "publisher": "Univs",
+  "website": "https://univs.com/ai-assistants/",
+  "url": "https://univs.com/wp-json/univs-agent/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Univs. Search universities, study programmes and education agencies worldwide on Univs."
+}

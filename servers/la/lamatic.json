@@ -1,0 +1,11 @@
+{
+  "name": "Lamatic",
+  "description": "Build, run, deploy and debug Lamatic AI flows, and search the Lamatic docs.",
+  "publisher": "Lamatic",
+  "website": "https://lamatic.ai/",
+  "repository": "https://github.com/Lamatic/Lamatic-MCP",
+  "url": "https://mcp.lamatic.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Sunbird AI",
+  "description": "Translate between 67 African languages and turn speech into text and back with Sunbird.",
+  "publisher": "Sunbird AI",
+  "website": "https://mcp.sunbird.ai/",
+  "repository": "https://github.com/SunbirdAI/sunbird-mcp",
+  "url": "https://mcp.sunbird.ai/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Sunbird AI API token",
+      "hint": "Made on api.sunbird.ai/keys. Use is billed to your Sunbird account.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Sunbird AI. Sunbird AI translation and chat in 67 African languages, speech-to-text in 51, text-to-speech in 16."
+}

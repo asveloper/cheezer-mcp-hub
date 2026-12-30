@@ -1,0 +1,11 @@
+{
+  "name": "Clarify Industrial Data",
+  "description": "Look up what the sensors and machines of your plant report, in Clarify.",
+  "publisher": "Clarify",
+  "website": "https://clarify.io/",
+  "url": "https://mcp.clarify.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

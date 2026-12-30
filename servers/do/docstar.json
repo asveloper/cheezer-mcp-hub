@@ -1,0 +1,12 @@
+{
+  "name": "DocStar",
+  "description": "Write the docs of your API in DocStar and put them online for people and chat assistants.",
+  "publisher": "Walkover",
+  "website": "https://docstar.io/",
+  "repository": "https://github.com/swayammaheshwari/docstar-mcp",
+  "url": "https://mcp.docstar.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Docstar. Publish your API docs so AI assistants can look up endpoints and call your API correctly."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Whatagraph",
+  "description": "Whatagraph marketing data from Google Ads, Meta, GA4, LinkedIn, TikTok and 60+ sources.",
+  "publisher": "Whatagraph",
+  "website": "https://whatagraph.com/",
+  "repository": "https://github.com/whatagraph/whatagraph-gemini-extension",
+  "url": "https://mcp.whatagraph.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

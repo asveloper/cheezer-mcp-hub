@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Openscad",
+  "description": "Hosted OpenSCAD: turn OpenSCAD code or a .scad file into an STL or 3MF model, with a picture.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/openscad/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

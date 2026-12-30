@@ -1,0 +1,11 @@
+{
+  "name": "Monipix AI Photo Editor",
+  "description": "Edit photos with natural language: relight, restyle, swap backgrounds, and retouch details.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/image-to-image",
+  "repository": "https://github.com/monipix/ai-photo-editor-skill",
+  "url": "https://photo-editor.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

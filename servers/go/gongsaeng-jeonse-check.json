@@ -1,0 +1,11 @@
+{
+  "name": "Gongsaeng Jeonse Check",
+  "description": "Helps tenants in Korea check a home before a jeonse (lump-sum deposit) lease: deposit-return risk if the home went to auction, a HUG deposit-guarantee pre-check, illegal-building marks, the official price.",
+  "publisher": "auction-radar",
+  "website": "https://kgong.kr/",
+  "repository": "https://github.com/auction-radar/gongsaeng-mcp",
+  "url": "https://kgong.kr/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

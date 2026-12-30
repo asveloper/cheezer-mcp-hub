@@ -1,0 +1,11 @@
+{
+  "name": "ZilloData",
+  "description": "U.S. home data from Zillow listings: records by address or zpid, Zestimates and listing search.",
+  "publisher": "ZilloData",
+  "website": "https://zillodata.com/ai-agents/",
+  "repository": "https://github.com/zillodata/zillow-mcp-server",
+  "url": "https://api.zillodata.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

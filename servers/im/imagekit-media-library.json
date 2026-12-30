@@ -1,0 +1,13 @@
+{
+  "name": "ImageKit Media Library",
+  "description": "Search, upload, sort, tag and share files in your ImageKit media library.",
+  "publisher": "ImageKit",
+  "website": "https://imagekit.io/docs/build-with-ai",
+  "repository": "https://github.com/imagekit-developer/skills",
+  "url": "https://imagekit.io/mcp/dam",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "ImageKit DAM. Official ImageKit media library server: search, upload, organize, tag, share and manage assets."
+}

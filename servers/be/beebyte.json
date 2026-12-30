@@ -1,0 +1,10 @@
+{
+  "name": "beebyte",
+  "description": "Look after the websites and servers you have at beebyte, a hosting company in Sweden.",
+  "publisher": "beebyte",
+  "website": "https://beebyte.se/",
+  "url": "https://mcp.beebyte.se/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

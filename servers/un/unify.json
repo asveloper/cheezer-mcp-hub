@@ -1,0 +1,23 @@
+{
+  "name": "Unify",
+  "description": "Find and enrich sales prospects and put them into outreach sequences in Unify.",
+  "publisher": "Unify",
+  "website": "https://www.unifygtm.com/",
+  "url": "https://mcp.unifygtm.com/mcp",
+  "category": "sales",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Unify API key",
+      "hint": "In Unify under Settings, Developers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

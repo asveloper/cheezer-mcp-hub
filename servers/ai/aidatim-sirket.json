@@ -1,0 +1,10 @@
+{
+  "name": "Aidatim Sirket",
+  "description": "Manage fees, payments, expenses and debts of apartment buildings in Turkey.",
+  "publisher": "aidatimdev",
+  "repository": "https://github.com/aidatimdev/gemini-extension",
+  "url": "https://mcp.aidatim.ai/sirket",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

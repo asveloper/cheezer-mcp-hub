@@ -1,0 +1,11 @@
+{
+  "name": "Castit Digital Signage",
+  "description": "Run your Castit digital signage: check screens, make slides from templates, schedule playlists.",
+  "publisher": "castitsignage",
+  "website": "https://castitsignage.com/resources/ai-connections",
+  "repository": "https://github.com/castitsignage/castit-mcp",
+  "url": "https://app.castit.nl/client-mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

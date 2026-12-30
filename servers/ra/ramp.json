@@ -1,0 +1,12 @@
+{
+  "name": "Ramp",
+  "description": "Analyze company spending and handle expenses, bills and approvals in Ramp.",
+  "publisher": "Ramp",
+  "website": "https://ramp.com/",
+  "url": "https://mcp.ramp.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "accounting, bookkeeping"
+}

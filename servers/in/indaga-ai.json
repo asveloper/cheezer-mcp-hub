@@ -1,0 +1,11 @@
+{
+  "name": "Indaga AI",
+  "description": "Ask about your DNA report from Indaga.",
+  "publisher": "Indaga AI",
+  "website": "https://indaga.ai/connect",
+  "repository": "https://github.com/indaga-ai/indaga-mcp",
+  "url": "https://app.indaga.ai/v1/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

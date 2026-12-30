@@ -1,0 +1,11 @@
+{
+  "name": "Mitratech Legal",
+  "description": "Work with matters, invoices and approvals of a legal department in Mitratech TeamConnect.",
+  "publisher": "Mitratech",
+  "website": "https://mitratech.com/",
+  "url": "https://api.aries.ai/api/v1/mcp/servers/2f45190d-044c-4a45-ac9b-93e10399a2e6",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

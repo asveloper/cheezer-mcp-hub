@@ -1,0 +1,11 @@
+{
+  "name": "TradeMap",
+  "description": "Follow stocks, prices and news of the Brazilian market in TradeMap.",
+  "publisher": "TradeMap",
+  "website": "https://trademap.com.br/",
+  "url": "https://mcp.trademap.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

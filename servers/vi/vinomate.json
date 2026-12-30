@@ -1,0 +1,10 @@
+{
+  "name": "VinoMate",
+  "description": "Ask which wine to choose and keep a list of the bottles in your cellar with VinoMate.",
+  "publisher": "VinoMate",
+  "website": "https://vinomate.ai/",
+  "url": "https://mcp.vinomate.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

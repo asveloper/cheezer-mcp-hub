@@ -1,0 +1,11 @@
+{
+  "name": "phishunt.io",
+  "description": "Check whether a web address is known for phishing and see new cases on phishunt.io.",
+  "publisher": "phishunt.io",
+  "website": "https://phishunt.io/",
+  "url": "https://mcp.phishunt.io/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Phishunt. Public phishing feed: suspicious/confirmed phishing URLs detected hourly. No auth, CC0."
+}

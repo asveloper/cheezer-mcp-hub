@@ -1,0 +1,10 @@
+{
+  "name": "OpenQuiz",
+  "description": "Learn words in more than 50 languages with cards and quizzes in OpenQuiz.",
+  "publisher": "OpenQuiz",
+  "website": "https://openquiz.ai/",
+  "url": "https://mcp.openquiz.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

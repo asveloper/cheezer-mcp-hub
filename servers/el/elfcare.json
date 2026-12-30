@@ -1,0 +1,10 @@
+{
+  "name": "Elfcare",
+  "description": "Read your health check results from Elfcare, such as blood tests and scans.",
+  "publisher": "Elfcare",
+  "website": "https://elf.care/",
+  "url": "https://patient.elf.care/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

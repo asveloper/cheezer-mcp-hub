@@ -1,0 +1,11 @@
+{
+  "name": "Haus",
+  "description": "See from experiments which of your ads really bring sales, in Haus. It only reads.",
+  "publisher": "Haus",
+  "website": "https://haus.io/",
+  "url": "https://mcp.haus.io/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

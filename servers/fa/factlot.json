@@ -1,0 +1,11 @@
+{
+  "name": "FactLot",
+  "description": "US & Houston CRE parcel facts (HCAD 2022-2026), TX tax math, and 26 deterministic calculators.",
+  "publisher": "FactLot",
+  "website": "https://factlot.com/",
+  "repository": "https://github.com/factlot/factlot-core",
+  "url": "https://api.factlot.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Replit",
+  "description": "Create beautiful apps and automations from natural language.",
+  "publisher": "Replit",
+  "repository": "https://github.com/replit/replit-gemini-extension",
+  "url": "https://mcp.replit.com/server/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 20
+}

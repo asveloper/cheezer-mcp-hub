@@ -1,0 +1,11 @@
+{
+  "name": "Gainsight Staircase AI",
+  "description": "Look up customer health, relationships and warning signs in Gainsight's Staircase AI.",
+  "publisher": "Gainsight",
+  "website": "https://www.gainsight.com/",
+  "url": "https://mcp.staircase.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

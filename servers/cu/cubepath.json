@@ -1,0 +1,11 @@
+{
+  "name": "CubePath",
+  "description": "Look after the cloud servers and dedicated servers you rent from CubePath in Spain and the US.",
+  "publisher": "CubePath",
+  "website": "https://cubepath.com/",
+  "url": "https://mcp.cubepath.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

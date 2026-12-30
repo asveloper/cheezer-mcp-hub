@@ -1,0 +1,11 @@
+{
+  "name": "Unwrap",
+  "description": "Search and analyze what customers say in tickets, reviews and surveys with Unwrap.",
+  "publisher": "Unwrap AI",
+  "website": "https://www.unwrap.ai/",
+  "url": "https://nlp.api.production.unwrap.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

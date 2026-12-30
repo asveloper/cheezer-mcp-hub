@@ -1,0 +1,12 @@
+{
+  "name": "GoodTherapy",
+  "description": "Find therapists in the U.S. and read mental health articles on GoodTherapy.",
+  "publisher": "GoodTherapy",
+  "website": "https://goodtherapy.org/",
+  "url": "https://www.goodtherapy.org/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "GoodTherapy. Search GoodTherapy therapists by description and browse GoodTherapy mental health articles."
+}

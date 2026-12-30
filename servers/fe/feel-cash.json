@@ -1,0 +1,11 @@
+{
+  "name": "Feel.cash",
+  "description": "Compare prices of U.S. stocks sold as tokens across issuers and blockchains. It only reads.",
+  "publisher": "Feel.cash",
+  "website": "https://feel.cash/agents",
+  "url": "https://api.feel.cash/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Feel tokenized stocks. Live buy and sell prices of tokenized US stocks compared across issuers and chains. Read-only."
+}

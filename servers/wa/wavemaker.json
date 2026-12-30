@@ -1,0 +1,11 @@
+{
+  "name": "Wavemaker",
+  "description": "Generate and edit images, video, music, voice, sound effects, ads and HTML5 banners.",
+  "publisher": "AdwaveInc",
+  "website": "https://wavemaker.io/",
+  "repository": "https://github.com/AdwaveInc/wavemaker-connectors",
+  "url": "https://api.wavemaker.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

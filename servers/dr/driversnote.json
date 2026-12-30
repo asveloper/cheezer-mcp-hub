@@ -1,0 +1,11 @@
+{
+  "name": "Driversnote",
+  "description": "Keep a log of the miles you drive for work in Driversnote.",
+  "publisher": "Driversnote",
+  "website": "https://driversnote.com/",
+  "url": "https://mcp.driversnote.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

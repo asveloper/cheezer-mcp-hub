@@ -1,0 +1,11 @@
+{
+  "name": "Fluid Attacks",
+  "description": "Look into the weak points Fluid Attacks found in your software and how to repair them.",
+  "publisher": "Fluid Attacks",
+  "website": "https://fluidattacks.com/",
+  "url": "https://app.fluidattacks.com/mcp/messages/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CurrencyTransfer",
+  "description": "Ask about your money transfers abroad and exchange rates at CurrencyTransfer.",
+  "publisher": "CurrencyTransfer",
+  "website": "https://currencytransfer.com/",
+  "url": "https://mcp.currencytransfer.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

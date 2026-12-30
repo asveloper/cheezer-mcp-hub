@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Docs Dunning",
+  "description": "Public, read-only search of the Kobana Dunning documentation. No sign-in.",
+  "publisher": "universokobana",
+  "website": "https://docs.dunning.kobana.com.br/en",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://docs.dunning.kobana.com.br/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

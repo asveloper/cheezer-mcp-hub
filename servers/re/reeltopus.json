@@ -1,0 +1,11 @@
+{
+  "name": "Reeltopus",
+  "description": "AI video studio agent: clip long videos, edit by chat, post everywhere, see what works. 60 tools.",
+  "publisher": "Reeltopus",
+  "website": "https://reeltopus.com/",
+  "repository": "https://github.com/reeltopus/agents",
+  "url": "https://reeltopus.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 1
+}

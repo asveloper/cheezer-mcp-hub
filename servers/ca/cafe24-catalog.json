@@ -1,0 +1,12 @@
+{
+  "name": "Cafe24 Catalog",
+  "description": "Search the goods of online shops in South Korea that are built with Cafe24.",
+  "publisher": "Cafe24",
+  "website": "https://cafe24.com/",
+  "url": "https://mcp-catalog.cafe24.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "e-commerce, ecommerce, online store"
+}

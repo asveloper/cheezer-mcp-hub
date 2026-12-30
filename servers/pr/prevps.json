@@ -1,0 +1,10 @@
+{
+  "name": "PreVPS",
+  "description": "Look after your Windows servers for Android emulators at the host PreVPS.",
+  "publisher": "PreVPS",
+  "website": "https://prevps.com/",
+  "url": "https://mcp.prevps.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

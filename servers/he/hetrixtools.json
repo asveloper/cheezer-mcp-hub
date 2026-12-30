@@ -1,0 +1,21 @@
+{
+  "name": "HetrixTools",
+  "description": "See whether your websites and servers are up and whether a blacklist names them, in HetrixTools.",
+  "publisher": "HetrixTools",
+  "website": "https://hetrixtools.net/",
+  "url": "https://mcp.hetrixtools.net/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "HetrixTools API key",
+      "hint": "At hetrixtools.com, on your account's page for API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

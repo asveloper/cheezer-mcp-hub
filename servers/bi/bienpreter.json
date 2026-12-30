@@ -1,0 +1,10 @@
+{
+  "name": "Bienprêter",
+  "description": "Keep an eye on the money you lend to French companies through Bienprêter.",
+  "publisher": "Bienprêter",
+  "website": "https://bienpreter.com/",
+  "url": "https://mcp.bienpreter.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Krobot",
+  "description": "Test demand and willingness to pay before you build; decide whether to keep funding, change or stop.",
+  "publisher": "Kromatic-Innovation",
+  "website": "https://kromatic.com/",
+  "repository": "https://github.com/Kromatic-Innovation/kromatic-mcp",
+  "url": "https://api.kromatic.com/mcp/krobot",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

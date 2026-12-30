@@ -1,0 +1,11 @@
+{
+  "name": "factoHR",
+  "description": "See the leave, attendance and birthdays of the staff in your company in factoHR.",
+  "publisher": "factoHR",
+  "website": "https://factohr.com/",
+  "url": "https://mcp.factohr.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

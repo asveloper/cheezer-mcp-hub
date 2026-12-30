@@ -1,0 +1,10 @@
+{
+  "name": "ESTI",
+  "description": "Find U.S. homes to renovate and sell, with the costs and likely profit, on ESTI.",
+  "publisher": "ESTI",
+  "website": "https://esti.com/",
+  "url": "https://mcp.esti.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Infolegale",
+  "description": "Check companies you deal with for fraud, debts and legal risks in Infolegale, from France.",
+  "publisher": "Infolegale",
+  "website": "https://infolegale.fr/",
+  "url": "https://mcp.infolegale.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

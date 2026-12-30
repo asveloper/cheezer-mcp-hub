@@ -1,0 +1,23 @@
+{
+  "name": "Klarefi",
+  "description": "AI intake agent that prepares complete, cited files. A person decides.",
+  "publisher": "jmqcooper-ai",
+  "website": "https://www.klarefi.com/",
+  "repository": "https://github.com/jmqcooper-ai/klarefi-mcp",
+  "url": "https://www.klarefi.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "klarefi_api_key",
+      "label": "Klarefi API key",
+      "hint": "Use a test key from Klarefi Settings → Developers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

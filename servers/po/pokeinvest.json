@@ -1,0 +1,11 @@
+{
+  "name": "PokeInvest",
+  "description": "Look up prices of Pokemon cards from real sales, by grade.",
+  "publisher": "PokeInvest",
+  "website": "https://www.pokeinvest.io/data-api",
+  "url": "https://www.pokeinvest.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "PokeInvest Pokemon card prices. Pokemon card prices from real sold listings: raw and every PSA, CGC, BGS and TAG grade."
+}

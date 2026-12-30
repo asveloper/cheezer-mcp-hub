@@ -1,0 +1,11 @@
+{
+  "name": "Ads Uploader for Meta Ads",
+  "description": "Create, change and report on Meta ads and upload many ads at once.",
+  "publisher": "Ads",
+  "website": "https://adsuploader.com/",
+  "repository": "https://github.com/adsuploader/meta-ads-mcp",
+  "url": "https://adsuploader.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

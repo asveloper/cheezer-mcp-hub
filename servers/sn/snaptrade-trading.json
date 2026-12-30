@@ -1,0 +1,12 @@
+{
+  "name": "SnapTrade Trading",
+  "description": "Preview, place and cancel orders at your broker through SnapTrade.",
+  "publisher": "SnapTrade",
+  "website": "https://snaptrade.com/",
+  "url": "https://agent.snaptrade.com/mcp/trading",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SnapTrade Trading. Preview, place and cancel brokerage orders with investor consent via SnapTrade."
+}

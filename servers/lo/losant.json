@@ -1,0 +1,11 @@
+{
+  "name": "Losant",
+  "description": "Connect machines and sensors in Losant, see what they measure and set what happens then.",
+  "publisher": "Losant",
+  "website": "https://losant.com/",
+  "url": "https://mcp.losant.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

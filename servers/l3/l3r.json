@@ -1,0 +1,12 @@
+{
+  "name": "L3R",
+  "description": "Look up US properties with their zoning, hazards and surroundings from public records.",
+  "publisher": "L3R",
+  "website": "https://3drights.com/",
+  "repository": "https://github.com/L3R-AI/l3r-mcp",
+  "url": "https://mcp.l3r.io/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "L3R. US property, city, energy, trade and economic data from official public records. No account needed."
+}

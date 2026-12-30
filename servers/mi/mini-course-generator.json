@@ -1,0 +1,13 @@
+{
+  "name": "Mini Course Generator",
+  "description": "Make and publish short interactive courses and quizzes and see how learners do.",
+  "publisher": "Mini Course Generator",
+  "website": "https://minicoursegenerator.com/",
+  "repository": "https://github.com/minicoursegenerator/mini-course-generator-mcp",
+  "url": "https://mcp.minicoursegenerator.com",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Mini Course Generator. Build, publish and track interactive micro-courses, quizzes and learner analytics."
+}

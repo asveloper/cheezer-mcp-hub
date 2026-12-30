@@ -1,0 +1,11 @@
+{
+  "name": "Avioverse",
+  "description": "Look up EASA, FAA and EMAR rules for aircraft and reports of faults in Avioverse. It only reads.",
+  "publisher": "Avioverse",
+  "website": "https://avioverse.aero/",
+  "url": "https://mcp.avioverse.aero/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Avioverse. EASA, FAA and EMAR rules, ADs, SIBs, TCDS and service difficulty reports; read-only; Avioverse Pro"
+}

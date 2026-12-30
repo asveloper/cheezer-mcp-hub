@@ -1,0 +1,11 @@
+{
+  "name": "Phonic",
+  "description": "Create and manage voice agents, discover voices, review conversations, and look up Phonic docs.",
+  "publisher": "Phonic-Co",
+  "website": "https://phonic.ai/",
+  "repository": "https://github.com/Phonic-Co/skills",
+  "url": "https://mcp.phonic.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

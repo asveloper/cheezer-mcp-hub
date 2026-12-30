@@ -1,0 +1,12 @@
+{
+  "name": "Pocket Informant",
+  "description": "Look up your events, tasks, notes and projects in Pocket Informant.",
+  "publisher": "Pocket Informant",
+  "website": "https://pocketinformant.com/",
+  "url": "https://mcp.pocketinformant.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "project management, to-do lists, todo"
+}

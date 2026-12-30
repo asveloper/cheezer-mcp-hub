@@ -1,0 +1,12 @@
+{
+  "name": "Swiss First Names",
+  "description": "Look up how many people in Switzerland have a first name and when it was popular.",
+  "publisher": "Opendata.ch",
+  "website": "https://vornamen.opendata.ch/",
+  "url": "https://vornamen.opendata.ch/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "First names in Switzerland. Official statistics of first names in Switzerland (BFS): people by year of birth, newborn rankings."
+}

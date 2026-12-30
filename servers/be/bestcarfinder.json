@@ -1,0 +1,12 @@
+{
+  "name": "BestCarFinder",
+  "description": "Match the cars at your dealership with what buyers are looking for and write them an offer.",
+  "publisher": "BestCarFinder",
+  "website": "https://www.bestcarfinder.com/dealers/ai-assistant",
+  "url": "https://www.bestcarfinder.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Car dealer AI: search inventory, match Car Wanted buyer requests, and draft private offers."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "DataForB2B",
+  "description": "Search and enrich B2B people & companies — 70+ filters (funding, linkedin, industry, country,).",
+  "publisher": "Eliott-89",
+  "website": "https://dataforb2b.ai/",
+  "repository": "https://github.com/Eliott-89/dataforb2b-gemini-cli-extension",
+  "url": "https://mcp.dataforb2b.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "dataforb2b_api_key",
+      "label": "Dataforb2b API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1,
+  "includeTools": ["search_natural_language", "enrich_profile", "enrich_company", "search_lookalike"]
+}

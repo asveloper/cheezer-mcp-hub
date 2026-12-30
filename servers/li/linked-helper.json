@@ -1,0 +1,22 @@
+{
+  "name": "Linked Helper",
+  "description": "Find customers on LinkedIn with planned campaigns and messages in Linked Helper.",
+  "publisher": "Linked Helper",
+  "website": "https://support.linkedhelper.com/hc/en-us/articles/41415594614930",
+  "url": "https://mcp.us1.cdb.linkedhelper.io/",
+  "category": "sales",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Linked Helper API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Linked Helper. LinkedIn automation for lead generation: manage campaigns, contacts and messages with Linked Helper."
+}

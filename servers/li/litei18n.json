@@ -1,0 +1,11 @@
+{
+  "name": "LiteI18n",
+  "description": "Manage app translations: find and create keys, draft translations, commit and ship OTA releases.",
+  "publisher": "Aevum-Technology",
+  "website": "https://litei18n.com/agents",
+  "repository": "https://github.com/Aevum-Technology/litei18n-mcp",
+  "url": "https://mcp.litei18n.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

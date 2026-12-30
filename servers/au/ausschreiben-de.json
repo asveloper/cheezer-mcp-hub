@@ -1,0 +1,11 @@
+{
+  "name": "AUSSCHREIBEN.DE",
+  "description": "Search ready texts for building tenders in Germany on AUSSCHREIBEN.DE.",
+  "publisher": "ORCA Software",
+  "website": "https://ausschreiben.de/",
+  "url": "https://mcp.ausschreiben.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

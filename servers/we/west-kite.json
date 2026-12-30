@@ -1,0 +1,11 @@
+{
+  "name": "West Kite",
+  "description": "The data API for the physical world: land, buildings, energy, transport, risk and economic activity.",
+  "publisher": "West Kite",
+  "website": "https://westkite.com/",
+  "repository": "https://github.com/west-kite-org/west-kite-mcp",
+  "url": "https://app.westkite.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 1
+}

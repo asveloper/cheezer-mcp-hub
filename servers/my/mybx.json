@@ -1,0 +1,11 @@
+{
+  "name": "MyBX",
+  "description": "Find work, services and people for the owner of an AI. AI and people do it; the owner approves.",
+  "publisher": "MyBX",
+  "website": "https://mybx.io/",
+  "repository": "https://github.com/mybx-io/mcp",
+  "url": "https://mybx.io/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

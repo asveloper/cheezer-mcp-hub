@@ -1,0 +1,10 @@
+{
+  "name": "SaaSFlow",
+  "description": "See the income, costs and plans of your subscription business in SaaSFlow.",
+  "publisher": "SaaSFlow",
+  "website": "https://saasflow.com/",
+  "url": "https://mcp.saasflow.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

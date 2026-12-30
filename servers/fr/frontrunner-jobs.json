@@ -1,0 +1,11 @@
+{
+  "name": "Frontrunner Jobs",
+  "description": "Search jobs from employers' own career pages in the U.S., Canada and India, or remote ones.",
+  "publisher": "Frontrunner Jobs",
+  "website": "https://jobsfrontrunner.com/jobs",
+  "url": "https://jobsfrontrunner.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Frontrunner Jobs. Search open jobs from employers' own career pages in the US, Canada, India and remote. No sign-in."
+}

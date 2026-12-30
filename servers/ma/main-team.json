@@ -1,0 +1,10 @@
+{
+  "name": "Main Team",
+  "description": "Connect an AI app to your own Main Team olympiad account: exam entries, fees, results, certificates, class lists, new students and country figures, with the skills that keep it safe.",
+  "publisher": "main-team-organisation",
+  "repository": "https://github.com/main-team-organisation/agent-kit",
+  "url": "https://mcp.main-team.org/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

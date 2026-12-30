@@ -1,0 +1,13 @@
+{
+  "name": "Mobilerun",
+  "description": "Operate Android phones and iPhones in the cloud from the chat: tap, type and open apps.",
+  "publisher": "Mobilerun",
+  "website": "https://docs.mobilerun.ai/",
+  "repository": "https://github.com/droidrun/mobilerun-mcp",
+  "url": "https://cloud.mobilerun.ai/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Mobilerun. Let AI agents control Android and iOS devices on Mobilerun Cloud: screen, input, apps, workflows."
+}

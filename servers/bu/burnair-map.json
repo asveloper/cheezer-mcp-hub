@@ -1,0 +1,11 @@
+{
+  "name": "burnair Map",
+  "description": "Plan paragliding flights with the burnair Map, from Switzerland.",
+  "publisher": "burnair",
+  "website": "https://burnair.cloud/",
+  "url": "https://mcp.burnair.cloud/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

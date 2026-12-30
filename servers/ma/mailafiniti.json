@@ -1,0 +1,11 @@
+{
+  "name": "MailAfiniti",
+  "description": "Read, sort and draft the email of your company at MailAfiniti, and send it once you approve.",
+  "publisher": "MailAfiniti",
+  "website": "https://mailafiniti.com/ai-apps",
+  "url": "https://mcp.mailafiniti.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MailAfiniti Email. Hosted business email MCP server with OAuth sign-in and human-in-the-loop send approval."
+}

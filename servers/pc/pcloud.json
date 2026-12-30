@@ -1,0 +1,11 @@
+{
+  "name": "pCloud",
+  "description": "Work with the files, photos and folders you keep in pCloud.",
+  "publisher": "pCloud",
+  "website": "https://pcloud.com/",
+  "url": "https://mcp.pcloud.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Easydo",
+  "description": "Send papers to be signed, edit them and see reports in Easydo, from Israel.",
+  "publisher": "Easydo",
+  "website": "https://easydo.co.il/",
+  "url": "https://mcp.easydo.co.il/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

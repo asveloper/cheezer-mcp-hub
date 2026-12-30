@@ -1,0 +1,12 @@
+{
+  "name": "Zambo",
+  "description": "Hand work between agents with receipts anyone can verify.",
+  "publisher": "zambodotdev",
+  "website": "https://zambo.dev/",
+  "repository": "https://github.com/zambodotdev/zambo-mcp",
+  "url": "https://zambo.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "aliases": ["zambo"],
+  "stars": 1
+}

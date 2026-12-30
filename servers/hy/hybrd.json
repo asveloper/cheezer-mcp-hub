@@ -1,0 +1,10 @@
+{
+  "name": "HYBRD",
+  "description": "See and plan your workouts in HYBRD, with health data from your watch.",
+  "publisher": "HYBRD",
+  "website": "https://hybrd.com/",
+  "url": "https://mcp.hybrd.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

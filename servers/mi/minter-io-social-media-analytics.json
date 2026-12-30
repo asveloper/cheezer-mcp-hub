@@ -1,0 +1,11 @@
+{
+  "name": "Minter.io Social Media Analytics",
+  "description": "Query your Minter.io social media analytics: Instagram, TikTok, X, Facebook, LinkedIn, Threads.",
+  "publisher": "minter-io",
+  "website": "https://minter.io/",
+  "repository": "https://github.com/minter-io/minterio-mcp-server",
+  "url": "https://minter.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

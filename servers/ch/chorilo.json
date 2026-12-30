@@ -1,0 +1,11 @@
+{
+  "name": "Chorilo",
+  "description": "Manage your choir's events, messages and sheet music in Chorilo.",
+  "publisher": "Chorilo",
+  "website": "https://www.chorilo.com/",
+  "url": "https://backend.chorilo.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Choir management for AI assistants: events, RSVP, announcements and sheet music of your choir."
+}

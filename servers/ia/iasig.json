@@ -1,0 +1,11 @@
+{
+  "name": "iAsig",
+  "description": "Compare car insurance for Moldova and prepare an order with iAsig.",
+  "publisher": "iAsig",
+  "website": "https://iasig.md/ai",
+  "url": "https://mcp.iasig.md/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "iAsig. Quote Moldovan RCA and Green Card car insurance; create unpaid orders the user pays on iasig.md."
+}

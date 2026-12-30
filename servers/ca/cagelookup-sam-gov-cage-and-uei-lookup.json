@@ -1,0 +1,23 @@
+{
+  "name": "CAGELookup SAM.gov CAGE and UEI Lookup",
+  "description": "SAM.gov CAGE code and UEI lookup, exclusions check and newly registered federal contractors.",
+  "publisher": "blureshot",
+  "website": "https://cagelookup.com/cage-code-api/",
+  "repository": "https://github.com/blureshot/cagelookup-mcp",
+  "url": "https://cagelookup.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it the free tools work with a daily limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

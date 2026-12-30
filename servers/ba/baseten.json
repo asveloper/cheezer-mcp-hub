@@ -1,0 +1,11 @@
+{
+  "name": "Baseten",
+  "description": "Manage the AI models you run on Baseten and their deployments.",
+  "publisher": "Baseten",
+  "website": "https://baseten.co/",
+  "url": "https://api.baseten.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

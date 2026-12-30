@@ -1,0 +1,12 @@
+{
+  "name": "Grovs",
+  "description": "Look after links into your mobile app and see which campaigns bring users in Grovs.",
+  "publisher": "Grovs",
+  "website": "https://grovs.io/",
+  "repository": "https://github.com/grovs-io/mcp",
+  "url": "https://mcp.grovs.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Grovs. Manage deep links, attribution, analytics, and campaigns on Grovs — open-source Branch alternative."
+}

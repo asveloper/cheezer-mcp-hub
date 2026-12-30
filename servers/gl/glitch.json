@@ -1,0 +1,10 @@
+{
+  "name": "Glitch",
+  "description": "Game marketing, Steam market research, analytics, creator campaigns and social content workflows for game developers.",
+  "publisher": "Glitch-Gaming-Platform",
+  "repository": "https://github.com/Glitch-Gaming-Platform/Glitch-MCP",
+  "url": "https://api.glitch.fun/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 6
+}

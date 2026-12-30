@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Website Screenshots",
+  "description": "Website screenshots: capture a public web page as PNG, JPEG or WebP, full page or window.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/websitescreenshots/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

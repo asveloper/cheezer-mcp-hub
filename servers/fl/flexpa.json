@@ -1,0 +1,11 @@
+{
+  "name": "Flexpa",
+  "description": "Gather your health records from doctors, hospitals and insurers and ask about them.",
+  "publisher": "Flexpa",
+  "website": "https://www.flexpa.com/",
+  "url": "https://api.flexpa.com/mcp/consent",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Flexpa patient records. Patient records from medical record systems, health insurers, and national exchanges.. medicine, healthcare"
+}

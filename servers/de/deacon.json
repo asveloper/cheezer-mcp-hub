@@ -1,0 +1,11 @@
+{
+  "name": "Deacon",
+  "description": "Your customers tell Deacon's chat what broke. Your coding agent reads it and fixes the code.",
+  "publisher": "heydeacon",
+  "website": "https://heydeacon.com/",
+  "repository": "https://github.com/heydeacon/skills",
+  "url": "https://heydeacon.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

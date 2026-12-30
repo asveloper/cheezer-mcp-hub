@@ -1,0 +1,13 @@
+{
+  "name": "AI Pricing Guru",
+  "description": "Work out what a job would cost with language models of different makers, by current prices.",
+  "publisher": "AI Pricing Guru",
+  "website": "https://www.aipricing.guru/",
+  "repository": "https://github.com/aumedia/aipricing-mcp",
+  "url": "https://www.aipricing.guru/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AI Pricing Guru. Estimate and compare AI model API costs from current, source-verified token prices. No auth."
+}

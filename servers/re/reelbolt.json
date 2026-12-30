@@ -1,0 +1,10 @@
+{
+  "name": "ReelBolt",
+  "description": "Connect your AI coding agent to ReelBolt and edit video with it: the platform's own tools (projects, files, edit timelines with accept, reject, undo, silence trim, render and fetch, the analysis anchors, screen pins, workflows and recipes.",
+  "publisher": "ReelBolt",
+  "repository": "https://github.com/ReelBolt/reelbolt-agent-plugin",
+  "url": "https://reelbolt.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

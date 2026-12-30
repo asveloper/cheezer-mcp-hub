@@ -1,0 +1,12 @@
+{
+  "name": "EmEditor Help",
+  "description": "Search the help pages of the text editor EmEditor.",
+  "publisher": "Emurasoft",
+  "website": "https://emeditor.com/",
+  "url": "https://help.emeditor.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Provides access to EmEditor help pages hosted on https://help.emeditor.com."
+}

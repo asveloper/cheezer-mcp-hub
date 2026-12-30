@@ -1,0 +1,12 @@
+{
+  "name": "Resend",
+  "description": "Send emails and manage domains, contacts and broadcasts in Resend.",
+  "publisher": "Resend",
+  "website": "https://resend.com/",
+  "url": "https://mcp.resend.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Resend. Send and receive emails, and manage contacts, broadcasts, templates, domains, and webhooks."
+}

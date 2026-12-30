@@ -1,0 +1,11 @@
+{
+  "name": "Atmet Chat",
+  "description": "Read and answer the WhatsApp chats of your business in Atmet Chat.",
+  "publisher": "Atmet",
+  "website": "https://atmet.app/",
+  "url": "https://mcp.atmet.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Atmet Chat for WhatsApp. Read and reply to your business WhatsApp chats, label them and send templates in Claude or ChatGPT."
+}

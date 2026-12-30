@@ -1,0 +1,11 @@
+{
+  "name": "SignWell",
+  "description": "Send documents to be signed with SignWell and see who has signed.",
+  "publisher": "SignWell",
+  "website": "https://signwell.com/",
+  "url": "https://mcp.signwell.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

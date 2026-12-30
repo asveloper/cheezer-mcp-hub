@@ -1,0 +1,12 @@
+{
+  "name": "BeReach",
+  "description": "Find people on LinkedIn who could buy from you, get their work emails and prepare first messages.",
+  "publisher": "BeReach",
+  "website": "https://bereach.ai/",
+  "repository": "https://github.com/bereach-ai/bereach-claude-plugin",
+  "url": "https://mcp.bereach.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Find the people who match your ideal customer, find work emails, and prepare first messages."
+}

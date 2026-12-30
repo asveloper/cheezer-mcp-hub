@@ -1,0 +1,10 @@
+{
+  "name": "Supraise Shopping",
+  "description": "Compare prices at Amazon, Walmart, Target and others, find gifts and check out.",
+  "publisher": "Supraise",
+  "website": "https://supraise.com/",
+  "url": "https://supraise.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

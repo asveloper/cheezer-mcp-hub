@@ -1,0 +1,10 @@
+{
+  "name": "OpenMarket",
+  "description": "Follow stocks, crypto and currencies on charts in OpenMarket, set alerts and trade.",
+  "publisher": "OpenMarket",
+  "website": "https://openmarket.xyz/",
+  "url": "https://mcp.openmarket.xyz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

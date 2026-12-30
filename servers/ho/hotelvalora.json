@@ -1,0 +1,11 @@
+{
+  "name": "HotelVALORA",
+  "description": "Institutional hotel valuations in seconds: NOI/cap rate, USALI P&L, IRR/MOIC, markets, compsets.",
+  "publisher": "HotelVALORA",
+  "website": "https://www.hotelvalora.com/ai",
+  "repository": "https://github.com/HotelVALORA/hotelvalora-mcp",
+  "url": "https://www.hotelvalora.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

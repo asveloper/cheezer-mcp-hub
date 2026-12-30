@@ -1,0 +1,11 @@
+{
+  "name": "Vaaya",
+  "description": "Pay for more than 4,400 paid services from one prepaid balance with spending limits.",
+  "publisher": "Vaaya",
+  "website": "https://vaaya.ai/",
+  "repository": "https://github.com/vaaya-ai/vaaya-mcp",
+  "url": "https://vaaya.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 46
+}

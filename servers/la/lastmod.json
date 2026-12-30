@@ -1,0 +1,11 @@
+{
+  "name": "Lastmod",
+  "description": "Proof layer for websites: opportunities, tasks, results. Read-only by default.",
+  "publisher": "Lastmod",
+  "website": "https://www.lastmod.ai/en/connect-ai-assistant",
+  "repository": "https://github.com/lastmodai/plugins",
+  "url": "https://api.lastmod.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Dataflows SMS",
+  "description": "Send, schedule and track business SMS from your DataFlows account: single texts, contact group campaigns, cost previews, delivery status, replies and usage.",
+  "publisher": "dataflows-au",
+  "repository": "https://github.com/dataflows-au/dataflows-sms-gemini",
+  "url": "https://sms.dataflows.com.au/mcp/gemini",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

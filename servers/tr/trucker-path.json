@@ -1,0 +1,11 @@
+{
+  "name": "Trucker Path",
+  "description": "Find truck routes, stops, parking and fuel in North America with Trucker Path.",
+  "publisher": "Trucker Path",
+  "website": "https://truckerpath.com/",
+  "url": "https://mcp.truckerpath.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

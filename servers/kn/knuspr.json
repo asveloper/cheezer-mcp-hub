@@ -1,0 +1,11 @@
+{
+  "name": "Knuspr",
+  "description": "Find groceries at the online supermarket Knuspr in Germany and fill your cart.",
+  "publisher": "Rohlik Group",
+  "website": "https://knuspr.de/",
+  "url": "https://mcp.knuspr.de/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

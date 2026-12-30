@@ -1,0 +1,25 @@
+{
+  "name": "coss.com",
+  "description": "Send email, SMS and login codes and use signatures, forms and booking from coss.com.",
+  "publisher": "coss.com",
+  "website": "https://coss.com/",
+  "repository": "https://github.com/cosscom/coss-mcp",
+  "url": "https://api.coss.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "coss.com API key",
+      "hint": "Use a development key (coss_test_) unless you need production data.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "coss.com. Email, SMS, one-time codes, e-signatures, forms, scheduling, webhooks and risk checks from coss.com.. e-signature, electronic signature"
+}

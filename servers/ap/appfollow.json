@@ -1,0 +1,11 @@
+{
+  "name": "AppFollow",
+  "description": "Read and answer reviews of your mobile app and see how people find it in AppFollow.",
+  "publisher": "AppFollow",
+  "website": "https://appfollow.io/",
+  "url": "https://mcp.appfollow.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

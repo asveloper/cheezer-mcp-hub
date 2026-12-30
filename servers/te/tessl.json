@@ -1,0 +1,11 @@
+{
+  "name": "Tessl",
+  "description": "Look after the rules, docs and skills that coding assistants in your team follow, in Tessl.",
+  "publisher": "Tessl",
+  "website": "https://tessl.io/",
+  "url": "https://mcp.tessl.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

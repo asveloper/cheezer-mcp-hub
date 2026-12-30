@@ -1,0 +1,12 @@
+{
+  "name": "Cronitor",
+  "description": "Manage monitors for jobs, uptime and sites, issues and status pages in Cronitor.",
+  "publisher": "Cronitor",
+  "website": "https://cronitor.io/",
+  "url": "https://cronitor.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Cronitor. Manage Cronitor monitors, issues, status pages, and metrics for jobs, uptime, and sites.. monitoring, observability"
+}

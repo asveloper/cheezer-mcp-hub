@@ -1,0 +1,12 @@
+{
+  "name": "SignalBeam Careers Directory",
+  "description": "Match public employer domains to reviewed Greenhouse, Ashby and Lever careers links. No job counts.",
+  "publisher": "danhper",
+  "website": "https://hiring.signalbeam.dev/",
+  "repository": "https://github.com/danhper/company-hiring-signals",
+  "url": "https://hiring.signalbeam.dev/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["find_careers_pages"]
+}

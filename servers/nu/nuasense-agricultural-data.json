@@ -1,0 +1,11 @@
+{
+  "name": "NuaSense Agricultural Data",
+  "description": "East African agriculture: fertilizer and crop prices, satellite demand, news, farm sensors.",
+  "publisher": "NuaSense",
+  "website": "https://nuasense.com/",
+  "repository": "https://github.com/nuasense/skills",
+  "url": "https://mcp.nuasense.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

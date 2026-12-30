@@ -1,0 +1,10 @@
+{
+  "name": "Manual.ly",
+  "description": "Find the user manual of a device by brand or model on Manual.ly.",
+  "publisher": "Manual.ly",
+  "website": "https://manual.ly/",
+  "url": "https://mcp.manual.ly/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "httpSMS",
+  "description": "Send and read text messages through your own Android phone with httpSMS.",
+  "publisher": "httpSMS",
+  "website": "https://httpsms.com/",
+  "url": "https://mcp.httpsms.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

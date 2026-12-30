@@ -1,0 +1,12 @@
+{
+  "name": "OutboundSync",
+  "description": "See how your outreach tools and your CRM exchange data in OutboundSync.",
+  "publisher": "OutboundSync",
+  "website": "https://outboundsync.com/",
+  "repository": "https://github.com/outboundsync/mcp",
+  "url": "https://mcp.outboundsync.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OutboundSync. OutboundSync API v1 tools: status, outreach, observability, and writes."
+}

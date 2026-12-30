@@ -1,0 +1,157 @@
+{
+  "name": "Phoenix by Arize",
+  "description": "Work with Phoenix, the open source watch over AI apps: traces, prompts, datasets and experiments.",
+  "publisher": "Arize AI",
+  "website": "https://phoenix.arize.com/",
+  "repository": "https://github.com/Arize-ai/phoenix",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "phoenix_endpoint",
+      "label": "Address of your Phoenix",
+      "hint": "Such as https://app.phoenix.arize.com/s/example.",
+      "secret": false,
+      "in": "env",
+      "variable": "PHOENIX_ENDPOINT"
+    },
+    {
+      "id": "phoenix_api_key",
+      "label": "Phoenix API key",
+      "hint": "In Phoenix under Settings.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "PHOENIX_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 12869,
+  "searchText": "monitoring, observability",
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@arizeai/phoenix-mcp",
+      "version": "4.3.20",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "node",
+    "args": ["{code}/node_modules/@arizeai/phoenix-mcp/build/index.js"],
+    "env": {
+      "PHOENIX_DISCOVER_CONFIG": "false"
+    },
+    "lives": false,
+    "bytes": 122667008
+  },
+  "tools": [
+    {
+      "name": "list-prompts",
+      "description": "Get a list of all the prompts. Prompts (templates, prompt templates) are versioned templates for input messages to an LLM. Each prompt includes both the input messages, but also the model and…"
+    },
+    {
+      "name": "get-prompt",
+      "description": "Get a prompt using a single MCP-native interface. Provide a prompt identifier to fetch the latest version, or add a tag or versionId to select a specific version. Example usage: Get prompt…"
+    },
+    {
+      "name": "get-latest-prompt",
+      "description": "Get the latest version of a prompt. Returns the prompt version with its template, model configuration, and invocation parameters. Example usage: Get the latest version of a prompt named…"
+    },
+    {
+      "name": "get-prompt-by-identifier",
+      "description": "Get a prompt's latest version by its identifier (name or ID). Returns the prompt version with its template, model configuration, and invocation parameters. Example usage: Get the latest version of a…"
+    },
+    {
+      "name": "get-prompt-version",
+      "description": "Get a specific version of a prompt using its version ID. Returns the prompt version with its template, model configuration, and invocation parameters. Example usage: Get a specific prompt version…"
+    },
+    {
+      "name": "upsert-prompt",
+      "description": "Create or update a prompt with its template and configuration. Creates a new prompt and its initial version with specified model settings. Example usage: Create a new prompt named 'email_generator'…"
+    },
+    {
+      "name": "list-prompt-versions",
+      "description": "Get a list of all versions for a specific prompt. Returns versions with pagination support. Example usage: List all versions of a prompt named 'article-summarizer' Expected return: Array of prompt…"
+    },
+    {
+      "name": "get-prompt-version-by-tag",
+      "description": "Get a prompt version by its tag name. Returns the prompt version with its template, model configuration, and invocation parameters. Example usage: Get the 'production' tagged version of prompt…"
+    },
+    {
+      "name": "list-prompt-version-tags",
+      "description": "Get a list of all tags for a specific prompt version. Returns tag objects with pagination support. Example usage: List all tags associated with prompt version 'promptversionid1234' Expected return…"
+    },
+    {
+      "name": "add-prompt-version-tag",
+      "description": "Add a tag to a specific prompt version. The operation returns no content on success (204 status code). Example usage: Tag prompt version 'promptversionid1234' with the name 'production' Expected…"
+    },
+    {
+      "name": "list-experiments-for-dataset",
+      "description": "Get a list of all the experiments run on a given dataset. Experiments are collections of experiment runs, each experiment run corresponds to a single dataset example. The dataset example is passed to…"
+    },
+    {
+      "name": "get-experiment-by-id",
+      "description": "Get an experiment by its ID. The tool returns experiment metadata in the first content block and a JSON object with the experiment data in the second. The experiment data contains both the results of…"
+    },
+    {
+      "name": "list-datasets",
+      "description": "Get a list of all datasets. Datasets are collections of 'dataset examples' that each example includes an input, (expected) output, and optional metadata. They are primarily used as inputs for…"
+    },
+    {
+      "name": "get-dataset",
+      "description": "Get dataset metadata by name or ID. Example usage: Show me the dataset \"my-dataset\" Expected return: A dataset object with metadata and version information."
+    },
+    {
+      "name": "get-dataset-examples",
+      "description": "Get examples from a dataset. Dataset examples are an array of objects that each include an input, (expected) output, and optional metadata. These examples are typically used to represent input to an…"
+    },
+    {
+      "name": "get-dataset-experiments",
+      "description": "List experiments run on a dataset. Example usage: Show me all experiments run on dataset RGF0YXNldDox Expected return: Array of experiment objects with metadata."
+    },
+    {
+      "name": "add-dataset-examples",
+      "description": "Add examples to an existing dataset. This tool adds one or more examples to an existing dataset. Each example includes an input, output, and metadata. The metadata will automatically include…"
+    },
+    {
+      "name": "list-projects",
+      "description": "Get a list of all projects. Projects are containers for organizing traces, spans, and other observability data. Each project has a unique name and can contain traces from different applications or…"
+    },
+    {
+      "name": "get-project",
+      "description": "Get a project by name or ID. Example usage: Show me the project \"default\" Expected return: A single project object with metadata."
+    },
+    {
+      "name": "list-traces",
+      "description": "List traces for a project. This tool groups project spans into traces and returns the newest traces first. Example usage: Show me the last 10 traces for project \"default\" Show me recent traces from…"
+    },
+    {
+      "name": "get-trace",
+      "description": "Get a single trace by its exact trace ID within a project. Example usage: Show me trace \"abc123def456\" from project \"default\" Expected return: A trace object with all spans that belong to the trace."
+    },
+    {
+      "name": "get-spans",
+      "description": "Get spans from a project with filtering criteria. Spans represent individual operations or units of work within a trace. They contain timing information, attributes, and context about the operation…"
+    },
+    {
+      "name": "get-span-annotations",
+      "description": "Get span annotations for a list of span IDs. Span annotations provide additional metadata, scores, or labels for spans. They can be created by humans, LLMs, or code and help in analyzing and…"
+    },
+    {
+      "name": "list-sessions",
+      "description": "List sessions for a project. Sessions represent conversation flows grouped across traces. Example usage: Show me the last 10 sessions for project \"default\" Expected return: Array of session objects…"
+    },
+    {
+      "name": "get-session",
+      "description": "Get a single session by GlobalID or user-provided session_id. Example usage: Show me session \"chat-123\" Expected return: A session object and, optionally, its annotations."
+    },
+    {
+      "name": "list-annotation-configs",
+      "description": "List Phoenix annotation configs. Annotation configs define the available human or automated labels, scores, and freeform annotation types. Example usage: Show me all annotation configs Expected…"
+    },
+    {
+      "name": "phoenix-support",
+      "description": "Get help with Phoenix and OpenInference. - Tracing AI applications via OpenInference and OpenTelemetry - Phoenix datasets, experiments, and prompt management - Phoenix evals and annotations Use this…"
+    }
+  ]
+}

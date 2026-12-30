@@ -1,0 +1,11 @@
+{
+  "name": "GIS Cloud",
+  "description": "Work with maps, map data, spatial analysis and field forms in GIS Cloud.",
+  "publisher": "GIS Cloud",
+  "website": "https://www.giscloud.com/",
+  "url": "https://mcp.giscloud.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

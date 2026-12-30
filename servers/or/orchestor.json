@@ -1,0 +1,11 @@
+{
+  "name": "Orchestor",
+  "description": "Generate images, video, and audio with Orchestor.",
+  "publisher": "Orchestor",
+  "website": "https://www.orchestor.io/",
+  "repository": "https://github.com/orchestor-inc/orchestor-plugin",
+  "url": "https://mcp.orchestor.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Barcode Report",
+  "description": "Look up over 500 million barcodes and make your own.",
+  "publisher": "Barcode Report",
+  "website": "https://barcodereport.com/",
+  "url": "https://barcodereport.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Barcode Report API key",
+      "hint": "Without a key: 10 lookups/day + unlimited free barcode generation & validation. Free key (100/mo): barcodereport.com/register.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Barcode Report. Look up 500M+ UPC, EAN & ISBN barcodes, test coverage, and generate PNG/SVG barcodes. Free to try."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CoverPin",
+  "description": "See the companies you own with their filings, licenses, owners and taxes in CoverPin.",
+  "publisher": "CoverPin",
+  "website": "https://coverpin.com/",
+  "url": "https://mcp.coverpin.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CoverPin. Read-only access to your CoverPin entities, filings, licenses, owners and tax data."
+}

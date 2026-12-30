@@ -1,0 +1,13 @@
+{
+  "name": "MentorCruise",
+  "description": "Find a mentor, apply and book sessions on MentorCruise.",
+  "publisher": "MentorCruise",
+  "website": "https://mentorcruise.com/",
+  "repository": "https://github.com/mentorcruise/web",
+  "url": "https://mentorcruise.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "MentorCruise. Search mentors, apply after email verify, book and pay from MentorCruise credits."
+}

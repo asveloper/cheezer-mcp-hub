@@ -1,0 +1,25 @@
+{
+  "name": "AcesAPI",
+  "description": "Look up tennis matches of men and women since 2007, rankings and how two players did against each other.",
+  "publisher": "AcesAPI",
+  "website": "https://acesapi.com/",
+  "repository": "https://github.com/sports-data-hq/tennis-mcp-server",
+  "url": "https://mcp.acesapi.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AcesAPI API key",
+      "hint": "Your AcesAPI API key. Get a free key (500 credits every month) at acesapi.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "AcesAPI. Tennis data and odds API (AcesAPI): 15 tools over REST and MCP, 500 free credits a month."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Wayline",
+  "description": "Work with requests from tenants and from people who want to rent your flats, in Wayline.",
+  "publisher": "Wayline",
+  "website": "https://wayline.com/",
+  "url": "https://mcp.wayline.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

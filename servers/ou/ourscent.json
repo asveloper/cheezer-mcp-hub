@@ -1,0 +1,23 @@
+{
+  "name": "OurScent",
+  "description": "Look up 60,000 perfumes with notes and prices, also from a photo of the bottle.",
+  "publisher": "OurScent",
+  "website": "https://intelligence.ourscent.online/",
+  "url": "https://api.ourscent.online/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OurScent API key",
+      "hint": "Your OurScent Intelligence API key (os_live_… or os_test_…), from intelligence.ourscent.online/console.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "OurScent Intelligence. Perfume data and bottle-photo recognition: 60,000+ perfumes, Arabic names, notes, prices."
+}

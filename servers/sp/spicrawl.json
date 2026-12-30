@@ -1,0 +1,22 @@
+{
+  "name": "Spicrawl",
+  "description": "Any URL to Markdown or JSON, with JavaScript rendering and batch jobs.",
+  "publisher": "OfficialSpicrawl",
+  "website": "https://docs.spicrawl.com/",
+  "repository": "https://github.com/OfficialSpicrawl/agent-plugins",
+  "url": "https://mcp.spicrawl.com/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "spicrawl_mcp_bearer",
+      "label": "Spicrawl authorization header",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

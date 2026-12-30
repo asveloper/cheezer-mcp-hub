@@ -1,0 +1,11 @@
+{
+  "name": "AgileHero",
+  "description": "Work with the boards, roadmap, retros and wiki of your team in AgileHero.",
+  "publisher": "AgileHero",
+  "website": "https://agilehero.io/",
+  "url": "https://mcp.agilehero.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AgileHero. Agile project management over MCP: boards, epics, roadmap, retros, whiteboards, wiki, metrics"
+}

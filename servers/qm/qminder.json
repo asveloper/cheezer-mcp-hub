@@ -1,0 +1,11 @@
+{
+  "name": "Qminder",
+  "description": "See the queues, appointments and waiting times at your service desks in Qminder.",
+  "publisher": "Qminder",
+  "website": "https://qminder.com/",
+  "url": "https://mcp.qminder.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

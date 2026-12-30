@@ -1,0 +1,10 @@
+{
+  "name": "Everruns",
+  "description": "Use Everruns from your coding agent: build agents into Rust applications with the Framework, install Everruns on your own machines, hand tasks, build and test new ones, debug and evaluate them, ship them to Slack.",
+  "publisher": "Everruns",
+  "repository": "https://github.com/everruns/plugins",
+  "url": "https://app.everruns.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

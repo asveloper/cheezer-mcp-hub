@@ -1,0 +1,10 @@
+{
+  "name": "Mass Dynamics",
+  "description": "Look into your protein experiments and their results in Mass Dynamics.",
+  "publisher": "Mass Dynamics",
+  "website": "https://massdynamics.com/",
+  "url": "https://mcp-app.massdynamics.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

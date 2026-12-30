@@ -1,0 +1,11 @@
+{
+  "name": "Gildi",
+  "description": "Read a Discord server's Gildi setup and draft changes that you review and apply in the dashboard.",
+  "publisher": "Gildi",
+  "website": "https://gildi.gg/",
+  "repository": "https://github.com/Gildi-App/gildi-plugin",
+  "url": "https://gildi.gg/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

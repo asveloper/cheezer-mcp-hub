@@ -1,0 +1,11 @@
+{
+  "name": "Outset",
+  "description": "AI-moderated research platform: create and launch studies and query interview results.",
+  "publisher": "Outset",
+  "website": "https://outset.ai/",
+  "repository": "https://github.com/Outset-AI/outset-mcp",
+  "url": "https://api.outset.ai/mcp/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

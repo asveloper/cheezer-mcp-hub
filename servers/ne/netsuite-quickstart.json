@@ -1,0 +1,12 @@
+{
+  "name": "NetSuite QuickStart",
+  "description": "Work with the accounts, invoices and bills of a small business in NetSuite QuickStart.",
+  "publisher": "Oracle NetSuite",
+  "website": "https://www.netsuite.com/quickstart.shtml",
+  "url": "https://my.quickstartapi.netsuite.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "accounting, bookkeeping"
+}

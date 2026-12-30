@@ -1,0 +1,11 @@
+{
+  "name": "Timely",
+  "description": "See the hours your team worked and put them on projects in Timely.",
+  "publisher": "Timely",
+  "website": "https://timely.com/",
+  "url": "https://api.timely.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

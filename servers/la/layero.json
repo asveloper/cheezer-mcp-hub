@@ -1,0 +1,12 @@
+{
+  "name": "Layero",
+  "description": "Deploy and run websites on the Russian hosting service Layero.",
+  "publisher": "Layero",
+  "website": "https://docs.layero.ru/agents/",
+  "repository": "https://github.com/LayeroInfra/layero-agents",
+  "url": "https://mcp.layero.ru/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Layero. Deploy and operate sites on Layero — hosting with build servers in Russia: domains, env, Data API."
+}

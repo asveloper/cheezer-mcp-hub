@@ -1,0 +1,10 @@
+{
+  "name": "CraftNote",
+  "description": "Read the transcripts and summaries of your meetings and lectures in CraftNote.",
+  "publisher": "CraftNote",
+  "website": "https://craftnoteapp.com/",
+  "url": "https://mcp.craftnoteapp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

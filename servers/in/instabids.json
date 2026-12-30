@@ -1,0 +1,11 @@
+{
+  "name": "InstaBids",
+  "description": "AI-run marketplace for homeowners: describe a home job once, get written quotes on the same scope.",
+  "publisher": "InstaBids",
+  "website": "https://instabids.ai/developers",
+  "repository": "https://github.com/Instabidsai/instabids-claude-plugin",
+  "url": "https://instabids.ai/api/agent/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

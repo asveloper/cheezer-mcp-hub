@@ -1,0 +1,11 @@
+{
+  "name": "Pitchlane",
+  "description": "Create personalized video campaigns, add leads, approve a test video and render videos in Pitchlane.",
+  "publisher": "pitchlane-video",
+  "website": "https://pitchlane.com/",
+  "repository": "https://github.com/pitchlane-video/leadgen-skills",
+  "url": "https://mcp.pitchlane.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 2
+}

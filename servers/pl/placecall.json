@@ -1,0 +1,14 @@
+{
+  "name": "PlaceCall",
+  "description": "Have a U.S. business called to book a table, make an appointment or ask a question.",
+  "publisher": "VOYGR",
+  "website": "https://voygr.tech/",
+  "repository": "https://github.com/voygr-tech/placecall",
+  "url": "https://api.voygr.tech/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 128,
+  "searchText": "VOYGR PlaceCall: Make AI Phone Calls. AI phone calls to businesses in the US, UK, Canada, Australia and 26 more countries: book or ask."
+}

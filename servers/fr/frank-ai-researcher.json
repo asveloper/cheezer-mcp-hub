@@ -1,0 +1,12 @@
+{
+  "name": "Frank AI Researcher",
+  "description": "Let Frank interview your customers by voice and read what they said.",
+  "publisher": "Frank",
+  "website": "https://www.hifrank.ai/",
+  "repository": "https://github.com/nar-vardanyan/frank-mcp",
+  "url": "https://api.hifrank.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Frank AI Researcher. Frank AI Researcher (hifrank.ai): AI-moderated voice interviews with your own customers."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "BounceWatch",
+  "description": "See which companies raised money, are hiring or changed, as signals for your sales.",
+  "publisher": "BounceWatch",
+  "website": "https://bouncewatch.com/",
+  "url": "https://api.bouncewatch.com/api/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BounceWatch Signal Intelligence. Millions of dated buying and momentum signals: who raised, who's hiring, what changed and when"
+}

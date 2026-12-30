@@ -1,0 +1,11 @@
+{
+  "name": "Mylaw My",
+  "description": "Search Malaysian legislation, resolve citations and read exact sections.",
+  "publisher": "Aturio",
+  "website": "https://mylaw.my/",
+  "repository": "https://github.com/Aturio/aturio-readers",
+  "url": "https://mylaw.my/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

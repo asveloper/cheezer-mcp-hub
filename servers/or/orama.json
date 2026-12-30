@@ -1,0 +1,10 @@
+{
+  "name": "Orama",
+  "description": "See the bank balances of your company and what cash to expect in Orama, a tool in Spanish.",
+  "publisher": "Orama",
+  "website": "https://orama.ai/",
+  "url": "https://mcp.orama.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

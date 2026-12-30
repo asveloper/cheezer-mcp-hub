@@ -1,0 +1,11 @@
+{
+  "name": "Thunderbird Developer Docs",
+  "description": "Learn how to write add-ons for the mail program Thunderbird and work on its code.",
+  "publisher": "Thunderbird",
+  "website": "https://thunderbird.net/",
+  "url": "https://developer.thunderbird.net/~gitbook/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4
+}

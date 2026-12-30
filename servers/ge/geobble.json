@@ -1,0 +1,12 @@
+{
+  "name": "Geobble",
+  "description": "Make maps from your own data in Geobble, study them and publish them online.",
+  "publisher": "Geobble",
+  "website": "https://geobble.com/",
+  "repository": "https://github.com/giseity/geobble",
+  "url": "https://api.geobble.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Geobble. Geospatial workspace: manage sources and maps, run spatial analysis, and publish interactive maps"
+}

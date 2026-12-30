@@ -1,0 +1,10 @@
+{
+  "name": "Snaps",
+  "description": "Keep notes and spaces and read review reports in Snaps.",
+  "publisher": "josecvfg",
+  "repository": "https://github.com/josecvfg/snaps-agents",
+  "url": "https://mcp.snapsnotes.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

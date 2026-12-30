@@ -1,0 +1,23 @@
+{
+  "name": "Domain History Contact OSINT",
+  "description": "Domain History Lookup - WHOIS History + Past Owner Contacts.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/domain-history-contact-osint",
+  "repository": "https://github.com/AnshumanAtrey/domain-history-contact-osint",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/domain-history-contact-osint",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

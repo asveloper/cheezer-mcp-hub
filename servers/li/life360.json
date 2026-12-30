@@ -1,0 +1,11 @@
+{
+  "name": "Life360",
+  "description": "See where the members of your family are, as they share it in Life360. It only reads.",
+  "publisher": "Life360",
+  "website": "https://life360.com/",
+  "url": "https://mcp.life360.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

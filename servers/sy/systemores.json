@@ -1,0 +1,23 @@
+{
+  "name": "Systemores",
+  "description": "Check agents and MCP servers for security problems and write compliance reports.",
+  "publisher": "bobcar0",
+  "website": "https://audit.systemores.com/",
+  "repository": "https://github.com/bobcar0/systemores-plugin",
+  "url": "https://audit.systemores.com/api/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Token for Pro/Team cloud tools; 3 static auditors run free.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

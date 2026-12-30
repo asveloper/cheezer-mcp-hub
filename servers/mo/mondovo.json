@@ -1,0 +1,11 @@
+{
+  "name": "Mondovo",
+  "description": "Build, find, edit, and publish AI-generated websites in Mondovo.",
+  "publisher": "Mondovo",
+  "website": "https://app.mondovo.com/",
+  "repository": "https://github.com/Mondovo/claude-plugin",
+  "url": "https://app.mondovo.com/api/mcp/sites",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "getParkFlow",
+  "description": "Look after the parking places and passes of a building, office or lot in getParkFlow.",
+  "publisher": "getParkFlow",
+  "website": "https://www.getparkflow.app/ai",
+  "repository": "https://github.com/BTech-Development/getparkflow-mcp",
+  "url": "https://www.getparkflow.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "getParkFlow. Manage parking places, look up passes and preview lot changes with getParkFlow."
+}

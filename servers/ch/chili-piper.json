@@ -1,0 +1,12 @@
+{
+  "name": "Chili Piper",
+  "description": "Manage scheduling links, meetings, routing rules and teams in Chili Piper as its admin.",
+  "publisher": "Chili Piper",
+  "website": "https://chilipiper.com/",
+  "url": "https://fire.chilipiper.com/api/fire-edge/v1/org/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Chili Piper. Manage Chili Piper scheduling links, meetings, routing rules, and teams. Admin only. Experimental."
+}

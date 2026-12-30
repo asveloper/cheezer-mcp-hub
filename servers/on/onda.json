@@ -1,0 +1,11 @@
+{
+  "name": "Onda",
+  "description": "Find Reels of your rivals that many people watched, in Onda from Russia. Needs a paid plan.",
+  "publisher": "Onda",
+  "website": "https://getonda.ru/",
+  "url": "https://api.getonda.ru/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Onda. Your Onda account: Reels/YouTube hits, targets, transcripts. OAuth, paid plan required."
+}

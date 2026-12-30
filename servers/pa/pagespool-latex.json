@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Latex",
+  "description": "Hosted LaTeX: turn LaTeX code, a .tex file or a zipped project into a PDF, a résumé or a paper.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/latex/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

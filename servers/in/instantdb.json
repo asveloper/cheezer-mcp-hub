@@ -1,0 +1,11 @@
+{
+  "name": "InstantDB",
+  "description": "Create and change the database of an app you build with Instant.",
+  "publisher": "Instant",
+  "website": "https://instantdb.com/",
+  "url": "https://mcp.instantdb.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

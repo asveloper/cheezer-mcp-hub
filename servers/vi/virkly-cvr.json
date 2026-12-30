@@ -1,0 +1,12 @@
+{
+  "name": "Virkly CVR",
+  "description": "Look up Danish companies in the CVR register: owners, finances and bankruptcies.",
+  "publisher": "Virkly",
+  "website": "https://virkly.io/",
+  "repository": "https://github.com/virkly/virkly-mcp",
+  "url": "https://virkly.io/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Virkly CVR. Danish company data from CVR: lookup, search, owners, financials, bankruptcies, monitoring."
+}

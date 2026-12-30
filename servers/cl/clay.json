@@ -1,0 +1,11 @@
+{
+  "name": "Clay",
+  "description": "Find prospects, research companies and enrich contact lists in Clay.",
+  "publisher": "Clay",
+  "website": "https://clay.com/",
+  "url": "https://api.clay.com/v3/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

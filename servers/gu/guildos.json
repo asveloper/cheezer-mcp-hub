@@ -1,0 +1,11 @@
+{
+  "name": "GuildOS",
+  "description": "Manage the roster, raids, sign-ups and loot of a World of Warcraft guild.",
+  "publisher": "danielcosta42",
+  "website": "https://guildos.me/connect-ai",
+  "repository": "https://github.com/danielcosta42/guildos-ai",
+  "url": "https://guildos.me/api/v1/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

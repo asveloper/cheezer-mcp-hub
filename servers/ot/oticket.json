@@ -1,0 +1,10 @@
+{
+  "name": "OTicket",
+  "description": "Work with the tickets and guests of your events in OTicket from Brazil.",
+  "publisher": "OTicket",
+  "website": "https://oticket.com.br/",
+  "url": "https://mcp.oticket.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

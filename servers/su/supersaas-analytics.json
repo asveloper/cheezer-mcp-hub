@@ -1,0 +1,22 @@
+{
+  "name": "Supersaas Analytics",
+  "description": "Read-only, cookieless web analytics: traffic, sources, pages, Goals, Funnels and revenue per site.",
+  "publisher": "hafizjavaid",
+  "website": "https://supersaasanalytics.com/",
+  "repository": "https://github.com/hafizjavaid/supersaas-analytics-plugin",
+  "url": "https://supersaasanalytics.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "supersaas_api_key",
+      "label": "Supersaas Analytics API key",
+      "hint": "Create one in your Organization's Settings → API keys. It starts with ssa_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

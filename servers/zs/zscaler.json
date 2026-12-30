@@ -1,0 +1,1350 @@
+{
+  "name": "Zscaler",
+  "description": "See the access policies, users, devices and connection quality in your company's Zscaler.",
+  "publisher": "Zscaler",
+  "website": "https://www.zscaler.com/",
+  "repository": "https://github.com/zscaler/zscaler-mcp-server",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "zscaler_vanity_domain",
+      "label": "Zscaler vanity domain",
+      "hint": "The first part of your ZIdentity address, such as acme for acme.zslogin.net.",
+      "secret": false,
+      "in": "env",
+      "variable": "ZSCALER_VANITY_DOMAIN"
+    },
+    {
+      "id": "zscaler_client_id",
+      "label": "OneAPI client ID",
+      "hint": "In ZIdentity, under Integration, API clients.",
+      "secret": true,
+      "in": "env",
+      "variable": "ZSCALER_CLIENT_ID"
+    },
+    {
+      "id": "zscaler_client_secret",
+      "label": "OneAPI client secret",
+      "hint": "Shown once, when the client is made.",
+      "secret": true,
+      "in": "env",
+      "variable": "ZSCALER_CLIENT_SECRET"
+    },
+    {
+      "id": "zscaler_customer_id",
+      "label": "ZPA customer ID",
+      "hint": "Only for Zscaler Private Access.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ZSCALER_CUSTOMER_ID"
+    },
+    {
+      "id": "zcell_customer_id",
+      "label": "Cellular customer ID",
+      "hint": "Only for Zscaler Cellular.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ZCELL_CUSTOMER_ID"
+    },
+    {
+      "id": "zscaler_cloud",
+      "label": "Zscaler cloud",
+      "hint": "Only when yours is not the usual one, such as beta.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ZSCALER_CLOUD"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "stars": 57,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "zscaler-mcp",
+      "version": "0.15.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "zscaler-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 208539648
+  },
+  "tools": [
+    {
+      "name": "zeasm_list_findings",
+      "description": "List EASM findings for an organization. Read-only. Returns one triage row per finding (id, category, type, status, risk level/score, impacted asset, first/last seen) rather than the raw SDK record…",
+      "readOnly": true
+    },
+    {
+      "name": "zeasm_get_finding_details",
+      "description": "Get the full detail for one EASM finding. Read-only. Adds description, country, CISA/EPSS exploitation-likelihood signals, and scan provenance on top of the triage fields.",
+      "readOnly": true
+    },
+    {
+      "name": "zeasm_get_finding_evidence",
+      "description": "Get the scan evidence attributed to one EASM finding. Read-only. Returns the evidence content (the subset of scan output attributable to this finding) and its source_type. The content can be large…",
+      "readOnly": true
+    },
+    {
+      "name": "zeasm_get_finding_scan_output",
+      "description": "Get the complete scan output for one EASM finding. Read-only. Returns the full scan content and its source_type. The content can be large free-form scanner text and is preserved verbatim.",
+      "readOnly": true
+    },
+    {
+      "name": "zeasm_list_lookalike_domains",
+      "description": "List EASM lookalike domains for an organization. Read-only. Returns one triage row per detected lookalike/impersonation domain (the lookalike, the domain it impersonates, risk, registration state…",
+      "readOnly": true
+    },
+    {
+      "name": "zeasm_get_lookalike_domain",
+      "description": "Get full detail for one EASM lookalike domain. Read-only. Adds description, registrar/registrant + lifecycle dates, and remediation guidance on top of the triage fields. Look the domain up by its…",
+      "readOnly": true
+    },
+    {
+      "name": "zeasm_list_organizations",
+      "description": "List ZEASM organizations. Read-only. Returns one row per organization configured in the EASM Admin Portal, carrying just the id + name. Use the returned id as the org_id argument for…",
+      "readOnly": true
+    },
+    {
+      "name": "zcc_get_device_otp",
+      "description": "Get the OTP bundle for a ZCC device (logout / exit / uninstall / disable OTPs). Read-only (GET, no tenant mutation) but the returned values ARE sensitive short-lived credentials — treat them like…",
+      "readOnly": true
+    },
+    {
+      "name": "zcc_list_devices",
+      "description": "List ZCC enrolled devices (read-only). Each row is the full device record — identity, OS, agent version, registration state, assigned policy_name, ownership, hardware, VPN/tunnel state, and the…",
+      "readOnly": true
+    },
+    {
+      "name": "zcc_list_forwarding_profiles",
+      "description": "List ZCC forwarding profiles (by company). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zcc_list_trusted_networks",
+      "description": "List ZCC trusted networks (by company). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_anomaly_policies",
+      "description": "List Zscaler Cellular anomaly policies. Read-only. Returns one row per policy (id, name, type, enabled state, run status, applied SIM location groups, violation count) over a days lookback window…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_anomaly_policy_logs",
+      "description": "List the activity log for one Zscaler Cellular anomaly policy. Read-only. Returns the enable/disable/run history (status + message + timestamp) for the given policy_id.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_anomaly_policy_violations",
+      "description": "List the ICCIDs that violated a Zscaler Cellular anomaly policy. Read-only. Returns the policy rows carrying violation data over a days lookback window. Use zcell_list_iccid_violations to drill into…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_iccid_violations",
+      "description": "List the anomaly-policy violation events for one ICCID. Read-only. Returns the individual violation events (event type, zone, timestamp) attributed to iccid under policy_id, over a days lookback…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_audit_customers_search",
+      "description": "Search Zscaler Cellular audit-log entries over a lookback window. Read-only. Returns curated audit rows (who changed what, when, and the operation) over a days window, with optional…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_audit_metadata",
+      "description": "List the Zscaler Cellular audit filter vocabulary. Read-only. Returns the valid operation types and object types you can pass to zcell_list_audit_customers_search.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_get_customer_data_handling",
+      "description": "Get the logged-in Zscaler Cellular customer's profile and SIM totals. Read-only. Returns the customer record: identity, activation state, platform, configured regions, SIM counts, current usage, and…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_regions",
+      "description": "List the Zscaler Cellular regions available/configured for the customer. Read-only. Returns each region and whether it is configured.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_region_operational_status",
+      "description": "List Zscaler Cellular configured regions with their operational status. Read-only. Returns each configured region plus the broker-cluster (BC) and app-connector (AC) status blocks and the MAP A-C /…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_network_events",
+      "description": "Search Zscaler Cellular network/session events over a lookback window. Read-only. Returns curated event rows (timestamp, event, outcome, SIM/ICCID, country, carrier, RAT, IP) over a days window, with…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_sim_analytics_map",
+      "description": "List Zscaler Cellular SIM map points (dashboard lat/lng summary). Read-only. Returns SIM location points with their ICCIDs, IMSIs, and tags — the data that backs the fleet map. Optionally scope to…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_sim_analytics_summary",
+      "description": "List the Zscaler Cellular SIM status summary (total/used/active/inactive). Read-only. Returns the SIM-count breakdown for the tenant.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_sim_usage_by_country",
+      "description": "List Zscaler Cellular data usage grouped by country (top countries). Read-only. Returns the top countries by data usage over a days lookback window.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_sim_usage_by_day",
+      "description": "List Zscaler Cellular data usage per day over the window. Read-only. Returns one usage bucket per day over a days lookback window, optionally scoped to a single ICCID.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_sim_usage_by_sim",
+      "description": "List Zscaler Cellular data usage grouped by SIM (top SIMs). Read-only. Returns the top SIMs by data usage over a days lookback window.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_get_sim_details",
+      "description": "Get the full Zscaler Cellular record for one SIM by ICCID. Read-only. Returns the identifying, status, and device fields for the SIM (ICCID, IMSI/IMEI, status, network status, APN, IP, device, tags…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_sims",
+      "description": "Search the Zscaler Cellular SIM inventory with filters and pagination. Read-only (browses the inventory). Returns a page of curated SIM records plus the aggregate usage/pagination envelope. Filter by…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_sim_location_groups",
+      "description": "List Zscaler Cellular SIM location groups. Read-only. Returns one row per group (id, name, tracked ICCIDs). Use the returned id with zcell_get_sim_location_group for the geo-fence and linked-policy…",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_get_sim_location_group",
+      "description": "Get one Zscaler Cellular SIM location group. Read-only. Adds the geo-fence definition, linked anomaly policies, and the inside/outside ICCID membership buckets on top of the summary fields.",
+      "readOnly": true
+    },
+    {
+      "name": "zcell_list_tags",
+      "description": "List the Zscaler Cellular SIM tags defined for the customer. Read-only. Returns one row per tag (id, name, provenance). Use the returned tag id when assigning tags to SIMs.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_devices",
+      "description": "List active ZDX devices. Read-only. Returns one identifying row per device (id, hostname, owning user). Filter by email, user ID, MAC/IP, location/department/geo, and the since HOURS window. Use a…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_device",
+      "description": "Get one active ZDX device. Read-only. The ZDX SDK returns a single-element list; the device record is unwrapped and shaped to the identifying fields.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_departments",
+      "description": "List ZDX departments as curated id/name rows. Read-only. Use a returned id as the department_id scope filter on other ZDX tools. since is in HOURS (default 2h).",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_locations",
+      "description": "List ZDX locations as curated id/name rows. Read-only. Use a returned id as the location_id scope filter on other ZDX tools. since is in HOURS (default 2h).",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_analysis",
+      "description": "Get the status/result of a ZDX score analysis (full record). Read-only. Returns whether the analysis is still running or its results if complete. Start one with zdx_start_analysis.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_deeptrace_cloudpath",
+      "description": "Get the cloud-path (hop-by-hop network path) captured during a ZDX deep trace (curated, nested JSON). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_deeptrace_cloudpath_metrics",
+      "description": "Get cloud-path metrics captured during a ZDX deep trace (curated, nested time-series JSON). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_deeptrace_events",
+      "description": "Get the events captured during a ZDX deep trace (curated, nested JSON with ISO timestamps). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_deeptrace_health_metrics",
+      "description": "Get device health metrics captured during a ZDX deep trace (curated, nested time-series JSON). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_deeptrace_top_processes",
+      "description": "List the top processes captured during a ZDX deep trace (full records). Read-only. Returns the process groups captured during the session — useful for spotting resource-intensive processes impacting…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_deeptrace_webprobe_metrics",
+      "description": "Get web-probe metrics captured during a ZDX deep trace (curated, nested time-series JSON). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_cloudpath_probes",
+      "description": "List cloud-path probes for an app on a ZDX device (full records). Read-only. Call this BEFORE zdx_start_deeptrace to obtain the cloudpath_probe_id the deep-trace payload needs.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_web_probes",
+      "description": "List web probes for an app on a ZDX device (full records). Read-only. Call this BEFORE zdx_start_deeptrace to obtain the web_probe_id the deep-trace payload needs.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_application_metric",
+      "description": "Get ZDX performance metrics for one application (time-series). Read-only. Returns one series per metric (Page Fetch Time, DNS Time, availability), each with its datapoints over the since HOURS window…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_application",
+      "description": "Get the ZDX score for one application, with its most-impacted regions. Read-only. Returns the headline ZDX score plus the per-region impact breakdown for the since HOURS window (default 2h). Use…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_application_score_trend",
+      "description": "Get the ZDX score trend (over time) for one application. Read-only. Returns the score-over-time datapoints for the since HOURS window (default 2h) so the agent can reason about whether an app's…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_application_users",
+      "description": "List users/devices that accessed a ZDX application, as curated rows. Read-only. Returns one triage row per user (id, name, email, ZDX score). Filter by score_bucket (poor/okay/good)…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_application_user",
+      "description": "Get one user's ZDX detail for an application (per-device breakdown). Read-only. Returns the user's score plus the nested per-device metrics for the since HOURS window (default 2h). Use app_id from…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_alerts",
+      "description": "List ongoing ZDX alerts. Read-only. Returns one triage row per ongoing alert (id, rule, severity, type, start time, impacted-device count). Filter by location/department/geo and the since HOURS…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_alert",
+      "description": "Get one ZDX alert as a curated, agent-facing detail view. Read-only. Adds the impacted department / location / geolocation scope to the summary fields.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_alert_affected_devices",
+      "description": "List devices affected by a ZDX alert. Read-only. Returns one identifying row per affected device. Filter by location/department/geo, location groups, and the since HOURS window.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_applications",
+      "description": "List active ZDX applications. Read-only. Returns one row per application (id, name, ZDX score, impact signals). Filter by location/department/geo and the since HOURS window. Use a returned id with…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_device_deep_traces",
+      "description": "List deep-trace sessions for a ZDX device (full records). Read-only. Returns one row per trace (id, status, session name, app, ISO timestamps). Use a returned trace_id with the deep-trace…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_device_deep_trace",
+      "description": "Get one ZDX deep-trace session. Read-only. The SDK returns a single-element list; the trace record is unwrapped, timestamps ISO-normalized, and shaped to the identity fields.",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_historical_alerts",
+      "description": "List historical (ended) ZDX alerts. Read-only. Like zdx_list_alerts but for alert rules that have an Ended On date. since is in HOURS (default 2h, max 14 days = 336h).",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_list_software",
+      "description": "List the ZDX software inventory. Read-only. Returns one row per software title (key, name, vendor, version, install/user counts). Filter by location/department/geo/user/device. Use a returned…",
+      "readOnly": true
+    },
+    {
+      "name": "zdx_get_software_details",
+      "description": "Expand one ZDX software key into its per-user/device install rows. Read-only. Returns the users and devices that have the given software_key installed. Obtain the key from zdx_list_software.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_activation_status",
+      "description": "Get the current ZIA configuration activation status.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_advanced_settings",
+      "description": "Get the ZIA tenant-wide Advanced Settings object.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_atp_malware_policy",
+      "description": "Get the ZIA malware policy (file-handling toggles).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_atp_malware_inspection",
+      "description": "Get the ZIA malware inspection (traffic-direction toggles).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_atp_malware_protocols",
+      "description": "Get the ZIA malware protocol toggles (HTTP/FTP).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_malware_settings",
+      "description": "Get the ZIA 16-field malware threat-class settings block.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_atp_settings",
+      "description": "Get the ZIA tenant-wide ATP policy block.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_atp_security_exceptions",
+      "description": "Get the ZIA ATP security-exception bypass URL allowlist.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_atp_malicious_urls",
+      "description": "List the ZIA ATP malicious-URL denylist.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_auth_exempt_urls",
+      "description": "List the ZIA cookie-auth exempt URL list.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_cloud_app_control_actions",
+      "description": "List the available CAC actions for a category (and optional cloud apps).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_cloud_app_control_rules",
+      "description": "List ZIA Cloud App Control rules for a category.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_cloud_app_control_rule",
+      "description": "Get a single ZIA Cloud App Control rule by category + ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_cloud_app_policy",
+      "description": "List the ZIA policy-engine cloud-application catalog (Cloud App Control).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_cloud_app_ssl_policy",
+      "description": "List the ZIA policy-engine cloud-application catalog (SSL Inspection).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_cloud_firewall_dns_rules",
+      "description": "List ZIA Cloud Firewall DNS rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_cloud_firewall_dns_rule",
+      "description": "Get a single ZIA Cloud Firewall DNS rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_cloud_firewall_ips_rules",
+      "description": "List ZIA Cloud Firewall IPS rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_cloud_firewall_ips_rule",
+      "description": "Get a single ZIA Cloud Firewall IPS rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_cloud_firewall_rules",
+      "description": "List ZIA Cloud Firewall rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_cloud_firewall_rule",
+      "description": "Get a single ZIA Cloud Firewall rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_device_groups",
+      "description": "List ZIA device groups.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_devices",
+      "description": "List ZIA devices.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_devices_lite",
+      "description": "List ZIA devices via the lighter endpoint (id/name only).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_file_type_control_rules",
+      "description": "List ZIA File Type Control rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_file_type_categories",
+      "description": "List ZIA file-type categories usable in File Type Control rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_file_type_control_rule",
+      "description": "Get a single ZIA File Type Control rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_geo_search",
+      "description": "Resolve ZIA geo data by coordinates, by IP, or by city prefix (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_sandbox_quota",
+      "description": "Get the ZIA Sandbox API submission quota.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_sandbox_behavioral_analysis",
+      "description": "Get the ZIA Sandbox behavioral-analysis configuration.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_sandbox_file_hash_count",
+      "description": "Get the ZIA Sandbox custom file-hash blocklist usage/quota.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_sandbox_report",
+      "description": "Get the ZIA Sandbox detonation report for a file MD5 hash. The report contains content derived from the DETONATED SAMPLE — a file authored by a potentially hostile party — alongside Zscaler's…",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_gre_ranges",
+      "description": "List available ZIA GRE internal-IP ranges.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_gre_tunnels",
+      "description": "List ZIA GRE tunnels.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_gre_tunnel",
+      "description": "Get a single ZIA GRE tunnel by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_ip_destination_groups",
+      "description": "List ZIA IP destination groups.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_ip_destination_group",
+      "description": "Get a single ZIA IP destination group by ID with full members.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_ip_source_groups",
+      "description": "List ZIA IP source groups.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_ip_source_group",
+      "description": "Get a single ZIA IP source group by ID with its full member list.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_ips_signature_rules",
+      "description": "List ZIA custom IPS signature rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_ips_signature_rule",
+      "description": "Get a single ZIA custom IPS signature rule by ID with its body.",
+      "readOnly": true
+    },
+    {
+      "name": "get_zia_dlp_dictionaries",
+      "description": "Read ZIA DLP dictionaries: list all/lite, or fetch one by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zia_dlp_engines",
+      "description": "Read ZIA DLP engines: list all/lite, or fetch one by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zia_user_departments",
+      "description": "Read ZIA user departments: list with filters, or fetch one by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zia_user_groups",
+      "description": "Read ZIA user groups: fetch by ID, find by name, or list (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zia_users",
+      "description": "Read ZIA users: list with optional filters, or fetch one by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_locations",
+      "description": "List ZIA locations.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_location",
+      "description": "Get a single ZIA location by ID with its full configuration.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_location_groups",
+      "description": "List ZIA location groups.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_location_group",
+      "description": "Get a single ZIA location group by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_mobile_advanced_settings",
+      "description": "Get the ZIA Mobile Advanced Threat Settings object.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_network_app_groups",
+      "description": "List ZIA network application groups.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_network_app_group",
+      "description": "Get a single ZIA network application group by ID with members.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_network_apps",
+      "description": "List ZIA network applications (predefined + custom).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_network_app",
+      "description": "Get a single ZIA network application by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_network_services",
+      "description": "List ZIA network services. Use name for case-insensitive find-by-name.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_network_service",
+      "description": "Get a single ZIA network service by ID with its port definitions.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_network_svc_groups",
+      "description": "List ZIA network service groups.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_network_svc_group",
+      "description": "Get a single ZIA network service group by ID with members.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_rule_labels",
+      "description": "List ZIA rule labels.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_rule_label",
+      "description": "Get a single ZIA rule label by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_sandbox_rules",
+      "description": "List ZIA Sandbox rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_sandbox_rule",
+      "description": "Get a single ZIA Sandbox rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_shadow_it_apps",
+      "description": "List ZIA Shadow IT applications (analytics catalog).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_shadow_it_custom_tags",
+      "description": "List ZIA Shadow IT custom tags.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_ssl_inspection_rules",
+      "description": "List ZIA SSL Inspection rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_ssl_inspection_rule",
+      "description": "Get a single ZIA SSL Inspection rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_static_ips",
+      "description": "List ZIA static IPs.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_static_ip",
+      "description": "Get a single ZIA static IP by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_time_intervals",
+      "description": "List ZIA time intervals.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_time_interval",
+      "description": "Get a single ZIA time interval by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_url_categories",
+      "description": "List ZIA URL categories. Narrow the request — this response can be large. ASK THE USER FOR SCOPE BEFORE CALLING THIS UNFILTERED. This endpoint does not paginate: everything matching the request comes…",
+      "readOnly": true
+    },
+    {
+      "name": "zia_url_lookup",
+      "description": "Which category does a URL belong to? Use THIS for that question — default. Answers \"what category is twilio.com?\" directly: pass the URLs and get back Zscaler's classification for each, e.g. {\"url\"…",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_url_category",
+      "description": "Get a single ZIA URL category by ID (full detail).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_url_category_predefined",
+      "description": "Get a Zscaler-curated predefined URL category by ID or display name.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_url_filtering_rules",
+      "description": "List ZIA URL Filtering rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_url_filtering_rule",
+      "description": "Get a single ZIA URL Filtering rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_vpn_credentials",
+      "description": "List ZIA VPN credentials (PSK never returned).",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_vpn_credential",
+      "description": "Get a single ZIA VPN credential by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_web_dlp_rules",
+      "description": "List ZIA Web DLP rules.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_web_dlp_rules_lite",
+      "description": "List ZIA Web DLP rules via the lighter SDK endpoint.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_web_dlp_rule",
+      "description": "Get a single ZIA Web DLP rule by ID with member references.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_list_workload_groups",
+      "description": "List ZIA workload groups.",
+      "readOnly": true
+    },
+    {
+      "name": "zia_get_workload_group",
+      "description": "Get a single ZIA workload group by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zid_list_groups",
+      "description": "List ZIdentity groups. Read-only. Returns lean group summaries (id, name, description, dynamic flag, source IdP) rather than the full SDK group record. Pass name for a case-insensitive partial-name…",
+      "readOnly": true
+    },
+    {
+      "name": "zid_get_group",
+      "description": "Get one ZIdentity group by ID. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zid_search_groups",
+      "description": "Search ZIdentity groups by name (case-insensitive partial match). Read-only. Returns curated group summaries. An empty result means no group name contains this string — do not retry with split…",
+      "readOnly": true
+    },
+    {
+      "name": "zid_get_group_users",
+      "description": "List the users that belong to a ZIdentity group, by group ID. Read-only. Returns lean user summaries (id, login name, display name, primary email) for each member of the group.",
+      "readOnly": true
+    },
+    {
+      "name": "zid_get_group_users_by_name",
+      "description": "List the users in a ZIdentity group resolved by group name. Read-only. Resolves the group by case-insensitive partial name first, then returns the lean user summaries for the first matching group's…",
+      "readOnly": true
+    },
+    {
+      "name": "zid_list_users",
+      "description": "List ZIdentity users. Read-only. Returns lean user summaries (id, login name, display name, primary email) rather than the full SDK user record. Pass any of the *_name / email filters for a…",
+      "readOnly": true
+    },
+    {
+      "name": "zid_get_user",
+      "description": "Get one ZIdentity user by ID. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "zid_search_users",
+      "description": "Search ZIdentity users by name, login name, or email. Read-only. Case-insensitive partial match. Values containing '@' match email; otherwise login name then display name are tried. An empty result…",
+      "readOnly": true
+    },
+    {
+      "name": "zid_get_user_groups",
+      "description": "List the groups a ZIdentity user belongs to, by user ID. Read-only. Returns lean group summaries (id, name, description, dynamic flag, source IdP) for each of the user's group memberships.",
+      "readOnly": true
+    },
+    {
+      "name": "zid_get_user_groups_by_name",
+      "description": "List a ZIdentity user's group memberships, resolving the user by name. Read-only. Resolves the user by case-insensitive partial match (email when '@' present, else login then display name), then…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_cyber_incidents",
+      "description": "Get cyber-security incidents grouped by category. Read-only analytics. Groups incidents by one or more dimensions (default THREAT_CATEGORY_ID); multi-dimension groupings surface their breakdown under…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_cyber_incidents_by_location",
+      "description": "Get cyber-security incidents grouped by location (or app/user/department). Read-only analytics. One id/name/total row per location (or the chosen id-bearing dimension), useful for ranking which sites…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_cyber_incidents_daily",
+      "description": "Get the daily cyber-security incident trend over time. Read-only analytics. Groups incidents by day (categorize_by=TIME) so you can spot spikes across the window. Window must be a 7- or 14-day…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_cyber_incidents_by_threat_and_app",
+      "description": "Get cyber-security incidents correlated by threat category and application. Read-only analytics. Groups by THREAT_CATEGORY_ID × APP_ID so each top-level threat-category bucket carries its…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_firewall_by_action",
+      "description": "Get Zero Trust Firewall traffic grouped by action (allow/block). Read-only analytics. One row per action with its aggregated total — the allowed-vs-blocked split. Window must be a 7- or 14-day…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_firewall_by_location",
+      "description": "Get Zero Trust Firewall traffic grouped by location. Read-only analytics. One id/name/total row per location, for ranking which sites drive the most firewall traffic. Window must be a 7- or 14-day…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_firewall_network_services",
+      "description": "Get Zero Trust Firewall traffic grouped by network service. Read-only analytics. One row per network service (protocol/port) with its aggregated total. Window must be a 7- or 14-day historical…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_iot_device_stats",
+      "description": "Get IoT device statistics and classifications. Read-only analytics. A single current-state object: total/IoT/user/server/unclassified device counts plus a per-classification breakdown under entries…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_casb_app_report",
+      "description": "Get the CASB (Cloud Access Security Broker) SaaS-application usage report. Read-only analytics. One row per SaaS application with its aggregated usage total, for seeing which cloud apps are being…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_shadow_it_apps",
+      "description": "Get discovered Shadow IT applications with risk and usage detail. Read-only analytics. One row per unsanctioned/discovered app: category, risk index, sanctioned state, data volume, and user count. An…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_shadow_it_summary",
+      "description": "Get the aggregate Shadow IT summary dashboard. Read-only analytics. A single object with org-wide totals (apps, bytes, upload/download) plus breakdowns grouped by category and by risk index. Window…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_web_traffic_by_location",
+      "description": "Get web traffic aggregated per location. Read-only analytics. Each row is a location with its total transactions or bytes; pass include_trend=True for the per-location time-series under trend. Window…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_web_traffic_no_grouping",
+      "description": "Get overall web traffic volume with no grouping. Read-only analytics. Returns total organization traffic, optionally filtered by DLP engine or action (ALLOW/BLOCK), and optionally with an overall…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_web_protocols",
+      "description": "Get web traffic broken down by protocol (HTTP, HTTPS, SSL, …). Read-only analytics. One row per protocol with its aggregated total. Window must be a 7- or 14-day historical interval.",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_threat_super_categories",
+      "description": "Get threat super-categories (malware, phishing, spyware, …) from web traffic. Read-only analytics. One row per threat super-category with its aggregated total. An empty result means no threats were…",
+      "readOnly": true
+    },
+    {
+      "name": "zins_get_threat_class",
+      "description": "Get threat-class distribution (Virus/Spyware, Advanced, Behavioral). Read-only analytics. One row per threat class with its aggregated total. An empty result means no threats of these classes were…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_agent_groups",
+      "description": "List ZMS agent groups. Read-only. Returns one row per group (eyez_id, name, type, cloud provider, agent count, policy/tamper status). Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_agent_group_totp_secrets",
+      "description": "Get the TOTP secrets for a ZMS agent group (full record). Read-only API call, but the returned values ARE sensitive enrollment credentials — treat them like secrets. Keyed by eyez_id. Requires…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_agents",
+      "description": "List ZMS microsegmentation agents. Read-only. Returns one row per agent (eyez_id, name, connection status, version, OS, IP). Requires ZSCALER_CUSTOMER_ID. Use a returned eyez_id with the agent-group…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_agent_connection_status_statistics",
+      "description": "Get ZMS agent connection-status statistics (curated aggregate view). Read-only. Returns connected vs disconnected counts / percentages for fleet health. Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_agent_version_statistics",
+      "description": "Get ZMS agent version statistics (curated aggregate view). Read-only. Returns the distribution of agent software versions across the fleet — useful for spotting outdated agents. Requires…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_app_catalog",
+      "description": "List the ZMS application catalog. Read-only. Returns one row per discovered application (id, name, category) plus its nested port/protocol/process specs — useful for policy planning. Filter by…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_app_zones",
+      "description": "List ZMS app zones. Read-only. Returns one row per app zone (id, name, description, resource count). Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_nonces",
+      "description": "List ZMS enrollment nonces. Read-only. Returns one row per nonce (eyez_id, name, status, expiry). Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_nonce",
+      "description": "Get one ZMS nonce. Read-only. Keyed by eyez_id. The payload may carry sensitive enrollment data — handle accordingly. Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_policy_rules",
+      "description": "List ZMS microsegmentation policy rules. Read-only. Returns one row per rule (id, name, action, priority, enabled). Filter by name/action. fetch_all bypasses pagination — use sparingly. Requires…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_default_policy_rules",
+      "description": "List ZMS default policy rules. Read-only. The built-in default rules evaluated when no custom rule matches. Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_resource_groups",
+      "description": "List ZMS resource groups. Read-only. Returns one row per group (id, name, managed/unmanaged type, origin, member count, and CIDRs/FQDNs for unmanaged groups). Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_resource_group_members",
+      "description": "List the members of a ZMS resource group. Read-only. Returns one row per member workload. Obtain group_id from zms_list_resource_groups. Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_resource_group_protection_status",
+      "description": "Get the ZMS resource-group protection-status summary (aggregate view). Read-only. Returns protected vs unprotected group counts and percentage. Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_resources",
+      "description": "List ZMS resources (workloads). Read-only. Returns one row per workload (id, name, type, status, cloud provider/region, OS, IPs). Filter by name/status/type/provider/region/OS. Requires…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_resource_protection_status",
+      "description": "Get the ZMS resource protection-status summary (curated aggregate view). Read-only. Returns protected vs unprotected counts and protection percentage — microsegmentation coverage at a glance…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_get_metadata",
+      "description": "Get ZMS resource event metadata (full record). Read-only. Returns metadata about the resource-level events available in the deployment. Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_tag_namespaces",
+      "description": "List ZMS tag namespaces. Read-only. Top of the tag hierarchy (namespace -> key -> value). Returns one row per namespace (id, name, origin, key count). Requires ZSCALER_CUSTOMER_ID.",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_tag_keys",
+      "description": "List ZMS tag keys within a namespace. Read-only. Middle of the tag hierarchy. Returns one row per key (id, key_name, value count). Obtain namespace_id from zms_list_tag_namespaces. Requires…",
+      "readOnly": true
+    },
+    {
+      "name": "zms_list_tag_values",
+      "description": "List ZMS tag values for a key. Read-only. Bottom of the tag hierarchy. Returns one row per value (id, name). Needs the tag_id (from zms_list_tag_keys) and the namespace_origin (CUSTOM / EXTERNAL / ML…",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_app_protection_rules",
+      "description": "List ZPA app-protection (inspection) policy rules (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_app_protection_rule",
+      "description": "Get one ZPA app-protection (inspection) policy rule (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_forwarding_policy_rules",
+      "description": "List ZPA client forwarding policy rules (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_forwarding_policy_rule",
+      "description": "Get one ZPA client forwarding policy rule (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_isolation_policy_rules",
+      "description": "List ZPA isolation policy rules (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_isolation_policy_rule",
+      "description": "Get one ZPA isolation policy rule (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_access_policy_rules",
+      "description": "List ZPA access policy rules (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_access_policy_rule",
+      "description": "Get one ZPA access policy rule (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_timeout_policy_rules",
+      "description": "List ZPA timeout policy rules (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_timeout_policy_rule",
+      "description": "Get one ZPA timeout policy rule (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_app_connector_groups",
+      "description": "List ZPA app connector groups (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_app_connector_group",
+      "description": "Get one ZPA app connector group (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_app_connectors",
+      "description": "List ZPA app connectors with health/status (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_app_connector",
+      "description": "Get one ZPA app connector by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_application_segments",
+      "description": "List ZPA application segments. Each row is the full segment record with normalized highlights on top (ids, member domains/server groups, ports, and behavior toggles).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_application_segment",
+      "description": "Get one ZPA application segment.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_application_segments_ba",
+      "description": "List ZPA browser-access (clientless) application segments.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_application_segment_ba",
+      "description": "Get one ZPA browser-access application segment.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_application_segments_pra",
+      "description": "List ZPA privileged-remote-access application segments.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_application_segment_pra",
+      "description": "Get one ZPA privileged-remote-access application segment.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_application_servers",
+      "description": "List ZPA application servers (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_application_server",
+      "description": "Get one ZPA application server (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_ba_certificates",
+      "description": "List ZPA Browser Access certificates (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_ba_certificate",
+      "description": "Get one ZPA Browser Access certificate by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_app_protection_profile",
+      "description": "List ZPA App Protection (inspection) profiles, or filter by name (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_enrollment_certificate",
+      "description": "Read ZPA enrollment certificates: list all, or look one up by name or ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_isolation_profile",
+      "description": "List ZPA Cloud Browser Isolation (CBI) profiles, or filter by exact name (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_posture_profile",
+      "description": "List ZPA posture profiles, or look one up by ID or name (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_saml_attribute",
+      "description": "List ZPA SAML attributes, optionally scoped to a named IdP (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_scim_attribute",
+      "description": "List ZPA SCIM attributes for a named IdP, or fetch one by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_scim_group",
+      "description": "Fetch one ZPA SCIM group by ID, or list all groups under a named IdP (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_app_segments_by_type",
+      "description": "Retrieve ZPA application segments filtered by application type (read-only). application_type must be BROWSER_ACCESS, INSPECT, or SECURE_REMOTE_ACCESS.",
+      "readOnly": true
+    },
+    {
+      "name": "get_zpa_trusted_network",
+      "description": "List ZPA trusted networks, or look one up by ID or name (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_lss_configs",
+      "description": "List ZPA LSS configurations — what log feed streams where (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_lss_config",
+      "description": "Get one ZPA LSS configuration by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_lss_log_types",
+      "description": "List the human-readable LSS source log types ZPA supports (read-only catalog).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_lss_log_format",
+      "description": "Get the pre-built LSS log-format templates (csv/json/tsv) for a log type (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_lss_status_codes",
+      "description": "List ZPA LSS session status codes used in config filters (read-only catalog).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_lss_client_types",
+      "description": "List ZPA LSS client types for the current customer (read-only catalog).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_pra_credentials",
+      "description": "List ZPA PRA credentials (read-only). Secrets are never returned.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_pra_credential",
+      "description": "Get one ZPA PRA credential by ID (read-only). Secrets are never returned.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_pra_portals",
+      "description": "List ZPA PRA portals (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_pra_portal",
+      "description": "Get one ZPA PRA portal by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_provisioning_keys",
+      "description": "List ZPA provisioning keys of a given type (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_provisioning_key",
+      "description": "Get one ZPA provisioning key by ID and type (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_segment_groups",
+      "description": "List ZPA segment groups. Each row is the full segment-group record with normalized highlights (ids, enabled state, application-segment counts/ids, timestamps) on top.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_segment_group",
+      "description": "Get one ZPA segment group.",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_server_groups",
+      "description": "List ZPA server groups (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_server_group",
+      "description": "Get one ZPA server group (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_service_edge_groups",
+      "description": "List ZPA service edge groups (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_service_edge_group",
+      "description": "Get one ZPA service edge group (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_list_service_edges",
+      "description": "List individual ZPA Service Edges with health/status (read-only). Distinct from zpa_list_service_edge_groups (the parent group resource).",
+      "readOnly": true
+    },
+    {
+      "name": "zpa_get_service_edge",
+      "description": "Get one ZPA Service Edge by ID (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_public_account_details",
+      "description": "List ZTW public-cloud account details (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_get_discovery_settings",
+      "description": "Get ZTW workload-discovery settings (read-only singleton). Returns the decision-bearing knobs plus the full payload in settings.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_ip_destination_groups",
+      "description": "List ZTW IP destination groups. Use exclude_type to omit a group type (e.g. exclude DSTN_FQDN). Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_ip_destination_groups_lite",
+      "description": "List ZTW IP destination groups via the lighter SDK endpoint (read-only). Same records as ztw_list_ip_destination_groups; uses the lite endpoint.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_ip_groups",
+      "description": "List ZTW IP groups. search is a server-side substring match on the group name. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_ip_groups_lite",
+      "description": "List ZTW IP groups via the lighter SDK endpoint (read-only). Same records as ztw_list_ip_groups; uses the lite endpoint.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_ip_source_groups",
+      "description": "List ZTW IP source groups. search is a server-side substring match on the group name. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_ip_source_groups_lite",
+      "description": "List ZTW IP source groups via the lighter SDK endpoint (read-only). Same records as ztw_list_ip_source_groups; uses the lite endpoint.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_admins",
+      "description": "List ZTW admin users (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_roles",
+      "description": "List ZTW admin roles (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_network_service_groups",
+      "description": "List ZTW network service groups (read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_network_services",
+      "description": "List ZTW network services. Optionally filter by protocol or search. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "ztw_list_public_cloud_info",
+      "description": "List ZTW public-cloud account info (read-only).",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "US Flight Delays",
+  "description": "See from past US flights how often a late departure is made up by the time of arrival.",
+  "publisher": "gusgordon",
+  "repository": "https://github.com/gusgordon/flight-delay-recovery-mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "gusgordon/flight-delay-recovery-mcp",
+      "commit": "c2cc52f3f5c0392378546b6ace87cab0896b2503",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "python",
+    "args": ["src/flight_delay_recovery_mcp/server.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 43073536
+  },
+  "tools": [
+    {
+      "name": "compare_route_recovery",
+      "description": "Compare a direction, its reverse if recorded, and the US pool in 2026 Q3. Departure bands are inclusive minutes late. by_schedule includes early departures. Count arrivals no later than schedule plus…",
+      "readOnly": true
+    },
+    {
+      "name": "recovery_by_arrival_window",
+      "description": "Split one route by scheduled local arrival time in 2026 Q3. The first row is the daily total. Four six-hour windows follow. Departure bands are inclusive minutes late. by_schedule includes early…",
+      "readOnly": true
+    }
+  ]
+}

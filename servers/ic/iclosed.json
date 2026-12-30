@@ -1,0 +1,12 @@
+{
+  "name": "iClosed",
+  "description": "Look up the contacts, calls and deals of your sales team in iClosed.",
+  "publisher": "iClosed",
+  "website": "https://iclosed.io/",
+  "url": "https://mcp.iclosed.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "CRM"
+}

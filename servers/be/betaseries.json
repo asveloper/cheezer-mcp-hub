@@ -1,0 +1,11 @@
+{
+  "name": "BetaSeries",
+  "description": "Keep track of the TV series and films you watch on the French site BetaSeries.",
+  "publisher": "BetaSeries",
+  "website": "https://betaseries.com/",
+  "url": "https://mcp.betaseries.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

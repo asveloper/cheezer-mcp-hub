@@ -1,0 +1,10 @@
+{
+  "name": "Doctorita",
+  "description": "Find doctors and therapists in Israel whom people you trust recommend, at Doctorita.",
+  "publisher": "Doctorita",
+  "website": "https://doctorita.co.il/",
+  "url": "https://mcp.doctorita.co.il/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

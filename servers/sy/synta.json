@@ -1,0 +1,10 @@
+{
+  "name": "Synta",
+  "description": "Build and change n8n workflows by describing them, with Synta.",
+  "publisher": "Synta",
+  "website": "https://synta.io/",
+  "url": "https://mcp.synta.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

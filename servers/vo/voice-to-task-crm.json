@@ -1,0 +1,11 @@
+{
+  "name": "Voice To Task CRM",
+  "description": "Ask about your jobs, clients, follow-up tasks and unpaid invoices.",
+  "publisher": "adelyons-mcp",
+  "website": "https://mcp.adelyons.com/vtt",
+  "repository": "https://github.com/adelyons-mcp/voice-to-task-crm",
+  "url": "https://mcp.adelyons.com/vtt/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Autumn",
+  "description": "Manage billing and what your app's customers may use in Autumn.",
+  "publisher": "Autumn",
+  "website": "https://useautumn.com/",
+  "url": "https://mcp.useautumn.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Autumn. Manage Autumn billing and entitlements with an authenticated MCP client."
+}

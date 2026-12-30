@@ -1,0 +1,11 @@
+{
+  "name": "Quantral Stock Sentiment",
+  "description": "Read stock sentiment, with each source weighed by how often it was right.",
+  "publisher": "designbymaya",
+  "website": "https://quantral.com/",
+  "repository": "https://github.com/designbymaya/quantral-gemini-cli-extension",
+  "url": "https://app.quantral.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

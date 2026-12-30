@@ -1,0 +1,11 @@
+{
+  "name": "GOC",
+  "description": "Look after the appointments and patient files of your practice in GOC, from Argentina.",
+  "publisher": "GOC",
+  "website": "https://conectarit.com.ar/",
+  "url": "https://mcp.conectarit.com.ar/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Messari",
+  "description": "Look up crypto prices, news and research on Messari.",
+  "publisher": "Messari",
+  "website": "https://messari.io/",
+  "url": "https://mcp.messari.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

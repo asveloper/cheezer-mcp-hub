@@ -1,0 +1,11 @@
+{
+  "name": "Jinko",
+  "description": "Find and book flights, hotels and cars, even without fixed dates or a place in mind.",
+  "publisher": "Jinko",
+  "website": "https://gojinko.com/",
+  "url": "https://mcp.builders.gojinko.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Jinko Travel MCP for AI Agents. Explore fares without fixed dates or a destination. Book flights, hotels and cars via API or MCP.. travel, booking, trips"
+}

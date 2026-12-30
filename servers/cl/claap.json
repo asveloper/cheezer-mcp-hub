@@ -1,0 +1,14 @@
+{
+  "name": "Claap",
+  "description": "Ask about deals, calls and objections from the sales meetings recorded in Claap.",
+  "publisher": "Claap",
+  "website": "https://www.claap.io/",
+  "repository": "https://github.com/claap-app/claap-plugin",
+  "url": "https://api.claap.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 0,
+  "searchText": "Claap. Search and read calls, deals, contacts and emails in Claap, and update your workspace."
+}

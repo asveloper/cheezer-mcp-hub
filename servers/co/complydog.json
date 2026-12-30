@@ -1,0 +1,12 @@
+{
+  "name": "ComplyDog",
+  "description": "See how ready your company is for the GDPR, NIS2 and other rules on data safety, and hand in proof.",
+  "publisher": "ComplyDog",
+  "website": "https://complydog.com/",
+  "url": "https://api.complydog.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ComplyDog. Read GDPR, ISO 27001, SOC 2 and NIS2 readiness from ComplyDog and add proof for your team to review."
+}

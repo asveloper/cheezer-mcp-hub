@@ -1,0 +1,12 @@
+{
+  "name": "Vendizap",
+  "description": "Manage products, stock, orders and discounts of your Brazilian Vendizap shop.",
+  "publisher": "Vendizap",
+  "website": "https://api-docs.vendizap.com/",
+  "url": "https://api-docs.vendizap.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Vendizap. API oficial da Vendizap: gerencie produtos, estoque, pedidos e descontos da sua loja."
+}

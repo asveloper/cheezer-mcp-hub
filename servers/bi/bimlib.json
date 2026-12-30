@@ -1,0 +1,10 @@
+{
+  "name": "BIMLIB",
+  "description": "Find 3D models of building parts for Revit, ArchiCAD and Renga in BIMLIB, from Russia.",
+  "publisher": "BIMLIB",
+  "website": "https://bimlib.pro/",
+  "url": "https://mcp.bimlib.pro/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

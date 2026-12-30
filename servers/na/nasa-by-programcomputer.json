@@ -1,0 +1,249 @@
+{
+  "name": "NASA by ProgramComputer",
+  "description": "Ask NASA's open data: the picture of the day, asteroids, solar storms, fires, planets of other stars and satellite images.",
+  "publisher": "ProgramComputer",
+  "repository": "https://github.com/ProgramComputer/NASA-MCP-server",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "nasa_api_key",
+      "label": "NASA API key",
+      "hint": "Only for asteroids and the weather on Mars. Free at api.nasa.gov.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "NASA_API_KEY"
+    },
+    {
+      "id": "firms_map_key",
+      "label": "FIRMS key",
+      "hint": "Only for fires. Free at firms.modaps.eosdis.nasa.gov/api/map_key.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "FIRMS_MAP_KEY"
+    }
+  ],
+  "stars": 95,
+  "excludeTools": ["nasa_mars_rover"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@programcomputer/nasa-mcp-server",
+      "version": "1.3.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "nasa-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 4141056
+  },
+  "tools": [
+    {
+      "name": "nasa_apod",
+      "title": "NASA Astronomy Picture of the Day",
+      "description": "NASA's Astronomy Picture of the Day (APOD) from the NASA Science APOD API (science.nasa.gov): the latest picture, one date (1995-06-16 onward), or a date range of up to 100 days. Returns the title…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_neo",
+      "title": "NASA Near Earth Object Web Service",
+      "description": "Near-Earth asteroid close approaches from NASA NeoWs: a feed for up to 7 days (defaults to today, UTC) or a single asteroid by ID. Requires NASA_API_KEY.",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_epic",
+      "title": "NASA EPIC Earth imagery",
+      "description": "Earth Polychromatic Imaging Camera (DSCOVR) full-disc Earth images for a day: metadata for every image plus a bounded number embedded.",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_gibs",
+      "title": "NASA GIBS satellite imagery",
+      "description": "Render a Global Imagery Browse Services (GIBS) layer for a date and bounding box as an image (WMS GetMap, EPSG:4326).",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_cmr",
+      "title": "NASA Earthdata CMR search",
+      "description": "Search NASA's Common Metadata Repository (CMR) for Earth science collections (datasets) or granules (files). Supports identifiers, temporal and spatial filters (bounding_box, point, polygon, line…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_firms",
+      "title": "NASA FIRMS active fire detections",
+      "description": "Active fire/thermal anomaly detections from NASA FIRMS for a bounding box and 1-5 day window. Requires FIRMS_MAP_KEY (not NASA_API_KEY). The legacy latitude/longitude interface now needs radius_km…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_images",
+      "title": "NASA Image and Video Library search",
+      "description": "Search NASA's Image and Video Library. Returns item metadata and URLs, with a bounded number of preview thumbnails embedded.",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_exoplanet",
+      "title": "NASA Exoplanet Archive query",
+      "description": "Query the NASA Exoplanet Archive through its TAP service (ADQL). Tables use current TAP names such as ps, pscomppars, cumulative and toi.",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_donki",
+      "title": "NASA DONKI space weather",
+      "description": "Space Weather Database Of Notifications, Knowledge, Information (DONKI) events by type for up to 30 days at a time, from the NASA CCMC DONKI API (ccmc.gsfc.nasa.gov): solar flares, CMEs and their…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_eonet",
+      "title": "NASA EONET natural events",
+      "description": "Natural events (wildfires, storms, volcanoes, ice, ...) from the Earth Observatory Natural Event Tracker. Filters are sent exactly as given; no automatic broadening.",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_power",
+      "title": "NASA POWER daily point data",
+      "description": "Daily solar and meteorological data for a point from NASA POWER (Prediction Of Worldwide Energy Resources).",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_osdr_files",
+      "title": "NASA OSDR study files",
+      "description": "List the data files (with download links) for a NASA Open Science Data Repository (OSDR) study.",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_insight_weather",
+      "title": "NASA InSight Mars weather (historical)",
+      "description": "HISTORICAL DATA ONLY: per-sol Mars surface weather (air temperature, pressure, wind) from NASA's InSight lander at Elysium Planitia. The feed is frozen at the last seven sols it reported (sols…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_tle",
+      "title": "Satellite two-line element sets",
+      "description": "Two-line element sets (TLE) for Earth-orbiting satellites from the TLE API in the api.nasa.gov catalog (tle.ivanstanojevic.me; CelesTrak data refreshed daily): one satellite by NORAD catalog number…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_ssc_observatories",
+      "title": "Satellite Situation Center spacecraft list",
+      "description": "Spacecraft and other observatories whose locations the NASA Satellite Situation Center (SSCWeb) can compute, with their data time ranges and resolution. Use the IDs with nasa_ssc_locations. No API…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_ssc_locations",
+      "title": "Satellite Situation Center spacecraft locations",
+      "description": "Positions of spacecraft (and the Moon and Sun) over a time range from the NASA Satellite Situation Center (SSCWeb), in geophysical coordinate systems (GEO, GM, GSE, GSM, SM, GEI). Returns a CSV table…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_techport",
+      "title": "NASA TechPort technology projects",
+      "description": "NASA's technology project inventory (TechPort): search projects by keyword, or fetch one project with its status, dates, program, technology readiness levels (TRL), lead organization, description and…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_techtransfer",
+      "title": "NASA Technology Transfer search",
+      "description": "Search NASA's Technology Transfer portfolio (technology.nasa.gov): patents available for licensing, issued patents, the NASA Software Catalog, or Spinoff stories about commercial products that use…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_trek_layers",
+      "title": "NASA Trek map layers (Mars, Moon, Vesta)",
+      "description": "Search the map layer catalogs of NASA Mars Trek, Moon Trek and Vesta Trek (trek.nasa.gov): mosaics, colour hillshades and other imagery served as OGC WMTS tiles. Returns layer IDs for nasa_trek_tile…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_trek_tile",
+      "title": "NASA Trek map tile (Mars, Moon, Vesta)",
+      "description": "One WMTS map tile image from NASA Mars Trek, Moon Trek or Vesta Trek for a layer from nasa_trek_layers, addressed by zoom/row/col or (equirectangular layers) by latitude/longitude. Reads the layer's…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_mast_observations",
+      "title": "MAST observations (TESS, Hubble, JWST, Kepler and more)",
+      "description": "Search the Mikulski Archive for Space Telescopes (MAST), NASA's archive for TESS, Hubble, JWST, Kepler/K2 and other missions, for observations of a named object, a TIC ID or a sky position. For TESS…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_mast_products",
+      "title": "MAST data products and download links",
+      "description": "List the files of MAST observations (from nasa_mast_observations), such as TESS light curves and target pixel files or Hubble and JWST images and spectra, with type, size and a download URL for each…",
+      "readOnly": true
+    },
+    {
+      "name": "nasa_tess_ffi",
+      "title": "TESS full-frame image sectors and cutouts (TESSCut)",
+      "description": "Which TESS sectors, cameras and CCDs observed a sky position in their full-frame images (FFIs), with sector dates and a TESSCut download URL for a cutout of each sector (a ZIP of FITS target pixel…",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_sbdb",
+      "title": "JPL Small-Body Database lookup",
+      "description": "Orbital and physical data for one asteroid or comet from the JPL Small-Body Database (SBDB).",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_fireball",
+      "title": "JPL fireball events",
+      "description": "Fireball (bolide) events reported by US Government sensors, from the JPL Fireball API.",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_jd_cal",
+      "title": "JPL Julian date converter",
+      "description": "Convert between Julian dates and calendar dates (UTC) with the JPL JD-Calendar API.",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_nhats",
+      "title": "JPL NHATS human-accessible NEOs",
+      "description": "Near-Earth objects accessible to human missions (NHATS): a constrained summary list, or one object by des/spk.",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_cad",
+      "title": "JPL close approaches",
+      "description": "Asteroid and comet close approaches to the planets, past and future, from the JPL SBDB Close-Approach Data API.",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_sentry",
+      "title": "JPL Sentry impact risk",
+      "description": "Earth impact risk assessments from JPL Sentry: summary table, one object, virtual impactors, or removed objects.",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_horizons",
+      "title": "JPL Horizons ephemerides",
+      "description": "Ephemerides and object data for solar-system bodies from the JPL Horizons API (GET).",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_horizons_file",
+      "title": "JPL Horizons ephemerides (file input)",
+      "description": "Same as jpl_horizons, but submits the parameters as a Horizons input file (POST to horizons_file.api).",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_periodic_orbits",
+      "title": "JPL three-body periodic orbits",
+      "description": "Periodic orbits (halo, DRO, Lyapunov, ...) in three-body systems from the JPL Three-Body Periodic Orbits database.",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_scout",
+      "title": "JPL Scout NEOCP hazard assessment",
+      "description": "JPL Scout trajectory analysis and hazard assessment for unconfirmed objects on the Minor Planet Center NEO Confirmation Page.",
+      "readOnly": true
+    },
+    {
+      "name": "jpl_mission_design",
+      "title": "JPL small-body mission design",
+      "description": "Ballistic mission options to asteroids and comets from the JPL Small-Body Mission Design API. Object mode (des, spk or sstr) returns the pre-computed mission options stored for one object (launch and…",
+      "readOnly": true
+    }
+  ]
+}

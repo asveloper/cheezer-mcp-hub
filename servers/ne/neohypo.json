@@ -1,0 +1,10 @@
+{
+  "name": "neohypo",
+  "description": "Find a good place to live in Switzerland by taxes, trains and prices with neohypo.",
+  "publisher": "neohypo",
+  "website": "https://neohypo.com/",
+  "url": "https://mcp.neohypo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

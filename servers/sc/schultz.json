@@ -1,0 +1,10 @@
+{
+  "name": "Schultz",
+  "description": "Look up package tours and bookings and write quotes as a travel agency at Schultz in Brazil.",
+  "publisher": "Schultz",
+  "website": "https://schultz.com.br/",
+  "url": "https://mcp.schultz.com.br/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

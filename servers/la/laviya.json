@@ -1,0 +1,12 @@
+{
+  "name": "Laviya",
+  "description": "Plan sprints in Laviya, keep the tasks up to date and write down what your team should know.",
+  "publisher": "Laviya",
+  "website": "https://laviya.app/",
+  "repository": "https://github.com/kartegagithub/laviya-agent-skills",
+  "url": "https://api.laviya.app/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Laviya. Laviya project management: read and update tasks, wikis, sprints and test cases."
+}

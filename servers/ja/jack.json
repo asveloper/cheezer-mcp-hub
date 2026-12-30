@@ -1,0 +1,12 @@
+{
+  "name": "Jack",
+  "description": "Search jobs and companies and let Jack find roles that fit you.",
+  "publisher": "Jack & Jill",
+  "website": "https://www.jackandjill.ai/connect",
+  "url": "https://platform.jackandjill.ai/mcp/jack/v1/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Jack. Search open jobs and companies without an account. Sign in and Jack finds roles that fit you."
+}

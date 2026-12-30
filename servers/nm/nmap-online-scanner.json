@@ -1,0 +1,23 @@
+{
+  "name": "Nmap Online Scanner",
+  "description": "Scan the open ports and services of your own servers in the cloud.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/nmap-scanner",
+  "repository": "https://github.com/AnshumanAtrey/nmap-scanner",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/nmap-scanner",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

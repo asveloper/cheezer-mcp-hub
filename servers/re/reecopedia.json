@@ -1,0 +1,20 @@
+{
+  "name": "Reecopedia",
+  "description": "Regulatory search engine for EU textile sustainability law: ESPR, DPP, CSRD, CBAM, CWA 18291.",
+  "publisher": "halleluiaman-ux",
+  "website": "https://ia.reeco.eco/reecopedia",
+  "repository": "https://github.com/halleluiaman-ux/reecopedia-mcp",
+  "url": "https://ia.reeco.eco/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "about_reecopedia",
+    "search_eu_textile_regulations",
+    "search",
+    "fetch",
+    "document_outline",
+    "find_exact_text",
+    "list_corpus_documents"
+  ]
+}

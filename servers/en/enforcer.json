@@ -1,0 +1,11 @@
+{
+  "name": "Enforcer",
+  "description": "Identity and authorization in one system: allow, deny, the reason, and a record.",
+  "publisher": "instruxi-io",
+  "website": "https://docs.instruxi.dev/",
+  "repository": "https://github.com/instruxi-io/agent-plugins",
+  "url": "https://api.instruxi.dev/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

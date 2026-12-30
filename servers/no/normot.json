@@ -1,0 +1,12 @@
+{
+  "name": "Normot",
+  "description": "Look up the rules for building, food, safety and shops in Israel, with their sources, in Normot.",
+  "publisher": "Normot",
+  "website": "https://normot.co.il/",
+  "repository": "https://github.com/danvolsky-source/normot-mcp",
+  "url": "https://mcp.normot.co.il/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "NORMOT — Israeli regulatory norms. Israeli regulatory norms: building, business licensing, health, work safety; source and citation."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Structura",
+  "description": "Draw the data model of an app and get the code for it in several languages, with Structura.",
+  "publisher": "Structura",
+  "website": "https://structura.tools/",
+  "repository": "https://github.com/metadevpro/structura-mcp",
+  "url": "https://mcp.structura.tools/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Structura. Design domain models and generate deterministic multi-stack code, driven by your coding agent."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "XBRL US",
+  "description": "Look up figures from the reports that U.S. companies file, collected by XBRL US. It only reads.",
+  "publisher": "XBRL US",
+  "website": "https://xbrl.us/",
+  "url": "https://mcp.xbrl.us/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

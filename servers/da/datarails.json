@@ -1,0 +1,11 @@
+{
+  "name": "Datarails",
+  "description": "Query your company's consolidated financial data in Datarails.",
+  "publisher": "Datarails",
+  "website": "https://www.datarails.com/",
+  "url": "https://mcp.datarails.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

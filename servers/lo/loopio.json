@@ -1,0 +1,11 @@
+{
+  "name": "Loopio",
+  "description": "Search approved answers, fill in tenders and questionnaires and manage bid projects in Loopio.",
+  "publisher": "Loopio",
+  "website": "https://loopio.com/",
+  "url": "https://mcp-server.loopio.com/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

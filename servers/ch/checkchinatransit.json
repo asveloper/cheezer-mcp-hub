@@ -1,0 +1,11 @@
+{
+  "name": "CheckChinaTransit",
+  "description": "Verify China 240-hour (formerly 144h) visa-free transit eligibility, ports & third-country routes.",
+  "publisher": "AbigailDavised",
+  "website": "https://checkchinatransit.com/",
+  "repository": "https://github.com/AbigailDavised/checkchinatransit-mcp",
+  "url": "https://checkchinatransit.com/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ACE",
+  "description": "Stock market search engine: themes, supply chains, revenue, from annual reports.",
+  "publisher": "ace-market-map",
+  "website": "https://www.acemarketmap.com/",
+  "repository": "https://github.com/ace-market-map/ace-agent",
+  "url": "https://api.acemarketmap.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "A personal key, written as: Without it the server asks you to sign in with Google.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

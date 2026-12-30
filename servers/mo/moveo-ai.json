@@ -1,0 +1,11 @@
+{
+  "name": "Moveo AI",
+  "description": "Look after the chat assistants that answer your customers in Moveo.",
+  "publisher": "Moveo AI",
+  "website": "https://moveo.ai/",
+  "url": "https://mcp.moveo.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

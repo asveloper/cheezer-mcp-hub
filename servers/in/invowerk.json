@@ -1,0 +1,23 @@
+{
+  "name": "Invowerk",
+  "description": "Check e-invoices in ZUGFeRD, Factur-X, XRechnung and Peppol formats.",
+  "publisher": "Invowerk",
+  "website": "https://invowerk.dev/en/",
+  "repository": "https://github.com/invowerk-dev/invowerk",
+  "url": "https://api.invowerk.dev/mcp/",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "API key; the anonymous tier works without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

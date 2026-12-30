@@ -1,0 +1,12 @@
+{
+  "name": "Longevity Review",
+  "description": "Compare prices of U.S. blood tests and see how well treatments against aging are proven.",
+  "publisher": "Longevity Review",
+  "website": "https://longevityfrontier.co/",
+  "repository": "https://github.com/founden-bot/longevity-blood-test-prices",
+  "url": "https://longevityfrontier.co/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Longevity Review. Compare US blood test prices by state, lab and order fee, plus longevity clinic costs and evidence."
+}

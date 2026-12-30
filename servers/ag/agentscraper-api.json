@@ -1,0 +1,23 @@
+{
+  "name": "AgentScraper API",
+  "description": "Fetch public web pages live and get clean Markdown, text or HTML.",
+  "publisher": "agentscraper-cc",
+  "website": "https://agentscraper.cc/",
+  "repository": "https://github.com/agentscraper-cc/cli",
+  "url": "https://agentscraper.cc/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "agentscraper_api_key",
+      "label": "API key",
+      "hint": "Your AgentScraper API key, from agentscraper.cc.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

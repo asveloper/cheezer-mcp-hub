@@ -1,0 +1,23 @@
+{
+  "name": "Visibly AI",
+  "description": "Check web pages, search words and links for your SEO work with Visibly AI.",
+  "publisher": "Visibly AI",
+  "website": "https://visibly-ai.com/",
+  "repository": "https://github.com/AntonioBlago/claude-code-seo-starter",
+  "url": "https://mcp.visibly-ai.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Visibly AI API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Visibly AI — SEO MCP Server. Remote SEO/GEO MCP: Search Console, keyword research, backlinks, competitor & on-page audits."
+}

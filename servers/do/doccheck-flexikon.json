@@ -1,0 +1,12 @@
+{
+  "name": "DocCheck Flexikon",
+  "description": "Look up illnesses, drugs and medical terms in the German encyclopedia DocCheck Flexikon.",
+  "publisher": "DocCheck",
+  "website": "https://doccheck.com/",
+  "url": "https://flexikon-mcp.doccheck.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "medicine, healthcare"
+}

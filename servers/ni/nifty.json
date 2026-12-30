@@ -1,0 +1,23 @@
+{
+  "name": "Nifty",
+  "description": "Exposes tasks, projects, messages, and files as tools.",
+  "publisher": "Nifty-Technologies-Inc",
+  "website": "https://help.niftypm.com/",
+  "repository": "https://github.com/Nifty-Technologies-Inc/nifty-mcp",
+  "url": "https://mcp.niftypm.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "nifty_pat",
+      "label": "Nifty personal access token",
+      "hint": "Create one at app.nifty.pm/settings/personal-access-tokens.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

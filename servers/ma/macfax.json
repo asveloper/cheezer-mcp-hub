@@ -1,0 +1,11 @@
+{
+  "name": "Macfax",
+  "description": "Identify any Apple serial and read its device record, plus used-Mac prices, listings and checks.",
+  "publisher": "Macfax",
+  "website": "https://macfax.com/developers",
+  "repository": "https://github.com/macfax/macfax-mcp",
+  "url": "https://macfax.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 2
+}

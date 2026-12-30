@@ -1,0 +1,10 @@
+{
+  "name": "Selekt",
+  "description": "Find sound samples you may use, chords and drum patterns and work on sound files with Selekt.",
+  "publisher": "Selekt Audio",
+  "website": "https://selektaudio.com/",
+  "url": "https://mcp.selektaudio.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SQD",
+  "description": "Query blockchain data of many networks through SQD's portal.",
+  "publisher": "SQD",
+  "website": "https://docs.sqd.dev/",
+  "repository": "https://github.com/subsquid-labs/portal-mcp-server",
+  "url": "https://portal.sqd.dev/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 3,
+  "searchText": "SQD. Query SQD Portal datasets across blockchains, including native Tron transactions and events."
+}

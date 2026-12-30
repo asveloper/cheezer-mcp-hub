@@ -1,0 +1,11 @@
+{
+  "name": "Habidu",
+  "description": "Read and change your Habidu daily plan: tasks, inbox, routines, streak, journal and the AI coach.",
+  "publisher": "Rynova-Labs",
+  "website": "https://habidu.com/",
+  "repository": "https://github.com/Rynova-Labs/habidu-mcp",
+  "url": "https://mcp.habidu.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

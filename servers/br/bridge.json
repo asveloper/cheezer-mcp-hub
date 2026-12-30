@@ -1,0 +1,11 @@
+{
+  "name": "Bridge",
+  "description": "Search your meetings, notes and transcripts in Bridge, prepare for the next one and book it.",
+  "publisher": "Bridge",
+  "website": "https://docs.meetonbridge.com/",
+  "url": "https://api.meetonbridge.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bridge. Search Bridge meetings, notes and transcripts, prep with briefs, and schedule and book meetings."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Pixeltable",
+  "description": "Pixeltable: multimodal RAG, video search, image similarity search, agent memory, and embeddings stored with your data; inspect Pixeltable Cloud.",
+  "publisher": "Pixeltable",
+  "repository": "https://github.com/pixeltable/pixeltable-skill",
+  "url": "https://www.pixeltable.com/mcp/cloud",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 6
+}

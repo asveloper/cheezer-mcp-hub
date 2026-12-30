@@ -1,0 +1,11 @@
+{
+  "name": "Simplify",
+  "description": "Find jobs that fit you and keep track of your applications in Simplify.",
+  "publisher": "Simplify",
+  "website": "https://simplify.jobs/",
+  "url": "https://mcp.simplify.jobs/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

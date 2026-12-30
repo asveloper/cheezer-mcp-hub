@@ -1,0 +1,12 @@
+{
+  "name": "Zvid",
+  "description": "Make videos and pictures from templates and your own data with Zvid.",
+  "publisher": "Zvid",
+  "website": "https://zvid.io/",
+  "repository": "https://github.com/Zvid-io/zvid-mcp",
+  "url": "https://mcp.zvid.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Zvid. Zvid: render videos & images from JSON; manage templates, projects, webhooks & credits."
+}

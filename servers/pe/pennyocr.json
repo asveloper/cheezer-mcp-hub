@@ -1,0 +1,23 @@
+{
+  "name": "PennyOCR",
+  "description": "Read PDFs and images as markdown or text, with exact costs and hard spend caps. $0.75/1k pages.",
+  "publisher": "imiraoui",
+  "website": "https://pennyocr.com/",
+  "repository": "https://github.com/imiraoui/pennyocr-mcp",
+  "url": "https://mcp.pennyocr.com",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "pennyocr_api_key",
+      "label": "Penny OCR API key",
+      "hint": "Your own PennyOCR API key. Document processing consumes your account credits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

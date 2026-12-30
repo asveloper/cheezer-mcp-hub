@@ -1,0 +1,11 @@
+{
+  "name": "ThriveCart",
+  "description": "Look up the courses and other products you sell through ThriveCart. It only reads.",
+  "publisher": "ThriveCart",
+  "website": "https://thrivecart.com/",
+  "url": "https://mcp.thrivecart.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

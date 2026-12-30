@@ -1,0 +1,11 @@
+{
+  "name": "HandyDay",
+  "description": "See the projects, tenders, offers and contracts of your building firm in HandyDay from Sweden.",
+  "publisher": "HandyDay",
+  "website": "https://handyday.com/",
+  "url": "https://mcp.handyday.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Handyday. Procurement data for Handyday users: projects, tenders, offers, contracts and public procurement."
+}

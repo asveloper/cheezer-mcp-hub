@@ -1,0 +1,10 @@
+{
+  "name": "Eilla Data",
+  "description": "Funding rounds, acquisitions and valuation multiples for private tech companies across 48 sectors, from public sources. Every answer links to the deal and its source.",
+  "publisher": "eilla-ai",
+  "repository": "https://github.com/eilla-ai/eilla-data-plugin",
+  "url": "https://data.eilla.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

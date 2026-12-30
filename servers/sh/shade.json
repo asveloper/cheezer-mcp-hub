@@ -1,0 +1,13 @@
+{
+  "name": "Shade",
+  "description": "Search, sort, comment on and share creative files in Shade.",
+  "publisher": "Shade",
+  "website": "https://shade.inc/",
+  "repository": "https://github.com/shade-labs/shade-mcp",
+  "url": "https://mcp.shade.inc/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Shade. Search, inspect, organize, annotate, share, and automate creative assets in Shade."
+}

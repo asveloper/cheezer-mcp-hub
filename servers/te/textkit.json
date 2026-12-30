@@ -1,0 +1,11 @@
+{
+  "name": "TextKit",
+  "description": "SMS for developers: send and receive texts, verify phones, and buy US and Canada numbers.",
+  "publisher": "TextKit",
+  "website": "https://jointextkit.com/",
+  "repository": "https://github.com/textkithq/textkit-gemini-cli-extension",
+  "url": "https://mcp.jointextkit.com",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

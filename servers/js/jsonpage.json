@@ -1,0 +1,22 @@
+{
+  "name": "Jsonpage",
+  "description": "Look up companies in 14 countries and check their IDs and VAT numbers with Jsonpage.",
+  "publisher": "Jsonpage",
+  "website": "https://jsonpage.com/integrations/assistants-ia",
+  "url": "https://mcp.jsonpage.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Jsonpage API key",
+      "hint": "In your Jsonpage dashboard.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Jsonpage. Company data for 14 countries: search firms, check company IDs, validate VAT and EORI numbers."
+}

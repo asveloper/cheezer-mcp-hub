@@ -1,0 +1,10 @@
+{
+  "name": "DeepBits",
+  "description": "Take programs apart to see what they do and whether they are safe, with DeepBits.",
+  "publisher": "Deepbits Technology",
+  "website": "https://deepbits.com/",
+  "url": "https://mcp.deepbits.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

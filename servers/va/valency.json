@@ -1,0 +1,10 @@
+{
+  "name": "Valency",
+  "description": "Search and analyze scientific papers from arXiv, bioRxiv, medRxiv, and PubMed via the Valency research platform.",
+  "publisher": "valency-oss",
+  "repository": "https://github.com/valency-oss/valency-gemini-extension",
+  "url": "https://labs.valency.io/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Delve",
+  "description": "Follow what news, podcasts and social media say about your company in Delve. It only reads.",
+  "publisher": "Delve",
+  "website": "https://delve.news/",
+  "url": "https://mcp.delve.news/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

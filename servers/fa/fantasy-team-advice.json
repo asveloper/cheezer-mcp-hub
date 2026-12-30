@@ -1,0 +1,12 @@
+{
+  "name": "Fantasy Team Advice",
+  "description": "Get fantasy sports data for NFL, NBA, MLB and NHL. Needs a membership.",
+  "publisher": "Fantasy Team Advice",
+  "website": "https://fantasyteamadvice.com/",
+  "repository": "https://github.com/fantasy-team-advice/fta-mcp",
+  "url": "https://mcp.fantasyteamadvice.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Fantasy Team Advice. Fantasy and DFS data for NFL, NBA, MLB and NHL in Claude and ChatGPT. Needs an FTA membership."
+}

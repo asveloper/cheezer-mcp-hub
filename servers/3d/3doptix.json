@@ -1,0 +1,11 @@
+{
+  "name": "3DOptix",
+  "description": "Build optical systems from lenses and light sources and simulate them online with 3DOptix.",
+  "publisher": "3DOptix",
+  "website": "https://3doptix.com/",
+  "url": "https://mcp.3doptix.com/",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "3DOptix. Optical design, simulation and analysis with GPU-powered ray tracing. Import from Zemax and CAD."
+}

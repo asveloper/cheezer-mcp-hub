@@ -1,0 +1,11 @@
+{
+  "name": "SignalSeek",
+  "description": "Find the people on Reddit asking for what you sell, with a drafted reply. Never posts.",
+  "publisher": "jsifalda",
+  "website": "https://signalseek.cc/",
+  "repository": "https://github.com/jsifalda/signalseek-mcp",
+  "url": "https://signalseek.cc/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

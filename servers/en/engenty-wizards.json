@@ -1,0 +1,10 @@
+{
+  "name": "Engenty Wizards",
+  "description": "Build page-by-page AI wizards that people open on a shared link, test and publish them from the chat, and run your published ones here.",
+  "publisher": "Engenty",
+  "repository": "https://github.com/engenty/wizards-plugins",
+  "url": "https://engenty.ai/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Elfsight",
+  "description": "Create, configure and publish widgets for your website in Elfsight.",
+  "publisher": "Elfsight",
+  "website": "https://elfsight.com/",
+  "repository": "https://github.com/elfsight/elfsight-mcp",
+  "url": "https://mcp.elfsight.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Elfsight. Manage Elfsight widgets: browse apps and projects, create, configure and publish widgets."
+}

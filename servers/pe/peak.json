@@ -1,0 +1,11 @@
+{
+  "name": "PEAK",
+  "description": "Look up the invoices, costs and books of your company in Thailand in PEAK.",
+  "publisher": "PEAK",
+  "website": "https://peakaccount.com/",
+  "url": "https://mcp.peakaccount.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

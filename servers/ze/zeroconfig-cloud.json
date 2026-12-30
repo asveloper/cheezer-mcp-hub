@@ -1,0 +1,11 @@
+{
+  "name": "zeroconfig cloud",
+  "description": "Cloud hosting your AI can use: deploy apps and databases; free site analysis and pricing advice.",
+  "publisher": "getzeroconfig",
+  "website": "https://zeroconfig.cloud/",
+  "repository": "https://github.com/getzeroconfig/zeroconfig-agents",
+  "url": "https://api.zeroconfig.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

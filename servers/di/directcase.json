@@ -1,0 +1,11 @@
+{
+  "name": "DirectCase",
+  "description": "Search German court rulings and laws, with the source for each sentence.",
+  "publisher": "DirectCase",
+  "website": "https://directcase.ai/",
+  "url": "https://mcp.directcase.ai/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DirectCase Legal Search. Search 31M+ sources of national and EU case law and legislation, with citations you can verify."
+}

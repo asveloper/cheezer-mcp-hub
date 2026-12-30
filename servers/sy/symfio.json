@@ -1,0 +1,10 @@
+{
+  "name": "Symfio",
+  "description": "See the reports, cash flow and figures of your group of companies in Symfio from Czechia.",
+  "publisher": "Symfio",
+  "website": "https://symfio.app/",
+  "url": "https://mcp.symfio.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dealpuffin",
+  "description": "Find coupons for new software, or list and manage coupons for your own product.",
+  "publisher": "Dealpuffin",
+  "website": "https://dealpuffin.com/",
+  "url": "https://mcp.dealpuffin.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dealpuffin. Find live SaaS coupons, or list and manage your product's coupons and proof points on Dealpuffin."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DealPortrait",
+  "description": "Co-branded B2B sales proposals, digital sales rooms, ROI calculators, and buyer tracking.",
+  "publisher": "DealPortrait",
+  "website": "https://dealportrait.com/",
+  "repository": "https://github.com/dealportrait/dealportrait-mcp",
+  "url": "https://mcp.dealportrait.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 1
+}

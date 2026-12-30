@@ -1,0 +1,24 @@
+{
+  "name": "isMalicious",
+  "description": "Check IP addresses, domains, files and emails for known threats.",
+  "publisher": "isMalicious",
+  "website": "https://ismalicious.com/",
+  "repository": "https://github.com/hexablob/ismalicious-mcp-server",
+  "url": "https://api.ismalicious.com/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "isMalicious API key",
+      "hint": "Without it, tools are listed and every call answers with the steps to a key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "isMalicious threat intelligence for AI agents. IP, domain, URL, hash, email, phone reputation; CVEs; YARA/Sigma rules; injection and email scans"
+}

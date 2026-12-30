@@ -1,0 +1,126 @@
+{
+  "name": "Elasticsearch by cr7258",
+  "description": "Search the indexes of an Elasticsearch cluster, read and change documents, and check the cluster's health.",
+  "publisher": "cr7258",
+  "repository": "https://github.com/cr7258/elasticsearch-mcp-server",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "elasticsearch_hosts",
+      "label": "Address of your cluster",
+      "hint": "Of Elasticsearch 8, such as https://example.es.us-east-1.aws.elastic.cloud:443. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "ELASTICSEARCH_HOSTS"
+    },
+    {
+      "id": "elasticsearch_api_key",
+      "label": "Elasticsearch API key",
+      "hint": "In Kibana, under API keys. Or give a user name and a password.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ELASTICSEARCH_API_KEY"
+    },
+    {
+      "id": "elasticsearch_username",
+      "label": "User name",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ELASTICSEARCH_USERNAME"
+    },
+    {
+      "id": "elasticsearch_password",
+      "label": "Password",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ELASTICSEARCH_PASSWORD"
+    }
+  ],
+  "stars": 328,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "elasticsearch-mcp-server",
+      "version": "2.1.9",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "elasticsearch-mcp-server",
+    "args": [],
+    "env": {
+      "DISABLE_HIGH_RISK_OPERATIONS": "true",
+      "DISABLE_OPERATIONS": "delete_index,delete_by_query,delete_data_stream,general_api_request"
+    },
+    "lives": false,
+    "bytes": 81850368
+  },
+  "tools": [
+    {
+      "name": "list_indices",
+      "description": "List all indices."
+    },
+    {
+      "name": "get_index",
+      "description": "Returns information (mappings, settings, aliases) about one or more indices."
+    },
+    {
+      "name": "create_index",
+      "description": "Create a new index."
+    },
+    {
+      "name": "search_documents",
+      "description": "Search for documents."
+    },
+    {
+      "name": "index_document",
+      "description": "Creates or updates a document in the index."
+    },
+    {
+      "name": "get_document",
+      "description": "Get a document by ID."
+    },
+    {
+      "name": "delete_document",
+      "description": "Delete a document by ID."
+    },
+    {
+      "name": "get_cluster_health",
+      "description": "Returns basic information about the health of the cluster."
+    },
+    {
+      "name": "get_cluster_stats",
+      "description": "Returns high-level overview of cluster statistics."
+    },
+    {
+      "name": "list_aliases",
+      "description": "List all aliases."
+    },
+    {
+      "name": "get_alias",
+      "description": "Get alias information for a specific index."
+    },
+    {
+      "name": "put_alias",
+      "description": "Create or update an alias for a specific index."
+    },
+    {
+      "name": "delete_alias",
+      "description": "Delete an alias for a specific index."
+    },
+    {
+      "name": "create_data_stream",
+      "description": "Create a new data stream. This creates a new data stream with the specified name. The data stream must have a matching index template before creation."
+    },
+    {
+      "name": "get_data_stream",
+      "description": "Get information about one or more data streams. Retrieves configuration, mappings, settings, and other information about the specified data streams."
+    },
+    {
+      "name": "analyze_text",
+      "description": "Analyze text to see how it would be tokenized. Use this tool to understand how Elasticsearch/OpenSearch tokenizes and transforms text using analyzers. This is essential for debugging search queries…"
+    }
+  ]
+}

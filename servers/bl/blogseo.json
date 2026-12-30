@@ -1,0 +1,13 @@
+{
+  "name": "BlogSEO",
+  "description": "Let BlogSEO find topics, write articles for them and put these on your blog.",
+  "publisher": "BlogSEO",
+  "website": "https://www.blogseo.io/",
+  "repository": "https://github.com/BlogSEO-io/blogseo-agent-plugin",
+  "url": "https://mcp.blogseo.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BlogSEO. SEO that executes: keywords, calendar, articles written, scored and published to your CMS, backlinks"
+}

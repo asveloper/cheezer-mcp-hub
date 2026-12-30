@@ -1,0 +1,11 @@
+{
+  "name": "Scalar",
+  "description": "Look after the API docs and OpenAPI files of your team in Scalar.",
+  "publisher": "Scalar",
+  "website": "https://scalar.com/",
+  "url": "https://mcp.scalar.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

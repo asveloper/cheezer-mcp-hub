@@ -1,0 +1,11 @@
+{
+  "name": "O'Reilly",
+  "description": "Find books, courses and videos on technology and business from O'Reilly.",
+  "publisher": "O'Reilly Media",
+  "website": "https://www.oreilly.com/",
+  "url": "https://api.oreilly.com/api/content-discovery/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

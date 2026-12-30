@@ -1,0 +1,21 @@
+{
+  "name": "Energy API",
+  "description": "Look up prices of electricity, gas, coal and carbon from official sources with Energy API.",
+  "publisher": "Energy API",
+  "website": "https://energy-api.com/",
+  "url": "https://mcp.energy-api.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Energy API key",
+      "hint": "Made at energy-api.com under API keys. A free trial is available.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Avontus Viewer",
+  "description": "Look at 3D drawings of scaffolds made with the software of Avontus.",
+  "publisher": "Avontus",
+  "website": "https://avontus.com/",
+  "url": "https://viewer-mcp.avontus.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

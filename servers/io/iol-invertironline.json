@@ -1,0 +1,11 @@
+{
+  "name": "IOL invertironline",
+  "description": "Ask about your shares, bonds and funds at the online broker IOL in Argentina.",
+  "publisher": "IOL invertironline",
+  "website": "https://invertironline.com/",
+  "url": "https://mcp.invertironline.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

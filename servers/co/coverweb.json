@@ -1,0 +1,10 @@
+{
+  "name": "Coverweb",
+  "description": "Ask about sales, stock, payments and invoices of your company in Coverweb, made for Argentina.",
+  "publisher": "Coverweb",
+  "website": "https://coverweb.com.ar/",
+  "url": "https://mcp.coverweb.com.ar/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

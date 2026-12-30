@@ -1,0 +1,11 @@
+{
+  "name": "Tiiny Host",
+  "description": "Publish files as live websites on Tiiny Host, manage your sites and find a domain for them.",
+  "publisher": "Tiiny Host",
+  "website": "https://tiiny.host/feature/agent-friendly/",
+  "repository": "https://github.com/Tiiny-Host/skills",
+  "url": "https://mcp.tiiny.host/oauth",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

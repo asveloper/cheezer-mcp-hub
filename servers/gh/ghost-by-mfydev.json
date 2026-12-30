@@ -1,0 +1,212 @@
+{
+  "name": "Ghost by MFYDev",
+  "description": "Write and manage the posts, members, newsletters and offers of a Ghost blog.",
+  "publisher": "Fanyang Meng",
+  "repository": "https://github.com/MFYDev/ghost-mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "ghost_api_url",
+      "label": "Address of your blog",
+      "hint": "Such as https://example.ghost.io.",
+      "secret": false,
+      "in": "env",
+      "variable": "GHOST_API_URL"
+    },
+    {
+      "id": "ghost_admin_api_key",
+      "label": "Admin API key",
+      "hint": "In Ghost under Settings, Integrations, on a custom integration.",
+      "secret": true,
+      "in": "env",
+      "variable": "GHOST_ADMIN_API_KEY"
+    }
+  ],
+  "stars": 254,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@fanyangmeng/ghost-mcp",
+      "version": "0.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ghost-mcp",
+    "args": [],
+    "env": {
+      "GHOST_API_VERSION": "v5.0"
+    },
+    "lives": false,
+    "bytes": 32280576
+  },
+  "tools": [
+    {
+      "name": "posts_browse",
+      "description": ""
+    },
+    {
+      "name": "posts_read",
+      "description": ""
+    },
+    {
+      "name": "posts_add",
+      "description": ""
+    },
+    {
+      "name": "posts_edit",
+      "description": ""
+    },
+    {
+      "name": "posts_delete",
+      "description": ""
+    },
+    {
+      "name": "members_browse",
+      "description": ""
+    },
+    {
+      "name": "members_read",
+      "description": ""
+    },
+    {
+      "name": "members_add",
+      "description": ""
+    },
+    {
+      "name": "members_edit",
+      "description": ""
+    },
+    {
+      "name": "members_delete",
+      "description": ""
+    },
+    {
+      "name": "users_browse",
+      "description": ""
+    },
+    {
+      "name": "users_read",
+      "description": ""
+    },
+    {
+      "name": "users_edit",
+      "description": ""
+    },
+    {
+      "name": "users_delete",
+      "description": ""
+    },
+    {
+      "name": "tags_browse",
+      "description": ""
+    },
+    {
+      "name": "tags_read",
+      "description": ""
+    },
+    {
+      "name": "tags_add",
+      "description": ""
+    },
+    {
+      "name": "tags_edit",
+      "description": ""
+    },
+    {
+      "name": "tags_delete",
+      "description": ""
+    },
+    {
+      "name": "tiers_browse",
+      "description": ""
+    },
+    {
+      "name": "tiers_read",
+      "description": ""
+    },
+    {
+      "name": "tiers_add",
+      "description": ""
+    },
+    {
+      "name": "tiers_edit",
+      "description": ""
+    },
+    {
+      "name": "tiers_delete",
+      "description": ""
+    },
+    {
+      "name": "offers_browse",
+      "description": ""
+    },
+    {
+      "name": "offers_read",
+      "description": ""
+    },
+    {
+      "name": "offers_add",
+      "description": ""
+    },
+    {
+      "name": "offers_edit",
+      "description": ""
+    },
+    {
+      "name": "offers_delete",
+      "description": ""
+    },
+    {
+      "name": "newsletters_browse",
+      "description": ""
+    },
+    {
+      "name": "newsletters_read",
+      "description": ""
+    },
+    {
+      "name": "newsletters_add",
+      "description": ""
+    },
+    {
+      "name": "newsletters_edit",
+      "description": ""
+    },
+    {
+      "name": "newsletters_delete",
+      "description": ""
+    },
+    {
+      "name": "invites_browse",
+      "description": ""
+    },
+    {
+      "name": "invites_add",
+      "description": ""
+    },
+    {
+      "name": "invites_delete",
+      "description": ""
+    },
+    {
+      "name": "roles_browse",
+      "description": ""
+    },
+    {
+      "name": "roles_read",
+      "description": ""
+    },
+    {
+      "name": "webhooks_add",
+      "description": ""
+    },
+    {
+      "name": "webhooks_edit",
+      "description": ""
+    },
+    {
+      "name": "webhooks_delete",
+      "description": ""
+    }
+  ]
+}

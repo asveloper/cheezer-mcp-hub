@@ -1,0 +1,11 @@
+{
+  "name": "CardWorthScanner",
+  "description": "Calculate PSA/BGS/CGC card grading ROI, 55/45 centering grades & Pokemon/Yu-Gi-Oh market values.",
+  "publisher": "AbigailDavised",
+  "website": "https://cardworthscanner.com/",
+  "repository": "https://github.com/AbigailDavised/cardworthscanner-mcp",
+  "url": "https://cardworthscanner.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

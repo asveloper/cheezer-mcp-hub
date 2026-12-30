@@ -1,0 +1,10 @@
+{
+  "name": "Memo by NotePlan",
+  "description": "Read and change your voice notes and meeting summaries in Memo by NotePlan.",
+  "publisher": "NotePlan",
+  "website": "https://memo.audio/",
+  "url": "https://mcp.memo.audio/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

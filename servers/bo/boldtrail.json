@@ -1,0 +1,11 @@
+{
+  "name": "BoldTrail",
+  "description": "Search leads, log calls and plan follow-ups in the BoldTrail real estate CRM.",
+  "publisher": "Inside Real Estate",
+  "website": "https://boldtrail.com/",
+  "url": "https://api.boldtrail.com/crm/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Drata Australia",
+  "description": "Check what your company needs for security audits in Drata, for accounts in Australia.",
+  "publisher": "Drata",
+  "website": "https://drata.com/",
+  "url": "https://mcp-apse2.drata.com/mcp/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Power BI Authoring",
+  "description": "Create and change semantic models in Power BI. Needs an app in Microsoft Entra for any organization.",
+  "publisher": "Microsoft",
+  "website": "https://www.microsoft.com/power-platform/products/power-bi",
+  "url": "https://api.fabric.microsoft.com/v1/mcp/powerbi/authoring",
+  "category": "data",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Power BI Authoring MCP Server (Hosted). The Power BI Authoring MCP server lets an AI agent create and change Power BI semantic models."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Strand AI",
+  "description": "Predict which proteins appear where in tissue from ordinary microscope slides.",
+  "publisher": "Strand AI",
+  "website": "https://strandai.com/",
+  "url": "https://mcp.strandai.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

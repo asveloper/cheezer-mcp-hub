@@ -1,0 +1,11 @@
+{
+  "name": "Benchling Developer Docs",
+  "description": "Look up how to work with lab data and build apps on Benchling.",
+  "publisher": "Benchling",
+  "website": "https://benchling.com/",
+  "url": "https://docs.benchling.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

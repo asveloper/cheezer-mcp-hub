@@ -1,0 +1,12 @@
+{
+  "name": "Shots",
+  "description": "Make App Store screenshots, icons and store texts for your app with Shots.",
+  "publisher": "Shots",
+  "website": "https://shots.run/",
+  "repository": "https://github.com/hitSlop/shots",
+  "url": "https://shots.run/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Shots. Create App Store screenshots, icons, ASO copy, localization, and revisions via hosted MCP."
+}

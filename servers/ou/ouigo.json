@@ -1,0 +1,11 @@
+{
+  "name": "OUIGO",
+  "description": "Find cheap OUIGO trains in France and see which days cost least.",
+  "publisher": "SNCF",
+  "website": "https://ouigo.com/",
+  "url": "https://mcp.ouigo.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

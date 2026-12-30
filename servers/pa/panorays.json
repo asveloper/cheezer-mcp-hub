@@ -1,0 +1,10 @@
+{
+  "name": "Panorays",
+  "description": "See how safe the suppliers of your company are, from the checks Panorays makes.",
+  "publisher": "Panorays",
+  "website": "https://panoraysapp.com/",
+  "url": "https://mcp.panoraysapp.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

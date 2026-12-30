@@ -1,0 +1,12 @@
+{
+  "name": "Reversim",
+  "description": "Search episodes and transcripts of Reversim, a Hebrew podcast for developers. It only reads.",
+  "publisher": "Reversim",
+  "website": "https://www.reversim.com/",
+  "repository": "https://github.com/reversim/podcast",
+  "url": "https://mcp.reversim.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Reversim Podcast archive. Search episodes and transcripts of Reversim, the Hebrew podcast for software developers"
+}

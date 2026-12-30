@@ -1,0 +1,11 @@
+{
+  "name": "Kanonik",
+  "description": "Keep security compliance records: checked drafts, human approval and proofs.",
+  "publisher": "Kanonik-LLC",
+  "website": "https://kanonik.ai/",
+  "repository": "https://github.com/Kanonik-LLC/kanonik-plugin",
+  "url": "https://app.kanonik.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

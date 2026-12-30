@@ -1,0 +1,11 @@
+{
+  "name": "Seal",
+  "description": "Fix vulnerable open source packages in the exact versions you use.",
+  "publisher": "seal-community",
+  "website": "https://app.sealsecurity.io/",
+  "repository": "https://github.com/seal-community/gemini-cli-extension",
+  "url": "https://mcp.sealsecurity.io/mcp/gemini",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

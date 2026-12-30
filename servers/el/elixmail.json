@@ -1,0 +1,10 @@
+{
+  "name": "Elixmail",
+  "description": "Read business mail, draft answers and look after customers in Elixmail, from France.",
+  "publisher": "Elixmail",
+  "website": "https://elixmail.fr/",
+  "url": "https://mcp.elixmail.fr/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

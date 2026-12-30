@@ -1,0 +1,11 @@
+{
+  "name": "Rush",
+  "description": "Hand Rush a task: a cloud agent does the work and returns a PR, report, files or answer.",
+  "publisher": "phnx-labs",
+  "website": "https://getrush.ai/",
+  "repository": "https://github.com/phnx-labs/rush-mcp",
+  "url": "https://api.phoenix.so/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

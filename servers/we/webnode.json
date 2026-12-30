@@ -1,0 +1,11 @@
+{
+  "name": "Webnode",
+  "description": "Start a new website in Webnode from the chat and go on building it there.",
+  "publisher": "Webnode",
+  "website": "https://webnode.com/",
+  "url": "https://mcp.webnode.com/",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6
+}

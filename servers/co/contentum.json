@@ -1,0 +1,23 @@
+{
+  "name": "CONTENTUM",
+  "description": "Search security projects and known flaws and check a domain from outside.",
+  "publisher": "CONTENTUM",
+  "website": "https://contentum.com/agents/",
+  "url": "https://contentum.com/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CONTENTUM API key",
+      "hint": "Only needed for the tools that send data (run_domain_check, submit_project_request, register_provider_interest). All other tools need no key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CONTENTUM. Cybersecurity project market, CVE data and a passive domain check for AI agents. No account."
+}

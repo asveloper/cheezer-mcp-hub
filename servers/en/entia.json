@@ -1,0 +1,12 @@
+{
+  "name": "ENTIA",
+  "description": "Check companies in official registers, sanctions lists and public contracts, above all in Spain.",
+  "publisher": "ENTIA Systems",
+  "website": "https://entia.systems/",
+  "repository": "https://github.com/ENTIA-IA/entia-mcp-server",
+  "url": "https://mcp.entia.systems/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "ENTIA Counterparty Verification. Counterparty checks and market reports for AI agents, from official registers and regulators."
+}

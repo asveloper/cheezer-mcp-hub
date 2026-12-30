@@ -1,0 +1,12 @@
+{
+  "name": "CodeQR",
+  "description": "Make QR codes you can still change after printing and see where they were scanned, with CodeQR.",
+  "publisher": "CodeQR.io",
+  "website": "https://codeqr.io/",
+  "repository": "https://github.com/codeqr-io/codeqr-mcp-remote",
+  "url": "https://mcp.codeqr.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CodeQR. Create and manage CodeQR short links, QR codes, and analytics from any MCP client."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Curator Match",
+  "description": "Find Steam curators who cover games like yours and spot those who resell game keys.",
+  "publisher": "Curator Match",
+  "website": "https://curatormatch.com/",
+  "repository": "https://github.com/whosman/curatormatch-mcp",
+  "url": "https://curatormatch.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Curator Match. Find Steam curators by name or by the games they covered, with signs of key reselling."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AI2SQL",
+  "description": "Ask your Postgres, MySQL or SQL Server database questions in plain words. It only reads.",
+  "publisher": "AI2SQL",
+  "website": "https://ai2sql.io/",
+  "url": "https://builder.ai2sql.io/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

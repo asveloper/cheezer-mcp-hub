@@ -1,0 +1,11 @@
+{
+  "name": "DeviceView",
+  "description": "Remote view, control and unattended access for Linux, Windows, macOS and Android devices.",
+  "publisher": "devicenexus",
+  "website": "https://deviceview.ai/",
+  "repository": "https://github.com/devicenexus/deviceview-ai-plugins",
+  "url": "https://api.deviceview.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

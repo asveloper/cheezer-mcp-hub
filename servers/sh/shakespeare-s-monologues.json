@@ -1,0 +1,12 @@
+{
+  "name": "Shakespeare's Monologues",
+  "description": "Search the monologues of Shakespeare's plays and read them in modern words.",
+  "publisher": "shakespeare-monologues.org",
+  "website": "https://www.shakespeare-monologues.org/",
+  "repository": "https://github.com/slshults/shakespeare-monologues-mcp",
+  "url": "https://mcp.shakespeare-monologues.org/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Shakespeare's Monologues. Search Shakespeare monologues, plays, paraphrases and summaries from shakespeare-monologues.org"
+}

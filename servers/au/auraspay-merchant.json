@@ -1,0 +1,11 @@
+{
+  "name": "AurasPay Merchant",
+  "description": "Review AurasPay merchant payments and prepare payment links with scoped OAuth and human approval.",
+  "publisher": "AurasPayOfficial",
+  "website": "https://auraspay.com/",
+  "repository": "https://github.com/AurasPayOfficial/auraspay-mcp-docs",
+  "url": "https://mcp.auraspay.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

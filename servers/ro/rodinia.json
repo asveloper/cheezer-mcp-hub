@@ -1,0 +1,22 @@
+{
+  "name": "Rodinia",
+  "description": "For Meta Ads, Google Ads, Shopify, Klaviyo, QuickBooks, GA4 and more, with approved writes.",
+  "publisher": "getrodinia",
+  "website": "https://getrodinia.com/",
+  "repository": "https://github.com/getrodinia/rodinia-gemini-extension",
+  "url": "https://getrodinia.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

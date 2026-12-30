@@ -1,0 +1,11 @@
+{
+  "name": "Secureframe",
+  "description": "Follow your security compliance in Secureframe: controls, tests and evidence.",
+  "publisher": "Secureframe",
+  "website": "https://secureframe.com/",
+  "url": "https://mcp.secureframe.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

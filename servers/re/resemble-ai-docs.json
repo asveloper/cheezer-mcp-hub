@@ -1,0 +1,11 @@
+{
+  "name": "Resemble AI Docs",
+  "description": "Read how to spot faked voices, pictures and videos with the API of Resemble AI.",
+  "publisher": "Resemble AI",
+  "website": "https://resemble.ai/",
+  "url": "https://docs.resemble.ai/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

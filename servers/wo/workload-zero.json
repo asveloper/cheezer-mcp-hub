@@ -1,0 +1,11 @@
+{
+  "name": "workload.zero",
+  "description": "Run back office, projects, hiring and customer contacts in one suite. Changes stay drafts until you approve.",
+  "publisher": "getitdone-gmbh",
+  "website": "https://workloadzero.de/en/",
+  "repository": "https://github.com/getitdone-gmbh/workload-zero-mcp",
+  "url": "https://mcp.workloadzero.de/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

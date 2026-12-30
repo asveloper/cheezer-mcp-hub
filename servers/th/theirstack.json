@@ -1,0 +1,12 @@
+{
+  "name": "TheirStack",
+  "description": "Search job posts, companies and the technology they use.",
+  "publisher": "TheirStack",
+  "website": "https://theirstack.com/",
+  "url": "https://api.theirstack.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TheirStack. Search job postings, companies, and technology stacks across 10M+ companies.. recruiting, hiring, careers"
+}

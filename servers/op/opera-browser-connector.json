@@ -1,0 +1,11 @@
+{
+  "name": "Opera Browser Connector",
+  "description": "See and read the tabs open in your Opera browser, take screenshots and open pages.",
+  "publisher": "Opera",
+  "website": "https://opera.com/",
+  "url": "https://connector.mcp.opera.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

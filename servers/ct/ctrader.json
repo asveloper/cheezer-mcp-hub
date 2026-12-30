@@ -1,0 +1,11 @@
+{
+  "name": "cTrader",
+  "description": "Connect to cTrader account and market data with read-only access.",
+  "publisher": "spotware",
+  "website": "https://ctrader.com/",
+  "repository": "https://github.com/spotware/ctrader-agent-plugin",
+  "url": "https://mcp.ctrader.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 2
+}

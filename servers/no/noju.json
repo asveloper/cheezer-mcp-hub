@@ -1,0 +1,10 @@
+{
+  "name": "NOJU",
+  "description": "Look up the payments your customers make with their phone bill through NOJU. It only reads.",
+  "publisher": "NOJU",
+  "website": "https://noju.io/",
+  "url": "https://mcp.noju.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

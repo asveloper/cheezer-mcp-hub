@@ -1,0 +1,10 @@
+{
+  "name": "JoyDemo",
+  "description": "Record a demo of your product that people can click through, with JoyDemo.",
+  "publisher": "JoyDemo",
+  "website": "https://joydemo.com/",
+  "url": "https://mcp.joydemo.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

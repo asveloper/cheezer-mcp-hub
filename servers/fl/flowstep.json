@@ -1,0 +1,12 @@
+{
+  "name": "Flowstep",
+  "description": "Describe a screen of an app or website and get a design you can change in Flowstep.",
+  "publisher": "Flowstep",
+  "website": "https://docs.flowstep.ai/",
+  "url": "https://api.flowstep.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Flowstep. Generate, inspect, and manage Flowstep UI designs directly from your AI assistant."
+}

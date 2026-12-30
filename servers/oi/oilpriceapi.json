@@ -1,0 +1,13 @@
+{
+  "name": "OilPriceAPI",
+  "description": "Look up prices of oil, gas, fuels and futures with their source and time.",
+  "publisher": "OilPriceAPI",
+  "website": "https://www.oilpriceapi.com/",
+  "repository": "https://github.com/OilpriceAPI/mcp-server",
+  "url": "https://mcp.oilpriceapi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OilPriceAPI hosted energy data. Hosted energy prices: crude, gas, refined products, marine fuels, futures. Keyless demo."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "HostSherlock",
+  "description": "Check the email security records of a domain and read DMARC reports of your own domains.",
+  "publisher": "HostSherlock",
+  "website": "https://www.hostsherlock.com/",
+  "repository": "https://github.com/Emailsherlock1/hostsherlock-mcp",
+  "url": "https://mcp.hostsherlock.com/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "HostSherlock. Check SPF, DKIM, DMARC and MX of any domain, and read the DMARC reports of domains you monitor."
+}

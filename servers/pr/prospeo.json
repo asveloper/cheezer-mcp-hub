@@ -1,0 +1,13 @@
+{
+  "name": "Prospeo",
+  "description": "Find people and companies with checked emails and mobile numbers with Prospeo.",
+  "publisher": "Prospeo",
+  "website": "https://prospeo.io/",
+  "repository": "https://github.com/prospeo-v2/prospeo-mcp-server",
+  "url": "https://mcp.prospeo.io",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Prospeo: Find, search, and enrich people and companies with verified emails and mobile numbers."
+}

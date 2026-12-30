@@ -1,0 +1,11 @@
+{
+  "name": "Owbase",
+  "description": "Run your app in Owbase: database, users, files, website, domain and email.",
+  "publisher": "Owbase",
+  "website": "https://docs.owbase.dev/",
+  "url": "https://mcp.owbase.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Owbase. Operate Owbase projects from an AI chat: database, users, storage, sites, domains and email."
+}

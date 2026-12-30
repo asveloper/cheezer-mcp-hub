@@ -1,0 +1,10 @@
+{
+  "name": "MoviePick",
+  "description": "Keep a diary of the movies and series you watched, rate them and find new ones.",
+  "publisher": "MoviePick",
+  "website": "https://moviepick.app/",
+  "url": "https://moviepick.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Timelines Global",
+  "description": "See WhatsApp, Telegram and other chats of your company in one place in Timelines Global. It only reads.",
+  "publisher": "Timelines Global",
+  "website": "https://timelines.global/",
+  "url": "https://mcp.timelines.global/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

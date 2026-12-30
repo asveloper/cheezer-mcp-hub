@@ -1,0 +1,11 @@
+{
+  "name": "Buddy",
+  "description": "Look after the pipelines, deployments and projects of your team in Buddy.",
+  "publisher": "Buddy",
+  "website": "https://buddy.works/",
+  "url": "https://mcp.buddy.works/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

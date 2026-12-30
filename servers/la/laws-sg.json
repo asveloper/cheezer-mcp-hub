@@ -1,0 +1,11 @@
+{
+  "name": "Laws Sg",
+  "description": "Search Singapore statutes, resolve citations and read exact sections.",
+  "publisher": "Aturio",
+  "website": "https://laws.sg/",
+  "repository": "https://github.com/Aturio/aturio-readers",
+  "url": "https://laws.sg/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

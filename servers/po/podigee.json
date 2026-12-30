@@ -1,0 +1,11 @@
+{
+  "name": "Podigee",
+  "description": "See the episodes, listeners and numbers of the podcasts you host at Podigee.",
+  "publisher": "Podigee",
+  "website": "https://podigee.com/",
+  "url": "https://mcp.podigee.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Horizon3 NodeZero",
+  "description": "Run NodeZero penetration tests of your own systems, study the findings and verify fixes.",
+  "publisher": "Horizon3",
+  "website": "https://horizon3.ai/",
+  "url": "https://mcp.horizon3ai.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

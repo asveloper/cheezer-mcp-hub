@@ -1,0 +1,11 @@
+{
+  "name": "MDN Web Docs",
+  "description": "Search MDN's docs on HTML, CSS and JavaScript and check which browsers support a feature.",
+  "publisher": "Mozilla",
+  "website": "https://developer.mozilla.org/",
+  "url": "https://mcp.mdn.mozilla.net",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

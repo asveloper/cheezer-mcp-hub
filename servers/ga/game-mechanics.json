@@ -1,0 +1,23 @@
+{
+  "name": "Game Mechanics",
+  "description": "Which game mechanics are rising or crowded, and how to build them. Free tools need no key.",
+  "publisher": "tensorust-ai",
+  "website": "https://mechanics.tensorust.com/",
+  "repository": "https://github.com/tensorust-ai/game-mechanics",
+  "url": "https://mechanics.tensorust.com/api/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "For the Creator, Studio and Enterprise tools. The free tools need no key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

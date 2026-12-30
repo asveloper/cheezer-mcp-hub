@@ -1,0 +1,24 @@
+{
+  "name": "Quotelinks",
+  "description": "Look up U.S. companies: their accounts, big owners and trades by insiders or Congress members.",
+  "publisher": "Quotelinks",
+  "website": "https://www.quotelinks.com/",
+  "url": "https://mcp.quotelinks.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Quotelinks API key",
+      "hint": "For a higher rate limit. Get one at quotelinks.com/api/key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Quotelinks. Free US company data: SEC financials, insider trades, 13F holders, short interest, Congress trades"
+}

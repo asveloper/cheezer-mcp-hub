@@ -1,0 +1,11 @@
+{
+  "name": "CleanedWeb",
+  "description": "Find and run maintained REST APIs that return structured records from public websites.",
+  "publisher": "CleanedWeb",
+  "website": "https://cleanedweb.com/",
+  "repository": "https://github.com/cleanedweb/cleanedweb-mcp",
+  "url": "https://api.cleanedweb.com/mcp?profile=catalog",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 6
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Databricks Genie",
+  "description": "Ask a Genie space of your Databricks workspace on AWS about your data in plain words.",
+  "publisher": "Databricks",
+  "website": "https://www.databricks.com/",
+  "url": "https://{workspace}.cloud.databricks.com/api/2.0/mcp/genie/{space}",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "workspace",
+      "label": "Databricks workspace",
+      "hint": "The first part of its address: dbc-1234abcd in dbc-1234abcd.cloud.databricks.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "space",
+      "label": "Genie space ID",
+      "hint": "The last part of the space's address.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "Databricks access token",
+      "hint": "In the workspace under Settings, Developer, Access tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

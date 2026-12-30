@@ -1,0 +1,12 @@
+{
+  "name": "AppWizzy",
+  "description": "Start an app from GitHub or a ZIP file in AppWizzy and watch how it is built.",
+  "publisher": "AppWizzy",
+  "website": "https://appwizzy.com/",
+  "url": "https://appwizzy.com/mcp/projects",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AppWizzy Projects. Create and monitor AppWizzy app environments from GitHub or ZIP with AI agents."
+}

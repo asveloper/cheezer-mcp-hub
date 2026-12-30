@@ -1,0 +1,13 @@
+{
+  "name": "Vobiz",
+  "description": "Look after phone numbers, calls and SMS for voice assistants at Vobiz.",
+  "publisher": "Vobiz",
+  "website": "https://www.vobiz.ai/",
+  "repository": "https://github.com/vobiz-ai/Vobiz-MCP-Server",
+  "url": "https://mcp.vobiz.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Vobiz. Vobiz voice calls, IVRs, call records, numbers, SIP trunks, SMS/MMS/RCS and Vobiz skills."
+}

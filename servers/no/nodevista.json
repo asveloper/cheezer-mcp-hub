@@ -1,0 +1,10 @@
+{
+  "name": "Nodevista",
+  "description": "Work in your Nodevista portal: companies, deals, tickets, tasks, roadmap, documents and reports.",
+  "publisher": "heykris-git",
+  "repository": "https://github.com/heykris-git/nodevista-plugin",
+  "url": "https://nodevista.com/api/v1/assistant",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

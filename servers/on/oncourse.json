@@ -1,0 +1,12 @@
+{
+  "name": "Oncourse",
+  "description": "Practice exam questions, lessons and flashcards of your courses in Oncourse.",
+  "publisher": "Oncourse",
+  "website": "https://getoncourse.ai/",
+  "repository": "https://github.com/oncourse-tech/oncourse-mcp",
+  "url": "https://api.getoncourse.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Oncourse. Exam practice questions, lessons and flashcards through a hosted MCP connection."
+}

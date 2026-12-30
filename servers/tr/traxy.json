@@ -1,0 +1,12 @@
+{
+  "name": "Traxy",
+  "description": "Write to business contacts by LinkedIn and email and handle their replies in Traxy.",
+  "publisher": "Traxy",
+  "website": "https://traxy.ai/",
+  "url": "https://api.traxy.ai/api/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "aliases": ["traxy"],
+  "reviewed": true,
+  "searchText": "traxy. traxy: AI GTM engine for B2B teams. Find B2B leads, ICP prospecting, LinkedIn and email outbound."
+}

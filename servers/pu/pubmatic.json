@@ -1,0 +1,11 @@
+{
+  "name": "PubMatic",
+  "description": "Manage ad campaigns, deals, inventory and reports in PubMatic.",
+  "publisher": "PubMatic",
+  "website": "https://pubmatic.com/",
+  "url": "https://mcp.pubmatic.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

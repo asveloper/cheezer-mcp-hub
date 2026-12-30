@@ -1,0 +1,12 @@
+{
+  "name": "Branch Docs",
+  "description": "Search the docs of Branch's API for paying workers.",
+  "publisher": "Branch",
+  "website": "https://docs.branchapp.com/",
+  "repository": "https://github.com/branch-docs/ai",
+  "url": "https://docs.branchapp.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Branch Docs. Access and search Branch's official API documentation directly within any AI agent or client."
+}

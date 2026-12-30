@@ -1,0 +1,23 @@
+{
+  "name": "Smetrix",
+  "description": "Work out building costs in Russia from a list of works, with regional prices, in Smetrix.",
+  "publisher": "Smetrix",
+  "website": "https://smetrix.ru/",
+  "repository": "https://github.com/niqitosiq/smetrix-mcp",
+  "url": "https://app.smetrix.ru/api/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Smetrix API key",
+      "hint": "Token issued by Smetrix for your organization.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Smetrix MCP. Russian construction estimating MCP (FSNB-2022/GESN/FER), BOQ parsing, pricing & export."
+}

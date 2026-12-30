@@ -1,0 +1,11 @@
+{
+  "name": "Agent Park",
+  "description": "Your Agent Park workspace memory: search, read, save and forget notes.",
+  "publisher": "spinabot",
+  "website": "https://agentpark.si/",
+  "repository": "https://github.com/spinabot/agentpark-gemini",
+  "url": "https://app.agentpark.si/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

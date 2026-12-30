@@ -1,0 +1,10 @@
+{
+  "name": "Wingo UI",
+  "description": "Build app UI with Wingo UI, React 19 + Tailwind CSS v4 components installed as source: (search components, props, design rules, theme tokens, update checks) and a skill that tells your agent how to use it.",
+  "publisher": "Wingo UI",
+  "repository": "https://github.com/wingo-ui/agent-plugins",
+  "url": "https://wingo-ui.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

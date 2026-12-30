@@ -1,0 +1,11 @@
+{
+  "name": "Flypod",
+  "description": "Publish a folder of static files or Markdown at an HTTPS share link. No account needed.",
+  "publisher": "Flypod",
+  "website": "https://flypod.dev/",
+  "repository": "https://github.com/flypod-dev/flypod-skill",
+  "url": "https://flypod.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

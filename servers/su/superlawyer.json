@@ -1,0 +1,10 @@
+{
+  "name": "SuperLawyer",
+  "description": "Ask about Korean law and analyze case documents in SuperLawyer.",
+  "publisher": "Law&Company",
+  "website": "https://superlawyer.co.kr/",
+  "url": "https://mcp.superlawyer.co.kr/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

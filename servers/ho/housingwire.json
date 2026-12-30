@@ -1,0 +1,11 @@
+{
+  "name": "HousingWire",
+  "description": "Read news on the housing market, real estate and mortgages in the US from HousingWire.",
+  "publisher": "HW Media",
+  "website": "https://housingwire.com/",
+  "url": "https://mcp.housingwire.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

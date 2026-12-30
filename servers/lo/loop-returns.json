@@ -1,0 +1,12 @@
+{
+  "name": "Loop Returns",
+  "description": "Manage returns and exchanges of your online shop in Loop.",
+  "publisher": "Loop",
+  "website": "https://loopreturns.com/",
+  "url": "https://api.loopreturns.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-commerce, ecommerce, online store"
+}

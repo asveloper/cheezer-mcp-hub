@@ -1,0 +1,12 @@
+{
+  "name": "Dessn",
+  "description": "See your app's pages, user paths and design system on one canvas in Dessn.",
+  "publisher": "Dessn",
+  "website": "https://www.dessn.com/",
+  "repository": "https://github.com/dessn-ai/dessn-agent-plugin",
+  "url": "https://mcp.dessn.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Dessn. Visualize your codebase on a canvas: user journeys, each page's states and design-system drift."
+}

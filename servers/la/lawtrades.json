@@ -1,0 +1,11 @@
+{
+  "name": "Lawtrades",
+  "description": "Find lawyers and other legal staff for a project and compare them on Lawtrades.",
+  "publisher": "Lawtrades",
+  "website": "https://lawtrades.com/",
+  "url": "https://mcp.lawtrades.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

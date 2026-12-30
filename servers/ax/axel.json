@@ -1,0 +1,12 @@
+{
+  "name": "Axel",
+  "description": "Compare live flight and hotel prices with the published ones and book with Axel.",
+  "publisher": "Axel",
+  "website": "https://helloaxel.com/en/ai/api",
+  "url": "https://helloaxel.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Axel flight and hotel prices. Live flight and hotel prices beside the published fare or rate, the difference, and a link to book.. travel, booking, trips"
+}

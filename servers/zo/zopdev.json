@@ -1,0 +1,11 @@
+{
+  "name": "Zopdev",
+  "description": "Provision infra, deploy apps, cut cloud cost and control AI spend on AWS, GCP, Azure and Kubernetes.",
+  "publisher": "Zopdev",
+  "website": "https://zop.dev/",
+  "repository": "https://github.com/zopdev/mcp",
+  "url": "https://api.zop.dev/mcp-server",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 8
+}

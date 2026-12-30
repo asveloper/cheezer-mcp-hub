@@ -1,0 +1,11 @@
+{
+  "name": "Zep",
+  "description": "Look up and change what your AI app knows about its users and your company in Zep.",
+  "publisher": "Zep",
+  "website": "https://getzep.com/",
+  "url": "https://api.getzep.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

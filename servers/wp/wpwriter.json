@@ -1,0 +1,11 @@
+{
+  "name": "WPWriter",
+  "description": "Generate SEO posts, AI images, autoblog & WooCommerce on your self-hosted site.",
+  "publisher": "yaniv-fink",
+  "website": "https://www.wpwriter.com/",
+  "repository": "https://github.com/yaniv-fink/wpwriter-gemini-extension",
+  "url": "https://mcp.wpwriter.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

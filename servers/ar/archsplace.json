@@ -1,0 +1,10 @@
+{
+  "name": "Archsplace",
+  "description": "Find an architect for your home by style and price and see their projects on Archsplace.",
+  "publisher": "Archsplace",
+  "website": "https://archsplace.com/",
+  "url": "https://mcp.archsplace.com/",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

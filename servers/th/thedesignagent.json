@@ -1,0 +1,11 @@
+{
+  "name": "TheDesignAgent",
+  "description": "A design agent in your coding agent's loop: briefs each screen, reviews UX and visual quality.",
+  "publisher": "CMBurnett",
+  "website": "https://www.thedesignagent.ai/",
+  "repository": "https://github.com/CMBurnett/the-design-agent-plugin",
+  "url": "https://www.thedesignagent.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

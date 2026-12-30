@@ -1,0 +1,11 @@
+{
+  "name": "YourGPT",
+  "description": "Look after the chatbots that answer your customers in YourGPT.",
+  "publisher": "YourGPT",
+  "website": "https://yourgpt.ai/",
+  "url": "https://mcp.yourgpt.ai/v1/platform/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

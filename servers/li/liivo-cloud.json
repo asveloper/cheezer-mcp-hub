@@ -1,0 +1,10 @@
+{
+  "name": "Liivo Cloud",
+  "description": "Build and run your own apps on open source software in Sweden with Liivo Cloud.",
+  "publisher": "Liivo",
+  "website": "https://osaas.io/",
+  "url": "https://mcp.osaas.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

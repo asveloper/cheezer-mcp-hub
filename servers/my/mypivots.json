@@ -1,0 +1,12 @@
+{
+  "name": "MyPivots",
+  "description": "Look up pivot points and chart patterns of stocks, futures and currencies on MyPivots.",
+  "publisher": "MyPivots",
+  "website": "https://www.mypivots.com/",
+  "url": "https://www.mypivots.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MyPivots Daily Notes. Pivot points, Crabel patterns and technicals for stocks, futures, forex, indices and crypto."
+}

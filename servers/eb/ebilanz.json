@@ -1,0 +1,11 @@
+{
+  "name": "eBilanz+",
+  "description": "Work with the yearly balance sheets your German company sends to the tax office, in eBilanz+.",
+  "publisher": "eBilanz+",
+  "website": "https://ebilanzplus.de/",
+  "url": "https://mcp.ebilanzplus.de/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "accounting, bookkeeping"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "JARS.LT",
+  "description": "Look up companies in Lithuania and Estonia: their finances, staff, wages and ranks.",
+  "publisher": "JARS.LT",
+  "website": "https://jars.lt/",
+  "url": "https://api.jars.lt/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

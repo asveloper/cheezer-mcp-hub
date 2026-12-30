@@ -1,0 +1,11 @@
+{
+  "name": "Substrate Claim Status",
+  "description": "Check with U.S. health insurers how far a patient's claim has got.",
+  "publisher": "Substrate",
+  "website": "https://www.substrateai.com/",
+  "url": "https://mcp.substrateai.com/claim-status",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Substrate Claim Status. Authenticated US healthcare claim status with payer-specific input elicitation and polling.. medicine, healthcare"
+}

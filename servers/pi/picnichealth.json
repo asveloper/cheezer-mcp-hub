@@ -1,0 +1,12 @@
+{
+  "name": "PicnicHealth",
+  "description": "Ask about your own medical records, brought together from all your doctors in PicnicHealth.",
+  "publisher": "PicnicHealth",
+  "website": "https://picnichealth.com/",
+  "url": "https://mcp.picnichealth.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "medicine, healthcare"
+}

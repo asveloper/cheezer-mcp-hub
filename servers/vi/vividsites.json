@@ -1,0 +1,22 @@
+{
+  "name": "VividSites",
+  "description": "Search cinematic website templates, preview designs, and retrieve build prompts and UI or 3D component code. Paid VividSites account required.",
+  "publisher": "krumjahn",
+  "repository": "https://github.com/krumjahn/vividsites-connectors",
+  "url": "https://www.vividsites.app/api/connector",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "vividsites_api_key",
+      "label": "Vivid Sites API key",
+      "hint": "Personal API key from vividsites.app/mcp. A paid library account is required for every tool.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

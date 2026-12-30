@@ -1,0 +1,11 @@
+{
+  "name": "Ruddr",
+  "description": "Manage projects, time, expenses, budgets, bills and staff planning in Ruddr.",
+  "publisher": "Ruddr",
+  "website": "https://help.ruddr.io/",
+  "url": "https://www.ruddr.io/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ruddr. Projects, time, expenses, budgets, billing, resourcing and pipeline from your Ruddr workspace.. accounting, bookkeeping"
+}

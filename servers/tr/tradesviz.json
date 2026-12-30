@@ -1,0 +1,11 @@
+{
+  "name": "TradesViz",
+  "description": "Keep a journal of your trades in TradesViz: add trades, notes and tags and see your results.",
+  "publisher": "TradesViz",
+  "website": "https://tradesviz.com/",
+  "url": "https://mcp.tradesviz.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

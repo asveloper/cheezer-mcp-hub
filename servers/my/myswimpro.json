@@ -1,0 +1,11 @@
+{
+  "name": "MySwimPro",
+  "description": "See your swims and training plan in MySwimPro, find pools and write new workouts.",
+  "publisher": "MySwimPro",
+  "website": "https://myswimpro.com/",
+  "url": "https://mcp.myswimpro.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

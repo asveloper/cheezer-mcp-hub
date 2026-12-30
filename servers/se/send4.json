@@ -1,0 +1,12 @@
+{
+  "name": "Send4",
+  "description": "Look after the campaigns, chats, leads and calendar you have in Send4.",
+  "publisher": "Send4",
+  "website": "https://send4.ai/support/ai-assistant-tools/",
+  "repository": "https://github.com/send4ai/send4-mcp-server",
+  "url": "https://mcp.send4.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Send4. Ask about and change your Send4 flows, campaigns, conversations, leads and calendar."
+}

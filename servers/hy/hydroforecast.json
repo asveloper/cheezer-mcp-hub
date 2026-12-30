@@ -1,0 +1,10 @@
+{
+  "name": "HydroForecast",
+  "description": "See forecasts of how much water rivers will carry in HydroForecast.",
+  "publisher": "Upstream Tech",
+  "website": "https://hydroforecast.com/",
+  "url": "https://mcp.hydroforecast.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

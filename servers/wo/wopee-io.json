@@ -1,0 +1,12 @@
+{
+  "name": "Wopee.io",
+  "description": "Have your web app tested by Wopee.io, start test runs and read what came out of them.",
+  "publisher": "Wopee.io",
+  "website": "https://wopee.io/",
+  "repository": "https://github.com/Wopee-io/wopee-mcp",
+  "url": "https://mcp.wopee.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Wopee.io AI testing agents: dispatch analyses and test runs, fetch artifacts and results."
+}

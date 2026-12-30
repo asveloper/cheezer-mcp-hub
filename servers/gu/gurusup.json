@@ -1,0 +1,13 @@
+{
+  "name": "Gurusup",
+  "description": "Ask Gurusup what your company decided, who is who and how customers and projects stand.",
+  "publisher": "Gurusup",
+  "website": "https://gurusup.com/",
+  "repository": "https://github.com/gurusup/gurusup-brain-plugin",
+  "url": "https://mcp.brain.gurusup.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Gurusup. Your company brain: search decisions, people, customers and projects across connected sources."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Summary AI",
+  "description": "Look up what was said and decided in your meetings with Summary AI.",
+  "publisher": "Summary AI",
+  "website": "https://summary.ai/",
+  "url": "https://mcp.summary.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

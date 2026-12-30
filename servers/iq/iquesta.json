@@ -1,0 +1,13 @@
+{
+  "name": "iQuesta",
+  "description": "Find internships and apprenticeships in France on iQuesta.",
+  "publisher": "iQuesta",
+  "website": "https://iquesta.com/",
+  "repository": "https://github.com/iQuesta/MCP-iQuesta",
+  "url": "https://mcp.iquesta.com/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Recherche d'offres de stage et d'alternance en France via le réseau iQuesta.com"
+}

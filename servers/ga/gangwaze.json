@@ -1,0 +1,24 @@
+{
+  "name": "Gangwaze",
+  "description": "Search cruises, compare fares over time and look up ships, cabins and ports.",
+  "publisher": "Gangwaze",
+  "website": "https://gangwaze.com/ai-agents",
+  "url": "https://gangwaze.com/api/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Gangwaze API key",
+      "hint": "Gangwaze API key for higher rate limits (email hello@gangwaze.com). Anonymous access works without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Gangwaze Cruise Tools. Search cruises, check fares and price history, look up cabins, ships, lines and ports."
+}

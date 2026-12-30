@@ -1,0 +1,12 @@
+{
+  "name": "NightsBridge",
+  "description": "See bookings and free rooms of your guest house or hotel in NightsBridge. It only reads.",
+  "publisher": "NightsBridge",
+  "website": "https://nightsbridge.com/",
+  "url": "https://mcp.nightsbridge.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

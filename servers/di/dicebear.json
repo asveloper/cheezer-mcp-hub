@@ -1,0 +1,13 @@
+{
+  "name": "DiceBear",
+  "description": "Make avatars from a name: choose a style and get the picture's address or SVG.",
+  "publisher": "DiceBear",
+  "website": "https://www.dicebear.com/",
+  "repository": "https://github.com/dicebear/api",
+  "url": "https://api.dicebear.com/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "DiceBear. Avatars from a seed: browse the DiceBear styles and their options, get avatar URLs and SVGs."
+}

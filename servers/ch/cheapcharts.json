@@ -1,0 +1,10 @@
+{
+  "name": "CheapCharts",
+  "description": "See price drops and price history for digital films, series, books and music on CheapCharts.",
+  "publisher": "CheapCharts",
+  "website": "https://cheapcharts.com/",
+  "url": "https://mcp.cheapcharts.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

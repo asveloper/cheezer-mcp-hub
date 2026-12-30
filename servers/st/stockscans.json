@@ -1,0 +1,10 @@
+{
+  "name": "StockScans",
+  "description": "Filter Indian stocks by price patterns and company figures in StockScans. It only reads.",
+  "publisher": "StockScans",
+  "website": "https://stockscans.in/",
+  "url": "https://mcp.stockscans.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

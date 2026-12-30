@@ -1,0 +1,10 @@
+{
+  "name": "Private Desktop",
+  "description": "Self-hosted Cloudflare Access multi-device remote Desktop Commander bridge with in-chat device routing and DLP guardrails.",
+  "publisher": "KFCheems",
+  "repository": "https://github.com/KFCheems/private-desktop-mcp",
+  "url": "https://private-desktop-device-relay.ljx2043979076.workers.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

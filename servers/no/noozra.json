@@ -1,0 +1,23 @@
+{
+  "name": "Noozra",
+  "description": "Read news from 70 sites, community posts and open jobs.",
+  "publisher": "Noozra",
+  "website": "https://noozra.com/",
+  "url": "https://noozra.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Noozra API key",
+      "hint": "API key. A free key (100 requests a day, personal and non-commercial use) comes with a free account: noozra.com/register.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Noozra. News from 70+ sites, community posts, and open jobs from company career pages"
+}

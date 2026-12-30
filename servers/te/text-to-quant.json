@@ -1,0 +1,11 @@
+{
+  "name": "Text to Quant",
+  "description": "Test a trading strategy described in plain English on real market data.",
+  "publisher": "Spekule",
+  "website": "https://www.texttoquant.com/",
+  "url": "https://www.texttoquant.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TextToQuant Backtesting and Quant Research. Backtest plain-English trading strategies on real market data: graded results, honesty flags."
+}

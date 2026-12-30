@@ -1,0 +1,23 @@
+{
+  "name": "Nativ",
+  "description": "AI localization and translation for text, images, video dubbing and subtitles, in your brand voice.",
+  "publisher": "Nativ-Technologies",
+  "website": "https://www.usenativ.com/",
+  "repository": "https://github.com/Nativ-Technologies/nativ-mcp",
+  "url": "https://mcp.usenativ.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "nativ_api_key",
+      "label": "Nativ API key",
+      "hint": "Create one in the Nativ dashboard under Settings, API Keys. It starts with nativ_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

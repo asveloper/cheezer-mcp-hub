@@ -1,0 +1,10 @@
+{
+  "name": "Management OS",
+  "description": "Evidence-cited deal reads and rep coaching for sellers and sales leaders. Connect to Management OS (read-only) and adds deal-review and rep-coaching skills.",
+  "publisher": "Management OS",
+  "repository": "https://github.com/Management-OS-Inc/management-os-plugin",
+  "url": "https://app.mgmt-os.ai/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 1
+}

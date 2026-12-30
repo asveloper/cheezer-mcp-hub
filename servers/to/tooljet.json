@@ -1,0 +1,11 @@
+{
+  "name": "ToolJet",
+  "description": "Build and change internal tools for your company in ToolJet.",
+  "publisher": "ToolJet",
+  "website": "https://tooljet.com/",
+  "url": "https://mcp-oauth.tooljet.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

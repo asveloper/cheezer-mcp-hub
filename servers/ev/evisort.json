@@ -1,0 +1,11 @@
+{
+  "name": "Evisort",
+  "description": "Search and review the contracts of your company in Evisort by Workday.",
+  "publisher": "Workday",
+  "website": "https://evisort.com/",
+  "url": "https://mcp.evisort.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

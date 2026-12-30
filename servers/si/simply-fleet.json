@@ -1,0 +1,11 @@
+{
+  "name": "Simply Fleet",
+  "description": "See the upkeep, checks and costs of your vehicles in Simply Fleet. It only reads.",
+  "publisher": "Simply Fleet",
+  "website": "https://simplyfleet.app/",
+  "url": "https://mcp.simplyfleet.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

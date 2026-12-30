@@ -1,0 +1,11 @@
+{
+  "name": "KollGuard",
+  "description": "Read-only access to your KollGuard SOC 2 / HIPAA findings, posture, scans and tickets.",
+  "publisher": "Kollitech",
+  "website": "https://kollguard.com/docs",
+  "repository": "https://github.com/Kollitech/kollguard-gemini-extension",
+  "url": "https://api.kollguard.com/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

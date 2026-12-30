@@ -1,0 +1,12 @@
+{
+  "name": "AlertForge",
+  "description": "Make overlays, alerts and short animations for your live stream in OBS.",
+  "publisher": "AlertForge",
+  "website": "https://alertforge.ai/ai-agents",
+  "repository": "https://github.com/lasan713/alertforge-agent-plugin",
+  "url": "https://alertforge.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "AlertForge. Create stream overlays, AI alerts, and transparent videos through AlertForge."
+}

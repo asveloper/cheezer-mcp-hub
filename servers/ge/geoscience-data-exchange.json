@@ -1,0 +1,13 @@
+{
+  "name": "Geoscience Data Exchange",
+  "description": "Search the climate and weather datasets of NCAR and take out just the part you need.",
+  "publisher": "NSF NCAR",
+  "website": "https://ucar.edu/",
+  "repository": "https://github.com/NCAR/gdex-mcp",
+  "url": "https://gdex-mcp.k8s.ucar.edu/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "MCP server for the GDEX (Geoscience Data Exchange) data portal: datasets, files, metrics, subsetting"
+}

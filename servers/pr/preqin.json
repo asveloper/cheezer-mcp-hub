@@ -1,0 +1,11 @@
+{
+  "name": "Preqin",
+  "description": "Look up private equity, hedge funds and other private investments in Preqin, with its subscription.",
+  "publisher": "BlackRock",
+  "website": "https://preqin.com/",
+  "url": "https://mcp.preqin.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

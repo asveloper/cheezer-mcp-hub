@@ -1,0 +1,12 @@
+{
+  "name": "Bookmax",
+  "description": "Save links in Bookmax, sort them into folders and find them again, with your notes.",
+  "publisher": "Bookmax",
+  "website": "https://www.bookmax.net/",
+  "url": "https://my.bookmax.net/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Bookmax. Official Bookmax MCP server: search and save bookmarks, read notes and docs from AI assistants."
+}

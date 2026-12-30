@@ -1,0 +1,10 @@
+{
+  "name": "Medicum",
+  "description": "See your visits and prescriptions at the Medicum health centres in Estonia and book a visit.",
+  "publisher": "Medicum",
+  "website": "https://medicum.ee/",
+  "url": "https://mcp.medicum.ee/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

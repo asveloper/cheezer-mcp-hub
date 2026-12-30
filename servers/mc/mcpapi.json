@@ -1,0 +1,11 @@
+{
+  "name": "MCPAPI",
+  "description": "Reach every API you use, and your own, at one address.",
+  "publisher": "cucoleadan",
+  "website": "https://getmcpapi.com/",
+  "repository": "https://github.com/cucoleadan/mcpapi-server",
+  "url": "https://mcpapi.one/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

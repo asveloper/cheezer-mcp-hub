@@ -1,0 +1,11 @@
+{
+  "name": "clstr",
+  "description": "Follow news stories with timelines, grouped from 100,000 articles a day.",
+  "publisher": "clstr",
+  "website": "https://clstr.news/",
+  "url": "https://mcp.clstr.news/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "News for agents: 100k+ articles/day deduplicated into situations with timelines. Free, no key."
+}

@@ -1,0 +1,28 @@
+{
+  "name": "CARTO",
+  "description": "Ask your data warehouse, run workflows and draw maps in CARTO.",
+  "publisher": "CARTO",
+  "website": "https://carto.com/",
+  "url": "https://{region}.api.carto.com/mcp/{account_id}",
+  "category": "data",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "CARTO region",
+      "hint": "The first part of the server's address in CARTO under Developers, MCP Server, such as gcp-us-east1.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "account_id",
+      "label": "CARTO account ID",
+      "hint": "The last part of that address. It starts with ac_.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "CARTO. Query your data warehouses, run workflows, and render maps from your CARTO workspace."
+}

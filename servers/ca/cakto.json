@@ -1,0 +1,11 @@
+{
+  "name": "Cakto",
+  "description": "Sell digital goods in Brazil with Cakto: products, orders, subscriptions and its help pages.",
+  "publisher": "Cakto",
+  "website": "https://cakto.com.br/",
+  "url": "https://mcp.cakto.com.br/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

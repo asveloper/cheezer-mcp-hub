@@ -1,0 +1,11 @@
+{
+  "name": "GrooveSheet",
+  "description": "Find sheet music, MIDI files and stems for songs, transcribed by AI.",
+  "publisher": "GrooveSheet",
+  "website": "https://www.groovesheet.net/developers/docs",
+  "repository": "https://github.com/groovesheet/groovesheet-plugins",
+  "url": "https://api.groovesheet.net/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 174
+}

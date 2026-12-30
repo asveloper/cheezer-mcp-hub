@@ -1,0 +1,11 @@
+{
+  "name": "Factori",
+  "description": "Look up how many people visit a place, who lives there and what is near, in the data of Factori.",
+  "publisher": "Factori",
+  "website": "https://factori.ai/",
+  "url": "https://mcp.factori.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Real-world location intelligence: foot traffic, trade areas, demographics, site scoring, and more."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Bold Security",
+  "description": "See where company data is at risk on the computers of your staff in Bold.",
+  "publisher": "Bold Security",
+  "website": "https://bold.security/",
+  "url": "https://mcp.bold.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

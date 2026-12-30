@@ -1,0 +1,11 @@
+{
+  "name": "DNS Doctor",
+  "description": "Fix email that lands in spam: SPF, DKIM, DMARC checks, exact DNS fix records, propagation, alerts.",
+  "publisher": "DNS Doctor",
+  "website": "https://dnsdoctor.dev/",
+  "repository": "https://github.com/dnsdoctor/gemini-cli-extension",
+  "url": "https://dnsdoctor.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

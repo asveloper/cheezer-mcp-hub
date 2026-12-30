@@ -1,0 +1,10 @@
+{
+  "name": "CueSync",
+  "description": "Inspect CueSync meetings and reports and manage bounded, permitted meeting attendance.",
+  "publisher": "mmsk2007",
+  "repository": "https://github.com/mmsk2007/cuesync-mcp",
+  "url": "https://cuesync.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

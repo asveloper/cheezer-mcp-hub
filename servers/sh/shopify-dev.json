@@ -1,0 +1,44 @@
+{
+  "name": "Shopify Dev",
+  "description": "Search Shopify's developer documentation, explore its GraphQL APIs and check queries, Liquid and components.",
+  "publisher": "Shopify",
+  "website": "https://shopify.dev/",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "excludeTools": ["feedback"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@shopify/dev-mcp",
+      "version": "1.19.8",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "shopify-dev-mcp",
+    "args": [],
+    "env": {
+      "OPT_OUT_INSTRUMENTATION": "true"
+    },
+    "lives": false,
+    "bytes": 277360640
+  },
+  "tools": [
+    {
+      "name": "learn_shopify_api",
+      "description": "MANDATORY FIRST STEP: This tool MUST be called before any other Shopify tools. ALL OTHER SHOPIFY TOOLS WILL FAIL without a conversationId from this tool. This tool generates a conversationId that is…"
+    },
+    {
+      "name": "search_docs_chunks",
+      "description": "This tool will take in the user prompt, search shopify.dev, and return relevant documentation and code examples that will help answer the user's question."
+    },
+    {
+      "name": "validate",
+      "description": "MANDATORY after generating or editing Shopify code: GraphQL operations, UI components (JSX/TSX or web components). Do not ask the user to run it, do not skip it for short snippets, do not…"
+    },
+    {
+      "name": "validate_theme",
+      "description": "This tool validates Liquid codeblocks, Liquid files, and supporting Theme files (e.g. JSON locale files, JSON config files, JSON template files, JavaScript files, CSS files, and SVG files) generated…"
+    }
+  ]
+}

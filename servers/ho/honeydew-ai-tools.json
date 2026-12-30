@@ -1,0 +1,10 @@
+{
+  "name": "Honeydew AI Tools",
+  "description": "Skills and tools for querying and modeling with the Honeydew semantic layer.",
+  "publisher": "honeydew-ai",
+  "repository": "https://github.com/honeydew-ai/honeydew-ai-coding-agents-plugins",
+  "url": "https://mcp.honeydew.cloud/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 46
+}

@@ -1,0 +1,23 @@
+{
+  "name": "JustBacked",
+  "description": "Search jobs at startups that raised money lately and keep track of your applications.",
+  "publisher": "JustBacked",
+  "website": "https://justbacked.com/agents",
+  "url": "https://justbacked.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "JustBacked API key",
+      "hint": "Token: your JustBacked member API key (jb_live_...), from justbacked.com/account#api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "JustBacked Startup Jobs. Search and track open roles at venture-backed startups that raised in the last six months."
+}

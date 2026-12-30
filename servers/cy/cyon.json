@@ -1,0 +1,13 @@
+{
+  "name": "cyon",
+  "description": "Build and publish websites on cyon hosting, with domains, databases and HTTPS.",
+  "publisher": "cyon",
+  "website": "https://www.cyon.ch/",
+  "repository": "https://github.com/cyon/cyon-plugin",
+  "url": "https://mcp.cyon.ch/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "cyon. Build and publish websites on cyon hosting: sites, domains, databases, HTTPS and deployment."
+}

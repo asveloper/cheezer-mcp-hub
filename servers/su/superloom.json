@@ -1,0 +1,10 @@
+{
+  "name": "SuperLoom",
+  "description": "Give your agent a lasting memory with a review at the end of each session.",
+  "publisher": "SuperLoom",
+  "repository": "https://github.com/SuperLoom-io/plugins",
+  "url": "https://superloom.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

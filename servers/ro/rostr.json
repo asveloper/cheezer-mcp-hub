@@ -1,0 +1,10 @@
+{
+  "name": "ROSTR",
+  "description": "Look up who works with which artist, with news, tours and jobs of the music business, on ROSTR.",
+  "publisher": "ROSTR",
+  "website": "https://rostr.cc/",
+  "url": "https://mcp.rostr.cc/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

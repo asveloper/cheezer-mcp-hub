@@ -1,0 +1,10 @@
+{
+  "name": "iBlueprint",
+  "description": "Plan and manage projects in iBlueprint.",
+  "publisher": "Illuminare-Scientia",
+  "repository": "https://github.com/Illuminare-Scientia/iBlueprint-Plugin",
+  "url": "https://api.iblueprint.ai/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

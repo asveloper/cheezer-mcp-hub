@@ -1,0 +1,11 @@
+{
+  "name": "Orion",
+  "description": "Prepare client meetings with Orion portfolio data and Redtail contacts as an adviser.",
+  "publisher": "Orion",
+  "website": "https://orion.com/",
+  "url": "https://gateway.oriondenali.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

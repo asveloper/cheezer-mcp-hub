@@ -1,0 +1,11 @@
+{
+  "name": "Tapesearch",
+  "description": "Search the transcripts of podcasts and see which topics people talk about on Tapesearch.",
+  "publisher": "Tapesearch",
+  "website": "https://tapesearch.com/",
+  "url": "https://mcp.tapesearch.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

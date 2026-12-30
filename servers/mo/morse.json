@@ -1,0 +1,12 @@
+{
+  "name": "Morse",
+  "description": "See exchange rates and what it costs to send money to other countries with Morse.",
+  "publisher": "Morse",
+  "website": "https://mcp.morsemoney.com/",
+  "url": "https://mcp.morsemoney.com/v1",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Morse. Exchange rates, where Morse can send money, and indicative transfer quotes. No login needed."
+}

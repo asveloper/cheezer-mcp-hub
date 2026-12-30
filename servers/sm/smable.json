@@ -1,0 +1,10 @@
+{
+  "name": "Smable",
+  "description": "See the sales of your till Smable in the Czech Republic and change goods, stock and staff.",
+  "publisher": "Smable",
+  "website": "https://smable.cz/",
+  "url": "https://mcp.smable.cz/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

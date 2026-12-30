@@ -1,0 +1,10 @@
+{
+  "name": "Wave CXM",
+  "description": "Look up members, points and rewards of a loyalty program in Wave CXM.",
+  "publisher": "Desquared",
+  "repository": "https://github.com/Desquared/AI-Marketplace",
+  "url": "https://api.wavecxm.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

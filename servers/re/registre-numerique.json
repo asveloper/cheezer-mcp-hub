@@ -1,0 +1,11 @@
+{
+  "name": "Registre Numérique",
+  "description": "Read what people wrote in your public inquiry in France on Registre Numérique.",
+  "publisher": "Registre Numérique",
+  "website": "https://registre-numerique.fr/",
+  "url": "https://mcp.registre-numerique.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

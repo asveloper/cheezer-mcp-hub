@@ -1,0 +1,11 @@
+{
+  "name": "Sensor Tower",
+  "description": "Look up downloads, income and ads of mobile apps and games in Sensor Tower.",
+  "publisher": "Sensor Tower",
+  "website": "https://sensortower.com/",
+  "url": "https://mcp.sensortower.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

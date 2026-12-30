@@ -1,0 +1,11 @@
+{
+  "name": "Scorechain",
+  "description": "Check crypto addresses and payments for the risk of money laundering in Scorechain.",
+  "publisher": "Scorechain",
+  "website": "https://scorechain.com/",
+  "url": "https://mcp.scorechain.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

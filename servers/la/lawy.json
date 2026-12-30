@@ -1,0 +1,10 @@
+{
+  "name": "LawY",
+  "description": "Work with legal matters and documents and get research checked by lawyers in LawY.",
+  "publisher": "LawY",
+  "website": "https://www.lawy.ai/",
+  "url": "https://mcp.connected-agents.lawy.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

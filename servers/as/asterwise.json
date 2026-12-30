@@ -1,0 +1,11 @@
+{
+  "name": "Asterwise",
+  "description": "Vedic and Western astrology: charts, dasha, matchmaking, panchanga, numerology, tarot.",
+  "publisher": "Asterwise",
+  "website": "https://asterwise.com/",
+  "repository": "https://github.com/asterwise/asterwise-mcp",
+  "url": "https://mcp.asterwise.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bencher",
+  "description": "Track how fast your code runs over time in Bencher and find the change that made it slower.",
+  "publisher": "Bencher",
+  "website": "https://bencher.dev/",
+  "url": "https://mcp.bencher.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

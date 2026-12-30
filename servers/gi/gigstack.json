@@ -1,0 +1,10 @@
+{
+  "name": "gigstack",
+  "description": "Look after the payments and tax invoices (CFDI) of your company in Mexico in gigstack.",
+  "publisher": "gigstack",
+  "website": "https://gigstack.io/",
+  "url": "https://mcp.gigstack.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

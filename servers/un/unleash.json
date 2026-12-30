@@ -1,0 +1,102 @@
+{
+  "name": "Unleash",
+  "description": "Make and switch feature flags in Unleash, see where they are used and clean up the old ones.",
+  "publisher": "Unleash",
+  "website": "https://www.getunleash.io/",
+  "repository": "https://github.com/Unleash/unleash-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "unleash_base_url",
+      "label": "Address of your Unleash",
+      "hint": "Such as https://app.unleash-hosted.com/example.",
+      "secret": false,
+      "in": "env",
+      "variable": "UNLEASH_BASE_URL"
+    },
+    {
+      "id": "unleash_pat",
+      "label": "Personal access token",
+      "hint": "In Unleash on your profile's page.",
+      "secret": true,
+      "in": "env",
+      "variable": "UNLEASH_PAT"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 21,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@unleash/mcp",
+      "version": "0.7.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "unleash-mcp",
+    "args": [],
+    "env": {
+      "UNLEASH_MCP_SEND_FEEDBACK": "false"
+    },
+    "lives": false,
+    "bytes": 29982720
+  },
+  "tools": [
+    {
+      "name": "release",
+      "title": "Manage feature rollouts",
+      "description": "Turn a feature on or off in an environment: for everyone, a percentage, from or until a date, chosen audiences or segments, split across values, or through a release template or release plan…"
+    },
+    {
+      "name": "experiment",
+      "title": "Run or stop an experiment",
+      "description": "Run an A/B test: split audiences across values such as control and treatment in an environment, with what keeps a user in their value, or stop it; a missing flag is created as an experiment reporting…"
+    },
+    {
+      "name": "kill_switch",
+      "title": "Manage kill switches",
+      "description": "Add a permanent kill switch, named after what it turns off, or flip one on or off in an environment, for everyone or chosen audiences; flipping creates a missing switch. Where the environment…"
+    },
+    {
+      "name": "inspect",
+      "title": "See flag, project and segment details",
+      "description": "See a project, flag, context field, segment or release template in full, such as the environments of a project, who gets a flag in each environment and when SDKs last saw it there, which flags use a…",
+      "readOnly": true
+    },
+    {
+      "name": "search",
+      "title": "Find flags, projects and segments",
+      "description": "Find projects, environments, flags, segments, context fields, tag types, tags, release templates and event types, filter flags by tag, segment, lifecycle stage, staleness, creator or creation date…",
+      "readOnly": true
+    },
+    {
+      "name": "evaluate",
+      "title": "Check whether a user gets a feature",
+      "description": "Tell whether a user or context gets a feature in an environment and which value, and what blocks it when it is off. Takes flag names as search returns them and environments as inspecting the project…",
+      "readOnly": true
+    },
+    {
+      "name": "configure",
+      "title": "Manage projects, segments and context fields",
+      "description": "Set up what flags share: create or change projects (environments, default stickiness), create release templates, create, change or delete context fields and their legal values, segments (saved…"
+    },
+    {
+      "name": "manage_flag",
+      "title": "Create, change or archive a flag",
+      "description": "Create a flag or change its type, description, tags and links, set its parent flag, mark it completed or stale, or archive or revive it. Applies the operations in order and reports each one."
+    },
+    {
+      "name": "audit",
+      "title": "See what changed in Unleash",
+      "description": "Read what changed in Unleash, who changed it and when, most recent first, over at most 31 days; narrow it to projects, flags, environments, event types or how the changes were made. Takes project…",
+      "readOnly": true
+    },
+    {
+      "name": "docs",
+      "title": "Read the Unleash docs",
+      "description": "Answer questions about feature flag practices and Unleash itself, such as when to wrap a feature in a flag or how to clean flags up, from the current Unleash documentation rather than from memory…",
+      "readOnly": true
+    }
+  ]
+}

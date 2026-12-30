@@ -1,0 +1,13 @@
+{
+  "name": "Taskaid",
+  "description": "Keep tasks and day plans in one place that you and your agents share.",
+  "publisher": "Satria",
+  "website": "https://satria.ai/",
+  "repository": "https://github.com/satriahq/taskaid-plugins",
+  "url": "https://taskaid.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 2,
+  "searchText": "Taskaid. Task management between you and your agents."
+}

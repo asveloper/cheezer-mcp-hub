@@ -1,0 +1,10 @@
+{
+  "name": "MyConstructor",
+  "description": "Find tradespeople for repairs and building work in Greece on MyConstructor.",
+  "publisher": "MyConstructor",
+  "website": "https://myconstructor.gr/",
+  "url": "https://mcp.myconstructor.gr/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

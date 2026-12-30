@@ -1,0 +1,11 @@
+{
+  "name": "Macrobond",
+  "description": "Find economic and financial data series and charts from thousands of sources in Macrobond.",
+  "publisher": "Macrobond",
+  "website": "https://www.macrobond.com/",
+  "url": "https://platform.macrobond.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

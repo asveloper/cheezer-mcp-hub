@@ -1,0 +1,11 @@
+{
+  "name": "Storekit",
+  "description": "See what the guests of your restaurant order at the table or online in Storekit. It only reads.",
+  "publisher": "Storekit",
+  "website": "https://storekit.com/",
+  "url": "https://mcp.storekit.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

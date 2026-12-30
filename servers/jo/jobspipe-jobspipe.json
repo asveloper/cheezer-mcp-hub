@@ -1,0 +1,13 @@
+{
+  "name": "JobsPipe",
+  "description": "Search job ads, open and closed, that JobsPipe collects from over 60 sources.",
+  "publisher": "JobsPipe",
+  "website": "https://jobspipe.dev/",
+  "repository": "https://github.com/jobspipe/mcp",
+  "url": "https://jobspipe.dev/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "JobsPipe. Live and closed job postings from 60+ sources in one schema. Sign in with OAuth, or use a key."
+}

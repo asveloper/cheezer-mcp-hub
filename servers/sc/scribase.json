@@ -1,0 +1,11 @@
+{
+  "name": "Scribase",
+  "description": "Set up a database, sign-in, file storage and functions for your app with Scribase.",
+  "publisher": "Scribase",
+  "website": "https://scribase.com/",
+  "url": "https://api.scribase.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Scribase. Backend for your app: Postgres, auth, storage, functions. Create projects, run SQL, branch, deploy."
+}

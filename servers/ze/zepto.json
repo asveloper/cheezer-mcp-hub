@@ -1,0 +1,10 @@
+{
+  "name": "Zepto",
+  "description": "Order groceries from Zepto in India: find products, fill a cart and follow the order.",
+  "publisher": "Zepto",
+  "website": "https://zepto.co.in/",
+  "url": "https://mcp.zepto.co.in/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

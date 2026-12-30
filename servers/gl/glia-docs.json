@@ -1,0 +1,10 @@
+{
+  "name": "Glia Docs",
+  "description": "Look up how banks serve customers by chat, phone and video with Glia.",
+  "publisher": "Glia",
+  "website": "https://glia.com/",
+  "url": "https://docs.glia.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

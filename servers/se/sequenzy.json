@@ -1,0 +1,12 @@
+{
+  "name": "Sequenzy",
+  "description": "Sequenzy for the AI-native email marketing tool.",
+  "publisher": "Sequenzy",
+  "website": "https://sequenzy.com/agent",
+  "repository": "https://github.com/Sequenzy/mcp",
+  "url": "https://api.sequenzy.com/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["sequenzy"],
+  "stars": 4
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Anotaê Dados Abertos",
+  "description": "Look up active companies in Brazil with their owners, lines of business and contacts.",
+  "publisher": "Anotaê",
+  "website": "https://dados.anotae.app.br/",
+  "repository": "https://github.com/renatovcs/mcp-server-receita-federal",
+  "url": "https://dados.anotae.app.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Receita Federal do Brasil (Anotaê Dados Abertos). Consulta oficial de empresas ativas da Receita Federal do Brasil, CNAEs, sócios e contatos B2B."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tunmire",
+  "description": "Write, translate and publish your book in Tunmire.",
+  "publisher": "Tunmire",
+  "website": "https://tunmire.app/",
+  "url": "https://mcp.tunmire.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

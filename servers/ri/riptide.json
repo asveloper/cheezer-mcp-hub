@@ -1,0 +1,11 @@
+{
+  "name": "Riptide",
+  "description": "Report on ad delivery and revenue, find out why line items aren't delivering, and change them.",
+  "publisher": "riptide-ads",
+  "website": "https://riptideads.com/",
+  "repository": "https://github.com/riptide-ads/riptide-connector",
+  "url": "https://mcp.riptideads.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

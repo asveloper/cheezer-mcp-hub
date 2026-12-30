@@ -1,0 +1,23 @@
+{
+  "name": "Zolt",
+  "description": "Check posts against a business's own facts before they go out. Write, schedule and post them too.",
+  "publisher": "getZolt",
+  "website": "https://getzolt.ai/",
+  "repository": "https://github.com/getZolt/zolt-agent",
+  "url": "https://app.getzolt.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Leave it out to sign in to Zolt. Or make a key in Settings, AI assistants & API.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

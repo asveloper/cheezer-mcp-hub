@@ -1,0 +1,12 @@
+{
+  "name": "Consensus",
+  "description": "Search peer-reviewed studies and see what the research says about a question.",
+  "publisher": "Consensus",
+  "website": "https://consensus.app/",
+  "url": "https://mcp.consensus.app/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "aliases": ["consensus"],
+  "reviewed": true,
+  "known": 6
+}

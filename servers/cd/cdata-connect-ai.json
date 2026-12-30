@@ -1,0 +1,12 @@
+{
+  "name": "CData Connect AI",
+  "description": "Query some 350 business systems and databases through one CData Connect AI account.",
+  "publisher": "CData",
+  "website": "https://www.cdata.com/ai",
+  "url": "https://mcp.cloud.cdata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "CData Connect AI. Cloud-hosted MCP server for secure AI access to enterprise data sources via CData Connect AI."
+}

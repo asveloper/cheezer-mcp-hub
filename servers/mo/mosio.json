@@ -1,0 +1,11 @@
+{
+  "name": "Mosio",
+  "description": "Make, check and render short videos, then post them to your social accounts.",
+  "publisher": "usemosio",
+  "website": "https://mosio.me/",
+  "repository": "https://github.com/usemosio/plugin",
+  "url": "https://mcp.mosio.me/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AideMemo",
+  "description": "Search the voice notes you keep in the app AideMemo. It only reads.",
+  "publisher": "AideMemo",
+  "website": "https://www.aidememo.com/assistants",
+  "url": "https://mcp.aidememo.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AideMemo. Search and read the memories you choose to share from AideMemo on your iPhone or iPad."
+}

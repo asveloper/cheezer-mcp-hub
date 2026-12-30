@@ -1,0 +1,11 @@
+{
+  "name": "Hotelumo",
+  "description": "See the free rooms, rates, housekeeping, arrivals and departures of your hotel in Hotelumo.",
+  "publisher": "Hotelumo",
+  "website": "https://www.hotelumo.com/",
+  "url": "https://mcp.hotelumo.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Hotelumo Hotel Operations. See your hotel's room availability, rates, housekeeping and upcoming arrivals and departures.. travel, booking, trips"
+}

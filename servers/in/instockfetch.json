@@ -1,0 +1,21 @@
+{
+  "name": "InStockFetch",
+  "description": "Target store stock near a ZIP, prices, product details, search, reviews and stores.",
+  "publisher": "ecom-crawl",
+  "repository": "https://github.com/ecom-crawl/instockfetch-mcp",
+  "url": "https://instockfetch.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "instockfetch_api_key",
+      "label": "In Stock Fetch API Key",
+      "hint": "Create a key in your InStockFetch dashboard.",
+      "secret": true,
+      "in": "header",
+      "header": "API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

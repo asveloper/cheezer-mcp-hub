@@ -1,0 +1,14 @@
+{
+  "name": "Terminal49",
+  "description": "Track ocean containers with arrival times, customs holds, fees and last free days.",
+  "publisher": "Terminal49",
+  "website": "https://terminal49.com/",
+  "repository": "https://github.com/Terminal49/agent-plugins",
+  "url": "https://mcp.terminal49.com",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0,
+  "searchText": "Terminal49. Live ocean container and shipment tracking with ETAs, holds, fees, and last free days."
+}

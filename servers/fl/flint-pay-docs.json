@@ -1,0 +1,11 @@
+{
+  "name": "Flint Pay docs",
+  "description": "Search Flint Pay docs and pull exact API endpoint schemas. Public, read-only, no API key required.",
+  "publisher": "flint-pay",
+  "website": "https://withflintpay.com/",
+  "repository": "https://github.com/flint-pay/skills",
+  "url": "https://developers.withflintpay.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1
+}

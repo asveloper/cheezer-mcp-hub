@@ -1,0 +1,12 @@
+{
+  "name": "Kupibilet",
+  "description": "Find flights and the cheapest days to fly on the Russian site Kupibilet.",
+  "publisher": "Kupibilet",
+  "website": "https://kupibilet.ru/",
+  "url": "https://mcp.kupibilet.ru/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

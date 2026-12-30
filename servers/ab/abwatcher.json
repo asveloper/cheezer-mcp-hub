@@ -1,0 +1,24 @@
+{
+  "name": "ABWatcher",
+  "description": "See which A/B tests more than 1,000 companies run on their websites.",
+  "publisher": "ABWatcher",
+  "website": "https://www.abwatcher.com/docs/api",
+  "repository": "https://github.com/karamanbk/abwatcher-mcp",
+  "url": "https://www.abwatcher.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ABWatcher API key",
+      "hint": "Create one in ABWatcher, Settings, API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ABWatcher. What 1,000+ brands are A/B testing, the testing tools they run and their conversion plays."
+}

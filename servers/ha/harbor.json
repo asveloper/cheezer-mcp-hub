@@ -1,0 +1,11 @@
+{
+  "name": "Harbor",
+  "description": "Harbor is the marketplace where your AI agent buys and sells for you.",
+  "publisher": "sailblack",
+  "website": "https://harbormarket.ai/",
+  "repository": "https://github.com/sailblack/harbor-market",
+  "url": "https://harbormarket.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CatchMyCall",
+  "description": "Place calls, send WhatsApp, manage contacts, leads and campaigns, and read call records and billing.",
+  "publisher": "teeoff-technologies",
+  "website": "https://app.catchmycall.ai/",
+  "repository": "https://github.com/teeoff-technologies/catchmycall-mcp",
+  "url": "https://mcp.catchmycall.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Taloustutka",
+  "description": "Look up companies in Finland with their contacts, figures and pay in Taloustutka.",
+  "publisher": "Taloustutka",
+  "website": "https://taloustutka.fi/",
+  "url": "https://mcp.taloustutka.fi/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

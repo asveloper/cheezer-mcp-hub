@@ -1,0 +1,13 @@
+{
+  "name": "Port US",
+  "description": "Work with your software catalog in Port, for accounts in the U.S. region.",
+  "publisher": "Port",
+  "website": "https://port.io/",
+  "repository": "https://github.com/port-labs/remote-mcp-server",
+  "url": "https://mcp.us.port.io/v1",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Port AI software factory: give any agent your org's context and let it act safely"
+}

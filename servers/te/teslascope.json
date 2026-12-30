@@ -1,0 +1,11 @@
+{
+  "name": "Teslascope",
+  "description": "See how your Tesla drives, charges and is doing in Teslascope.",
+  "publisher": "Teslascope",
+  "website": "https://teslascope.com/",
+  "url": "https://mcp.teslascope.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

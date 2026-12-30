@@ -1,0 +1,12 @@
+{
+  "name": "Vertical AI",
+  "description": "Set up assistants that take calls and messages for contact centers in Australia.",
+  "publisher": "Vertical AI",
+  "website": "https://docs.verticalai.com.au/docs/platform/connect-your-assistant",
+  "repository": "https://github.com/verticalau/vertical-ai-mcp",
+  "url": "https://app.verticalai.com.au/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Vertical AI. Build, test and run voice and text agents for Australian contact centres."
+}

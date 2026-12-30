@@ -1,0 +1,10 @@
+{
+  "name": "Senta",
+  "description": "Look up Mongolian work safety standards and handle work permits and safety observations in Senta.",
+  "publisher": "cia-mn",
+  "repository": "https://github.com/cia-mn/senta-gemini-extension",
+  "url": "https://control.senta.mn/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

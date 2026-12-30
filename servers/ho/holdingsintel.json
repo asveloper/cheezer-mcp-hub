@@ -1,0 +1,12 @@
+{
+  "name": "HoldingsIntel",
+  "description": "See which U.S. stocks funds, company insiders and members of Congress buy. It only reads.",
+  "publisher": "HoldingsIntel",
+  "website": "https://www.holdingsintel.com/",
+  "repository": "https://github.com/holdingsintel/holdingsintel-mcp",
+  "url": "https://mcp.holdingsintel.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "HoldingsIntel. Hedge fund 13F holdings, Form 4 insider trades, 13D activists and Congress trades in one Verdict."
+}

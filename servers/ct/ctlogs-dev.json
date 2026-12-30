@@ -1,0 +1,13 @@
+{
+  "name": "ctlogs.dev",
+  "description": "Look up which certificates were issued for a domain and which subdomains they name.",
+  "publisher": "ctlogs.dev",
+  "website": "https://ctlogs.dev/",
+  "repository": "https://github.com/ctlogs/ctlogs-mcp",
+  "url": "https://mcp.ctlogs.dev/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ctlogs.dev — Certificate Transparency search. Search Certificate Transparency logs: subdomains, TLS certificates, organizations, CAs."
+}

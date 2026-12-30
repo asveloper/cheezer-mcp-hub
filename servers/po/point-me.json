@@ -1,0 +1,12 @@
+{
+  "name": "point.me",
+  "description": "Find flights you can book with your bonus points and learn what the points are worth at point.me.",
+  "publisher": "point.me",
+  "website": "https://point.me/",
+  "url": "https://mcp.point.me/",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

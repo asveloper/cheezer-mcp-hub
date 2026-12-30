@@ -1,0 +1,34 @@
+{
+  "name": "GREEN-API for WhatsApp",
+  "description": "Send and read WhatsApp messages and manage contacts and groups through GREEN-API.",
+  "publisher": "GREEN-API",
+  "website": "https://green-api.com/",
+  "repository": "https://github.com/green-api/green-api-mcp-gateway",
+  "url": "https://mcp.green-api.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "instance_id",
+      "label": "GREEN-API instance ID",
+      "hint": "In the GREEN-API console, on your instance.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Instance-Id",
+      "template": "{value}"
+    },
+    {
+      "id": "instance_token",
+      "label": "GREEN-API instance token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Green API WhatsApp. MCP gateway for WhatsApp via Green API: messaging, contacts, groups and instance management."
+}

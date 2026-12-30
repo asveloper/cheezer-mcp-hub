@@ -1,0 +1,13 @@
+{
+  "name": "Vinktar",
+  "description": "See errors in your app and what the user did before them, in Vinktar.",
+  "publisher": "Vinktar",
+  "website": "https://vinktar.com/",
+  "repository": "https://github.com/vinktarhq/agent",
+  "url": "https://mcp.vinktar.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Vinktar. Error tracking for small teams and their coding agents."
+}

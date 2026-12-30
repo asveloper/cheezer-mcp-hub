@@ -1,0 +1,25 @@
+{
+  "name": "Shout About Us",
+  "description": "Read what customers wrote on over 80 review sites, prepare answers and ask for new reviews.",
+  "publisher": "Shout About Us",
+  "website": "https://docs.shoutaboutus.com/",
+  "repository": "https://github.com/shoutaboutus-org/shout-about-us-mcp",
+  "url": "https://mcp.shoutaboutus.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Shout About Us API key",
+      "hint": "A free sandbox key works (sample data).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Shout About Us. Review management API: reviews from 80+ sites, AI reply drafts, approved reply posting, requests."
+}

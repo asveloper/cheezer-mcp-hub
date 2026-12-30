@@ -1,0 +1,22 @@
+{
+  "name": "Deployment Fixer",
+  "description": "Read-only FastAPI container assessment with file evidence and an advisory deployment plan.",
+  "publisher": "SameagolStudios",
+  "website": "https://mcp.contentsweep.ai/deployment-fixer",
+  "repository": "https://github.com/SameagolStudios/deployment-fixer",
+  "url": "https://mcp.contentsweep.ai/v1/deployment-fixer/mcp/",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "contentsweep_deployment_fixer_api_key",
+      "label": "Deployment Fixer API key",
+      "hint": "Verified organization API key for Deployment Fixer.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

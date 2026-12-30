@@ -1,0 +1,13 @@
+{
+  "name": "Supaboard",
+  "description": "Ask your database questions in plain words and build dashboards of the answers in Supaboard.",
+  "publisher": "Supaboard",
+  "website": "https://supaboard.ai/",
+  "repository": "https://github.com/Supaboard-AI/supaboard-mcp",
+  "url": "https://prod-api.supaboard.tech/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Supaboard. Ask your live database questions and build dashboards, queries and automations in Supaboard."
+}

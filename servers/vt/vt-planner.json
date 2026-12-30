@@ -1,0 +1,10 @@
+{
+  "name": "VT Planner",
+  "description": "Work out how many elevators a building needs and how long people wait with VT Planner.",
+  "publisher": "VT Planner",
+  "website": "https://vtplanner.com/",
+  "url": "https://mcp.vtplanner.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

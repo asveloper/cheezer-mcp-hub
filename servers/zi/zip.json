@@ -1,0 +1,11 @@
+{
+  "name": "Zip",
+  "description": "Look up purchase requests, approvals, vendors, orders and invoices in Zip.",
+  "publisher": "Zip",
+  "website": "https://zip.com/",
+  "url": "https://mcp.zip.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

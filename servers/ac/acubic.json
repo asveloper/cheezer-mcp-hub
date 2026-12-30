@@ -1,0 +1,11 @@
+{
+  "name": "Acubic",
+  "description": "Build portfolios by rules and test them with shares from eToro and Trading 212 in Acubic.",
+  "publisher": "Acubic",
+  "website": "https://acubic.ai/",
+  "url": "https://mcp.acubic.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Acubic. Explain, screen, build and backtest systematic portfolios from eToro and Trading 212 universes."
+}

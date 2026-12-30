@@ -1,0 +1,11 @@
+{
+  "name": "EarthBrowser",
+  "description": "See weather, earthquakes, storms, tides, lightning and wildfires around the world right now.",
+  "publisher": "EarthBrowser",
+  "website": "https://earthbrowser.com/agents",
+  "url": "https://earthbrowser.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "EarthBrowser Live & Historical Earth Data. Live Earth weather, airports, quakes, storms, tides, lightning, US hail/storm history & 3D globe."
+}

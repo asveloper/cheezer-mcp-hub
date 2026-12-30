@@ -1,0 +1,12 @@
+{
+  "name": "WoopSocial Social Media",
+  "description": "Post to social media (Facebook, Instagram, LinkedIn, Pinterest, YouTube, TikTok, X/Twitter and more)",
+  "publisher": "WoopSocial",
+  "website": "https://woopsocial.com/",
+  "repository": "https://github.com/WoopSocial/mcp",
+  "url": "https://api.woopsocial.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["woopsocial"],
+  "stars": 2
+}

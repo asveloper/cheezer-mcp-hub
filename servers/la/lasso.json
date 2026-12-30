@@ -1,0 +1,23 @@
+{
+  "name": "Lasso",
+  "description": "Check affiliate links on your website for problems and better offers in Lasso.",
+  "publisher": "lassoanalytics",
+  "website": "https://getlasso.co/",
+  "repository": "https://github.com/lassoanalytics/lasso-mcp",
+  "url": "https://lasso.link/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "lasso_license_key",
+      "label": "Lasso license key",
+      "hint": "Hub Website license key from app.getlasso.co/websites. Free account, no card.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

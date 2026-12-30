@@ -1,0 +1,10 @@
+{
+  "name": "Jobless",
+  "description": "Search millions of open jobs from the career pages of companies worldwide on Jobless.",
+  "publisher": "Jobless",
+  "website": "https://jobless.dev/",
+  "url": "https://mcp.jobless.dev/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

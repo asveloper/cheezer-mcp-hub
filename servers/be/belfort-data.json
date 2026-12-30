@@ -1,0 +1,11 @@
+{
+  "name": "Belfort Data",
+  "description": "Company figures from official filings in 6 markets; each links to its filing. Sign in or key.",
+  "publisher": "rroojrooj",
+  "website": "https://docs.belfortagent.xyz/",
+  "repository": "https://github.com/rroojrooj/belfort-data",
+  "url": "https://api.belfortagent.xyz/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

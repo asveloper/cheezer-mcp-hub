@@ -1,0 +1,12 @@
+{
+  "name": "GoDaddy",
+  "description": "Search and register domains, set up email and manage your GoDaddy store.",
+  "publisher": "GoDaddy",
+  "website": "https://www.godaddy.com/",
+  "url": "https://mcp.godaddy.com",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "e-commerce, ecommerce, online store"
+}

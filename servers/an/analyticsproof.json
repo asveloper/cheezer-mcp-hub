@@ -1,0 +1,11 @@
+{
+  "name": "AnalyticsProof",
+  "description": "Check that the tracking on your website or app still works and waits for consent.",
+  "publisher": "AnalyticsProof",
+  "website": "https://analyticsproof.com/",
+  "url": "https://analyticsproof.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AnalyticsProof. Check if your website or Android app tracks visitors before cookie consent; catch broken analytics."
+}

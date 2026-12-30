@@ -1,0 +1,11 @@
+{
+  "name": "SEEN",
+  "description": "Create and edit photos, videos, voiceovers and music with SEEN, and search licensed Arabic stock.",
+  "publisher": "seencontent",
+  "website": "https://www.seencontent.com/",
+  "repository": "https://github.com/seencontent/seen",
+  "url": "https://mcp.seencontent.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

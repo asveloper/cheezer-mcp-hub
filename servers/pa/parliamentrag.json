@@ -1,0 +1,10 @@
+{
+  "name": "ParliamentRAG",
+  "description": "Search speeches and votes of both houses of the Italian parliament with ParliamentRAG.",
+  "publisher": "ParliamentRAG",
+  "website": "https://parliamentrag.it/",
+  "url": "https://mcp.parliamentrag.it/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true
+}

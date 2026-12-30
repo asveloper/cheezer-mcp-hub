@@ -1,0 +1,11 @@
+{
+  "name": "CrowdHum",
+  "description": "Run live polls that people in the room answer on their phones with CrowdHum.",
+  "publisher": "CrowdHum",
+  "website": "https://crowdhum.com/",
+  "url": "https://mcp.crowdhum.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CrowdHum. Create and run live audience polls from your AI assistant, with a scan-to-vote QR and an AI recap."
+}

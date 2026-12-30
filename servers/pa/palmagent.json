@@ -1,0 +1,10 @@
+{
+  "name": "PalmAgent",
+  "description": "Work out closing costs and what a seller keeps from a home sale in the U.S. with PalmAgent.",
+  "publisher": "PalmAgent",
+  "website": "https://palmagent.com/",
+  "url": "https://mcp.palmagent.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

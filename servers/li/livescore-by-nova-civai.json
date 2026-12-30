@@ -1,0 +1,11 @@
+{
+  "name": "LiveScore by Nova (CIVAI)",
+  "description": "Live football scores, fixtures, teams, and players.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-bgpt-livescore-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-bgpt-livescore",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

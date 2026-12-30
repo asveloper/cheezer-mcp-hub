@@ -1,0 +1,10 @@
+{
+  "name": "Arianet",
+  "description": "Arianet cloud: the Arianet (OAuth) plus context for building and deploying on Arianet BaaS.",
+  "publisher": "ariaservice",
+  "repository": "https://github.com/ariaservice/arianet-ai",
+  "url": "https://mcp.ariaservice.net/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

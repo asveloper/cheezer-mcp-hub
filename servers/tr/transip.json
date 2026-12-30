@@ -1,0 +1,11 @@
+{
+  "name": "TransIP",
+  "description": "Look after your servers, backups and firewalls at the Dutch host TransIP.",
+  "publisher": "TransIP",
+  "website": "https://transip.nl/",
+  "url": "https://mcp.transip.nl/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

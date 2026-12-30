@@ -1,0 +1,12 @@
+{
+  "name": "The Octopus Files",
+  "description": "Search released files of the CIA and FBI, page by page, in The Octopus Files. It only reads.",
+  "publisher": "The Octopus Files",
+  "website": "https://mcp.theoctopusfiles.com/connect",
+  "repository": "https://github.com/Decoder-Ring-Labs/octopus-files-mcp",
+  "url": "https://mcp.theoctopusfiles.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "The Octopus Files — Open Declassified Archives. Keyword search over 5 open declassified government OCR datasets with exact PDF page provenance."
+}

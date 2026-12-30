@@ -1,0 +1,11 @@
+{
+  "name": "Autoclipper",
+  "description": "Turn long videos into captioned vertical clips for TikTok, Reels and Shorts.",
+  "publisher": "Autoclipper",
+  "website": "https://autoclipper.live/en",
+  "repository": "https://github.com/auto-clipper/autoclipper-gemini-extension",
+  "url": "https://api.autoclipper.live/integrations/clips/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

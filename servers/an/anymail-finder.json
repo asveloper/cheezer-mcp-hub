@@ -1,0 +1,12 @@
+{
+  "name": "Anymail Finder",
+  "description": "Find and check work emails by name, company or LinkedIn page.",
+  "publisher": "Anymail Finder",
+  "website": "https://anymailfinder.com/email-finder",
+  "url": "https://api.anymailfinder.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Anymail Finder. Find and verify work emails by name, company, role or LinkedIn URL, and find who is behind an email."
+}

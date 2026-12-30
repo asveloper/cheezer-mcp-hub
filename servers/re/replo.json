@@ -1,0 +1,12 @@
+{
+  "name": "Replo",
+  "description": "Build and run an online business in Replo: pages, products, ads and their results.",
+  "publisher": "Replo",
+  "website": "https://replo.app/",
+  "url": "https://api.replo.app/v1/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Replo. Start and run a business online: sites, products, ads, and commentable UI mockups & prototypes."
+}

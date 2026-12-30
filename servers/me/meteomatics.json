@@ -1,0 +1,11 @@
+{
+  "name": "Meteomatics",
+  "description": "Get weather forecasts, station data and weather maps for any place from Meteomatics.",
+  "publisher": "Meteomatics",
+  "website": "https://meteomatics.com/",
+  "url": "https://mcp.meteomatics.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

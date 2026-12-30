@@ -1,0 +1,20 @@
+{
+  "name": "Workato (other regions)",
+  "description": "Build, run and check automations between your company's apps in Workato, for accounts outside the U.S.",
+  "publisher": "Workato",
+  "website": "https://www.workato.com/",
+  "url": "https://app.{region}.workato.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "Workato region",
+      "hint": "eu, uk, jp, sg, au, il or kr: the part after app in the address of your Workato.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

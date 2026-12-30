@@ -1,0 +1,11 @@
+{
+  "name": "Bzigo",
+  "description": "See what your Bzigo mosquito trap has found and whether it works well.",
+  "publisher": "Bzigo",
+  "website": "https://bzigo.com/",
+  "url": "https://mcp.bzigo.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bzigo. Bzigo smart trap: device status, detections, health, firmware and simulations via AI."
+}

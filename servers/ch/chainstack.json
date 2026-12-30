@@ -1,0 +1,25 @@
+{
+  "name": "Chainstack",
+  "description": "Set up and manage blockchain nodes on over 70 protocols and search Chainstack's docs.",
+  "publisher": "Chainstack",
+  "website": "https://docs.chainstack.com/",
+  "repository": "https://github.com/chainstacklabs/mcp-server",
+  "url": "https://mcp.chainstack.com/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Chainstack API key",
+      "hint": "Chainstack API key as a token. search_docs, get_doc_page, get_platform_status and get_chainstack_pricing work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Chainstack. Deploy and manage blockchain nodes across 70+ protocols, search docs, request testnet funds."
+}

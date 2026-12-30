@@ -1,0 +1,126 @@
+{
+  "name": "WarmStash",
+  "description": "Find out why jobs of GitHub Actions are slow or crash, from WarmStash's X-Ray reports.",
+  "publisher": "WarmStash",
+  "website": "https://warmstash.com/mcp/",
+  "repository": "https://github.com/warmstash/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "warmstash_token",
+      "label": "WarmStash token",
+      "hint": "At app.warmstash.com, under Settings, MCP. This one or a GitHub token is needed.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "WARMSTASH_TOKEN"
+    },
+    {
+      "id": "github_token",
+      "label": "GitHub token",
+      "hint": "In its place, for reports kept at GitHub, of public repositories too. It must be allowed to read Actions.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GITHUB_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@warmstash/mcp",
+      "version": "0.3.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "warmstash-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 27222016
+  },
+  "tools": [
+    {
+      "name": "load_xray_reports",
+      "title": "Load X-Ray Reports",
+      "description": "Load one or more xray-report.json files, GitHub artifact .zip files, directories, or inline JSON payloads into the session store."
+    },
+    {
+      "name": "fetch_github_xray_reports",
+      "title": "Fetch GitHub X-Ray Reports",
+      "description": "Download X-Ray report artifacts from GitHub Actions runs, enrich them with Jobs API runner labels/group/queue times, cache them locally, and load them into the store."
+    },
+    {
+      "name": "fetch_warmstash_cloud_reports",
+      "title": "Fetch WarmStash Cloud X-Ray Reports",
+      "description": "Fetch verified X-Ray reports and Metadata-only repository instrumentation coverage directly from WarmStash Cloud (app.warmstash.com) with zero GitHub Artifacts required. Authenticate first with npx…"
+    },
+    {
+      "name": "list_reports",
+      "title": "List Loaded X-Ray Reports",
+      "description": "List and filter X-Ray reports currently loaded in the MCP session store with pagination.",
+      "readOnly": true
+    },
+    {
+      "name": "clear_reports",
+      "title": "Clear Loaded X-Ray Reports",
+      "description": "Remove specific X-Ray reports by ID/alias or clear the entire session store when switching repositories or freeing capacity."
+    },
+    {
+      "name": "analyze_build",
+      "title": "Analyze Build Metadata",
+      "description": "Perform an in-depth dissection of one X-Ray report: hardware & CPU SKU profile, runner provider identity, storage topology, vital signs, Amdahl ceiling, workspace forensics, failure autopsy…",
+      "readOnly": true
+    },
+    {
+      "name": "analyze_steps",
+      "title": "Analyze Build Steps",
+      "description": "Rank and filter steps in a build report, or pass stepQuery (index or name substring) for a full 1 Hz concurrency histogram, memory trajectory, tool rollups, process spans, and remediation advice.",
+      "readOnly": true
+    },
+    {
+      "name": "analyze_machine_sizing",
+      "title": "Analyze Machine Sizing (Smaller / Larger Runner)",
+      "description": "Simulate downsizing or upsizing runner vCPU/RAM tiers using 1 Hz concurrency traces, Amdahl scaling bounds, and hard OOM/disk safety gates.",
+      "readOnly": true
+    },
+    {
+      "name": "compare_runner_providers",
+      "title": "Compare GitHub Runner Providers",
+      "description": "Empirically compare loaded runs across providers/SKUs and/or project what-if cost & latency across GitHub-hosted, Blacksmith, Namespace, WarpBuild, Ubicloud, RunsOn, Depot, Tenki, plus staying on…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_runs",
+      "title": "Compare Runs (SKU-Normalized Diff)",
+      "description": "Compare two individual reports or two cohorts (base vs head) with CPU SKU normalization, runner provider mismatch checks, root-cause attribution, step deltas, tool deltas, and finding changes.",
+      "readOnly": true
+    },
+    {
+      "name": "analyze_fleet",
+      "title": "Analyze Runner Fleet & Hardware Lottery",
+      "description": "Aggregate multiple X-Ray reports to quantify CPU SKU lottery variance, provider/kernel/storage distributions, steal/OOM/failure rates, and chronic bottleneck steps.",
+      "readOnly": true
+    },
+    {
+      "name": "analyze_cache_opportunity",
+      "title": "Analyze Cache Forensics & WarmStash ROI",
+      "description": "Honestly evaluate cache bottlenecks (restore/save overhead, uncached tool dirs, mtime resets, disk unpack tax, 10 GB repo cap), compute Amdahl-bounded savings and WarmStash tier ROI, and emit…",
+      "readOnly": true
+    },
+    {
+      "name": "generate_optimization_playbook",
+      "title": "Generate Ranked Optimization Playbook",
+      "description": "Synthesize build telemetry, sizing simulations, provider comparisons, and cache forensics into a single deduplicated, impact-ranked optimization plan.",
+      "readOnly": true
+    },
+    {
+      "name": "get_runner_catalog",
+      "title": "Get Runner Provider & CPU SKU Catalog",
+      "description": "Inspect the embedded catalog of GitHub Actions runner providers, pricing tiers, billing granularities, and relative CPU SKU profiles.",
+      "readOnly": true
+    }
+  ]
+}

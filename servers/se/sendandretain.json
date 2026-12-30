@@ -1,0 +1,10 @@
+{
+  "name": "Sendandretain",
+  "description": "Email marketing. Bring customers back with email that reaches the inbox.",
+  "publisher": "Sendandretain",
+  "repository": "https://github.com/sendandretain/sendandretain-plugin",
+  "url": "https://sendandretain.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

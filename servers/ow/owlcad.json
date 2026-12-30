@@ -1,0 +1,11 @@
+{
+  "name": "OwlCAD",
+  "description": "Parametric 3D CAD: build print-ready parts, check them, export STL, 3MF or STEP.",
+  "publisher": "Spare-Matter",
+  "website": "https://owlcad.com/",
+  "repository": "https://github.com/Spare-Matter/owlcad-plugin",
+  "url": "https://mcp.owlcad.com/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

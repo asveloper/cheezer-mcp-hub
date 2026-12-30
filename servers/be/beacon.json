@@ -1,0 +1,11 @@
+{
+  "name": "Beacon",
+  "description": "See what the coding assistants in your company do, find risky steps and set rules for them.",
+  "publisher": "Asymptote Labs",
+  "website": "https://beacon.sh/",
+  "url": "https://mcp.beacon.sh/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Orderful",
+  "description": "Look after the electronic orders and invoices between you and your trade partners in Orderful.",
+  "publisher": "Orderful",
+  "website": "https://orderful.com/",
+  "url": "https://mcp.orderful.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

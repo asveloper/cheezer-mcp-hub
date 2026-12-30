@@ -1,0 +1,11 @@
+{
+  "name": "South Padre Trips",
+  "description": "Find holiday homes on South Padre Island in Texas with prices and open dates.",
+  "publisher": "South Padre Trips",
+  "website": "https://southpadretrips.com/",
+  "url": "https://mcp.southpadretrips.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DocketGrade",
+  "description": "Check what studies in people and the U.S. FDA say about a supplement and its claims.",
+  "publisher": "DocketGrade",
+  "website": "https://docketgrade.com/",
+  "url": "https://docketgrade.com/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "DocketGrade MCP. Cross-linked US FDA 21 CFR, Warning Letters, CDMO aliases, and NIH PMC trial provenance tools."
+}

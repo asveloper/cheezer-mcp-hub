@@ -1,0 +1,11 @@
+{
+  "name": "PicPay",
+  "description": "View your PicPay account and its payment services in Brazil.",
+  "publisher": "PicPay",
+  "website": "https://picpay.com/",
+  "url": "https://mcp.svc.picpay.com/v2/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

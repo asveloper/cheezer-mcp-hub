@@ -1,0 +1,22 @@
+{
+  "name": "Metadata",
+  "description": "Metadata B2B ad reports, audience planning, brand creative, and campaign readiness.",
+  "publisher": "f-o-x11",
+  "repository": "https://github.com/f-o-x11/metadata-mcp-connector",
+  "url": "https://mcp-server.metadata.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "metadata_mcp_token",
+      "label": "Metadata personal access token",
+      "hint": "Your own Metadata MCP personal access token. Obtain it through your Metadata account; never paste it into chat.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

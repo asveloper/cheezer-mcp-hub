@@ -1,0 +1,13 @@
+{
+  "name": "Pressbox",
+  "description": "Read what companies announced in their press releases on Pressbox, with date and source.",
+  "publisher": "Pressbox",
+  "website": "https://pressbox.com/",
+  "repository": "https://github.com/simms2/pressbox-ai-integrations",
+  "url": "https://pressbox.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Pressbox News Wire. Search published Pressbox press releases and newsrooms with original source links and dates."
+}

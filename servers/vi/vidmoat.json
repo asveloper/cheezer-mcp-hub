@@ -1,0 +1,13 @@
+{
+  "name": "Vidmoat",
+  "description": "Edit your footage on a timeline: pace, captions, movement and sound.",
+  "publisher": "Vidmoat",
+  "website": "https://vidmoat.com/",
+  "url": "https://api.vidmoat.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "aliases": ["vidmoat"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Vidmoat. AI video editor: create projects, edit timelines, add captions and effects, and render videos."
+}

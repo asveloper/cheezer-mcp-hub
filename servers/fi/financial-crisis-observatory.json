@@ -1,0 +1,10 @@
+{
+  "name": "Financial Crisis Observatory",
+  "description": "See which markets show signs of a bubble or a crash in the Financial Crisis Observatory.",
+  "publisher": "Financial Crisis Observatory",
+  "website": "https://sornette.finance/",
+  "url": "https://mcp.sornette.finance/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Chat33",
+  "description": "Publish to 8 social networks, answer Instagram and Facebook DMs, build comment-to-DM flows.",
+  "publisher": "Chat33",
+  "website": "https://chat33.io/",
+  "repository": "https://github.com/chat33-io/chat33-mcp",
+  "url": "https://chat33.io/api/mcp/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

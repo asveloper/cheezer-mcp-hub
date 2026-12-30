@@ -1,0 +1,12 @@
+{
+  "name": "Zornade",
+  "description": "Look up any of 88 million land parcels in Italy, with address, property values and natural risks.",
+  "publisher": "Zornade",
+  "website": "https://mcp.zornade.com/",
+  "repository": "https://github.com/zornade/zornade-mcp",
+  "url": "https://mcp.zornade.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Zornade - Italian Cadastre, Geospatial and Real Estate Data. Italian cadastre for AI agents: 88M parcels, geocoding, OMI values, risk layers."
+}

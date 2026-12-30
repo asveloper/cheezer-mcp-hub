@@ -1,0 +1,11 @@
+{
+  "name": "Augment Code",
+  "description": "Search your code by what it does, with the search engine of Augment Code.",
+  "publisher": "Augment Code",
+  "website": "https://augmentcode.com/",
+  "url": "https://api.augmentcode.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

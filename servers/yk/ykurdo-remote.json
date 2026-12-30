@@ -1,0 +1,11 @@
+{
+  "name": "YKurdo Remote",
+  "description": "Securely Connect to your Windows PC for files, Git, and commands.",
+  "publisher": "sadollahkarami1-droid",
+  "website": "https://ykurdo.sdigital.app/",
+  "repository": "https://github.com/sadollahkarami1-droid/ykurdo-remote-plugin",
+  "url": "https://ykurdo-api.sdigital.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

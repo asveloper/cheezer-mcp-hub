@@ -1,0 +1,11 @@
+{
+  "name": "Parse",
+  "description": "How ChatGPT and Google AI Mode name, recommend and cite brands.",
+  "publisher": "Parsegl",
+  "website": "https://parse.gl/",
+  "repository": "https://github.com/Parsegl/parse-mcp",
+  "url": "https://agent.parse.gl/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

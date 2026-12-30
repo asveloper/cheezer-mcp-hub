@@ -1,0 +1,12 @@
+{
+  "name": "Scigantic",
+  "description": "Find public scientific datasets, see what their files hold and open them in a notebook.",
+  "publisher": "Scigantic",
+  "website": "https://scigantic.com/",
+  "repository": "https://github.com/Scigantic/scigantic-mcp",
+  "url": "https://api.scigantic.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Scigantic. Search public scientific datasets and read schema cards that describe their files, columns and rows"
+}

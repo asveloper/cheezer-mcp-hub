@@ -1,0 +1,312 @@
+{
+  "name": "Redash by suthio",
+  "description": "Run and write queries in Redash and see its dashboards, charts, alerts and data sources.",
+  "publisher": "suthio",
+  "repository": "https://github.com/suthio/redash-mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "redash_url",
+      "label": "Address of your Redash",
+      "hint": "Such as https://redash.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "REDASH_URL"
+    },
+    {
+      "id": "redash_api_key",
+      "label": "Redash API key",
+      "hint": "In Redash on your profile's page.",
+      "secret": true,
+      "in": "env",
+      "variable": "REDASH_API_KEY"
+    }
+  ],
+  "stars": 109,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@suthio/redash-mcp",
+      "version": "0.1.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "redash-mcp",
+    "args": [],
+    "env": {
+      "OTEL_SDK_DISABLED": "true"
+    },
+    "lives": false,
+    "bytes": 122318848
+  },
+  "tools": [
+    {
+      "name": "list_queries",
+      "description": "List all available queries in Redash"
+    },
+    {
+      "name": "get_query",
+      "description": "Get details of a specific query"
+    },
+    {
+      "name": "create_query",
+      "description": "Create a new query in Redash"
+    },
+    {
+      "name": "update_query",
+      "description": "Update an existing query in Redash"
+    },
+    {
+      "name": "get_query_parameters",
+      "description": "Get the saved parameter definitions for a query"
+    },
+    {
+      "name": "update_query_parameters",
+      "description": "Update a query's saved parameter definitions"
+    },
+    {
+      "name": "archive_query",
+      "description": "Archive (soft-delete) a query in Redash"
+    },
+    {
+      "name": "list_data_sources",
+      "description": "List all available data sources in Redash"
+    },
+    {
+      "name": "execute_query",
+      "description": "Execute a Redash query and return results"
+    },
+    {
+      "name": "execute_parameterized_query",
+      "description": "Execute a saved parameterized query using its saved parameter definitions and defaults"
+    },
+    {
+      "name": "get_query_results_csv",
+      "description": "Get query results in CSV format. Returns the last cached results, or optionally refreshes the query first to get the latest data. Note: Does not support parameterized queries."
+    },
+    {
+      "name": "list_dashboards",
+      "description": "List all available dashboards in Redash"
+    },
+    {
+      "name": "get_dashboard",
+      "description": "Get details of a specific dashboard"
+    },
+    {
+      "name": "get_dashboard_layout",
+      "description": "Get the current widget layout for a dashboard"
+    },
+    {
+      "name": "get_dashboard_by_slug",
+      "description": "Get details of a specific dashboard by its slug"
+    },
+    {
+      "name": "get_visualization",
+      "description": "Get details of a specific visualization"
+    },
+    {
+      "name": "execute_adhoc_query",
+      "description": "Execute a one-off query without saving it to Redash."
+    },
+    {
+      "name": "create_visualization",
+      "description": "Create a new visualization for a query"
+    },
+    {
+      "name": "update_visualization",
+      "description": "Update an existing visualization"
+    },
+    {
+      "name": "update_chart_visualization",
+      "description": "Update chart-specific visualization options and merge them with the current Redash chart config by default"
+    },
+    {
+      "name": "delete_visualization",
+      "description": "Delete a visualization"
+    },
+    {
+      "name": "get_schema",
+      "description": "Get a schema page without buffering the complete schema in MCP; BigQuery is paged at the source when its configured location is available. Returns hasMore/nextPage and supports table-name search…"
+    },
+    {
+      "name": "create_dashboard",
+      "description": "Create a new dashboard in Redash"
+    },
+    {
+      "name": "update_dashboard",
+      "description": "Update an existing dashboard in Redash"
+    },
+    {
+      "name": "get_dashboard_parameters",
+      "description": "Get the current dashboard parameter values and widget mappings"
+    },
+    {
+      "name": "update_dashboard_parameters",
+      "description": "Update dashboard parameter values and ordering"
+    },
+    {
+      "name": "archive_dashboard",
+      "description": "Archive (soft-delete) a dashboard in Redash"
+    },
+    {
+      "name": "fork_dashboard",
+      "description": "Fork (duplicate) an existing dashboard"
+    },
+    {
+      "name": "get_public_dashboard",
+      "description": "Get a public dashboard by its share token"
+    },
+    {
+      "name": "share_dashboard",
+      "description": "Share a dashboard and create a public link"
+    },
+    {
+      "name": "unshare_dashboard",
+      "description": "Unshare a dashboard and revoke its public link"
+    },
+    {
+      "name": "get_my_dashboards",
+      "description": "Get dashboards created by the current user"
+    },
+    {
+      "name": "get_favorite_dashboards",
+      "description": "Get dashboards marked as favorite by the current user"
+    },
+    {
+      "name": "add_dashboard_favorite",
+      "description": "Add a dashboard to favorites"
+    },
+    {
+      "name": "remove_dashboard_favorite",
+      "description": "Remove a dashboard from favorites"
+    },
+    {
+      "name": "get_dashboard_tags",
+      "description": "Get all tags used in dashboards"
+    },
+    {
+      "name": "list_alerts",
+      "description": "List all alerts in Redash"
+    },
+    {
+      "name": "get_alert",
+      "description": "Get details of a specific alert"
+    },
+    {
+      "name": "create_alert",
+      "description": "Create a new alert in Redash. Alerts notify you when a query result meets a specified condition."
+    },
+    {
+      "name": "update_alert",
+      "description": "Update an existing alert in Redash"
+    },
+    {
+      "name": "delete_alert",
+      "description": "Delete an alert from Redash"
+    },
+    {
+      "name": "mute_alert",
+      "description": "Mute an alert to temporarily stop notifications"
+    },
+    {
+      "name": "get_alert_subscriptions",
+      "description": "Get all subscriptions for an alert"
+    },
+    {
+      "name": "add_alert_subscription",
+      "description": "Subscribe to an alert to receive notifications"
+    },
+    {
+      "name": "remove_alert_subscription",
+      "description": "Unsubscribe from an alert"
+    },
+    {
+      "name": "fork_query",
+      "description": "Fork (duplicate) an existing query"
+    },
+    {
+      "name": "get_my_queries",
+      "description": "Get queries created by the current user"
+    },
+    {
+      "name": "get_recent_queries",
+      "description": "Get recently accessed queries"
+    },
+    {
+      "name": "get_query_tags",
+      "description": "Get all tags used in queries"
+    },
+    {
+      "name": "get_favorite_queries",
+      "description": "Get queries marked as favorite by the current user"
+    },
+    {
+      "name": "add_query_favorite",
+      "description": "Add a query to favorites"
+    },
+    {
+      "name": "remove_query_favorite",
+      "description": "Remove a query from favorites"
+    },
+    {
+      "name": "list_widgets",
+      "description": "List all widgets"
+    },
+    {
+      "name": "get_widget",
+      "description": "Get details of a specific widget"
+    },
+    {
+      "name": "create_widget",
+      "description": "Create a new widget on a dashboard"
+    },
+    {
+      "name": "update_widget",
+      "description": "Update an existing widget"
+    },
+    {
+      "name": "update_widget_layout",
+      "description": "Move or resize a single widget by updating its grid position"
+    },
+    {
+      "name": "update_dashboard_layout",
+      "description": "Move or resize multiple widgets on a dashboard in one call and report per-widget outcomes"
+    },
+    {
+      "name": "get_widget_parameter_mappings",
+      "description": "Get the parameter mappings for a widget"
+    },
+    {
+      "name": "update_widget_parameter_mappings",
+      "description": "Update a widget's parameter mappings"
+    },
+    {
+      "name": "delete_widget",
+      "description": "Delete a widget from a dashboard"
+    },
+    {
+      "name": "list_query_snippets",
+      "description": "List all reusable query snippets"
+    },
+    {
+      "name": "get_query_snippet",
+      "description": "Get details of a specific query snippet"
+    },
+    {
+      "name": "create_query_snippet",
+      "description": "Create a new reusable query snippet"
+    },
+    {
+      "name": "update_query_snippet",
+      "description": "Update an existing query snippet"
+    },
+    {
+      "name": "delete_query_snippet",
+      "description": "Delete a query snippet"
+    },
+    {
+      "name": "list_destinations",
+      "description": "List all alert notification destinations (email, Slack, etc.)"
+    }
+  ]
+}

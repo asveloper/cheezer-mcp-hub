@@ -1,0 +1,10 @@
+{
+  "name": "CourierManager",
+  "description": "Run a courier company in CourierManager, from orders and drivers to invoices.",
+  "publisher": "CourierManager",
+  "website": "https://couriermanager.eu/",
+  "url": "https://mcp.couriermanager.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Entry",
+  "description": "Read your Entry profile and drafts, write drafts and request publication. You approve changes.",
+  "publisher": "entry-fyi",
+  "website": "https://entry.fyi/developers",
+  "repository": "https://github.com/entry-fyi/skills",
+  "url": "https://entry.fyi/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

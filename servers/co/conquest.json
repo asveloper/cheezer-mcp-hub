@@ -1,0 +1,11 @@
+{
+  "name": "Conquest",
+  "description": "Create financial plans for clients and review their goals in Conquest.",
+  "publisher": "Conquest",
+  "website": "https://conquestplanning.com/",
+  "url": "https://api.conquest-cloud.com/mcp",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 1
+}

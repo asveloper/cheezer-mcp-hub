@@ -1,0 +1,25 @@
+{
+  "name": "CreateOS",
+  "description": "Put your app online or try out code in a throwaway machine on CreateOS.",
+  "publisher": "NodeOps",
+  "website": "https://createos.sh/",
+  "repository": "https://github.com/NodeOps-app/createos-mcp",
+  "url": "https://api-createos.nodeops.network/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CreateOS API key",
+      "hint": "CreateOS API key from createos.sh/app/profile.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CreateOS. Deploy apps and run code in disposable sandboxes on CreateOS."
+}

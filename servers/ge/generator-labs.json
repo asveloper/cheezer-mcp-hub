@@ -1,0 +1,12 @@
+{
+  "name": "Generator Labs",
+  "description": "Get told when your mail server lands on a blocklist or a certificate is about to run out.",
+  "publisher": "Generator Labs",
+  "website": "https://docs.generatorlabs.com/",
+  "repository": "https://github.com/generator-labs/mcp",
+  "url": "https://api.generatorlabs.com/4.0/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Generator Labs. Blacklist and certificate monitoring: listed hosts, expiring certificates, and on-demand checks."
+}

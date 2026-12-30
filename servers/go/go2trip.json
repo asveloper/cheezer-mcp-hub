@@ -1,0 +1,11 @@
+{
+  "name": "Go2Trip",
+  "description": "Search flights at live prices on Go2Trip. It only reads.",
+  "publisher": "Go2Trip",
+  "website": "https://mcp.go2trip.com/",
+  "url": "https://mcp.go2trip.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Go2Trip. Go2Trip, your travel solution in chat: search flights at live prices and book on go2trip.com.. travel, booking, trips"
+}

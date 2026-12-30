@@ -1,0 +1,11 @@
+{
+  "name": "DevGuides",
+  "description": "Search dev guides, draft Markdown in Studio, check analytics, and publish reviewed revisions.",
+  "publisher": "dev-guides-platform",
+  "website": "https://www.devguides.com/docs/connect",
+  "repository": "https://github.com/dev-guides-platform/gemini-cli-extension",
+  "url": "https://www.devguides.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

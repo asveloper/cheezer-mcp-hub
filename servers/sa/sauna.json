@@ -1,0 +1,10 @@
+{
+  "name": "Sauna",
+  "description": "Hand research and other tasks to Sauna and read its files and results.",
+  "publisher": "Sauna",
+  "website": "https://sauna.ai/",
+  "url": "https://mcp.sauna.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

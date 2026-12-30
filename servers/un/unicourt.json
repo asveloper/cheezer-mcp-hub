@@ -1,0 +1,11 @@
+{
+  "name": "UniCourt",
+  "description": "Search over 400 million cases from state and federal courts in the USA on UniCourt.",
+  "publisher": "UniCourt",
+  "website": "https://unicourt.com/",
+  "url": "https://mcp.unicourt.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

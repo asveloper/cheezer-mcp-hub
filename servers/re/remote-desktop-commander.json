@@ -1,0 +1,11 @@
+{
+  "name": "Remote Desktop Commander",
+  "description": "Remote Desktop Commander: use files, terminal and processes on your own computers.",
+  "publisher": "desktop-commander",
+  "website": "https://mcp.desktopcommander.app/",
+  "repository": "https://github.com/desktop-commander/remote-desktop-commander",
+  "url": "https://mcp.desktopcommander.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 316
+}

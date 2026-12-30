@@ -1,0 +1,10 @@
+{
+  "name": "journy.io",
+  "description": "See which of your customers are doing well or may leave, and act on it, in journy.io.",
+  "publisher": "journy.io",
+  "website": "https://journy.io/",
+  "url": "https://mcp.journy.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

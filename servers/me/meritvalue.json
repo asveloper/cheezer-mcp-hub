@@ -1,0 +1,11 @@
+{
+  "name": "MeritValue",
+  "description": "See what a U.S. stock may be worth, worked out from its SEC filings, on MeritValue. It only reads.",
+  "publisher": "MeritValue",
+  "website": "https://www.meritvalue.com/api-keys",
+  "url": "https://mcp.meritvalue.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MeritValue. Intrinsic stock value from SEC filings: DCF, EPV, Graham, moat signals. Deterministic, not guessed."
+}

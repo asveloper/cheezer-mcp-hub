@@ -1,0 +1,373 @@
+{
+  "name": "Yandex Tracker by aikts",
+  "description": "Search, read and change the issues in Yandex Tracker, with their comments, links, worklogs and queues.",
+  "publisher": "aikts",
+  "repository": "https://github.com/aikts/yandex-tracker-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "tracker_token",
+      "label": "Tracker OAuth token",
+      "hint": "At oauth.yandex.ru, for an app with access to Tracker.",
+      "secret": true,
+      "in": "env",
+      "variable": "TRACKER_TOKEN"
+    },
+    {
+      "id": "tracker_cloud_org_id",
+      "label": "Cloud organization ID",
+      "hint": "For an organization in Yandex Cloud, in Tracker under Administration. Fill in this one or the next, not both.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "TRACKER_CLOUD_ORG_ID"
+    },
+    {
+      "id": "tracker_org_id",
+      "label": "Yandex 360 organization ID",
+      "hint": "For an organization in Yandex 360, instead of the one above. One of the two is needed.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "TRACKER_ORG_ID"
+    }
+  ],
+  "stars": 128,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "yandex-tracker-mcp",
+      "version": "0.11.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "yandex-tracker-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 156147712
+  },
+  "tools": [
+    {
+      "name": "queues_get_all",
+      "title": "Get All Queues",
+      "description": "Find all Yandex Tracker queues available to the user (a queue is a project in some sense). page defaults to None and fetches ALL pages; pass a page number only when the result does not fit the…",
+      "readOnly": true
+    },
+    {
+      "name": "queue_get_tags",
+      "title": "Get Queue Tags",
+      "description": "Get all tags for a specific Yandex Tracker queue",
+      "readOnly": true
+    },
+    {
+      "name": "queue_get_versions",
+      "title": "Get Queue Versions",
+      "description": "Get all versions for a specific Yandex Tracker queue",
+      "readOnly": true
+    },
+    {
+      "name": "queue_get_components",
+      "title": "Get Queue Components",
+      "description": "Get the components (in russian - 'компоненты') of a Yandex Tracker queue with lead, auto-assign flag and version. queue_get_metadata with expand=['components'] names them only (id and name); the id…",
+      "readOnly": true
+    },
+    {
+      "name": "queue_get_fields",
+      "title": "Get Queue Fields",
+      "description": "Get the fields configured on a Yandex Tracker queue (in russian - 'поля очереди'), its local ones included; schema.required marks the mandatory ones. Not the whole registry: system fields such as…",
+      "readOnly": true
+    },
+    {
+      "name": "queue_get_metadata",
+      "title": "Get Queue Metadata",
+      "description": "Get detailed metadata about a specific Yandex Tracker queue: name, description, default type and priority, plus the sections named in expand (issue types with their resolutions, workflows, team…",
+      "readOnly": true
+    },
+    {
+      "name": "get_global_fields",
+      "title": "Get Global Fields",
+      "description": "Get all global fields available in Yandex Tracker that can be used in issues",
+      "readOnly": true
+    },
+    {
+      "name": "get_statuses",
+      "title": "Get Statuses",
+      "description": "Get all statuses available in Yandex Tracker that can be used in issues",
+      "readOnly": true
+    },
+    {
+      "name": "get_issue_types",
+      "title": "Get Issue Types",
+      "description": "Get all issue types available in Yandex Tracker that can be used when creating or updating issues",
+      "readOnly": true
+    },
+    {
+      "name": "get_priorities",
+      "title": "Get Priorities",
+      "description": "Get the issue priority levels of Yandex Tracker - trivial, minor, normal, critical, blocker and whatever else the organization configured - with the id and key that issue_create and issue_update…",
+      "readOnly": true
+    },
+    {
+      "name": "get_resolutions",
+      "title": "Get Resolutions",
+      "description": "Get all resolutions available in Yandex Tracker that can be used when closing issues",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_url",
+      "title": "Get Issue URL",
+      "description": "Get a Yandex Tracker issue url by its id",
+      "readOnly": true
+    },
+    {
+      "name": "issue_templates_get_all",
+      "title": "Get Issue Templates",
+      "description": "Get the issue templates (in russian - 'шаблоны задач') configured in Yandex Tracker, optionally scoped to a queue - read one before issue_create instead of inventing a structure. The issue body is in…",
+      "readOnly": true
+    },
+    {
+      "name": "issue_template_get",
+      "title": "Get Issue Template",
+      "description": "Get a single Yandex Tracker issue template by its id, with the field values it prefills; find the id with issue_templates_get_all. The issue body is in fieldTemplates.description, not the template's…",
+      "readOnly": true
+    },
+    {
+      "name": "comment_templates_get_all",
+      "title": "Get Comment Templates",
+      "description": "Get the comment templates configured in Yandex Tracker - the wording a team reuses when replying, with the users and mailing lists such a comment summons. Read one before adding a comment. Pass queue…",
+      "readOnly": true
+    },
+    {
+      "name": "comment_template_get",
+      "title": "Get Comment Template",
+      "description": "Get a single Yandex Tracker comment template by its id, including the comment text it inserts. Use comment_templates_get_all first to find the template id.",
+      "readOnly": true
+    },
+    {
+      "name": "boards_get_all",
+      "title": "Get All Boards",
+      "description": "Get the agile boards (in russian - 'доски') of the organization; pass queue for the boards collecting issues of that queue. Matching is done on the board's own filter, so boards filtering by…",
+      "readOnly": true
+    },
+    {
+      "name": "board_get",
+      "title": "Get Board",
+      "description": "Get a single Yandex Tracker agile board (in russian - 'доска') with its settings, columns, the field issues are estimated by and the working calendar. autoFilterSettings is the board's own filter and…",
+      "readOnly": true
+    },
+    {
+      "name": "board_get_columns",
+      "title": "Get Board Columns",
+      "description": "Get the columns of a Yandex Tracker agile board with the issue statuses mapped onto each - use it to see which status an issue needs to show up in a given column. Richer than the columns in…",
+      "readOnly": true
+    },
+    {
+      "name": "board_get_sprints",
+      "title": "Get Board Sprints",
+      "description": "Get all sprints (in russian - 'спринты') of a specific Yandex Tracker agile board. The currently running sprint is the one with status 'in_progress'. Use the returned sprint id to put an issue into a…",
+      "readOnly": true
+    },
+    {
+      "name": "component_get",
+      "title": "Get Component",
+      "description": "Get one Yandex Tracker queue component (in russian - 'компонент') by its numeric id, with queue, lead, assignAuto and the version that component_update takes. Ids come from queue_get_components or an…",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get",
+      "title": "Get Issue",
+      "description": "Read one Yandex Tracker issue (task, ticket, bug; in russian - 'задача') by its key and return its full record, the current version included. To search instead, use issues_find. Comments, links…",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_comments",
+      "title": "Get Issue Comments",
+      "description": "Get a page of comments of a Yandex Tracker issue by its id. Returns the comments plus next_cursor - pass it back as cursor until it is null.",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_links",
+      "title": "Get Issue Links",
+      "description": "Get a Yandex Tracker issue related links to other issues by its id",
+      "readOnly": true
+    },
+    {
+      "name": "issues_find",
+      "title": "Find Issues",
+      "description": "Find Yandex Tracker issues matching a Yandex Tracker Query (YQL) - not limited to queue/date, any indexed field can be used (assignee, status, tags, etc., see the query parameter for the full syntax).",
+      "readOnly": true
+    },
+    {
+      "name": "issues_count",
+      "title": "Count Issues",
+      "description": "Get the count of Yandex Tracker issues matching a query.",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_worklogs",
+      "title": "Get Issue Worklogs",
+      "description": "Get worklogs of a Yandex Tracker issue by its id",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_attachments",
+      "title": "Get Issue Attachments",
+      "description": "List files already attached to a Yandex Tracker issue and its comments (вложения задачи).",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_attachment_content",
+      "title": "Get Issue Attachment Content",
+      "description": "Read a Yandex Tracker issue attachment (вложение задачи) as an image, text or binary resource. Refuses files over TRACKER_ATTACHMENT_INLINE_MAX_BYTES.",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_checklist",
+      "title": "Get Issue Checklist",
+      "description": "Get checklist items of a Yandex Tracker issue by its id",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_transitions",
+      "title": "Get Issue Transitions",
+      "description": "Get possible status transitions for a Yandex Tracker issue. Returns list of available transitions that can be performed on the issue.",
+      "readOnly": true
+    },
+    {
+      "name": "issue_get_changelog",
+      "title": "Get Issue Changelog",
+      "description": "Get the change history (changelog) of a Yandex Tracker issue: status transitions, field edits (who changed what from -> to and when), comment changes and executed triggers. Returns a page of entries…",
+      "readOnly": true
+    },
+    {
+      "name": "users_get_all",
+      "title": "Get All Users",
+      "description": "Get information about user accounts registered in the organization.",
+      "readOnly": true
+    },
+    {
+      "name": "users_search",
+      "title": "Search Users",
+      "description": "Search user based on login, email or real name (first or last name, or both). Returns either single user or multiple users if several match the query or an empty list if no users matched.",
+      "readOnly": true
+    },
+    {
+      "name": "user_get",
+      "title": "Get User",
+      "description": "Get information about a specific user by login or UID",
+      "readOnly": true
+    },
+    {
+      "name": "user_get_current",
+      "title": "Get Current User",
+      "description": "Get information about the current authenticated user",
+      "readOnly": true
+    },
+    {
+      "name": "queue_create_version",
+      "title": "Create Queue Version",
+      "description": "Create a new version in a Yandex Tracker queue."
+    },
+    {
+      "name": "component_create",
+      "title": "Create Component",
+      "description": "Create a component (in russian - 'компонент') in a Yandex Tracker queue - a label grouping the queue's issues by product, process or owner; lead is a user login."
+    },
+    {
+      "name": "component_update",
+      "title": "Update Component",
+      "description": "Change the name, description, lead or auto-assign flag of a Yandex Tracker queue component (in russian - 'компонент'); omitted fields keep their value, clear_lead removes the lead."
+    },
+    {
+      "name": "component_delete",
+      "title": "Delete Component",
+      "description": "Delete a Yandex Tracker queue component (in russian - 'компонент') by its numeric id. Cannot be undone."
+    },
+    {
+      "name": "issue_execute_transition",
+      "title": "Execute Issue Transition",
+      "description": "Execute a status transition for a Yandex Tracker issue. Call issue_get_transitions first and pass one of the ids it returned - the API rejects anything else. Returns the transitions available in the…"
+    },
+    {
+      "name": "issue_close",
+      "title": "Close Issue",
+      "description": "Close a Yandex Tracker issue with a resolution: finds a transition to a 'done' status and executes it. The resolution has to be one the issue's type allows - read the type with issue_get, then call…"
+    },
+    {
+      "name": "issue_create",
+      "title": "Create Issue",
+      "description": "Create an issue (in russian - 'задача') in a Yandex Tracker queue. There is no template argument: read a template with issue_templates_get_all and copy its fieldTemplates values into these arguments…"
+    },
+    {
+      "name": "issue_update",
+      "title": "Update Issue",
+      "description": "Update an existing Yandex Tracker issue. Only the parameters you pass change; the rest stay as they are. Use queue_get_fields to discover the queue's fields. version is optional optimistic locking…"
+    },
+    {
+      "name": "issue_add_worklog",
+      "title": "Add Worklog",
+      "description": "Add a worklog entry (log spent time) to a Yandex Tracker issue"
+    },
+    {
+      "name": "issue_update_worklog",
+      "title": "Update Worklog",
+      "description": "Update a worklog entry (spent time record) in a Yandex Tracker issue"
+    },
+    {
+      "name": "issue_delete_worklog",
+      "title": "Delete Worklog",
+      "description": "Delete a worklog entry (spent time record) from a Yandex Tracker issue"
+    },
+    {
+      "name": "issue_add_comment",
+      "title": "Add Issue Comment",
+      "description": "Add a comment to a Yandex Tracker issue. There is no template_id parameter: check comment_templates_get_all (with queue set) first and copy the template's template text into text and its summonees…"
+    },
+    {
+      "name": "issue_update_comment",
+      "title": "Update Issue Comment",
+      "description": "Update an existing comment in a Yandex Tracker issue. To mention or call people, use summonees, not '@login' in the text."
+    },
+    {
+      "name": "issue_move",
+      "title": "Move Issue to Another Queue",
+      "description": "Move a Yandex Tracker issue to a different queue. The issue will receive a new key in the target queue (e.g., TASKS-1 → NEWQUEUE-42). Returns the updated issue with its new key and queue."
+    },
+    {
+      "name": "issue_delete_attachment",
+      "title": "Delete Issue Attachment",
+      "description": "Delete one attachment (вложение) from a Yandex Tracker issue or one of its comments. Deleting a comment attachment preserves the comment."
+    },
+    {
+      "name": "issue_delete_comment",
+      "title": "Delete Issue Comment",
+      "description": "Delete a comment from a Yandex Tracker issue"
+    },
+    {
+      "name": "issue_add_link",
+      "title": "Add Issue Link",
+      "description": "Create a link between a Yandex Tracker issue and another issue. relationship reads from the current issue: 'depends on' means issue_id depends on the linked issue, 'is dependent by' is the reverse…"
+    },
+    {
+      "name": "issue_delete_link",
+      "title": "Delete Issue Link",
+      "description": "Delete a link between a Yandex Tracker issue and another issue. Use issue_get_links to retrieve the link IDs for an issue."
+    },
+    {
+      "name": "issue_add_checklist_items",
+      "title": "Add Issue Checklist Items",
+      "description": "Add one or more items to the checklist of a Yandex Tracker issue. The checklist is created if the issue does not have one yet, and items are appended in the order given. Returns the issue's checklist…"
+    },
+    {
+      "name": "issue_update_checklist_item",
+      "title": "Update Issue Checklist Item",
+      "description": "Update one checklist item of a Yandex Tracker issue - to check it off, rename it, or set an assignee or a deadline. Only the fields you pass change, and null leaves a field as it is: use…"
+    },
+    {
+      "name": "issue_delete_checklist_item",
+      "title": "Delete Issue Checklist Item",
+      "description": "Delete a single item from the checklist of a Yandex Tracker issue. Use issue_get_checklist to get the item IDs. Returns the issue's checklist after the deletion."
+    }
+  ]
+}

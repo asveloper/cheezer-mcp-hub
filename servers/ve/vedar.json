@@ -1,0 +1,11 @@
+{
+  "name": "Vedar",
+  "description": "Kamchatka live: MChS, volcanoes, winter roads, pass closures + local tours. Requests, not bookings.",
+  "publisher": "tourhabk-ui",
+  "website": "https://vedarai.ru/",
+  "repository": "https://github.com/tourhabk-ui/pos",
+  "url": "https://vedarai.ru/api/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

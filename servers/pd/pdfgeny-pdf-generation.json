@@ -1,0 +1,23 @@
+{
+  "name": "PDFGeny PDF Generation",
+  "description": "Generate PDFs from HTML, URLs or 40 templates (invoice, receipt, quote). Agents sign up by code.",
+  "publisher": "blureshot",
+  "website": "https://pdfgeny.com/",
+  "repository": "https://github.com/blureshot/pdfgeny-mcp",
+  "url": "https://pdfgeny.com/mcp",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it, use create_account and confirm_account to get a key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

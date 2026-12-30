@@ -1,0 +1,11 @@
+{
+  "name": "8Hats Checkup",
+  "description": "Read saved Checkup summaries, compare runs, and check anonymous benchmark status via OAuth 2.1.",
+  "publisher": "8Hats",
+  "website": "https://8hats.ai/checkup",
+  "repository": "https://github.com/8hats/marketplace",
+  "url": "https://app.8hats.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

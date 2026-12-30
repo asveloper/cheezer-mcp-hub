@@ -1,0 +1,11 @@
+{
+  "name": "TickerLayer",
+  "description": "Get current and past prices of shares, currencies, crypto and more from TickerLayer. It only reads.",
+  "publisher": "TickerLayer",
+  "website": "https://tickerlayer.com/",
+  "url": "https://mcp.tickerlayer.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TickerLayer Market Data. Live and historical market data for stocks, forex, crypto, indices, ETFs, commodities and bonds."
+}

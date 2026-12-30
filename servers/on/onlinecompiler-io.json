@@ -1,0 +1,11 @@
+{
+  "name": "OnlineCompiler.io",
+  "description": "Run Python, Java, C, C++, C#, Go, Rust and 39 more languages, each run in a fresh, offline sandbox.",
+  "publisher": "OnlineCompiler.io",
+  "website": "https://onlinecompiler.io/",
+  "repository": "https://github.com/onlinecompiler-io/onlinecompiler-mcp",
+  "url": "https://api.onlinecompiler.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

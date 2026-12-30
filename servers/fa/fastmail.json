@@ -1,0 +1,11 @@
+{
+  "name": "Fastmail",
+  "description": "Search, read and write email and manage contacts and calendars in Fastmail.",
+  "publisher": "Fastmail",
+  "website": "https://fastmail.com/",
+  "url": "https://api.fastmail.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

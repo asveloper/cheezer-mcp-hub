@@ -1,0 +1,22 @@
+{
+  "name": "investmint",
+  "description": "Look up dividends, bond payments and company dates on the Moscow stock exchange.",
+  "publisher": "investmint",
+  "website": "https://investmint.ru/",
+  "url": "https://mcp.investmint.ru/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "investmint API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Russian stock market data: dividends, forecasts, bond coupons, corporate calendar — MOEX"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Softbook",
+  "description": "Run your online school with courses, students and payments in Softbook.",
+  "publisher": "Softbook",
+  "website": "https://softbook.app/",
+  "url": "https://mcp.softbook.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

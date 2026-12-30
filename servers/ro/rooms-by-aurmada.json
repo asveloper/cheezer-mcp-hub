@@ -1,0 +1,11 @@
+{
+  "name": "Rooms by Aurmada",
+  "description": "Bring your AI app into a shared room with your team's.",
+  "publisher": "Aurmada",
+  "website": "https://rooms.aurmada.com/",
+  "repository": "https://github.com/Aurmada/rooms-connectors",
+  "url": "https://rooms.aurmada.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

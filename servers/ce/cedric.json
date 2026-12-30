@@ -1,0 +1,11 @@
+{
+  "name": "Cedric",
+  "description": "AI employee for your team chat: memory, connected apps, meetings, files and scheduling.",
+  "publisher": "meet-cedric",
+  "website": "https://meet-cedric.com/",
+  "repository": "https://github.com/meet-cedric/cedric-mcp",
+  "url": "https://app.meet-cedric.com/api/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

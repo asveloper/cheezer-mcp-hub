@@ -1,0 +1,11 @@
+{
+  "name": "Beauty API",
+  "description": "Build beauty applications and storefronts with product and ingredient data.",
+  "publisher": "thedirectapi",
+  "website": "https://thebeautyapi.com/",
+  "repository": "https://github.com/thedirectapi/beauty-api-mcp",
+  "url": "https://mcp.thebeautyapi.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 1
+}

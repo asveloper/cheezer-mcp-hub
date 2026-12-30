@@ -1,0 +1,12 @@
+{
+  "name": "Interactive Brokers",
+  "description": "View your Interactive Brokers account, research markets and prepare trades in stocks, options and more.",
+  "publisher": "Interactive Brokers",
+  "website": "https://www.interactivebrokers.com/",
+  "url": "https://api.ibkr.com/v1/api/mcp-public",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Interactive Brokers (IBKR). Analyze global markets and manage your portfolio"
+}

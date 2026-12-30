@@ -1,0 +1,11 @@
+{
+  "name": "Gumloop Docs",
+  "description": "Read how to automate work with your own tools and data in Gumloop.",
+  "publisher": "Gumloop",
+  "website": "https://gumloop.com/",
+  "url": "https://docs.gumloop.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NobleBlocks",
+  "description": "Search 340 million research papers by citations and similar content.",
+  "publisher": "NobleBlocks",
+  "website": "https://nobleblocks.com/",
+  "repository": "https://github.com/nobleblocks/nobleblocks-mcp",
+  "url": "https://mcp.nobleblocks.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Search 340M+ academic papers — citation graphs, semantic similarity, and AI literature reviews."
+}

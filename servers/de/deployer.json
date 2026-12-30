@@ -1,0 +1,11 @@
+{
+  "name": "Deployer",
+  "description": "Deploy and run apps in your own AWS, Google Cloud, Azure or DigitalOcean account.",
+  "publisher": "Avinash147-1193",
+  "website": "https://thedploy.com/",
+  "repository": "https://github.com/Avinash147-1193/thedeployer-plugins",
+  "url": "https://app.thedploy.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

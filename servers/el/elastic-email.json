@@ -1,0 +1,13 @@
+{
+  "name": "Elastic Email",
+  "description": "Send emails and manage contacts, segments, templates and campaigns in Elastic Email.",
+  "publisher": "Elastic Email",
+  "website": "https://elasticemail.com/",
+  "repository": "https://github.com/ElasticEmail/elasticemail-mcp-server",
+  "url": "https://mcp.elasticemail.com",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Elastic Email MCP Server. Send emails and manage contacts, lists, segments, templates and campaigns in Elastic Email."
+}

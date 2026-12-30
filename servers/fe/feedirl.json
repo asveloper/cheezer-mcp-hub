@@ -1,0 +1,11 @@
+{
+  "name": "FeedIRL",
+  "description": "Live local event discovery across 53 US cities: search by city, date, budget and interests.",
+  "publisher": "FeedIRL",
+  "website": "https://feedirl.com/",
+  "repository": "https://github.com/feedirl/feedirl-mcp",
+  "url": "https://www.feedirl.com/api/v1/discover/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

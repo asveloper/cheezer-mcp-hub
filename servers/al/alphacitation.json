@@ -1,0 +1,11 @@
+{
+  "name": "AlphaCitation",
+  "description": "Verify drug approval and approved-use claims: FDA, EU and national registers. Read FDA & EU labels.",
+  "publisher": "AlphaCitation",
+  "website": "https://alphacitation.com/reference",
+  "repository": "https://github.com/alphacitation/alphacitation-reference",
+  "url": "https://alphacitation.com/api/v1/reference/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0
+}

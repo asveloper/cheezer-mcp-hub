@@ -1,0 +1,13 @@
+{
+  "name": "Kernel",
+  "description": "Give tasks on websites to a browser in Kernel's cloud, such as signing in or buying something.",
+  "publisher": "Kernel",
+  "website": "https://www.kernel.sh/",
+  "repository": "https://github.com/kernel/kernel-mcp-server",
+  "url": "https://mcp.onkernel.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Kernel MCP Server. use any website on a user's behalf in a cloud browser: navigate, sign in, fill forms, buy, download."
+}

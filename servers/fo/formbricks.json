@@ -1,0 +1,11 @@
+{
+  "name": "Formbricks",
+  "description": "Create surveys for your customers in Formbricks and read their answers.",
+  "publisher": "Formbricks",
+  "website": "https://formbricks.com/",
+  "url": "https://app.formbricks.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

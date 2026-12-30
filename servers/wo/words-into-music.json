@@ -1,0 +1,11 @@
+{
+  "name": "Words into Music",
+  "description": "Create songs from prompts or lyrics, check credits, and access your private library with OAuth.",
+  "publisher": "constantinginga",
+  "website": "https://wordsintomusic.com/",
+  "repository": "https://github.com/constantinginga/words-into-music-mcp",
+  "url": "https://mcp.wordsintomusic.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

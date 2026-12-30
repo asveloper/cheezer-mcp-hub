@@ -1,0 +1,11 @@
+{
+  "name": "Finout",
+  "description": "See what your company spends on cloud services and software and why, in Finout.",
+  "publisher": "Finout",
+  "website": "https://finout.io/",
+  "url": "https://mcp.finout.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

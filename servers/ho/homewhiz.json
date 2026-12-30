@@ -1,0 +1,10 @@
+{
+  "name": "HomeWhiz",
+  "description": "Check your connected Arçelik, Beko and Grundig home appliances in HomeWhiz.",
+  "publisher": "Arçelik",
+  "website": "https://arcelikiot.com/",
+  "url": "https://mcp.arcelikiot.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

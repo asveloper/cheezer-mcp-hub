@@ -1,0 +1,10 @@
+{
+  "name": "Coteach",
+  "description": "Create math diagrams for lessons from kindergarten to grade 12.",
+  "publisher": "Coteach",
+  "website": "https://coteach.ai/",
+  "url": "https://coteach.ai/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

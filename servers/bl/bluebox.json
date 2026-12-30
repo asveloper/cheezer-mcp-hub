@@ -1,0 +1,12 @@
+{
+  "name": "Bluebox",
+  "description": "Ask Bluebox how your services are doing, where they are slow and why something broke.",
+  "publisher": "Bluebox",
+  "website": "https://docs.bluebox.ai/",
+  "repository": "https://github.com/bluebox-hq/skills",
+  "url": "https://app.bluebox.ai/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bluebox. Ask Bluebox about live service health, errors, latency, dependencies and investigation root causes."
+}

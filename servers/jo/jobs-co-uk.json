@@ -1,0 +1,10 @@
+{
+  "name": "Jobs.co.uk",
+  "description": "Find jobs in the UK on Jobs.co.uk, also ones that fit your CV, and see why they match.",
+  "publisher": "Jobs.co.uk",
+  "website": "https://jobs.co.uk/",
+  "url": "https://mcp.jobs.co.uk/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

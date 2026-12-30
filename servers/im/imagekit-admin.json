@@ -1,0 +1,13 @@
+{
+  "name": "ImageKit Admin",
+  "description": "Manage origins, URL endpoints and usage of your ImageKit account.",
+  "publisher": "ImageKit",
+  "website": "https://imagekit.io/docs/build-with-ai",
+  "repository": "https://github.com/imagekit-developer/skills",
+  "url": "https://imagekit.io/mcp/admin",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "ImageKit Admin. Official ImageKit admin server: manage origins, URL endpoints, account usage and usage analytics."
+}

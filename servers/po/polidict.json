@@ -1,0 +1,12 @@
+{
+  "name": "Polidict",
+  "description": "Save new words of a foreign language in Polidict and practice them until you know them.",
+  "publisher": "Polidict",
+  "website": "https://polidict.com/",
+  "repository": "https://github.com/solomkinmv/polidict-ai-assistants",
+  "url": "https://api.polidict.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Polidict. Save words to your Polidict vocabulary and practice them with spaced repetition from any AI chat."
+}

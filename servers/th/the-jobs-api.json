@@ -1,0 +1,22 @@
+{
+  "name": "The Jobs API",
+  "description": "Search jobs from employers in the U.S., Canada, the UK, Australia and Germany.",
+  "publisher": "The Jobs API",
+  "website": "https://thejobsapi.com/",
+  "url": "https://api.thejobsapi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "The Jobs API API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "The Jobs API. Search jobs in the US, Canada, the UK, Australia and Germany. Get job details and application links."
+}

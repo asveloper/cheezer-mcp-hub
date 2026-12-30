@@ -1,0 +1,11 @@
+{
+  "name": "Gamelade",
+  "description": "Read news and reviews of video games from Gamelade, a site in Vietnamese. It only reads.",
+  "publisher": "Gamelade",
+  "website": "https://gamelade.vn/",
+  "url": "https://mcp.gamelade.vn/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

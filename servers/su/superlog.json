@@ -1,0 +1,13 @@
+{
+  "name": "Superlog",
+  "description": "Find out what goes wrong in your app from its logs and incidents in Superlog.",
+  "publisher": "Superlog",
+  "website": "https://superlog.sh/",
+  "repository": "https://github.com/superloglabs/superlog",
+  "url": "https://api.superlog.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Superlog. Open-source agent that observes and fixes your application. Query logs, traces, metrics, incidents.. monitoring, observability"
+}

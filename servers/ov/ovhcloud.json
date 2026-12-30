@@ -1,0 +1,21 @@
+{
+  "name": "OVHcloud",
+  "description": "Manage your servers, domains and other services at OVHcloud.",
+  "publisher": "OVHcloud",
+  "website": "https://www.ovhcloud.com/",
+  "url": "https://mcp.{region}.ovhcloud.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "OVHcloud region",
+      "hint": "eu, ca or us: where your OVHcloud account is.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "OVHcloud. Official MCP server for managing OVHcloud infrastructures, services & account"
+}

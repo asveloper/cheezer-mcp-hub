@@ -1,0 +1,11 @@
+{
+  "name": "OpenClaw",
+  "description": "Hand tasks to your own OpenClaw assistant, which works on a computer for you.",
+  "publisher": "OpenClaw",
+  "website": "https://openclaw.ai/",
+  "url": "https://mcp.openclaw.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

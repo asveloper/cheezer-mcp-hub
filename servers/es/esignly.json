@@ -1,0 +1,12 @@
+{
+  "name": "eSignly",
+  "description": "Send contracts to be signed with eSignly, use templates and see what a contract says.",
+  "publisher": "eSignly",
+  "website": "https://www.esignly.com/",
+  "url": "https://acc.esignly.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "eSignly eSignatures & Contract Intelligence. eSignly eSignatures, templates, webhooks, and AI contract intelligence MCP server."
+}

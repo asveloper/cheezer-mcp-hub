@@ -1,0 +1,11 @@
+{
+  "name": "NeurLead CRM",
+  "description": "CRM and AI dispatcher for home-service businesses: leads, chats, estimates, schedule, team.",
+  "publisher": "NeurLead",
+  "website": "https://neurlead.com/connect",
+  "repository": "https://github.com/Neurlead/neurlead-crm-mcp",
+  "url": "https://mcp.neurlead.com/connect/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

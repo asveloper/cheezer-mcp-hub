@@ -1,0 +1,10 @@
+{
+  "name": "Boardsesh Gyms",
+  "description": "Look after your climbing gym and its boards in Boardsesh, an app for Kilter and MoonBoard.",
+  "publisher": "Boardsesh",
+  "website": "https://boardsesh.com/",
+  "url": "https://api.boardsesh.com/mcp/gyms",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

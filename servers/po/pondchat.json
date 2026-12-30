@@ -1,0 +1,12 @@
+{
+  "name": "Pondchat",
+  "description": "Make a link to a video and text chat room that needs no account.",
+  "publisher": "Pondchat",
+  "website": "https://pondchat.com/",
+  "repository": "https://github.com/ivanaka/pondchat",
+  "url": "https://pondchat.com/api/mcp",
+  "category": "communication",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Pondchat. Ephemeral P2P WebRTC video rooms — create a pond, share the link, talk."
+}

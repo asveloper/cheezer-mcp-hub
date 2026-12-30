@@ -1,0 +1,12 @@
+{
+  "name": "ThoughtSpot",
+  "description": "Ask questions of your company's data and get charts and answers from ThoughtSpot.",
+  "publisher": "ThoughtSpot",
+  "website": "https://www.thoughtspot.com/",
+  "url": "https://agent.thoughtspot.app/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "MCP Server for ThoughtSpot - provides OAuth authentication and tools for querying data"
+}

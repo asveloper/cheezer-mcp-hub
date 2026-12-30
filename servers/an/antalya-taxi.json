@@ -1,0 +1,10 @@
+{
+  "name": "Antalya Taxi",
+  "description": "Get the price of a ride and order a taxi in Antalya, Turkey, with Antalya Taxi.",
+  "publisher": "Antalya Taxi",
+  "website": "https://antalyataxi.app/",
+  "url": "https://mcp.antalyataxi.app/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

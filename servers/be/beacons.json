@@ -1,0 +1,11 @@
+{
+  "name": "Beacons",
+  "description": "Work with your creator page on Beacons: links, store, media kit, emails and brand deals.",
+  "publisher": "Beacons",
+  "website": "https://beacons.ai/",
+  "url": "https://beacons.ai/api/v001/creator/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

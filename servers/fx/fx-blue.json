@@ -1,0 +1,11 @@
+{
+  "name": "FX Blue",
+  "description": "Look into the results of your currency trading with FX Blue.",
+  "publisher": "FX Blue",
+  "website": "https://fxblue.com/",
+  "url": "https://mcp.fxblue.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

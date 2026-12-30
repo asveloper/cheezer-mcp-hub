@@ -1,0 +1,10 @@
+{
+  "name": "Sindaco",
+  "description": "Look up and manage your apartment building association in Brazil.",
+  "publisher": "lgcovizzi",
+  "repository": "https://github.com/lgcovizzi/sindaco-mcp",
+  "url": "https://sindaco.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

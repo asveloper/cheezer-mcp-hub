@@ -1,0 +1,11 @@
+{
+  "name": "GetYourJob",
+  "description": "French IT job search, AI candidate-offer matching, application tracking and cover letters.",
+  "publisher": "omdev-tech",
+  "website": "https://getyourjob.pro/",
+  "repository": "https://github.com/omdev-tech/getyourjob-mcp",
+  "url": "https://getyourjob.pro/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

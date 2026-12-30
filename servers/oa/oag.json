@@ -1,0 +1,12 @@
+{
+  "name": "OAG",
+  "description": "Look up flight schedules and figures on air travel from OAG.",
+  "publisher": "OAG",
+  "website": "https://oag.com/",
+  "url": "https://mcp.oag.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "travel, booking, trips"
+}

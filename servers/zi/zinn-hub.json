@@ -1,0 +1,11 @@
+{
+  "name": "Zinn Hub",
+  "description": "Search, buy, sell and hire on the Zinn Hub tech and SEO services marketplace.",
+  "publisher": "Zinn-Digital",
+  "website": "https://zinnhub.com/",
+  "repository": "https://github.com/Zinn-Digital/zinnhub-mcp",
+  "url": "https://zinnhub.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

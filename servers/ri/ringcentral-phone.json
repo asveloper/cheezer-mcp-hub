@@ -1,0 +1,11 @@
+{
+  "name": "RingCentral Phone",
+  "description": "Look up calls, voicemail and texts and send messages with your RingCentral phone.",
+  "publisher": "RingCentral",
+  "website": "https://ringcentral.com/",
+  "url": "https://mcp.labs.ringcentral.com/ringex/phone",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Filess.io",
+  "description": "Start and look after MySQL, PostgreSQL and other databases on Filess.io.",
+  "publisher": "Filess.io",
+  "website": "https://filess.io/",
+  "url": "https://mcp.filess.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Filess. Create databases, deploy apps from Git and check a Filess account from your AI assistant."
+}

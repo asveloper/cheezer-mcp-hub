@@ -1,0 +1,12 @@
+{
+  "name": "DevExpress Docs",
+  "description": "Search and read the documentation of DevExpress's UI components and tools.",
+  "publisher": "DevExpress",
+  "website": "https://docs.devexpress.com/",
+  "url": "https://api.devexpress.com/mcp/docs",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "DevExpress Documentation. Streamable HTTP MCP server for DevExpress documentation search and retrieval."
+}

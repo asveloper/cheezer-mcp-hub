@@ -1,0 +1,12 @@
+{
+  "name": "Snappy",
+  "description": "Find and order gifts with live prices on the Snappy marketplace.",
+  "publisher": "Snappy",
+  "website": "https://agents.snappy.com/docs",
+  "url": "https://agents.snappy.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Snappy Marketplace MCP. Shop the Snappy Marketplace: live all-in prices, price match, secure checkout, orders and gifts."
+}

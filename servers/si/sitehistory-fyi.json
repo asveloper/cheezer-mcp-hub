@@ -1,0 +1,11 @@
+{
+  "name": "SiteHistory.fyi",
+  "description": "Daily page recordings: HTML, rendered page, screenshots and HAR per job run.",
+  "publisher": "franzenzenhofer",
+  "website": "https://www.sitehistory.fyi/",
+  "repository": "https://github.com/franzenzenhofer/sitehistory-integrations",
+  "url": "https://app.sitehistory.fyi/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

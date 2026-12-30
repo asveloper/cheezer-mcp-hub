@@ -1,0 +1,11 @@
+{
+  "name": "Polylane",
+  "description": "Investigate production issues: what changed, logs, metrics, dependencies and fixes in your stack.",
+  "publisher": "coreplanelabs",
+  "website": "https://polylane.com/developers/",
+  "repository": "https://github.com/coreplanelabs/skills",
+  "url": "https://mcp.polylane.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

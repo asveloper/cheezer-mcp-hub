@@ -1,0 +1,13 @@
+{
+  "name": "Agent-Native Calendar",
+  "description": "Manage the events of your Google Calendar and let others book time with you.",
+  "publisher": "Builder.io",
+  "website": "https://www.agent-native.com/apps/calendar",
+  "repository": "https://github.com/BuilderIO/agent-native",
+  "url": "https://calendar.agent-native.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Agent-Native Calendar. Agent-Native Google Calendar - manage events, sync, and public booking"
+}

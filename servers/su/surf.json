@@ -1,0 +1,11 @@
+{
+  "name": "Surf",
+  "description": "Read and build feeds from the open social web in Surf, an app by Flipboard.",
+  "publisher": "Flipboard",
+  "website": "https://surf.social/",
+  "url": "https://mcp.surf.social/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

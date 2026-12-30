@@ -1,0 +1,11 @@
+{
+  "name": "BoekenBase",
+  "description": "Search over 2 million Dutch books by description or ISBN and see what is new.",
+  "publisher": "BoekenBase",
+  "website": "https://boekenbase.nl/developers",
+  "url": "https://boekenbase.nl/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BoekenBase — Nederlandse boekencatalogus. Search the Dutch book catalog (2M+ titles, daily updates): natural language, ISBN, new releases."
+}

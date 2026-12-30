@@ -1,0 +1,10 @@
+{
+  "name": "InferEdge",
+  "description": "Work with the research collections of your investment team in InferEdge.",
+  "publisher": "InferEdge",
+  "website": "https://inferedge.com/",
+  "url": "https://mcp.inferedge.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

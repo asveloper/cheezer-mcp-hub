@@ -1,0 +1,11 @@
+{
+  "name": "Bland",
+  "description": "Set up an AI voice in Bland that answers and makes phone calls for your company.",
+  "publisher": "Bland",
+  "website": "https://bland.ai/",
+  "url": "https://api.bland.ai/v1/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

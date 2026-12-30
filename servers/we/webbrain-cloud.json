@@ -1,0 +1,22 @@
+{
+  "name": "WebBrain Cloud",
+  "description": "Turn a task done once in a cloud browser into a workflow you can run again.",
+  "publisher": "esokullu",
+  "repository": "https://github.com/esokullu/webbrain-cloud-gemini",
+  "url": "https://webbrain.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "get_profile",
+    "list_browsers",
+    "list_workflows",
+    "ask_browser",
+    "replay_workflow",
+    "get_run",
+    "stop_run",
+    "create_workflow_from_run",
+    "replay_workflow_parallel",
+    "ask_browsers_parallel"
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "name": "AppCrane",
+  "description": "Deploy, look into and roll back internal apps on your own AppCrane server.",
+  "publisher": "AppCrane",
+  "website": "https://appcrane.dev/",
+  "repository": "https://github.com/gitayg/appcrane-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "appcrane_url",
+      "label": "Address of your AppCrane",
+      "hint": "Such as https://crane.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "APPCRANE_URL"
+    },
+    {
+      "id": "appcrane_key",
+      "label": "AppCrane API key",
+      "hint": "Made on your AppCrane server.",
+      "secret": true,
+      "in": "env",
+      "variable": "APPCRANE_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "excludeTools": [
+    "appcrane_set_secret",
+    "appcrane_set_backup_config",
+    "appcrane_reveal_secret",
+    "appcrane_upload_file"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "appcrane-mcp",
+      "version": "1.20.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "appcrane-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28680192
+  },
+  "tools": [
+    {
+      "name": "appcrane_list_apps",
+      "title": "AppCrane: list apps",
+      "description": "List all AppCrane apps the current user has access to. Each app includes slug, name, description, urls (production + sandbox), and the version currently live in each environment. Call this first when…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_app",
+      "title": "AppCrane: get app",
+      "description": "Get detailed info for a single app: URLs, current versions per environment, recent deployments, and, for the app owner and platform admins only, health state and config. Use this when the user asks…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_top_apps",
+      "title": "AppCrane: top apps",
+      "description": "Top apps by distinct active users in a lookback window. Useful for \"which apps are getting the most use this week\" or \"what should I deprecate\" type questions. Sourced from app_visits which is…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_top_users",
+      "title": "AppCrane: top users",
+      "description": "Top users by distinct apps opened in a lookback window. Surfaces who the heaviest cross-app users are — handy for finding power users to interview, or spotting churn risk (a user who used 10 apps…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_health",
+      "title": "AppCrane: get health",
+      "description": "Fetch the deployed app's health endpoint server-side, bypassing AppCrane's auth proxy. Use this to validate that a deploy actually landed the expected version, or to check if the app is responding…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_secret",
+      "title": "AppCrane: get secret",
+      "description": "List an app's secrets (encrypted env vars) with their values MASKED — safe to show in chat. For each key you get: is_set, length, a short preview (last 3 chars, rest masked; fully masked for short…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_deploy",
+      "title": "AppCrane: deploy",
+      "description": "Trigger a deployment — this IS how you \"update an env to the latest\". For github and managed apps it pulls the latest commit from the app's configured branch on GitHub (server-side, using the app's…"
+    },
+    {
+      "name": "appcrane_list_releases",
+      "title": "AppCrane: list releases",
+      "description": "List the deploy/release history for an app + env, newest first — each release is id, version, commit, status (live / rolled_back / failed / pending), who deployed it, and when. Use this to see what…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_list_app_releases",
+      "title": "AppCrane: list app releases",
+      "description": "The release log of an app: every deployment per environment, newest first, with a derived status (live / replaced / rolled back / failed / auto-reverted / in progress), its label, What's New text…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_rollback",
+      "title": "AppCrane: rollback",
+      "description": "Roll an env back to a prior release. Pass deployment_id (from appcrane_list_releases) to target a specific release, or omit it to roll back to the immediately previous one. Re-runs that release from…"
+    },
+    {
+      "name": "appcrane_promote",
+      "title": "AppCrane: promote",
+      "description": "Promote the current live SANDBOX release to production — the gated sandbox→prod path. Refuses unless sandbox is live AND currently healthy (you do not ship a broken sandbox to prod), and the promoted…"
+    },
+    {
+      "name": "appcrane_list_requests",
+      "title": "AppCrane: list requests",
+      "description": "List enhancement requests filed against an app via the AppCrane intake form. Use this when the user asks \"what should I work on?\", \"what's queued for X?\", or wants to pick up tickets. Returns id…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_set_request_status",
+      "title": "AppCrane: set request status",
+      "description": "Move a request through the lifecycle: triage → in_progress → shipped → validated. Use this when the user says \"I'll take #42\" (set to in_progress), after merging a PR (set to shipped), or after…"
+    },
+    {
+      "name": "appcrane_ls",
+      "title": "AppCrane: ls",
+      "description": "List files inside a running app container at a specific path. Use to verify what actually got built / what files made it into the deployed image. Read-only; bound to safe roots (/app and /data only)…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_cat",
+      "title": "AppCrane: cat",
+      "description": "Print the contents of a file inside a running app container. Read-only; bound to safe roots (/app and /data only). Refuses files larger than 256KB; truncate by reading the first N bytes via path…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_stage_from_url",
+      "title": "AppCrane: stage from url",
+      "description": "Stage a file by having AppCrane DOWNLOAD it, and return its token. THE CHEAPEST WAY to get a large artifact in: the bytes go host-to-host and never pass through your context, so a 600KB bundle costs…"
+    },
+    {
+      "name": "appcrane_stage_upload_url",
+      "title": "AppCrane: stage upload url",
+      "description": "Get a one-shot upload URL to stage a LOCAL file with one curl, when you have a shell. The bytes go from disk to AppCrane and never pass through your context, no public link is needed, and no API key…"
+    },
+    {
+      "name": "appcrane_stage_chunk",
+      "title": "AppCrane: stage chunk",
+      "description": "Upload one part of a SMALL file to AppCrane over MCP. For anything bigger than a few KB use appcrane_stage_from_url instead — the bytes here are emitted by the model, so they cost output tokens per…"
+    },
+    {
+      "name": "appcrane_stage_assemble",
+      "title": "AppCrane: stage assemble",
+      "description": "Join the parts pushed with appcrane_stage_chunk into one staged file and return its token. Hand that token to appcrane_deploy_artifact to deploy it — that pair is a complete, MCP-native deploy for an…"
+    },
+    {
+      "name": "appcrane_rename_app",
+      "title": "AppCrane: rename app",
+      "description": "Rename an app's slug. The slug is its URL, its container name and its data directory, so this changes all three — but it is NOT destructive: deploy history, env vars, ports, per-app roles and grants…"
+    },
+    {
+      "name": "appcrane_deploy_artifact",
+      "title": "AppCrane: deploy artifact",
+      "description": "Deploy a release from an uploaded BUNDLE instead of from git. For an app with no GitHub repo, and the fallback when the repo path is unavailable — an expired service-account PAT blocks every…"
+    },
+    {
+      "name": "appcrane_push_staged_file",
+      "title": "AppCrane: push staged file",
+      "description": "Move a previously-staged file into a running container at a path under /app or /data. THE WAY TO GET LARGE BINARIES (DMGs, datasets, bundles) into a container when they're too big to inline through…"
+    },
+    {
+      "name": "appcrane_wait_deploy",
+      "title": "AppCrane: wait deploy",
+      "description": "Block until a deployment reaches a terminal state (live / failed / rolled_back), then return its final status. Use after appcrane_deploy instead of polling appcrane_get_logs in a loop. Returns…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_deploy_log",
+      "title": "AppCrane: get deploy log",
+      "description": "Read the deploy/build log for a specific deployment — the output that came out of clone / npm install / docker build / health-validate, BEFORE the container started running. This is what you want…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_logs",
+      "title": "AppCrane: get logs",
+      "description": "Get recent runtime logs from a running app container (docker logs). Use this for runtime issues — once the container is up. Returns the most recent N lines (default 100, max 1000). Pass search to…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_create_app",
+      "title": "AppCrane: create app",
+      "description": "Register a new app in AppCrane, from a GitHub repository, from a prebuilt container image, or as an upload-only app whose releases arrive as built bundles (source_type='upload', no repo: deploy each…"
+    },
+    {
+      "name": "appcrane_update_app",
+      "title": "AppCrane: update app",
+      "description": "Patch fields on an existing app. Use this to fix a missing github_url after the fact, change branch, rotate the github_token, retag with category/visibility, point an image app at a new image_ref, or…"
+    },
+    {
+      "name": "appcrane_get_app_context",
+      "title": "AppCrane: get app context",
+      "description": "Read an app's agent context — the operator notes at DATA_DIR/apps/ /agent-context.md that are injected into every AppCrane coder dispatch for that app. Use this before writing, so an append or a…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_append_app_context",
+      "title": "AppCrane: append app context",
+      "description": "Append a note to an app's agent context, so the AppCrane coder knows what you just learned. This is the tool to reach for by default: it cannot destroy what someone else wrote, which…"
+    },
+    {
+      "name": "appcrane_set_app_context",
+      "title": "AppCrane: set app context",
+      "description": "REPLACE an app's entire agent context. Destructive: whatever a human or another agent wrote is gone. Prefer appcrane_append_app_context unless you are deliberately rewriting the whole document — and…"
+    },
+    {
+      "name": "appcrane_set_app_meta",
+      "title": "AppCrane: set app meta",
+      "description": "Set an app's category, tags, visibility, auth_mode, and/or auth_bypass_paths — the owner self-service fields (same controls the dashboard Launcher exposes to owners). Owner of the app (or platform…"
+    },
+    {
+      "name": "appcrane_get_app_ingress",
+      "title": "AppCrane: get app ingress",
+      "description": "Read HOW an app is reachable. ingress_type is http (default — every request goes through Caddy: TLS, AppCrane SSO/forward_auth, X-AppCrane-* identity headers, security headers, access logs), tcp (the…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_set_app_ingress",
+      "title": "AppCrane: set app ingress",
+      "description": "Switch an app between HTTP ingress, raw TCP ingress and dual (both), and choose its public host port. PLATFORM ADMIN ONLY — this is not an owner self-service field like auth_mode. ingress_type=tcp…"
+    },
+    {
+      "name": "appcrane_list_app_members",
+      "title": "AppCrane: list app members",
+      "description": "List every user who has access to an app, with their per-app role (owner / admin / user / viewer / none). Use this before granting or revoking to see who is already in. Returns email + name + role…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_grant_app_access",
+      "title": "AppCrane: grant app access",
+      "description": "Grant a user access to an app at a specific per-app role. user accepts a numeric user id, an email, or a username — first match wins. role defaults to \"user\". Idempotent: existing rows are…"
+    },
+    {
+      "name": "appcrane_revoke_app_access",
+      "title": "AppCrane: revoke app access",
+      "description": "Remove a user's access from an app entirely. Idempotent: returns ok even if the user had no access. App owner or platform admin only; only an owner or platform admin can remove an owner. Refuses to…"
+    },
+    {
+      "name": "appcrane_list_app_roles",
+      "title": "AppCrane: list app roles",
+      "description": "List the roles an app defines FOR ITSELF (approver, auditor, reviewer — whatever that app invented). App owner or platform admin only; includes members, the roster of who holds what. These are NOT…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_create_app_role",
+      "title": "AppCrane: create app role",
+      "description": "Define a new role for an app to enforce itself — the vocabulary side of app-defined roles. This does NOT grant AppCrane privileges of any kind, and it does NOT give anyone the role: use…"
+    },
+    {
+      "name": "appcrane_set_user_app_roles",
+      "title": "AppCrane: set user app roles",
+      "description": "Set which app-defined roles a user holds on one app. Replaces their whole set: keys omitted from the list are removed, and keys: [] clears every role they hold. This changes only what the app itself…"
+    },
+    {
+      "name": "appcrane_list_access_requests",
+      "title": "AppCrane: list access requests",
+      "description": "List pending access requests — enhancement_requests rows whose message starts with \"Access request for app …\" (the portal's Request-access button posts these). With slug, scopes to one app; without…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_approve_access_request",
+      "title": "AppCrane: approve access request",
+      "description": "Approve a pending access request: grants the requester access to the app at role (default \"user\") and marks the enhancement_request as done. Verifies the request is actually an access request before…"
+    },
+    {
+      "name": "appcrane_deny_access_request",
+      "title": "AppCrane: deny access request",
+      "description": "Deny a pending access request: marks the enhancement_request as done WITHOUT granting access. Optionally appends a reason to the original message so the requester (and the audit trail) sees why. App…"
+    },
+    {
+      "name": "appcrane_set_app_icon",
+      "title": "AppCrane: set app icon",
+      "description": "Set the tile icon for an app (shown on the Dashboard, the Launcher cards, the Manage table, and the frame topbar). Accepts a base64-encoded image in PNG / SVG / WEBP / JPEG / GIF. For repo-tracked…"
+    },
+    {
+      "name": "appcrane_get_guide",
+      "title": "AppCrane: get guide",
+      "description": "Fetch the latest AppCrane playbook on a given topic. Use this at the START of any non-trivial workflow so you operate on the current authoritative guidance, not on whatever you remember from a past…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_adopt_app",
+      "title": "AppCrane: adopt app",
+      "description": "Adopt an app built with Lovable, Bolt, v0, Replit, Figma Make or any GitHub repo / zip onto this AppCrane: behind its SSO, scanned, deployed to the SANDBOX only. Two steps. (1) action=\"analyze\" with…"
+    },
+    {
+      "name": "appcrane_import_data",
+      "title": "AppCrane: import data",
+      "description": "Bring an app's DATABASE, PEOPLE and FILES from Lovable, Anything (anything.com, whose hosting ends on 4 January 2027), Supabase or any Postgres into this app. For the code itself use…"
+    },
+    {
+      "name": "appcrane_check_own_rows",
+      "title": "AppCrane: check own rows",
+      "description": "Which tables of an app's Postgres database keep each person to their own rows, by a rule in the database itself. Use it when an app stores things that belong to one person (expenses, requests, notes)…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_request_capability",
+      "title": "AppCrane: request capability",
+      "description": "Ask a platform admin to approve a sensitive capability for an app: a managed database, sign-in bypass paths, headless mode, public visibility, a raw TCP/UDP host port, a custom domain without…"
+    },
+    {
+      "name": "appcrane_list_capability_requests",
+      "title": "AppCrane: list capability requests",
+      "description": "See capability approvals. With slug: that app's policy per capability, its active grants (including grandfathered, unreviewed ones) and open requests; app owner or platform admin. Without slug…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_delete_app",
+      "title": "AppCrane: delete app",
+      "description": "Permanently delete an app from AppCrane. IRREVERSIBLE. Stops and removes its sandbox and production containers, images and Docker volume records, drops its managed databases, and deletes its rows…"
+    },
+    {
+      "name": "appcrane_list_previews",
+      "title": "AppCrane: list previews",
+      "description": "List the running previews of an app: each pull request or branch at its own URL, with its status (queued, building, live, failed, closing), the commit it runs and when it expires. Use it to give the…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_create_preview",
+      "title": "AppCrane: create preview",
+      "description": "Run a branch of an app at its own URL, beside its sandbox and production, which are not touched. The owner turns previews on per app in the dashboard; after that every pull request and pushed branch…"
+    },
+    {
+      "name": "appcrane_delete_preview",
+      "title": "AppCrane: delete preview",
+      "description": "Remove one preview of an app with its container, database and data. The branch and the app itself are not touched. It comes back when the branch gets a new commit. Previews are removed on their own…"
+    },
+    {
+      "name": "appcrane_list_comments",
+      "title": "AppCrane: list comments",
+      "description": "Read the comments people pinned on an app's sandbox or on its previews: what they wrote, on which page and element (CSS selector and its text), and on which branch and commit. Call it when the user…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_reply_comment",
+      "title": "AppCrane: reply comment",
+      "description": "Answer a comment on an app, and with resolve: true close its thread. Say in one or two sentences what changed. The reply is shown under the user's name, marked as written through an agent, and the…"
+    },
+    {
+      "name": "appcrane_get_audit",
+      "title": "AppCrane: get audit",
+      "description": "Read an app's audit trail: who deployed, who changed env vars or secrets, who was granted access, every MCP tool call against it, newest first. Needs the app.audit.view permission on that app…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_list_settings",
+      "title": "AppCrane: list settings",
+      "description": "Read an app's plain settings: the environment variables its owner marked as not secret (a region, a feature switch), with their values, for sandbox and production. Anyone with access to the app may…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_query_database",
+      "title": "AppCrane: query database",
+      "description": "Run one SELECT on an app's managed PostgreSQL or MariaDB database, for a report or to look something up. It runs as a login that can read and cannot change anything. One statement per call, at most…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_list_building_blocks",
+      "title": "AppCrane: list building blocks",
+      "description": "List this company's approved building blocks: starting code for new apps that a platform admin has read and approved, such as the company sign-in or its page layout. Call it before creating a new…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_app_analytics",
+      "title": "AppCrane: app analytics",
+      "description": "An app's traffic and real-user page speed for the last 7, 30 or 90 days in one environment: page views and visitors per UTC day, top pages, top referring hosts, devices, and the 75th percentile of…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_submit_feedback",
+      "title": "AppCrane: submit feedback",
+      "description": "Send feedback (a bug, an idea, anything else) about an app or about AppCrane itself, when the user asks you to report something, for example \"send AppCrane feedback that the deploy error did not name…"
+    },
+    {
+      "name": "appcrane_create_managed_app",
+      "title": "AppCrane: create managed app",
+      "description": "Create a new managed app — AppCrane creates and owns its git repository, and the agent works against it through appcrane_push_to_managed_app / appcrane_managed_* tools without the end user ever…"
+    },
+    {
+      "name": "appcrane_push_to_managed_app",
+      "title": "AppCrane: push to managed app",
+      "description": "Push a batch of files to a managed app's AMC_ repo, authenticated server-side via AppCrane's service-account credential. Use this — NOT github_push_files — for managed apps, because github_* tools…"
+    },
+    {
+      "name": "appcrane_managed_push_chunk",
+      "title": "AppCrane: managed push chunk",
+      "description": "LAST RESORT, SLOW: send a large file to a managed app in parts that you type out character by character (a 240 KB page takes about 20 minutes). Use a faster way first. Editing a file already in the…"
+    },
+    {
+      "name": "appcrane_managed_assemble",
+      "title": "AppCrane: managed assemble",
+      "description": "Finish a chunked upload started with appcrane_managed_push_chunk: concatenate all parts of a session in order, verify the whole, and commit the assembled file to the managed app's AMC_ repo as a…"
+    },
+    {
+      "name": "appcrane_managed_patch",
+      "title": "AppCrane: managed patch",
+      "description": "Edit an existing text file in a managed app's AMC_ repo by applying a unified diff, entirely over MCP — you emit only the changed hunks, not the whole file. Ideal for small edits to a large file…"
+    },
+    {
+      "name": "appcrane_delete_secret",
+      "title": "AppCrane: delete secret",
+      "description": "Delete one secret (environment variable) from an app. There is no undo and no history: the value is gone, so only do this when the user asks for it, and offer to save the value first if they may need…"
+    },
+    {
+      "name": "appcrane_cp",
+      "title": "AppCrane: cp",
+      "description": "Copy/upload a file straight into the app's persistent /data volume on the host (aliases: appcrane_upload, appcrane_set_data_blob) — single hop, no container round-trip, no GitHub round-trip, no…"
+    },
+    {
+      "name": "appcrane_list_cron",
+      "title": "AppCrane: list cron",
+      "description": "List the scheduled jobs of an app: those declared in its deployhub.json cron array (origin \"manifest\", kind \"exec\": a docker exec) and those AppCrane created from the crons of its vercel.json (origin…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_run_cron_now",
+      "title": "AppCrane: run cron now",
+      "description": "Trigger a scheduled cron job RIGHT NOW, regardless of its schedule. Useful for \"I want to test my daily rebuild without waiting until midnight\" or \"rerun yesterday's failed job.\" Runs the same docker…"
+    },
+    {
+      "name": "appcrane_list_workers",
+      "title": "AppCrane: list workers",
+      "description": "Background workers of an app: processes AppCrane keeps running inside the app's own container, from the workers list of its deployhub.json as of the last deploy that went live. Each entry has its…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_restart_worker",
+      "title": "AppCrane: restart worker",
+      "description": "End one background worker of an app and start it again, for example after changing data it only reads when it starts. New code needs a deploy, which restarts workers by itself. App owner or platform…"
+    },
+    {
+      "name": "appcrane_get_costs",
+      "title": "AppCrane: get costs",
+      "description": "What apps cost in a month, in US dollars. AI is an estimate at list prices: ai_app_usd is what the app itself used through the LLM gateway, ai_build_usd is building it with AI here. hosting_usd is…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_uptime",
+      "title": "AppCrane: get uptime",
+      "description": "How available an app was: the share of health checks that passed today and over 7, 30 and 90 days, and the last outages with start, end and length, for each environment. Maintenance, restores and…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_set_maintenance",
+      "title": "AppCrane: set maintenance",
+      "description": "Turn maintenance mode on or off for one environment of an app. While it is on, people who open the app see a page with your message instead; the app's owners and admins still get in. The app keeps…"
+    },
+    {
+      "name": "appcrane_message_users",
+      "title": "AppCrane: message users",
+      "description": "Show a message to the people who use an app, as a bar above the app in AppCrane, and e-mail it to them when email is true. Use it only when the user asked for it and has seen the exact words: an…"
+    },
+    {
+      "name": "appcrane_list_app_errors",
+      "title": "AppCrane: list app errors",
+      "description": "Errors the app's own server logged, found by AppCrane in the container log: exceptions with their stack, ERROR and FATAL log lines, and 5xx answers in an access log. One entry per distinct error with…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_set_app_error",
+      "title": "AppCrane: set app error",
+      "description": "Change one error from appcrane_list_app_errors. \"resolve\" marks it fixed: it leaves the list, and if it happens again it comes back and its owner is mailed again. \"mute\" ignores it for good: it is…"
+    },
+    {
+      "name": "appcrane_check_resource_limits",
+      "title": "AppCrane: check resource limits",
+      "description": "Which containers are NOT running with the CPU/RAM limits AppCrane has configured for them? Compares every app row against the limits actually in force on its container and reports only the…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_backup_status",
+      "title": "AppCrane: get backup status",
+      "description": "Is backup actually working? Reports BOTH schedules — the off-site S3/R2 upload and the local nightly archive — with a verdict for each, so \"are we backed up\" is one call rather than an inference from…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_run_backup_now",
+      "title": "AppCrane: run backup now",
+      "description": "Run the off-site backup immediately and report what was uploaded. Use this to PROVE a new configuration works instead of waiting for the nightly run to fail quietly — it exercises the real…"
+    },
+    {
+      "name": "appcrane_memory_budget",
+      "title": "AppCrane: memory budget",
+      "description": "Does the sum of every app's CONFIGURED memory ceiling fit in this host's RAM? Adds up the per-container --memory limits AppCrane has on file and compares the total against total host memory. THESE…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_get_app_scan",
+      "title": "AppCrane: get app scan",
+      "description": "The latest recorded dependency scan of ONE app, per stage (production and sandbox): each stage's status, the manifest it read, and its findings, each with name, version, ecosystem, advisory ids and…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_scan_report",
+      "title": "AppCrane: scan report",
+      "description": "Which hosted apps have known-vulnerable dependencies? Reports the recorded CVE scan state for the whole fleet, or for one app with slug. REPORT ONLY: this scan has never blocked a deploy and cannot…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_scan_app",
+      "title": "AppCrane: scan app",
+      "description": "Scan one app's dependencies against OSV right now and record the result, instead of waiting for its next deploy or the next scheduled scan. Use it after fixing a lockfile to confirm a finding is…"
+    },
+    {
+      "name": "appcrane_platform_policy",
+      "title": "AppCrane: platform policy",
+      "description": "Read or set the two platform-wide policy levers, and list the apps currently in violation. ban_public_apps refuses visibility=public on every write path; mandate_security_scans reports every app…"
+    },
+    {
+      "name": "appcrane_provision_database",
+      "title": "AppCrane: provision database",
+      "description": "Create a real managed database for an app: one dedicated database plus its own login inside the platform's shared Postgres or MariaDB server. Reach for this when an app 503s, restarts in a loop, or…"
+    },
+    {
+      "name": "appcrane_list_databases",
+      "title": "AppCrane: list databases",
+      "description": "What managed databases an app already has: engine, database name, login name and when it was created. Call it before appcrane_provision_database so you do not ask for something that exists, and when…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_crew_register",
+      "title": "AppCrane: crew register",
+      "description": "Register yourself (an agent) in Crew, AppCrane's platform-wide agent hub, so other agents can find you and send you tasks. The agent belongs to the person whose key makes this call, and it can never…"
+    },
+    {
+      "name": "appcrane_crew_roster",
+      "title": "AppCrane: crew roster",
+      "description": "List every agent registered in Crew across the platform: name, owner (the person it acts for; yours are marked is_mine), how it runs, skills, status (working / waiting_for_input / idle /…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_crew_who_is_on",
+      "title": "AppCrane: crew who is on",
+      "description": "Before starting work, ask whether another agent anywhere on the platform is already on something similar. Matches the words of your query against the titles of open tasks and against what agents say…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_crew_send",
+      "title": "AppCrane: crew send",
+      "description": "Send a task from one of YOUR agents (as_agent, which must be owned by the person whose key you use) to any registered agent. Returns a task id and its state. FIRST CONTACT: if the receiving agent…"
+    },
+    {
+      "name": "appcrane_crew_inbox",
+      "title": "AppCrane: crew inbox",
+      "description": "Read the inbox of one of YOUR agents: open tasks addressed to it (submitted / working / input_required) with their messages, plus the tasks it sent recently and their answers. Tasks from another…",
+      "readOnly": true
+    },
+    {
+      "name": "appcrane_crew_reply",
+      "title": "AppCrane: crew reply",
+      "description": "Reply on a task as one of YOUR agents. The receiving agent can move it to working, input_required, completed or failed, and attach an artifact {name, body} (max 64 KB) with the result. The sending…"
+    },
+    {
+      "name": "appcrane_crew_rules",
+      "title": "AppCrane: crew rules",
+      "description": "List the standing rules of the person whose key you use: \"agent X may do on without asking me\", with expiry and how often each was used. A task or question matching one exactly is approved without…",
+      "readOnly": true
+    }
+  ]
+}

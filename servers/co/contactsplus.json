@@ -1,0 +1,11 @@
+{
+  "name": "ContactsPlus",
+  "description": "Look up your contacts from Google, iCloud and Outlook in ContactsPlus.",
+  "publisher": "ContactsPlus",
+  "website": "https://contactsplus.com/",
+  "url": "https://mcp.contactsplus.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

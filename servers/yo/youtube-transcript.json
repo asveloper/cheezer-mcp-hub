@@ -1,0 +1,11 @@
+{
+  "name": "YouTube Transcript",
+  "description": "Get the transcript of a YouTube video by its link.",
+  "publisher": "youtube-transcript.io",
+  "website": "https://www.youtube-transcript.io/",
+  "url": "https://www.youtube-transcript.io/api/mcp/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "YouTube Transcript. Fetch the transcript of any YouTube video by URL or ID, with its title, channel and language."
+}

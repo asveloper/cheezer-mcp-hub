@@ -1,0 +1,11 @@
+{
+  "name": "Solta",
+  "description": "Publish an HTML or React file, folder or PDF as a site with its own link, and update it.",
+  "publisher": "concealed",
+  "website": "https://solta.now/",
+  "repository": "https://github.com/concealed/solta-mcp",
+  "url": "https://mcp.solta.now/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

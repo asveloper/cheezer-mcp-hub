@@ -1,0 +1,11 @@
+{
+  "name": "LikeRemote",
+  "description": "Search open jobs from employers' own career pages and see which fit you.",
+  "publisher": "LikeRemote",
+  "website": "https://likeremote.com/support",
+  "url": "https://likeremote.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "LikeRemote. Search open jobs from employers' own career pages, and see which ones fit your skills and why."
+}

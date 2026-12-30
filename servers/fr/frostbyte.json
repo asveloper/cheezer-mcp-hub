@@ -1,0 +1,24 @@
+{
+  "name": "Frostbyte",
+  "description": "Keep track of the tasks of a software project with your team in Frostbyte.",
+  "publisher": "Frostbyte",
+  "website": "https://getfrostbyte.dev/",
+  "url": "https://getfrostbyte.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Frostbyte API key",
+      "hint": "Token from getfrostbyte.dev Settings Connections Connect your agent.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Frostbyte. Simple project tracker for building software with your team and your agents.. project management, to-do lists, todo"
+}

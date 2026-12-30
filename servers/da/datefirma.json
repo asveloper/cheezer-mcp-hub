@@ -1,0 +1,10 @@
+{
+  "name": "DateFirma",
+  "description": "Look up companies in Romania with their address, VAT status and yearly figures at DateFirma.",
+  "publisher": "DateFirma",
+  "website": "https://datefirma.ro/",
+  "url": "https://mcp.datefirma.ro/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

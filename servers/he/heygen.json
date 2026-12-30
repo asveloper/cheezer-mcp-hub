@@ -1,0 +1,11 @@
+{
+  "name": "HeyGen",
+  "description": "Make videos with avatars and voices in HeyGen and manage them.",
+  "publisher": "HeyGen",
+  "website": "https://heygen.com/",
+  "url": "https://mcp.heygen.com/mcp/v1/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

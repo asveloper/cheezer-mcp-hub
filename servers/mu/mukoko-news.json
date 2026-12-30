@@ -1,0 +1,12 @@
+{
+  "name": "Mukoko News",
+  "description": "Read news from all over Africa with briefings and trends.",
+  "publisher": "Mukoko",
+  "website": "https://news.mukoko.com/",
+  "repository": "https://github.com/mukoko-dev/mukoko-news-gateway",
+  "url": "https://news.mukoko.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Mukoko News. Pan-African news & analytics across Africa: briefings, trends, and inline full-article reading."
+}

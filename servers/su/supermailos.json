@@ -1,0 +1,11 @@
+{
+  "name": "SuperMailOS",
+  "description": "Read, search, organize, draft and send business email from your SuperMailOS mailboxes.",
+  "publisher": "SuperMailOS",
+  "website": "https://supermailos.com/",
+  "repository": "https://github.com/SuperMailOS/plugin",
+  "url": "https://supermailos.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

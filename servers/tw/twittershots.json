@@ -1,0 +1,10 @@
+{
+  "name": "TwitterShots",
+  "description": "Turn a post on X into a picture you can share with TwitterShots.",
+  "publisher": "TwitterShots",
+  "website": "https://twittershots.com/",
+  "url": "https://mcp.twittershots.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

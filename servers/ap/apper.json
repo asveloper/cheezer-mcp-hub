@@ -1,0 +1,12 @@
+{
+  "name": "Apper",
+  "description": "Describe an app, have Apper build it and change it later in the chat.",
+  "publisher": "Apper",
+  "website": "https://apper.io/",
+  "repository": "https://github.com/apperhq/mcp",
+  "url": "https://mcp.apper.io/v1.1/connect",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Apper MCP Connector. Build and update complete applications in Apper through AI assistants using MCP."
+}

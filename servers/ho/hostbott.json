@@ -1,0 +1,10 @@
+{
+  "name": "HostBott",
+  "description": "Look up your websites, domains, mail and bills at the Swiss web host HostBott. It only reads.",
+  "publisher": "HostBott",
+  "website": "https://hostbott.ch/",
+  "url": "https://mcp.hostbott.ch/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

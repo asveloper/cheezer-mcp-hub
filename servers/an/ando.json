@@ -1,0 +1,11 @@
+{
+  "name": "Ando",
+  "description": "Team messaging for people and AI agents. Read, search, and send messages in Ando.",
+  "publisher": "Ando-Corporation",
+  "website": "https://ando.so/",
+  "repository": "https://github.com/Ando-Corporation/ando-gemini-plugin",
+  "url": "https://mcp.ando.so/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

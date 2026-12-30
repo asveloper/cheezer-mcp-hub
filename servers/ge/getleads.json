@@ -1,0 +1,11 @@
+{
+  "name": "GetLeads",
+  "description": "Search and export 509M+ B2B contacts and 17.8M+ companies with work emails and phones.",
+  "publisher": "pitchlane-video",
+  "website": "https://www.getleads.io/",
+  "repository": "https://github.com/pitchlane-video/leadgen-skills",
+  "url": "https://app.getleads.io/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 2
+}

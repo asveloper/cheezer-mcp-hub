@@ -1,0 +1,11 @@
+{
+  "name": "AccurateScribe",
+  "description": "Turn audio and video into text in more than 100 languages with AccurateScribe.",
+  "publisher": "AccurateScribe",
+  "website": "https://accuratescribe.ai/",
+  "url": "https://mcp.accuratescribe.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

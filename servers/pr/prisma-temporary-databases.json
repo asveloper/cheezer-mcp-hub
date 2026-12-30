@@ -1,0 +1,13 @@
+{
+  "name": "Prisma Temporary Databases",
+  "description": "Get a Postgres database for a while without an account, and keep it with a Prisma account.",
+  "publisher": "Prisma",
+  "website": "https://create-db.prisma.io/",
+  "repository": "https://github.com/prisma/create-db",
+  "url": "https://create-db.prisma.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "create-db for Prisma Postgres. Temporary Prisma Postgres databases with no account. Claim with a free Prisma account to keep one."
+}

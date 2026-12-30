@@ -1,0 +1,166 @@
+{
+  "name": "TwelveLabs",
+  "description": "Index videos with TwelveLabs, then search inside them and have scenes described, summed up or turned into chapters.",
+  "publisher": "TwelveLabs",
+  "website": "https://www.twelvelabs.io/",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "twelvelabs_api_key",
+      "label": "TwelveLabs API key",
+      "hint": "At playground.twelvelabs.io, under API keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "TWELVELABS_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "twelvelabs-mcp",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "twelvelabs-mcp-stdio",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 73089024
+  },
+  "tools": [
+    {
+      "name": "create-index",
+      "title": "Create a Twelvelabs Video Index",
+      "description": "Create a new twelvelabs video index. An index is a basic unit for organizing and storing video data consisting of video embeddings and metadata. Indexes facilitate information retrieval and…"
+    },
+    {
+      "name": "list-indexes",
+      "title": "List Twelvelabs Video Indexes",
+      "description": "List all twelvelabs video indexes.",
+      "readOnly": true
+    },
+    {
+      "name": "delete-index",
+      "title": "Delete a Twelvelabs Video Index",
+      "description": "Delete a twelvelabs video index"
+    },
+    {
+      "name": "start-video-indexing-task",
+      "title": "Index a video into a Twelvelabs Video Index",
+      "description": "Start a twelvelabs video indexing task. This will allow the video to be used by the embedding model and searched in natural language. If no indexId is provided, we will add the video to the default…"
+    },
+    {
+      "name": "get-video-indexing-tasks",
+      "title": "Get the status of Twelvelabs Video Indexing Tasks",
+      "description": "Legacy. Prefer get-indexed-asset for new code (it uses TL's current /indexes/{id}/indexed-assets endpoint and is forward-compatible). This tool calls TL's deprecated /tasks endpoint, which still…",
+      "readOnly": true
+    },
+    {
+      "name": "get-indexed-asset",
+      "title": "Get an indexed asset (new flow)",
+      "description": "Retrieve an indexed asset by (indexId, indexedAssetId) — returns its status, system metadata, and optional embeddings/transcription. Prefer this tool over the legacy get-video-indexing-tasks. It uses…",
+      "readOnly": true
+    },
+    {
+      "name": "list-videos",
+      "title": "List Twelvelabs Video Indexes",
+      "description": "List all videos in a twelvelabs video index. If you don't provide an indexId, we will use the default index. This tool will return for each video of the index: - the videoId: needed for video…",
+      "readOnly": true
+    },
+    {
+      "name": "search",
+      "title": "Search in all videos in a Twelvelabs Video Index",
+      "description": "Search in twelvelabs videos using natural language descriptions. The twelvelabs platform interprets your query to find matching content based on visual elements, actions, sounds, and on-screen text…",
+      "readOnly": true
+    },
+    {
+      "name": "create-entity-collection",
+      "title": "Create Entity Collection",
+      "description": "Create a new entity collection. Entity collections group related entities (people or objects) for entity search. For example, create a collection per sports team or film cast. Requires Marengo 3.0."
+    },
+    {
+      "name": "list-entity-collections",
+      "title": "List Entity Collections",
+      "description": "List all entity collections. Entity collections contain entities (people/objects) used for entity search.",
+      "readOnly": true
+    },
+    {
+      "name": "delete-entity-collection",
+      "title": "Delete Entity Collection",
+      "description": "Delete an entity collection and all its entities."
+    },
+    {
+      "name": "create-asset",
+      "title": "Create Asset (Image or Video)",
+      "description": "Upload an image or video file as a TwelveLabs asset. Assets are reference files used by other tools: - Image assets → reference images for entities (see create-entity). - Video assets → input to…"
+    },
+    {
+      "name": "delete-asset",
+      "title": "Delete Asset",
+      "description": "Delete an asset (image or video) by ID. By default, the request is rejected if any indexed video references the asset; pass force=true to delete anyway (the platform will unlink any entity…"
+    },
+    {
+      "name": "create-entity",
+      "title": "Create Entity",
+      "description": "Create an entity within a collection. An entity represents a specific person or object you want to find in videos. You must provide at least one image asset ID (created via create-asset with an image…"
+    },
+    {
+      "name": "list-entities",
+      "title": "List Entities in Collection",
+      "description": "List all entities in an entity collection.",
+      "readOnly": true
+    },
+    {
+      "name": "delete-entity",
+      "title": "Delete Entity",
+      "description": "Delete an entity from a collection."
+    },
+    {
+      "name": "start-video-embeddings-task",
+      "title": "Start a twelvelabs video embeddings task",
+      "description": "Start a new twelvelabs video embeddings task that uploads a video to the platform and creates one or multiple video embeddings."
+    },
+    {
+      "name": "get-video-embeddings-tasks",
+      "title": "Get details about Twelvelabs Video Embeddings Tasks",
+      "description": "Get details about video embeddings tasks. If you provide a taskId, we will return details (including the status) of that task. If not we will return the details of the latest 10 embeddings tasks that…",
+      "readOnly": true
+    },
+    {
+      "name": "retrieve-video-embeddings",
+      "title": "Retrieve video embeddings of a ready twelvelabs video embeddings task or from an indexed video",
+      "description": "Retrieves the video embeddings from a ready twelvelabs video embeddings task or from an indexed video.",
+      "readOnly": true
+    },
+    {
+      "name": "sync-analyse-video",
+      "title": "Synchronously analyse a video (Pegasus 1.2 default; 1.5 with extended features)",
+      "description": "Synchronously analyse a video and return the generated text (or structured JSON) inline. Input sources (provide exactly one): - videoId — pre-indexed video. Pegasus 1.2 only (legacy, kept for…"
+    },
+    {
+      "name": "async-analyse-video",
+      "title": "Asynchronously analyse a video (URL / asset / base64) with Pegasus 1.5 (default) or Pegasus 1.2",
+      "description": "Asynchronously analyse a video with Pegasus 1.5 (default). Takes a videoUrl, assetId, or base64Video directly — NO prior indexing required. Handles videos up to 2 hours; longer videos are rejected by…"
+    },
+    {
+      "name": "get-analyse-task",
+      "title": "Retrieve an async analyse task",
+      "description": "Retrieve the status and results of an async analyse task created via async-analyse-video. Call this repeatedly (every 5-10 seconds) after async-analyse-video until status is \"ready\" or \"failed\". When…",
+      "readOnly": true
+    },
+    {
+      "name": "list-analyse-tasks",
+      "title": "List async analyse tasks",
+      "description": "List async analyse tasks in your account, newest first. Supports pagination and filtering by status, source videoUrl, source assetId, or analysisMode. Returns a compact summary per task — use…",
+      "readOnly": true
+    },
+    {
+      "name": "delete-analyse-task",
+      "title": "Delete an async analyse task",
+      "description": "Delete an async analyse task by ID. Tasks that are still processing cannot be deleted — wait for them to finish or fail, or leave them alone (they expire server-side eventually)."
+    }
+  ]
+}

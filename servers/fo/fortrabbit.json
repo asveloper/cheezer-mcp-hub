@@ -1,0 +1,12 @@
+{
+  "name": "fortrabbit",
+  "description": "Look at your PHP apps on the host fortrabbit and set up new ones with their environments.",
+  "publisher": "fortrabbit",
+  "website": "https://www.fortrabbit.com/",
+  "url": "https://mcp.fortrabbit.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "fortrabbit. Read apps and environments, and create them, on the fortrabbit PHP hosting platform."
+}

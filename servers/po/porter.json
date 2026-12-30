@@ -1,0 +1,11 @@
+{
+  "name": "Porter",
+  "description": "Deploy and look after apps in your own AWS, Google or Azure cloud with Porter.",
+  "publisher": "Porter",
+  "website": "https://porter.run/",
+  "url": "https://mcp.porter.run/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

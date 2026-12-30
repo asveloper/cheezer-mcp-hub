@@ -1,0 +1,14 @@
+{
+  "name": "RocketReach",
+  "description": "Look up work emails and phone numbers of people and companies in RocketReach.",
+  "publisher": "RocketReach",
+  "website": "https://rocketreach.co/",
+  "repository": "https://github.com/rocketreach/rocketreach-mcp-plugin",
+  "url": "https://mcp.rocketreach.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 0,
+  "searchText": "RocketReach. Verified work emails and phones from 700M+ contacts"
+}

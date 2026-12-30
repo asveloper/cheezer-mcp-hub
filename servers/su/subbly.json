@@ -1,0 +1,11 @@
+{
+  "name": "Subbly",
+  "description": "Launch and run a subscription shop with its products, orders and subscribers in Subbly.",
+  "publisher": "Subbly",
+  "website": "https://www.subbly.co/",
+  "url": "https://mcp.subbly.dev/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

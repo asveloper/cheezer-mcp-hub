@@ -1,0 +1,13 @@
+{
+  "name": "Vulners",
+  "description": "Search known security flaws and check software and Linux packages for them on Vulners.",
+  "publisher": "Vulners",
+  "website": "https://vulners.com/",
+  "repository": "https://github.com/vulnersCom/vulners-mcp",
+  "url": "https://mcp.vulners.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "MCP server for the Vulners.com API"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "VEED",
+  "description": "Make videos of talking presenters with characters and voices of your choice in VEED.",
+  "publisher": "VEED",
+  "website": "https://veedstudio.github.io/",
+  "url": "https://www.veed.io/api/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "VEED AI Video Generator. Generate AI talking-head videos with custom characters and voices."
+}

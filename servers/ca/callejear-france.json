@@ -1,0 +1,11 @@
+{
+  "name": "Callejear France",
+  "description": "Look up streets in France: shops and services near them, stops, energy ratings and risks.",
+  "publisher": "Callejear",
+  "website": "https://callejear.fr/",
+  "url": "https://callejear.fr/api/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Callejear France. French street catalogue: IRIS amenities, stop places, DPE samples, commune risk families."
+}

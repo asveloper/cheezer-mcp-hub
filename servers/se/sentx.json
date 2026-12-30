@@ -1,0 +1,10 @@
+{
+  "name": "SentX",
+  "description": "Look up NFTs on the Hedera network, their prices and sales on SentX. It only reads.",
+  "publisher": "SentX",
+  "website": "https://sentx.io/",
+  "url": "https://mcp.sentx.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

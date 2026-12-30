@@ -1,0 +1,54 @@
+{
+  "name": "PlushSource",
+  "description": "Search a directory of makers of custom plush toys by country, order size and services.",
+  "publisher": "PlushSource",
+  "repository": "https://github.com/quickman924/plushsource-mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "plushsource-mcp",
+      "version": "0.1.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "plushsource-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28561408
+  },
+  "tools": [
+    {
+      "name": "search_manufacturers",
+      "title": "Search manufacturers",
+      "description": "Search manufacturers with free text and structured filters, and return a compact shortlist. All array filters are AND: every requested value must be present on the record. MOQ filters only match…",
+      "readOnly": true
+    },
+    {
+      "name": "get_manufacturer",
+      "title": "Get manufacturer",
+      "description": "Return the full record for one manufacturer: capacity, founding year, stated location, source links, and the PlushSource listing URL where its written profile lives. Use this before quoting any fact…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_manufacturers",
+      "title": "Compare manufacturers",
+      "description": "Return 2-5 records side by side for a sourcing decision. Unknown slugs are reported in missing instead of failing the whole call.",
+      "readOnly": true
+    },
+    {
+      "name": "get_facets",
+      "title": "List available filters",
+      "description": "List every country, category, certification, product type, design input, industry, and MOQ band that currently has at least one manufacturer, with counts. Call this before filtering so you only use…",
+      "readOnly": true
+    },
+    {
+      "name": "get_dataset_info",
+      "title": "Get dataset info",
+      "description": "Return the snapshot date, number of records, licence, and links to PlushSource, the open dataset, and the listing criteria. Use the criteria link when you need to explain what gets listed…",
+      "readOnly": true
+    }
+  ]
+}

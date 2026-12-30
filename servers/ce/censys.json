@@ -1,0 +1,11 @@
+{
+  "name": "Censys",
+  "description": "Look up servers, websites and certificates that are open to the internet, in Censys.",
+  "publisher": "Censys",
+  "website": "https://censys.io/",
+  "url": "https://mcp.platform.censys.io/platform/mcp/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

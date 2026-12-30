@@ -1,0 +1,11 @@
+{
+  "name": "Tickertape",
+  "description": "Look up Indian and U.S. shares and funds, see your portfolio and trade with Tickertape.",
+  "publisher": "Tickertape",
+  "website": "https://tickertape.in/",
+  "url": "https://mcp.tickertape.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

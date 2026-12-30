@@ -1,0 +1,11 @@
+{
+  "name": "RideMyPark",
+  "description": "Find skateparks, street spots and pumptracks near you on the map of RideMyPark.",
+  "publisher": "RideMyPark",
+  "website": "https://ridemypark.com/",
+  "url": "https://mcp.ridemypark.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "RideMyPark. Find or suggest skateparks, street spots, pumptracks, shops and events. 30,000+ rider spots."
+}

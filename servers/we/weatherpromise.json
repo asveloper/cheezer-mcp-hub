@@ -1,0 +1,10 @@
+{
+  "name": "WeatherPromise",
+  "description": "Get a price for a plan that pays you when it rains too much on your trip.",
+  "publisher": "WeatherPromise",
+  "website": "https://wepromise.tech/",
+  "url": "https://mcp.purchase.production.wepromise.tech/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true
+}

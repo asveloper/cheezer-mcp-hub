@@ -1,0 +1,10 @@
+{
+  "name": "Famepilot",
+  "description": "See the reviews of your company and what customers think, in Famepilot. It only reads.",
+  "publisher": "Famepilot",
+  "website": "https://famepilot.com/",
+  "url": "https://mcp.famepilot.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

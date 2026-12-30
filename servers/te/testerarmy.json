@@ -1,0 +1,13 @@
+{
+  "name": "TesterArmy",
+  "description": "Have your website or mobile app tried out the way a real user would before you release it.",
+  "publisher": "TesterArmy",
+  "website": "https://docs.tester.army/",
+  "repository": "https://github.com/e2e-inc/cli",
+  "url": "https://tester.army/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TesterArmy. Agents that test your web and mobile app like real users, on every pull request."
+}

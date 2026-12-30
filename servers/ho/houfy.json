@@ -1,0 +1,12 @@
+{
+  "name": "Houfy",
+  "description": "Find holiday homes to book directly with their owners on Houfy, or manage your own listing.",
+  "publisher": "Houfy",
+  "website": "https://houfy.com/",
+  "url": "https://mcp.houfy.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Atly",
+  "description": "Find places by what you want (work friendly, gluten free, great coffee), scored from real reviews.",
+  "publisher": "Atly",
+  "website": "https://agentic-api.atly.com/v2/docs",
+  "repository": "https://github.com/atlyai/atly-plugin",
+  "url": "https://agentic-api.atly.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

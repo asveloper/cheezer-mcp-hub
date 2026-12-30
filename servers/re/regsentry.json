@@ -1,0 +1,11 @@
+{
+  "name": "RegSentry",
+  "description": "See which trackers a website loads before a visitor agrees and how to fix that.",
+  "publisher": "RegSentry",
+  "website": "https://regsentry.com/agents",
+  "url": "https://regsentry.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RegSentry Website Tracking Inspector. Inspect authorized website tracking, compare consent observations, and get remediation guidance."
+}

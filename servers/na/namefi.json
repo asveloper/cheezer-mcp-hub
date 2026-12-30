@@ -1,0 +1,11 @@
+{
+  "name": "Namefi",
+  "description": "Search, buy and manage domains and their DNS records on Namefi.",
+  "publisher": "Namefi",
+  "website": "https://namefi.io/",
+  "url": "https://api.namefi.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Namefi. Search, buy, and manage domains, DNS records, orders, and NFSC balance on Namefi."
+}

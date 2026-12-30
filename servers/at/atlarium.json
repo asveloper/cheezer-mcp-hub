@@ -1,0 +1,12 @@
+{
+  "name": "Atlarium",
+  "description": "Look up which fish, plants and reptiles fit your aquarium or terrarium on Atlarium.",
+  "publisher": "Atlarium",
+  "website": "https://atlarium.bio/",
+  "repository": "https://github.com/techgardeners/atlarium-mcp",
+  "url": "https://mcp.atlarium.bio/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Atlarium Habitat Database. Structured habitat data and advisory tools for aquariums, marine tanks, terrariums and paludariums."
+}

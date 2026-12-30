@@ -1,0 +1,12 @@
+{
+  "name": "PokéItem",
+  "description": "Look up euro prices of Pokemon cards and sealed boxes and your own collection in PokéItem.",
+  "publisher": "PokéItem",
+  "website": "https://www.pokeitem.fr/en/assistant-ia",
+  "repository": "https://github.com/Pokeitem/pokeitem-mcp",
+  "url": "https://api.pokeitem.fr/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PokéItem. Pokémon TCG card and sealed product prices in EUR, deal checks, and your PokéItem binder."
+}

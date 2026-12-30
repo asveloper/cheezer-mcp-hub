@@ -1,0 +1,13 @@
+{
+  "name": "Etherscan",
+  "description": "Look up wallets, tokens, transactions, contracts and gas fees on more than 60 chains.",
+  "publisher": "Etherscan",
+  "website": "https://etherscan.io/",
+  "url": "https://mcp-keyless.etherscan.io/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["etherscan"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Etherscan. Read-only Etherscan V2 blockchain data: balances, transactions, transfers, tokens, contracts, logs."
+}

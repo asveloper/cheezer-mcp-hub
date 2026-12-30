@@ -1,0 +1,10 @@
+{
+  "name": "Reloop",
+  "description": "Send the email of your app through Reloop, run campaigns and look after its settings.",
+  "publisher": "Reloop",
+  "website": "https://reloop.sh/",
+  "url": "https://reloop.sh/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

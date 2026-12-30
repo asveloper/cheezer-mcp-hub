@@ -1,0 +1,11 @@
+{
+  "name": "VisualCI",
+  "description": "Visual and snapshot testing: review PDF, screenshot and snapshot diffs.",
+  "publisher": "DocSpring",
+  "website": "https://visualci.com/docs/agents/",
+  "repository": "https://github.com/DocSpring/visualci",
+  "url": "https://mcp.visualci.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 5
+}

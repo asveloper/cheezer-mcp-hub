@@ -1,0 +1,11 @@
+{
+  "name": "Gadget Security Check",
+  "description": "Security risk scores for gadgets from AliExpress, Amazon, Temu, eBay and more, with live CVE data.",
+  "publisher": "MosheHM",
+  "website": "https://gadget-security-check.vercel.app/",
+  "repository": "https://github.com/MosheHM/gadget-security-check",
+  "url": "https://gadget-security-check.vercel.app/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 1
+}

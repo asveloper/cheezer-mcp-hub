@@ -1,0 +1,13 @@
+{
+  "name": "MailSlurp",
+  "description": "Make test inboxes for email and SMS and check how your emails look and arrive.",
+  "publisher": "MailSlurp",
+  "website": "https://www.mailslurp.com/",
+  "repository": "https://github.com/mailslurp/mailslurp-mcp",
+  "url": "https://api.mailslurp.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MailSlurp. Email and SMS inboxes for AI agents, plus email rendering, inbox placement and sender warmup."
+}

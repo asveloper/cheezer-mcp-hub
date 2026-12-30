@@ -1,0 +1,13 @@
+{
+  "name": "Avalara Cross-Border",
+  "description": "Look up duty rates, trade limits and tariff rules for goods sold abroad in Avalara.",
+  "publisher": "Avalara",
+  "website": "https://developer.avalara.com/",
+  "repository": "https://github.com/avadev/mcp",
+  "url": "https://mcp.avalara.com/cross-border",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Avalara Cross-Border. Cross-border duty-rate and Trade & Tariff content lookups with product compliance and restrictions"
+}

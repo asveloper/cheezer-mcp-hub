@@ -1,0 +1,11 @@
+{
+  "name": "HypeStat",
+  "description": "Look up how many visitors a website may have, what it is worth and how it is built, on HypeStat.",
+  "publisher": "HypeStat",
+  "website": "https://hypestat.com/",
+  "url": "https://mcp.hypestat.com/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

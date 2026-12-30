@@ -1,0 +1,11 @@
+{
+  "name": "Symlink",
+  "description": "Look up U.S. weather, zip codes, holidays, car recalls, exchange rates and tides.",
+  "publisher": "Symlink",
+  "website": "https://symlink.online/api",
+  "url": "https://mcp.symlink.online/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Symlink Data API. US weather, ZIP, geocoding, holidays, VINs, recalls, FX rates, tides. Free key issued in-session."
+}

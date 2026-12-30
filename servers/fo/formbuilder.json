@@ -1,0 +1,12 @@
+{
+  "name": "FormBuilder",
+  "description": "Set up a form or survey in FormBuilder, put it online and look into the answers.",
+  "publisher": "FormBuilder",
+  "website": "https://formbuilder.com/developers",
+  "url": "https://api.formbuilder.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "FormBuilder. Build, preview, edit, publish and analyze forms and surveys; read responses and manage webhooks."
+}

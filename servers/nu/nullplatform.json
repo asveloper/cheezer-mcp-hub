@@ -1,0 +1,10 @@
+{
+  "name": "nullplatform",
+  "description": "Deploy and look after the apps of your company on nullplatform.",
+  "publisher": "nullplatform",
+  "website": "https://nullplatform.com/",
+  "url": "https://mcp.nullplatform.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

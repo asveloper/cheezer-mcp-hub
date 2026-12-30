@@ -1,0 +1,10 @@
+{
+  "name": "Spekit",
+  "description": "Look up your company's sales knowledge and training in Spekit. It only reads.",
+  "publisher": "Spekit",
+  "website": "https://spekit.co/",
+  "url": "https://mcp.spekit.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RxManager",
+  "description": "Look up what U.S. pharmacies pay for a drug and which drugs are short. It only reads.",
+  "publisher": "RxManager",
+  "website": "https://rxmanager.ai/",
+  "url": "https://mcp.rxmanager.ai/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Live US drug acquisition costs (CMS NADAC) for AI assistants. Free, no auth, weekly data."
+}

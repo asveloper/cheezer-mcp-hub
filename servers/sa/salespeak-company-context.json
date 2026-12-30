@@ -1,0 +1,11 @@
+{
+  "name": "Salespeak Company Context",
+  "description": "Get answers about your own company from what Salespeak has recorded.",
+  "publisher": "Salespeak",
+  "website": "https://platform.salespeak.ai/",
+  "url": "https://platform.salespeak.ai/company/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Salespeak Company Context. Answers about your own company from its recorded knowledge, and shows where its sources disagree."
+}

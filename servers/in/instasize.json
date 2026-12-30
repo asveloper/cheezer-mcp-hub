@@ -1,0 +1,24 @@
+{
+  "name": "Instasize",
+  "description": "Resize images, remove backgrounds and fit product pictures to 29 marketplaces.",
+  "publisher": "Instasize",
+  "website": "https://instasize.com/",
+  "url": "https://instasize.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Instasize API key",
+      "hint": "For discovery & storefront audits; required for image edits (instasize.com/api).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Instasize. Image resizing, background removal, 29-marketplace compliance formatting, and storefront audits."
+}

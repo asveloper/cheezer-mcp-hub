@@ -1,0 +1,11 @@
+{
+  "name": "Maviapi",
+  "description": "The unofficial API for any website: hosted JSON APIs for sites with no official API.",
+  "publisher": "kuzenlabs",
+  "website": "https://maviapi.com/",
+  "repository": "https://github.com/kuzenlabs/maviapi-mcp",
+  "url": "https://mcp.maviapi.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

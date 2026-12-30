@@ -1,0 +1,11 @@
+{
+  "name": "OpenReview Python Docs",
+  "description": "Find out how to use openreview-py, the Python library of the peer review site OpenReview.",
+  "publisher": "OpenReview",
+  "website": "https://openreview.net/",
+  "url": "https://mcp.openreview.net/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

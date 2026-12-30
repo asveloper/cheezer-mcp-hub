@@ -1,0 +1,11 @@
+{
+  "name": "PGNBase",
+  "description": "Search 11.5 million chess games of masters and your own game databases on PGNBase.",
+  "publisher": "PGNBase",
+  "website": "https://www.pgnbase.com/ai",
+  "url": "https://www.pgnbase.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PGNBase. Search 11.5 million over-the-board master games and your own chess databases from your assistant."
+}

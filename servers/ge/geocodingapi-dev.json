@@ -1,0 +1,23 @@
+{
+  "name": "GeocodingAPI.dev",
+  "description": "Turn addresses into coordinates and back, and find places nearby, all over the world.",
+  "publisher": "GeocodingAPI.dev",
+  "website": "https://www.geocodingapi.dev/",
+  "url": "https://mcp.geocodingapi.dev/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GeocodingAPI.dev API key",
+      "hint": "GeocodingAPI key (gapi_...). Create a free key (100 calls/day, no card) at geocodingapi.dev/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "GeocodingAPI.dev — Global Geocoding, Reverse & Places. Forward & reverse geocoding, autocomplete, and POI search with calibrated confidence scores."
+}

@@ -1,0 +1,148 @@
+{
+  "name": "Odoo by Actinon",
+  "description": "Search, read and change the records of your Odoo, from contacts and sales to invoices and stock.",
+  "publisher": "Actinon",
+  "repository": "https://github.com/actinon-com/brass-monkey",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "odoo_url",
+      "label": "Address of your Odoo",
+      "hint": "Such as https://my-company.odoo.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "ODOO_URL"
+    },
+    {
+      "id": "odoo_db",
+      "label": "Odoo database",
+      "hint": "On odoo.com the first part of your address.",
+      "secret": false,
+      "in": "env",
+      "variable": "ODOO_DB"
+    },
+    {
+      "id": "odoo_username",
+      "label": "Odoo user name",
+      "hint": "The email address you sign in with.",
+      "secret": false,
+      "in": "env",
+      "variable": "ODOO_USERNAME"
+    },
+    {
+      "id": "odoo_api_key",
+      "label": "Odoo API key",
+      "hint": "In Odoo, under Preferences, Account security, New API key.",
+      "secret": true,
+      "in": "env",
+      "variable": "ODOO_API_KEY"
+    }
+  ],
+  "stars": 2,
+  "excludeTools": ["setup_instance", "switch_instance", "remove_instance", "download_report", "download_file"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "actinon-com/brass-monkey",
+      "commit": "a37f2f0f327f807f9ddcf93212099d48cce5cce0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["dist/bundle/index.js"],
+    "env": {
+      "BRASS_MONKEY_NO_KEYCHAIN": "1"
+    },
+    "lives": false,
+    "bytes": 3645440
+  },
+  "tools": [
+    {
+      "name": "list_instances",
+      "description": "Show all configured Odoo environments."
+    },
+    {
+      "name": "list_models",
+      "description": "List all available Odoo models. Use get_environment first to see if the relevant app is installed."
+    },
+    {
+      "name": "inspect_model",
+      "description": "DENSE TOOL: Deeply audit a model's fields, relationships, and UI paths in one call. Use this before search_read if you don't know the schema."
+    },
+    {
+      "name": "get_menu",
+      "description": "Retrieve Odoo's menu structure. Use trace_ui_path for targeted discovery instead."
+    },
+    {
+      "name": "get_action",
+      "description": "Retrieve window actions. Prefer trace_ui_path for navigating to a specific model."
+    },
+    {
+      "name": "get_view",
+      "description": "Fetch view XML/definitions. Use inspect_model (show_ui=true) to find view IDs first."
+    },
+    {
+      "name": "search_records",
+      "description": "Search for Odoo records. Returns a pagination envelope containing total matching count and display display-name mapping."
+    },
+    {
+      "name": "get_record",
+      "description": "Retrieve a highly detailed 360-degree dashboard report for a single Odoo record, including sub-lines and chatter."
+    },
+    {
+      "name": "get_records",
+      "description": "Retrieve detailed reports for multiple Odoo records in batch."
+    },
+    {
+      "name": "create_record",
+      "description": "Create new records in a specified model with audit logging."
+    },
+    {
+      "name": "write_record",
+      "description": "Update existing records with field-level tracking."
+    },
+    {
+      "name": "unlink_record",
+      "description": "Delete records from the system."
+    },
+    {
+      "name": "execute_action",
+      "description": "Run an existing Odoo server action against explicit records. Use dry_run first to expand the action tree."
+    },
+    {
+      "name": "execute_method",
+      "description": "Call a workflow button method on records (e.g. action_confirm). ORM primitives are refused; use the dedicated CRUD tools."
+    },
+    {
+      "name": "list_reports",
+      "description": "List all available reports for a specific model."
+    },
+    {
+      "name": "upload_file",
+      "description": "Attach a file to an Odoo record (e.g. a PDF on a project task), optionally posting it to the chatter. Give source_path and the server reads the file — never encode a file into create_record. Up to 50…"
+    },
+    {
+      "name": "get_info",
+      "description": "Get version and environment information for the Brass-Monkey extension."
+    },
+    {
+      "name": "get_environment",
+      "description": "DENSE TOOL: Mandatory 'World Map' orientation. Provides server, user, company, and app context. Run this FIRST in every session."
+    },
+    {
+      "name": "trace_ui_path",
+      "description": "DENSE TOOL: Discover exactly how to reach a model through the UI (Menus -> Actions -> Views)."
+    },
+    {
+      "name": "aggregate_records",
+      "description": "Server-side grouping and aggregation (Pivot style). For simple counts, search_read with limit=0 is safer."
+    },
+    {
+      "name": "get_audit_log",
+      "description": "Retrieve recent local audit log entries for transparency."
+    }
+  ]
+}

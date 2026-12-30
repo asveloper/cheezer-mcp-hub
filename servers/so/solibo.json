@@ -1,0 +1,10 @@
+{
+  "name": "Solibo",
+  "description": "Run a housing cooperative in Norway, with its costs, homes and messages, in Solibo.",
+  "publisher": "Solibo",
+  "website": "https://solibo.no/",
+  "url": "https://mcp.home.solibo.no/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

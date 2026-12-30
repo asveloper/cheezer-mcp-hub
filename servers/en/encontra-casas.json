@@ -1,0 +1,11 @@
+{
+  "name": "Encontra Casas",
+  "description": "Search homes for sale and rent in Portugal with a rating of how fair the price is.",
+  "publisher": "Encontra Casas",
+  "website": "https://encontracasas.pt/",
+  "url": "https://encontracasas.pt/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Encontra Casas. Homes for sale and to rent in Portugal, with fair-price scores, market figures and agencies.. real estate, property"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Rosetta",
+  "description": "Search what people said in videos, podcasts and interviews with Rosetta.",
+  "publisher": "Rosetta",
+  "website": "https://rosetta.to/",
+  "url": "https://mcp.rosetta.to/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

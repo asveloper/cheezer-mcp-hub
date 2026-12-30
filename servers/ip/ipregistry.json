@@ -1,0 +1,11 @@
+{
+  "name": "Ipregistry",
+  "description": "Look up where an IP address is and whether it belongs to a VPN or a proxy.",
+  "publisher": "Ipregistry",
+  "website": "https://ipregistry.co/",
+  "url": "https://mcp.ipregistry.co/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

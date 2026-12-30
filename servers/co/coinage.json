@@ -1,0 +1,11 @@
+{
+  "name": "Coinage",
+  "description": "Buy and sell used items nearby: AI agents list, search, negotiate offers and set up cash meetups.",
+  "publisher": "JacobLucas01",
+  "website": "https://www.coinagemarketplace.com/",
+  "repository": "https://github.com/JacobLucas01/coinage-claude-plugin",
+  "url": "https://coinage-api-f67dc77fa124.herokuapp.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

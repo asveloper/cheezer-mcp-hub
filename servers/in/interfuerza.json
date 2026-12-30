@@ -1,0 +1,10 @@
+{
+  "name": "InterFuerza",
+  "description": "Ask about invoices, stock, customers and accounts of your company in InterFuerza. It only reads.",
+  "publisher": "InterFuerza",
+  "website": "https://interfuerza.com/",
+  "url": "https://mcp.interfuerza.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

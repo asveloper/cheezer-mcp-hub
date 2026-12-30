@@ -1,0 +1,21 @@
+{
+  "name": "Bouncify",
+  "description": "Check email addresses and whole lists before you send a newsletter, with Bouncify.",
+  "publisher": "Bouncify",
+  "website": "https://bouncify.io/",
+  "url": "https://mcp.bouncify.io/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Bouncify API key",
+      "hint": "On the API page at app.bouncify.io. The first 100 checks cost nothing.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

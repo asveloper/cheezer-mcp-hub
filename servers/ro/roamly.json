@@ -1,0 +1,10 @@
+{
+  "name": "Roamly",
+  "description": "Find prepaid eSIM plans for more than 100 countries at Roamly and look up yours. It only reads.",
+  "publisher": "Roamly",
+  "website": "https://onroamly.com/",
+  "url": "https://mcp.onroamly.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

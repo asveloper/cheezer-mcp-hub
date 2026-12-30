@@ -1,0 +1,11 @@
+{
+  "name": "Printlooper",
+  "description": "Search 3D printable designs and print shops, and work on a Printlooper account from a chat.",
+  "publisher": "Printlooper",
+  "website": "https://printlooper.com/integrations/ai-assistants",
+  "repository": "https://github.com/Printlooper/printlooper-ai-plugin",
+  "url": "https://api.printlooper.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

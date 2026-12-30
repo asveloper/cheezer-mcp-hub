@@ -1,0 +1,11 @@
+{
+  "name": "BreachSpider",
+  "description": "Exact firmware-to-CVE matching for ICS/OT and IT devices, with vendor-cited fixes. No CPE needed.",
+  "publisher": "Citedrelevance",
+  "website": "https://breachspider.com/developers",
+  "repository": "https://github.com/Citedrelevance/breachspider-mcp",
+  "url": "https://mcp.breachspider.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

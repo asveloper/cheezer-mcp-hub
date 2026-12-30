@@ -1,0 +1,12 @@
+{
+  "name": "EVLease.net",
+  "description": "Compare prices for leasing an electric car in the U.S., the UK, Germany and the Netherlands.",
+  "publisher": "EVLease.net",
+  "website": "https://evlease.net/",
+  "repository": "https://github.com/founden-bot/evlease-mcp",
+  "url": "https://evlease.net/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "EVLease.net: EV lease, salary sacrifice & charger offers. EV leases (US/UK/EU), Jan 2027 tax & L2 charger bundle calc, used EV SoH, insurance & 15+ codes"
+}

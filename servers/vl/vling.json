@@ -1,0 +1,10 @@
+{
+  "name": "Vling",
+  "description": "See figures on YouTube channels and videos in Vling, from South Korea. It only reads.",
+  "publisher": "Vling",
+  "website": "https://vling.net/",
+  "url": "https://mcp.vling.net/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

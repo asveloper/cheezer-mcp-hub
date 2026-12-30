@@ -1,0 +1,11 @@
+{
+  "name": "ActivityBridge",
+  "description": "See the bookings of the tours and activities you offer in ActivityBridge. It only reads.",
+  "publisher": "ActivityBridge",
+  "website": "https://activitybridge.com/",
+  "url": "https://mcp.activitybridge.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

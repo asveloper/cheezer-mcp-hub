@@ -1,0 +1,11 @@
+{
+  "name": "Legume Information System",
+  "description": "Look up genomes, genes and traits of beans, peas and other legumes.",
+  "publisher": "Legume Information System",
+  "repository": "https://github.com/legumeinfo/lis-mcp",
+  "url": "https://mcp.legumeinfo.org",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Legume Information System MCP Server. The official Legume Information System (LIS) MCP server: legume genomes, genes and traits."
+}

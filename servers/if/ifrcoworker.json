@@ -1,0 +1,11 @@
+{
+  "name": "ifrCoworker",
+  "description": "Work out leases, impairment and other entries by the IFRS accounting rules with ifrCoworker.",
+  "publisher": "ifrCoworker",
+  "website": "https://ifrcoworker.app/",
+  "url": "https://mcp.ifrcoworker.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "IFRS engine: 31 standards, 21 tools. Journal entries, XBRL tags, ECL, CGU impairment, deferred tax."
+}

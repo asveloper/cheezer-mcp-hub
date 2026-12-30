@@ -1,0 +1,11 @@
+{
+  "name": "Wishes",
+  "description": "Fill your wish list in Wishes with gift ideas that fit what you love.",
+  "publisher": "Wishes",
+  "website": "https://wishes.app/ai",
+  "url": "https://api.wishes.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Wishes. Tell your AI what you love and it fills your wishlist with gift ideas"
+}

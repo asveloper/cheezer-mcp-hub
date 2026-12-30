@@ -1,0 +1,11 @@
+{
+  "name": "Brightcove",
+  "description": "Manage videos, players and live streams and read viewing figures in Brightcove.",
+  "publisher": "Brightcove",
+  "website": "https://www.brightcove.com/",
+  "url": "https://mcp.brightcove.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

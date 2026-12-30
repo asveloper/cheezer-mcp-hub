@@ -1,0 +1,12 @@
+{
+  "name": "Jobrona",
+  "description": "Search over 8 million jobs, match your resume, check salaries and apply with Jobrona.",
+  "publisher": "Jobrona",
+  "website": "https://app.jobrona.com/",
+  "repository": "https://github.com/lightsmite/jobrona-mcp",
+  "url": "https://app.jobrona.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Jobrona. Search 8M+ live jobs, match resumes with no sign-in, check salaries & auto-apply via ATS.. recruiting, hiring, careers"
+}

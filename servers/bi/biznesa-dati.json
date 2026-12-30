@@ -1,0 +1,11 @@
+{
+  "name": "Biznesa Dati",
+  "description": "Look up companies in Latvia: their owners, yearly reports, taxes, court cases and public orders.",
+  "publisher": "Biznesa Dati",
+  "website": "https://biznesadati.lv/",
+  "url": "https://biznesadati.lv/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Biznesa Dati – Latvian companies. Latvian company data: officers, owners, annual reports, taxes, insolvency, courts, procurement."
+}

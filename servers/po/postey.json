@@ -1,0 +1,12 @@
+{
+  "name": "Postey",
+  "description": "Create, schedule and publish posts to Instagram, LinkedIn, X, TikTok, YouTube and 4 more networks.",
+  "publisher": "Postey",
+  "website": "https://postey.ai/",
+  "repository": "https://github.com/posteyai/skills",
+  "url": "https://mcp.postey.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["postey"],
+  "stars": 6
+}

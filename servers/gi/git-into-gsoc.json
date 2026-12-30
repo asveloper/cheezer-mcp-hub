@@ -1,0 +1,191 @@
+{
+  "name": "Git into GSoC",
+  "description": "Find organizations, repositories and beginner issues for Google Summer of Code.",
+  "publisher": "anandkaranubc",
+  "repository": "https://github.com/anandkaranubc/git-into-gsoc",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "github_token",
+      "label": "GitHub token",
+      "hint": "Allows more requests an hour. At github.com/settings/tokens, no rights needed.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GITHUB_TOKEN"
+    }
+  ],
+  "stars": 17,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "anandkaranubc/git-into-gsoc",
+      "commit": "2fb69f1c961c8b1506ee7b9bfe03374aa9090e52",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "git-into-gsoc",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 69779456
+  },
+  "tools": [
+    {
+      "name": "gsoc_program_info",
+      "title": "GSoC program status and timeline",
+      "description": "Get GSoC program status, timeline, official links, and anti-spam rules. year: program year; 0 means the configured target year (currently 2027). Dates for a year Google has not published yet are…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_journey_guide",
+      "title": "Journey phase guide",
+      "description": "Return journey phase guidance for GSoC contributors. Phases: learn, discover, evaluate, orient, community, find_issues, contribute, iterate, proposal, track. Omit phase to get the full overview.",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_videos",
+      "title": "Find a video moment",
+      "description": "Find the moment in Karan Anand's GSoC videos that shows an answer, with a link that starts there. Use it when the person asks for a video or walkthrough, or after you have answered in words, to offer…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_search_orgs",
+      "title": "Rank mentoring organizations",
+      "description": "Rank GSoC mentoring organizations by fit with a contributor's skills and interests. technologies/topics: comma-separated, in the person's own words (\"python,rust\", \"healthcare\", \"web dev\"); synonyms…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_org_details",
+      "title": "Organization profile",
+      "description": "Full profile for one org: ideas page, contributor guide, channels, GitHub orgs, projects per year, and recent accepted project titles. Accepts the full name or a whole word of it (\"mailman\"); a word…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_past_projects",
+      "title": "Past accepted projects",
+      "description": "Search accepted GSoC projects from past years by keyword and/or org. Use to calibrate proposal scope and discover which orgs fund a kind of work. Never suggest copying a past proposal.",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_org_mentors",
+      "title": "Org mentors from the archive",
+      "description": "Who has mentored a GSoC organization's completed projects in recent archived years, from the official archive: each mentor with years, project count and recent project titles; how many mentors…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_org_ideas",
+      "title": "Org ideas page",
+      "description": "Read a GSoC org's ideas page into structured project ideas: title, description, size (small/medium/large and hours), difficulty, mentors, skills, expected outcome, links, and a confidence flag; plus…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_evaluate_repo",
+      "title": "Repository health for newcomers",
+      "description": "Will a newcomer's PR land here? Health grade (A-F) with signals and warnings: activity, CONTRIBUTING/CoC/templates, CI, open beginner issues, bot-free merge rate, outside-contributor merge rate…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_orient_repo",
+      "title": "Repository orientation",
+      "description": "Orientation sheet for a repository the contributor has chosen, built from about 16 cached GitHub calls and containing facts and paths only: top-level code map with file counts and purpose guesses…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_discover_repos",
+      "title": "Rank an organization's repositories",
+      "description": "Rank a mentoring org's repositories for a first contribution. org: GSoC org name (\"GNU Radio\") or GitHub login. Repos named on the org's ideas page, with open good-first-issues, recent pushes, and…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_find_issues",
+      "title": "Beginner issues that are free",
+      "description": "Find beginner issues that are genuinely free to pick up. org: a GSoC organization's name (its GitHub owners plus organizations whose repositories its ideas page names; one whose code is on a GitLab…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_issue_status",
+      "title": "Is this issue free?",
+      "description": "Check if one issue is free: linked PRs, assignees, claims (with dates), maintainer approval, and caveats. ref: \"owner/repo#123\", an issue URL, or \"owner/repo\" + number. A GitLab issue link…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_issue_pointers",
+      "title": "Issue code pointers",
+      "description": "Where to start reading the code for one issue, as evidence only (never a fix): files the issue text names (blob links, stack frames, paths, identifiers) resolved against the real tree with a…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_diagnose",
+      "title": "Diagnose a failed setup or test run",
+      "description": "Name the likely cause of failed setup or test output, with what to try next. text: the failing terminal output (the last 50 to 200 lines are enough). repo: optional owner/repo, to add the runtime…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_pr_check",
+      "title": "Check a pull request",
+      "description": "Check one pull request against the repository's own rules before review. ref: owner/repo#123 or a pull request URL. Returns pass/warn/fail findings with the evidence for each: merge conflict, failing…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_check_message",
+      "title": "Check a message before sending",
+      "description": "Check a message the contributor wrote, before they post it, against the rules for its kind. kind: intro, question, claim, pr, review-reply, status, or final (the same kinds as gsoc_draft). Reports…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_draft",
+      "title": "Message draft",
+      "description": "Skeleton for a message the contributor must write themselves: kind is intro, question, claim, pr, review-reply, status, or final. Returns a template with , the fields that must hold the contributor's…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_recommend_path",
+      "title": "Personalized starting path",
+      "description": "Personalized starting path: matching orgs with evidence, ideas that fit, starter issues, and a learning path. experience: new, some, or experienced (default: the saved profile, else read from the…"
+    },
+    {
+      "name": "gsoc_contribution_evidence",
+      "title": "Contribution evidence",
+      "description": "Collect a contributor's real history in an org's repos as proposal evidence. Returns merged/open/closed PRs, issues opened, threads joined, reviews given, paste-ready markdown evidence lines, a…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_proposal_checklist",
+      "title": "Proposal checklist",
+      "description": "Proposal quality checklist grounded in official GSoC guidance.",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_proposal_check",
+      "title": "Check a draft proposal",
+      "description": "Check a draft proposal for what organizations reject on. Never rewrites it. Reports pass/warn/fail findings with reasons: required sections (synopsis, deliverables, timeline, about), recommended ones…",
+      "readOnly": true
+    },
+    {
+      "name": "gsoc_progress",
+      "title": "Local journey progress",
+      "description": "Track local GSoC journey progress. action: summary | complete_phase | shortlist_org | track_repo | track_issue | note phase: required for complete_phase value: org name / owner/repo / issue url /…"
+    },
+    {
+      "name": "gsoc_next",
+      "title": "What to do next",
+      "description": "What should the contributor do right now? One call that combines the program phase and upcoming deadlines, their saved progress, a live re-check of every tracked issue (reporting status changes such…"
+    },
+    {
+      "name": "gsoc_log",
+      "title": "Weekly note",
+      "description": "Write the contributor's weekly note (goal, what happened, links, learned, stuck, next step), or list recent notes when every field is empty. Notes stay local; they feed the gsoc_next reminder and…"
+    },
+    {
+      "name": "gsoc_rate_limit",
+      "title": "GitHub API budget",
+      "description": "Show GitHub API rate limit status. Set GITHUB_TOKEN for higher limits.",
+      "readOnly": true
+    }
+  ]
+}

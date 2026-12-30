@@ -1,0 +1,12 @@
+{
+  "name": "AppLander",
+  "description": "Get the pages an app needs before the stores take it, such as privacy policy and support page.",
+  "publisher": "AppLander",
+  "website": "https://applander.io/",
+  "repository": "https://github.com/zakariaf/applander-mcp",
+  "url": "https://applander.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AppLander. Get a mobile app store-ready from your AI: privacy policy, support URL, deletion page, app-ads.txt."
+}

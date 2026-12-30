@@ -1,0 +1,11 @@
+{
+  "name": "RNCP and RS Certificates",
+  "description": "Look up professional certificates in France and whether they are still valid.",
+  "publisher": "mcp-rncp",
+  "repository": "https://github.com/ALDEBERTArnaud/mcp-rncp",
+  "url": "https://mcp-rncp.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RNCP / RS — certifications professionnelles (France compétences). French RNCP/RS certification registers: search, sheets, blocs, validity, SIRET habilitation."
+}

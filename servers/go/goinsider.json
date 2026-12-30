@@ -1,0 +1,10 @@
+{
+  "name": "GoInsider",
+  "description": "KR (DART), US (SEC EDGAR), JP (EDINET), and TW (TWSE/TPEx) equity disclosures, insider trades, ETF flows, supply chain, and macro intelligence.",
+  "publisher": "GoInsider",
+  "repository": "https://github.com/go-insider/goinsider-mcp",
+  "url": "https://agent.goinsider.kr/mcp/oauth",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

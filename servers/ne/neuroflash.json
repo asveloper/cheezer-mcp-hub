@@ -1,0 +1,13 @@
+{
+  "name": "neuroflash",
+  "description": "Write texts in your brand's voice and test them on a model audience in neuroflash.",
+  "publisher": "neuroflash",
+  "website": "https://neuroflash.com/",
+  "repository": "https://github.com/neuro-flash/mcp-server",
+  "url": "https://app.neuroflash.com/api/mcp-server/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Create content and test it on a real audience — neuroflash Digital Twins inside Claude & Cursor."
+}

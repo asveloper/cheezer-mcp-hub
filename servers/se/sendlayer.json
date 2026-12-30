@@ -1,0 +1,11 @@
+{
+  "name": "SendLayer",
+  "description": "Look after the emails your website sends through SendLayer.",
+  "publisher": "SendLayer",
+  "website": "https://sendlayer.com/",
+  "url": "https://mcp.sendlayer.com/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

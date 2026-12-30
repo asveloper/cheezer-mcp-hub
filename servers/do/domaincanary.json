@@ -1,0 +1,11 @@
+{
+  "name": "DomainCanary",
+  "description": "Check the DMARC, SPF and DKIM records of a domain, explain bounced mail and read reports.",
+  "publisher": "DomainCanary",
+  "website": "https://domaincanary.com/",
+  "url": "https://domaincanary.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "DomainCanary. Check a domain's DMARC, SPF and DKIM, build SPF records, explain bounces, read DMARC reports."
+}

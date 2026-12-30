@@ -1,0 +1,11 @@
+{
+  "name": "Capital One Shopping",
+  "description": "Find coupon codes, compare cashback at U.S. shops and see your rewards.",
+  "publisher": "Capital One",
+  "website": "https://capitaloneshopping.com/",
+  "url": "https://connector.capitaloneshopping.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

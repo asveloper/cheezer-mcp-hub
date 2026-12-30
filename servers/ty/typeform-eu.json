@@ -1,0 +1,12 @@
+{
+  "name": "Typeform EU",
+  "description": "Build forms and analyze the answers in Typeform, for accounts with their data in the EU.",
+  "publisher": "Typeform",
+  "website": "https://www.typeform.com/",
+  "url": "https://api.eu.typeform.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Typeform. Build and edit forms, manage automations and contacts, and analyze responses."
+}

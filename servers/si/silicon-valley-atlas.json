@@ -1,0 +1,11 @@
+{
+  "name": "Silicon Valley Atlas",
+  "description": "Search startups and founders, match companies to products, and manage outreach lists.",
+  "publisher": "phnx-labs",
+  "website": "https://svatlas.io/agents",
+  "repository": "https://github.com/phnx-labs/svatlas-mcp",
+  "url": "https://svatlas.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

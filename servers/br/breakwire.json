@@ -1,0 +1,23 @@
+{
+  "name": "Breakwire",
+  "description": "Look up an API/SDK error; get the source-linked breaking change, deprecation or advisory and fix.",
+  "publisher": "Breakwire",
+  "website": "https://breakwire.org/",
+  "repository": "https://github.com/breakwire-org/breakwire",
+  "url": "https://breakwire.org/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Only the write tools (report_outcome, watch, submit_claim) need a key; lookups and reads are anonymous.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

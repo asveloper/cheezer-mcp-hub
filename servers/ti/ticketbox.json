@@ -1,0 +1,11 @@
+{
+  "name": "Ticketbox",
+  "description": "Find concerts, plays, sports and other events in Vietnam on Ticketbox.",
+  "publisher": "Ticketbox",
+  "website": "https://ticketbox.vn/",
+  "url": "https://mcp.ticketbox.vn/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

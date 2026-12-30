@@ -1,0 +1,11 @@
+{
+  "name": "Amplify",
+  "description": "Build, edit and preview browser games and web apps in your Amplify account.",
+  "publisher": "Gudmundur76",
+  "website": "https://amplify.is/data",
+  "repository": "https://github.com/Gudmundur76/amplify-mcp",
+  "url": "https://app.amplify.is/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

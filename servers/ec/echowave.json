@@ -1,0 +1,12 @@
+{
+  "name": "EchoWave",
+  "description": "Create, edit, caption and render videos on EchoWave.",
+  "publisher": "EchoWave",
+  "website": "https://echowave.io/docs/api/",
+  "url": "https://echowave.io/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "EchoWave Video MCP. Create, edit, caption, voice and render videos on EchoWave from any MCP client"
+}

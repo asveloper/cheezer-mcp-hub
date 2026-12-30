@@ -1,0 +1,10 @@
+{
+  "name": "Cipherline",
+  "description": "Set up your own encrypted chat server in Cipherline, much as you know it from Discord.",
+  "publisher": "Cipherline",
+  "website": "https://cipherline.chat/",
+  "url": "https://mcp.cipherline.chat/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

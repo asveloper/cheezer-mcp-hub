@@ -1,0 +1,11 @@
+{
+  "name": "Tradehand",
+  "description": "Browse and book local tradespeople in the UK.",
+  "publisher": "Humanleap",
+  "website": "https://tradehand.com/developers",
+  "repository": "https://github.com/Humanleap/tradehand-agent-plugin",
+  "url": "https://tradehand.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

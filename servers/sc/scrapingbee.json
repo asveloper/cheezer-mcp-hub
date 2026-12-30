@@ -1,0 +1,22 @@
+{
+  "name": "ScrapingBee",
+  "description": "Scrape any web page, search Google/Amazon/Walmart/YouTube and extract data via the ScrapingBee API.",
+  "publisher": "ScrapingBee",
+  "website": "https://www.scrapingbee.com/",
+  "repository": "https://github.com/ScrapingBee/mcp-server",
+  "url": "https://mcp.scrapingbee.com/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "scrapingbee_api_key",
+      "label": "Scraping Bee API Key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

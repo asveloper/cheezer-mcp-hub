@@ -1,0 +1,11 @@
+{
+  "name": "Celigo Australia",
+  "description": "Find and repair errors in the data flows between your business apps, for accounts in Australia.",
+  "publisher": "Celigo",
+  "repository": "https://github.com/celigo/ai/blob/main/docs/connect-mcp.md",
+  "url": "https://api.au.integrator.io/celigo-mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Celigo. Manage your Celigo integrator.io account: integrations, flows, connections, errors, and jobs."
+}

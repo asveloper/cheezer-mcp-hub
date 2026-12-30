@@ -1,0 +1,11 @@
+{
+  "name": "Instinct",
+  "description": "MSP market intelligence: profiles, tech, maturity scores, and change signals.",
+  "publisher": "Fox-Crow-Group-INC",
+  "website": "https://mspmcp.com/",
+  "repository": "https://github.com/Fox-Crow-Group-INC/instinct-mcp-extension",
+  "url": "https://mcp.mspmcp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

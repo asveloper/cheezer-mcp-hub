@@ -1,0 +1,10 @@
+{
+  "name": "Straddle",
+  "description": "Check customers and move money between US bank accounts with Straddle.",
+  "publisher": "Straddle",
+  "website": "https://straddle.com/",
+  "url": "https://mcp.straddle.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

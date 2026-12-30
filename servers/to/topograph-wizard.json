@@ -1,0 +1,10 @@
+{
+  "name": "Topograph Wizard",
+  "description": "Set up Topograph's company register API in your app step by step.",
+  "publisher": "getsemaphore",
+  "repository": "https://github.com/getsemaphore/topograph-mcp-library",
+  "url": "https://mcp.topograph.co/wizard",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

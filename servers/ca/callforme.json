@@ -1,0 +1,11 @@
+{
+  "name": "CallForMe",
+  "description": "Call US and Canadian businesses: quotes, bookings, cancellations, waiting on hold.",
+  "publisher": "callforme-tel",
+  "website": "https://callforme.tel/",
+  "repository": "https://github.com/callforme-tel/callforme",
+  "url": "https://callforme.tel/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

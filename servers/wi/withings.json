@@ -1,0 +1,11 @@
+{
+  "name": "Withings",
+  "description": "See your weight, sleep, heart and activity from your Withings devices.",
+  "publisher": "Withings",
+  "website": "https://withings.com/",
+  "url": "https://mcp.withings.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

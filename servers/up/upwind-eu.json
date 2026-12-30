@@ -1,0 +1,11 @@
+{
+  "name": "Upwind EU",
+  "description": "Look into threats, security holes and resources in your cloud in Upwind, for accounts in the EU.",
+  "publisher": "Upwind",
+  "website": "https://upwind.io/",
+  "url": "https://mcp.eu.upwind.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

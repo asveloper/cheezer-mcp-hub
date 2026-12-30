@@ -1,0 +1,10 @@
+{
+  "name": "Silexia",
+  "description": "Search the official sources of French law with Silexia.",
+  "publisher": "Silexia",
+  "website": "https://silexia.legal/",
+  "url": "https://mcp.silexia.legal/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

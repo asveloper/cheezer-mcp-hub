@@ -1,0 +1,10 @@
+{
+  "name": "Ether",
+  "description": "Share files with your agents and team in a workspace all of them can read and write.",
+  "publisher": "warptech-xyz",
+  "repository": "https://github.com/warptech-xyz/ether-plugin",
+  "url": "https://etherfs.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SparkLogs",
+  "description": "Search the logs of your apps and devices in SparkLogs. It only reads.",
+  "publisher": "SparkLogs",
+  "website": "https://sparklogs.app/",
+  "url": "https://mcp.sparklogs.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

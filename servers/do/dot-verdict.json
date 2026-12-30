@@ -1,0 +1,12 @@
+{
+  "name": "DOT Verdict",
+  "description": "Check U.S. trucking companies, brokers and boats in the official safety registers.",
+  "publisher": "DOT Verdict",
+  "website": "https://dotverdict.com/docs",
+  "repository": "https://github.com/StoicEnso/dotverdict-mcp",
+  "url": "https://dotverdict.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "DOT Verdict. Verify U.S. FMCSA USDOT/MC carriers & brokers, DOL OSHA citations, and USCG vessel CODs."
+}

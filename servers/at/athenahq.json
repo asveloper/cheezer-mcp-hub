@@ -1,0 +1,12 @@
+{
+  "name": "AthenaHQ",
+  "description": "Measure how AI answers mention your brand against competitors and plan content to improve it.",
+  "publisher": "AthenaHQ",
+  "website": "https://athenahq.ai/",
+  "url": "https://api.athenahq.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "AthenaHQ. Track how AI assistants mention, cite, and rank your brand and competitors in AI search."
+}

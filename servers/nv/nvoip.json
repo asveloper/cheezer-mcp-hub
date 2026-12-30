@@ -1,0 +1,12 @@
+{
+  "name": "Nvoip",
+  "description": "Read call reports and service quality of your Brazilian Nvoip phone system.",
+  "publisher": "Nvoip",
+  "website": "https://nvoip.com.br/",
+  "repository": "https://github.com/Nvoip/nvoip-mcp",
+  "url": "https://mcp.nvoip.com.br/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nvoip MCP Server. Official Nvoip MCP for secure omnichannel reports, service quality, and business insights."
+}

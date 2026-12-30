@@ -1,0 +1,11 @@
+{
+  "name": "AppLaunchFlow",
+  "description": "Create launch assets, manage store listings, reply to reviews and release apps with approval.",
+  "publisher": "ynnickw",
+  "website": "https://www.applaunchflow.com/",
+  "repository": "https://github.com/ynnickw/applaunchflow-mcp",
+  "url": "https://mcp.applaunchflow.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

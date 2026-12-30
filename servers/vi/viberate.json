@@ -1,0 +1,12 @@
+{
+  "name": "Viberate",
+  "description": "Look up music artists, tracks, playlists, festivals and charts in Viberate's data.",
+  "publisher": "Viberate",
+  "website": "https://viberate.com/",
+  "url": "https://mcp.viberate.com/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Viberate Music Data. Music data for AI assistants: artists, tracks, playlists, labels, festivals, venues, charts"
+}

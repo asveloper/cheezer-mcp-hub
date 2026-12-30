@@ -1,0 +1,12 @@
+{
+  "name": "InboxHog",
+  "description": "Schedule Instagram reels, answer comments with direct messages and collect contacts.",
+  "publisher": "InboxHog",
+  "website": "https://inboxhog.com/",
+  "repository": "https://github.com/AnkurFulzele21/inboxhog",
+  "url": "https://inboxhog.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "InboxHog. Schedule Instagram Reels, automate Comment-to-DM flows, and capture leads via OAuth 2.1 MCP."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Airport Lounge List",
+  "description": "Search 8,500+ airport lounges and check access by card or membership.",
+  "publisher": "Airport Lounge List",
+  "website": "https://airportloungelist.com/",
+  "repository": "https://github.com/Airport-Lounge-List/mcp-server",
+  "url": "https://mcp.airportloungelist.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

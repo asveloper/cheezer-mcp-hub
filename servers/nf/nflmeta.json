@@ -1,0 +1,12 @@
+{
+  "name": "NFLMeta",
+  "description": "Look up NFL scores, player figures, injuries and every play of a game. Needs a paid plan.",
+  "publisher": "NFLMeta",
+  "website": "https://nflmeta.org/",
+  "repository": "https://github.com/philippebourdon/NFLMeta",
+  "url": "https://nflmeta.org/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NFLMeta. Read NFL scores, play-by-play, player stats, rosters and injuries. Paid plan and OAuth required."
+}

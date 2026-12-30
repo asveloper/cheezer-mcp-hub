@@ -1,0 +1,207 @@
+{
+  "name": "AWS Glue, EMR and Athena",
+  "description": "Look into your data work on AWS: Glue jobs and catalogs, EMR clusters and Athena queries.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "Access key ID",
+      "hint": "Of a user with only the rights this needs, in the AWS console under IAM.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "Secret access key",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_session_token",
+      "label": "Session token",
+      "hint": "Only for temporary keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_SESSION_TOKEN"
+    },
+    {
+      "id": "aws_region",
+      "label": "Region",
+      "hint": "Such as eu-central-1.",
+      "secret": false,
+      "in": "env",
+      "variable": "AWS_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.aws-dataprocessing-mcp-server",
+      "version": "0.2.5",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.aws-dataprocessing-mcp-server",
+    "args": ["--allow-sensitive-data-access"],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 81080320
+  },
+  "tools": [
+    {
+      "name": "manage_aws_glue_databases",
+      "description": "Manage AWS Glue Data Catalog databases with both read and write operations. This tool provides operations for managing Glue Data Catalog databases, including creating, updating, retrieving, listing…"
+    },
+    {
+      "name": "manage_aws_glue_tables",
+      "description": "Manage AWS Glue Data Catalog tables with both read and write operations. This tool provides comprehensive operations for managing Glue Data Catalog tables, including creating, updating, retrieving…"
+    },
+    {
+      "name": "manage_aws_glue_connections",
+      "description": "Manage AWS Glue Data Catalog connections with both read and write operations. Connections in AWS Glue store connection information for data stores, such as databases, data warehouses, and other data…"
+    },
+    {
+      "name": "manage_aws_glue_connection_types",
+      "description": "Discover and describe AWS Glue connection types. This tool provides operations for discovering available connection types in AWS Glue and getting detailed information about specific connection types…"
+    },
+    {
+      "name": "manage_aws_glue_connection_metadata",
+      "description": "Access connection metadata and preview entity data from AWS Glue connections. This tool provides operations for discovering entities available through a connection, describing entity schemas, and…"
+    },
+    {
+      "name": "manage_aws_glue_partitions",
+      "description": "Manage AWS Glue Data Catalog partitions with both read and write operations. Partitions in AWS Glue represent a way to organize table data based on the values of one or more columns. They enable…"
+    },
+    {
+      "name": "manage_aws_glue_catalog",
+      "description": "Manage AWS Glue Data Catalog with both read and write operations. This tool provides operations for managing the Glue Data Catalog itself, including creating custom catalogs, importing from external…"
+    },
+    {
+      "name": "manage_aws_glue_sessions",
+      "description": "Manage AWS Glue Interactive Sessions for running Spark and Ray workloads. This tool provides operations for creating and managing Glue Interactive Sessions, which enable interactive development and…"
+    },
+    {
+      "name": "manage_aws_glue_statements",
+      "description": "Manage AWS Glue Interactive Session Statements for executing code and retrieving results. This tool provides operations for executing code, canceling running statements, and retrieving results within…"
+    },
+    {
+      "name": "manage_aws_glue_workflows",
+      "description": "Manage AWS Glue workflows to orchestrate complex ETL activities. This tool allows you to create, delete, retrieve, list, and start AWS Glue workflows. Workflows help you design and visualize complex…"
+    },
+    {
+      "name": "manage_aws_glue_triggers",
+      "description": "Manage AWS Glue triggers to automate workflow and job execution. This tool allows you to create, delete, retrieve, list, start, and stop AWS Glue triggers. Triggers define the conditions that…"
+    },
+    {
+      "name": "manage_aws_glue_jobs",
+      "description": "Manage AWS Glue ETL jobs and job runs with both read and write operations. This tool provides comprehensive operations for managing AWS Glue ETL jobs and job runs, including creating, updating…"
+    },
+    {
+      "name": "manage_aws_glue_usage_profiles",
+      "description": "Manage AWS Glue Usage Profiles for resource allocation and cost management. This tool allows you to create, retrieve, update, and delete AWS Glue Usage Profiles, which define resource allocation and…"
+    },
+    {
+      "name": "manage_aws_glue_security_configurations",
+      "description": "Manage AWS Glue Security Configurations for data encryption. This tool allows you to create, retrieve, and delete AWS Glue Security Configurations, which define encryption settings for Glue jobs…"
+    },
+    {
+      "name": "manage_aws_glue_encryption",
+      "description": "Manage AWS Glue Data Catalog Encryption Settings for data protection. This tool allows you to retrieve and update AWS Glue Data Catalog Encryption Settings, which control how metadata and connection…"
+    },
+    {
+      "name": "manage_aws_glue_resource_policies",
+      "description": "Manage AWS Glue Resource Policies for access control. This tool allows you to retrieve, create, update, and delete AWS Glue Resource Policies, which control access to Glue resources through IAM…"
+    },
+    {
+      "name": "manage_aws_athena_query_executions",
+      "description": "Execute and manage AWS Athena SQL queries. This tool provides comprehensive operations for AWS Athena query management, including starting new queries, monitoring execution status, retrieving…"
+    },
+    {
+      "name": "manage_aws_athena_named_queries",
+      "description": "Manage saved SQL queries in AWS Athena. This tool provides operations for creating, retrieving, updating, and deleting named queries in AWS Athena. Named queries are saved SQL statements that can be…"
+    },
+    {
+      "name": "manage_aws_athena_data_catalogs",
+      "description": "Manage AWS Athena data catalogs with both read and write operations. This tool provides operations for managing Athena data catalogs, including creating, retrieving, listing, updating, and deleting…"
+    },
+    {
+      "name": "manage_aws_athena_databases_and_tables",
+      "description": "Manage AWS Athena databases and tables with read operations. This tool provides operations for retrieving information about databases and tables in Athena data catalogs. These are read-only…"
+    },
+    {
+      "name": "manage_aws_athena_workgroups",
+      "description": "Manage AWS Athena workgroups with both read and write operations. This tool provides operations for managing Athena workgroups, including creating, retrieving, listing, updating, and deleting…"
+    },
+    {
+      "name": "manage_aws_glue_crawlers",
+      "description": "Manage AWS Glue crawlers to discover and catalog data sources. This tool provides comprehensive operations for AWS Glue crawlers, which automatically discover and catalog data from various sources…"
+    },
+    {
+      "name": "manage_aws_glue_classifiers",
+      "description": "Manage AWS Glue classifiers to determine data formats and schemas. This tool provides operations for AWS Glue classifiers, which help determine the schema of your data. Classifiers analyze data…"
+    },
+    {
+      "name": "manage_aws_glue_crawler_management",
+      "description": "Manage AWS Glue crawler schedules and monitor performance metrics. This tool provides operations for controlling crawler schedules and retrieving performance metrics. Use it to automate crawler runs…"
+    },
+    {
+      "name": "manage_aws_emr_clusters",
+      "description": "Manage AWS EMR EC2 clusters with comprehensive control over cluster lifecycle. This tool provides operations for managing Amazon EMR clusters running on EC2 instances, including creating…"
+    },
+    {
+      "name": "manage_aws_emr_ec2_steps",
+      "description": "Manage AWS EMR EC2 steps for processing data on EMR clusters. This tool provides comprehensive operations for managing EMR steps, which are units of work submitted to an EMR cluster for execution…"
+    },
+    {
+      "name": "manage_aws_emr_ec2_instances",
+      "description": "Manage AWS EMR EC2 instances with both read and write operations. This tool provides comprehensive operations for managing Amazon EMR EC2 instances, including adding and modifying instance fleets and…"
+    },
+    {
+      "name": "manage_aws_emr_serverless_applications",
+      "description": "Manage AWS EMR Serverless applications with comprehensive control over application lifecycle. This tool provides operations for managing Amazon EMR Serverless applications, including creating…"
+    },
+    {
+      "name": "manage_aws_emr_serverless_job_runs",
+      "description": "Manage AWS EMR Serverless job runs for executing data processing workloads. This tool provides operations for managing Amazon EMR Serverless job runs, including starting new jobs, monitoring…"
+    },
+    {
+      "name": "add_inline_policy",
+      "description": "Add a new inline policy to an IAM role. This tool creates a new inline policy with the specified permissions and adds it to an IAM role. Inline policies are embedded within the role and cannot be…"
+    },
+    {
+      "name": "get_policies_for_role",
+      "description": "Get all policies attached to an IAM role. This tool retrieves all policies associated with an IAM role, providing a comprehensive view of the role's permissions and trust relationships. It helps you…"
+    },
+    {
+      "name": "create_data_processing_role",
+      "description": "Create a new IAM role for data processing services. This tool creates a new IAM role with the appropriate trust relationship for the specified data processing service (Glue, EMR, or Athena). It can…"
+    },
+    {
+      "name": "get_roles_for_service",
+      "description": "Get all IAM roles that can be assumed by a specific AWS service. This tool retrieves all IAM roles in your AWS account that have a trust relationship with the specified service. It helps you identify…"
+    },
+    {
+      "name": "list_s3_buckets",
+      "description": "List S3 buckets that have 'glue' in their name and are in the specified region. This tool helps identify S3 buckets commonly used for data processing workflows, particularly those related to AWS Glue…"
+    },
+    {
+      "name": "upload_to_s3",
+      "description": "Upload Python code content directly to an S3 bucket using putObject. This tool uploads Python code content directly to an S3 bucket, commonly used for storing Glue job scripts, EMR step scripts, or…"
+    },
+    {
+      "name": "analyze_s3_usage_for_data_processing",
+      "description": "Analyze S3 bucket usage patterns for data processing services (Glue, EMR, Athena). This tool helps identify which buckets are actively used by data processing services and which ones might be idle or…"
+    }
+  ]
+}

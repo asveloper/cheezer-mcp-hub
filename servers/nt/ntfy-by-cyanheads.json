@@ -1,0 +1,74 @@
+{
+  "name": "ntfy by cyanheads",
+  "description": "Send a notification to your phone or computer through ntfy, and read those that came.",
+  "publisher": "cyanheads",
+  "repository": "https://github.com/cyanheads/ntfy-mcp-server",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "ntfy_default_topic",
+      "label": "Topic",
+      "hint": "The one your ntfy app listens to. Choose a name nobody guesses.",
+      "secret": false,
+      "in": "env",
+      "variable": "NTFY_DEFAULT_TOPIC"
+    },
+    {
+      "id": "ntfy_base_url",
+      "label": "Address of the ntfy server",
+      "hint": "https://ntfy.sh when empty.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "NTFY_BASE_URL"
+    },
+    {
+      "id": "ntfy_auth_token",
+      "label": "Access token",
+      "hint": "Only for a protected topic.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "NTFY_AUTH_TOKEN"
+    }
+  ],
+  "stars": 30,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "ntfy-mcp-server",
+      "version": "2.4.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ntfy-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 43110400
+  },
+  "tools": [
+    {
+      "name": "ntfy_publish_message",
+      "title": "Ntfy Publish Message",
+      "description": "Send or update a push notification on an ntfy topic. Topics are created on first publish — treat the topic name as a secret because anyone who knows it can publish or subscribe. Set sequence_id to…"
+    },
+    {
+      "name": "ntfy_manage_message",
+      "title": "Ntfy Manage Message",
+      "description": "Clear (mark read & dismiss) or delete a previously-sent ntfy notification by sequence_id. Append-only: the original message stays in cache and a message_clear/message_delete event is emitted to…"
+    },
+    {
+      "name": "ntfy_fetch_messages",
+      "title": "Ntfy Fetch Messages",
+      "description": "Poll cached messages from one or more ntfy topics with optional filters. Returns a snapshot of cached messages — use it to confirm delivery, replay missed alerts, or audit topic activity — and with…",
+      "readOnly": true
+    },
+    {
+      "name": "ntfy_search_emoji_tags",
+      "title": "Ntfy Search Emoji Tags",
+      "description": "Look up ntfy emoji tag short codes. Use the returned tag strings in ntfy_publish_message's tags field to render emojis on the recipient's device. Without a query, returns the first slice of the full…",
+      "readOnly": true
+    }
+  ]
+}

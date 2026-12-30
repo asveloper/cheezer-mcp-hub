@@ -1,0 +1,14 @@
+{
+  "name": "Todoist",
+  "description": "Add, search, complete and organize tasks and projects in Todoist.",
+  "publisher": "Doist",
+  "website": "https://todoist.com/",
+  "repository": "https://github.com/todoist/todoist-mcp",
+  "url": "https://ai.todoist.net/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "stars": 570,
+  "searchText": "Todoist. Official Todoist MCP server. Manage tasks and projects. Hosted, no API key needed.. project management, to-do lists, todo"
+}

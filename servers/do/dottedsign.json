@@ -1,0 +1,13 @@
+{
+  "name": "DottedSign",
+  "description": "Send documents for signature and follow them in DottedSign.",
+  "publisher": "DottedSign",
+  "website": "https://www.dottedsign.com/",
+  "repository": "https://github.com/DottedSign-Official/dottedsign-mcp",
+  "url": "https://mcp.dottedsign.com/dottedsign-api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DottedSign. Automate eSignature workflows and signing tasks via natural language commands.. e-signature, electronic signature"
+}

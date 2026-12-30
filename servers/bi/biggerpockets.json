@@ -1,0 +1,11 @@
+{
+  "name": "BiggerPockets",
+  "description": "Calculate real estate deals and search BiggerPockets' articles and guides on investing.",
+  "publisher": "BiggerPockets",
+  "website": "https://www.biggerpockets.com/",
+  "url": "https://www.biggerpockets.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

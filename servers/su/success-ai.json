@@ -1,0 +1,23 @@
+{
+  "name": "Success.ai",
+  "description": "Find companies and people to write to and run your email campaigns in Success.ai.",
+  "publisher": "Success.ai",
+  "website": "https://success.ai/",
+  "url": "https://mcp.success.ai/mcp",
+  "category": "sales",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Success.ai V2 API key",
+      "hint": "In Success.ai under Settings, Integrations, API. It needs the Growth plan or a higher one.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "email marketing, newsletters, mailing"
+}

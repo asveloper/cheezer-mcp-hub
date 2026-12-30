@@ -1,0 +1,11 @@
+{
+  "name": "Query.ai",
+  "description": "Search the security data your company keeps in many systems at once, with Query.",
+  "publisher": "Query",
+  "website": "https://query.ai/",
+  "url": "https://mcp.query.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

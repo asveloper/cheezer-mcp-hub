@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Barcodes",
+  "description": "Barcode and QR code labels: a sheet to print for up to 250 products, or one code as SVG and PNG.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/zint/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 2
+}

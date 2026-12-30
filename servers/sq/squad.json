@@ -1,0 +1,11 @@
+{
+  "name": "Squad",
+  "description": "Work with your team of AI teammates: see what waits on you, message them, hand off and follow tasks.",
+  "publisher": "tmakersas",
+  "website": "https://squad.so/",
+  "repository": "https://github.com/tmakersas/squad-plugin",
+  "url": "https://squad.so/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

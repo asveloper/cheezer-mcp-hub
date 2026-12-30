@@ -1,0 +1,23 @@
+{
+  "name": "PatSol",
+  "description": "Korean patents by meaning, not keywords: describe an invention in plain words or by drawing.",
+  "publisher": "wand-patsol",
+  "website": "https://mcp.wandsol.kr/",
+  "repository": "https://github.com/wand-patsol/patsol-gemini-extension",
+  "url": "https://mcp.wandsol.kr/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "PatSol API key issued at mcp.wandsol.kr.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

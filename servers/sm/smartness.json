@@ -1,0 +1,12 @@
+{
+  "name": "Smartness",
+  "description": "See the prices, bookings and guest messages of your hotel or holiday homes in Smartness.",
+  "publisher": "Smartness",
+  "website": "https://smartness.com/",
+  "url": "https://mcp.smartness.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

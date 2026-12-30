@@ -1,0 +1,12 @@
+{
+  "name": "Rectify",
+  "description": "Run support, wishes of users, plans and help pages for your software product from one place.",
+  "publisher": "Rectify",
+  "website": "https://www.rectify.so/",
+  "repository": "https://github.com/Umar-Lateef/rectify-mcp-server",
+  "url": "https://api.rectify.so/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rectify. Run your SaaS from chat: support inbox, feedback, roadmap, changelog, help center and uptime."
+}

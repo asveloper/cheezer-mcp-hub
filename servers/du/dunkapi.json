@@ -1,0 +1,25 @@
+{
+  "name": "DunkAPI",
+  "description": "Look up NBA schedules, games play by play, player figures and every shot.",
+  "publisher": "DunkAPI",
+  "website": "https://dunkapi.com/",
+  "repository": "https://github.com/sports-data-hq/nba-mcp-server",
+  "url": "https://mcp.dunkapi.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DunkAPI API key",
+      "hint": "Your DunkAPI API key. Get a free key (500 credits every month) at dunkapi.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "DunkAPI. NBA data and odds API (DunkAPI): 43 tools over REST and MCP, 500 free credits a month."
+}

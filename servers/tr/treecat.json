@@ -1,0 +1,10 @@
+{
+  "name": "Treecat",
+  "description": "List things on eBay, Poshmark and Mercari at once and take them down when sold, with Treecat.",
+  "publisher": "Treecat",
+  "website": "https://treecat.io/",
+  "url": "https://mcp.treecat.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

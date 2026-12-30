@@ -1,0 +1,11 @@
+{
+  "name": "Structure (structure.ml)",
+  "description": "Check catastrophe models used by insurers against past events and exposure data.",
+  "publisher": "lukehollis",
+  "website": "https://app.structure.ml/agents.md",
+  "repository": "https://github.com/lukehollis/structure-mcp",
+  "url": "https://app.structure.ml/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

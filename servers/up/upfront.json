@@ -1,0 +1,11 @@
+{
+  "name": "UPFRONT",
+  "description": "All-in ticket prices on UPFRONT, seat views and venue guides for US events. Free keys for apps.",
+  "publisher": "UPFRONTtickets",
+  "website": "https://upfront.tickets/",
+  "repository": "https://github.com/UPFRONTtickets/ai",
+  "url": "https://api.upfront.tickets/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

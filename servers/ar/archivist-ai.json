@@ -1,0 +1,12 @@
+{
+  "name": "Archivist AI",
+  "description": "Look up the characters, places and sessions of your D&D campaign in Archivist.",
+  "publisher": "Archivist AI",
+  "website": "https://www.myarchivist.ai/",
+  "repository": "https://github.com/Astrotomic/mcp.myarchivist.ai",
+  "url": "https://mcp.myarchivist.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Archivist AI. Official remote MCP server for Archivist AI TTRPG campaign memory: characters, sessions, and more."
+}

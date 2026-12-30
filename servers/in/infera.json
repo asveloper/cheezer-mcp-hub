@@ -1,0 +1,10 @@
+{
+  "name": "Infera",
+  "description": "Run protocols on lab instruments and read their data in Infera.",
+  "publisher": "Infera Bio",
+  "website": "https://infera.bio/",
+  "url": "https://mcp.infera.bio/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

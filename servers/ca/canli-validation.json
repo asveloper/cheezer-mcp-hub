@@ -1,0 +1,23 @@
+{
+  "name": "Canli Validation",
+  "description": "Check whether the result of a trading backtest is real or just luck.",
+  "publisher": "Canli Capital",
+  "website": "https://canlicapital.com/developers#ai-assistant",
+  "repository": "https://github.com/arhancanli/canlicapital",
+  "url": "https://canlicapital.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Canli Validation API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Canli Validation. Deflated Sharpe and PBO checks. A verdict is not admission to anything and is not a forecast."
+}

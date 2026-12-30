@@ -1,0 +1,11 @@
+{
+  "name": "AssetMark",
+  "description": "See your clients' portfolios at AssetMark as a financial adviser in the U.S. It only reads.",
+  "publisher": "AssetMark",
+  "website": "https://assetmark.com/",
+  "url": "https://mcp.assetmark.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

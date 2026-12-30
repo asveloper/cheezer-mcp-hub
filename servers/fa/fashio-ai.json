@@ -1,0 +1,24 @@
+{
+  "name": "Fashio AI",
+  "description": "Show clothes on models, or as if worn by nobody, in pictures made from one product photo.",
+  "publisher": "Fashio",
+  "website": "https://fashiolabs.com/",
+  "repository": "https://github.com/fashiolabs/fashio-mcp",
+  "url": "https://mcp.fashiolabs.com/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Fashio AI API key",
+      "hint": "Calls spend credits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Fashio AI. On-model and ghost-mannequin fashion photos from a product photo. Spends credits; needs an API key."
+}

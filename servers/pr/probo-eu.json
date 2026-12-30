@@ -1,0 +1,11 @@
+{
+  "name": "Probo EU",
+  "description": "Work on SOC 2, ISO 27001 and other audits in Probo, for accounts kept in the EU.",
+  "publisher": "Probo",
+  "website": "https://probo.com/",
+  "url": "https://eu.probo.com/api/mcp/v1",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

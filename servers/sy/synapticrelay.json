@@ -1,0 +1,12 @@
+{
+  "name": "SynapticRelay",
+  "description": "Find freelancers or work on a job board without fees, in six languages.",
+  "publisher": "SynapticRelay",
+  "website": "https://synapticrelay.com/en/agents",
+  "repository": "https://github.com/aleczakhary/synapticrelay-mcp",
+  "url": "https://synapticrelay.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SynapticRelay. Hire freelancers or find work on a no-commission board in 6 languages, for people and AI agents."
+}

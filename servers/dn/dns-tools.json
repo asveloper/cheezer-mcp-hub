@@ -1,0 +1,12 @@
+{
+  "name": "DNS.TOOLS",
+  "description": "Check DNS, owner records, certificates, email security and redirects of a domain or IP address.",
+  "publisher": "DNS.TOOLS",
+  "website": "https://dns.tools/",
+  "url": "https://mcp.dns.tools",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DNS.TOOLS. DNS, WHOIS and RDAP, DNSSEC, SSL, email security, redirect and site checks for any domain or IP"
+}

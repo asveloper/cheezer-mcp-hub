@@ -1,0 +1,10 @@
+{
+  "name": "Amaracus",
+  "description": "Manage AMARACUS encryption keys, encrypt and decrypt data, and add encryption to your application.",
+  "publisher": "Amaracus",
+  "repository": "https://github.com/AMARACUS/AMARACUS",
+  "url": "https://api.amaracus.tech/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

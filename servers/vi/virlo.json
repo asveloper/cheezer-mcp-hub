@@ -1,0 +1,25 @@
+{
+  "name": "Virlo",
+  "description": "Find trends and figures of short videos on TikTok, YouTube and Instagram.",
+  "publisher": "Virlo",
+  "website": "https://virlo.ai/",
+  "repository": "https://github.com/Virlo-AI/virlo-public-api-storefront",
+  "url": "https://dev.virlo.ai/api/mcp/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Virlo API key",
+      "hint": "Token for Virlo API. Get your key at dev.virlo.ai/dashboard/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Virlo. Short-form video analytics and trend intelligence for TikTok, YouTube, and Instagram"
+}

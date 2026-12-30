@@ -1,0 +1,11 @@
+{
+  "name": "GoKuna",
+  "description": "Hire a real person: real-world tasks done with photo or video proof.",
+  "publisher": "royherma",
+  "website": "https://gokuna.com/for-agents",
+  "repository": "https://github.com/royherma/gokuna-plugin",
+  "url": "https://gokuna.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

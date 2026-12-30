@@ -1,0 +1,10 @@
+{
+  "name": "iDO sport",
+  "description": "See your training and change its calendar in iDO sport, an app for coaches and athletes.",
+  "publisher": "iDO sport",
+  "website": "https://idosport.app/",
+  "url": "https://mcp.idosport.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Set to Send",
+  "description": "Schedule Bluesky & Pinterest posts with mandatory signed-in human approval before publishing.",
+  "publisher": "SamWylde",
+  "website": "https://settosend.com/",
+  "repository": "https://github.com/SamWylde/settosend-mcp",
+  "url": "https://settosend.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "settosend_api_key",
+      "label": "Set to Send API key",
+      "hint": "Make one on settosend.com under Networks, API keys. It starts with ql_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

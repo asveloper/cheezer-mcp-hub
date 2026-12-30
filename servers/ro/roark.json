@@ -1,0 +1,11 @@
+{
+  "name": "Roark",
+  "description": "Test phone assistants before they go live and score their calls in Roark.",
+  "publisher": "Roark",
+  "website": "https://roark.ai/",
+  "url": "https://mcp.roark.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Atlasly",
+  "description": "Research building sites in the UK and get CAD and map files of places worldwide with Atlasly.",
+  "publisher": "Atlasly",
+  "website": "https://atlasly.app/",
+  "url": "https://mcp.atlasly.app/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Atlasly. UK site research and worldwide CAD/GIS site context (DXF, GeoJSON, SVG) for architects"
+}

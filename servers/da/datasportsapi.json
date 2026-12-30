@@ -1,0 +1,11 @@
+{
+  "name": "DataSportsAPI",
+  "description": "Look up live scores, fixtures, line-ups, match figures and tables in 26 sports.",
+  "publisher": "DataSportsAPI",
+  "website": "https://datasportsapi.com/",
+  "url": "https://datasportsapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DataSportsAPI. Scores as they happen, schedules, line-ups, match stats and tables in 26 sports, as MCP tools."
+}

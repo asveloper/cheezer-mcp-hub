@@ -1,0 +1,11 @@
+{
+  "name": "Proctorio",
+  "description": "Look up the online exams of your school or university and their reviews in Proctorio.",
+  "publisher": "Proctorio",
+  "website": "https://proctorio.com/",
+  "url": "https://mcp.proctorio.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

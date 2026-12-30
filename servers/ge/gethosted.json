@@ -1,0 +1,11 @@
+{
+  "name": "GetHosted",
+  "description": "Check and register domain names, manage DNS and put web apps from GitHub online.",
+  "publisher": "Getonnet",
+  "website": "https://gethosted.no/",
+  "repository": "https://github.com/Getonnet/gethosted-plugins",
+  "url": "https://gethosted.no/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

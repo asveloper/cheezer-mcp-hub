@@ -1,0 +1,10 @@
+{
+  "name": "SYSCNC",
+  "description": "See the speeds, use and downtime of your CNC machines in SYSCNC.",
+  "publisher": "SYSCNC",
+  "website": "https://syscnc.com/",
+  "url": "https://mcp.syscnc.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

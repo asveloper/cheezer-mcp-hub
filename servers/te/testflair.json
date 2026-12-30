@@ -1,0 +1,12 @@
+{
+  "name": "TestFlair",
+  "description": "Turn what your software should do into test cases and scripts, run them and note the faults.",
+  "publisher": "TestFlair",
+  "website": "https://testflair.ai/",
+  "repository": "https://github.com/TestFlair/testflair-mcp",
+  "url": "https://mcp.testflair.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TestFlair. AI test automation: requirements to test cases, Selenium/Playwright scripts, runs and bugs."
+}

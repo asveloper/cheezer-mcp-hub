@@ -1,0 +1,10 @@
+{
+  "name": "Treble Docs",
+  "description": "Look up how to use the SDK of Treble, which simulates sound in rooms.",
+  "publisher": "Treble",
+  "website": "https://treble.tech/",
+  "url": "https://mcp.treble.tech/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

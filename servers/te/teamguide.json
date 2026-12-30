@@ -1,0 +1,10 @@
+{
+  "name": "TeamGuide",
+  "description": "Follow the goals, reviews and mood of your staff in TeamGuide, from Brazil.",
+  "publisher": "TeamGuide",
+  "website": "https://teamguide.app/",
+  "url": "https://mcp.teamguide.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

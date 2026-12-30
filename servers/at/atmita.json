@@ -1,0 +1,11 @@
+{
+  "name": "Atmita",
+  "description": "Message your Atmita agent - one connection reaches all its accounts and tools, WhatsApp included.",
+  "publisher": "Atmita",
+  "website": "https://www.atmita.com/",
+  "repository": "https://github.com/atmita-ai/atmita-mcp",
+  "url": "https://mcp.atmita.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

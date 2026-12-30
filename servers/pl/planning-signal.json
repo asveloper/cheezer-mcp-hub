@@ -1,0 +1,22 @@
+{
+  "name": "Planning Signal",
+  "description": "Search building applications at over 400 UK councils by postcode, with their conditions.",
+  "publisher": "Planning Signal",
+  "website": "https://www.planningsignal.co.uk/ai-assistants",
+  "url": "https://www.planningsignal.co.uk/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Planning Signal API key",
+      "hint": "Token: your Planning Signal API key (ps_live_...), from your account's API page.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Planning Signal. Search UK planning applications from 400+ councils by postcode or council, with decision conditions."
+}

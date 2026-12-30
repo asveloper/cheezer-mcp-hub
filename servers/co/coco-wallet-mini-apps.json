@@ -1,0 +1,10 @@
+{
+  "name": "Coco Wallet Mini Apps",
+  "description": "Build small apps that run inside Coco Wallet, a dollar wallet used in Venezuela.",
+  "publisher": "Coco Wallet",
+  "website": "https://cocowallet.app/",
+  "url": "https://mcp.cocowallet.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

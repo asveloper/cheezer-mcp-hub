@@ -1,0 +1,11 @@
+{
+  "name": "PostgreSQL Mailing Lists",
+  "description": "Search every PostgreSQL mailing list since 1991 with commits, code and docs.",
+  "publisher": "pg.ddx.io",
+  "website": "https://pg.ddx.io/",
+  "url": "https://pg.ddx.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "pg.ddx.io: the PostgreSQL community's memory. Every PostgreSQL mailing list since 1991, linked to the commits, code, commitfest and docs."
+}

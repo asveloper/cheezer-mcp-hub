@@ -1,0 +1,36 @@
+{
+  "name": "MUI",
+  "description": "Look up the documentation of Material UI, MUI X and Base UI, with the examples that belong to it.",
+  "publisher": "MUI",
+  "website": "https://mui.com/",
+  "repository": "https://github.com/mui/mui-x",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 5897,
+  "excludeTools": ["generateReactCode"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@mui/mcp",
+      "version": "0.1.12",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 30609408
+  },
+  "tools": [
+    {
+      "name": "fetchDocs",
+      "description": "Fetch documentation for one or more URLs extracted from previous tool calls responses. The URLs should be passed as an array in the \"urls\" argument."
+    },
+    {
+      "name": "useMuiDocs",
+      "description": "You must use this tool to answer any questions related to MUI components or documentation. The description of the tool contains links to llms.txt files that the user has made available…"
+    }
+  ]
+}

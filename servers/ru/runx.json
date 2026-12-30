@@ -1,0 +1,11 @@
+{
+  "name": "Runx",
+  "description": "The governed runtime skills. Search the catalog and inspect a skill before running it.",
+  "publisher": "Runx",
+  "website": "https://runx.ai/",
+  "repository": "https://github.com/runxhq/runx-plugin",
+  "url": "https://api.runx.ai/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

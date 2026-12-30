@@ -1,0 +1,12 @@
+{
+  "name": "KWeather",
+  "description": "Get weather, fine dust and warnings for places in Korea and the weather of cities worldwide.",
+  "publisher": "KWeather",
+  "website": "https://api.kweather.co.kr/",
+  "url": "https://apigw.kweather.co.kr/kw-mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "KWeather Weather. Korean neighborhood weather (incl. fine dust, warnings), world city weather, model point forecasts."
+}

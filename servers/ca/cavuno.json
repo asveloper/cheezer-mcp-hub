@@ -1,0 +1,11 @@
+{
+  "name": "Cavuno",
+  "description": "Manage your own job board in Cavuno.",
+  "publisher": "Cavuno",
+  "website": "https://cavuno.com/",
+  "url": "https://mcp.cavuno.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cavuno MCP. Connect Claude, Cursor, Codex, and other MCP clients to manage your Cavuno job board."
+}

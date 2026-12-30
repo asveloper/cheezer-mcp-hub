@@ -1,0 +1,11 @@
+{
+  "name": "Guidepoint",
+  "description": "Search expert interviews and transcripts and reach experts on an industry with Guidepoint.",
+  "publisher": "Guidepoint",
+  "website": "https://www.guidepoint.com/",
+  "url": "https://clapi.guidepoint.io/mcp-server/v1/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 2
+}

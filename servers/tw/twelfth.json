@@ -1,0 +1,11 @@
+{
+  "name": "Twelfth",
+  "description": "Read Twelfth workspace products, sales, inventory, suppliers, pricing, projects and actions.",
+  "publisher": "Twelfth",
+  "website": "https://twelfth.ai/",
+  "repository": "https://github.com/twelfth-ai/twelfth-mcp",
+  "url": "https://api.twelfth.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

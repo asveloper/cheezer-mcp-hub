@@ -1,0 +1,12 @@
+{
+  "name": "Sparkflights",
+  "description": "Look for cheap flights from your city by month and cabin and hear of new fares on a route.",
+  "publisher": "Sparkflights",
+  "website": "https://www.sparkflights.com/",
+  "repository": "https://github.com/Sparkflights-com/sparkflights-mcp",
+  "url": "https://www.sparkflights.com/mcp/search",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Sparkflights. Search flight fares by city, month, cabin and price, and watch a route for new deals.. travel, booking, trips"
+}

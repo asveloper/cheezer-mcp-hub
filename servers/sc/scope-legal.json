@@ -1,0 +1,11 @@
+{
+  "name": "Scope (Legal)",
+  "description": "Dispatch litigation work to legal-services professionals AI workflow.",
+  "publisher": "scope-bid",
+  "website": "https://scope.bid/",
+  "repository": "https://github.com/scope-bid/scope-mcp",
+  "url": "https://scope.bid/api/mcp/legal",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

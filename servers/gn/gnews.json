@@ -1,0 +1,25 @@
+{
+  "name": "GNews",
+  "description": "Search the news of over 80,000 sources or see today's top stories through GNews.",
+  "publisher": "GNews",
+  "website": "https://gnews.io/",
+  "repository": "https://github.com/gnews-io/gnews-io-mcp-server",
+  "url": "https://mcp.gnews.io/",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GNews API key",
+      "hint": "Your GNews API key. Get a free key at gnews.io/register.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "GNews. Official GNews API server: search news articles and top headlines from 80,000+ sources."
+}

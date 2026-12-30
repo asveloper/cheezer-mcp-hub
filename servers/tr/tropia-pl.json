@@ -1,0 +1,24 @@
+{
+  "name": "tropia.pl",
+  "description": "Look up Polish companies: register, links between people, finances and state aid.",
+  "publisher": "tropia.pl",
+  "website": "https://tropia.pl/api",
+  "repository": "https://github.com/ddaapp/tropia-mcp",
+  "url": "https://api.tropia.pl/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "tropia.pl API key",
+      "hint": "API key from tropia.pl/api (demo key: trp_demo_1daaac3ab3d6d898)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "tropia.pl: Polish companies (KRS). Polish company data from KRS: profiles, historical connections, financials, state aid."
+}

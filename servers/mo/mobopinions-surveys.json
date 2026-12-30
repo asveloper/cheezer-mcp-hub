@@ -1,0 +1,11 @@
+{
+  "name": "Mobopinions Surveys",
+  "description": "Build, target, launch and analyse consumer surveys (Survey Light, 71 tools).",
+  "publisher": "menaker",
+  "website": "https://surveys.mobopinions.com/",
+  "repository": "https://github.com/menaker/mobopinions-survey-gemini-cli-extension",
+  "url": "https://surveys.mobopinions.com/light-api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

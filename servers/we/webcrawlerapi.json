@@ -1,0 +1,12 @@
+{
+  "name": "WebCrawlerAPI",
+  "description": "Turn any web page into clean text with WebCrawlerAPI. It only reads.",
+  "publisher": "WebCrawlerAPI",
+  "website": "https://webcrawlerapi.com/",
+  "repository": "https://github.com/WebCrawlerAPI/mcp-server",
+  "url": "https://mcp.webcrawlerapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WebCrawlerAPI. Turn any web page into clean Markdown for your AI assistant. OAuth sign-in, no API key."
+}

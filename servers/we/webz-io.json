@@ -1,0 +1,13 @@
+{
+  "name": "Webz.io",
+  "description": "Search news, blogs, forums and the dark web by topic, language and date with Webz.io.",
+  "publisher": "Webz.io",
+  "website": "https://mcp.webz.io/",
+  "repository": "https://github.com/Webhose/webz-mcp-plugin",
+  "url": "https://mcp.webz.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Webz.io. Search Webz.io’s news, open-web and dark-web APIs with AI."
+}

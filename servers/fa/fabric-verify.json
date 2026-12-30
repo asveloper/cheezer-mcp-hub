@@ -1,0 +1,11 @@
+{
+  "name": "Fabric Verify",
+  "description": "Signed, publicly logged records of what your AI agent did, with proofs anyone can check offline.",
+  "publisher": "AugmentEV",
+  "website": "https://augmentev.com/fabric-verify",
+  "repository": "https://github.com/AugmentEV/fabric-verify-mcp",
+  "url": "https://mcp.augmentev.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

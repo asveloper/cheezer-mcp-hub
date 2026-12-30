@@ -1,0 +1,12 @@
+{
+  "name": "QuanticData",
+  "description": "Scrape, crawl and search the web and use proxies with QuanticData.",
+  "publisher": "QuanticData",
+  "website": "https://quanticdata.io/",
+  "repository": "https://github.com/quantumproxies/quanticdata-mcp-server",
+  "url": "https://api.quanticdata.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QuanticData. Web data and proxies for agents: scrape to Markdown, SERP, crawl/map, unlocker, collectors, proxies."
+}

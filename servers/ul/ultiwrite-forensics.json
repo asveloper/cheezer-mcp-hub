@@ -1,0 +1,11 @@
+{
+  "name": "Ultiwrite Forensics",
+  "description": "Document forensics and metadata analysis with temporary processing.",
+  "publisher": "Ultiwrite",
+  "website": "https://ultiwrite.tech/",
+  "repository": "https://github.com/ultiwrite/ultiwrite-forensics-plugins",
+  "url": "https://mcp.ultiwrite.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

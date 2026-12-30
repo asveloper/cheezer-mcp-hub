@@ -1,0 +1,13 @@
+{
+  "name": "Listen Notes",
+  "description": "Search podcasts and episodes, follow mentions and get transcripts with Listen Notes.",
+  "publisher": "Listen Notes",
+  "website": "https://www.listennotes.com/",
+  "repository": "https://github.com/PodcastAPI/skills",
+  "url": "https://mcp.listennotes.com/mcp/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Podcast Search by Listen Notes. Podcast search, PR leads, media monitoring, and on-demand speaker-labeled transcription."
+}

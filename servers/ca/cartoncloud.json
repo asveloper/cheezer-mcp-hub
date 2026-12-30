@@ -1,0 +1,11 @@
+{
+  "name": "CartonCloud",
+  "description": "Keep track of the goods, orders and transports of your warehouse in CartonCloud.",
+  "publisher": "CartonCloud",
+  "website": "https://cartoncloud.com/",
+  "url": "https://mcp.cartoncloud.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "WaseerHost",
+  "description": "Work with your web hosting at WaseerHost, a host for German websites.",
+  "publisher": "WaseerHost",
+  "website": "https://waseerhost.com/",
+  "url": "https://mcp.waseerhost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

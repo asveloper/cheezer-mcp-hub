@@ -1,0 +1,11 @@
+{
+  "name": "Tribute",
+  "description": "Sell subscriptions to your Telegram channel, take donations and offer products with Tribute.",
+  "publisher": "Tribute",
+  "website": "https://tribute.tg/",
+  "url": "https://mcp.tribute.tg/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

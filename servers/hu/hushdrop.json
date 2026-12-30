@@ -1,0 +1,12 @@
+{
+  "name": "Hushdrop",
+  "description": "Share a web page, report or small app through a private link with a password.",
+  "publisher": "Hushdrop",
+  "website": "https://hushdrop.dev/",
+  "repository": "https://github.com/maxtechera/hushdrop",
+  "url": "https://hushdrop.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hushdrop. Private, password-protected links for what AI agents build. Remote MCP with OAuth sign-in."
+}

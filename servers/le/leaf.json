@@ -1,0 +1,11 @@
+{
+  "name": "Leaf",
+  "description": "Keep track of the books you read, your goals and your days in a row in the app Leaf.",
+  "publisher": "Leaf",
+  "website": "https://readwithleaf.app/",
+  "url": "https://mcp.readwithleaf.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Leaf. AI assistant integration for Leaf — track books, log reading sessions, and manage your library."
+}

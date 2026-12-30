@@ -1,0 +1,24 @@
+{
+  "name": "Invoice Data Extraction",
+  "description": "Upload invoices and similar papers, say which facts you need and get them as a table.",
+  "publisher": "Invoice Data Extraction",
+  "website": "https://invoicedataextraction.com/",
+  "url": "https://mcp.invoicedataextraction.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Invoice Data Extraction API key",
+      "hint": "For a client that sends a key. Keys are created at invoicedataextraction.com/dashboard. A client that supports sign-in connects without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Invoice Data Extraction. Invoices and other financial documents to rows: upload, say what to extract, read the rows."
+}

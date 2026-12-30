@@ -1,0 +1,11 @@
+{
+  "name": "GMass",
+  "description": "Send campaigns and follow-ups from your own Gmail with GMass and see who opens them.",
+  "publisher": "GMass",
+  "website": "https://gmass.co/",
+  "url": "https://mcp.gmass.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

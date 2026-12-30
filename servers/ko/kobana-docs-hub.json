@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Docs Hub",
+  "description": "Public, read-only search of the Kobana Hub (Risco Sacado) documentation. No sign-in.",
+  "publisher": "universokobana",
+  "website": "https://docs.hub.kobana.com.br/en",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://docs.hub.kobana.com.br/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DataPocket",
+  "description": "Read-only web analytics and revenue attribution: traffic, sources, goals, funnels and revenue.",
+  "publisher": "ythknn",
+  "website": "https://trydatapocket.xyz/",
+  "repository": "https://github.com/ythknn/datapocket-mcp",
+  "url": "https://trydatapocket.xyz/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

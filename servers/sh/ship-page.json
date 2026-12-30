@@ -1,0 +1,12 @@
+{
+  "name": "ship.page",
+  "description": "Put an HTML page or a set of files online and get a link at once with ship.page.",
+  "publisher": "ship.page",
+  "website": "https://ship.page/",
+  "repository": "https://github.com/bitgate/ship.page",
+  "url": "https://ship.page/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ship.page. Deploy HTML from any agent: POST markup, get a live URL. Static hosting API with MCP tools."
+}

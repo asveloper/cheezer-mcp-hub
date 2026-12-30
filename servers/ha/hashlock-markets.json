@@ -1,0 +1,11 @@
+{
+  "name": "Hashlock Markets",
+  "description": "Non-custodial cross-chain OTC: sealed RFQ, negotiation, HTLC atomic swaps.",
+  "publisher": "Hashlock-Tech",
+  "website": "https://hashlock.markets/",
+  "repository": "https://github.com/Hashlock-Tech/hashlock-mcp",
+  "url": "https://hashlock.markets/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

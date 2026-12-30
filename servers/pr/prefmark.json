@@ -1,0 +1,10 @@
+{
+  "name": "PrefMark",
+  "description": "Read an investment memo that stays current, with what changed and what is open.",
+  "publisher": "eylonmkoret-creator",
+  "repository": "https://github.com/eylonmkoret-creator/prefmark-cursor-plugin",
+  "url": "https://prefmark.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

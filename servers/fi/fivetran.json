@@ -1,0 +1,11 @@
+{
+  "name": "Fivetran",
+  "description": "Check and manage the connections that Fivetran keeps between your data and its sources.",
+  "publisher": "Fivetran",
+  "website": "https://fivetran.com/",
+  "url": "https://api.fivetran.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

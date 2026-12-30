@@ -1,0 +1,11 @@
+{
+  "name": "GoWit",
+  "description": "Ask about the ads in online shops and marketplaces that run through GoWit. It only reads.",
+  "publisher": "GoWit",
+  "website": "https://gowit.com/",
+  "url": "https://mcp.gowit.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

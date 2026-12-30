@@ -1,0 +1,11 @@
+{
+  "name": "Donezo Inbox",
+  "description": "Read, sort and draft your Gmail and Outlook email in Donezo Inbox.",
+  "publisher": "Donezo Inbox",
+  "website": "https://donezoinbox.com/",
+  "url": "https://donezoinbox.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Donezo Inbox. Gmail client and dedicated email inboxes for AI agents via hosted MCP, with custom domains."
+}

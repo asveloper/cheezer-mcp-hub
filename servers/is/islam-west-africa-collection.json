@@ -1,0 +1,13 @@
+{
+  "name": "Islam West Africa Collection",
+  "description": "Search newspaper articles and other sources about Islam in West Africa. It only reads.",
+  "publisher": "Leibniz-Zentrum Moderner Orient",
+  "website": "https://islam.zmo.de/westafrica/",
+  "repository": "https://github.com/fmadore/iwac-mcp-server",
+  "url": "https://islam.zmo.de/mcp/",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Islam West Africa Collection (IWAC). Read-only access to the Islam West Africa Collection via Hugging Face datasets."
+}

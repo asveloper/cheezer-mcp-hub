@@ -1,0 +1,11 @@
+{
+  "name": "Morphix",
+  "description": "Generate and upscale AI images, video and audio with leading models, right from your AI chat.",
+  "publisher": "morphix-pro",
+  "website": "https://morphix.pro/",
+  "repository": "https://github.com/morphix-pro/morphix-plugin",
+  "url": "https://mcp.morphix.pro/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

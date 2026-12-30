@@ -1,0 +1,11 @@
+{
+  "name": "Fiscalisto",
+  "description": "Write invoices by the rules of Mexico (CFDI 4.0) and look after your taxes in Fiscalisto.",
+  "publisher": "Fiscalisto",
+  "website": "https://fiscalisto.com/",
+  "url": "https://fiscalisto.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Fiscalisto. Mexican invoicing (CFDI 4.0) and SAT taxes: search, draft and stamp invoices, IVA/ISR, 32-D."
+}

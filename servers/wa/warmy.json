@@ -1,0 +1,11 @@
+{
+  "name": "Warmy",
+  "description": "See whether the emails of your company reach the inbox or end up in spam, with Warmy.",
+  "publisher": "Warmy",
+  "website": "https://warmy.io/",
+  "url": "https://mcp.warmy.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

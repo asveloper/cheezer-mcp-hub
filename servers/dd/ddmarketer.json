@@ -1,0 +1,12 @@
+{
+  "name": "DDMarketer",
+  "description": "Find ideas for software in what users complain about, each rated by how well it could sell.",
+  "publisher": "DDMarketer",
+  "website": "https://www.ddmarketer.com/",
+  "repository": "https://github.com/CodePhantom-1/ddmarketer-mcp",
+  "url": "https://www.ddmarketer.com/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "DDMarketer. Find and validate SaaS ideas from real user complaints, scored for commercial intent."
+}

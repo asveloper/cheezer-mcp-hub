@@ -1,0 +1,13 @@
+{
+  "name": "CheckFlow EU",
+  "description": "Keep work that repeats in order with CheckFlow lists, for accounts with their data in the EU.",
+  "publisher": "CheckFlow",
+  "website": "https://docs.checkflow.io/",
+  "repository": "https://github.com/checkflowio/checkflow-mcp",
+  "url": "https://api-eu.checkflow.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CheckFlow. Run checklists, complete tasks and build process templates in your CheckFlow workspace."
+}

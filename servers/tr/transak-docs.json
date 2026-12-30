@@ -1,0 +1,11 @@
+{
+  "name": "Transak Docs",
+  "description": "Look up how people buy and sell crypto with normal money in your app through Transak.",
+  "publisher": "Transak",
+  "website": "https://transak.com/",
+  "url": "https://docs.transak.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

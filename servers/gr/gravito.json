@@ -1,0 +1,10 @@
+{
+  "name": "Gravito",
+  "description": "Look after the cookie consent banners of your websites in Gravito.",
+  "publisher": "Gravito",
+  "website": "https://gravito.fi/",
+  "url": "https://mcp.gravito.fi/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

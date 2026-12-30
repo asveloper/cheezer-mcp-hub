@@ -1,0 +1,11 @@
+{
+  "name": "Nylas",
+  "description": "Read and send mail and see calendars and contacts of linked accounts through Nylas.",
+  "publisher": "Nylas",
+  "website": "https://nylas.com/",
+  "url": "https://mcp.us.nylas.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

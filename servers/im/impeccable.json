@@ -1,0 +1,11 @@
+{
+  "name": "Impeccable",
+  "description": "Get critiques of the design of your app or website and keep your own taste in Impeccable.",
+  "publisher": "Impeccable",
+  "website": "https://impeccable.style/",
+  "url": "https://api.impeccable.style/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

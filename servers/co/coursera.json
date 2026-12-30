@@ -1,0 +1,11 @@
+{
+  "name": "Coursera",
+  "description": "Search Coursera's courses, videos and hands-on projects and study their material.",
+  "publisher": "Coursera",
+  "website": "https://www.coursera.org/",
+  "url": "https://api.coursera.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7
+}

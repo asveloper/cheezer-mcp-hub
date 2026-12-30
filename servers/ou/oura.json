@@ -1,0 +1,11 @@
+{
+  "name": "Oura",
+  "description": "Ask about your sleep, activity and recovery as your Oura ring measured them.",
+  "publisher": "Oura",
+  "website": "https://ouraring.com/",
+  "url": "https://api.ouraring.com/v2/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

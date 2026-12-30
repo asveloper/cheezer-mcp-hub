@@ -1,0 +1,12 @@
+{
+  "name": "Employment Hero",
+  "description": "Look up the employees, leave and pay of your company in Employment Hero.",
+  "publisher": "Employment Hero",
+  "website": "https://employmenthero.com/",
+  "url": "https://mcp.employmenthero.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "HR, human resources"
+}

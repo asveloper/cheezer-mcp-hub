@@ -1,0 +1,12 @@
+{
+  "name": "OpenAlex",
+  "description": "Search 300 million research papers, their citations, authors and institutions.",
+  "publisher": "OpenAlex",
+  "website": "https://openalex.org/",
+  "url": "https://mcp.openalex.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "OpenAlex. Search 250M+ research papers, citations and author profiles. Free OpenAlex account; OAuth sign-in."
+}

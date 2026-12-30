@@ -1,0 +1,12 @@
+{
+  "name": "CargoScope",
+  "description": "Track sea containers by number across 215 shipping lines, with arrival times and deadlines.",
+  "publisher": "CargoScope",
+  "website": "https://cargoscope.io/ai-apps",
+  "repository": "https://github.com/CargoScope/cargoscope-mcp",
+  "url": "https://mcp.cargoscope.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CargoScope. Track ocean containers, ETAs and pickup deadlines in ChatGPT, Claude and Gemini."
+}

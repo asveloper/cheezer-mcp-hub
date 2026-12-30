@@ -1,0 +1,11 @@
+{
+  "name": "Pingstack",
+  "description": "Cron, uptime, DNS, SSL and domain monitoring. Manage checks, dashboards and alerts; read incidents.",
+  "publisher": "atomicvan",
+  "website": "https://docs.pingstack.io/",
+  "repository": "https://github.com/atomicvan/pingstack-mcp",
+  "url": "https://app.pingstack.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "1Job",
+  "description": "Ask your AI about your job applications: find ones with no reply, prep interviews, update statuses.",
+  "publisher": "c-office",
+  "website": "https://1job.app/",
+  "repository": "https://github.com/c-office/1job-mcp",
+  "url": "https://api.1job.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

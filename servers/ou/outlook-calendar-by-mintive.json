@@ -1,0 +1,13 @@
+{
+  "name": "Outlook Calendar by Mintive",
+  "description": "List, read and change the events of your Outlook calendar through Mintive.",
+  "publisher": "Mintive",
+  "website": "https://mintmcp.com/",
+  "repository": "https://github.com/mintmcp/servers",
+  "url": "https://outlook-calendar.mintmcp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "A MCP server that works with Outlook Calendar to manage event listing, reading, and updates."
+}

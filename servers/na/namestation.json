@@ -1,0 +1,11 @@
+{
+  "name": "NameStation",
+  "description": "Brand names with available domains, aftermarket prices, brand analysis, and trademark checks.",
+  "publisher": "NameStation",
+  "website": "https://www.namestation.com/integrations",
+  "repository": "https://github.com/NameStation/plugins",
+  "url": "https://api.namestation.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

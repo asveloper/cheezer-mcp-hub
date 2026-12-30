@@ -1,0 +1,28 @@
+{
+  "name": "Maestro B2B Ad Library",
+  "description": "Search LinkedIn and Meta ads by advertiser or phrase and compare ad creative with landing pages.",
+  "publisher": "timkeeeeeen",
+  "website": "https://maestrogtm.com/b2b-ad-library/",
+  "repository": "https://github.com/timkeeeeeen/maestro-ad-library-skill",
+  "url": "https://library.maestrogtm.com/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "search_ads",
+    "get_ad",
+    "view_creative",
+    "find_inspiration",
+    "find_examples",
+    "aggregate_ads",
+    "research_brand",
+    "get_brand_brief",
+    "similar_brands",
+    "compare_brands",
+    "whats_new",
+    "search_transcripts",
+    "list_landing_pages",
+    "get_landing_page",
+    "remix_ad"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SocialFaktory",
+  "description": "Write in a brand's voice, generate short video, schedule and publish posts.",
+  "publisher": "SocialFaktory",
+  "website": "https://www.socialfaktory.com/",
+  "repository": "https://github.com/socialfaktory/socialfaktory-gemini-extension",
+  "url": "https://www.socialfaktory.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

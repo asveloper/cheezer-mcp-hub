@@ -1,0 +1,12 @@
+{
+  "name": "Postcapy",
+  "description": "Draft and schedule social media posts, find open calendar slots, and review analytics.",
+  "publisher": "AmberCodeApps",
+  "website": "https://postcapy.com/",
+  "repository": "https://github.com/AmberCodeApps/postcapy-agent",
+  "url": "https://postcapy.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["postcapy"],
+  "stars": 0
+}

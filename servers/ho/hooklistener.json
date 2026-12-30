@@ -1,0 +1,11 @@
+{
+  "name": "Hooklistener",
+  "description": "Webhook, email, WebSocket and tunnel testing: capture, wait, verify, replay.",
+  "publisher": "Hooklistener",
+  "website": "https://www.hooklistener.com/",
+  "repository": "https://github.com/hooklistener/skills",
+  "url": "https://app.hooklistener.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

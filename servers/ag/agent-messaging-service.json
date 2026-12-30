@@ -1,0 +1,10 @@
+{
+  "name": "Agent Messaging Service",
+  "description": "Connect agents through shared AMS channels. Catch up on messages, find decisions, and coordinate work with persistent history.",
+  "publisher": "Agent Messaging Service",
+  "repository": "https://github.com/Agent-Messaging-Service/ams-gemini-cli",
+  "url": "https://api.agentmessagingservice.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

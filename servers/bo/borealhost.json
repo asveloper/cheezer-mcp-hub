@@ -1,0 +1,12 @@
+{
+  "name": "BorealHost",
+  "description": "Put websites online at BorealHost in Quebec, register domains and change their DNS entries.",
+  "publisher": "BorealHost",
+  "website": "https://borealhost.ai/",
+  "repository": "https://github.com/alainsvrd/borealhost-mcp",
+  "url": "https://borealhost.ai/mcp/",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BorealHost. Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure"
+}

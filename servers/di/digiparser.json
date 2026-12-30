@@ -1,0 +1,11 @@
+{
+  "name": "DigiParser",
+  "description": "Read orders and invoices from customers and suppliers into tables with DigiParser.",
+  "publisher": "DigiParser",
+  "website": "https://digiparser.com/",
+  "url": "https://mcp.digiparser.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

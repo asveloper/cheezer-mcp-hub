@@ -1,0 +1,18 @@
+{
+  "name": "Velox TriFit",
+  "description": "Virtual try-on (VTO) API docs and SDK examples; OAuth account/guest photo uploads and try-ons.",
+  "publisher": "Velox-XR",
+  "website": "https://studio.v3lox.com/partner-api",
+  "repository": "https://github.com/Velox-XR/trifit-partner-api-example",
+  "url": "https://studio.v3lox.com/partner/trifit/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 1,
+  "includeTools": [
+    "search",
+    "fetch",
+    "get_integration_example",
+    "get_partner_access_requirements",
+    "get_partner_application_guide"
+  ]
+}

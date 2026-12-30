@@ -1,0 +1,11 @@
+{
+  "name": "TeamCalendar",
+  "description": "Look up sports schedules and tables and get calendars that stay up to date.",
+  "publisher": "TeamCalendar",
+  "website": "https://teamcalendar.com/docs/ai-agents",
+  "url": "https://teamcalendar.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TeamCalendar. Sports schedules, slates and standings, and calendar feeds that keep a team's games up to date."
+}

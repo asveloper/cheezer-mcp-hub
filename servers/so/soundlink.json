@@ -1,0 +1,10 @@
+{
+  "name": "Soundlink",
+  "description": "See which of your ads bring new listeners to your music on Spotify, with Soundlink.",
+  "publisher": "Soundlink",
+  "website": "https://getsoundlink.com/",
+  "url": "https://api.getsoundlink.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Daily Digest News",
+  "description": "See which news stories many outlets carry, how fast they spread and who owns the outlets.",
+  "publisher": "Daily Digest",
+  "website": "https://dailydigest.com/developers/",
+  "url": "https://dailydigest.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Daily Digest News. News stories grouped across outlets, with outlet counts, owners and coverage speed."
+}

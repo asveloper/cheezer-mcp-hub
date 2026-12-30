@@ -1,0 +1,10 @@
+{
+  "name": "MyCarTracks",
+  "description": "Work with the trips, mileage and costs of your vehicles in MyCarTracks.",
+  "publisher": "MyCarTracks",
+  "website": "https://mycartracks.com/",
+  "url": "https://mycartracks.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

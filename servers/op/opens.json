@@ -1,0 +1,10 @@
+{
+  "name": "Opens",
+  "description": "Look up the contacts and customer chats of your company in Opens, used in Brazil.",
+  "publisher": "Opens",
+  "website": "https://opens.com.br/",
+  "url": "https://mcp.opens.com.br/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

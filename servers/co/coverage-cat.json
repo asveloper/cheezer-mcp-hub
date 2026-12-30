@@ -1,0 +1,12 @@
+{
+  "name": "Coverage Cat",
+  "description": "Estimate what umbrella insurance costs in the U.S. and compare policies for your home.",
+  "publisher": "Coverage Cat",
+  "website": "https://www.coveragecat.com/",
+  "url": "https://www.coveragecat.com/api/consumer/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Coverage Cat. Estimate personal umbrella costs, compare standalone policies, or check an existing policy."
+}

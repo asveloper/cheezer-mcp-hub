@@ -1,0 +1,12 @@
+{
+  "name": "Have I Been Pwned",
+  "description": "Check whether email addresses, domains or passwords appeared in known data breaches.",
+  "publisher": "Have I Been Pwned",
+  "website": "https://haveibeenpwned.com/",
+  "url": "https://haveibeenpwned.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Have I Been Pwned. Breach intelligence API: email search, domain monitoring, passwords and stealer logs."
+}

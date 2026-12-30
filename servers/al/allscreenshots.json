@@ -1,0 +1,13 @@
+{
+  "name": "Allscreenshots",
+  "description": "Take pictures of websites, many at once or on a schedule, with Allscreenshots.",
+  "publisher": "Allscreenshots",
+  "website": "https://allscreenshots.com/",
+  "repository": "https://github.com/allscreenshots/allscreenshots-plugin",
+  "url": "https://mcp.allscreenshots.com/mcp/v1",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "Allscreenshots. Capture website screenshots, run bulk captures, and manage screenshot schedules and history."
+}

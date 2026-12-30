@@ -1,0 +1,11 @@
+{
+  "name": "Homie",
+  "description": "Find warm intros through your team's network, compare relationships and manage target lists.",
+  "publisher": "usehomie",
+  "website": "https://app.usehomie.com/",
+  "repository": "https://github.com/usehomie/homie-gemini-cli",
+  "url": "https://app.usehomie.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

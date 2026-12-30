@@ -1,0 +1,10 @@
+{
+  "name": "myCourseVille",
+  "description": "Look into your courses on myCourseVille, a learning site from Thailand.",
+  "publisher": "myCourseVille",
+  "website": "https://mycourseville.com/",
+  "url": "https://mcp.mycourseville.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

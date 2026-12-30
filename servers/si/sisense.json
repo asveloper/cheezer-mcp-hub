@@ -1,0 +1,12 @@
+{
+  "name": "Sisense",
+  "description": "Ask about your Sisense data and build charts and dashboards.",
+  "publisher": "Sisense",
+  "website": "https://sisense.com/",
+  "url": "https://mcp.sisense.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Sisense. Query your Sisense data in natural language and build charts, dashboards and Pulse workflows."
+}

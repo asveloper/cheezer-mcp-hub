@@ -1,0 +1,12 @@
+{
+  "name": "Agent Store",
+  "description": "Search a store of agent tools with daily security scans and prompt-injection checks.",
+  "publisher": "agent-x-hub",
+  "website": "https://agent-store.me/",
+  "repository": "https://github.com/agent-x-hub/agent-store-seo",
+  "url": "https://agent-store.me/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["agent_store_search", "agent_store_get_install"]
+}

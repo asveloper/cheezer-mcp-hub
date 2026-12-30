@@ -1,0 +1,13 @@
+{
+  "name": "JobGPT",
+  "description": "Search and apply for jobs, write resumes and track applications with JobGPT.",
+  "publisher": "6figr",
+  "website": "https://6figr.com/",
+  "url": "https://mcp.6figr.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "aliases": ["jobgpt"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "recruiting, hiring, careers"
+}

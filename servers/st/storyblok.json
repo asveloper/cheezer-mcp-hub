@@ -1,0 +1,11 @@
+{
+  "name": "Storyblok",
+  "description": "Work with the stories, components and assets of your Storyblok spaces.",
+  "publisher": "Storyblok",
+  "website": "https://storyblok.com/",
+  "url": "https://mcp.storyblok.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

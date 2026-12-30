@@ -1,0 +1,11 @@
+{
+  "name": "Octus",
+  "description": "Read news, data and analysis on company debt and credit from Octus.",
+  "publisher": "Octus",
+  "website": "https://octus.com/",
+  "url": "https://mcp.octus.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

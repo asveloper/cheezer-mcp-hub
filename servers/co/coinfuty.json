@@ -1,0 +1,11 @@
+{
+  "name": "Coinfuty",
+  "description": "Follow open interest, funding rates, volume and liquidations of crypto futures on Coinfuty.",
+  "publisher": "Coinfuty",
+  "website": "https://www.coinfuty.com/",
+  "url": "https://mcp.coinfuty.com/api/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Coinfuty. Free crypto futures data: open interest, funding, long/short, liquidations, volume. No API key."
+}

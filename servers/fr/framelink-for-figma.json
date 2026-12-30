@@ -1,0 +1,22 @@
+{
+  "name": "Framelink for Figma",
+  "description": "Read the layout, texts and colors of your Figma designs to turn them into code.",
+  "publisher": "Framelink",
+  "website": "https://framelink.ai/",
+  "url": "https://www.framelink.ai/mcp",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Figma access token",
+      "hint": "At figma.com, under Settings, Security, Personal access tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Figma-Token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

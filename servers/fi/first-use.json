@@ -1,0 +1,11 @@
+{
+  "name": "First Use",
+  "description": "Checks web pages on a real iPhone with an AI visitor, and voice agents with an AI caller.",
+  "publisher": "Rooshosh",
+  "website": "https://firstuse.dev/",
+  "repository": "https://github.com/Rooshosh/firstuse-plugin",
+  "url": "https://firstuse.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

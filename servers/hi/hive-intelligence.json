@@ -1,0 +1,23 @@
+{
+  "name": "Hive Intelligence",
+  "description": "Evidence-backed crypto due diligence with sources, freshness, and a runtime receipt on every call.",
+  "publisher": "hive-intel",
+  "website": "https://hiveintelligence.xyz/",
+  "repository": "https://github.com/hive-intel/hive-sdk",
+  "url": "https://mcp.hiveintelligence.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["hive-crypto", "hive-sdk"],
+  "stars": 22
+}

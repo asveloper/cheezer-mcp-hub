@@ -1,0 +1,11 @@
+{
+  "name": "Mokxi",
+  "description": "Put together an Arduino, ESP32 or Pico circuit with its code and try it out in a simulator.",
+  "publisher": "Mokxi",
+  "website": "https://mokxi.com/",
+  "url": "https://mokxi.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Mokxi. Build, check and open Arduino, ESP32 and Pico circuits with code in the Mokxi simulator."
+}

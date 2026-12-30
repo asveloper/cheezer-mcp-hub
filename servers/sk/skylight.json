@@ -1,0 +1,11 @@
+{
+  "name": "Skylight",
+  "description": "See which parts of your Ruby on Rails app are slow, measured by Skylight. It only reads.",
+  "publisher": "Skylight",
+  "website": "https://skylight.io/",
+  "url": "https://mcp.skylight.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

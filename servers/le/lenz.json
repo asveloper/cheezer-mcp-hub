@@ -1,0 +1,13 @@
+{
+  "name": "Lenz",
+  "description": "Have the facts, figures and quotes in your text checked against good sources.",
+  "publisher": "Lenz",
+  "website": "https://lenz.io/",
+  "repository": "https://github.com/lenzhq/lenz-mcp",
+  "url": "https://lenz.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Lenz. Check the facts, figures, and citations in your work against primary and authoritative sources."
+}

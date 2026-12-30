@@ -1,0 +1,22 @@
+{
+  "name": "Centipid ISP Billing",
+  "description": "Ask about income, subscribers, payments and routers of your internet company in Centipid.",
+  "publisher": "Centipid",
+  "website": "https://docs.centipidbilling.com/",
+  "url": "https://mcp.centipidbilling.com/mcp",
+  "category": "business",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Centipid ISP Billing API key",
+      "hint": "Where is created in the Centipid billing app under Settings, Developer. The key identifies which ISP the request belongs to and carries that operator's own permissions.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Centipid ISP Billing. Query your ISP's revenue, subscribers, payments and routers. Needs a Centipid account and API key."
+}

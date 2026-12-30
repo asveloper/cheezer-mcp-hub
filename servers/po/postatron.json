@@ -1,0 +1,11 @@
+{
+  "name": "Postatron",
+  "description": "Schedule, publish and measure social posts on X, Instagram, LinkedIn, TikTok, YouTube and more.",
+  "publisher": "henrwal",
+  "website": "https://postatron.com/",
+  "repository": "https://github.com/henrwal/postatron-cli",
+  "url": "https://api.postatron.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

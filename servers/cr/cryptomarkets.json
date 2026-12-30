@@ -1,0 +1,11 @@
+{
+  "name": "CryptoMarkets",
+  "description": "Crypto exchange listings, delistings, warnings and notices, history since 2017, new perps. No key.",
+  "publisher": "cryptomarkets-cc",
+  "website": "https://cryptomarkets.cc/developers",
+  "repository": "https://github.com/cryptomarkets-cc/crypto-listings-api",
+  "url": "https://cryptomarkets.cc/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 1
+}

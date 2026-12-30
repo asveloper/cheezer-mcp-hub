@@ -1,0 +1,12 @@
+{
+  "name": "GTmetrix",
+  "description": "Test how fast your pages load and see what to improve with GTmetrix.",
+  "publisher": "GTmetrix",
+  "website": "https://gtmetrix.com/",
+  "url": "https://gtmetrix.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Analyze web performance and get optimization insights from GTmetrix, directly in your AI workflow."
+}

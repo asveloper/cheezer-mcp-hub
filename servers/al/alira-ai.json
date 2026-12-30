@@ -1,0 +1,11 @@
+{
+  "name": "ALIRA-AI",
+  "description": "Generate software design documents (SDD) from C source code as Word or Markdown. Paid, free trial.",
+  "publisher": "SuresoftTechnologies",
+  "website": "https://alira-ai.ai/",
+  "repository": "https://github.com/SuresoftTechnologies/alira-ai-agent",
+  "url": "https://alira-ai.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

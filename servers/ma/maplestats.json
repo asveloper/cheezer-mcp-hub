@@ -1,0 +1,12 @@
+{
+  "name": "MapleStats",
+  "description": "Look up official figures on Canada from its statistics office, census and central bank.",
+  "publisher": "MapleStats",
+  "website": "https://maplestats.danielstats.io/",
+  "repository": "https://github.com/dsanchezp18/maplestats-mcp",
+  "url": "https://mcp.maplestats.danielstats.io/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MapleStats MCP. Cited, checkable Canadian open data: StatCan, Census, PUMFs, Bank of Canada, CMHC, portals (EN/FR)"
+}

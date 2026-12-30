@@ -1,0 +1,22 @@
+{
+  "name": "ContentSweep Supplier Feeds",
+  "description": "Map and validate recurring flat supplier catalogs with approved profiles and drift checks.",
+  "publisher": "SameagolStudios",
+  "website": "https://mcp.contentsweep.ai/imports",
+  "repository": "https://github.com/SameagolStudios/supplier-feed-examples",
+  "url": "https://mcp.contentsweep.ai/v1/feeds/mcp/",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "contentsweep_supplier_feeds_api_key",
+      "label": "Supplier Feeds API key",
+      "hint": "Verified organization API key for Supplier Feeds.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "traceroot",
+  "description": "Look into what your app with language models did, its alerts and test runs. It only reads.",
+  "publisher": "traceroot",
+  "website": "https://traceroot.ai/",
+  "repository": "https://github.com/traceroot-ai/traceroot",
+  "url": "https://mcp.traceroot.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "traceroot. Read your AI agent traces, findings, alerts, datasets and eval runs in traceroot. Read-only."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Testlio",
+  "description": "See the test runs and the bugs found in your app by the testers of Testlio.",
+  "publisher": "Testlio",
+  "website": "https://testlio.com/",
+  "url": "https://mcp.testlio.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

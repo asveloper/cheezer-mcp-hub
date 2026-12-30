@@ -1,0 +1,11 @@
+{
+  "name": "AlpineDataWorks",
+  "description": "Query scored economic, market and U.S. health data by region, with 13 starter tools.",
+  "publisher": "btabiado",
+  "website": "https://alpinedataworks.com/",
+  "repository": "https://github.com/btabiado/adw-mcp",
+  "url": "https://api.alpinedataworks.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

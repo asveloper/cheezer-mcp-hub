@@ -1,0 +1,10 @@
+{
+  "name": "Coro Docs",
+  "description": "Search the help of Coro, which guards the e-mail, devices and data of small companies.",
+  "publisher": "Coro",
+  "website": "https://coro.net/",
+  "url": "https://docs.coro.net/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

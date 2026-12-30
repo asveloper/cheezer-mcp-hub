@@ -1,0 +1,11 @@
+{
+  "name": "Support Agent Admin by Nova (CIVAI)",
+  "description": "Manage support agents and their CRM: conversations, follow-ups, contact imports, attachments and analytics.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/support-agent-admin",
+  "repository": "https://github.com/civai-technologies/support-agent-admin-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/support-agent-admin",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

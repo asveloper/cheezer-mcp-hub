@@ -1,0 +1,12 @@
+{
+  "name": "JustBlogged",
+  "description": "Write and publish posts on your JustBlogged blog and change its look, domain and writers.",
+  "publisher": "JustBlogged",
+  "website": "https://justblogged.com/ai",
+  "url": "https://justblogged.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "JustBlogged. Create, edit, organize, publish, and configure JustBlogged blogs from MCP clients."
+}

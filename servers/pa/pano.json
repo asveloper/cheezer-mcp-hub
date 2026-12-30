@@ -1,0 +1,11 @@
+{
+  "name": "PANO",
+  "description": "Search a hand-picked library of design examples, build palettes and save boards in PANO.",
+  "publisher": "PANO",
+  "website": "https://pano.vasa.works/",
+  "url": "https://mcp.vasa.works/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PANO. Search a hand-labeled design inspiration library, build palettes and save boards."
+}

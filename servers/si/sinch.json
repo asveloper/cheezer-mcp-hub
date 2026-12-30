@@ -1,0 +1,11 @@
+{
+  "name": "Sinch",
+  "description": "Send text messages, emails and calls through Sinch and see what arrived.",
+  "publisher": "Sinch",
+  "website": "https://sinch.com/",
+  "url": "https://mcp.sinch.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RentSeek Evidence",
+  "description": "Source-linked executive compensation data and developers.",
+  "publisher": "RentSeek",
+  "website": "https://rentseek.ing/developers",
+  "repository": "https://github.com/rentseek/rentseek-mcp",
+  "url": "https://rentseek.ing/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

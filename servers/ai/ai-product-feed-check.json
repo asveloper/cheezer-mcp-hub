@@ -1,0 +1,12 @@
+{
+  "name": "AI Product Feed Check",
+  "description": "Check whether a product feed is ready for shopping in AI apps and what to fix.",
+  "publisher": "Crescendo Lab",
+  "website": "https://catalog.cresclab.com/",
+  "url": "https://catalog.cresclab.com/api/mcp/",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AI Product Feed by Crescendo Lab. Check if a product feed is ready for AI shopping (ChatGPT, Gemini, AI Mode): score, gaps, fixes."
+}

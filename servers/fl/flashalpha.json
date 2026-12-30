@@ -1,0 +1,13 @@
+{
+  "name": "FlashAlpha",
+  "description": "Analyze U.S. options: dealer exposure, volatility, same-day options and unusual trades.",
+  "publisher": "FlashAlpha",
+  "website": "https://flashalpha.com/",
+  "repository": "https://github.com/FlashAlpha-lab/flashalpha-mcp",
+  "url": "https://lab.flashalpha.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "FlashAlpha. Real-time & historical options analytics: GEX, dealer flow, vol, VRP, 0DTE, sell-window, futures"
+}

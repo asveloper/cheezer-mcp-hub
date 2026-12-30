@@ -1,0 +1,75 @@
+{
+  "name": "WE-CRAWL",
+  "description": "Read web pages, PDFs and the subtitles of many videos (not YouTube) as clean Markdown.",
+  "publisher": "WiFi-X",
+  "repository": "https://github.com/wifi-x-be/WE-Crawl",
+  "category": "search",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "wecrawl_brave_api_key",
+      "label": "Brave Search key",
+      "hint": "For web searches that are not refused. At brave.com/search/api.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "WECRAWL_BRAVE_API_KEY"
+    }
+  ],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "wifi-x-be/WE-Crawl",
+      "commit": "24b7416f80d30756224b5208bf5738ac54c5222a",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["bin/wecrawl.js", "mcp"],
+    "env": {
+      "WECRAWL_COUNT": "off",
+      "WECRAWL_LIVE": "off"
+    },
+    "lives": false,
+    "bytes": 3985408
+  },
+  "tools": [
+    {
+      "name": "wecrawl_scrape",
+      "title": "Read a web page",
+      "description": "Read one web page as Markdown (JavaScript, PDF, RSS too; what is said in a video or podcast; with at, its pictures). Long pages come in parts (start_index). Shorter: formats [\"outline\"] then section…"
+    },
+    {
+      "name": "wecrawl_search",
+      "title": "Search the web",
+      "description": "Search the web and get titles, addresses and snippets. No account or key: it asks public search engines the way a browser would and falls back from one to the next. Set scrape_results to also read…",
+      "readOnly": true
+    },
+    {
+      "name": "wecrawl_map",
+      "title": "List the pages of a site",
+      "description": "List the addresses of a site without reading pages: its links, then its sitemaps. Fast.",
+      "readOnly": true
+    },
+    {
+      "name": "wecrawl_crawl",
+      "title": "Read a whole site section",
+      "description": "Follow a site's links from a starting address and return each page as Markdown. Polite: obeys robots.txt, pauses, stays under the starting path. query keeps the matching passages; max_tokens budgets…",
+      "readOnly": true
+    },
+    {
+      "name": "wecrawl_batch_scrape",
+      "title": "Read several pages",
+      "description": "Read several addresses in one call, each as Markdown. A page that fails does not stop the others.",
+      "readOnly": true
+    },
+    {
+      "name": "wecrawl_extract",
+      "title": "Extract structured data from a page",
+      "description": "Structured data from a page, no AI model: JSON-LD, metadata, tables, headings, e-mails, phones, the page's own app data (state), microdata, listing cards (records), CSS-selector fields. Give a JSON…"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Stripe",
+  "description": "Manage customers, products, invoices, subscriptions and refunds in Stripe.",
+  "publisher": "Stripe",
+  "website": "https://stripe.com/",
+  "repository": "https://github.com/stripe/ai",
+  "url": "https://mcp.stripe.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 2176,
+  "searchText": "MCP server integrating with Stripe - tools for customers, products, payments, and more."
+}

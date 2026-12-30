@@ -1,0 +1,11 @@
+{
+  "name": "Nordnet Sweden",
+  "description": "Ask about your shares, funds and savings at the online broker Nordnet in Sweden.",
+  "publisher": "Nordnet",
+  "website": "https://nordnet.se/",
+  "url": "https://mcp.nordnet.se/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

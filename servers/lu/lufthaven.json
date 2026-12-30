@@ -1,0 +1,11 @@
+{
+  "name": "Lufthaven",
+  "description": "Track flights and your trips, with status, routes and Wi-Fi on board.",
+  "publisher": "Lufthaven",
+  "website": "https://lufthaven.app/",
+  "url": "https://lufthaven.app/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lufthaven Flight Tracker. Flight tracker: your trips, any flight's live status, routes, Starlink Wi-Fi checks and fares.. travel, booking, trips"
+}

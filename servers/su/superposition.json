@@ -1,0 +1,10 @@
+{
+  "name": "Superposition",
+  "description": "Access Superposition recruiting — company profile, candidate review, pipeline health.",
+  "publisher": "Superposition",
+  "repository": "https://github.com/superpositionhq/ai-plugin",
+  "url": "https://app.superposition.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

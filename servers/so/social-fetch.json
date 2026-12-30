@@ -1,0 +1,13 @@
+{
+  "name": "Social Fetch",
+  "description": "Get public data from social networks for your own app through Social Fetch.",
+  "publisher": "Social Fetch",
+  "website": "https://www.socialfetch.dev/",
+  "repository": "https://github.com/social-freak-ltd/socialfetch-mcp",
+  "url": "https://api.socialfetch.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Social Fetch. Public social-data API and live docs for AI coding agents."
+}

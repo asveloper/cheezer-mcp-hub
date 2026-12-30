@@ -1,0 +1,10 @@
+{
+  "name": "Kumiho Memory",
+  "description": "Recall decisions, facts and preferences across conversations in your private Kumiho workspace.",
+  "publisher": "KumihoIO",
+  "repository": "https://github.com/KumihoIO/gemini-kumiho-memory",
+  "url": "https://mcp.kumiho.cloud/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

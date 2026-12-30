@@ -1,0 +1,11 @@
+{
+  "name": "CryptoMeter",
+  "description": "See crypto prices, large trades, funding rates and liquidations on the big exchanges. It only reads.",
+  "publisher": "CryptoMeter",
+  "website": "https://cryptometer.io/",
+  "url": "https://mcp.cryptometer.io/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

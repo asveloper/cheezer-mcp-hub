@@ -1,0 +1,22 @@
+{
+  "name": "Sematext",
+  "description": "Look into the logs, figures and alerts of your servers and apps in Sematext Cloud.",
+  "publisher": "Sematext",
+  "website": "https://sematext.com/",
+  "url": "https://mcp.sematext.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Sematext Cloud API key",
+      "hint": "In Sematext Cloud under Settings, API.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "apiKey {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

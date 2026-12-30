@@ -1,0 +1,10 @@
+{
+  "name": "AccessLint",
+  "description": "Check web pages for faults that keep people with disabilities out, with AccessLint.",
+  "publisher": "AccessLint",
+  "website": "https://accesslint.com/",
+  "url": "https://mcp.accesslint.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

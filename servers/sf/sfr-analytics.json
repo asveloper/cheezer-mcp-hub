@@ -1,0 +1,10 @@
+{
+  "name": "SFR Analytics",
+  "description": "Look up homes, deeds, rents, investors and lenders in the U.S. with SFR Analytics.",
+  "publisher": "SFR Analytics",
+  "website": "https://sfranalytics.com/",
+  "url": "https://mcp.sfranalytics.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

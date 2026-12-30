@@ -1,0 +1,11 @@
+{
+  "name": "eleMusic Create",
+  "description": "Make hosted songs and albums. Revise Library Originals. Export MIDI, WAV stems and ringtones.",
+  "publisher": "eleMusicLabs",
+  "website": "https://create.elemusiclabs.com/",
+  "repository": "https://github.com/eleMusicLabs/elemusic-studio-mcp",
+  "url": "https://create.elemusiclabs.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

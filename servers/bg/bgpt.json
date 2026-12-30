@@ -1,0 +1,14 @@
+{
+  "name": "BGPT",
+  "description": "Search scientific papers by their experiments, with results, limits and methods.",
+  "publisher": "BGPT",
+  "website": "https://bgpt.pro/",
+  "repository": "https://github.com/connerlambden/bgpt-mcp",
+  "url": "https://bgpt.pro/mcp/stream",
+  "category": "science",
+  "signIn": ["none"],
+  "aliases": ["bgpt"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BGPT - Scientific Paper Search. Search scientific papers with structured experimental data from full-text studies"
+}

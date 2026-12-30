@@ -1,0 +1,22 @@
+{
+  "name": "Data Quality Gate",
+  "description": "Check entire lead, order and inventory CSV/JSONL against approved contracts before writes.",
+  "publisher": "SameagolStudios",
+  "website": "https://mcp.contentsweep.ai/quality?channel=mcp&asset=data-quality-gate&campaign=quality-lead-preflight-60d",
+  "repository": "https://github.com/SameagolStudios/data-quality-gate-examples",
+  "url": "https://mcp.contentsweep.ai/v1/quality/mcp/",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "contentsweep_quality_api_key",
+      "label": "Data Quality Gate API key",
+      "hint": "Verified organization API key for Data Quality Gate.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

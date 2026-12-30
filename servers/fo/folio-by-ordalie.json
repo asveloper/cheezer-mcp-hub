@@ -1,0 +1,23 @@
+{
+  "name": "Folio by Ordalie",
+  "description": "Company lookup in public registers: SIREN, directors, filings, accounts, ownership, KYB, sanctions.",
+  "publisher": "OrdalieTech",
+  "website": "https://folio.ordalie.com/",
+  "repository": "https://github.com/OrdalieTech/folio-mcp",
+  "url": "https://folio.ordalie.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Token for extended quotas. Anonymous access works without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

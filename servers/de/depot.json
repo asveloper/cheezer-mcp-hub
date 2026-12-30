@@ -1,0 +1,11 @@
+{
+  "name": "Depot",
+  "description": "Check the container builds and CI runs of your team in Depot.",
+  "publisher": "Depot",
+  "website": "https://depot.dev/",
+  "url": "https://mcp.depot.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

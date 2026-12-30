@@ -1,0 +1,12 @@
+{
+  "name": "VakantieDiscounter",
+  "description": "Search package holidays from the Netherlands on VakantieDiscounter.",
+  "publisher": "VakantieDiscounter",
+  "website": "https://vakantiediscounter.nl/",
+  "url": "https://mcp.vakantiediscounter.nl/",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

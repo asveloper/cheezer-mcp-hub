@@ -1,0 +1,10 @@
+{
+  "name": "Wixel",
+  "description": "Create images, logos, slide decks, videos and documents with Wixel, the AI design studio by Wix.",
+  "publisher": "Wixel",
+  "repository": "https://github.com/wix/wixel-mcp",
+  "url": "https://mcp.wix.com/wixel",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 10
+}

@@ -1,0 +1,24 @@
+{
+  "name": "MailTester.com",
+  "description": "Check whether email addresses exist and can receive mail, one by one or as a list.",
+  "publisher": "MailTester.com",
+  "website": "https://app.mailtester.com/agent-gateway",
+  "repository": "https://github.com/mailtester-com/mailtester-mcp",
+  "url": "https://app.mailtester.com/mcp",
+  "category": "sales",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MailTester.com API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "MailTester Email Verification. Verify emails (valid/invalid/risky/unknown): MX, SMTP, catch-all, disposable. Free agent key."
+}

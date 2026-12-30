@@ -1,0 +1,12 @@
+{
+  "name": "Logz.io",
+  "description": "Search logs, metrics and traces of your systems in Logz.io.",
+  "publisher": "Logz.io",
+  "website": "https://logz.io/",
+  "url": "https://api.logz.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

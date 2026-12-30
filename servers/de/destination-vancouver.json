@@ -1,0 +1,11 @@
+{
+  "name": "Destination Vancouver",
+  "description": "Find events, sights, restaurants and rooms for meetings in Vancouver, Canada.",
+  "publisher": "Destination Vancouver",
+  "website": "https://destinationvancouver.com/",
+  "url": "https://mcp.destinationvancouver.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

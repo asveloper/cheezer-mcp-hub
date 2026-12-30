@@ -1,0 +1,11 @@
+{
+  "name": "Fuxux",
+  "description": "Schedule social posts on 12 platforms: create, edit, reschedule, delete, and list your queue.",
+  "publisher": "abogitoff",
+  "website": "https://www.fuxux.com/",
+  "repository": "https://github.com/abogitoff/fuxux-claude-plugin",
+  "url": "https://www.fuxux.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

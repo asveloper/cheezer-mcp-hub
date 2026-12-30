@@ -1,0 +1,22 @@
+{
+  "name": "Live Web Data API",
+  "description": "Fetch public web pages live and get clean Markdown, text or HTML.",
+  "publisher": "livewebdata-com",
+  "website": "https://livewebdata.com/",
+  "repository": "https://github.com/livewebdata-com/cli",
+  "url": "https://livewebdata.com/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "live_web_data_api_key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

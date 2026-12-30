@@ -1,0 +1,22 @@
+{
+  "name": "Threat Landscape",
+  "description": "Look up cyber attacks, threats and signs of an attack, in Threat Landscape.",
+  "publisher": "Threat Landscape",
+  "website": "https://threatlandscape.io/",
+  "url": "https://mcp.threatlandscape.io/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Threat Landscape API key",
+      "hint": "In your account at threatlandscape.io.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Threat Landscape. Cyber threat intelligence and indicators of compromise (IOCs) for cyber security AI agents"
+}

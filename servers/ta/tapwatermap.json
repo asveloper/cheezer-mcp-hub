@@ -1,0 +1,11 @@
+{
+  "name": "TapWaterMap",
+  "description": "Look up how clean the tap water of a U.S. city is, from EPA records. It only reads.",
+  "publisher": "TapWaterMap",
+  "website": "https://tapwatermap.com/developers/",
+  "url": "https://mcp.tapwatermap.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Query US tap-water quality from the EPA's SDWIS records — by city, system, or contaminant."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "NubeHost",
+  "description": "Buy, deploy, maintain and audit websites, domains, WordPress, PrestaShop and Moodle Skills and REST. Deploys need no FTP, and every payment is approved by a person.",
+  "publisher": "NubeHost",
+  "website": "https://nubehost.mx/",
+  "repository": "https://github.com/nubehost/agent-skills",
+  "url": "https://api.nubehost.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

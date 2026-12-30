@@ -1,0 +1,11 @@
+{
+  "name": "VoIPstudio",
+  "description": "Look up the calls, recordings and voicemails of your company phones in VoIPstudio. It only reads.",
+  "publisher": "VoIPstudio",
+  "website": "https://voipstudio.com/",
+  "url": "https://mcp.voipstudio.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

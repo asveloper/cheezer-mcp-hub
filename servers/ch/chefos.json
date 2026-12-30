@@ -1,0 +1,11 @@
+{
+  "name": "ChefOS",
+  "description": "Ask about the sales, stock, recipe costs, purchases and waste of your restaurant in ChefOS.",
+  "publisher": "ChefOS",
+  "website": "https://usechefos.com/",
+  "url": "https://mcp.chefos.us/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ChefOS. Ask about your restaurant's sales, inventory, recipe costs, purchasing, waste and counts in ChefOS."
+}

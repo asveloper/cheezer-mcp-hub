@@ -1,0 +1,11 @@
+{
+  "name": "Quotify",
+  "description": "Keep quotes from books, talks and podcasts in Quotify and find them again.",
+  "publisher": "Quotify",
+  "website": "https://mcp.quotify.to/",
+  "url": "https://mcp.quotify.to/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Quotify. Search, read and save quotes from your Quotify library."
+}

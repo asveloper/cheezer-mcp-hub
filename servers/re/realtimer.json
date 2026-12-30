@@ -1,0 +1,11 @@
+{
+  "name": "Realtimer",
+  "description": "Read your saved Realtimer sales call transcripts and AI summaries. Read-only, needs Realtimer Pro.",
+  "publisher": "aryzh",
+  "website": "https://realtimer.ai/",
+  "repository": "https://github.com/aryzh/realtimer-mcp",
+  "url": "https://realtimer.ai/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

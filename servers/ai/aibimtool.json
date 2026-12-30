@@ -1,0 +1,11 @@
+{
+  "name": "AIBIMTool",
+  "description": "Design buildings as IFC4 BIM models from a brief: an AI architect that plans, builds and edits.",
+  "publisher": "MeltFlexDevs",
+  "website": "https://aibimtool.com/",
+  "repository": "https://github.com/MeltFlexDevs/aibimtool-skills",
+  "url": "https://aibimtool.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "insurancemarket",
+  "description": "See your insurance policies at insurancemarket in Greece and compare offers for your car.",
+  "publisher": "insurancemarket",
+  "website": "https://insurancemarket.gr/",
+  "url": "https://mcp.insurancemarket.gr/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

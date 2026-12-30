@@ -1,0 +1,11 @@
+{
+  "name": "Drata",
+  "description": "Check controls, evidence and compliance tasks for SOC 2, ISO 27001 and others in Drata.",
+  "publisher": "Drata",
+  "website": "https://drata.com/",
+  "url": "https://mcp.drata.com/mcp/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

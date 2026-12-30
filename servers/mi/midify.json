@@ -1,0 +1,10 @@
+{
+  "name": "Midify",
+  "description": "Describe a song, get it as MIDI and change every note of it with Midify.",
+  "publisher": "Midify",
+  "website": "https://midify.app/",
+  "url": "https://mcp.midify.app/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Fleetwire",
+  "description": "Look after the bookings, deposits and vehicles of your rental business in Fleetwire.",
+  "publisher": "Fleetwire",
+  "website": "https://fleetwire.io/",
+  "url": "https://api.fleetwire.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

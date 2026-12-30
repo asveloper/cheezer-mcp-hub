@@ -1,0 +1,12 @@
+{
+  "name": "SportsTrackLive",
+  "description": "Analyze tracks of flights, rides and runs and follow live ones on SportsTrackLive.",
+  "publisher": "SportsTrackLive",
+  "website": "https://www.sportstracklive.com/",
+  "url": "https://mcp.sportstracklive.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SportsTrackLive. Live GPS sports tracking + per-sport analysis of GPX/IGC/FIT files: thermals, wind, phases, laps. travel, booking, trips"
+}

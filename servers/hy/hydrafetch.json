@@ -1,0 +1,11 @@
+{
+  "name": "Hydrafetch",
+  "description": "Clean web data: any URL to Markdown or JSON, plus search, crawls and company brand data.",
+  "publisher": "Hydrafetch",
+  "website": "https://hydrafetch.com/",
+  "repository": "https://github.com/Hydrafetch/mcp",
+  "url": "https://api.hydrafetch.com/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

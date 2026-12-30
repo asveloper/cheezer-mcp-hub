@@ -1,0 +1,11 @@
+{
+  "name": "Cortellis CMC Intelligence",
+  "description": "Find manufacturing and quality requirements for medicines in Clarivate's Cortellis data.",
+  "publisher": "Clarivate",
+  "website": "https://clarivate.com/",
+  "url": "https://api.clarivate.com/lifesciences/mcp-cmc/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

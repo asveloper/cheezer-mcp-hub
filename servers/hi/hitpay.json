@@ -1,0 +1,11 @@
+{
+  "name": "HitPay",
+  "description": "Sales, payouts, balances; create payment links and invoices. OAuth; no refunds.",
+  "publisher": "HitPay",
+  "website": "https://hitpayapp.com/",
+  "repository": "https://github.com/hit-pay/cursor-plugin",
+  "url": "https://mcp.hit-pay.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

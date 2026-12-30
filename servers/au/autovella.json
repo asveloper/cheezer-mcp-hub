@@ -1,0 +1,23 @@
+{
+  "name": "Autovella",
+  "description": "Project management, CRM, timesheets and invoicing (PSA) for agencies and service businesses.",
+  "publisher": "yashaswigarg-tech",
+  "website": "https://autovella.com/",
+  "repository": "https://github.com/yashaswigarg-tech/autovella-mcp-registry",
+  "url": "https://mcp.autovella.cloud/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "autovella_token",
+      "label": "Autovella token",
+      "hint": "Personal access token from your Autovella Profile, MCP card. It starts with pat_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

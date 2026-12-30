@@ -1,0 +1,13 @@
+{
+  "name": "CookieYes",
+  "description": "Manage cookie banners and scan websites for cookies in CookieYes.",
+  "publisher": "CookieYes",
+  "website": "https://www.cookieyes.com/",
+  "repository": "https://github.com/cookieyes/cookieyes-mcp",
+  "url": "https://app.cookieyes.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "CookieYes: Cookie Consent & GDPR Compliance. Cookie consent and GDPR/CCPA compliance: manage cookie banners and run cookie scans from AI chat."
+}

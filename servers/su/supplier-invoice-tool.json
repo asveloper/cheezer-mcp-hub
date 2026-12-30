@@ -1,0 +1,11 @@
+{
+  "name": "Supplier Invoice Tool",
+  "description": "Supplier invoices to draft Xero bills per job, for UK trades' AI assistants (test mode)",
+  "publisher": "Nero-Engine",
+  "website": "https://supplier-invoice-tool.nerolabs.workers.dev/docs",
+  "repository": "https://github.com/Nero-Engine/supplier-invoice-tool-mcp",
+  "url": "https://supplier-invoice-tool.nerolabs.workers.dev/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0
+}

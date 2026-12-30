@@ -1,0 +1,10 @@
+{
+  "name": "livecis",
+  "description": "Work with the data of your company in livecis, ERP software from Greece.",
+  "publisher": "livecis",
+  "website": "https://livecis.gr/",
+  "url": "https://mcp.livecis.gr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

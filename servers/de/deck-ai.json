@@ -1,0 +1,10 @@
+{
+  "name": "Deck AI",
+  "description": "Turn feedback from support, calls and Slack into plans for your product in Deck.",
+  "publisher": "Deck AI",
+  "website": "https://getdeck.io/",
+  "url": "https://mcp.getdeck.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cityweb",
+  "description": "Read the mail and calendar of your mailbox at Cityweb in Germany.",
+  "publisher": "Cityweb",
+  "website": "https://cityweb.de/",
+  "url": "https://mcp.cityweb.de/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

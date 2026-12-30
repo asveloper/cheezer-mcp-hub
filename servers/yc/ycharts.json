@@ -1,0 +1,11 @@
+{
+  "name": "YCharts",
+  "description": "Look up figures and charts on stocks, funds and the economy in YCharts.",
+  "publisher": "YCharts",
+  "website": "https://ycharts.com/",
+  "url": "https://mcp.ycharts.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

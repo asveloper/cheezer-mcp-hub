@@ -1,0 +1,10 @@
+{
+  "name": "Brainattic",
+  "description": "The knowledge base your AI reads and writes, under your rules —, EU-hosted.",
+  "publisher": "rutash",
+  "repository": "https://github.com/rutash/brainattic-gemini-cli",
+  "url": "https://app.brainattic.ai/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

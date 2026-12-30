@@ -1,0 +1,11 @@
+{
+  "name": "Otter.ai",
+  "description": "Search transcripts, summaries and action items of your meetings in Otter.",
+  "publisher": "Otter.ai",
+  "website": "https://otter.ai/",
+  "url": "https://mcp.otter.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

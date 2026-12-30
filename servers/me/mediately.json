@@ -1,0 +1,12 @@
+{
+  "name": "Mediately",
+  "description": "Look up medicines, how they act on each other and medical calculators in Mediately.",
+  "publisher": "Mediately",
+  "website": "https://mediately.co/",
+  "url": "https://mcp.mediately.co/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "medicine, healthcare"
+}

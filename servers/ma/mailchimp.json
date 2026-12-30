@@ -1,0 +1,12 @@
+{
+  "name": "Mailchimp",
+  "description": "Create email campaigns, manage audiences and read reports in Mailchimp.",
+  "publisher": "Intuit",
+  "website": "https://mailchimp.com/",
+  "url": "https://mcp.mailchimp.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "email marketing, newsletters, mailing"
+}

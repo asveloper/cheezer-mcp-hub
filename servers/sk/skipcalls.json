@@ -1,0 +1,12 @@
+{
+  "name": "SkipCalls",
+  "description": "24/7 AI phone receptionist: answers missed business calls, books appointments, sends call summaries.",
+  "publisher": "cail-io",
+  "website": "https://skipcalls.com/for-agents",
+  "repository": "https://github.com/cail-io/skipcalls-agent-skills",
+  "url": "https://be.skipcalls.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "aliases": ["skipcalls"],
+  "stars": 0
+}

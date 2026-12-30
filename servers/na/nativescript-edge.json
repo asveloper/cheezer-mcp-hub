@@ -1,0 +1,11 @@
+{
+  "name": "NativeScript Edge",
+  "description": "Build NativeScript apps that run live on your phone or computer, from Cloudflare's edge.",
+  "publisher": "NativeScript",
+  "website": "https://preview.nativescript.org/p/",
+  "repository": "https://github.com/NativeScript/edge-agents",
+  "url": "https://preview.nativescript.org/p/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 3
+}

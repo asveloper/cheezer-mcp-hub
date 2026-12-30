@@ -1,0 +1,11 @@
+{
+  "name": "Ateliq",
+  "description": "AI for fashion and jewellery brands: search Ateliq, get prices and products, and request a demo.",
+  "publisher": "PWIN-Technologies-Pvt-Ltd",
+  "website": "https://ateliq.co/",
+  "repository": "https://github.com/PWIN-Technologies-Pvt-Ltd/ateliq-agent-plugin",
+  "url": "https://ateliq.co/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

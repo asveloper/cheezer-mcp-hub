@@ -1,0 +1,11 @@
+{
+  "name": "Index One",
+  "description": "Build, backtest and deploy custom financial indices, and query index values, holdings and weights.",
+  "publisher": "index1one",
+  "website": "https://indexone.io/",
+  "repository": "https://github.com/index1one/indexone-mcp",
+  "url": "https://mcp.indexone.io",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

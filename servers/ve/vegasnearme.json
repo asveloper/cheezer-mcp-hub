@@ -1,0 +1,11 @@
+{
+  "name": "VegasNearMe",
+  "description": "Find shows, restaurants, sights and resorts in Las Vegas with dates and tickets.",
+  "publisher": "VegasNearMe",
+  "website": "https://www.vegasnearme.com/",
+  "url": "https://api.vegasnearme.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "VegasNearMe. Live Las Vegas shows, restaurants, attractions and resorts. Read-only, no API key needed."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "MailTester Ninja",
+  "description": "Check whether an email address works and find work emails with MailTester Ninja.",
+  "publisher": "MailTester Ninja",
+  "website": "https://mailtester.ninja/",
+  "url": "https://mcp.mailtester.ninja/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MailTester Ninja API key",
+      "hint": "Your MailTester Ninja key: a free API token from mailtester.ninja/free-email-verification-api (50 checks a day) or a paid key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MailTester Ninja. Verify email addresses live against their mail server and find work emails. Nothing stored."
+}

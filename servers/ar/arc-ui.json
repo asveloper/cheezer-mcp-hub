@@ -1,0 +1,24 @@
+{
+  "name": "Arc UI",
+  "description": "Search React components and page blocks with motion and how to install them in Arc UI.",
+  "publisher": "Arc UI",
+  "website": "https://uiarc.dev/",
+  "repository": "https://github.com/kuratlielia/arc-library",
+  "url": "https://uiarc.dev/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Arc UI API key",
+      "hint": "From uiarc.dev/account unlocks Arc Pro source. Free items work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Arc UI. React components and blocks with motion. Search docs, props and shadcn install commands."
+}

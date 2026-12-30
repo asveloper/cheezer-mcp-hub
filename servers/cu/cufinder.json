@@ -1,0 +1,11 @@
+{
+  "name": "CUFinder",
+  "description": "Find companies and business contacts and complete their data with CUFinder.",
+  "publisher": "CUFinder",
+  "website": "https://cufinder.io/",
+  "url": "https://mcp.cufinder.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

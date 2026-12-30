@@ -1,0 +1,25 @@
+{
+  "name": "Debitura",
+  "description": "Have unpaid bills collected abroad, in 180 countries, and follow each case in Debitura.",
+  "publisher": "Debitura",
+  "website": "https://www.debitura.com/",
+  "repository": "https://github.com/debitura/Debitura.MCP",
+  "url": "https://mcp.debitura.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Debitura API key",
+      "hint": "In other clients use your API key from app.debitura.com/CreditorApiKey.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "XApiKey",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Debitura — Cross-Border Debt Collection. Cross-border B2B debt collection in 180 countries: submit and track cases, handle tasks and quotes."
+}

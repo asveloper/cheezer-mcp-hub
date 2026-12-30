@@ -1,0 +1,11 @@
+{
+  "name": "American Trades Index",
+  "description": "US construction projects from public records: who is building them, the stage, and who to call.",
+  "publisher": "porter-stanley",
+  "website": "https://americantradesindex.com/connect",
+  "repository": "https://github.com/porter-stanley/american-trades-index-mcp",
+  "url": "https://mcp.americantradesindex.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

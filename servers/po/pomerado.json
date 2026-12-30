@@ -1,0 +1,11 @@
+{
+  "name": "Pomerado",
+  "description": "Have an agent use any website without a browser of its own.",
+  "publisher": "Pomerado",
+  "website": "https://pomerado.ai/",
+  "repository": "https://github.com/Pomerado/gemini-cli-extension",
+  "url": "https://mcp.pomerado.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

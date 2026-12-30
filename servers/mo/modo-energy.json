@@ -1,0 +1,11 @@
+{
+  "name": "Modo Energy",
+  "description": "Read prices, forecasts and research on battery storage and power markets at Modo Energy.",
+  "publisher": "Modo Energy",
+  "website": "https://modoenergy.com/",
+  "url": "https://mcp.modoenergy.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

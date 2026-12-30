@@ -1,0 +1,24 @@
+{
+  "name": "Lolipop",
+  "description": "Manage your websites on the Japanese hosting service Lolipop.",
+  "publisher": "GMO Pepabo",
+  "website": "https://lolipop.jp/",
+  "repository": "https://github.com/pepabo/lolipop-mcp",
+  "url": "https://lolipop.jp/api/v1/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Lolipop access token",
+      "hint": "In the Lolipop user panel, as a personal access token.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Lolipop MCP Server. Official remote MCP server for Lolipop Rental Server by GMO Pepabo."
+}

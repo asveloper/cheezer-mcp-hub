@@ -1,0 +1,12 @@
+{
+  "name": "Scandit",
+  "description": "Get trial keys and set up Scandit's barcode scanning in your app.",
+  "publisher": "Scandit",
+  "repository": "https://github.com/Scandit/skills",
+  "url": "https://ssl.scandit.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Scandit. Create a Scandit account, get trial license keys and set up the Scandit SDK in your app."
+}

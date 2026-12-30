@@ -1,0 +1,10 @@
+{
+  "name": "Kausate",
+  "description": "Look up companies in the official registers of many countries through Kausate.",
+  "publisher": "Kausate",
+  "website": "https://kausate.com/",
+  "url": "https://mcp.kausate.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

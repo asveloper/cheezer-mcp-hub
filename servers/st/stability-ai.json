@@ -1,0 +1,22 @@
+{
+  "name": "Stability AI",
+  "description": "Make and change pictures, videos and sounds with the models of Stability AI.",
+  "publisher": "Stability AI",
+  "website": "https://stability.ai/",
+  "url": "https://mcp.stability.ai/mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Stability API key",
+      "hint": "At platform.stability.ai, where Stability AI keeps the accounts of developers.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

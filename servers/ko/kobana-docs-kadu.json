@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Docs Kadu",
+  "description": "Public, read-only search of the Kobana Kadu documentation. No sign-in.",
+  "publisher": "universokobana",
+  "website": "https://docs.kadu.ia.br/en",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://docs.kadu.ia.br/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

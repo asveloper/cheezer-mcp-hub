@@ -1,0 +1,127 @@
+{
+  "name": "Nora",
+  "description": "Start, stop and watch the OpenClaw and Hermes agents on your own Nora server.",
+  "publisher": "solomon2773",
+  "repository": "https://github.com/solomon2773/nora",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "nora_api_url",
+      "label": "Address of your Nora",
+      "hint": "Such as https://nora.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "NORA_API_URL"
+    },
+    {
+      "id": "nora_api_key",
+      "label": "Nora API key",
+      "hint": "In Nora, on your workspace's page. With agents:read, monitoring:read and, to start and stop, agents:write. It starts with nora_.",
+      "secret": true,
+      "in": "env",
+      "variable": "NORA_API_KEY"
+    }
+  ],
+  "stars": 65,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@noraai/mcp-server",
+      "version": "0.1.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "nora-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28504064
+  },
+  "tools": [
+    {
+      "name": "list_agents",
+      "title": "List agents",
+      "description": "List all agents accessible to the API key's workspace, with status, runtime family, deploy target, resources, and placement.",
+      "readOnly": true
+    },
+    {
+      "name": "get_agent",
+      "title": "Get agent details",
+      "description": "Fetch one agent with live-reconciled status and runtime details (container state, gateway info, resources).",
+      "readOnly": true
+    },
+    {
+      "name": "get_agent_stats",
+      "title": "Get agent statistics",
+      "description": "Fetch real-time agent resource utilization and execution statistics (CPU, memory, disk, network, active tasks, error counts).",
+      "readOnly": true
+    },
+    {
+      "name": "get_agent_versions",
+      "title": "List agent config versions",
+      "description": "List an agent's configuration version history (snapshots taken on config changes; usable with the dashboard's rollback).",
+      "readOnly": true
+    },
+    {
+      "name": "deploy_agent",
+      "title": "Deploy a new agent",
+      "description": "Provision and deploy a new agent runtime. Queues the deployment and returns the created agent; poll get_agent until status is 'running'."
+    },
+    {
+      "name": "start_agent",
+      "title": "Start agent",
+      "description": "Start a stopped agent runtime."
+    },
+    {
+      "name": "stop_agent",
+      "title": "Stop agent",
+      "description": "Stop a running agent runtime. The agent keeps its state and can be started again."
+    },
+    {
+      "name": "restart_agent",
+      "title": "Restart agent",
+      "description": "Restart a running agent runtime in place."
+    },
+    {
+      "name": "redeploy_agent",
+      "title": "Redeploy agent",
+      "description": "Tear down and re-provision the agent's runtime container with its current configuration. Only valid when the agent is stopped, in warning, or in error state — stop a running agent first."
+    },
+    {
+      "name": "get_platform_metrics",
+      "title": "Get platform metrics",
+      "description": "Fleet-level metrics for the workspace: agent counts by status (active/deploying/warning/error/queued/stopped), total deployments, and provisioning queue depth.",
+      "readOnly": true
+    },
+    {
+      "name": "get_fleet_status",
+      "title": "Get fleet status",
+      "description": "Fleet-wide needs-attention roll-up for agents and platform components.",
+      "readOnly": true
+    },
+    {
+      "name": "list_monitoring_events",
+      "title": "List monitoring events",
+      "description": "Recent platform/agent events (deploys, lifecycle changes, alerts, budget crossings). Filter by agent, type, free-text search, or time range.",
+      "readOnly": true
+    },
+    {
+      "name": "get_agent_metrics",
+      "title": "Get agent metrics",
+      "description": "Time-series usage metrics for one agent (CPU, memory, network, disk, tokens) over a time window. Defaults to the last 24h.",
+      "readOnly": true
+    },
+    {
+      "name": "get_agent_metrics_summary",
+      "title": "Get agent metrics summary",
+      "description": "Aggregated metrics summary for one agent (totals and latest samples).",
+      "readOnly": true
+    },
+    {
+      "name": "get_agent_cost",
+      "title": "Get agent cost",
+      "description": "Token-cost rollup for one agent (input/output/total tokens and USD cost, pricing-aware per model). Defaults to the last 30 days.",
+      "readOnly": true
+    }
+  ]
+}

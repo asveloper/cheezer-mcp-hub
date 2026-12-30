@@ -1,0 +1,13 @@
+{
+  "name": "Rakazo",
+  "description": "Hand work to your Rakazo bots, see what they come back with and answer when they ask.",
+  "publisher": "Rakazo",
+  "website": "https://rakazo.com/",
+  "repository": "https://github.com/elie222/rakazo",
+  "url": "https://app.rakazo.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Rakazo. Send tasks to your Rakazo bots, read their replies, and answer follow-up questions."
+}

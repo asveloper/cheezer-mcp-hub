@@ -1,0 +1,12 @@
+{
+  "name": "Sente",
+  "description": "Check, convert and create electronic invoices for the EU, such as XRechnung and ZUGFeRD.",
+  "publisher": "rlab.works",
+  "website": "https://mcp.sente.in/",
+  "repository": "https://github.com/seanbabalala/rlab-remote-mcp",
+  "url": "https://mcp.sente.in/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "rlab.works Compliance, Banking & Regulatory MCP. 12 deterministic EU e-invoice, ISO 20022, DMARC, SEC EDGAR & WCAG tools by rlab.works."
+}

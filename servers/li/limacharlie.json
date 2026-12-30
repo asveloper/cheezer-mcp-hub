@@ -1,0 +1,11 @@
+{
+  "name": "LimaCharlie",
+  "description": "Look into alerts, computers and detection rules of your company in LimaCharlie.",
+  "publisher": "LimaCharlie",
+  "website": "https://limacharlie.io/",
+  "url": "https://mcp.limacharlie.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

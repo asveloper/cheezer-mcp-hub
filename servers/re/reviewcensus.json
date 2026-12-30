@@ -1,0 +1,23 @@
+{
+  "name": "ReviewCensus",
+  "description": "Unofficial Trustpilot data: scores and their history, reviews, company filters. No key needed.",
+  "publisher": "eduair94",
+  "website": "https://reviewcensus.com/",
+  "repository": "https://github.com/eduair94/reviewcensus-mcp",
+  "url": "https://api.reviewcensus.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "x-api-key",
+      "hint": "Without a key the answers are short and hide people and contacts. Free trial key at reviewcensus.com/pricing.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

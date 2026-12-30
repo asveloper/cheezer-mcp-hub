@@ -1,0 +1,11 @@
+{
+  "name": "Music Agent by Nova (CIVAI)",
+  "description": "Find music and lyrics and write songs.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/music-agent",
+  "repository": "https://github.com/civai-technologies/music-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/music-agent",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

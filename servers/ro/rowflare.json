@@ -1,0 +1,22 @@
+{
+  "name": "Rowflare",
+  "description": "Look things up in your tables in Rowflare, an open source database tool, and change them.",
+  "publisher": "Rowflare",
+  "website": "https://rowflare.com/",
+  "repository": "https://github.com/rowflare/rowflare",
+  "url": "https://app.rowflare.com/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Rowflare API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Rowflare. Read and write Rowflare bases (open-source Airtable alternative): records, tables, fields, totals."
+}

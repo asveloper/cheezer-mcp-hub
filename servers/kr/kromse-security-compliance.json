@@ -1,0 +1,22 @@
+{
+  "name": "KROMSE Security & Compliance",
+  "description": "Live CVE & CISA KEV checks, secrets, OWASP LLM/EU AI Act audits, Raid 0-day & Rook Autofix.",
+  "publisher": "Kromse-labs",
+  "website": "https://www.kromse.com/console?tab=ide",
+  "repository": "https://github.com/Kromse-labs/kromse-gemini-extension",
+  "url": "https://api.kromse.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "kromse_api_key",
+      "label": "Kromse API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

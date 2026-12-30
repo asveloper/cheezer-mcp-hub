@@ -1,0 +1,10 @@
+{
+  "name": "EventSquare",
+  "description": "Sell tickets for your events and check guests at the door with EventSquare, from Belgium.",
+  "publisher": "EventSquare",
+  "website": "https://eventsquare.io/",
+  "url": "https://mcp.eventsquare.io/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

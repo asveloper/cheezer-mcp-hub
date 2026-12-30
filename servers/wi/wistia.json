@@ -1,0 +1,13 @@
+{
+  "name": "Wistia",
+  "description": "Manage your videos, folders, channels, captions and viewer statistics in Wistia.",
+  "publisher": "Wistia",
+  "website": "https://docs.wistia.com/",
+  "repository": "https://github.com/wistia/agent-plugins",
+  "url": "https://api.wistia.com/mcp/api",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Wistia. Manage a Wistia video hosting account: media, folders, channels, captions, analytics, and Mochine."
+}

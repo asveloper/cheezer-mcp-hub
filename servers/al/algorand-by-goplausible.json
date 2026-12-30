@@ -1,0 +1,10 @@
+{
+  "name": "Algorand by GoPlausible",
+  "description": "Look up accounts, assets and apps on the Algorand blockchain and prepare transactions.",
+  "publisher": "GoPlausible",
+  "website": "https://goplausible.com/",
+  "url": "https://algorandmcp.goplausible.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

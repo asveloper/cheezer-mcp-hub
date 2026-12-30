@@ -1,0 +1,13 @@
+{
+  "name": "OpenPencil",
+  "description": "Look at designs in OpenPencil, draw new ones, change them and export them.",
+  "publisher": "OpenPencil",
+  "website": "https://openpencil.dev/",
+  "repository": "https://github.com/open-pencil/open-pencil",
+  "url": "https://cloud.openpencil.dev/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OpenPencil. Read, create, and edit designs in OpenPencil, locally or in OpenPencil Cloud, and export them."
+}

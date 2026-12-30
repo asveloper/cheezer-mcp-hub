@@ -1,0 +1,11 @@
+{
+  "name": "SpyCloud",
+  "description": "Check in SpyCloud whether passwords and accounts of your company have been stolen.",
+  "publisher": "SpyCloud",
+  "website": "https://spycloud.com/",
+  "url": "https://mcp.spycloud.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

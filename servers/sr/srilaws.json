@@ -1,0 +1,11 @@
+{
+  "name": "SriLaws",
+  "description": "Search Sri Lankan legislation, resolve citations and read exact sections.",
+  "publisher": "Aturio",
+  "website": "https://srilaws.com/",
+  "repository": "https://github.com/Aturio/aturio-readers",
+  "url": "https://srilaws.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

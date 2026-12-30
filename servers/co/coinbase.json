@@ -1,0 +1,12 @@
+{
+  "name": "Coinbase",
+  "description": "View balances, orders and market prices of your Coinbase account.",
+  "publisher": "Coinbase",
+  "website": "https://coinbase.com/",
+  "url": "https://agents.coinbase.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["coinbase"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Silicon Analysts",
+  "description": "Look up what AI chips, memory and wafers cost and how much chip plants can make.",
+  "publisher": "Silicon Analysts",
+  "website": "https://siliconanalysts.com/",
+  "url": "https://siliconanalysts.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Silicon Analysts. Dated, sourced semiconductor data: chip costs, HBM/wafer pricing, fab capacity, policy, forecasts."
+}

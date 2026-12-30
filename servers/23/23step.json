@@ -1,0 +1,11 @@
+{
+  "name": "23step",
+  "description": "List, read, search, and annotate AI agent runs. Free tier.",
+  "publisher": "23step",
+  "website": "https://23step.com/",
+  "repository": "https://github.com/23Step/23step-plugins",
+  "url": "https://mcp.23step.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 4
+}

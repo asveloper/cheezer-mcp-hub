@@ -1,0 +1,10 @@
+{
+  "name": "Matador",
+  "description": "See the leads, messages and appointments of your car dealership in Matador.",
+  "publisher": "Matador AI",
+  "website": "https://matador.ai/",
+  "url": "https://mcp.matador.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

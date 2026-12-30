@@ -1,0 +1,10 @@
+{
+  "name": "Cold Email Drafter",
+  "description": "Finds local businesses, grounds a 3-email cold outreach draft in a real detail from their site, and gate-checks it before you send.",
+  "publisher": "FindAgent",
+  "repository": "https://github.com/FindAgent/gemini-cold-email-drafter",
+  "url": "https://mcp.findagent.cloud/agents/cold-email-drafter",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

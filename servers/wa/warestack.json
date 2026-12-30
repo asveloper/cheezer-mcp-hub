@@ -1,0 +1,10 @@
+{
+  "name": "Warestack",
+  "description": "See what a change on GitHub still needs before it can be merged with Warestack.",
+  "publisher": "Warestack",
+  "website": "https://warestack.com/",
+  "url": "https://mcp.warestack.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

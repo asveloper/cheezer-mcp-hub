@@ -1,0 +1,10 @@
+{
+  "name": "Pasa por Caja",
+  "description": "Compare prices between shops in Chile, Peru and Colombia on Pasa por Caja.",
+  "publisher": "Pasa por Caja",
+  "website": "https://pasaporcaja.cl/",
+  "url": "https://mcp.pasaporcaja.cl/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

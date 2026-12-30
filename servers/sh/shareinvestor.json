@@ -1,0 +1,11 @@
+{
+  "name": "ShareInvestor",
+  "description": "Look up shares, prices and company news from the Singapore stock market in ShareInvestor.",
+  "publisher": "ShareInvestor",
+  "website": "https://shareinvestor.com/",
+  "url": "https://mcp.shareinvestor.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

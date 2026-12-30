@@ -1,0 +1,11 @@
+{
+  "name": "Phonely",
+  "description": "Look after the phone assistant that takes calls for your company in Phonely.",
+  "publisher": "Phonely",
+  "website": "https://phonely.ai/",
+  "url": "https://mcp.phonely.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

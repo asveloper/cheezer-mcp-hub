@@ -1,0 +1,89 @@
+{
+  "name": "Shodan by burtthecoder",
+  "description": "Look up what Shodan knows of an address on the internet: open ports, services, certificates and known weaknesses.",
+  "publisher": "burtthecoder",
+  "repository": "https://github.com/w0h1v/mcp-shodan",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "shodan_api_key",
+      "label": "Shodan API key",
+      "hint": "At account.shodan.io. Searching with filters needs a paid plan.",
+      "secret": true,
+      "in": "env",
+      "variable": "SHODAN_API_KEY"
+    }
+  ],
+  "stars": 200,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@burtthecoder/mcp-shodan",
+      "version": "1.0.43",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-shodan",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 68300800
+  },
+  "tools": [
+    {
+      "name": "ip_lookup",
+      "description": "Retrieve comprehensive information about an IP address, including geolocation, operating system, open ports, running services (product, version, CPE), known vulnerabilities (CVEs), SSL certificates…",
+      "readOnly": true
+    },
+    {
+      "name": "shodan_search",
+      "description": "Search Shodan's database of internet-connected devices. Returns detailed information about matching devices including services, vulnerabilities, and geographic distribution. Supports advanced search…",
+      "readOnly": true
+    },
+    {
+      "name": "cve_lookup",
+      "description": "Query detailed vulnerability information from Shodan's CVEDB. Returns comprehensive CVE details including CVSS scores (v4/v3/v2), EPSS probability and ranking, KEV status, proposed mitigations…",
+      "readOnly": true
+    },
+    {
+      "name": "dns_lookup",
+      "description": "Resolve domain names to IP addresses using Shodan's DNS service. Supports batch resolution of multiple hostnames in a single query. Returns IP addresses mapped to their corresponding hostnames.",
+      "readOnly": true
+    },
+    {
+      "name": "reverse_dns_lookup",
+      "description": "Perform reverse DNS lookups to find hostnames associated with IP addresses. Supports batch lookups of multiple IP addresses in a single query. Returns all known hostnames for each IP address, with…",
+      "readOnly": true
+    },
+    {
+      "name": "cpe_lookup",
+      "description": "Search for Common Platform Enumeration (CPE) entries by product name in Shodan's CVEDB. Supports pagination and can return either full CPE details or just the total count. Useful for identifying…",
+      "readOnly": true
+    },
+    {
+      "name": "cves_by_product",
+      "description": "Search for vulnerabilities affecting specific products or CPEs. Supports filtering by KEV status, sorting by EPSS score, date ranges, and pagination. Can search by product name or CPE 2.3 identifier…",
+      "readOnly": true
+    },
+    {
+      "name": "shodan_count",
+      "description": "Get the total number of Shodan results for a query, with optional facet breakdowns (e.g. by country, org, port). Free: does not consume query credits. Use search_filters to list valid filters and…",
+      "readOnly": true
+    },
+    {
+      "name": "domain_info",
+      "description": "Get subdomains and DNS records for a domain from Shodan. Costs 1 query credit per lookup.",
+      "readOnly": true
+    },
+    {
+      "name": "api_info",
+      "description": "Show the Shodan API plan, remaining query and scan credits, monitored IPs, and usage limits for the configured API key. Free: does not consume credits.",
+      "readOnly": true
+    },
+    {
+      "name": "search_filters",
+      "description": "List the search filters and facets Shodan supports. Use this to build valid shodan_search and shodan_count queries and facets. Free: does not consume credits.",
+      "readOnly": true
+    }
+  ]
+}

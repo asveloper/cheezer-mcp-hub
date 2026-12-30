@@ -1,0 +1,171 @@
+{
+  "name": "PQC Posture",
+  "description": "Find out how ready a server or a codebase is for post-quantum encryption and write the report.",
+  "publisher": "Tyrvant Technologies",
+  "repository": "https://github.com/davejroy/pqc-posture-mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "fields": [
+    {
+      "id": "pqc_allowed_targets",
+      "label": "Your servers",
+      "hint": "The ones to test, with commas between them, such as vpn.example.com,www.example.com. Others are refused.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "PQC_ALLOWED_TARGETS"
+    }
+  ],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "pqc-posture-mcp",
+      "version": "2.1.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "pqc-all-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 181698560
+  },
+  "tools": [
+    {
+      "name": "pqc_probe_network",
+      "title": "Probe network endpoints for PQC",
+      "description": "Probe authorized network endpoints over TLS 1.3, SSH, or UDP IKEv2 for post-quantum readiness. When to use vs. sibling tools: Use this for live network handshakes and batch sweeps; use…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_inspect_certificates",
+      "title": "Inspect X.509 certificates for PQC",
+      "description": "Inspect X.509 certificate chains (offline PEM or live TLS) for PQC signature and key OIDs. Provide either pem for zero-network offline inspection (never paste private keys; inputs with private key…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_audit_codebase",
+      "title": "Audit codebase and IaC for crypto",
+      "description": "Audit source code, IaC, YAML, Dockerfiles, Terraform, Nginx, PEM, Markdown, and notebooks. When to use vs. sibling tools: Use this for multi-file SAST/IaC cryptographic discovery; use…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_lint_configuration",
+      "title": "Lint service configuration for PQC",
+      "description": "Lint a service configuration file offline against CNSA 2.0 (Profile S) or Transition (Profile T). When to use vs. sibling tools: Use this to grade a single service config (openssl, traefik, postgres…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_score_readiness",
+      "title": "Score CNSA 2.0 readiness and export",
+      "description": "Compute a deterministic 0-100 CNSA 2.0 readiness score (A+..F) and compliance exports. Runs offline and read-only (never writes files or probes networks): accepts findings and optional secrets_found…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_analyze_sbom",
+      "title": "Analyze SBOM for PQC version blockers",
+      "description": "Analyze a CycloneDX or SPDX SBOM for version-level PQC and CNSA 2.0 library blockers. When to use vs. sibling tools: Use this to identify outdated crypto runtimes (OpenSSL <3.5, Go <1.26, Node…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_generate_remediation",
+      "title": "Generate read-only remediation diff",
+      "description": "Generate a read-only CNSA 2.0 unified diff, verification command, and rollback steps. When to use vs. sibling tools: Use this after pqc_lint_configuration or pqc_audit_codebase to propose minimal…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_read_cbom",
+      "title": "Read CBOM inventory and analytics",
+      "description": "Read the CycloneDX 1.6 CBOM inventory, probe history, assumption diversity, or posture lattice. Runs offline and read-only against the local SQLite CBOM store: action='list' lists assets and…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_write_cbom",
+      "title": "Write CBOM inventory entries",
+      "description": "Add, probe-and-record, or unregister entries in the local CycloneDX 1.6 CBOM catalog. Actions: action='add_asset' stores a manual cryptographic asset (requires name, optional…"
+    },
+    {
+      "name": "pqc_verify_compliance",
+      "title": "Verify standards, CMVP, and KMS agility",
+      "description": "Look up primary-verified PQC standards, FIPS 140-3 CMVP modules, exceptions, and KMS agility. Checks: check='cmvp' inspects a FIPS 140-3 certificate number in query (offline register first, optional…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_generate_report",
+      "title": "Generate PQC gap report or evidence pack",
+      "description": "Render an 11-section PQC Markdown gap report or OMB M-26-15 / EO 14412 evidence pack. Runs offline and read-only (never probes networks or writes files): kind='gap_report' builds an 11-section…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_verify_zero_trust",
+      "title": "Verify Zero-Trust topology, segmentation, or firewall",
+      "description": "Run deterministic Zero-Trust mathematical verifiers (semiring routing, Gomory-Hu min-cut, 4D firewall). When to use vs. sibling tools: Use this for formal architecture and firewall policy…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_plan_migration",
+      "title": "Plan budgeted CNSA 2.0 migration",
+      "description": "Compute a priority-ranked, dependency-ordered CNSA 2.0 migration plan under an effort budget. Runs offline and read-only: evaluates assets (each with id, grade, shelf_life_years, effort_hours, value…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_watch_drift",
+      "title": "Watch continuous PQC drift via E-detector",
+      "description": "Detect silent PQC downgrades over continuous probe streams using anytime-valid E-detectors. Runs offline and read-only: analyzes chronological observations (or stored local probe history filtered by…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_check_health",
+      "title": "Check local PQC tooling health",
+      "description": "Run a zero-network read-only self-diagnostic of local OpenSSL 3.5+, FIPS 140-3, CBOM dir, and scope. Inspects the local runtime environment only (never opens sockets or modifies files): verifies…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_skills_list",
+      "title": "List PQC skills, docs, checks, or templates",
+      "description": "List bundled offline Zero-Trust and PQC assessment skills, docs, checks, or templates. When to use vs. sibling tools: Use this to browse available assessment catalogs; use pqc_skills_read to retrieve…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_skills_read",
+      "title": "Read a PQC skill, doc, check, or exception",
+      "description": "Read a specific skill section, document section, compliance check, exception, or ZT touchpoint. When to use vs. sibling tools: Use this when you know the skill/doc/check/exception ID; use…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_skills_search",
+      "title": "Search PQC skills and docs (BM25+PPR)",
+      "description": "Search all bundled Zero-Trust and PQC skills/docs using hybrid BM25 + 2-Step PPR + RRF. When to use vs. sibling tools: Use this to locate relevant guidance by topic; use pqc_skills_read to fetch the…",
+      "readOnly": true
+    },
+    {
+      "name": "pqc_skills_render_template",
+      "title": "Render a PQC assessment template",
+      "description": "Fill a bundled Zero-Trust or PQC Markdown template while refusing secret values. When to use vs. sibling tools: Use pqc_skills_list(kind='templates') to view available template names and field lists…",
+      "readOnly": true
+    },
+    {
+      "name": "list_resources",
+      "title": "List Resources",
+      "description": "List all available resources and resource templates. Returns JSON with resource metadata. Static resources have a 'uri' field, while templates have a 'uri_template' field with placeholders like…",
+      "readOnly": true
+    },
+    {
+      "name": "read_resource",
+      "title": "Read Resource",
+      "description": "Read a resource by its URI. For static resources, provide the exact URI. For templated resources, provide the URI with template parameters filled in. Returns the resource content as a string. Binary…",
+      "readOnly": true
+    },
+    {
+      "name": "list_prompts",
+      "title": "List Prompts",
+      "description": "List all available prompts. Returns JSON with prompt metadata including name, description, and optional arguments."
+    },
+    {
+      "name": "get_prompt",
+      "title": "Get Prompt",
+      "description": "Get a prompt by name with optional arguments. Returns the rendered prompt as JSON with a messages array. Arguments should be provided as a dict mapping argument names to values."
+    }
+  ]
+}

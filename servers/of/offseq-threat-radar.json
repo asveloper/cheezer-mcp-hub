@@ -1,0 +1,22 @@
+{
+  "name": "OffSeq Threat Radar",
+  "description": "Live CVE, CISA KEV and exploit intelligence, SBOM scans, patch prioritization and IOC checks.",
+  "publisher": "OffSeq",
+  "website": "https://radar.offseq.com/api-docs?tab=mcp",
+  "repository": "https://github.com/offseq/radar-mcp",
+  "url": "https://radar.offseq.com/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "radar_api_key",
+      "label": "Radar API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Pactman",
+  "description": "Check by its tax number whether a U.S. nonprofit is real and in good standing.",
+  "publisher": "Pactman",
+  "website": "https://pactman.org/",
+  "url": "https://mcp.pactman.org/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pactman Nonprofit Check Plus MCP. Verify U.S. nonprofits by EIN using IRS BMF, PUB78, AROE, and OFAC data."
+}

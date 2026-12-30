@@ -1,0 +1,12 @@
+{
+  "name": "Webex Suite",
+  "description": "Work with Webex meetings, messages, spaces and video recordings.",
+  "publisher": "Cisco",
+  "website": "https://cisco.com/",
+  "url": "https://mcp.webexapis.com/mcp/webex-suite",
+  "category": "communication",
+  "signIn": ["own_app"],
+  "access": "company_admin",
+  "reviewed": true,
+  "known": 7
+}

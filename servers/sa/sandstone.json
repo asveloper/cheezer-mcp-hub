@@ -1,0 +1,10 @@
+{
+  "name": "Sandstone",
+  "description": "Find and manage requests to your in-house legal team in Sandstone.",
+  "publisher": "Sandstone",
+  "website": "https://sandstone.com/",
+  "url": "https://api.sandstone.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

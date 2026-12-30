@@ -1,0 +1,10 @@
+{
+  "name": "Monierate",
+  "description": "Compare rates for currencies and stablecoins across exchanges on Monierate. It only reads.",
+  "publisher": "Monierate",
+  "website": "https://monierate.com/",
+  "url": "https://mcp.monierate.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MemoryRouter",
+  "description": "Keep a lasting memory shared by your AI apps and coding agents.",
+  "publisher": "John-Rood",
+  "website": "https://memoryrouter.ai/",
+  "repository": "https://github.com/John-Rood/memoryrouter-plugin",
+  "url": "https://mcp.memoryrouter.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

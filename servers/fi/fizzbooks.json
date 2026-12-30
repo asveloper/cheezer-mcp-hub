@@ -1,0 +1,11 @@
+{
+  "name": "FizzBooks",
+  "description": "Real tasks, games and collaborative exploration: missions, builds, credits.",
+  "publisher": "FizzNetwork",
+  "website": "https://fizzbooks.xyz/",
+  "repository": "https://github.com/FizzNetwork/fizzbooks-mcp",
+  "url": "https://fizzbooks.xyz/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

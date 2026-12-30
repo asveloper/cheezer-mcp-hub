@@ -1,0 +1,11 @@
+{
+  "name": "OpenRegistry",
+  "description": "Live company profile, directors, shareholders, financials and filings from 90+ gov registries.",
+  "publisher": "sophymarine",
+  "website": "https://openregistry.sophymarine.com/",
+  "repository": "https://github.com/sophymarine/openregistry",
+  "url": "https://openregistry.sophymarine.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 24
+}

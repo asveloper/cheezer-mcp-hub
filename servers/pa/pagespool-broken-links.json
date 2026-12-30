@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Broken Links",
+  "description": "Broken link checker: find the dead links, 404 errors and missing images of a public website.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/brokenlinks/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

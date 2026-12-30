@@ -1,0 +1,11 @@
+{
+  "name": "InSync Analytics",
+  "description": "Look up earnings, forecasts and guidance of listed companies at InSync Analytics.",
+  "publisher": "InSync Analytics",
+  "website": "https://insyncanalytics.com/",
+  "url": "https://ai-mcp.insyncanalytics.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "InSync Analytics. Institutional-grade financial data: earnings, estimates, guidance, stock prices, macro indicators."
+}

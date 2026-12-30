@@ -1,0 +1,10 @@
+{
+  "name": "BonBook",
+  "description": "Plan and book trips for the people of your company who work on the road with BonBook.",
+  "publisher": "BonBook",
+  "website": "https://bonbook.co/",
+  "url": "https://mcp.bonbook.co/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

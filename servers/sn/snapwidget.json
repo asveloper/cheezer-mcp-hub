@@ -1,0 +1,11 @@
+{
+  "name": "SnapWidget",
+  "description": "Ask your AI agent to add your Instagram feed or your Google reviews to your website.",
+  "publisher": "SnapWidget",
+  "website": "https://snapwidget.com/ai-agents",
+  "repository": "https://github.com/snapwidget/snapwidget-agent",
+  "url": "https://snapwidget.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

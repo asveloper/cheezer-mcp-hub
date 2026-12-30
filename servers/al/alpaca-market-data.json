@@ -1,0 +1,11 @@
+{
+  "name": "Alpaca Market Data",
+  "description": "Get today's and past prices of U.S. stocks, options and crypto from the broker Alpaca.",
+  "publisher": "Alpaca",
+  "website": "https://alpaca.markets/",
+  "url": "https://mcp.alpaca.markets/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ERUX",
+  "description": "Calculate birth charts and horoscopes in Western and Vedic astrology and compare two people.",
+  "publisher": "ERUX",
+  "website": "https://erux.ai/",
+  "repository": "https://github.com/akashagl92/erux_mcp",
+  "url": "https://api.erux.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ERUX Astrology & Ephemeris Engine. Ephemeris natal & mundane charts, Vimshottari Dasha, transit horoscopes, Horas, and Vedic yogas."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CONUS",
+  "description": "Look up medical devices and what is known about them, made for surgeons, in CONUS. It only reads.",
+  "publisher": "CONUS",
+  "website": "https://conus-med.com/",
+  "url": "https://mcp.conus-med.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

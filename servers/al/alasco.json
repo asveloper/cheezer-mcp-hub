@@ -1,0 +1,10 @@
+{
+  "name": "Alasco",
+  "description": "Keep track of what your building projects cost in Alasco, from the first plans to the handover.",
+  "publisher": "Alasco",
+  "website": "https://alasco.de/",
+  "url": "https://mcp.alasco.de/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

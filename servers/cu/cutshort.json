@@ -1,0 +1,22 @@
+{
+  "name": "Cutshort",
+  "description": "Search engineers in India who are open to a new job, on the hiring site Cutshort.",
+  "publisher": "Cutshort",
+  "website": "https://cutshort.io/",
+  "url": "https://mcp.cutshort.io/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Cutshort API key",
+      "hint": "In Cutshort under Settings, generate an API key. It starts with cs_live_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

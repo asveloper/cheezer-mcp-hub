@@ -1,0 +1,11 @@
+{
+  "name": "Just Publish",
+  "description": "Publish and update the website you built with AI at a live public URL. Sign-in required.",
+  "publisher": "just-done",
+  "website": "https://justpublish.ai/",
+  "repository": "https://github.com/just-done/skills",
+  "url": "https://mcp.justpublish.ai/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

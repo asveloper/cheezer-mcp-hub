@@ -1,0 +1,11 @@
+{
+  "name": "CSIMarket",
+  "description": "Look up figures of US companies, their industries and suppliers on CSIMarket.",
+  "publisher": "CSIMarket",
+  "website": "https://csimarket.com/",
+  "url": "https://mcp.csimarket.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

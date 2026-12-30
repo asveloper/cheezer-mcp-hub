@@ -1,0 +1,11 @@
+{
+  "name": "Maple",
+  "description": "Look into the traces, logs and metrics of your apps in Maple to find out why they fail.",
+  "publisher": "Maple",
+  "website": "https://maple.dev/",
+  "url": "https://api.maple.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

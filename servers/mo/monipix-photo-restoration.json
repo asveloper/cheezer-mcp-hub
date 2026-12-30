@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Photo Restoration",
+  "description": "Restore old, scratched, faded, or monochrome photos with face recovery and optional colorizing.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/ai-photo-editor",
+  "repository": "https://github.com/monipix/ai-photo-restoration-skill",
+  "url": "https://photo-restoration.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

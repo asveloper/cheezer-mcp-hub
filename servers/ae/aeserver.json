@@ -1,0 +1,11 @@
+{
+  "name": "AEserver",
+  "description": "Look up your .ae domains and hosting at AEserver in the Emirates and write to its support.",
+  "publisher": "AEserver",
+  "website": "https://aeserver.com/",
+  "url": "https://mcp.aeserver.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

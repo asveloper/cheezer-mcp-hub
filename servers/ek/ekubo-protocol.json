@@ -1,0 +1,13 @@
+{
+  "name": "Ekubo Protocol",
+  "description": "Get swap quotes and plans for transactions on Ekubo and other DeFi protocols.",
+  "publisher": "Ekubo",
+  "website": "https://docs.ekubo.org/",
+  "repository": "https://github.com/EkuboProtocol/ekubo-mcp-server",
+  "url": "https://mcp.ekubo.org/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Ekubo Protocol. Token and pool data, swap quotes, and unsigned transaction plans for Ekubo and other DeFi protocols."
+}

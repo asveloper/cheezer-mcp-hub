@@ -1,0 +1,12 @@
+{
+  "name": "Dealport",
+  "description": "Find companies, commercial buildings and their owners in the U.S. for your next deal.",
+  "publisher": "Dealport",
+  "website": "https://dealport.com/",
+  "repository": "https://github.com/Dealport-HQ/dealport",
+  "url": "https://app.dealport.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dealport. 28M+ US private companies, 50-state parcels, cited filings, owner contacts & Avery intros."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wine Labs",
+  "description": "Wine matching, pricing, auctions, exchange, merchant, critic, portfolio, and cellar intelligence.",
+  "publisher": "imiraoui",
+  "website": "https://winelabs.ai/agents",
+  "repository": "https://github.com/imiraoui/winelabs-mcp",
+  "url": "https://chat.wine-labs.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

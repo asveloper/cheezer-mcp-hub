@@ -1,0 +1,10 @@
+{
+  "name": "Redelex",
+  "description": "Search and look after the court cases of your law office in Redelex.",
+  "publisher": "Redelex",
+  "website": "https://redelex.com/",
+  "url": "https://mcp.redelex.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

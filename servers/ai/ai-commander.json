@@ -1,0 +1,12 @@
+{
+  "name": "AI Commander",
+  "description": "Run commands and long jobs on your own computer or server from afar, without SSH or VPN.",
+  "publisher": "AI Commander",
+  "website": "https://aicommander.dev/",
+  "repository": "https://github.com/AICommander-dev/aicommander",
+  "url": "https://aicommander.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Remote shell, long jobs and coding-agent session messaging on your own machines — no SSH or VPN."
+}

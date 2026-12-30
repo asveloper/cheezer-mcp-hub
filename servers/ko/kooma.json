@@ -1,0 +1,23 @@
+{
+  "name": "Kooma",
+  "description": "Translate into Bambara, a language of West Africa, and have texts read aloud with Kooma.",
+  "publisher": "Kooma",
+  "website": "https://developer.kooma.ai/",
+  "url": "https://mcp.kooma.ai/mcp",
+  "category": "communication",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Kooma API key",
+      "hint": "Create one at console.kooma.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Kooma — Bambara AI. Bambara AI over MCP: text-to-speech, transcription and translation (Bamanankan + more)."
+}

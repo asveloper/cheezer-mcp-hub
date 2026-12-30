@@ -1,0 +1,10 @@
+{
+  "name": "Deliverd",
+  "description": "Have a named person approve an important action before your agent takes it.",
+  "publisher": "Deliverd",
+  "repository": "https://github.com/deliverd-dev/deliverd-skills",
+  "url": "https://deliverd.dev/api/mcp/v2",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Nilo",
+  "description": "Describe a 3D game in Nilo, build it in the browser with friends and play it together from one link.",
+  "publisher": "Nilo",
+  "website": "https://nilo.io/",
+  "url": "https://mcp.nilo.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

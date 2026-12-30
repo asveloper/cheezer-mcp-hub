@@ -1,0 +1,11 @@
+{
+  "name": "Cohere Docs",
+  "description": "Read how to write, search and sort texts with the models of Cohere.",
+  "publisher": "Cohere",
+  "website": "https://cohere.com/",
+  "url": "https://docs.cohere.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

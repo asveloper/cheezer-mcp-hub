@@ -1,0 +1,12 @@
+{
+  "name": "Badger Maps",
+  "description": "Search accounts, plan routes, log visits and follow up on field sales in Badger Maps.",
+  "publisher": "Badger Maps",
+  "website": "https://www.badgermapping.com/",
+  "url": "https://mcp.badgermapping.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Badger Maps. Badger Maps field-sales data: search accounts, log check-ins, plan and optimize routes, follow-ups."
+}

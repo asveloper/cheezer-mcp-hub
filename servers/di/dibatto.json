@@ -1,0 +1,11 @@
+{
+  "name": "Dibatto",
+  "description": "Prepare the rundown of a podcast episode and go through the transcripts of past ones.",
+  "publisher": "Dibatto",
+  "website": "https://dibatto.com/developers",
+  "url": "https://dibatto.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dibatto Podcast Preparation. Prepare podcast rundowns and private drafts; review saved transcripts in your linked Studio."
+}

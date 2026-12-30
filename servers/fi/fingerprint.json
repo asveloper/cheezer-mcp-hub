@@ -1,0 +1,12 @@
+{
+  "name": "Fingerprint",
+  "description": "Look up visitor identifications to spot bots, account takeovers and suspicious activity.",
+  "publisher": "Fingerprint",
+  "website": "https://fingerprint.com/",
+  "url": "https://mcp.fpjs.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Fingerprint. Device intelligence for AI agents: Fingerprint events, smart signals, and API key management."
+}

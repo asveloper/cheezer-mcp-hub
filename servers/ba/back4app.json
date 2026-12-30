@@ -1,0 +1,10 @@
+{
+  "name": "Back4app",
+  "description": "Deploy anything that runs in a container and get a live HTTPS address. No account needed to start.",
+  "publisher": "Back4app",
+  "repository": "https://github.com/back4app/back4app-plugin",
+  "url": "https://mcp.back4app.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 4
+}

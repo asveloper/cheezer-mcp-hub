@@ -1,0 +1,12 @@
+{
+  "name": "DocuSeal",
+  "description": "Create document templates, send them for signature and check who has signed in DocuSeal.",
+  "publisher": "DocuSeal",
+  "website": "https://www.docuseal.com/",
+  "url": "https://docuseal.com/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-signature, electronic signature"
+}

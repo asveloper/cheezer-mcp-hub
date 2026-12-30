@@ -1,0 +1,11 @@
+{
+  "name": "IAAP Photo Salons",
+  "description": "Find photo salons open for entry, their judges and photographers' records.",
+  "publisher": "IAAP",
+  "website": "https://theiaap.com/connect/",
+  "url": "https://theiaap.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "IAAP · International Association of Art Photographers. Photo salons open for entry, photographers' records, judges and honors of IAAP, from theiaap.com"
+}

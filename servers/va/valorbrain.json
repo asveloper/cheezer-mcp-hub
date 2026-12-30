@@ -1,0 +1,11 @@
+{
+  "name": "ValorBrain",
+  "description": "Shared memory for teams that work: decisions, dated facts and handoffs.",
+  "publisher": "ValorBrain",
+  "website": "https://valorbrain.si/",
+  "repository": "https://github.com/ValorBrain/valorbrain-plugin",
+  "url": "https://mcpbrain.valor.digital/mcp?profile=team",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

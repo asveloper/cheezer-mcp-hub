@@ -1,0 +1,11 @@
+{
+  "name": "Monoscope",
+  "description": "Search logs, traces and API payloads, query metrics and triage issues in Monoscope. OAuth sign-in.",
+  "publisher": "monoscope-tech",
+  "website": "https://monoscopehq.com/",
+  "repository": "https://github.com/monoscope-tech/skills",
+  "url": "https://api.monoscope.tech/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 4
+}

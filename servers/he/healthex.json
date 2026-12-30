@@ -1,0 +1,11 @@
+{
+  "name": "HealthEx",
+  "description": "Bring your medical records from several clinics together and ask about them.",
+  "publisher": "HealthEx",
+  "website": "https://healthex.io/",
+  "url": "https://api.healthex.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

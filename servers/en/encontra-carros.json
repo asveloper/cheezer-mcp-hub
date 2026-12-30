@@ -1,0 +1,11 @@
+{
+  "name": "Encontra Carros",
+  "description": "Find used cars in Portugal with fair prices, import costs and dealers.",
+  "publisher": "Encontra Carros",
+  "website": "https://encontracarros.pt/",
+  "url": "https://api.encontracarros.pt/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Encontra Carros. Used cars for sale in Portugal with fair prices, market data, import costs, fuel prices and dealers."
+}

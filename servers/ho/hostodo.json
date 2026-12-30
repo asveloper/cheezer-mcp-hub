@@ -1,0 +1,11 @@
+{
+  "name": "Hostodo",
+  "description": "See, restart and use your virtual servers at Hostodo and write to its support.",
+  "publisher": "Hostodo",
+  "website": "https://hostodo.com/",
+  "url": "https://api.hostodo.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

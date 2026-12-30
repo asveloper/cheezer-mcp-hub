@@ -1,0 +1,11 @@
+{
+  "name": "AeroPartsBridge.com",
+  "description": "B2B aviation marketplace: aircraft/drone part numbers (PN), AOG & RFQs, MRO suppliers, and Jeanne.",
+  "publisher": "alexiscomte",
+  "website": "https://aeropartsbridge.com/",
+  "repository": "https://github.com/alexiscomte/aeropartsbridge-mcp",
+  "url": "https://mcp-apb.capit.net/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

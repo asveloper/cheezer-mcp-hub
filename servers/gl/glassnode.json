@@ -1,0 +1,11 @@
+{
+  "name": "Glassnode",
+  "description": "Look up on-chain and market figures for Bitcoin and other crypto assets.",
+  "publisher": "Glassnode",
+  "website": "https://glassnode.com/",
+  "url": "https://mcp.glassnode.com/",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

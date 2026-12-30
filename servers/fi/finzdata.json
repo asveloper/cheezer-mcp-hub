@@ -1,0 +1,11 @@
+{
+  "name": "FinzData",
+  "description": "Point-in-time stocks, ETFs, futures, GEX, crypto, FX, macro, COT, 13F, ships, ports, flights, power.",
+  "publisher": "FinzData",
+  "website": "https://finzdata.com/agents",
+  "repository": "https://github.com/FinzData-com/finzdata-gemini",
+  "url": "https://api.finzdata.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

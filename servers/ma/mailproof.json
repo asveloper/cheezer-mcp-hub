@@ -1,0 +1,11 @@
+{
+  "name": "MailProof",
+  "description": "Preview and send physical First-Class and Certified Mail with Return Receipt from chat.",
+  "publisher": "IRL-MCPs",
+  "website": "https://mailproofhq.com/",
+  "repository": "https://github.com/IRL-MCPs/usps-proof-mcp",
+  "url": "https://mailproofhq.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SiteMax",
+  "description": "See the projects, daily reports and drawings of your building sites in SiteMax. It only reads.",
+  "publisher": "SiteMax Systems",
+  "website": "https://sitemax.cloud/",
+  "url": "https://mcp-server.sitemax.cloud/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

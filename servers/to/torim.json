@@ -1,0 +1,11 @@
+{
+  "name": "Torim",
+  "description": "Find businesses in Israel and book, move or cancel your appointments.",
+  "publisher": "Torim",
+  "website": "https://torim.ai/",
+  "url": "https://torim.ai/api/customer/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Torim. Find Israeli businesses and book, move or cancel your appointments."
+}

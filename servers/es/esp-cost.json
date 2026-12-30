@@ -1,0 +1,12 @@
+{
+  "name": "ESP Cost",
+  "description": "Compare what email services such as Klaviyo, Mailchimp and Brevo cost for your list.",
+  "publisher": "ESP Cost",
+  "website": "https://espcost.com/",
+  "repository": "https://github.com/schrodinger01/espcost-mcp",
+  "url": "https://espcost.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ESP Cost Pricing Calculator. Verified USD prices for Klaviyo, Mailchimp, Omnisend, Brevo, MailerLite, ActiveCampaign, and Kit."
+}

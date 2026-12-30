@@ -1,0 +1,11 @@
+{
+  "name": "Weir",
+  "description": "Search X (Twitter); read posts, threads, replies, profiles and Lists; run monitors. No X account.",
+  "publisher": "tarun-khatri",
+  "website": "https://weirapp.io/",
+  "repository": "https://github.com/tarun-khatri/weir-mcp",
+  "url": "https://api.weirapp.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

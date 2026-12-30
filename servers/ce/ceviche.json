@@ -1,0 +1,11 @@
+{
+  "name": "Ceviche",
+  "description": "Ask about your fund's bills, approvals and expense allocations in Ceviche. It only reads.",
+  "publisher": "Ceviche",
+  "website": "https://ceviche.ai/",
+  "url": "https://app.ceviche.ai/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "accounting, bookkeeping"
+}

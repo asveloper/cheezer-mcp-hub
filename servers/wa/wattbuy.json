@@ -1,0 +1,10 @@
+{
+  "name": "WattBuy",
+  "description": "Look up electricity plans, prices and home energy use in the US with the data of WattBuy.",
+  "publisher": "WattBuy",
+  "website": "https://wattbuy.com/",
+  "url": "https://mcp.wattbuy.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

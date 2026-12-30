@@ -1,0 +1,11 @@
+{
+  "name": "TraceFast",
+  "description": "Look up Ethereum blocks, transactions, tokens and what is known about an address.",
+  "publisher": "TraceFast",
+  "website": "https://tracefast.xyz/",
+  "url": "https://tracefast.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TraceFast. Ethereum data for agents: blocks, transactions, traces, tokens, and facts about addresses."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Airbtics",
+  "description": "Look up Airbnb markets, listings and the cash flow of short-term rentals.",
+  "publisher": "Airbtics",
+  "website": "https://airbtics.com/",
+  "url": "https://mcp.airbtics.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Airbtics API key",
+      "hint": "Airbtics API key from the API dashboard. Leave unset to sign in with email and password.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Airbtics. Airbnb market, listing, and cash-flow data for short-term rental analysis."
+}

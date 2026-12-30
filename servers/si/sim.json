@@ -1,0 +1,13 @@
+{
+  "name": "Sim",
+  "description": "Build and run AI workflows with tables, files and logs in Sim.",
+  "publisher": "Sim",
+  "website": "https://docs.sim.ai/",
+  "repository": "https://github.com/simstudioai/sim",
+  "url": "https://mcp.sim.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Sim. Build, deploy, and manage AI agents in Sim: workflows, tables, knowledge bases, files, and logs."
+}

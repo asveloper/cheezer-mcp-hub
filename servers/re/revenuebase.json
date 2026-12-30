@@ -1,0 +1,12 @@
+{
+  "name": "RevenueBase",
+  "description": "Find business contacts, count audiences and check email addresses with RevenueBase.",
+  "publisher": "RevenueBase",
+  "website": "https://docs.revenuebase.ai/",
+  "url": "https://mcp.revenuebase.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "RevenueBase. Find B2B contacts, inspect audience coverage, enrich emails, and verify deliverability."
+}

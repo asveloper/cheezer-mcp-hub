@@ -1,0 +1,11 @@
+{
+  "name": "Qlane",
+  "description": "Test your web app in a real browser on every pull request with Qlane.",
+  "publisher": "Qlane",
+  "website": "https://qlane.ai/",
+  "url": "https://mcp.qlane.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Qlane. AI QA that runs your app in a browser on every pull request: projects, test targets, test cases."
+}

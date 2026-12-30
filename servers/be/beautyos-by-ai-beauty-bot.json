@@ -1,0 +1,11 @@
+{
+  "name": "BeautyOS by AI Beauty Bot",
+  "description": "Free salon CRM: services, staff, clients, online booking and an optional AI receptionist.",
+  "publisher": "ai-beauty-bot",
+  "website": "https://ai-beauty.bot/agents",
+  "repository": "https://github.com/ai-beauty-bot/beauty-os-skill",
+  "url": "https://agents.ai-beauty.bot/beauty-os/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

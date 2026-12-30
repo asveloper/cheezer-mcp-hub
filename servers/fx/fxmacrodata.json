@@ -1,0 +1,11 @@
+{
+  "name": "FXMacroData",
+  "description": "Official-source macroeconomic releases, economic calendars, FX reference rates and market research through FXMacroData.",
+  "publisher": "FXMacroData",
+  "website": "https://fxmacrodata.com/",
+  "repository": "https://github.com/fxmacrodata/fxmacrodata-gemini",
+  "url": "https://mcp.fxmacrodata.com",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

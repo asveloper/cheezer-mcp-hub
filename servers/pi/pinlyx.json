@@ -1,0 +1,11 @@
+{
+  "name": "Pinlyx",
+  "description": "CRM and unified inbox: Telegram, WhatsApp, Instagram, email, deals, social posts and ad reports.",
+  "publisher": "Pinlyx",
+  "website": "https://pinlyx.com/",
+  "repository": "https://github.com/Pinlyx/pinlyx-agent-kit",
+  "url": "https://api.pinlyx.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

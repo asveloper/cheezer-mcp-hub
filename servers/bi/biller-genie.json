@@ -1,0 +1,11 @@
+{
+  "name": "Biller Genie",
+  "description": "See your open bills to customers and what was paid in Biller Genie. It only reads.",
+  "publisher": "Biller Genie",
+  "website": "https://billergenie.com/",
+  "url": "https://mcp.billergenie.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

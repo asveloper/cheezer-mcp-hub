@@ -1,0 +1,10 @@
+{
+  "name": "CloudMailin",
+  "description": "Send and receive emails in your web app and look after its addresses in CloudMailin.",
+  "publisher": "CloudMailin",
+  "website": "https://cloudmailin.com/",
+  "url": "https://mcp.cloudmailin.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

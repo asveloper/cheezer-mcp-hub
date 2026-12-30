@@ -1,0 +1,10 @@
+{
+  "name": "PC Parts AI",
+  "description": "Compare PC parts and check whether they fit together, on a site in Japanese.",
+  "publisher": "web-autoai",
+  "website": "https://web-autoai.com/",
+  "url": "https://mcp.web-autoai.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

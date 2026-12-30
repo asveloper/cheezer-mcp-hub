@@ -1,0 +1,23 @@
+{
+  "name": "AnyAPI",
+  "description": "Hundreds of scraping & data APIs through one key. USD pay-per-request, normalized schemas, failover.",
+  "publisher": "getanyapi-com",
+  "website": "https://getanyapi.com/",
+  "repository": "https://github.com/getanyapi-com/skills",
+  "url": "https://api.getanyapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "AnyAPI API key as a token. Mint one at getanyapi.com/dashboard/keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

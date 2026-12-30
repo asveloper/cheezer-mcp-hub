@@ -1,0 +1,12 @@
+{
+  "name": "Tally Catalog",
+  "description": "Look up companies' valuation, revenue and prices with history and sources.",
+  "publisher": "Tally Catalog",
+  "website": "https://tallycatalog.com/",
+  "repository": "https://github.com/verkyyi/tally",
+  "url": "https://tallycatalog.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Tally. Company and open-source numbers (valuation, revenue, prices, stars) with history and sources."
+}

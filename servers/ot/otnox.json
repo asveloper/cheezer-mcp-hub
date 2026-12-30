@@ -1,0 +1,10 @@
+{
+  "name": "Otnox",
+  "description": "Find and follow public tenders in about 90 countries with Otnox.",
+  "publisher": "Otnox",
+  "website": "https://otnox.com/",
+  "url": "https://mcp.otnox.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

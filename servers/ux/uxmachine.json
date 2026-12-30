@@ -1,0 +1,11 @@
+{
+  "name": "UXMachine",
+  "description": "Website checker for AI coding agents. Measures your site in a real browser, with evidence.",
+  "publisher": "qtorb",
+  "website": "https://uxmachine.app/en/agents",
+  "repository": "https://github.com/qtorb/uxmachine-mcp",
+  "url": "https://uxmachine.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

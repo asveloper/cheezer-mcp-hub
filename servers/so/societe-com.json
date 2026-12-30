@@ -1,0 +1,11 @@
+{
+  "name": "Societe.com",
+  "description": "Look up companies in France on Societe.com: their figures, managers and legal numbers.",
+  "publisher": "Societe.com",
+  "website": "https://societe.com/",
+  "url": "https://mcp.societe.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

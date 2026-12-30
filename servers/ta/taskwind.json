@@ -1,0 +1,11 @@
+{
+  "name": "Taskwind",
+  "description": "Edit short videos with AI, then publish and schedule social posts, DMs and automations.",
+  "publisher": "nattygirma",
+  "website": "https://taskwind.ai/docs",
+  "repository": "https://github.com/nattygirma/taskwind-gemini-extension",
+  "url": "https://taskwind.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

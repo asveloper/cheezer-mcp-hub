@@ -1,0 +1,10 @@
+{
+  "name": "ZAC",
+  "description": "Ask about the projects, sales and costs of your company in ZAC, an ERP from Japan.",
+  "publisher": "ORO",
+  "website": "https://zac.ai/",
+  "url": "https://mcp.zac.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

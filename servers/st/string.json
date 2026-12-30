@@ -1,0 +1,13 @@
+{
+  "name": "STRING",
+  "description": "Explore how proteins interact, with networks and enrichment, from the STRING database.",
+  "publisher": "STRING Consortium",
+  "website": "https://mcp.string-db.org/",
+  "repository": "https://github.com/meringlab/string-mcp",
+  "url": "https://mcp.string-db.org/",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "STRING Database MCP Server. Query STRING interactions, enrichment, annotations, homology, and PPI networks."
+}

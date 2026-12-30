@@ -1,0 +1,12 @@
+{
+  "name": "BenchLM",
+  "description": "Compare AI models by ranking, benchmark results and price on BenchLM.",
+  "publisher": "BenchLM",
+  "website": "https://benchlm.ai/data/access",
+  "url": "https://data.benchlm.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "BenchLM Data. Current AI model rankings, API prices, benchmark results and history from BenchLM."
+}

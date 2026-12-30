@@ -1,0 +1,11 @@
+{
+  "name": "EventMatey",
+  "description": "Find events near you whose tickets are sold through EventMatey. It only reads.",
+  "publisher": "EventMatey",
+  "website": "https://mcp.eventmatey.com/",
+  "url": "https://mcp.eventmatey.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "EventMatey Event Discovery. Find public EventMatey events that organisers have approved for AI discovery."
+}

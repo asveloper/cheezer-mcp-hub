@@ -1,0 +1,11 @@
+{
+  "name": "MSG91",
+  "description": "Find the right MSG91 API for SMS, one-time codes, WhatsApp, email and voice.",
+  "publisher": "walkover-mcp",
+  "website": "https://msg91.com/",
+  "repository": "https://github.com/walkover-mcp/msg91",
+  "url": "https://mcp.msg91.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Semantic Scholar",
+  "description": "Search over 200 million scientific papers, their authors and who cites them.",
+  "publisher": "Allen Institute for AI",
+  "website": "https://semanticscholar.org/",
+  "url": "https://api.semanticscholar.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7
+}

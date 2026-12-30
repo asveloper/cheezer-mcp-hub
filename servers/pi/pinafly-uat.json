@@ -1,0 +1,11 @@
+{
+  "name": "Pinafly UAT",
+  "description": "Have an agent write acceptance tests, walk through them and pin the problems you see.",
+  "publisher": "vladiim",
+  "website": "https://pinafly.com/",
+  "repository": "https://github.com/vladiim/pinafly_agents",
+  "url": "https://pinafly.com/mcp/uat",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

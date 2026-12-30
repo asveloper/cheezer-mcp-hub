@@ -1,0 +1,11 @@
+{
+  "name": "Escape",
+  "description": "See the security holes that Escape finds in your web apps and APIs.",
+  "publisher": "Escape",
+  "website": "https://escape.tech/",
+  "url": "https://mcp.escape.tech/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

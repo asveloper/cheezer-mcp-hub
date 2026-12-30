@@ -1,0 +1,12 @@
+{
+  "name": "VolunteerReminder",
+  "description": "Plan shifts for volunteers and remind them by text message and email.",
+  "publisher": "VolunteerReminder",
+  "website": "https://volunteerreminder.com/docs/agents",
+  "repository": "https://github.com/talltimbersgroup/VolunteerReminder",
+  "url": "https://mcp.volunteerreminder.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "VolunteerReminder. Import a volunteer roster and preview shifts. Test-mode until a human enables live SMS."
+}

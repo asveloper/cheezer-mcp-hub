@@ -1,0 +1,10 @@
+{
+  "name": "Evidence Studio",
+  "description": "Work on reports and dashboards built from SQL and Markdown in Evidence Studio.",
+  "publisher": "Evidence",
+  "website": "https://evidence.studio/",
+  "url": "https://evidence.studio/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

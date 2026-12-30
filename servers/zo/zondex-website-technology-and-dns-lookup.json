@@ -1,0 +1,23 @@
+{
+  "name": "Zondex Website Technology and DNS Lookup",
+  "description": "Website tech stack, mail provider and DNS SaaS lookup, plus counts across a 37M site catalog.",
+  "publisher": "blureshot",
+  "website": "https://zondex.io/api/",
+  "repository": "https://github.com/blureshot/zondex-mcp",
+  "url": "https://zondex.io/mcp/",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it the tools work with masked contacts and a lower rate limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

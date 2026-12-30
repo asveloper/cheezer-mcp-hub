@@ -1,0 +1,11 @@
+{
+  "name": "Plendio price comparison",
+  "description": "Compare 22M+ prices in DK/SE/NO/DE: search, price history, deals, gifts, wishlists. Login optional.",
+  "publisher": "dsjacobsen",
+  "website": "https://plendio.dk/ai",
+  "repository": "https://github.com/dsjacobsen/plendio-gemini",
+  "url": "https://plendio.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

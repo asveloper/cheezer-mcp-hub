@@ -1,0 +1,11 @@
+{
+  "name": "Allegrow",
+  "description": "Check business email addresses that other tests call unknown, with Allegrow.",
+  "publisher": "Allegrow",
+  "website": "https://allegrow.co/",
+  "url": "https://mcp.allegrow.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "StyleAI",
+  "description": "Find the colors and clothes that suit you and try them on in a photo with StyleAI, from Japan.",
+  "publisher": "StyleAI",
+  "website": "https://mcp.kitemir.jp/",
+  "repository": "https://github.com/zz08matsujp-max/soki-plugin",
+  "url": "https://mcp.kitemir.jp/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SOKI (想起) — Personal Memory. Personal memory outside the AI. Due dates, loose ends and old notes come back on their own."
+}

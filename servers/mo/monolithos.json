@@ -1,0 +1,11 @@
+{
+  "name": "Monolithos",
+  "description": "Recall authorized Vault notes with keyword and hybrid search, original excerpts, and source paths.",
+  "publisher": "silas-zhen",
+  "website": "https://monolithos.ai/",
+  "repository": "https://github.com/silas-zhen/monolithos-cloud-memory-mcp",
+  "url": "https://api.monolithos.ai/api/shadow/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

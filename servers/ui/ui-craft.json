@@ -1,0 +1,69 @@
+{
+  "name": "UI Craft",
+  "description": "Checks the code of an interface for generic looks, spacing, contrast and forgotten states, and scores it.",
+  "publisher": "educlopez",
+  "repository": "https://github.com/educlopez/ui-craft-gemini",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 1,
+  "excludeTools": ["check_fold"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "ui-craft-mcp",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ui-craft-mcp",
+    "args": [],
+    "env": {
+      "UI_CRAFT_MCP_SKILLS": "0"
+    },
+    "lives": false,
+    "bytes": 3543040
+  },
+  "tools": [
+    {
+      "name": "route_task",
+      "title": "Route Task",
+      "description": "Call this FIRST on any UI request, before reading reference files. Takes the task in natural language and returns the references, commands and MCP tools that cover it, ranked, plus the single first…",
+      "readOnly": true
+    },
+    {
+      "name": "check_anti_slop",
+      "title": "Check Anti-Slop",
+      "description": "Scans source code for anti-slop violations using the deterministic rules from ui-craft-detect. Accepts either a code string (inline source) or a path string (file or directory). Returns findings with…",
+      "readOnly": true
+    },
+    {
+      "name": "tokens_lint",
+      "title": "Tokens Lint",
+      "description": "Static analysis for off-system token values: raw hex colors, non-scale border-radius px values, non-8pt spacing values, and magic z-index integers. Token scale source of truth: references/tokens.md…",
+      "readOnly": true
+    },
+    {
+      "name": "acceptance_bar",
+      "title": "Acceptance Bar",
+      "description": "Returns the deterministic acceptance checklist for a UI surface. Data is bundled from recipe-dashboard.md, recipe-landing.md, recipe-auth.md, and finish-bar.md. Surfaces: dashboard, landing, auth…",
+      "readOnly": true
+    },
+    {
+      "name": "ux_coverage",
+      "title": "UX Coverage",
+      "description": "Returns the parts a screen of a given kind needs in order to be complete, and the contract for reporting them. This is the COMPLETENESS axis — \"does this screen have the parts screens of its kind…",
+      "readOnly": true
+    },
+    {
+      "name": "score_ui",
+      "title": "Score UI",
+      "description": "Composite design-quality scorer (UICraftScore). Combines three deterministic dimensions into a single 0-100 score + letter grade (A/B/C/D/F) + per-dimension subscores and findings. Dimensions…",
+      "readOnly": true
+    },
+    {
+      "name": "fold_candidates",
+      "title": "Fold Candidates",
+      "description": "Draws composition classes for a landing fold, preferring ones this project has not spent yet. Variety cannot be requested in prose — asking a model to \"be different\" returns its default every time…",
+      "readOnly": true
+    }
+  ]
+}

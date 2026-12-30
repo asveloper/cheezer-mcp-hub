@@ -1,0 +1,11 @@
+{
+  "name": "Portfellow",
+  "description": "Track your stocks, homes, crypto and loans in one place in Portfellow.",
+  "publisher": "Portfellow",
+  "website": "https://portfellow.com/features/ai-analyst",
+  "url": "https://mcp.portfellow.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Portfellow. Investment portfolio tracker: holdings, returns, reports and broker or bank imports."
+}

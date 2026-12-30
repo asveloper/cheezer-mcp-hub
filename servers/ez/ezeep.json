@@ -1,0 +1,12 @@
+{
+  "name": "ezeep",
+  "description": "Get help putting ezeep's cloud printing into your app.",
+  "publisher": "ezeep",
+  "website": "https://ezeep.com/",
+  "url": "https://mcp.ezeep.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Cloud printing integration for AI-assisted app development via ezeep."
+}

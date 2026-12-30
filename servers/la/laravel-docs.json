@@ -1,0 +1,11 @@
+{
+  "name": "Laravel Docs",
+  "description": "Find answers in the documentation of Laravel and its packages.",
+  "publisher": "Laravel",
+  "website": "https://laravel.com/",
+  "url": "https://laravel.com/mcp/statamic",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Keenetic",
+  "description": "See and change the settings of your Keenetic router at home from anywhere.",
+  "publisher": "Keenetic",
+  "website": "https://keenetic.cloud/",
+  "url": "https://mcp.keenetic.cloud/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

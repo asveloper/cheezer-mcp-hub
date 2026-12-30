@@ -1,0 +1,12 @@
+{
+  "name": "Adanos",
+  "description": "See what people on Reddit, X and in the news say about a stock and how that changes.",
+  "publisher": "Adanos",
+  "website": "https://adanos.com/",
+  "repository": "https://github.com/adanos-software/adanos-mcp",
+  "url": "https://adanos.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Adanos. Stock and ETF buzz and sentiment on Reddit, X, News and Polymarket, plus your watchlist."
+}

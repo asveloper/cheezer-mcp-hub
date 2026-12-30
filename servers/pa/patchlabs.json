@@ -1,0 +1,24 @@
+{
+  "name": "PatchLabs",
+  "description": "Check an app made with Lovable or Supabase for data that strangers can read and other gaps.",
+  "publisher": "PatchLabs",
+  "website": "https://patchlabs.dev/",
+  "repository": "https://github.com/manra399/patchlabs",
+  "url": "https://api.patchlabs.dev/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PatchLabs API key",
+      "hint": "PatchLabs API key (pl_live_...) for the app tools. The free rls_check and headers_check tools work without one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PatchLabs. Finds personal-data leaks in Supabase/Lovable apps: free RLS and headers checks, proven fixes."
+}

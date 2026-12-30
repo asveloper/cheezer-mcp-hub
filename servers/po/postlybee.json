@@ -1,0 +1,10 @@
+{
+  "name": "PostlyBee",
+  "description": "Schedule, draft and publish social media posts and read their results in PostlyBee.",
+  "publisher": "bigwhaleltd",
+  "repository": "https://github.com/bigwhaleltd/postlybee-agent",
+  "url": "https://api.postlybee.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

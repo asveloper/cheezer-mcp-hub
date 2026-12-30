@@ -1,0 +1,10 @@
+{
+  "name": "Ravix",
+  "description": "Connect to Ravix (ravix.sh) to run coding agents in a shared, always-on cloud workspace where each task has its own machine, branch, and pull request.",
+  "publisher": "Ravix",
+  "repository": "https://github.com/ravix-hq/ravix-plugin",
+  "url": "https://app.ravix.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

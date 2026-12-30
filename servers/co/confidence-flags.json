@@ -1,0 +1,10 @@
+{
+  "name": "Confidence Flags",
+  "description": "Look at the feature flags that switch parts of your app on and off in Confidence by Spotify.",
+  "publisher": "Spotify",
+  "website": "https://confidence.dev/",
+  "url": "https://mcp.confidence.dev/mcp/flags",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Qonto",
+  "description": "Look up balances, transactions, invoices and cards of your Qonto business account.",
+  "publisher": "Qonto",
+  "website": "https://qonto.com/",
+  "url": "https://mcp.qonto.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "brainCloud",
+  "description": "Manage game backends in brainCloud: apps, cloud code, hooks and servers.",
+  "publisher": "bitHeads",
+  "website": "https://braincloudservers.com/",
+  "url": "https://mcp.braincloudservers.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "brainCloud MCP. Manage brainCloud apps, cloud code, hooks and servers; API lookups to help generate client code."
+}

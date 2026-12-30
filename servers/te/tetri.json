@@ -1,0 +1,11 @@
+{
+  "name": "Tetri",
+  "description": "Read wallets, balances, budgets and reports in Tetri, and record transactions you confirm.",
+  "publisher": "Tetri",
+  "website": "https://tetri.app/",
+  "repository": "https://github.com/tetri-app/agent-plugin",
+  "url": "https://api.tetri.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 2
+}

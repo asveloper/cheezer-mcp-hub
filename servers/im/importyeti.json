@@ -1,0 +1,11 @@
+{
+  "name": "ImportYeti",
+  "description": "Search customs records of the U.S. and Mexico to see who supplies or buys from a company.",
+  "publisher": "ImportYeti",
+  "website": "https://importyeti.com/",
+  "url": "https://data.importyeti.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

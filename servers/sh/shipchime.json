@@ -1,0 +1,11 @@
+{
+  "name": "ShipChime",
+  "description": "Draft release notes and changelog entries, then send them to your team for review.",
+  "publisher": "ShipChime",
+  "website": "https://shipchime.com/",
+  "repository": "https://github.com/ship-chime/shipchime-plugin",
+  "url": "https://mcp.shipchime.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

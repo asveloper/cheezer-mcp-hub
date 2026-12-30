@@ -1,0 +1,11 @@
+{
+  "name": "Twitter Agent by Nova (CIVAI)",
+  "description": "Write posts for X and run campaigns there.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/twitter-agent",
+  "repository": "https://github.com/civai-technologies/twitter-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/twitter-agent",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

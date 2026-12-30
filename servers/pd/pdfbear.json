@@ -1,0 +1,11 @@
+{
+  "name": "PDFBEAR",
+  "description": "Convert, merge, split, shrink and protect PDF files and read text from scans with PDFBEAR.",
+  "publisher": "PDFBEAR",
+  "website": "https://pdfbear.com/",
+  "url": "https://mcp.pdfbear.com/",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

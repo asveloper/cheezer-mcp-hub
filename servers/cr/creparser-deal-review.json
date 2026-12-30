@@ -1,0 +1,10 @@
+{
+  "name": "CREparser Deal Review",
+  "description": "Review rent rolls, operating statements, loans and leases of a property deal with cited findings.",
+  "publisher": "Superdocs",
+  "website": "https://superdocs.io/",
+  "url": "https://mcp.creparser.com/deals/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

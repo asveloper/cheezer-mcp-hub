@@ -1,0 +1,12 @@
+{
+  "name": "cfo.ai",
+  "description": "Build a financial plan for your company in cfo.ai and see where each figure comes from.",
+  "publisher": "cfo.ai",
+  "website": "https://cfo.ai/",
+  "url": "https://api.cfo.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "cfo.ai. Ari, the AI finance team for lean finance leaders. Build, update, and trace your financial model."
+}

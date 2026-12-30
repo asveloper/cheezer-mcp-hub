@@ -1,0 +1,11 @@
+{
+  "name": "VergabeMeister",
+  "description": "German and EU public tenders: search, qualify, track bid cases, deadlines and submission checks.",
+  "publisher": "krautdawg",
+  "website": "https://vergabemeister.de/",
+  "repository": "https://github.com/krautdawg/vergabemeister-plugin",
+  "url": "https://mcp.vergabemeister.de/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

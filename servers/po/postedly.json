@@ -1,0 +1,11 @@
+{
+  "name": "Postedly",
+  "description": "Letters, certified mail, postcards, fax, handwritten cards and checks; human review before payment.",
+  "publisher": "johnarndt",
+  "website": "https://postedly.com/agents",
+  "repository": "https://github.com/johnarndt/postedly-gemini-extension",
+  "url": "https://postedly.com/mcp/send",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

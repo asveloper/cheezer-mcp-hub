@@ -1,0 +1,10 @@
+{
+  "name": "Dislop",
+  "description": "Remove AI slop from Office documents and web pages. Ask your agent to flag missing facts and recheck numbers and conditions against the original. Includes Skills for the offline CLI.",
+  "publisher": "Dislop",
+  "repository": "https://github.com/dislop-ai/dislop",
+  "url": "https://dislop.com/mcp/oauth",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 8
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Firmkit",
+  "description": "Start and run a company: website and app hosting, a domain, company email, payments and analytics.",
+  "publisher": "Firmkit",
+  "repository": "https://github.com/firmkit-ai/firmkit-agent",
+  "url": "https://firmkit.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

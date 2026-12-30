@@ -1,0 +1,12 @@
+{
+  "name": "Coinranking",
+  "description": "Look up live and past prices, market values and trends of coins on Coinranking.",
+  "publisher": "Coinranking",
+  "website": "https://coinranking.com/",
+  "url": "https://mcp.coinranking.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Coinranking. Live and historical crypto prices, market caps, trending coins and market stats from Coinranking."
+}

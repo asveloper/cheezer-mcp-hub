@@ -1,0 +1,12 @@
+{
+  "name": "Surfe",
+  "description": "Find companies and people with their work emails and numbers in Surfe.",
+  "publisher": "Surfe",
+  "website": "https://docs.surfe.com/",
+  "url": "https://mcp.surfe.com/v2/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Surfe. B2B people and company search, email and mobile enrichment, signals and lists for GTM teams."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Roomier",
+  "description": "Rent a real Mac and run the tests and builds of your app on it.",
+  "publisher": "Meridian-15",
+  "website": "https://roomier.dev/",
+  "url": "https://roomier.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Roomier: computers for AI agents. Rent a real Mac, run tests and builds off your laptop, and prove in three browsers that a fix works."
+}

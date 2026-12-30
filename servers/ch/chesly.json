@@ -1,0 +1,12 @@
+{
+  "name": "Chesly",
+  "description": "Find and answer your messages from WhatsApp, iMessage, Slack and other networks in one place.",
+  "publisher": "Chesly",
+  "website": "https://agents.chesly.app/",
+  "repository": "https://github.com/chesly-app/mcp",
+  "url": "https://mcp.chesly.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Chesly. Read, search and answer your messages on WhatsApp, iMessage, Slack, Telegram and 17 more networks."
+}

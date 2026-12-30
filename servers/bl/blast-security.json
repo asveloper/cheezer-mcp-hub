@@ -1,0 +1,10 @@
+{
+  "name": "Blast Security",
+  "description": "See and lower the risks in your company's AWS, Azure and Google clouds with Blast Security.",
+  "publisher": "Blast Security",
+  "website": "https://blast.security/",
+  "url": "https://mcp.blast.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

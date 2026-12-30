@@ -1,0 +1,12 @@
+{
+  "name": "Open Sunsama",
+  "description": "Plan your day in Open Sunsama: tasks, blocks of time and the events of your calendar.",
+  "publisher": "Open Sunsama",
+  "website": "https://opensunsama.com/",
+  "repository": "https://github.com/kaijiabo/open-sunsama",
+  "url": "https://api.opensunsama.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Open Sunsama. Daily planner: tasks, subtasks, time blocks, Ideas boards and synced calendar events."
+}

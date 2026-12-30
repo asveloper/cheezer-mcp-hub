@@ -1,0 +1,23 @@
+{
+  "name": "Relvato",
+  "description": "Website monitoring: uptime, checkout, SEO (Search Console, Bing), security, speed, DNS, compliance.",
+  "publisher": "Relvato",
+  "website": "https://www.relvato.com/developers",
+  "repository": "https://github.com/Relvato/relvato-gemini",
+  "url": "https://app.relvato.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "relvato_api_key",
+      "label": "Relvato API key",
+      "hint": "A Relvato API key (starts with rlv_). Create one at app.relvato.com/api-access: full access to set up and run monitors, or read-only.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "BurnOn",
+  "description": "Look after the clients, workouts and plans of a personal trainer in BurnOn.",
+  "publisher": "BurnOn",
+  "website": "https://burnon.ai/",
+  "url": "https://mcp.burnon.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

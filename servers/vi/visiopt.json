@@ -1,0 +1,10 @@
+{
+  "name": "Visiopt",
+  "description": "Test many versions of a web page at once and see which one sells more, in Visiopt.",
+  "publisher": "Visiopt",
+  "website": "https://visiopt.com/",
+  "url": "https://mcp.visiopt.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

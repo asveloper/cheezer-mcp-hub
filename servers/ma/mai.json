@@ -1,0 +1,10 @@
+{
+  "name": "MAI",
+  "description": "See what your ads spend and bring in across your accounts and have MAI run them by your rules.",
+  "publisher": "MAI",
+  "website": "https://mai.co/",
+  "url": "https://mcp.mai.co/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

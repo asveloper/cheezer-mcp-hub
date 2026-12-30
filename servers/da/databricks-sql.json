@@ -1,0 +1,29 @@
+{
+  "name": "Databricks SQL",
+  "description": "Run SQL on the tables of your Databricks workspace on AWS.",
+  "publisher": "Databricks",
+  "website": "https://www.databricks.com/",
+  "url": "https://{workspace}.cloud.databricks.com/api/2.0/mcp/sql",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "workspace",
+      "label": "Databricks workspace",
+      "hint": "The first part of its address: dbc-1234abcd in dbc-1234abcd.cloud.databricks.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "Databricks access token",
+      "hint": "In the workspace under Settings, Developer, Access tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DataHub",
+  "description": "Find your company's datasets, their owners, meaning and origin in DataHub.",
+  "publisher": "DataHub",
+  "website": "https://datahub.com/",
+  "url": "https://mcp.datahub.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "parcelLab",
+  "description": "Set up journeys, tracking pages and return portals and read delivery figures in parcelLab.",
+  "publisher": "parcelLab",
+  "website": "https://parcellab.com/agentic-ai-post-purchase/",
+  "url": "https://agents.parcellab.com/admin/mcp/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "parcelLab. Configure parcelLab journeys, tracking pages and returns portals, and query delivery analytics."
+}

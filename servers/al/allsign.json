@@ -1,0 +1,11 @@
+{
+  "name": "AllSign",
+  "description": "Send contracts for signing and see who has signed, in AllSign, made for Mexico.",
+  "publisher": "AllSign",
+  "website": "https://allsign.io/",
+  "url": "https://mcp.allsign.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-signature, electronic signature"
+}

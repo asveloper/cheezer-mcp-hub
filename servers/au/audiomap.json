@@ -1,0 +1,11 @@
+{
+  "name": "AudioMap",
+  "description": "Get notes and mind maps from your recordings in Spanish with AudioMap.",
+  "publisher": "AudioMap",
+  "website": "https://audiomap.ai/",
+  "url": "https://mcp.audiomap.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AudioMap. Search, read and ask questions about your AudioMap transcripts, notes, speakers and clips."
+}

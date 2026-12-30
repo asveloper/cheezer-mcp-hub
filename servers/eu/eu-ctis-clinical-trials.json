@@ -1,0 +1,11 @@
+{
+  "name": "EU CTIS clinical trials",
+  "description": "Search EMA EU CTIS clinical trials, sponsors, countries, NCT links & protocol delta changes.",
+  "publisher": "NatanMyers",
+  "website": "https://apify.com/nathanmyers/eu-ctis-clinical-trials",
+  "repository": "https://github.com/NatanMyers/apify-mcp-portfolio",
+  "url": "https://mcp.apify.com/?tools=nathanmyers/eu-ctis-clinical-trials",
+  "category": "science",
+  "signIn": ["oauth"],
+  "stars": 0
+}

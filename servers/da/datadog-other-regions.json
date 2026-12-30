@@ -1,0 +1,21 @@
+{
+  "name": "Datadog (other regions)",
+  "description": "Search logs, metrics, traces and incidents in Datadog, for accounts in US3, US5, AP1, AP2 or UK1.",
+  "publisher": "Datadog",
+  "website": "https://www.datadoghq.com/",
+  "url": "https://mcp.{region}.datadoghq.com/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "Datadog region",
+      "hint": "us3, us5, ap1, ap2 or uk1: the part before datadoghq.com in the address of your Datadog.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "monitoring, observability"
+}

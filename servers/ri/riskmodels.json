@@ -1,0 +1,11 @@
+{
+  "name": "RiskModels",
+  "description": "Dividend-adjusted US equity total returns, risk decomposition, attribution & ETF hedge ratios.",
+  "publisher": "BlueWaterCorp",
+  "website": "https://riskmodels.app/",
+  "repository": "https://github.com/BlueWaterCorp/riskmodels-gemini",
+  "url": "https://riskmodels.app/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

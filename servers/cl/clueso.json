@@ -1,0 +1,13 @@
+{
+  "name": "Clueso",
+  "description": "Make product videos and help documents that stay editable in Clueso.",
+  "publisher": "Clueso",
+  "website": "https://help.clueso.io/",
+  "repository": "https://github.com/clueso-ai/clueso-mcp",
+  "url": "https://connect.clueso.io/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Clueso. Make videos and docs with your AI agent — describe what you need, every output stays editable."
+}

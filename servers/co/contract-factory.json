@@ -1,0 +1,11 @@
+{
+  "name": "Contract-Factory",
+  "description": "Look up French companies in the official register: SIREN number, address, directors and activity.",
+  "publisher": "Contract-Factory",
+  "website": "https://www.contract-factory.com/",
+  "url": "https://www.contract-factory.com/mcp.php",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

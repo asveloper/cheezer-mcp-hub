@@ -1,0 +1,11 @@
+{
+  "name": "Fyxer",
+  "description": "Search your inbox and meetings and draft replies that sound like you with Fyxer.",
+  "publisher": "Fyxer",
+  "website": "https://www.fyxer.com/",
+  "url": "https://app.fyxer.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

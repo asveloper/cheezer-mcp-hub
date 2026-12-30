@@ -1,0 +1,12 @@
+{
+  "name": "Inference.net",
+  "description": "Manage your models, GPU deployments, logs and billing on Inference.net.",
+  "publisher": "Inference.net",
+  "website": "https://mcp.inference.net/",
+  "url": "https://mcp.inference.net/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Inference.net. Manage Inference.net models, dedicated GPU deployments, inference logs, and team billing."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Perch",
+  "description": "Work with Perch, which reviews every pull request for bugs, security and your own rules.",
+  "publisher": "Perch",
+  "website": "https://perchscan.com/",
+  "url": "https://dash.perchscan.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

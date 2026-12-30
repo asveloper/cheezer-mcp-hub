@@ -1,0 +1,11 @@
+{
+  "name": "KeepPlain",
+  "description": "Your coding agents' past sessions as memory: search them, open the turn, see where agents failed.",
+  "publisher": "KeepPlain",
+  "website": "https://keepplain.com/",
+  "repository": "https://github.com/keepplain/keepplain-gemini",
+  "url": "https://keepplain.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

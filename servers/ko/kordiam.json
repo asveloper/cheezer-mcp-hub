@@ -1,0 +1,10 @@
+{
+  "name": "Kordiam",
+  "description": "Plan the stories and publications of your newsroom in Kordiam.",
+  "publisher": "Kordiam",
+  "website": "https://kordiam.app/",
+  "url": "https://mcp.kordiam.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

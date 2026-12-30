@@ -1,0 +1,12 @@
+{
+  "name": "Tuqo",
+  "description": "Put websites online in Russia with their domains and forms on Tuqo.",
+  "publisher": "Tuqo",
+  "website": "https://tuqo.ru/",
+  "repository": "https://github.com/antiblef/tuqo-mcp",
+  "url": "https://mcp.tuqo.ru/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tuqo. Static hosting in Russia: sites, deploys, domains with SSL, forms, gated access, analytics via MCP."
+}

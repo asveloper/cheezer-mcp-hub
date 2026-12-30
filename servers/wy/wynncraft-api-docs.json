@@ -1,0 +1,10 @@
+{
+  "name": "Wynncraft API Docs",
+  "description": "Look up how to get players, guilds and items of the Minecraft game Wynncraft by API.",
+  "publisher": "Wynncraft",
+  "website": "https://wynncraft.com/",
+  "url": "https://docs.wynncraft.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

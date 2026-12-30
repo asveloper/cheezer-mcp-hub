@@ -1,0 +1,11 @@
+{
+  "name": "Pappers",
+  "description": "Look up companies in France: owners, figures, documents and legal notices.",
+  "publisher": "Pappers",
+  "website": "https://pappers.fr/",
+  "url": "https://mcp.pappers.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

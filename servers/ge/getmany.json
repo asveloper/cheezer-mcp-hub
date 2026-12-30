@@ -1,0 +1,10 @@
+{
+  "name": "Getmany",
+  "description": "Find jobs on Upwork that fit your agency and send offers for them with Getmany.",
+  "publisher": "Getmany",
+  "website": "https://getmany.com/",
+  "url": "https://mcp.getmany.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

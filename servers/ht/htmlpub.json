@@ -1,0 +1,12 @@
+{
+  "name": "HTMLPub",
+  "description": "Put an HTML page online on your own domain with HTMLPub.",
+  "publisher": "HTMLPub",
+  "website": "https://htmlpub.com/",
+  "repository": "https://github.com/LeadPages/htmlpub-mcp",
+  "url": "https://mcp.htmlpub.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Publish AI-generated HTML to a live page on your own domain — from Claude, ChatGPT, or Cursor."
+}

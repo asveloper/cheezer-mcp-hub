@@ -1,0 +1,19 @@
+{
+  "name": "IndieCRM",
+  "description": "Review open deals, find contacts and companies, and log follow-ups in your IndieCRM workspace.",
+  "publisher": "danielsinewe",
+  "website": "https://indiecrm.app/",
+  "repository": "https://github.com/danielsinewe/indiecrm-gemini",
+  "url": "https://indiecrm.app/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "list_workspaces",
+    "resolve_workspace",
+    "list_pipeline",
+    "list_deals",
+    "list_followups",
+    "search_workspace"
+  ]
+}

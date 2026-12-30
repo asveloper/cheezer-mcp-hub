@@ -1,0 +1,10 @@
+{
+  "name": "PowerOffice Go",
+  "description": "Work with the accounts of your company in PowerOffice Go, made for Norway.",
+  "publisher": "PowerOffice",
+  "website": "https://poweroffice.net/",
+  "url": "https://mcp.poweroffice.net/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

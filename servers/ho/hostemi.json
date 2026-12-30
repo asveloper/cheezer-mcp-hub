@@ -1,0 +1,11 @@
+{
+  "name": "Hostemi",
+  "description": "Manage your short-term rental with AI: prices, calendar, bookings and guests on every platform.",
+  "publisher": "norbertlevente",
+  "website": "https://hostemi.com/",
+  "repository": "https://github.com/norbertlevente/hostemi-gemini",
+  "url": "https://mcp.hostemi.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

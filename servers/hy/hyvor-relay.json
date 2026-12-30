@@ -1,0 +1,11 @@
+{
+  "name": "Hyvor Relay",
+  "description": "Send email from your apps with Hyvor Relay and look after its domains.",
+  "publisher": "Hyvor",
+  "website": "https://hyvor.com/",
+  "url": "https://mcp.hyvor.com/relay",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

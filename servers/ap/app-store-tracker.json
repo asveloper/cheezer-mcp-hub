@@ -1,0 +1,12 @@
+{
+  "name": "App Store Tracker",
+  "description": "Look up App Store charts, app details, reviews, keywords and estimated income.",
+  "publisher": "App Store Tracker",
+  "website": "https://www.appstoretracker.com/",
+  "repository": "https://github.com/top-init/appstoretracker-mcp-registry-listing",
+  "url": "https://www.appstoretracker.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "App Store Tracker. iOS App Store chart rankings, app details, reviews, keywords and revenue estimates.. SEO"
+}

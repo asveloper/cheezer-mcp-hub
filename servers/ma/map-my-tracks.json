@@ -1,0 +1,12 @@
+{
+  "name": "Map My Tracks",
+  "description": "See how far you rode, ran or walked and how hard you trained, from Map My Tracks.",
+  "publisher": "Map My Tracks",
+  "website": "https://www.mapmytracks.com/",
+  "url": "https://api.mapmytracks.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Map My Tracks. Your Map My Tracks rides, runs and walks: activities, totals, goals and training load."
+}

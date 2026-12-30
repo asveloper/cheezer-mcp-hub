@@ -1,0 +1,10 @@
+{
+  "name": "Capital Copilot",
+  "description": "Research stocks, track your portfolio and watchlists, build market dashboards and follow the news with your own Capital Copilot data. Education, not investment advice.",
+  "publisher": "Perpetuator-LLC",
+  "repository": "https://github.com/Perpetuator-LLC/capital-copilot-mcp",
+  "url": "https://api.capitalcopilot.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

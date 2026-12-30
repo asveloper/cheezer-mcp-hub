@@ -1,0 +1,11 @@
+{
+  "name": "LimeWire Agent Files",
+  "description": "Hosted file storage: upload, list, download, share by link, expire, scratch.",
+  "publisher": "LimeWireOfficial",
+  "website": "https://limewire.com/",
+  "repository": "https://github.com/LimeWireOfficial/limewire-mcp",
+  "url": "https://mcp.limewire.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

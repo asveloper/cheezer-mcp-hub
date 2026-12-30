@@ -1,0 +1,11 @@
+{
+  "name": "Exa Docs",
+  "description": "Read how to add web search to your app with the API of Exa.",
+  "publisher": "Exa",
+  "website": "https://exa.ai/",
+  "url": "https://exa.ai/docs/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

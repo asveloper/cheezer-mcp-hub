@@ -1,0 +1,24 @@
+{
+  "name": "DrawSQL",
+  "description": "Turn the SQL of a database into a diagram you can open, share and change.",
+  "publisher": "DrawSQL",
+  "website": "https://drawsql.app/",
+  "url": "https://drawsql.app/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DrawSQL API key",
+      "hint": "(Account → API tokens, paid plans) unlocks list_diagrams, get_schema and get_diagram_link; a token with the write ability also unlocks create_diagram and propose_diagram_changes.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DrawSQL. Turn SQL into an editable ER diagram link. With an API token, read diagrams and propose changes."
+}

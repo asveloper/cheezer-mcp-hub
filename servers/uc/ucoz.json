@@ -1,0 +1,13 @@
+{
+  "name": "uCoz",
+  "description": "Manage the templates, content, shop, users and files of your uCoz site.",
+  "publisher": "uCoz",
+  "website": "https://www.ucoz.com/",
+  "repository": "https://github.com/ucoz-skills/ucoz-mcp",
+  "url": "https://www.ucoz.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "uCoz. Manage uCoz sites from an AI assistant: templates, content, shop, users, and files."
+}

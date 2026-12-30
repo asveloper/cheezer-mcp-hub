@@ -1,0 +1,10 @@
+{
+  "name": "LHV",
+  "description": "See your accounts, cards and investments at the bank LHV in Estonia and ask others for money.",
+  "publisher": "LHV",
+  "website": "https://lhv.ai/",
+  "url": "https://mcp.lhv.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

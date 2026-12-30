@@ -1,0 +1,23 @@
+{
+  "name": "UpGrowth",
+  "description": "Look up official rules for firms in Algeria, Tunisia and Morocco: codes, taxes and gazettes.",
+  "publisher": "UpGrowth",
+  "website": "https://www.upgrowth.dz/api",
+  "repository": "https://github.com/UpGrowth-dz/upgrowth-mcp",
+  "url": "https://www.upgrowth.dz/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "UpGrowth API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "UpGrowth: business data for Algeria, Tunisia and Morocco. Official business data for Algeria, Tunisia and Morocco: activity codes, legal forms, tax, gazettes."
+}

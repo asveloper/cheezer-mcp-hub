@@ -1,0 +1,11 @@
+{
+  "name": "Thalius Hippocampus",
+  "description": "Agentic memory for company documents: correct answers across large collections.",
+  "publisher": "thalius-ai",
+  "website": "https://www.thalius.ai/",
+  "repository": "https://github.com/thalius-ai/hippocampus-plugin",
+  "url": "https://hippocampus.thalius.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 1
+}

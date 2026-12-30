@@ -1,0 +1,10 @@
+{
+  "name": "IDXAddons",
+  "description": "Add free extras to a real estate website that runs on IDX Broker, with IDXAddons.",
+  "publisher": "IDXAddons",
+  "website": "https://idxaddons.com/",
+  "url": "https://mcp.idxaddons.com/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

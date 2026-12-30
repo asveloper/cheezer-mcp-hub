@@ -1,0 +1,118 @@
+{
+  "name": "Primer Design System",
+  "description": "Look up GitHub's design system Primer: its React components, tokens, icons and rules for good interfaces.",
+  "publisher": "GitHub",
+  "website": "https://primer.style/",
+  "repository": "https://github.com/primer/react",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 3964,
+  "excludeTools": ["lint_css", "review_alt_text"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@primer/mcp",
+      "version": "1.1.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 135225344
+  },
+  "tools": [
+    {
+      "name": "init",
+      "description": "Setup or create a project that includes Primer React",
+      "readOnly": true
+    },
+    {
+      "name": "list_components",
+      "description": "List all of the components available from Primer React",
+      "readOnly": true
+    },
+    {
+      "name": "get_component",
+      "description": "Retrieve official documentation and usage details for exactly one React component from the @primer/react package. Use get_component_batch for 2 to 10 components.",
+      "readOnly": true
+    },
+    {
+      "name": "get_component_batch",
+      "description": "Retrieve official documentation and usage details for 2 to 10 React components from the @primer/react package in one call. Use get_component for exactly one component.",
+      "readOnly": true
+    },
+    {
+      "name": "get_component_examples",
+      "description": "Get examples for how to use a component from Primer React",
+      "readOnly": true
+    },
+    {
+      "name": "get_component_usage_guidelines",
+      "description": "Get usage information for how to use a component from Primer",
+      "readOnly": true
+    },
+    {
+      "name": "get_component_accessibility_guidelines",
+      "description": "Retrieve accessibility guidelines and best practices for a specific component from the @primer/react package by its name. Use this tool to get official accessibility recommendations, usage tips, and…",
+      "readOnly": true
+    },
+    {
+      "name": "list_patterns",
+      "description": "List all of the patterns available from Primer React. Scenario patterns describe specific user tasks. Prefer a scenario pattern when one fits the task, and fall back to the more generic UI patterns…",
+      "readOnly": true
+    },
+    {
+      "name": "get_pattern",
+      "description": "Get a specific pattern by name. Scenario patterns describe specific user tasks. Prefer a scenario pattern when one fits the task, and fall back to the more generic UI patterns otherwise.",
+      "readOnly": true
+    },
+    {
+      "name": "find_tokens",
+      "description": "Search for specific tokens. Tip: If you only provide a 'group' and leave 'query' empty, it returns all tokens in that category. Avoid property-by-property searching. COLOR RESOLUTION: If a user asks…",
+      "readOnly": true
+    },
+    {
+      "name": "get_token_group_bundle",
+      "description": "PREFERRED FOR COMPONENTS. Fetch all tokens for complex UI (e.g., Dialogs, Cards) in one call by providing an array of groups like ['overlay', 'shadow']. Use this instead of multiple find_tokens calls…",
+      "readOnly": true
+    },
+    {
+      "name": "get_design_token_specs",
+      "description": "CRITICAL: CALL THIS FIRST. Provides the logic matrix and the list of valid group names. You cannot search accurately without this map.",
+      "readOnly": true
+    },
+    {
+      "name": "get_token_usage_patterns",
+      "description": "Provides \"Golden Example\" CSS for core patterns: Button (Interactions) and Stack (Layout). Use this to understand how to apply the Logic Matrix, Motion, and Spacing scales.",
+      "readOnly": true
+    },
+    {
+      "name": "get_color_usage",
+      "description": "Get the guidelines for how to apply color to a user interface",
+      "readOnly": true
+    },
+    {
+      "name": "get_typography_usage",
+      "description": "Get the guidelines for how to apply typography to a user interface",
+      "readOnly": true
+    },
+    {
+      "name": "list_icons",
+      "description": "List all of the icons (octicons) available from Primer Octicons React",
+      "readOnly": true
+    },
+    {
+      "name": "get_icon",
+      "description": "Get a specific icon (octicon) by name from Primer",
+      "readOnly": true
+    },
+    {
+      "name": "primer_coding_guidelines",
+      "description": "Get the guidelines when writing code that uses Primer or for UI code that you are creating",
+      "readOnly": true
+    }
+  ]
+}

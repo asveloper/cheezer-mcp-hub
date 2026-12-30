@@ -1,0 +1,11 @@
+{
+  "name": "huntback",
+  "description": "See which security holes attackers use right now and who stands behind the attacks, with huntback.",
+  "publisher": "huntback",
+  "website": "https://huntback.io/",
+  "url": "https://mcp.huntback.io/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

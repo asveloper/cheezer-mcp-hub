@@ -1,0 +1,13 @@
+{
+  "name": "U.S. Code by eCFR.io",
+  "description": "Search and read the laws of the U.S. Code with sources.",
+  "publisher": "eCFR.io",
+  "website": "https://uscode.ecfr.io/developers",
+  "repository": "https://github.com/lrehmann/uscode-mcp",
+  "url": "https://uscode.ecfr.io/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "US Code Federal Statutes. Search and read U.S. Code statutes with legal and inline citations linking to uscode.ecfr.io."
+}

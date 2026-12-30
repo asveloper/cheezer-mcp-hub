@@ -1,0 +1,13 @@
+{
+  "name": "Open Archives",
+  "description": "Search Dutch birth, marriage, death and other old records in Open Archives.",
+  "publisher": "Open Archives",
+  "website": "https://www.openarchieven.nl/",
+  "repository": "https://github.com/coret/openarchieven-mcp-server",
+  "url": "https://mcp.openarchieven.nl/",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Open Archives. MCP server for Open Archives: Dutch genealogical records and historical page transcriptions."
+}

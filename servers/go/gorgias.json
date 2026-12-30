@@ -1,0 +1,12 @@
+{
+  "name": "Gorgias",
+  "description": "Answer support tickets and manage customers, macros and help articles in Gorgias.",
+  "publisher": "Gorgias",
+  "website": "https://gorgias.com/",
+  "url": "https://mcp.gorgias.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "helpdesk, help desk, customer support"
+}

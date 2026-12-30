@@ -1,0 +1,11 @@
+{
+  "name": "OctoPerf",
+  "description": "Drive OctoPerf load testing: import, edit, validate, run scenarios, read metrics.",
+  "publisher": "OctoPerf",
+  "website": "https://api.octoperf.com/",
+  "repository": "https://github.com/OctoPerf/octoperf-claude-plugins",
+  "url": "https://api.octoperf.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

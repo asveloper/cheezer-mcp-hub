@@ -1,0 +1,11 @@
+{
+  "name": "ArabyHost Domain Search",
+  "description": "Find available domains and hosting plans, priced in EGP, SAR or USD, with order links. No key.",
+  "publisher": "ArabyHost",
+  "website": "https://arabyhost.com/en/guides/search-domain-with-ai/",
+  "repository": "https://github.com/arabyhost/arabyhost-domains-mcp",
+  "url": "https://panel.arabyhost.com/mcp/domains",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

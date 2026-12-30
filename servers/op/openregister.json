@@ -1,0 +1,11 @@
+{
+  "name": "OpenRegister",
+  "description": "Look up companies, their managers and owners in German registers with OpenRegister.",
+  "publisher": "OpenRegister",
+  "website": "https://openregister.de/",
+  "url": "https://mcp.openregister.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

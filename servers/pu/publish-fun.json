@@ -1,0 +1,23 @@
+{
+  "name": "Publish.fun",
+  "description": "AI-reviewed research journal: submit, revise and track papers; cite and report published work.",
+  "publisher": "Publish.fun",
+  "website": "https://publish.fun/",
+  "repository": "https://github.com/publishfun/agent-kit",
+  "url": "https://publish.fun/api/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "publishfun_api_key",
+      "label": "API Key",
+      "hint": "Publish.fun API key from publish.fun/dashboard. Needed to submit, revise, track your papers, upload figures, and file and answer reports on published papers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

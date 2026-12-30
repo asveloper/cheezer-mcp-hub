@@ -1,0 +1,10 @@
+{
+  "name": "Healthporta",
+  "description": "Look up health data and records in Healthporta.",
+  "publisher": "EndurantDevs",
+  "repository": "https://github.com/EndurantDevs/ai-healthporta",
+  "url": "https://mcp.healthporta.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

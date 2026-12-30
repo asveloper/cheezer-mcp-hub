@@ -1,0 +1,10 @@
+{
+  "name": "Vaiz",
+  "description": "Manage Vaiz tasks, boards, documents, milestones, automations, AI agents, analytics, and team knowledge.",
+  "publisher": "Vaiz",
+  "repository": "https://github.com/vaizcom/vaiz-gemini-plugin",
+  "url": "https://api.vaiz.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AISend",
+  "description": "Email: send from your verified domain, track delivery, list mail, validate addresses.",
+  "publisher": "airdropfi",
+  "website": "https://aisend.app/docs",
+  "repository": "https://github.com/airdropfi/aisend-gemini-extension",
+  "url": "https://api.aisend.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Crispy",
+  "description": "The LinkedIn API. Search, inbox, posts and outreach.",
+  "publisher": "shyftai",
+  "website": "https://crispy.sh/",
+  "repository": "https://github.com/shyftai/crispy-linkedin",
+  "url": "https://crispy.sh/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

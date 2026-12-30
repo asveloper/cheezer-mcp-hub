@@ -1,0 +1,11 @@
+{
+  "name": "Project Blue",
+  "description": "Write iMessages and SMS and start FaceTime calls from the phone lines you have at Project Blue.",
+  "publisher": "Project Blue",
+  "website": "https://www.tryprojectblue.com/",
+  "url": "https://api.tryprojectblue.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Project Blue. Send iMessage and SMS, place FaceTime Audio calls, and run workflows from your Project Blue lines."
+}

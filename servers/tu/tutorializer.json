@@ -1,0 +1,11 @@
+{
+  "name": "Tutorializer",
+  "description": "Turn written steps into tutorial videos, spoken in up to 96 languages, and keep them up to date.",
+  "publisher": "Tutorializer",
+  "website": "https://www.tutorializer.com/",
+  "url": "https://mcp.tutorializer.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Tutorializer Video Tutorials. Write and update video tutorials, voiceovers and pronunciation rules across your projects."
+}

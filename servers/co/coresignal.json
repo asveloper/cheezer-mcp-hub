@@ -1,0 +1,13 @@
+{
+  "name": "Coresignal",
+  "description": "Look up company, employee and job records from Coresignal.",
+  "publisher": "Coresignal",
+  "website": "https://coresignal.com/",
+  "repository": "https://github.com/Coresignal-com/coresignal-mcp",
+  "url": "https://mcp.coresignal.com/mcp/v2",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Fresh company, employee, and jobs records in real time."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Hovercode",
+  "description": "Create and manage QR codes, short links, landing pages, and forms in your Hovercode workspace.",
+  "publisher": "Hovercode-Ltd",
+  "website": "https://hovercode.com/",
+  "repository": "https://github.com/Hovercode-Ltd/hovercode-mcp",
+  "url": "https://hovercode.com/mcp/",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

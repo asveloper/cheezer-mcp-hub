@@ -1,0 +1,12 @@
+{
+  "name": "MimikFlow",
+  "description": "Supervise and steer your MimikFlow LinkedIn prospecting.",
+  "publisher": "mohamedalani",
+  "website": "https://mimikflow.com/",
+  "repository": "https://github.com/mohamedalani/mimikflow-mcp",
+  "url": "https://mimikflow.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "aliases": ["mimikflow"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "OpenAgenda",
+  "description": "Search and manage public events in OpenAgenda.",
+  "publisher": "OpenAgenda",
+  "website": "https://mcp.openagenda.com/",
+  "repository": "https://github.com/OpenAgenda/oa-public",
+  "url": "https://mcp.openagenda.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "OpenAgenda. Search, analyze and manage events on OpenAgenda."
+}

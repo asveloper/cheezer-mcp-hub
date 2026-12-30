@@ -1,0 +1,13 @@
+{
+  "name": "ElevenLabs",
+  "description": "Create speech, voices and voice agents and manage them in your ElevenLabs account.",
+  "publisher": "ElevenLabs",
+  "website": "https://elevenlabs.io/",
+  "repository": "https://github.com/elevenlabs/elevenlabs-mcp",
+  "url": "https://api.elevenlabs.io/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 1533
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CoinAPI Indexes",
+  "description": "Look up price indexes of crypto coins made from many exchanges at CoinAPI.",
+  "publisher": "CoinAPI",
+  "website": "https://coinapi.io/",
+  "url": "https://mcp.indexes.coinapi.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

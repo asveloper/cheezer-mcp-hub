@@ -1,0 +1,11 @@
+{
+  "name": "SuperMoney",
+  "description": "Compare loans, credit cards and other money offers in the United States on SuperMoney.",
+  "publisher": "SuperMoney",
+  "website": "https://supermoney.com/",
+  "url": "https://mcp.supermoney.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

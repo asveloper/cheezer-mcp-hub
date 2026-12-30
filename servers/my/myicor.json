@@ -1,0 +1,10 @@
+{
+  "name": "myICOR",
+  "description": "Search the lessons, coaching sessions and resources of the productivity course myICOR.",
+  "publisher": "myICOR",
+  "website": "https://myicor.com/",
+  "url": "https://app.myicor.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

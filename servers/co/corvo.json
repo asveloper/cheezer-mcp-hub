@@ -1,0 +1,10 @@
+{
+  "name": "Corvo",
+  "description": "Issue electronic invoices in Brazil (NFS-e, NF-e and NFC-e) with Corvo, an open program.",
+  "publisher": "Corvo",
+  "website": "https://corvo.tech/",
+  "url": "https://api.corvo.tech/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

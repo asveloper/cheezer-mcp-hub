@@ -1,0 +1,10 @@
+{
+  "name": "Invoice My Clients",
+  "description": "Write and send bills and follow up on payments in Invoice My Clients.",
+  "publisher": "Invoice My Clients",
+  "website": "https://invoicemyclients.com/",
+  "url": "https://mcp.invoicemyclients.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

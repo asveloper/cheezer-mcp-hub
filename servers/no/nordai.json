@@ -1,0 +1,10 @@
+{
+  "name": "NordAI",
+  "description": "Look up European and Dutch laws on privacy, AI and cyber security, with exact sources.",
+  "publisher": "NordAI",
+  "website": "https://nordai.eu/",
+  "url": "https://mcp.nordai.eu/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

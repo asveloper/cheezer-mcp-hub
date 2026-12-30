@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Background Remover",
+  "description": "Remove image backgrounds cleanly with transparent PNG or custom backdrop output via Monipix.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/background-remover",
+  "repository": "https://github.com/monipix/ai-background-remover-skill",
+  "url": "https://background-remover.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "opendesk",
+  "description": "Answer support requests in opendesk and look after its contacts and help articles.",
+  "publisher": "opendesk",
+  "website": "https://opendesk.sh/",
+  "url": "https://api.opendesk.sh/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "helpdesk, help desk, customer support"
+}

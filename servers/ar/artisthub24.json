@@ -1,0 +1,10 @@
+{
+  "name": "ArtistHub24",
+  "description": "Manage opera singers and musicians in ArtistHub24: castings, contracts and calendar.",
+  "publisher": "ArtistHub24",
+  "website": "https://artisthub24.com/",
+  "url": "https://artisthub24.com/api/claude-connector/mcp.php",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

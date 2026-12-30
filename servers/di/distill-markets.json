@@ -1,0 +1,11 @@
+{
+  "name": "Distill Markets",
+  "description": "Look up US share prices, company figures, insider trades and fund holdings with Distill Markets.",
+  "publisher": "Distill Markets",
+  "website": "https://www.distillmarkets.com/",
+  "url": "https://mcp.distillmarkets.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Distill Markets. Verified SEC filing data for US equities: fundamentals, point-in-time values, 13F holders, insiders"
+}

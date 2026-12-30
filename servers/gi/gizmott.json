@@ -1,0 +1,10 @@
+{
+  "name": "Gizmott",
+  "description": "Look after the films, live streams and viewer figures of your own streaming service in Gizmott.",
+  "publisher": "Gizmott",
+  "website": "https://gizmott.com/",
+  "url": "https://mcp.gizmott.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

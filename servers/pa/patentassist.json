@@ -1,0 +1,11 @@
+{
+  "name": "PatentAssist",
+  "description": "Search patents of India, the U.S. and Europe and draft patents and replies to examiners.",
+  "publisher": "PatentAssist",
+  "website": "https://patentassist.ai/",
+  "url": "https://app.patentassist.ai/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PatentAssist. Patent search (India, US, Europe), patent drafting, drawings and Indian office action responses."
+}

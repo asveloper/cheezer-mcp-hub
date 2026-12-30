@@ -1,0 +1,10 @@
+{
+  "name": "3DOS",
+  "description": "Get prices for parts made to order, such as 3D prints, from the 3DOS network.",
+  "publisher": "3DOS",
+  "website": "https://3dos.io/",
+  "url": "https://mcp.3dos.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

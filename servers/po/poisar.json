@@ -1,0 +1,12 @@
+{
+  "name": "Poisar",
+  "description": "Look up public details about Poisar.",
+  "publisher": "empline",
+  "website": "https://poisar.com/agents",
+  "repository": "https://github.com/empline/poisar-mcp",
+  "url": "https://poisar.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["poisar_get_public_overview", "poisar_get_agent_readiness_links", "poisar_get_support"]
+}

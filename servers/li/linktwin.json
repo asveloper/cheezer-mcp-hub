@@ -1,0 +1,13 @@
+{
+  "name": "LinkTwin",
+  "description": "Make short links, links that open in apps and QR codes, and see who clicked.",
+  "publisher": "LinkTwin",
+  "website": "https://linktw.in/",
+  "repository": "https://github.com/LinkTwin/linktwin-mcp",
+  "url": "https://mcp.linktw.in/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 0
+}

@@ -1,0 +1,43 @@
+{
+  "name": "SnapPwd",
+  "description": "Share a password or a key by a link that works once and is encrypted before it leaves.",
+  "publisher": "SnapPwd",
+  "website": "https://www.snappwd.io/",
+  "repository": "https://github.com/SnapPwd/snappwd-cli",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 0,
+  "excludeTools": ["create_file_secret"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@snappwd/cli",
+      "version": "1.5.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "snappwd",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 39018496
+  },
+  "tools": [
+    {
+      "name": "create_secret",
+      "title": "Create a one-time secret link",
+      "description": "Encrypt a text secret (password, API key, token, note) locally and return a one-time SnapPwd link. The link can be opened once, in a browser or with get_secret, and expires after expiration_seconds…"
+    },
+    {
+      "name": "peek_secret",
+      "title": "Check a secret link without opening it",
+      "description": "Return the metadata of a SnapPwd link (creation time, time left, and for files the filename and content type) WITHOUT consuming it. The link stays usable. Fails if the secret was already opened or…",
+      "readOnly": true
+    },
+    {
+      "name": "get_secret",
+      "title": "Open (burn) a secret link",
+      "description": "Retrieve and decrypt a SnapPwd link. This BURNS the secret: the server deletes it as it returns it, so the link stops working for everyone, including the intended recipient. For a text secret the…"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ShipStation API Docs",
+  "description": "Learn how to import orders, compare rates and print labels with ShipStation's API.",
+  "publisher": "ShipStation",
+  "website": "https://shipstation.com/",
+  "url": "https://docs.shipstation.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

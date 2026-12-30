@@ -1,0 +1,11 @@
+{
+  "name": "Medsender",
+  "description": "Read, send and sort the faxes of your medical practice in Medsender.",
+  "publisher": "Medsender",
+  "website": "https://medsender.com/",
+  "url": "https://mcp.medsender.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

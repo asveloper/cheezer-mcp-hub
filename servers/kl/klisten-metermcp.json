@@ -1,0 +1,22 @@
+{
+  "name": "Klisten MeterMCP",
+  "description": "Read how much your organization has used.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-metermcp-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/metermcp",
+  "category": "development",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_metermcp_api_key",
+      "label": "Meter MCP API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["metermcp_usage_get"]
+}

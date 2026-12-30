@@ -1,0 +1,12 @@
+{
+  "name": "FreeDict",
+  "description": "Look up English words: meaning, synonyms, rhymes, origin and translation.",
+  "publisher": "FreeDict",
+  "website": "https://freedict.com/api/docs",
+  "url": "https://freedict.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "FreeDict. English dictionary: definitions, synonyms, rhymes, origins, slang, translations and word search."
+}

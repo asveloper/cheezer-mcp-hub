@@ -1,0 +1,12 @@
+{
+  "name": "Luxembourg Public Data",
+  "description": "Look up laws, statistics, traffic, maps and weather alerts of Luxembourg.",
+  "publisher": "Luxembourg MCP",
+  "website": "https://luxembourg-mcp.com/",
+  "repository": "https://github.com/amirdaraee/luxembourg-mcp",
+  "url": "https://mcp.luxembourg-mcp.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Luxembourg MCP. Keyless MCP access to official Luxembourg public data: laws, statistics, mobility, and more."
+}

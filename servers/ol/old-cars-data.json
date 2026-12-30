@@ -1,0 +1,12 @@
+{
+  "name": "Old Cars Data",
+  "description": "Look up classic car auction results, live bids and market figures.",
+  "publisher": "Old Cars Data",
+  "website": "https://oldcarsdata.com/",
+  "repository": "https://github.com/pinecreeklabs/oldcarsdata-mcp",
+  "url": "https://api.oldcarsdata.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Old Cars Data. Classic car auction results, live bids, dealer classifieds and market statistics via Old Cars Data."
+}

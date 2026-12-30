@@ -1,0 +1,10 @@
+{
+  "name": "CustomerX",
+  "description": "Look up the clients, contracts, tickets and tasks of your customer team in CustomerX, in Brazil.",
+  "publisher": "CustomerX",
+  "website": "https://customerx.com.br/",
+  "url": "https://mcp.customerx.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

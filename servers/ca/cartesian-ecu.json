@@ -1,0 +1,12 @@
+{
+  "name": "CARTESIAN ECU",
+  "description": "Check and repair the checksums of car engine and gearbox computer files.",
+  "publisher": "CARTESIAN",
+  "website": "https://cartesianecu.com/",
+  "repository": "https://github.com/cartesianecu/cartesian-ecu-mcp",
+  "url": "https://cartesianecu.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CARTESIAN ECU. Check and repair ECU and TCU flash file checksums with CARTESIAN (account with the ULTIMATE plan)."
+}

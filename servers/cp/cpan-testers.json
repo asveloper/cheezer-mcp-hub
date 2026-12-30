@@ -1,0 +1,11 @@
+{
+  "name": "CPAN Testers",
+  "description": "See test reports for Perl modules from CPAN, by module or by author.",
+  "publisher": "CPAN Testers",
+  "website": "https://cpantesters.org/",
+  "url": "https://mcp.cpantesters.org/",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

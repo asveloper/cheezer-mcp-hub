@@ -1,0 +1,11 @@
+{
+  "name": "Placepoint",
+  "description": "Look up owners, zoning, tenants and risks of any property in Norway and Sweden in Placepoint.",
+  "publisher": "Placepoint",
+  "website": "https://placepoint.no/",
+  "url": "https://mcp.placepoint.no/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Placepoint. Data and analytics on Norwegian property, companies, land register and zoning. Licence required."
+}

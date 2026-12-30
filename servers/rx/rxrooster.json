@@ -1,0 +1,19 @@
+{
+  "name": "RxRooster",
+  "description": "Anesthesia: locate/search/rank/save jobs; draft roles/services; CRNA coverage, packets, consult.",
+  "publisher": "RxRooster",
+  "website": "https://rxrooster.com/",
+  "repository": "https://github.com/rxrooster/rxrooster-gemini-extension",
+  "url": "https://api.rxrooster.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "search_anesthesia_jobs",
+    "get_anesthesia_job",
+    "get_anesthesia_recruiting_packet",
+    "explore_coverage_areas",
+    "prepare_anesthesia_service_draft",
+    "prepare_anesthesia_job_draft"
+  ]
+}

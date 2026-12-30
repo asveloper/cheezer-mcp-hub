@@ -1,0 +1,12 @@
+{
+  "name": "SolidPing",
+  "description": "Watch whether your sites and services are up and look into incidents in SolidPing.",
+  "publisher": "SolidPing",
+  "website": "https://solidping.io/",
+  "url": "https://solidping.io/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["solidping"],
+  "reviewed": true,
+  "searchText": "SolidPing. Self-hostable uptime monitoring: create checks, read incidents, manage status pages.. monitoring, observability"
+}

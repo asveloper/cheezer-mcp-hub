@@ -1,0 +1,23 @@
+{
+  "name": "Corenexis",
+  "description": "Turn HTML into PDF, convert and host images, make QR codes and check email addresses.",
+  "publisher": "Corenexis",
+  "website": "https://api.corenexis.com/",
+  "repository": "https://github.com/Core-Nexis/corenexis-api",
+  "url": "https://api.corenexis.com/mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Corenexis API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Corenexis API. PDF from HTML or Markdown, email validation, image conversion and hosting, QR and barcodes."
+}

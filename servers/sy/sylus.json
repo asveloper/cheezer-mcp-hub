@@ -1,0 +1,10 @@
+{
+  "name": "Sylus",
+  "description": "Ask about the data your company keeps in NetSuite, Salesforce or Snowflake with Sylus.",
+  "publisher": "Sylus AI",
+  "website": "https://sylus.ai/",
+  "url": "https://mcp.sylus.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

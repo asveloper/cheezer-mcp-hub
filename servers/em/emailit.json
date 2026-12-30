@@ -1,0 +1,11 @@
+{
+  "name": "Emailit",
+  "description": "Send email, run campaigns and automations, manage contacts and domains, fix deliverability.",
+  "publisher": "Emailit",
+  "website": "https://emailit.com/",
+  "repository": "https://github.com/emailit/plugins",
+  "url": "https://api.emailit.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ViceVox",
+  "description": "Your AI posts, answers comments and DMs, likes and follows from your own accounts on 43 platforms.",
+  "publisher": "zhom",
+  "website": "https://vicevox.com/",
+  "repository": "https://github.com/zhom/vicevox-mcp",
+  "url": "https://mcp.vicevox.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

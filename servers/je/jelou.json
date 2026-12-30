@@ -1,0 +1,10 @@
+{
+  "name": "Jelou",
+  "description": "Run the WhatsApp chats of your company in Jelou, with payments, sign-ups and campaigns.",
+  "publisher": "Jelou",
+  "website": "https://jelou.ai/",
+  "url": "https://mcp.jelou.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

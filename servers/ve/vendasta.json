@@ -1,0 +1,12 @@
+{
+  "name": "Vendasta",
+  "description": "Look up the contacts, deals and social posts of your agency's clients in Vendasta.",
+  "publisher": "Vendasta",
+  "website": "https://vendasta.com/",
+  "url": "https://mcp.vendasta.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "CRM"
+}

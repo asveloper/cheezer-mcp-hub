@@ -1,0 +1,11 @@
+{
+  "name": "relea",
+  "description": "Check with relea whether an apartment building in the US is worth its price.",
+  "publisher": "relea",
+  "website": "https://relea.ai/",
+  "url": "https://mcp.relea.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "relea. Underwriting evidence for real estate: county records, OMs, rents and offers, each tagged by source."
+}

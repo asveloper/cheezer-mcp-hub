@@ -1,0 +1,11 @@
+{
+  "name": "Resonate",
+  "description": "Look up what groups of people in the United States buy and care about, in Resonate.",
+  "publisher": "Resonate",
+  "website": "https://resonate.com/",
+  "url": "https://mcp.resonate.com/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

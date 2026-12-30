@@ -1,0 +1,12 @@
+{
+  "name": "RealOpen",
+  "description": "Show with your crypto wallet that you can pay for a home and get a letter about it from RealOpen.",
+  "publisher": "RealOpen",
+  "website": "https://realopen.com/",
+  "repository": "https://github.com/realopengroup/mcp-server",
+  "url": "https://mcp.realopen.app/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Verify crypto wallets and generate proof of funds letters for buying real estate with crypto."
+}

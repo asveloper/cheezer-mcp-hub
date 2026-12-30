@@ -1,0 +1,12 @@
+{
+  "name": "unitQ",
+  "description": "Ask about your customers' feedback and the quality of your support in unitQ.",
+  "publisher": "unitQ",
+  "website": "https://www.unitq.com/",
+  "url": "https://mcp.unitq.com/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "unitQ. Customer feedback, support QA and research data from unitQ, scoped to your role via SSO."
+}

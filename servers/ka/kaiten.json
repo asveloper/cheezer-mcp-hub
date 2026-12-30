@@ -1,0 +1,11 @@
+{
+  "name": "Kaiten",
+  "description": "Open-source B2B SaaS control plane: customers, licenses, entitlements, usage, feature flags, billing.",
+  "publisher": "kaitencloud",
+  "website": "https://docs.kaiten.sh/",
+  "repository": "https://github.com/kaitencloud/mcp",
+  "url": "https://app.kaiten.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

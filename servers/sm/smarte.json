@@ -1,0 +1,11 @@
+{
+  "name": "SMARTe",
+  "description": "Find companies and people to sell to, with phone numbers and email, in SMARTe.",
+  "publisher": "SMARTe",
+  "website": "https://smarte.pro/",
+  "url": "https://mcp.smarte.pro/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

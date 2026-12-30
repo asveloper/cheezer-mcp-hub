@@ -1,0 +1,11 @@
+{
+  "name": "Faxbeep",
+  "description": "Test fax numbers. Send a test fax or scan-to-email, then read what Faxbeep received.",
+  "publisher": "Faxbeep",
+  "website": "https://faxbeep.com/",
+  "repository": "https://github.com/faxbeep/faxbeep-mcp",
+  "url": "https://faxbeep.com/mcp",
+  "category": "communication",
+  "signIn": ["none"],
+  "stars": 0
+}

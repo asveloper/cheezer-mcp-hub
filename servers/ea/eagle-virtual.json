@@ -1,0 +1,11 @@
+{
+  "name": "Eagle Virtual",
+  "description": "Check whether a crypto wallet is frozen by USDT or USDC or stands on a sanctions list.",
+  "publisher": "Eagle Virtual",
+  "website": "https://eaglevirtual.com/",
+  "url": "https://mcp.eaglevirtual.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Eagle Virtual USDT & USDC Blacklist Tracker. USDT & USDC blacklist, freeze and government sanctions checks for wallets. Dated, no risk scores."
+}

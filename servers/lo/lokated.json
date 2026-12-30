@@ -1,0 +1,11 @@
+{
+  "name": "Lokated",
+  "description": "Manage a hotel's or venue's lost property: match items to guests and ship them.",
+  "publisher": "Lokated",
+  "website": "https://www.lokated.com/",
+  "repository": "https://github.com/lokatedapp/lokated-plugins",
+  "url": "https://mcp.lokated.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

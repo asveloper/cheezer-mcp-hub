@@ -1,0 +1,12 @@
+{
+  "name": "HubSpot",
+  "description": "Search and update contacts, companies, deals and tickets in HubSpot.",
+  "publisher": "HubSpot",
+  "website": "https://www.hubspot.com/",
+  "url": "https://mcp.hubspot.com/",
+  "category": "sales",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "CRM"
+}

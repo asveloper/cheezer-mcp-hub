@@ -1,0 +1,11 @@
+{
+  "name": "MakeAIVideo",
+  "description": "AI video generator: make TikTok, Reels and Shorts videos with voiceover and captions, and post them.",
+  "publisher": "MakeAIVideo",
+  "website": "https://makeaivideo.ai/",
+  "repository": "https://github.com/makeaivideo-ai/mcp",
+  "url": "https://mcp.makeaivideo.ai",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

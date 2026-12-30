@@ -1,0 +1,11 @@
+{
+  "name": "BidEasy",
+  "description": "Search government tenders in India with results, prices and buyers. It only reads.",
+  "publisher": "BidEasy.ai",
+  "website": "https://tenders.infralens.in/",
+  "url": "https://tenders.infralens.in/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BidEasy.ai: India government tenders and GeM bids. Search India's government tenders and GeM bids: BOQs, results, bidders' prices, buyers. Read only."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "xpander.ai",
+  "description": "Work with the assistants your company runs on xpander.ai, in its cloud or on your own servers.",
+  "publisher": "xpander.ai",
+  "website": "https://xpander.ai/",
+  "url": "https://api.xpander.ai/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

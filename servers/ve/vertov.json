@@ -1,0 +1,12 @@
+{
+  "name": "Vertov",
+  "description": "Find what was said in your recordings in Vertov, read a short version and share videos by link.",
+  "publisher": "Vertov",
+  "website": "https://vertov.app/",
+  "repository": "https://github.com/ankurmans/vertov-screen-recorder",
+  "url": "https://vertov.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Vertov. Search recordings, read transcripts and briefs, and upload videos for share links."
+}

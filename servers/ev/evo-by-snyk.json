@@ -1,0 +1,11 @@
+{
+  "name": "Evo by Snyk",
+  "description": "Ask which AI models and tools your company uses, their risks and policies, in Evo by Snyk.",
+  "publisher": "Snyk",
+  "website": "https://snyk.io/",
+  "url": "https://evo.snyk.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

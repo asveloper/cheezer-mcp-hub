@@ -1,0 +1,11 @@
+{
+  "name": "Flayr",
+  "description": "Create, schedule and publish social posts to 13 platforms for your brands.",
+  "publisher": "firefly-events",
+  "website": "https://flayr.social/",
+  "repository": "https://github.com/firefly-events/flayr-mcp",
+  "url": "https://flayr.social/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,136 @@
+{
+  "name": "Escalate Anything",
+  "description": "Find out how to get your way with a big US company: contacts, regulators, rules and the next step.",
+  "publisher": "Alex Gao",
+  "repository": "https://github.com/alexgaoth/escalate-anything",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "escalate-anything",
+      "version": "0.3.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "escalate-anything",
+    "args": [],
+    "env": {
+      "ESCALATE_OFFLINE": "1"
+    },
+    "lives": false,
+    "bytes": 145702912
+  },
+  "tools": [
+    {
+      "name": "find_company",
+      "title": "Find a company",
+      "description": "Find companies by name, brand or alias (e.g. 'xfinity', 'united', 'ryanair'). With an empty query, list every company, optionally only one sector. country: two-letter code (us, gb, de, ...) to list…",
+      "readOnly": true
+    },
+    {
+      "name": "get_company",
+      "title": "Get company details",
+      "description": "Full record for one company: every channel, facts, tips, known blockers and playbooks, plus a credibility summary (grade, source tiers, last verified date).",
+      "readOnly": true
+    },
+    {
+      "name": "list_issues",
+      "title": "List issue types",
+      "description": "Issue ids that a playbook can be built for, optionally only one sector.",
+      "readOnly": true
+    },
+    {
+      "name": "get_playbook",
+      "title": "Get the playbook for an issue",
+      "description": "Steps, channels (deep links, phones), evidence, deadlines, verified facts, applicable rules and the escalation ladder for one company and issue. country: two-letter code of where the problem happened…",
+      "readOnly": true
+    },
+    {
+      "name": "get_escalation",
+      "title": "Get the next escalation step",
+      "description": "The escalation ladder for a company, lowest rung first, with concrete contacts for each rung.",
+      "readOnly": true
+    },
+    {
+      "name": "find_regulators",
+      "title": "Find regulators",
+      "description": "Regulators and ombudsmen that take complaints for a sector. Default country us: federal regulators plus state agencies for state. Other countries (gb, de, ...): national regulators, ombudsmen and…",
+      "readOnly": true
+    },
+    {
+      "name": "get_rules",
+      "title": "Get consumer rules",
+      "description": "Laws and regulations for a sector and issue in a country (default us; gb, de, ... include EU-wide rules for EU members). Rules that were vacated, stayed or withdrawn are listed separately under…",
+      "readOnly": true
+    },
+    {
+      "name": "get_context",
+      "title": "Get how a company handles complaints",
+      "description": "How a company handles complaints in practice: a cited dossier (what works, traps, complaint statistics, scams that use its name), the guide for its sector, and the general scam guide. Read it before…",
+      "readOnly": true
+    },
+    {
+      "name": "scam_check",
+      "title": "Check a message for scam red flags",
+      "description": "Check a message, email, text or call script for common scam red flags: gift cards, crypto, remote access, one-time codes, pay-to-get-refund, pressure, package fees, unpaid tolls and account…",
+      "readOnly": true
+    },
+    {
+      "name": "case_open",
+      "title": "Open a case",
+      "description": "Start a case in the local log. account_hint is at most the last 4 digits. Never store passwords, full card numbers or SSNs."
+    },
+    {
+      "name": "case_log",
+      "title": "Log a contact on a case",
+      "description": "Record what happened on a case. kind: contact, sent, response, promise, reference, document, escalation or note. rung: the escalation rung this contact used (frontline, retention, written_complaint…"
+    },
+    {
+      "name": "case_get",
+      "title": "Get a case",
+      "description": "A case with its timeline, promises, reference numbers, pending follow-up and the next escalation rung to try.",
+      "readOnly": true
+    },
+    {
+      "name": "case_list",
+      "title": "List cases",
+      "description": "Cases in the local log. status: open, closed, or null for all.",
+      "readOnly": true
+    },
+    {
+      "name": "case_close",
+      "title": "Close a case",
+      "description": "Close a case. outcome: resolved, partial, failed or abandoned. what_worked: the channel or argument that worked, so later cases can reuse it."
+    },
+    {
+      "name": "followups_due",
+      "title": "List follow-ups due",
+      "description": "Open cases whose follow-up date has come and that had no activity since.",
+      "readOnly": true
+    },
+    {
+      "name": "draft_brief",
+      "title": "Draft a complaint brief",
+      "description": "Everything needed to write the next message on a case: recipient channel, timeline, references, promises, verified facts and rules with sources, and tone rules. rung defaults to the next escalation…",
+      "readOnly": true
+    },
+    {
+      "name": "bill_record",
+      "title": "Record a bill",
+      "description": "Record one bill (total amount due for the period ending period_end, YYYY-MM-DD). promo_end is the date a promotional price ends, if the bill shows it."
+    },
+    {
+      "name": "bill_check",
+      "title": "Check a bill for increases",
+      "description": "Find bills that went up versus the median of the previous three, and promotions that end soon. Each finding suggests an issue id for get_playbook.",
+      "readOnly": true
+    },
+    {
+      "name": "report_registry_problem",
+      "title": "Report a wrong contact or fact",
+      "description": "Record a wrong or dead URL, phone number or fact in the registry, so a person can fix the data. entity: company, regulator, state or rule id. location: e.g. 'channels.refund-form'."
+    }
+  ]
+}

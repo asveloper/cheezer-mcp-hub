@@ -1,0 +1,11 @@
+{
+  "name": "JobFinder",
+  "description": "Review job matches, read drafted outreach, approve or reject applications and track replies.",
+  "publisher": "barotdhrumil21",
+  "website": "https://www.jobfinder-ai.com/",
+  "repository": "https://github.com/barotdhrumil21/jobfinder-gemini-extension",
+  "url": "https://mcp.jobfinder-ai.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ReversingLabs",
+  "description": "Check files and software packages for malware in ReversingLabs.",
+  "publisher": "ReversingLabs",
+  "website": "https://reversinglabs.com/",
+  "url": "https://mcp.reversinglabs.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

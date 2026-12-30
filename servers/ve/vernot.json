@@ -1,0 +1,10 @@
+{
+  "name": "VERNOT",
+  "description": "How companies trust each other's AI agents: delegation, limits, approvals and signed receipts. Check signed messages, read your receipts, fleets and usage, and add VERNOT signing code.",
+  "publisher": "cipherandrowhq",
+  "repository": "https://github.com/cipherandrowhq/vernot-gemini-extension",
+  "url": "https://api.vernot.dev/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

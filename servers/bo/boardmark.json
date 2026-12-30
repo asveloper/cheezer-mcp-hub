@@ -1,0 +1,11 @@
+{
+  "name": "BoardMark",
+  "description": "Issue board for teams: find, create and move issues, run sprints, comment and keep project docs.",
+  "publisher": "i-c-develop",
+  "website": "https://www.boardmark.ai/",
+  "repository": "https://github.com/i-c-develop/boardmark",
+  "url": "https://mcp.boardmark.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

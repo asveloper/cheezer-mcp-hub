@@ -1,0 +1,11 @@
+{
+  "name": "SaaS Custom Domains",
+  "description": "Let your software's customers use their own domains, check DNS and see traffic.",
+  "publisher": "SaaS Custom Domains",
+  "website": "https://saascustomdomains.com/",
+  "url": "https://mcp.saascustomdomains.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SaaS Custom Domains. Add custom domains with automatic SSL for your SaaS customers, check DNS and see traffic."
+}

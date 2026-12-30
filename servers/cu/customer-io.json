@@ -1,0 +1,11 @@
+{
+  "name": "Customer.io",
+  "description": "Create automations, segments and emails and analyze campaigns in Customer.io.",
+  "publisher": "Customer.io",
+  "website": "https://customer.io/",
+  "url": "https://mcp.customer.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,10 @@
+{
+  "name": "NewsData",
+  "description": "Look up weather, exchange rates and crypto prices from NewsData, a service from Turkey. It only reads.",
+  "publisher": "NewsData",
+  "website": "https://newsdata.com.tr/",
+  "url": "https://mcp.newsdata.com.tr/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PlanPost",
+  "description": "Schedule posts to 7 networks, and track Stripe revenue per post.",
+  "publisher": "lukBB",
+  "website": "https://planpo.st/",
+  "repository": "https://github.com/lukBB/planpost-mcp",
+  "url": "https://mcp.planpo.st/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

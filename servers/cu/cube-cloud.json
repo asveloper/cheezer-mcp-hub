@@ -1,0 +1,10 @@
+{
+  "name": "Cube Cloud",
+  "description": "Ask about the numbers of your company in the data models you keep in Cube.",
+  "publisher": "Cube",
+  "website": "https://cubecloud.dev/",
+  "url": "https://cubecloud.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

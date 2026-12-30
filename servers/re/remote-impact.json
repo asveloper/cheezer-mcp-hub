@@ -1,0 +1,23 @@
+{
+  "name": "Remote Impact",
+  "description": "Find remote jobs at organizations with a social goal, by area, country and pay.",
+  "publisher": "Remote Impact",
+  "website": "https://remoteimpact.org/developers/",
+  "url": "https://remoteimpact.org/mcp/",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Remote Impact API key",
+      "hint": "API key from remoteimpact.org/developers/ for higher limits and enriched fields.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Remote Impact Jobs. Verified remote jobs at impact organizations: search by area, country eligibility, level and pay."
+}

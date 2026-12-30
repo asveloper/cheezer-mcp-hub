@@ -1,0 +1,11 @@
+{
+  "name": "Peliqan",
+  "description": "Query and change the data from your company's apps in the data warehouse Peliqan.",
+  "publisher": "Peliqan",
+  "website": "https://peliqan.io/",
+  "url": "https://mcp.peliqan.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

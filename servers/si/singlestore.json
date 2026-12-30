@@ -1,0 +1,147 @@
+{
+  "name": "SingleStore",
+  "description": "Manage the workspaces of your SingleStore, their files, notebooks and scheduled jobs.",
+  "publisher": "SingleStore",
+  "website": "https://www.singlestore.com/",
+  "repository": "https://github.com/singlestore-labs/mcp-server-singlestore",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "mcp_api_key",
+      "label": "SingleStore API key",
+      "hint": "At portal.singlestore.com, under your organization's API Keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "MCP_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 33,
+  "excludeTools": ["run_sql"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "singlestore-mcp-server",
+      "version": "0.4.19",
+      "before": "2026-12-30T00:00:00.000Z",
+      "with": ["mcp<2"]
+    },
+    "command": "singlestore-mcp-server",
+    "args": ["start"],
+    "env": {},
+    "lives": false,
+    "bytes": 66052096
+  },
+  "tools": [
+    {
+      "name": "get_user_info",
+      "description": "Retrieve all information about the current user. Returns: dict: User information including userID, email, firstName, lastName. Performance Tip: Cache the returned info when making multiple API calls."
+    },
+    {
+      "name": "organization_info",
+      "description": "Retrieve information about the current user's organization in SingleStore. Returns organization details including: - orgID: Unique identifier for the organization - name: Organization display name"
+    },
+    {
+      "name": "workspace_groups_info",
+      "description": "List all workspace groups accessible to the user in SingleStore. Returns detailed information for each group: - workspaceGroupID: Unique identifier for the group - name: Display name of the workspace…"
+    },
+    {
+      "name": "workspaces_info",
+      "description": "List all workspaces within a specified workspace group in SingleStore. Returns detailed information for each workspace: - createdAt: Timestamp of workspace creation - deploymentType: Type of…"
+    },
+    {
+      "name": "resume_workspace",
+      "description": "Resume a workspace within a specified workspace group in SingleStore. Args: workspace_group_id: Unique identifier of the workspace group workspace_id: Unique identifier of the workspace to resume…"
+    },
+    {
+      "name": "list_starter_workspaces",
+      "description": "List all starter (virtual) workspaces available to the user in SingleStore. Returns detailed information about each starter workspace: - virtualWorkspaceID: Unique identifier for the workspace…"
+    },
+    {
+      "name": "create_starter_workspace",
+      "description": "Create a new starter workspace using the SingleStore SDK. This tool provides a modern SDK-based approach to creating starter workspaces, offering improved reliability and better error handling…"
+    },
+    {
+      "name": "terminate_starter_workspace",
+      "description": "Permanently delete a starter workspace in SingleStore with safety confirmations. WARNING: This action CANNOT be undone. All workspace data will be permanently lost. Make sure to backup important data…"
+    },
+    {
+      "name": "list_regions",
+      "description": "List all available deployment regions where SingleStore workspaces can be deployed by the user. Returns region information including: - regionID: Unique identifier for the region - provider: Cloud…"
+    },
+    {
+      "name": "list_sharedtier_regions",
+      "description": "List all regions where shared tier workspaces can be created. This tool provides information about available regions for creating starter workspaces, including region names and cloud providers. Args…"
+    },
+    {
+      "name": "create_notebook_file",
+      "description": "Create a Jupyter notebook file in the correct singlestore format and saves it to a temporary location. This tool validates the provided content against the Jupyter notebook schema and creates a…"
+    },
+    {
+      "name": "upload_notebook_file",
+      "description": "Upload a notebook file from a local local_path to SingleStore shared or personal space. This tool validates the notebook schema before uploading. If upload_name or upload_location are not provided…"
+    },
+    {
+      "name": "create_job_from_notebook",
+      "description": "Create a scheduled job to run a notebook (uploaded to shared space). Args: ctx: Context object name: Name of the job notebook_path: Remote path to the shared notebook file mode: Job mode (options…"
+    },
+    {
+      "name": "get_job",
+      "description": "Retrieve details of a scheduled job by its ID. Args: ctx: Context object job_id: ID of the job to retrieve Returns: Dict with job details or error info"
+    },
+    {
+      "name": "delete_job",
+      "description": "Delete a scheduled job by its ID. Args: ctx: Context object job_id: ID of the job to delete Returns: Dict with deletion result"
+    },
+    {
+      "name": "stage_list_files",
+      "description": "List files and folders in a Stage deployment's file system. Lists the contents of the root folder or a specific subfolder in the Stage file system attached to a SingleStore deployment (workspace…"
+    },
+    {
+      "name": "stage_get_file",
+      "description": "Get a file from Stage by path. Returns metadata, a download URL, or text content. Recommended workflow: first call with return_type='metadata' to check file size and type, then decide whether to…"
+    },
+    {
+      "name": "stage_create_folder",
+      "description": "Create a folder in Stage. Args: deployment_id: The workspace group ID or starter workspace ID. path: Folder path to create. Returns: Dictionary with creation status."
+    },
+    {
+      "name": "stage_upload_file",
+      "description": "Upload a file to Stage from text content or a local file path. Provide exactly one of content or local_path: - content: Text content to upload as the file body. - local_path: Absolute path to a local…"
+    },
+    {
+      "name": "stage_move",
+      "description": "Move or rename a file or folder in Stage. For folders, ensure the path ends with '/'. For files, the path must not end with '/'. Works like the mv command - can rename and/or move into a different…"
+    },
+    {
+      "name": "stage_delete",
+      "description": "Delete a file or folder from Stage. For folders, ensure the path ends with '/'. For files, the path must not end with '/'. Args: deployment_id: The workspace group ID or starter workspace ID. path…"
+    },
+    {
+      "name": "list_cloud_functions",
+      "description": "List all cloud functions in the current organization. Returns name, status, endpoint, and description for each cloud function. Args: limit: Optional maximum number of cloud functions to return…"
+    },
+    {
+      "name": "get_cloud_function",
+      "description": "Get detailed information about a specific cloud function including its status, endpoint, and configuration. Args: cloud_function_id: The unique identifier (UUID) of the cloud function."
+    },
+    {
+      "name": "create_cloud_function",
+      "description": "Deploy a notebook as a cloud function. The notebook must already exist in the Stage file system shared space. Use stage_upload_file to upload a notebook first, then deploy it as a cloud function. The…"
+    },
+    {
+      "name": "update_cloud_function",
+      "description": "Update a cloud function's configuration. Only provided fields are updated. Args: cloud_function_id: The unique identifier (UUID) of the cloud function. name: New name for the cloud function…"
+    },
+    {
+      "name": "delete_cloud_function",
+      "description": "Delete a cloud function by its ID. Args: cloud_function_id: The unique identifier (UUID) of the cloud function to delete."
+    },
+    {
+      "name": "get_cloud_function_token",
+      "description": "Get an authentication token for invoking a cloud function. Returns a JWT token and its expiration time. Use this token in the Authorization header when making HTTP requests to the cloud function's…"
+    }
+  ]
+}

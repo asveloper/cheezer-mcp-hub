@@ -1,0 +1,11 @@
+{
+  "name": "DigitalOcean Docs",
+  "description": "Find guides, first steps and fixes in the docs of the cloud provider DigitalOcean.",
+  "publisher": "DigitalOcean",
+  "website": "https://digitalocean.com/",
+  "url": "https://docs.mcp.digitalocean.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

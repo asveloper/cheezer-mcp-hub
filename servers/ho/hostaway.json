@@ -1,0 +1,20 @@
+{
+  "name": "Hostaway",
+  "description": "Manage vacation rentals, bookings, guests and prices in Hostaway.",
+  "publisher": "Hostaway",
+  "repository": "https://github.com/Hostaway/ai-toolkit",
+  "url": "https://mcp.hostaway.com/mcp",
+  "category": "travel",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "hostaway_mcp_token",
+      "label": "Hostaway MCP token",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

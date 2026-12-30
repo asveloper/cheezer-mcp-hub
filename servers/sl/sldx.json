@@ -1,0 +1,24 @@
+{
+  "name": "SLDX",
+  "description": "Get share prices, dividends, funds and exchange rates for Brazil from SLDX.",
+  "publisher": "SLDX",
+  "website": "https://api.sldx.com.br/",
+  "repository": "https://github.com/sldx-api-brasil/sldx-api-examples",
+  "url": "https://mcp.sldx.com.br/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "SLDX API key",
+      "hint": "In your SLDX account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SLDX API. Brazilian market data (B3) for AI: stock quotes, dividends, fundamentals, CVM funds, FX, Selic/IPCA."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Squish",
+  "description": "Look after your domains, hosting, backups and website files at Squish from the chat.",
+  "publisher": "Squish",
+  "website": "https://squish.co/developers",
+  "repository": "https://github.com/Squish-it/squish-mcp",
+  "url": "https://api.squish.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Squish. Manage your Squish domains, DNS, hosting, backups and site files from your AI assistant."
+}

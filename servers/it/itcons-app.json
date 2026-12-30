@@ -1,0 +1,12 @@
+{
+  "name": "Itcons.app",
+  "description": "Look after the orders, reports, projects and people of your field service in Itcons.app.",
+  "publisher": "Itcons",
+  "website": "https://itcons.app/",
+  "repository": "https://github.com/itcons-app/mcp",
+  "url": "https://mcp.itcons.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Itcons.app. Connect AI assistants to Itcons.app work orders, reports, projects, users, and resources."
+}

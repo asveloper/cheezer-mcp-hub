@@ -1,0 +1,11 @@
+{
+  "name": "Unikraft",
+  "description": "Start and stop very small virtual machines in the cloud of Unikraft.",
+  "publisher": "Unikraft",
+  "website": "https://unikraft.com/",
+  "url": "https://mcp.unikraft.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

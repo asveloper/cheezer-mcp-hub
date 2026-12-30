@@ -1,0 +1,11 @@
+{
+  "name": "Sharekhan",
+  "description": "See your shares, funds and orders at the Indian broker Sharekhan and read its research.",
+  "publisher": "Mirae Asset Sharekhan",
+  "website": "https://sharekhan.com/",
+  "url": "https://mcp.sharekhan.com/mcp/",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

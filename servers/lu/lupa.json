@@ -1,0 +1,10 @@
+{
+  "name": "Lupa",
+  "description": "Work with the photo albums and wall pictures you make at Lupa in Israel.",
+  "publisher": "Lupa",
+  "website": "https://lupa.co.il/",
+  "url": "https://mcp.lupa.co.il/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

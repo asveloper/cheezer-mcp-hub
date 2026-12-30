@@ -1,0 +1,11 @@
+{
+  "name": "ProofPilot",
+  "description": "Plan clinical trials and follow their participants in ProofPilot.",
+  "publisher": "ProofPilot",
+  "website": "https://proofpilot.com/",
+  "url": "https://mcp.proofpilot.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

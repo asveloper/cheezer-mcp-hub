@@ -1,0 +1,11 @@
+{
+  "name": "AppSignal",
+  "description": "Look into the errors, speed and logs of your app in AppSignal.",
+  "publisher": "AppSignal",
+  "website": "https://appsignal.com/",
+  "url": "https://appsignal.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

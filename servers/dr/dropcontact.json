@@ -1,0 +1,13 @@
+{
+  "name": "Dropcontact",
+  "description": "Find checked work emails and add job, phone and company to your contacts with Dropcontact.",
+  "publisher": "Dropcontact",
+  "website": "https://www.dropcontact.com/",
+  "repository": "https://github.com/dropcontact/dropcontact-mcp-server",
+  "url": "https://mcp.dropcontact.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Dropcontact. Find verified professional emails and enrich B2B contacts with job title, phone and company data."
+}

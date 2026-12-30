@@ -1,0 +1,11 @@
+{
+  "name": "Udemy",
+  "description": "Find online courses on Udemy and see what they teach, how long they take and how they are rated.",
+  "publisher": "Udemy",
+  "website": "https://udemy.com/",
+  "url": "https://api.udemy.com/mcp-chatgpt/2025-10",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7
+}

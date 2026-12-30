@@ -1,0 +1,10 @@
+{
+  "name": "Markdown by mdedit.ai",
+  "description": "Create, edit, review, and explicitly publish Live or Snapshot Markdown Documents in mdedit.ai.",
+  "publisher": "mdedit-ai",
+  "repository": "https://github.com/mdedit-ai/mdedit-agent-plugin",
+  "url": "https://mcp.mdedit.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

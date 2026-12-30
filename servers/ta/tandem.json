@@ -1,0 +1,10 @@
+{
+  "name": "Tandem",
+  "description": "Follow customer implementation projects in Tandem.",
+  "publisher": "Tandem",
+  "repository": "https://github.com/tandem-ai/agent-plugins",
+  "url": "https://api.usetandem.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LakehouseBox",
+  "description": "Iceberg tables in Europe: query and write with SQL, keep shared context, publish pages, ask agents.",
+  "publisher": "LakehouseBox",
+  "website": "https://lakehousebox.com/",
+  "repository": "https://github.com/LakehouseBox/agent-skills",
+  "url": "https://mcp.lakehousebox.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

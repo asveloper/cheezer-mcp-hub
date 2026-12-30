@@ -1,0 +1,11 @@
+{
+  "name": "SnapDub",
+  "description": "Turn long videos into captioned vertical clips for TikTok, Reels and Shorts.",
+  "publisher": "aheront",
+  "website": "https://snapdub.ai/",
+  "repository": "https://github.com/aheront/snapdub-gemini-extension",
+  "url": "https://snapdub.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

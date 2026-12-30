@@ -1,0 +1,13 @@
+{
+  "name": "ReviewInc",
+  "description": "Read what customers wrote about each of your locations and ask more of them for a review.",
+  "publisher": "ReviewInc",
+  "website": "https://reviewinc.com/",
+  "repository": "https://github.com/LMP-Software/reviewinc-mcp",
+  "url": "https://mcp.reviewinc.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ReviewInc. Read ReviewInc reviews, feedback and location metrics, and add customers for review requests."
+}

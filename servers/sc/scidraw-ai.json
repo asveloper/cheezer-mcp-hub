@@ -1,0 +1,12 @@
+{
+  "name": "SciDraw AI",
+  "description": "Make PRISMA and CONSORT flow charts and well plate maps and look up the figure rules of journals.",
+  "publisher": "SciDraw AI",
+  "website": "https://scidrawai.com/",
+  "repository": "https://github.com/openscifig/scientific-figure-skills",
+  "url": "https://scidrawai.com/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SciDraw AI Scientific Figures. Free scientific figure tools: PRISMA/CONSORT, GA & column specs, well plates, poster sizing."
+}

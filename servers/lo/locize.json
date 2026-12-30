@@ -1,0 +1,11 @@
+{
+  "name": "Locize",
+  "description": "Locize TMS: read and update translations with glossary, style guide, TM and screenshot context.",
+  "publisher": "Locize",
+  "website": "https://www.locize.com/",
+  "repository": "https://github.com/locize/locize-agents",
+  "url": "https://mcp.locize.app",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

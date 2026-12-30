@@ -1,0 +1,11 @@
+{
+  "name": "Drillr",
+  "description": "Search company filings, financial statements and ownership in the U.S., China and Japan.",
+  "publisher": "Little-Grebe-Inc",
+  "website": "https://drillr.ai/",
+  "repository": "https://github.com/Little-Grebe-Inc/drillr-mcp-server",
+  "url": "https://gateway.drillr.ai/mcp/data",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 10
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SmartAlex",
+  "description": "Let SmartAlex answer the phone of your business and call your customers.",
+  "publisher": "SmartAlex",
+  "website": "https://getsmartalex.com/",
+  "url": "https://mcp.getsmartalex.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

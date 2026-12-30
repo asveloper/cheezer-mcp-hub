@@ -1,0 +1,11 @@
+{
+  "name": "Invoice Simple",
+  "description": "Write invoices and estimates and look up your clients in Invoice Simple.",
+  "publisher": "Invoice Simple",
+  "website": "https://invoicesimple.com/",
+  "url": "https://mcp.invoicesimple.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ship a Postcard",
+  "description": "Preview, send and track real postcards mailed by USPS to US addresses, after you confirm each one.",
+  "publisher": "Ship a Postcard",
+  "website": "https://shipapostcard.com/postcard-api",
+  "repository": "https://github.com/shipapostcard/gemini-cli-extension",
+  "url": "https://shipapostcard.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

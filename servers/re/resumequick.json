@@ -1,0 +1,11 @@
+{
+  "name": "ResumeQuick",
+  "description": "Your job search in one place: resumes, the jobs you track, daily matches, interviews, next step.",
+  "publisher": "ResumeQuick",
+  "website": "https://resumequick.app/en/integrations",
+  "repository": "https://github.com/resumequick/resumequick-mcp",
+  "url": "https://mcp.resumequick.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

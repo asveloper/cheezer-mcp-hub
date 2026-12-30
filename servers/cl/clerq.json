@@ -1,0 +1,10 @@
+{
+  "name": "Clerq",
+  "description": "Search patents and prior art and assess whether an invention is new.",
+  "publisher": "Clerq",
+  "website": "https://www.clerq-ip.com/",
+  "url": "https://mcp.us.clerq-ip.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

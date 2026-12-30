@@ -1,0 +1,12 @@
+{
+  "name": "Presentr Analyze",
+  "description": "Have a text read out in one of 48 languages, get speech as text or put a video in another language.",
+  "publisher": "Presentr",
+  "website": "https://analyze.presentr.me/developer/agents",
+  "repository": "https://github.com/michaelw-pr/presentr-analyze-mcp",
+  "url": "https://analyze.presentr.me/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Presentr Analyze. Read text aloud in 48 languages, transcribe audio, extract and translate PDF text, dub video."
+}

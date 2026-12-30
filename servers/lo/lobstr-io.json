@@ -1,0 +1,23 @@
+{
+  "name": "lobstr.io",
+  "description": "Web data API: one call, JSON back in seconds, the same fields every time.",
+  "publisher": "lobstr.io",
+  "website": "https://www.lobstr.io/",
+  "repository": "https://github.com/lobstrio/lobstr-mcp",
+  "url": "https://api.lobstr.io/v2/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "lobstr_api_key",
+      "label": "lobstr.io API key",
+      "hint": "From app.lobstr.io/dashboard/api. The free plan has 100 credits a month.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

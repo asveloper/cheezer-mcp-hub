@@ -1,0 +1,11 @@
+{
+  "name": "WitFoo",
+  "description": "Look into the security signals and incidents of your company in WitFoo.",
+  "publisher": "WitFoo",
+  "website": "https://witfoo.com/",
+  "url": "https://mcp-relay.witfoo.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

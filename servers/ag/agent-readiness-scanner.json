@@ -1,0 +1,11 @@
+{
+  "name": "Agent Readiness Scanner",
+  "description": "Check whether AI helpers can find, read and use your website and what is missing.",
+  "publisher": "Cloudflare",
+  "website": "https://isitagentready.com/",
+  "url": "https://isitagentready.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

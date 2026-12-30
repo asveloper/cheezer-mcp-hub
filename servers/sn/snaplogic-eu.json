@@ -1,0 +1,12 @@
+{
+  "name": "SnapLogic EU",
+  "description": "Build, run and watch data and app integrations in SnapLogic, for accounts in the EU.",
+  "publisher": "SnapLogic",
+  "website": "https://docs.snaplogic.com/",
+  "url": "https://emea.snaplogic.com/api/1/rest/public/platform_mcp/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "SnapLogic MCP (EU). Connect your AI agent to SnapLogic (EU) to build, run and monitor integration pipelines."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Masnavi",
+  "description": "Search, quote and check verses of Rumi's Masnavi and have them explained.",
+  "publisher": "masnavi.ai",
+  "website": "https://masnavi.ai/",
+  "repository": "https://github.com/shahhoseini/masnavi-mcp",
+  "url": "https://masnavi.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Rumi's complete Masnavi (25,635 beyts) — search, quote, verify and explain. Free, no auth."
+}

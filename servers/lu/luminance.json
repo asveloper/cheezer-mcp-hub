@@ -1,0 +1,11 @@
+{
+  "name": "Luminance",
+  "description": "Search and review the contracts of your company in Luminance.",
+  "publisher": "Luminance",
+  "website": "https://luminance.com/",
+  "url": "https://mcp.luminance.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

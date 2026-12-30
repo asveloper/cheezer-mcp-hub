@@ -1,0 +1,11 @@
+{
+  "name": "Docusign Developer Docs",
+  "description": "Look up how to send and sign documents in your app with Docusign.",
+  "publisher": "Docusign",
+  "website": "https://docusign.com/",
+  "url": "https://developers.docusign.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

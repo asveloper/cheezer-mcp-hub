@@ -1,0 +1,11 @@
+{
+  "name": "Agendor",
+  "description": "Follow your customers and deals in Agendor, a CRM from Brazil.",
+  "publisher": "Agendor",
+  "website": "https://agendor.com.br/",
+  "url": "https://mcp.agendor.com.br/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

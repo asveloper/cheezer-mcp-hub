@@ -1,0 +1,11 @@
+{
+  "name": "Pangram",
+  "description": "Check whether a text was written by a chatbot, with Pangram.",
+  "publisher": "Pangram",
+  "website": "https://pangram.com/",
+  "url": "https://mcp.pangram.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Brevo",
+  "description": "Analyze email and SMS campaigns, look up contacts and draft new campaigns in Brevo.",
+  "publisher": "Brevo",
+  "website": "https://www.brevo.com/",
+  "url": "https://mcp.brevo.com/v1/brevo/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

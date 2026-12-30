@@ -1,0 +1,11 @@
+{
+  "name": "Pushbuild Data APIs",
+  "description": "Search and call 422 official public-data APIs: elections, courts, permits, SEC filings.",
+  "publisher": "Pushbuild",
+  "website": "https://pushbuild.com/",
+  "repository": "https://github.com/pushbuild/pushbuild-data-gemini-extension",
+  "url": "https://api.pushbuild.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

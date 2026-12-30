@@ -1,0 +1,54 @@
+{
+  "name": "Internet Radio",
+  "description": "Search internet radio stations and get their stream addresses from the public Radio Browser directory.",
+  "publisher": "AlonDrilich",
+  "repository": "https://github.com/AlonDrilich/internet-radio-mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "internet-radio-mcp",
+      "version": "1.0.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "internet-radio-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 22138880
+  },
+  "tools": [
+    {
+      "name": "search_stations",
+      "title": "Search radio stations",
+      "description": "Search internet radio stations in the Radio Browser community directory by name, genre tag, country and/or language. Broken streams are excluded. Returns stream URLs plus a listen_url to play each…",
+      "readOnly": true
+    },
+    {
+      "name": "get_station",
+      "title": "Get station details",
+      "description": "Get one radio station by its Radio Browser id (stationuuid, as returned by search_stations or top_stations), including its direct stream_url and a listen_url to play it in the browser on 72FM…",
+      "readOnly": true
+    },
+    {
+      "name": "top_stations",
+      "title": "Top radio stations",
+      "description": "List the most popular internet radio stations: by community votes, by recent clicks (plays), or trending (rising click trend). Optionally limit to one country and/or genre tag. Broken streams are…",
+      "readOnly": true
+    },
+    {
+      "name": "list_countries",
+      "title": "List countries",
+      "description": "List countries that have internet radio stations in the Radio Browser directory, with ISO 3166-1 alpha-2 codes, working-station counts, and the 72FM country page for each. Sorted by station count…",
+      "readOnly": true
+    },
+    {
+      "name": "list_genres",
+      "title": "List popular genres",
+      "description": "List the most common genre/format tags in the Radio Browser directory by number of working stations. Placeholder and non-genre tags (country, region and language names, \"radio\", \"fm\", etc.) are…",
+      "readOnly": true
+    }
+  ]
+}

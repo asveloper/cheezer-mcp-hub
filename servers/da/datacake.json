@@ -1,0 +1,11 @@
+{
+  "name": "Datacake",
+  "description": "Look after your sensors and see what they measure in Datacake.",
+  "publisher": "Datacake",
+  "website": "https://datacake.co/",
+  "url": "https://mcp.datacake.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Redbird",
+  "description": "Fetch data from the tools your company uses and search its files and tables in Redbird.",
+  "publisher": "Redbird",
+  "website": "https://redbird.io/",
+  "url": "https://mcp.redbird.io/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

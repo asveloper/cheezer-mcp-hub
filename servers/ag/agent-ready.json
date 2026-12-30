@@ -1,0 +1,13 @@
+{
+  "name": "Agent Ready",
+  "description": "Check how well AI can read a website: llms.txt, structured data and what works without scripts.",
+  "publisher": "Agent Ready",
+  "website": "https://agent-ready.dev/",
+  "repository": "https://github.com/mlava/agent-ready-gemini",
+  "url": "https://agent-ready.dev/api/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Agent Ready. Scan any URL for AI agent readability — Vercel Spec, llmstxt.org, and agent-protocol manifests."
+}

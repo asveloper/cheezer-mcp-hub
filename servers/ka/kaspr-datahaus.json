@@ -1,0 +1,11 @@
+{
+  "name": "KASPR Datahaus",
+  "description": "Look up how well the internet will run in a place, with data from KASPR Datahaus.",
+  "publisher": "KASPR Datahaus",
+  "website": "https://schedule.kasprdata.com/",
+  "url": "https://mcp.kasprdata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ranks the hours before a deadline for batch jobs and transfers by expected network roughness."
+}

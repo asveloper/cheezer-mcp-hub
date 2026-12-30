@@ -1,0 +1,11 @@
+{
+  "name": "SealQR Account",
+  "description": "Create QR codes whose link you can change later and see how often they are scanned.",
+  "publisher": "SealQR",
+  "website": "https://sealqr.codes/",
+  "url": "https://api.sealqr.codes/mcp/account",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SealQR account. List, create and change your dynamic QR codes and see their scans. Sign in with SealQR Pro."
+}

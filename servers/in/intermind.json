@@ -1,0 +1,12 @@
+{
+  "name": "InterMIND",
+  "description": "Look up what was said and decided in your InterMIND meetings and find their documents.",
+  "publisher": "InterMIND",
+  "website": "https://intermind.com/",
+  "url": "https://intermind.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "InterMIND. Your InterMIND meetings, recaps, transcripts, channels and documents, from your assistant."
+}

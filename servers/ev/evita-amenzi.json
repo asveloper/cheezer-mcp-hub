@@ -1,0 +1,24 @@
+{
+  "name": "Evita Amenzi",
+  "description": "Look up a car registered in Romania by its plate: data, insurance, inspection, road tax.",
+  "publisher": "Evita Amenzi",
+  "website": "https://evita-amenzi.ro/api-inmatriculare",
+  "repository": "https://github.com/gondas33/evita-amenzi-api",
+  "url": "https://api.evita-amenzi.ro/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Evita Amenzi API key",
+      "hint": "Your Evita Amenzi API key. Get one at api.evita-amenzi.ro/portal/signup (test plate B123ABC is free)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Evita Amenzi: Romanian vehicle data. Romanian plates: VIN, make, model, engine; RCA insurance, ITP and rovinieta expiry dates"
+}

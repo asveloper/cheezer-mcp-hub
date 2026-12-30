@@ -1,0 +1,22 @@
+{
+  "name": "ATTOM",
+  "description": "Look up homes and land in the U.S.: owners, sales, taxes and values, from ATTOM.",
+  "publisher": "ATTOM",
+  "website": "https://www.attomdata.com/",
+  "url": "https://mcp.attomdata.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "ATTOM API key",
+      "hint": "Sign up at api.developer.attomdata.com, there is a free key to try it.",
+      "secret": true,
+      "in": "header",
+      "header": "apikey",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

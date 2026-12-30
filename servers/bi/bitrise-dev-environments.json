@@ -1,0 +1,10 @@
+{
+  "name": "Bitrise Dev Environments",
+  "description": "Bitrise Dev Environments (RDE): create and manage remote dev sessions, run commands, transfer files, and drive macOS GUIs.",
+  "publisher": "bitrise-io",
+  "repository": "https://github.com/bitrise-io/bitrise-mcp-dev-environments",
+  "url": "https://mcp-rde.bitrise.io",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

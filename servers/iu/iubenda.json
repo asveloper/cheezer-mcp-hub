@@ -1,0 +1,11 @@
+{
+  "name": "iubenda",
+  "description": "Manage cookie banners, privacy policies and terms of your websites in iubenda.",
+  "publisher": "iubenda",
+  "website": "https://www.iubenda.com/",
+  "url": "https://mcp-server.iubenda.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

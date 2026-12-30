@@ -1,0 +1,10 @@
+{
+  "name": "Eulex",
+  "description": "Search EU laws and get answers that name the article they come from in Eulex.",
+  "publisher": "Eulex",
+  "website": "https://eulex.ai/",
+  "url": "https://mcp.eulex.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

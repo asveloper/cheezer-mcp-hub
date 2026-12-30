@@ -1,0 +1,26 @@
+{
+  "name": "Google Developer Knowledge",
+  "description": "Search Google's official docs for Cloud, Android, Firebase, Flutter, the web and more.",
+  "publisher": "Google",
+  "repository": "https://github.com/gemini-cli-extensions/developer-knowledge",
+  "url": "https://developerknowledge.googleapis.com/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Google API key",
+      "hint": "Optional, for higher limits: a key of your own Google Cloud project.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Goog-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["google-dev-knowledge"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10,
+  "searchText": "Provides access to Google's public developer documentation."
+}

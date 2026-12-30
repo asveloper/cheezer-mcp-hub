@@ -1,0 +1,23 @@
+{
+  "name": "TableJourney",
+  "description": "Food travel in 224 cities: verified places, festivals, tours. Agents earn 50% via partner tools.",
+  "publisher": "lewismvaughan",
+  "website": "https://tablejourney.com/",
+  "repository": "https://github.com/lewismvaughan/tablejourney-mcp",
+  "url": "https://tablejourney.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Your partner key (earns commission) or attribution tag.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

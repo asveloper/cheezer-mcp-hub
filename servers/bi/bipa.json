@@ -1,0 +1,11 @@
+{
+  "name": "Bipa",
+  "description": "Bipa account, balances, portfolio, Pix receiving and permissioned payment requests.",
+  "publisher": "Bipa",
+  "website": "https://agents.bipa.app/",
+  "repository": "https://github.com/bipa-app/grok-plugin",
+  "url": "https://mcp.bipa.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

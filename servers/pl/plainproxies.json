@@ -1,0 +1,10 @@
+{
+  "name": "PlainProxies",
+  "description": "Look after the home and data center proxies you rent at PlainProxies.",
+  "publisher": "PlainProxies",
+  "website": "https://plainproxies.com/",
+  "url": "https://mcp.plainproxies.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

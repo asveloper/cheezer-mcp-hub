@@ -1,0 +1,10 @@
+{
+  "name": "CarChat",
+  "description": "Find cars at dealers by saying what you want and see when each price was last checked.",
+  "publisher": "CarChat",
+  "website": "https://carchat.io/",
+  "url": "https://mcp.carchat.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

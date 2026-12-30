@@ -1,0 +1,11 @@
+{
+  "name": "ConfigCat",
+  "description": "Manage the feature flags and settings of your apps in ConfigCat.",
+  "publisher": "ConfigCat",
+  "website": "https://configcat.com/",
+  "url": "https://mcp.configcat.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

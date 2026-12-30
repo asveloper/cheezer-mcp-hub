@@ -1,0 +1,12 @@
+{
+  "name": "Faraday Email",
+  "description": "See what in your mail needs doing, with amounts and due dates, as Faraday sorted it.",
+  "publisher": "Faraday",
+  "website": "https://faraday.email/",
+  "repository": "https://github.com/faraday-email/faraday-mcp",
+  "url": "https://core.faraday.email/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Faraday. Faraday's sorted, enriched inbox in any AI tool: amounts, due dates, categories and actions."
+}

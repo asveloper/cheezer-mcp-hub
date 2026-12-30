@@ -1,0 +1,12 @@
+{
+  "name": "splitforms",
+  "description": "Add a form to your website with splitforms and look at what people send.",
+  "publisher": "splitforms",
+  "website": "https://splitforms.com/",
+  "url": "https://splitforms.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "splitforms. Form backend: create forms, get embed code, read submissions, add webhooks. OAuth sign-in."
+}

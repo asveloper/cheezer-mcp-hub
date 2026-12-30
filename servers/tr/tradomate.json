@@ -1,0 +1,10 @@
+{
+  "name": "Tradomate",
+  "description": "Filter stocks, set alerts and keep lists of the ones you watch in Tradomate.",
+  "publisher": "Tradomate",
+  "website": "https://tradomate.one/",
+  "url": "https://mcp.tradomate.one/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

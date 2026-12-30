@@ -1,0 +1,11 @@
+{
+  "name": "Poolside Docs",
+  "description": "Look up how to write code with the models of Poolside in your terminal or editor.",
+  "publisher": "Poolside",
+  "website": "https://poolside.ai/",
+  "url": "https://docs.poolside.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

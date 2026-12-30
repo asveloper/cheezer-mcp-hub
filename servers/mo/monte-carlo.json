@@ -1,0 +1,13 @@
+{
+  "name": "Monte Carlo",
+  "description": "Monitor data tables and pipelines and find the cause of data problems in Monte Carlo.",
+  "publisher": "Monte Carlo",
+  "website": "https://www.montecarlodata.com/",
+  "url": "https://mcp.getmontecarlo.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "aliases": ["monte-carlo"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Monte Carlo. Data + AI observability — monitor and troubleshoot production-grade agents and the context they use."
+}

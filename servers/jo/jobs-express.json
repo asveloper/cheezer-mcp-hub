@@ -1,0 +1,11 @@
+{
+  "name": "jobs.express",
+  "description": "Look for work in Switzerland and Liechtenstein and keep track of where you applied.",
+  "publisher": "jobs.express",
+  "website": "https://jobs.express/",
+  "url": "https://mcp.jobs.express/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "jobs.express. Open jobs in Switzerland and Liechtenstein, employers, saved jobs and application tracking."
+}

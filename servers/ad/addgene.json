@@ -1,0 +1,11 @@
+{
+  "name": "Addgene",
+  "description": "Find plasmids and viral preps in Addgene's repository, with their details and depositors.",
+  "publisher": "Addgene",
+  "website": "https://www.addgene.org/",
+  "url": "https://mcp-server.addgene.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Botfy Network",
+  "description": "Pass text messages between your own agents in different apps.",
+  "publisher": "botfy-ai",
+  "repository": "https://github.com/botfy-ai/botfy-network",
+  "url": "https://mcp.botfy.ai/mcp/network",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

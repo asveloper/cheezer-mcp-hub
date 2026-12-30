@@ -1,0 +1,10 @@
+{
+  "name": "MySpec",
+  "description": "Write the plans for your software and agree on them with your team in MySpec.",
+  "publisher": "MySpec",
+  "website": "https://myspec.dev/",
+  "url": "https://mcp.myspec.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

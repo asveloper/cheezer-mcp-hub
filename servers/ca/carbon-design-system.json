@@ -1,0 +1,13 @@
+{
+  "name": "Carbon Design System",
+  "description": "Look up components, tokens, icons and code of IBM's Carbon Design System.",
+  "publisher": "IBM",
+  "website": "https://carbondesignsystem.com/",
+  "repository": "https://github.com/carbon-design-system/carbon-mcp",
+  "url": "https://mcp.carbondesignsystem.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Carbon MCP. Explore Carbon docs, components, tokens, icons, charts, and code examples."
+}

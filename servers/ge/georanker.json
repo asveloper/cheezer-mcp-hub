@@ -1,0 +1,11 @@
+{
+  "name": "GeoRanker",
+  "description": "See where websites stand in search in different places and get search data from GeoRanker.",
+  "publisher": "GeoRanker",
+  "website": "https://georanker.com/",
+  "url": "https://mcp.georanker.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Cool Computers",
+  "description": "Put what you make online, get comments on it, and give it a cloud computer when it needs one.",
+  "publisher": "The-Money-Company-Limited",
+  "website": "https://www.cool.computer/",
+  "repository": "https://github.com/The-Money-Company-Limited/cool-computers",
+  "url": "https://api.cool.computer/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

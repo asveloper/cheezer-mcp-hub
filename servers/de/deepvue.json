@@ -1,0 +1,10 @@
+{
+  "name": "Deepvue",
+  "description": "Look up stocks and work with your screeners, watchlists and alerts in Deepvue.",
+  "publisher": "Deepvue",
+  "website": "https://deepvue.com/",
+  "url": "https://mcp.deepvue.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "n8n by czlonkowski",
+  "description": "Build workflows in which your apps work together by themselves, in your own n8n.",
+  "publisher": "czlonkowski",
+  "website": "https://n8n-mcp.com/",
+  "url": "https://api.n8n-mcp.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

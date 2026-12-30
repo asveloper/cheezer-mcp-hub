@@ -1,0 +1,11 @@
+{
+  "name": "Narrative",
+  "description": "Work with the data sets and queries of your company on the data platform Narrative.",
+  "publisher": "Narrative",
+  "website": "https://narrative.io/",
+  "url": "https://mcp.narrative.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

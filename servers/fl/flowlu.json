@@ -1,0 +1,32 @@
+{
+  "name": "Flowlu",
+  "description": "Work with tasks, projects, customers and deals in Flowlu and look up its finances.",
+  "publisher": "Flowlu",
+  "website": "https://www.flowlu.com/",
+  "url": "https://mcp.flowlu.com/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Flowlu API key",
+      "hint": "In Flowlu under Portal Settings, API Settings, Add. Flowlu shows a new key only once.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "account_code",
+      "label": "Account code",
+      "hint": "The first part of your address: for mycompany.flowlu.com it is mycompany.",
+      "secret": false,
+      "in": "header",
+      "header": "x-account-code",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "project management, to-do lists, todo"
+}

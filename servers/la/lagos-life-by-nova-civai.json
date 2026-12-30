@@ -1,0 +1,11 @@
+{
+  "name": "Lagos Life by Nova (CIVAI)",
+  "description": "Play Lagos Life from chat: sign in, see who is on the map, read and send in-game DMs, check daily rewards, and view the rich list.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-lagos_life-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-lagos_life",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

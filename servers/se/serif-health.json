@@ -1,0 +1,10 @@
+{
+  "name": "Serif Health",
+  "description": "Look up what U.S. health insurers pay for treatments, with data from Serif Health.",
+  "publisher": "Serif Health",
+  "website": "https://serifhealth.com/",
+  "url": "https://mcp.serifhealth.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

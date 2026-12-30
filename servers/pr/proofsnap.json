@@ -1,0 +1,11 @@
+{
+  "name": "ProofSnap",
+  "description": "Capture web pages as signed, timestamped evidence; compare, watch and verify them.",
+  "publisher": "ProofSnap",
+  "website": "https://getproofsnap.com/",
+  "repository": "https://github.com/proofsnap/proofsnap-mcp",
+  "url": "https://mcp.getproofsnap.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Polymet",
+  "description": "Describe a screen and have it designed in the style of your product, or built as a working app.",
+  "publisher": "Polymet",
+  "website": "https://polymet.ai/",
+  "url": "https://polymet.ai/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

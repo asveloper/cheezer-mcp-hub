@@ -1,0 +1,10 @@
+{
+  "name": "Tracker",
+  "description": "Keep the context, rules and findings of coding work in Tracker.",
+  "publisher": "zagware",
+  "repository": "https://github.com/zagware/tracker-plugins",
+  "url": "https://tracker.zagware.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

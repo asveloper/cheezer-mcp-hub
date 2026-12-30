@@ -1,0 +1,12 @@
+{
+  "name": "MYOB",
+  "description": "Ask about income, expenses, invoices and reports of your business in MYOB.",
+  "publisher": "MYOB",
+  "website": "https://www.myob.com/",
+  "url": "https://mcp.myob.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "accounting, bookkeeping"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Fever",
+  "description": "Discover concerts, exhibitions and other events in cities worldwide.",
+  "publisher": "Fever",
+  "website": "https://feverup.com/",
+  "url": "https://data-search.apigw.feverup.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

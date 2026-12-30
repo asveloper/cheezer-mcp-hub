@@ -1,0 +1,11 @@
+{
+  "name": "Onepin",
+  "description": "AI Voice Producti: picks from 30+ TTS models, fixes pronunciation, validates every line.",
+  "publisher": "podonos",
+  "website": "https://onepin.ai/",
+  "repository": "https://github.com/podonos/onepin-mcp",
+  "url": "https://mcp.onepin.ai",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

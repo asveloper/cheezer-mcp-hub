@@ -1,0 +1,11 @@
+{
+  "name": "Dynamic Document API",
+  "description": "Make invoices, reports and e-invoices as PDF files from your own templates.",
+  "publisher": "Dynamic Document API",
+  "website": "https://dynamicdocumentapi.com/",
+  "url": "https://mcp.dynamicdocumentapi.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Dynamic Document API. PDFs, images and e-invoices (XRechnung, ZUGFeRD) from templates and JSON, rendered in the EU."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TollBit",
+  "description": "Decide which bots may read your website and what they pay for it, with TollBit.",
+  "publisher": "TollBit",
+  "website": "https://tollbit.com/",
+  "url": "https://mcp.tollbit.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Maven Bio",
+  "description": "Look up drug pipelines, trials, deals and upcoming events in biopharma with primary sources.",
+  "publisher": "Maven Bio",
+  "website": "https://mavenbio.com/",
+  "url": "https://mcp.mavenbio.com",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Maven Bio. Live intelligence for biopharma teams on drugs, trials, companies, deals, and source evidence"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "TrackRec",
+  "description": "Find salespeople in the U.S. and Canada whose results their managers have confirmed, on TrackRec.",
+  "publisher": "TrackRec",
+  "website": "https://trackrec.co/",
+  "url": "https://mcp.trackrec.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

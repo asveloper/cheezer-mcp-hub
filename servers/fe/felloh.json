@@ -1,0 +1,30 @@
+{
+  "name": "felloh",
+  "description": "Look after bookings, customer payments and refunds of your travel agency in felloh, from the UK.",
+  "publisher": "felloh",
+  "website": "https://felloh.com/",
+  "url": "https://mcp.api.felloh.com/",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "public_key",
+      "label": "felloh public key",
+      "hint": "In the felloh Dashboard under Developers, API Keys, where you also set what the key may do.",
+      "secret": false,
+      "in": "header",
+      "header": "x-felloh-public-key",
+      "template": "{value}"
+    },
+    {
+      "id": "private_key",
+      "label": "felloh private key",
+      "hint": "Belongs to the public key. felloh shows it only once, when you create the key.",
+      "secret": true,
+      "in": "header",
+      "header": "x-felloh-private-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

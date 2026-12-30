@@ -1,0 +1,11 @@
+{
+  "name": "Thunai",
+  "description": "Work with the calls, meetings and requests of your customers in Thunai.",
+  "publisher": "Thunai",
+  "website": "https://thunai.ai/",
+  "url": "https://mcp.thunai.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

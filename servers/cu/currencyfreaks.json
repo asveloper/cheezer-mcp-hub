@@ -1,0 +1,11 @@
+{
+  "name": "CurrencyFreaks",
+  "description": "Look up today's and past exchange rates of currencies, crypto and metals.",
+  "publisher": "CurrencyFreaks",
+  "website": "https://currencyfreaks.com/",
+  "url": "https://mcp.currencyfreaks.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

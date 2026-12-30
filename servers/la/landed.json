@@ -1,0 +1,12 @@
+{
+  "name": "Landed",
+  "description": "Search jobs ranked by your resume and prepare for interviews on Landed.",
+  "publisher": "Landed",
+  "website": "https://www.landed.jobs/",
+  "repository": "https://github.com/landedjobs/landed-mcp",
+  "url": "https://mcp.landed.jobs/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Landed. Sign in with landed to search jobs ranked to your résumé and fetch free interview-prep resources.. recruiting, hiring, careers"
+}

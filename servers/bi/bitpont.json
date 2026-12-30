@@ -1,0 +1,11 @@
+{
+  "name": "Bitpont",
+  "description": "Connect to Bitpont.com to look up token pairs, inspect bridge routes and request swap quotes.",
+  "publisher": "Bitpont",
+  "website": "https://www.bitpont.com/",
+  "repository": "https://github.com/bitpont/bitpont",
+  "url": "https://www.bitpont.com/api/v1/mcp?catalog=full",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 0
+}

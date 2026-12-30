@@ -1,0 +1,11 @@
+{
+  "name": "WorkflowMax",
+  "description": "Look up the jobs, quotes, work hours and invoices of your company in WorkflowMax.",
+  "publisher": "BlueRock",
+  "website": "https://workflowmax.com/",
+  "url": "https://mcp.workflowmax.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

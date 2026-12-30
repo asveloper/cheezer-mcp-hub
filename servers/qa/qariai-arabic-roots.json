@@ -1,0 +1,12 @@
+{
+  "name": "QariAI Arabic Roots",
+  "description": "Look up the roots and forms of the Arabic words of the Quran, verse by verse. It only reads.",
+  "publisher": "QariAI",
+  "website": "https://qariai.app/arabic-roots/app",
+  "repository": "https://github.com/qariAI/qariai-mcp",
+  "url": "https://mcp.qariai.app/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "QariAI Arabic Roots. Read-only Quranic Arabic Corpus morphology, root counts and root drills for all 6,236 verses."
+}

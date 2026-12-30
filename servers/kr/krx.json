@@ -1,0 +1,11 @@
+{
+  "name": "KRX",
+  "description": "Look up stock prices and indexes of the Korea Exchange, such as KOSPI and KOSDAQ.",
+  "publisher": "Korea Exchange",
+  "website": "https://krx.co.kr/",
+  "url": "https://mcp.krx.co.kr/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

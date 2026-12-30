@@ -1,0 +1,11 @@
+{
+  "name": "Webanto",
+  "description": "Store catalog, AI product copy proposals, Search Console opportunities and org knowledge.",
+  "publisher": "empline",
+  "website": "https://webanto.com/",
+  "repository": "https://github.com/empline/webanto-mcp",
+  "url": "https://webanto.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

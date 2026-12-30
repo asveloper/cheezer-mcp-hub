@@ -1,0 +1,11 @@
+{
+  "name": "Seeki",
+  "description": "Find homes to rent or buy in 12 countries of Europe on Seeki, keep the good ones and add your own.",
+  "publisher": "Seeki",
+  "website": "https://seeki.eu/",
+  "url": "https://mcp.seeki.eu/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Revamp",
+  "description": "Create or redesign websites and build web apps by chatting. Preview, refine, and publish in Revamp.",
+  "publisher": "Revamp",
+  "website": "https://revamp.dev/",
+  "repository": "https://github.com/RevampOrg/revamp-gemini-extension",
+  "url": "https://app.revamp.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

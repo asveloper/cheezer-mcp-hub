@@ -1,0 +1,11 @@
+{
+  "name": "SurveyNinja",
+  "description": "Build surveys, read responses and make reports in SurveyNinja from an AI assistant.",
+  "publisher": "SurveyNinja",
+  "website": "https://surveyninja.io/",
+  "repository": "https://github.com/SurveyNinjaio/surveyninja-mcp",
+  "url": "https://mcp.surveyninja.io/mcp/v1",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

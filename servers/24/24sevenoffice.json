@@ -1,0 +1,11 @@
+{
+  "name": "24SevenOffice",
+  "description": "Work with the accounts of your company or clients in 24SevenOffice, from Norway.",
+  "publisher": "Finago",
+  "website": "https://24sevenoffice.com/",
+  "url": "https://mcp-multiclient.api.24sevenoffice.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

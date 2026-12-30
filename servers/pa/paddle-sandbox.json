@@ -1,0 +1,21 @@
+{
+  "name": "Paddle Sandbox",
+  "description": "Test Paddle Billing in sandbox: pricing, subscriptions, payments, webhooks and event simulations.",
+  "publisher": "PaddleHQ",
+  "website": "https://sandbox-mcp.paddle.com/",
+  "repository": "https://github.com/PaddleHQ/paddle-agent-skills",
+  "url": "https://sandbox-mcp.paddle.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "paddle_sandbox_api_key",
+      "label": "Paddle sandbox API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 10
+}

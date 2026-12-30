@@ -1,0 +1,24 @@
+{
+  "name": "APITube News",
+  "description": "Search the news of over 500,000 sources in more than 60 languages, by topic and by mood.",
+  "publisher": "APITube",
+  "website": "https://docs.apitube.io/",
+  "repository": "https://github.com/apitube/news-api-mcp",
+  "url": "https://mcp.apitube.io/",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "APITube News API key",
+      "hint": "From apitube.io. Requires a paid plan (Starter and up).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "APITube News. Real-time news search across 500,000+ sources in 60+ languages with sentiment and entities."
+}

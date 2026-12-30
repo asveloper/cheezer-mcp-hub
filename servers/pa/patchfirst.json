@@ -1,0 +1,23 @@
+{
+  "name": "PatchFirst",
+  "description": "Look up software flaws, see which are being attacked and what to patch first.",
+  "publisher": "PatchFirst",
+  "website": "https://patchfirst.dev/docs/api/",
+  "url": "https://patchfirst.dev/v1/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PatchFirst API key",
+      "hint": "Token from the API tokens section of your PatchFirst dashboard, sent as:. Without it, public tools public_cve, search_vulns and exploited_vulns work.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PatchFirst. Public CVE and exploit lookups without a key; with a token, what to patch first on your servers."
+}

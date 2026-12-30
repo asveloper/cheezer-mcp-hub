@@ -1,0 +1,12 @@
+{
+  "name": "Havoptic",
+  "description": "Look up what is new in each version of Codex, Cursor and other coding tools. It only reads.",
+  "publisher": "Havoptic",
+  "website": "https://www.havoptic.com/api-docs",
+  "repository": "https://github.com/scotthavird/havoptic.com",
+  "url": "https://mcp.havoptic.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Havoptic AI Release Intelligence. Release intelligence for AI coding tools: releases, typed changes, breaking changes, cadence."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "OmniVista Cirrus",
+  "description": "Look after your company's Alcatel-Lucent Enterprise network in OmniVista Cirrus.",
+  "publisher": "Alcatel-Lucent Enterprise",
+  "website": "https://ovcirrus.com/",
+  "url": "https://mcp.ovcirrus.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

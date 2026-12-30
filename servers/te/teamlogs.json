@@ -1,0 +1,10 @@
+{
+  "name": "Teamlogs",
+  "description": "Look up the texts made from your audio and video files in Teamlogs from Russia. It only reads.",
+  "publisher": "Teamlogs",
+  "website": "https://teamlogs.ru/",
+  "url": "https://mcp.teamlogs.ru/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

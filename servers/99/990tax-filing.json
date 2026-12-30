@@ -1,0 +1,11 @@
+{
+  "name": "990tax Filing",
+  "description": "Prepare a Form 990-N from IRS records, check it, review and pay on 990.tax, track IRS acceptance.",
+  "publisher": "Digital-Tax-LLC",
+  "website": "https://990.tax/",
+  "repository": "https://github.com/Digital-Tax-LLC/990tax-mcp",
+  "url": "https://app.990.tax/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

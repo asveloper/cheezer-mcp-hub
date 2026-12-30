@@ -1,0 +1,11 @@
+{
+  "name": "Smartlead",
+  "description": "Manage Smartlead cold email: campaigns, leads, mailboxes, inbox replies and analytics.",
+  "publisher": "Smartlead",
+  "website": "https://www.smartlead.ai/",
+  "repository": "https://github.com/pitchlane-video/leadgen-skills",
+  "url": "https://mcp.smartlead.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 2
+}

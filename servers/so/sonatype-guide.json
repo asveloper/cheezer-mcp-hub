@@ -1,0 +1,23 @@
+{
+  "name": "Sonatype Guide",
+  "description": "Check open-source packages before you use them: versions, security holes and trust score.",
+  "publisher": "Sonatype",
+  "website": "https://guide.sonatype.com/",
+  "url": "https://mcp.guide.sonatype.com/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Sonatype Guide token",
+      "hint": "In Sonatype Guide, in your account settings.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Sonatype component intelligence: versions, security analysis, and Trust Score recommendations"
+}

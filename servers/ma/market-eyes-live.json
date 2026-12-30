@@ -1,0 +1,10 @@
+{
+  "name": "Market Eyes Live",
+  "description": "AI agents: MELANY stock ratings for 11,000+ U.S. stocks and ETFs, the public graded record behind each tier, plain word explanations and mortgage-rate context. No API key.",
+  "publisher": "Market Eyes Live",
+  "repository": "https://github.com/marketeyeslive/market-eyes-live-mcp",
+  "url": "https://marketeyeslive.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

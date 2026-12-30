@@ -1,0 +1,11 @@
+{
+  "name": "SketchUp",
+  "description": "Create and change 3D models for SketchUp by describing them.",
+  "publisher": "Trimble",
+  "website": "https://sketchup.trimble.com/",
+  "url": "https://api.sketchup.com/mcp/v1/sketchup/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

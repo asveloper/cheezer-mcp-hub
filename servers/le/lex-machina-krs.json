@@ -1,0 +1,45 @@
+{
+  "name": "Lex Machina: KRS",
+  "description": "Look up a company in KRS, the Polish court register, by its KRS, NIP or REGON number.",
+  "publisher": "michaleiatrak-star",
+  "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 386,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "michaleiatrak-star/Lex-Machina",
+      "commit": "1c842da9da0b3c2bfac3238db0357376d46f1763",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "krs"],
+    "env": {},
+    "lives": false,
+    "bytes": 135966720
+  },
+  "tools": [
+    {
+      "name": "krs_lookup",
+      "title": "Podmiot w KRS — istnienie, nazwa, forma, rejestr (P i S)",
+      "description": "Odpis aktualny z KRS po numerze: rejestr przedsiębiorców (P) albo stowarzyszeń/fundacji (S). PODMIOT-GATE: czy podmiot istnieje i nie jest wykreślony. FOUND/NOT_FOUND/ERROR.",
+      "readOnly": true
+    },
+    {
+      "name": "krs_reprezentacja",
+      "title": "KRS — kto i jak reprezentuje podmiot (zarząd, sposób reprezentacji, prokura)",
+      "description": "Dział 2 odpisu aktualnego: organ, sposób reprezentacji, skład (z zawieszeniem), prokurenci, organ nadzoru, stan rejestru na dzień. Do weryfikacji umocowania osób podpisujących.",
+      "readOnly": true
+    },
+    {
+      "name": "krs_szukaj",
+      "title": "KRS — podmiot po NIP albo REGON",
+      "description": "Ustala numer KRS po NIP albo REGON (przez wykaz podatników VAT Ministerstwa Finansów, który podaje KRS) i zwraca odpis aktualny jak krs_lookup. Podmiot spoza wykazu VAT (np. niezarejestrowany do VAT)…",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Waspes",
+  "description": "Send the 3D models and animations you made in Waspes straight to Roblox Studio.",
+  "publisher": "Waspes",
+  "website": "https://waspes.com/",
+  "url": "https://waspes.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

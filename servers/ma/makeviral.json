@@ -1,0 +1,11 @@
+{
+  "name": "MakeViral",
+  "description": "Find the newest viral AI video trend templates and make them from your photos or a prompt.",
+  "publisher": "MakeViral",
+  "website": "https://www.makeviral.ai/",
+  "repository": "https://github.com/makeviral-ai/cursor-plugin",
+  "url": "https://www.makeviral.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

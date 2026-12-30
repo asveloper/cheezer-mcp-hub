@@ -1,0 +1,12 @@
+{
+  "name": "Breakreach",
+  "description": "Plan and publish posts on 21 social networks, answer comments and read the results.",
+  "publisher": "Breakreach",
+  "website": "https://www.breakreach.com/agents",
+  "repository": "https://github.com/Breakreach/breakreach",
+  "url": "https://api.breakreach.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Breakreach. Schedule and publish posts on 21 social networks, answer comments and DMs, read post analytics."
+}

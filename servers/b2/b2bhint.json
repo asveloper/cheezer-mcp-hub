@@ -1,0 +1,24 @@
+{
+  "name": "B2BHint",
+  "description": "Search companies and their officers in public registers of many countries.",
+  "publisher": "B2BHint",
+  "website": "https://b2bhint.com/",
+  "url": "https://b2bhint.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "B2BHint API key",
+      "hint": "A free account includes a key: create the account at b2bhint.com/en/register, confirm the email, then copy the key from b2bhint.com/en/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "B2BHint. Search companies and officers, read company records, match lists. Sign in or use an API key."
+}

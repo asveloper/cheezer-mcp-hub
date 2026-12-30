@@ -1,0 +1,10 @@
+{
+  "name": "Buddi",
+  "description": "Look up what was said on your visits to customers, recorded by the wearable Buddi. It only reads.",
+  "publisher": "Buddi",
+  "website": "https://getbuddi.ai/",
+  "url": "https://mcp.getbuddi.ai/",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

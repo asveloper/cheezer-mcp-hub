@@ -1,0 +1,11 @@
+{
+  "name": "Solgt.no",
+  "description": "Look up sales, prices and values of homes in Norway on Solgt.no.",
+  "publisher": "Solgt.no",
+  "website": "https://mcp.solgt.no/",
+  "url": "https://mcp.solgt.no/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Solgt.no. Norwegian property data: home sales and prices, homes for sale, owners, buildings and transfers."
+}

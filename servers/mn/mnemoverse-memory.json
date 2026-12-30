@@ -1,0 +1,11 @@
+{
+  "name": "Mnemoverse Memory",
+  "description": "Keep hosted memory for agents that learns from results, with shared rooms.",
+  "publisher": "Mnemoverse",
+  "website": "https://mnemoverse.com/",
+  "repository": "https://github.com/mnemoverse/mcp-memory-server",
+  "url": "https://mcp.mnemoverse.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 33
+}

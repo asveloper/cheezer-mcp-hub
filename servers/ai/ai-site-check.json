@@ -1,0 +1,11 @@
+{
+  "name": "AI Site Check",
+  "description": "Free site launch check: dead backends, exposed keys, AI crawlers, llms.txt, sitemap, Webflow limits.",
+  "publisher": "kenblack322",
+  "website": "https://misharin.dev/tools/site-check",
+  "repository": "https://github.com/kenblack322/ai-site-check",
+  "url": "https://misharin.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 14
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Parse.ly",
+  "description": "See which articles, authors, sources and campaigns bring you readers, from Parse.ly.",
+  "publisher": "Automattic",
+  "website": "https://dash.parsely.com/",
+  "url": "https://dash.parsely.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Parse.ly MCP. Query your Parse.ly content analytics: top content, referrers, campaigns, trends and real-time data."
+}

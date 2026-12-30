@@ -1,0 +1,24 @@
+{
+  "name": "Stadika",
+  "description": "Find study programs abroad, scholarships and Russian universities, in Russian, on Stadika.",
+  "publisher": "Stadika",
+  "website": "https://stadika.ru/api/docs",
+  "repository": "https://github.com/devladpopov/stadika-mcp",
+  "url": "https://stadika.ru/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Stadika API key",
+      "hint": "Free API key from stadika.ru/api/docs (5000 calls a day; without a key 300 an hour)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Stadika: study abroad and Russian universities. Study programs abroad, scholarships, internships, Russian universities and colleges. Free."
+}

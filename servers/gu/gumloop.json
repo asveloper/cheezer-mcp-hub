@@ -1,0 +1,11 @@
+{
+  "name": "Gumloop",
+  "description": "Build and run automations between your apps in Gumloop.",
+  "publisher": "Gumloop",
+  "website": "https://gumloop.com/",
+  "url": "https://mcp.gumloop.com/gumloop/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

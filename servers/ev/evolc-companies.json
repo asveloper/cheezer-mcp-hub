@@ -1,0 +1,11 @@
+{
+  "name": "Evolc Companies",
+  "description": "Find European companies that hire, raise money or win contracts, with proof.",
+  "publisher": "Evolc",
+  "website": "https://companies.evolc.com/api",
+  "url": "https://companies.evolc.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Evolc Companies. Find companies in Europe hiring, raising money or winning contracts, with proof"
+}

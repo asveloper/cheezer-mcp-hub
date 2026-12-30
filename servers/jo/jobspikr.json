@@ -1,0 +1,11 @@
+{
+  "name": "JobsPikr",
+  "description": "See from job ads which skills companies look for and where they hire, in JobsPikr.",
+  "publisher": "JobsPikr",
+  "website": "https://jobspikr.com/",
+  "url": "https://mcp.jobspikr.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

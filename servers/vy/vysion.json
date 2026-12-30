@@ -1,0 +1,21 @@
+{
+  "name": "Vysion",
+  "description": "Search leaks, ransomware news and dark web posts for threats to your company with Vysion.",
+  "publisher": "Byron Labs",
+  "website": "https://vysion.ai/",
+  "url": "https://mcp.vysion.ai/mcp",
+  "category": "security",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Vysion API key",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Vysion. Darknet threat intelligence for AI assistants: leaks, documents, chat, ransomware."
+}

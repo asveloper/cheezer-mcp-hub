@@ -1,0 +1,12 @@
+{
+  "name": "Type.com",
+  "description": "See the assistants your team works with, what they know and what they did, in Type.",
+  "publisher": "Type",
+  "website": "https://type.com/",
+  "url": "https://api.type.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Type.com. Type.com is an agent orchestrator for running Claude Code and Codex on a fleet of cloud computers."
+}

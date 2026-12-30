@@ -1,0 +1,10 @@
+{
+  "name": "XahauWin",
+  "description": "Look up accounts, transactions and tokens on the Xahau network with XahauWin.",
+  "publisher": "XahauWin",
+  "website": "https://xahauwin.com/",
+  "url": "https://mcp.xahauwin.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

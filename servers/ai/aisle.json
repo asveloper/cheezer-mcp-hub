@@ -1,0 +1,11 @@
+{
+  "name": "Aisle",
+  "description": "Find wedding venues and vendors, estimate costs, and manage guests, events and wedding details.",
+  "publisher": "Nunya-design",
+  "website": "https://aisle.wedding/",
+  "repository": "https://github.com/Nunya-design/aisle-mcp",
+  "url": "https://aisle.wedding/api/claude/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

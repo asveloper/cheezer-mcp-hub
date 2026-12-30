@@ -1,0 +1,12 @@
+{
+  "name": "PC Place",
+  "description": "Rent a Linux computer in the cloud from two dollars a month and run programs on it.",
+  "publisher": "PC Place",
+  "website": "https://pc.place/",
+  "repository": "https://github.com/kay-pcplace/pc-place-mcp",
+  "url": "https://mcp.pc.place/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PC Place. Always-on Linux PCs and GPUs for AI agents: run commands, screenshots, apps, files, schedules."
+}

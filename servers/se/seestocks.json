@@ -1,0 +1,12 @@
+{
+  "name": "SeeStocks",
+  "description": "See which Spanish online shop is cheapest for a product, shipping included, and past prices.",
+  "publisher": "SeeStocks",
+  "website": "https://es.seestocks.com/conector-ia",
+  "repository": "https://github.com/seestocks/mcp-server-guide",
+  "url": "https://es.seestocks.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SeeStocks. Compare prices of products in Spanish online shops, with shipping costs, price history and deals.. e-commerce, ecommerce, online store"
+}

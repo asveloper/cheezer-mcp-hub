@@ -1,0 +1,11 @@
+{
+  "name": "Smartly Done",
+  "description": "Build and edit your Smartly Done website and forms from AI chat, with approval before going live.",
+  "publisher": "Smartly Done",
+  "website": "https://account.smartlydone.com/developers",
+  "repository": "https://github.com/smartlydone/smartly-done-plugin",
+  "url": "https://account.smartlydone.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

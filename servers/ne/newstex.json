@@ -1,0 +1,11 @@
+{
+  "name": "Newstex",
+  "description": "Work with licensed news and blog texts from more than 1,600 publishers in Newstex.",
+  "publisher": "Newstex",
+  "website": "https://newstex.com/",
+  "url": "https://mcp.newstex.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

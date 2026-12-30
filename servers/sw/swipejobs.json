@@ -1,0 +1,12 @@
+{
+  "name": "SwipeJobs",
+  "description": "Search jobs in Russia, see what others earn and check whether an offer looks like a scam.",
+  "publisher": "SwipeJobs",
+  "website": "https://swipejobs.ru/developers",
+  "repository": "https://github.com/Swipe-Jobs/swipejobs-sdk",
+  "url": "https://swipejobs.ru/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search Russian job vacancies, query RUB salary benchmarks, and run anti-scam checks via SwipeJobs."
+}

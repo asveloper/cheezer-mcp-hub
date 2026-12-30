@@ -1,0 +1,11 @@
+{
+  "name": "VeriTeknik",
+  "description": "Manage VeriTeknik servers, DNS, backups and support tickets.",
+  "publisher": "VeriTeknik",
+  "website": "https://veriteknik.com/",
+  "repository": "https://github.com/VeriTeknik/veriteknik-mcp-plugin",
+  "url": "https://veriteknik.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

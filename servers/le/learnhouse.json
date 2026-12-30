@@ -1,0 +1,13 @@
+{
+  "name": "LearnHouse",
+  "description": "Build and change courses, learning paths and communities in your LearnHouse academy.",
+  "publisher": "LearnHouse",
+  "website": "https://www.learnhouse.app/",
+  "repository": "https://github.com/learnhouse/learnhouse",
+  "url": "https://api.learnhouse.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LearnHouse. Build, edit and run courses, learning paths and communities in your LearnHouse academy."
+}

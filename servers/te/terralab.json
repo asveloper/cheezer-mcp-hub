@@ -1,0 +1,11 @@
+{
+  "name": "TerraLab",
+  "description": "GIS data for any place: buildings, roads, terrain, satellite images, land cover and flood zones.",
+  "publisher": "TerraLab",
+  "website": "https://terra-lab.ai/",
+  "repository": "https://github.com/TerraLabAI/mcp",
+  "url": "https://mcp.terra-lab.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 2
+}

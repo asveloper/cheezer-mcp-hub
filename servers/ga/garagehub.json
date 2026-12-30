@@ -1,0 +1,11 @@
+{
+  "name": "GarageHub",
+  "description": "Keep track of the service, miles and costs of your cars in GarageHub.",
+  "publisher": "GarageHub",
+  "website": "https://getgaragehub.com/",
+  "url": "https://mcp.getgaragehub.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GarageHub. Vehicle maintenance and build tracking for hobby mechanics: logs, mileage, reminders, costs."
+}

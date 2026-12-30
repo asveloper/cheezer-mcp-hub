@@ -1,0 +1,21 @@
+{
+  "name": "ShortsMonkey",
+  "description": "Find YouTube videos that got far more views than small channels usually do, and see why.",
+  "publisher": "ShortsMonkey",
+  "website": "https://shortsmonkey.com/",
+  "url": "https://mcp.shortsmonkey.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ShortsMonkey API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ShortsMonkey YouTube Outlier Research. Find YouTube outliers, daily viral Shorts, and analyze video performance."
+}

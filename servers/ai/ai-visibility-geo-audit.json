@@ -1,0 +1,10 @@
+{
+  "name": "AI Visibility Geo Audit",
+  "description": "See whether ChatGPT, Gemini, Perplexity and Claude mention and cite your brand, how you rank against competitors, what Google AI Overviews and AI Mode answer, and what to fix on your pages or store to get cited.",
+  "publisher": "FuelMyAgent",
+  "repository": "https://github.com/FuelMyAgent/ai-visibility-geo-audit",
+  "url": "https://mcp.apify.com/?tools=muhammadafzal/ai-visibility-rank-tracker,muhammadafzal/ai-answers-scraper,muhammadafzal/geo-content-auditor,muhammadafzal/ai-readiness-auditor,muhammadafzal/agentic-commerce-readiness-index,muhammadafzal/google-ai-overviews-scraper,muhammadafzal/reddit-buyer-intent-brand-monitor",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "3D Room Design",
+  "description": "Turn a floor plan into a furnished 3D room and see how it could look.",
+  "publisher": "3droomdesign.ai",
+  "website": "https://3droomdesign.ai/",
+  "repository": "https://github.com/3droomdesign/3droomdesign-mcp",
+  "url": "https://3droomdesign.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "3D Room Design. Generate floor plans, interior designs, architectural renders, 3D tours, videos and CAD."
+}

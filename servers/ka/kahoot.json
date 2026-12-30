@@ -1,0 +1,11 @@
+{
+  "name": "Kahoot!",
+  "description": "Create quiz games in Kahoot! on any topic, for a class or a team.",
+  "publisher": "Kahoot!",
+  "website": "https://www.kahoot.com/",
+  "url": "https://mcp.kahoot.it/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

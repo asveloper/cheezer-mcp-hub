@@ -1,0 +1,13 @@
+{
+  "name": "Transloadit",
+  "description": "Convert and process videos, audio, images and documents with Transloadit.",
+  "publisher": "Transloadit",
+  "website": "https://transloadit.com/",
+  "repository": "https://github.com/transloadit/node-sdk",
+  "url": "https://api2.transloadit.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Transloadit Media Processing. Process video, audio, images and documents with Transloadit Robots. Connect by URL with OAuth."
+}

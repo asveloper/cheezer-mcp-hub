@@ -1,0 +1,11 @@
+{
+  "name": "Earnings Feed",
+  "description": "Follow new SEC filings and insider trades of U.S. companies.",
+  "publisher": "Earnings Feed",
+  "website": "https://earningsfeed.com/",
+  "url": "https://earningsfeed.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Earnings Feed. SEC filings and insider trades in real-time. 10-K, 10-Q, 8-K, Form 4, and company lookup."
+}

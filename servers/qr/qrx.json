@@ -1,0 +1,12 @@
+{
+  "name": "QRX",
+  "description": "Turn a prompt and a link into a branded, print-ready QR code that always scans.",
+  "publisher": "qrxcodes",
+  "website": "https://qrx.codes/developers",
+  "repository": "https://github.com/qrxcodes/qrx-mcp",
+  "url": "https://qrx.codes/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["qrx"],
+  "stars": 3
+}

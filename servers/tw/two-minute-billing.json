@@ -1,0 +1,10 @@
+{
+  "name": "Two Minute Billing",
+  "description": "See the subscriptions, invoices and revenue of your company in Two Minute Billing. It only reads.",
+  "publisher": "Two Minute Billing",
+  "website": "https://twominutebilling.com/",
+  "url": "https://mcp.twominutebilling.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

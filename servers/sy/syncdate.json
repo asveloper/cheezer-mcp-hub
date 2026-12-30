@@ -1,0 +1,11 @@
+{
+  "name": "Syncdate",
+  "description": "Read calendars, find free time, manage events and run syncs across Google, Outlook and iCloud.",
+  "publisher": "Syncdate",
+  "website": "https://syncdate.app/",
+  "repository": "https://github.com/syncdate/syncdate-plugins",
+  "url": "https://syncdate.app/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

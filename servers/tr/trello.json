@@ -1,0 +1,12 @@
+{
+  "name": "Trello",
+  "description": "Create, update and move cards, lists and boards of your team in Trello.",
+  "publisher": "Atlassian",
+  "website": "https://trello.com/",
+  "url": "https://mcp.trello.com/v1",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "access": "company_admin",
+  "reviewed": true,
+  "known": 7
+}

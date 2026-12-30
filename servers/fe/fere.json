@@ -1,0 +1,12 @@
+{
+  "name": "Fere",
+  "description": "Research and trade crypto and earn yield on USDC with Fere.",
+  "publisher": "Fere AI",
+  "website": "https://fereai.xyz/",
+  "url": "https://api.fereai.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["fere"],
+  "reviewed": true,
+  "known": 1
+}

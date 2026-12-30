@@ -1,0 +1,11 @@
+{
+  "name": "Twenty",
+  "description": "Search, create and update people, companies, opportunities and tasks in the CRM Twenty.",
+  "publisher": "Twenty",
+  "website": "https://twenty.com/",
+  "url": "https://api.twenty.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

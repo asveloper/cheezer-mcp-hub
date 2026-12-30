@@ -1,0 +1,11 @@
+{
+  "name": "Court Rules",
+  "description": "Judge-level filing rules, court holidays and enforcement data for US federal and state courts.",
+  "publisher": "foklepoint",
+  "website": "https://docs.courtrules.app/",
+  "repository": "https://github.com/foklepoint/court-rules-mcp",
+  "url": "https://mcp.courtrules.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 6
+}

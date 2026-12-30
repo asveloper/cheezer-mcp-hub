@@ -1,0 +1,11 @@
+{
+  "name": "LeanData",
+  "description": "Decide which salesperson gets which new contact and plan meetings in LeanData.",
+  "publisher": "LeanData",
+  "website": "https://www.leandata.com/",
+  "url": "https://mcp.leandata.com",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

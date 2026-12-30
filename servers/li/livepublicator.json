@@ -1,0 +1,11 @@
+{
+  "name": "LivePublicator",
+  "description": "Write, preview and publish your company's press releases from the chat, with a live link in seconds.",
+  "publisher": "LivePublicator",
+  "website": "https://livepublicator.com/publish-from-ai",
+  "repository": "https://github.com/livepublicator/mcp",
+  "url": "https://livepublicator.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

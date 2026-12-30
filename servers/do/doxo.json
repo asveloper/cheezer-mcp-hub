@@ -1,0 +1,11 @@
+{
+  "name": "doxo",
+  "description": "Keep track of your household bills in the U.S. and when they are due with doxo.",
+  "publisher": "doxo",
+  "website": "https://doxo.com/",
+  "url": "https://mcp.doxo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

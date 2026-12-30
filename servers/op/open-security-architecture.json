@@ -1,0 +1,12 @@
+{
+  "name": "Open Security Architecture",
+  "description": "Look up proven ways to build safe systems and which rules of NIST and others they meet.",
+  "publisher": "Open Security Architecture",
+  "website": "https://www.opensecurityarchitecture.org/",
+  "url": "https://www.opensecurityarchitecture.org/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Open Security Architecture. Security patterns and NIST SP 800-53 controls, mapped clause by clause to compliance frameworks."
+}

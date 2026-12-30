@@ -1,0 +1,11 @@
+{
+  "name": "Decodo",
+  "description": "Get web pages and search results as clean data through Decodo and its proxies.",
+  "publisher": "Decodo",
+  "website": "https://decodo.com/",
+  "url": "https://mcp.decodo.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

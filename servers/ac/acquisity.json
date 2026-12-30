@@ -1,0 +1,11 @@
+{
+  "name": "Acquisity",
+  "description": "Run Acquisity cold email campaigns, the AI SDR inbox, lead search and CRM.",
+  "publisher": "Acquisity",
+  "website": "https://developer.acquisity.ai/",
+  "repository": "https://github.com/Acquisity/skills",
+  "url": "https://api.acquisity.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

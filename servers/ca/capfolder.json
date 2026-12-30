@@ -1,0 +1,133 @@
+{
+  "name": "Capfolder",
+  "description": "Keep a startup's cap table: people, share classes, SAFEs, option pools and vesting, and play out rounds and exits.",
+  "publisher": "MKBSP",
+  "repository": "https://github.com/MKBSP/capfolder",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 3,
+  "excludeTools": ["file_document", "read_document", "list_documents"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "capfolder",
+      "version": "0.1.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "capfolder",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 103198720
+  },
+  "tools": [
+    {
+      "name": "list_companies",
+      "title": "List companies",
+      "description": "Lists the companies (cap table folders) on this computer and marks the current one.",
+      "readOnly": true
+    },
+    {
+      "name": "switch_company",
+      "title": "Switch company",
+      "description": "Makes another company current, by its name or its folder (from list_companies)."
+    },
+    {
+      "name": "get_cap_table",
+      "title": "Cap table",
+      "description": "The cap table as of a date, computed by the Capfolder engine (same as captable.csv). Never compute it yourself.",
+      "readOnly": true
+    },
+    {
+      "name": "run_scenario",
+      "title": "Try a scenario",
+      "description": "Plays out what-ifs: founders, a pool, SAFEs, priced rounds and an exit, one cap table per step with every number's math. Nothing is written; the engine does all the math. Start 'empty' for a founder…",
+      "readOnly": true
+    },
+    {
+      "name": "list_people",
+      "title": "People",
+      "description": "Everyone on the cap table (stakeholders) with their id and holdings.",
+      "readOnly": true
+    },
+    {
+      "name": "get_person",
+      "title": "Person",
+      "description": "One stakeholder: name, contact, holdings and the documents linked to them. Takes the id from list_people.",
+      "readOnly": true
+    },
+    {
+      "name": "get_vesting",
+      "title": "Vesting",
+      "description": "Vested and unvested shares, with the engine's math, for a stakeholder id or a security id.",
+      "readOnly": true
+    },
+    {
+      "name": "get_gaps",
+      "title": "What's missing",
+      "description": "What's missing: documents and records the cap table still needs (the app's What's missing list).",
+      "readOnly": true
+    },
+    {
+      "name": "create_company",
+      "title": "Create company",
+      "description": "Creates the company's cap table folder (the record) and makes it the current company. Call with confirm:false first: that records nothing and returns a preview (what changes and the cap table after)…"
+    },
+    {
+      "name": "set_setup_answers",
+      "title": "Setup questions",
+      "description": "The founder's answers to the three setup questions (any SAFEs? an option pool? a priced round?). Writes nothing; returns which setup steps come next.",
+      "readOnly": true
+    },
+    {
+      "name": "add_person",
+      "title": "Add person",
+      "description": "Adds a person, or a company or fund, to the cap table, without holdings yet (an investor about to sign, a new hire). Call with confirm:false first: that records nothing and returns a preview (what…"
+    },
+    {
+      "name": "add_share_class",
+      "title": "Add share class",
+      "description": "Sets up a class of shares: how many the company can issue (authorized) and their par value. Call with confirm:false first: that records nothing and returns a preview (what changes and the cap table…"
+    },
+    {
+      "name": "issue_shares",
+      "title": "Issue shares",
+      "description": "Records shares issued to a founder, advisor or other holder. Call with confirm:false first: that records nothing and returns a preview (what changes and the cap table after). Show the preview to the…"
+    },
+    {
+      "name": "create_option_pool",
+      "title": "Option pool",
+      "description": "Creates the option pool (equity incentive plan). If the company already has one, sets its new total instead (an increase). Call with confirm:false first: that records nothing and returns a preview…"
+    },
+    {
+      "name": "add_grant",
+      "title": "Add grant",
+      "description": "Records an option grant from the option pool. Call with confirm:false first: that records nothing and returns a preview (what changes and the cap table after). Show the preview to the founder and…"
+    },
+    {
+      "name": "add_safe",
+      "title": "Add SAFE",
+      "description": "Records a signed SAFE (money an investor gave that converts into shares at a later round). Call with confirm:false first: that records nothing and returns a preview (what changes and the cap table…"
+    },
+    {
+      "name": "add_409a",
+      "title": "Add 409A",
+      "description": "Records a 409A valuation: the board-approved fair market value of one common share. Call with confirm:false first: that records nothing and returns a preview (what changes and the cap table after)…"
+    },
+    {
+      "name": "promise_shares",
+      "title": "Promise shares",
+      "description": "Before the company is incorporated: records shares promised to a founder or early team member. They become real shares with record_incorporation. Promised — not legal until the company exists. Call…"
+    },
+    {
+      "name": "withdraw_promise",
+      "title": "Withdraw promise",
+      "description": "Before the company is incorporated: withdraws the shares promised to a person (all their open promises). Call with confirm:false first: that records nothing and returns a preview (what changes and…"
+    },
+    {
+      "name": "record_incorporation",
+      "title": "Record the incorporation",
+      "description": "The company is now incorporated: records it, sets up Common shares if there are none, and turns every open promise into Common shares at par value, in one step. Call with confirm:false first: that…"
+    }
+  ]
+}

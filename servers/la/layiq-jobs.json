@@ -1,0 +1,12 @@
+{
+  "name": "LAYIQ Jobs",
+  "description": "Search open jobs in the U.S. taken straight from the websites of the employers.",
+  "publisher": "LAYIQ",
+  "website": "https://www.layiq.co/",
+  "repository": "https://github.com/roleworthylabs/layiq-mcp",
+  "url": "https://www.layiq.co/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "LAYIQ Jobs. Search U.S. jobs, see which fit you, check a posting, related titles or a resume. No login."
+}

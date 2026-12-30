@@ -1,0 +1,10 @@
+{
+  "name": "SmarttBot",
+  "description": "Look after your trading robots for the stock exchange in Brazil in SmarttBot.",
+  "publisher": "SmarttBot",
+  "website": "https://smarttbot.com/",
+  "url": "https://mcp.smarttbot.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

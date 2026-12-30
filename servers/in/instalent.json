@@ -1,0 +1,11 @@
+{
+  "name": "Instalent",
+  "description": "Recruiting tools for candidate sourcing, enrichment, ATS workflows, campaigns, and outreach.",
+  "publisher": "SacoreAI",
+  "website": "https://instalent.io/",
+  "repository": "https://github.com/SacoreAI/instalent-gemini-extension",
+  "url": "https://api.instalent.io/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

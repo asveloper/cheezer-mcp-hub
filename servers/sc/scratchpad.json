@@ -1,0 +1,11 @@
+{
+  "name": "Scratchpad",
+  "description": "See and change your Salesforce deals and the notes on them through Scratchpad.",
+  "publisher": "Scratchpad",
+  "website": "https://scratchpad.com/",
+  "url": "https://mcp.scratchpad.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

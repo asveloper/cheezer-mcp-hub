@@ -1,0 +1,11 @@
+{
+  "name": "IntelligenceBank",
+  "description": "Search the files of your brand in IntelligenceBank and check new ones against your rules.",
+  "publisher": "IntelligenceBank",
+  "website": "https://intelligencebank.com/",
+  "url": "https://mcp.intelligencebank.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

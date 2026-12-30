@@ -1,0 +1,13 @@
+{
+  "name": "Repowise",
+  "description": "Ask about your repository's dependencies, history and past decisions.",
+  "publisher": "Repowise",
+  "website": "https://www.repowise.dev/",
+  "repository": "https://github.com/repowise-dev/repowise",
+  "url": "https://api.repowise.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Repowise. This repo's dependency graph, git history and decisions, so your agent answers from evidence."
+}

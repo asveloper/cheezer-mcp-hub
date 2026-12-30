@@ -1,0 +1,12 @@
+{
+  "name": "SAS Scandinavian Airlines",
+  "description": "Search flights, fares and award seats of SAS and check flight status and baggage rules.",
+  "publisher": "SAS",
+  "website": "https://flysas.com/",
+  "url": "https://mcp.flysas.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "travel, booking, trips"
+}

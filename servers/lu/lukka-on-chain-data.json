@@ -1,0 +1,12 @@
+{
+  "name": "Lukka On-chain Data",
+  "description": "Look up balances, transactions and blocks of blockchains and what Ethereum validators do.",
+  "publisher": "Lukka",
+  "website": "https://lukka.tech/",
+  "url": "https://uda.mcp.lukka.tech",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Lukka On-chain Data MCP. Raw and normalized on-chain data: balances, transactions, blocks and Ethereum validator activity."
+}

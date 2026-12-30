@@ -1,0 +1,10 @@
+{
+  "name": "Controlle",
+  "description": "Work with the bills, income and bank entries of your company in Controlle from Brazil.",
+  "publisher": "Controlle",
+  "website": "https://controlle.com/",
+  "url": "https://mcp.controlle.com/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

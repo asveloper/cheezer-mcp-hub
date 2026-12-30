@@ -1,0 +1,14 @@
+{
+  "name": "monday.com",
+  "description": "Manage boards, items, workflows, forms and dashboards in monday.com.",
+  "publisher": "monday.com",
+  "website": "https://monday.com/",
+  "url": "https://mcp.monday.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "access": "company_admin",
+  "aliases": ["monday-api-mcp"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "MCP server for monday.com integration."
+}

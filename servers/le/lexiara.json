@@ -1,0 +1,12 @@
+{
+  "name": "Lexiara",
+  "description": "Read EU and UK laws down to the single provision, with their sources.",
+  "publisher": "Lexiara",
+  "website": "https://lexiara.org/",
+  "repository": "https://github.com/thomasmackie/legal-landscape",
+  "url": "https://lexiara.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Lexiara. Provenance-backed EU and UK legislation for AI agents, addressable to the individual provision."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Molecule ETRM",
+  "description": "Follow trades, risk and profit in energy trading in Molecule.",
+  "publisher": "Molecule",
+  "website": "https://molecule.io/",
+  "url": "https://mcp.app.molecule.io/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

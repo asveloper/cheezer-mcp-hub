@@ -1,0 +1,23 @@
+{
+  "name": "Telegram Channel Scraper & API by AnshumanAtrey",
+  "description": "Get views, reactions and files of posts in public Telegram channels.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/telegram-channel-scraper",
+  "repository": "https://github.com/AnshumanAtrey/telegram-channel-scraper",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/telegram-channel-scraper",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

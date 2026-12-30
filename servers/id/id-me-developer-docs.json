@@ -1,0 +1,11 @@
+{
+  "name": "ID.me Developer Docs",
+  "description": "Read how people can prove in your app who they are with ID.me.",
+  "publisher": "ID.me",
+  "website": "https://id.me/",
+  "url": "https://docs.id.me/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

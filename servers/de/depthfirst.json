@@ -1,0 +1,11 @@
+{
+  "name": "depthfirst",
+  "description": "Find and fix security holes in your code and its packages with depthfirst.",
+  "publisher": "depthfirst",
+  "website": "https://depthfirst.com/",
+  "url": "https://mcp.depthfirst.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

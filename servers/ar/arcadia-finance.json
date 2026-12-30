@@ -1,0 +1,13 @@
+{
+  "name": "Arcadia Finance",
+  "description": "Put coins into Uniswap and Aerodrome pools or lend them out with Arcadia, and see what they earn.",
+  "publisher": "Arcadia Finance",
+  "website": "https://arcadia.finance/",
+  "repository": "https://github.com/arcadia-finance/mcp-server",
+  "url": "https://mcp.arcadia.finance/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Arcadia Finance. Concentrated liquidity on Uniswap/Aero (rebalance, compound, leverage) or single-sided lending."
+}

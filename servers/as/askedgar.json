@@ -1,0 +1,10 @@
+{
+  "name": "AskEdgar",
+  "description": "Read what U.S. companies tell the SEC about new shares, warrants and cash, with AskEdgar.",
+  "publisher": "AskEdgar",
+  "website": "https://askedgar.io/",
+  "url": "https://mcp.askedgar.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

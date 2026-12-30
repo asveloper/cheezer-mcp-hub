@@ -1,0 +1,25 @@
+{
+  "name": "OpenShorts",
+  "description": "Turn long videos into short clips and post them to TikTok, Instagram and YouTube.",
+  "publisher": "OpenShorts",
+  "website": "https://www.openshorts.app/",
+  "repository": "https://github.com/mutonby/openshorts",
+  "url": "https://mcp.openshorts.app/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OpenShorts API key",
+      "hint": "Create the osk_ key in your account page at openshorts.app; the self-hosted MIT edition serves the same endpoint locally with no key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Turn long videos into viral vertical shorts and publish them to TikTok, Instagram and YouTube."
+}

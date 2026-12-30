@@ -1,0 +1,12 @@
+{
+  "name": "Casafari",
+  "description": "Search homes and property prices across Europe with the data of Casafari.",
+  "publisher": "Casafari",
+  "website": "https://developers.casafari.com/docs",
+  "url": "https://mcp.casafari.com/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Casafari MCP. Property data intelligence, built for AI agents: Europe's most complete property index."
+}

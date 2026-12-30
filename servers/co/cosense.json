@@ -1,0 +1,10 @@
+{
+  "name": "Cosense",
+  "description": "Read and write the pages of your team's wiki in Cosense, once called Scrapbox.",
+  "publisher": "Helpfeel",
+  "website": "https://cosen.se/",
+  "url": "https://mcp.cosen.se/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

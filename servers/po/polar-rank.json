@@ -1,0 +1,11 @@
+{
+  "name": "Polar Rank",
+  "description": "See whether AI assistants name your website and publish articles that help.",
+  "publisher": "Polar Rank",
+  "website": "https://polarrank.ai/",
+  "repository": "https://github.com/PolarRank/agent",
+  "url": "https://polarrank.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

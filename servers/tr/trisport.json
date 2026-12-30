@@ -1,0 +1,11 @@
+{
+  "name": "Trisport",
+  "description": "Search sports goods, sizes and stock of the Romanian shop Trisport.",
+  "publisher": "Trisport",
+  "website": "https://www.trisport.ro/",
+  "url": "https://www.trisport.ro/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Trisport. Romanian sports store: search, sizes, stock, cart link; sign-in for orders, tracking, points."
+}

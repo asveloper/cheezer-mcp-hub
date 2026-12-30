@@ -1,0 +1,10 @@
+{
+  "name": "Mirago",
+  "description": "Work with campaigns and ad space in the ad server Mirago M3.",
+  "publisher": "Mirago",
+  "website": "https://mirago.com/",
+  "url": "https://mcp.mirago.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Vedha360",
+  "description": "Hindu scripture verses, daily panchang, festivals, stories, temple towns and yatra routes.",
+  "publisher": "vedhaitsolutions",
+  "website": "https://vedha360.com/",
+  "repository": "https://github.com/vedhaitsolutions/vedha360-ai-plugins",
+  "url": "https://mcp.vedha360.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Vedha360 API key (v360_...) for higher rate limits. Works without one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

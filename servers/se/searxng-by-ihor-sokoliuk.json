@@ -1,0 +1,76 @@
+{
+  "name": "SearXNG by ihor-sokoliuk",
+  "description": "Search the web through a SearXNG of your choice and read the pages it finds.",
+  "publisher": "ihor-sokoliuk",
+  "repository": "https://github.com/ihor-sokoliuk/mcp-searxng",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "searxng_url",
+      "label": "Address of the SearXNG",
+      "hint": "Such as https://search.example.com. It must allow answers as JSON.",
+      "secret": false,
+      "in": "env",
+      "variable": "SEARXNG_URL"
+    },
+    {
+      "id": "auth_username",
+      "label": "User name",
+      "hint": "Only when it asks for one.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "AUTH_USERNAME"
+    },
+    {
+      "id": "auth_password",
+      "label": "Password",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AUTH_PASSWORD"
+    }
+  ],
+  "stars": 1442,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "mcp-searxng",
+      "version": "2.15.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-searxng",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 42577920
+  },
+  "tools": [
+    {
+      "name": "searxng_web_search",
+      "description": "Searches the web using SearXNG and returns a list of results, each with a title, URL, and content snippet. For image search, use categories=images with result_detail=full to receive available…",
+      "readOnly": true
+    },
+    {
+      "name": "searxng_search_suggestions",
+      "description": "Returns autocomplete suggestions from the configured SearXNG instance. Use this to refine vague or partial queries before searching.",
+      "readOnly": true
+    },
+    {
+      "name": "searxng_instance_info",
+      "description": "Discovers capabilities from all reachable configured SearXNG instances via /config, including categories.common/available, engines.common/available, defaults, locales, and plugins.",
+      "readOnly": true
+    },
+    {
+      "name": "web_url_read",
+      "description": "Fetches a URL and returns readable content as markdown. Content-type aware: HTML is converted to markdown; JSON is pretty-printed; plain text, YAML, TOML, and XML are returned as fenced readable…",
+      "readOnly": true
+    },
+    {
+      "name": "reverse_image_search",
+      "description": "Find pages matching an existing image URL. SearXNG sends the URL to TinEye by default. Override engines to select another enabled engine. Use a public image URL without private or signed query…",
+      "readOnly": true
+    }
+  ]
+}

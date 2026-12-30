@@ -1,0 +1,12 @@
+{
+  "name": "Stackblade",
+  "description": "Look up how many followers a Substack writer has and who is growing fastest.",
+  "publisher": "Stackblade",
+  "website": "https://stackblade.app/",
+  "repository": "https://github.com/whosman/stackblade-mcp",
+  "url": "https://stackblade.app/api/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Stackblade. Substack writer follower counts, category leaderboards and recent rank moves."
+}

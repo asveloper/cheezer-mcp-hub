@@ -1,0 +1,24 @@
+{
+  "name": "Pearl",
+  "description": "Ask a question in Pearl and have a human expert answer it or check an answer.",
+  "publisher": "JustAnswer",
+  "website": "https://pearl.com/",
+  "url": "https://mcp.pearl.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Pearl API key",
+      "hint": "Pearl API key for authenticated tool access.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Hybrid human + AI expertise for faster, trusted answers and decisions via MCP Server."
+}

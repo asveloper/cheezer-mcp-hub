@@ -1,0 +1,26 @@
+{
+  "name": "Firecrawl",
+  "description": "Search the web and turn whole websites into clean text or structured data.",
+  "publisher": "Firecrawl",
+  "website": "https://www.firecrawl.dev/",
+  "repository": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "url": "https://mcp.firecrawl.dev/v2/mcp-oauth",
+  "category": "search",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Firecrawl API key",
+      "hint": "At firecrawl.dev, under API Keys. It starts with fc-.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-firecrawl-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["firecrawl"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 8165
+}

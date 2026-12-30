@@ -1,0 +1,12 @@
+{
+  "name": "I Love Purchasing",
+  "description": "Plan what to buy and when from the data in your ERP or stock software with I Love Purchasing.",
+  "publisher": "I Love Purchasing",
+  "website": "https://ilovepurchasing.com/",
+  "repository": "https://github.com/LancasterAgentic/ilovepurchasing-mcp",
+  "url": "https://api.ilovepurchasing.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Inventory Management - ILP. Inventory Management For SMBs. Demand forecasting, buy lists & POs across 79 ERPs."
+}

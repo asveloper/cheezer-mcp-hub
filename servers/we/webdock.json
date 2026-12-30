@@ -1,0 +1,11 @@
+{
+  "name": "Webdock",
+  "description": "Set up and look after virtual servers at the Danish host Webdock.",
+  "publisher": "Webdock",
+  "website": "https://webdock.io/",
+  "url": "https://mcp.webdock.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

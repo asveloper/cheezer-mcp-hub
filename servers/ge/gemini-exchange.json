@@ -1,0 +1,11 @@
+{
+  "name": "Gemini Exchange",
+  "description": "See live crypto prices and markets on the Gemini exchange. It only reads.",
+  "publisher": "Gemini Space Station",
+  "website": "https://gemini.com/",
+  "url": "https://api.gemini.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

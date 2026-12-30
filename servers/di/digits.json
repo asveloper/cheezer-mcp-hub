@@ -1,0 +1,12 @@
+{
+  "name": "Digits",
+  "description": "Track income, expenses, invoices and reports in your Digits accounting.",
+  "publisher": "Digits",
+  "website": "https://digits.com/",
+  "url": "https://api.digits.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "accounting, bookkeeping"
+}

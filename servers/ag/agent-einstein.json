@@ -1,0 +1,11 @@
+{
+  "name": "Agent Einstein",
+  "description": "AI price forecasts, whale flows, market sentiment and prediction signals. 18 tools free, no account.",
+  "publisher": "ChuXo",
+  "website": "https://emc2ai.io/",
+  "repository": "https://github.com/ChuXo/einstein-gemini-extension",
+  "url": "https://emc2ai.io/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

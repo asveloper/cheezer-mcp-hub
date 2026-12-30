@@ -1,0 +1,11 @@
+{
+  "name": "Flightpoints",
+  "description": "Find flights you can pay with airline miles and points and compare them on Flightpoints.",
+  "publisher": "Flightpoints",
+  "website": "https://flightpoints.com/",
+  "url": "https://mcp.flightpoints.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DocNexus NexusIQ",
+  "description": "Ask US healthcare claims questions in plain English; get answers with numbers and tables.",
+  "publisher": "docnexusai",
+  "website": "https://mcp.docnexus.ai/",
+  "repository": "https://github.com/docnexusai/docnexus-nexusiq-mcp-server",
+  "url": "https://mcp.docnexus.ai/nexusiq/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

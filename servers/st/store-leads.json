@@ -1,0 +1,12 @@
+{
+  "name": "Store Leads",
+  "description": "Look up online shops, what they are built with, what they sell and how large they are.",
+  "publisher": "Store Leads",
+  "website": "https://storeleads.app/",
+  "url": "https://storeleads.app/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "e-commerce, ecommerce, online store"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TaiLexi",
+  "description": "Search court decisions, laws and the official readings of them in Taiwan.",
+  "publisher": "TaiLexi",
+  "website": "https://www.twlawbot.com/",
+  "url": "https://mcp.twlawbot.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TaiLexi AI. Taiwan legal research: court judgments, statutes, and interpretations. 台灣判決、法條、函釋、釋字搜尋。"
+}

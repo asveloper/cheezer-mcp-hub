@@ -1,0 +1,11 @@
+{
+  "name": "CropX",
+  "description": "See soil, weather and irrigation data for your farm and fields in CropX.",
+  "publisher": "CropX",
+  "website": "https://cropx.com/",
+  "url": "https://mcp.cropx.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

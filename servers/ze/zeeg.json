@@ -1,0 +1,12 @@
+{
+  "name": "Zeeg",
+  "description": "Book meetings, manage contacts and run assistants that answer the phone in Zeeg.",
+  "publisher": "Zeeg",
+  "website": "https://developer.zeeg.me/",
+  "url": "https://api.zeeg.me/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Zeeg. Book meetings, manage your CRM, and run AI voice agents from your Zeeg workspace."
+}

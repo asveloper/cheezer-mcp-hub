@@ -1,0 +1,11 @@
+{
+  "name": "BrainGrid",
+  "description": "Describe an app, have it built in BrainGrid and put it online.",
+  "publisher": "BrainGrid",
+  "website": "https://braingrid.ai/",
+  "url": "https://mcp.braingrid.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

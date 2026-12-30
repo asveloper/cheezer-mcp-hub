@@ -1,0 +1,10 @@
+{
+  "name": "BestTime.app",
+  "description": "See how busy shops, restaurants and sights are at each hour of the week, and keep lists of them.",
+  "publisher": "BestTime.app",
+  "website": "https://besttime.app/",
+  "url": "https://mcp.besttime.app/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

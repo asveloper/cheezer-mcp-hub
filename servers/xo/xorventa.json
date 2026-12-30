@@ -1,0 +1,11 @@
+{
+  "name": "Xorventa",
+  "description": "Look at your Xorventa account and ask for supported work.",
+  "publisher": "ron-xorventa",
+  "website": "https://xorventa.ai/",
+  "repository": "https://github.com/ron-xorventa/xorventa-gemini-extension",
+  "url": "https://api.xorventa.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

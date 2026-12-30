@@ -1,0 +1,11 @@
+{
+  "name": "Nooks",
+  "description": "Plan sales calls, review conversations and follow your deals in Nooks.",
+  "publisher": "Nooks",
+  "website": "https://www.nooks.ai/",
+  "url": "https://mcp.nooks.in/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

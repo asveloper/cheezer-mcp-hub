@@ -1,0 +1,17 @@
+{
+  "name": "Hermes Labs Evidence Review",
+  "description": "Check coverage and pass rate bounds, prepare a brief, and explore AI reliability services.",
+  "publisher": "hermes-labs-ai",
+  "website": "https://hermes-labs.ai/",
+  "repository": "https://github.com/hermes-labs-ai/.github",
+  "url": "https://hermes-labs.ai/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "get_evidence_review",
+    "check_evidence_review_brief",
+    "suggest_evidence_review_scope",
+    "assess_evidence_coverage"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "POP",
+  "description": "Create electronic invoices for Italy, Poland and the Peppol network and follow them with POP.",
+  "publisher": "POP",
+  "website": "https://popapi.io/",
+  "repository": "https://github.com/getpopapi/pop-mcp",
+  "url": "https://mcp.popapi.io/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "POP license key",
+      "hint": "In your POP account under API.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Italian e-invoicing (FatturaPA/SdI), Peppol, KSeF, ZUGFeRD, and PDF invoice generation via POP"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Restaurant Health Inspections",
+  "description": "Look up health inspection grades of restaurants in New York, Chicago, the UK and other places.",
+  "publisher": "food.ian.sh",
+  "website": "https://food.ian.sh/",
+  "repository": "https://github.com/iangcarroll/food",
+  "url": "https://food.ian.sh/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Restaurant Health Inspections. Restaurant health inspection grades and violations for 20 US, UK, Canadian and French locations."
+}

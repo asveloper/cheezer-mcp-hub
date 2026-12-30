@@ -1,0 +1,11 @@
+{
+  "name": "SplitPro",
+  "description": "Keep track of who paid and who owes what among friends, in SplitPro.",
+  "publisher": "SplitPro",
+  "website": "https://splitpro.app/",
+  "url": "https://mcp.splitpro.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SplitPro. Split expenses with friends: read balances and expenses, add or edit expenses, record settle-ups."
+}

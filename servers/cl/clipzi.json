@@ -1,0 +1,11 @@
+{
+  "name": "Clipzi",
+  "description": "AI video clipping: long videos into captioned vertical shorts for TikTok, Reels, Shorts.",
+  "publisher": "Clipzi",
+  "website": "https://clipzi.app/",
+  "repository": "https://github.com/clipzi-app/clipzi-agent",
+  "url": "https://clipzi.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

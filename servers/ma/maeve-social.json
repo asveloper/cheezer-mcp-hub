@@ -1,0 +1,10 @@
+{
+  "name": "Maeve Social",
+  "description": "Planning, scheduling, media, analytics, and social publishing.",
+  "publisher": "Maeve Social",
+  "repository": "https://github.com/maevesocial/maeve-agent",
+  "url": "https://api.maevesocial.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

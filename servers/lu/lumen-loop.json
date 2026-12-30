@@ -1,0 +1,10 @@
+{
+  "name": "Lumen Loop",
+  "description": "Look up projects, news and funding around the Stellar network on Lumen Loop. It only reads.",
+  "publisher": "Lumen Loop",
+  "website": "https://lumenloop.com/",
+  "url": "https://mcp.lumenloop.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

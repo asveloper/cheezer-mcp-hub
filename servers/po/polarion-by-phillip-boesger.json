@@ -1,0 +1,53 @@
+{
+  "name": "Polarion by Phillip Boesger",
+  "description": "Read and edit requirements, documents, work items and test runs in Siemens Polarion.",
+  "publisher": "Phillip Boesger",
+  "repository": "https://github.com/phillipboesger/polarion-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_base_url",
+      "label": "Polarion REST address",
+      "hint": "Such as https://polarion.example.com/polarion/rest/v1, of Polarion 2512 or newer. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "API_BASE_URL"
+    },
+    {
+      "id": "bearer_token",
+      "label": "Polarion access token",
+      "hint": "On your user page in Polarion, under Personal access token. An administrator has to allow them.",
+      "secret": true,
+      "in": "env",
+      "variable": "BEARER_TOKEN"
+    }
+  ],
+  "stars": 11,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "polarion-mcp",
+      "version": "1.12.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "polarion-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 85803008
+  },
+  "tools": [
+    {
+      "name": "search",
+      "title": "Search Polarion operations",
+      "description": "Find Polarion operations by keyword and get their TypeScript declarations for use inside execute. Returns at most limit matches (default 8, maximum 25). Use offset for paging and detail with…",
+      "readOnly": true
+    },
+    {
+      "name": "execute",
+      "title": "Run Polarion script",
+      "description": "Run JavaScript in an isolated sandbox. The only API is polarion. (args) (see search) and console.log. The code is the body of an async function: use await, return a JSON value. Limits: 60 s, 20 write…"
+    }
+  ]
+}

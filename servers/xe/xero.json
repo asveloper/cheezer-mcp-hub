@@ -1,0 +1,11 @@
+{
+  "name": "Xero",
+  "description": "Look up invoices, bills, contacts and financial reports in Xero.",
+  "publisher": "Xero",
+  "website": "https://www.xero.com/",
+  "url": "https://mcp.xero.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

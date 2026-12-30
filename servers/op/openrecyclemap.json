@@ -1,0 +1,12 @@
+{
+  "name": "OpenRecycleMap",
+  "description": "Find where to recycle glass, paper, batteries and other waste near a place.",
+  "publisher": "OpenRecycleMap",
+  "website": "https://openrecyclemap.org/",
+  "repository": "https://github.com/openrecyclemap/openrecyclemap-mcp",
+  "url": "https://openrecyclemap.org/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OpenRecycleMap — Global Recycling Points. Find recycling containers and centres worldwide across 18 waste fractions (OpenStreetMap ODbL 1.0)."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Adobe for Developers",
+  "description": "Manage projects, API access and keys in the Adobe Developer Console and search Adobe's docs.",
+  "publisher": "Adobe",
+  "website": "https://adobe.io/",
+  "url": "https://adp-connector.adobe.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Podgist",
+  "description": "Search podcast transcripts and get answers that name the episode and minute.",
+  "publisher": "Podgist",
+  "website": "https://www.podgist.com/api-docs",
+  "url": "https://api.podgist.com/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Podgist API key",
+      "hint": "Podgist API key. Optional: lookups (podcasts, episodes, feeds) are free.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Podgist. Search, ask and order podcast transcripts; answers cite the episode and minute."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Syfrah",
+  "description": "Search more than 570,000 clinical trials by illness, drug, sponsor or place in Syfrah.",
+  "publisher": "Syfrah",
+  "website": "https://syfrah.com/",
+  "url": "https://mcp.syfrah.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

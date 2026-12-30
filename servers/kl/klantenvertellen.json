@@ -1,0 +1,11 @@
+{
+  "name": "Klantenvertellen",
+  "description": "Read and answer reviews of your company at Klantenvertellen in the Netherlands.",
+  "publisher": "Klantenvertellen",
+  "website": "https://klantenvertellen.nl/",
+  "url": "https://mcp.klantenvertellen.nl/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

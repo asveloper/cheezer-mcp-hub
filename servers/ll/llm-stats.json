@@ -1,0 +1,11 @@
+{
+  "name": "LLM Stats",
+  "description": "Compare over 300 language models by ability, speed and price on LLM Stats.",
+  "publisher": "LLM Stats",
+  "website": "https://llm-stats.com/",
+  "url": "https://mcp.llm-stats.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

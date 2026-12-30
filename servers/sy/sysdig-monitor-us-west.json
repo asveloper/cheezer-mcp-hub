@@ -1,0 +1,11 @@
+{
+  "name": "Sysdig Monitor US West",
+  "description": "See how your cloud servers and containers are doing in Sysdig Monitor, region US West.",
+  "publisher": "Sysdig",
+  "website": "https://sysdig.com/",
+  "url": "https://us2.app.sysdig.com/mcp/monitor",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

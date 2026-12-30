@@ -1,0 +1,11 @@
+{
+  "name": "FlightSeatMap",
+  "description": "Seat maps, seat ratings, traveller reviews and seat alerts for 150+ airlines.",
+  "publisher": "FlightSeatMap",
+  "website": "https://flightseatmap.com/",
+  "repository": "https://github.com/FlightSeatmap/mcp",
+  "url": "https://mcp.flightseatmap.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

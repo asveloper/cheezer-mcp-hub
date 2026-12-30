@@ -1,0 +1,23 @@
+{
+  "name": "Statistics of the World",
+  "description": "Compare 217 countries by over 330 official figures, such as those of the IMF and World Bank.",
+  "publisher": "Statistics of the World",
+  "website": "https://statisticsoftheworld.com/",
+  "url": "https://statisticsoftheworld.com/api/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Statistics of the World API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Statistics of the World. 330+ indicators for 217 countries from the IMF, World Bank, WHO and national statistics offices."
+}

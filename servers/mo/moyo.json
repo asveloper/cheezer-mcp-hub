@@ -1,0 +1,12 @@
+{
+  "name": "Moyo",
+  "description": "Compare phone plans, internet and used phone prices in South Korea.",
+  "publisher": "Moyo",
+  "website": "https://www.moyoplan.com/",
+  "url": "https://api.moyoplan.com/open-api/mcp/public",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Moyo Public. 모요 공식 공개 MCP. 로그인 없이 알뜰폰 요금제·인터넷·렌탈·휴대폰·중고폰 매입가를 찾고 견주고 신청 주소를 받습니다"
+}

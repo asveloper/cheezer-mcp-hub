@@ -1,0 +1,12 @@
+{
+  "name": "Scribbl",
+  "description": "Search meeting notes, clips and action items in Scribbl.",
+  "publisher": "Scribbl",
+  "website": "https://scribbl.co/",
+  "url": "https://backend.scribbl.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Scribbl. Bot-free AI meeting notes, clips, action items, collections, automations & semantic search via MCP.. meeting notes, transcription"
+}

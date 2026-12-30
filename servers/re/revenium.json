@@ -1,0 +1,10 @@
+{
+  "name": "Revenium",
+  "description": "See what your company spends on language models and other paid services, and on what, in Revenium.",
+  "publisher": "Revenium",
+  "website": "https://revenium.ai/",
+  "url": "https://mcp.revenium.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Katana Screener",
+  "description": "Screen every listed company in Japan by financials, custom formulas, and annual report text.",
+  "publisher": "3Ryoto3",
+  "website": "https://katanascreener.com/",
+  "repository": "https://github.com/3Ryoto3/katana-mcp",
+  "url": "https://mcp.katanascreener.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

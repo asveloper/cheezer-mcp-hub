@@ -1,0 +1,11 @@
+{
+  "name": "HTTPfy network & DNS tools",
+  "description": "Free DNS, SPF/DKIM/DMARC, TLS, HTTP headers, WHOIS, IP/geo, blocklist, ping and port checks. No key.",
+  "publisher": "cloudaidnet",
+  "website": "https://httpfy.io/agents",
+  "repository": "https://github.com/cloudaidnet/httpfy.io",
+  "url": "https://httpfy.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1
+}

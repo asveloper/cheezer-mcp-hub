@@ -1,0 +1,12 @@
+{
+  "name": "plat.plus",
+  "description": "Read your courses, tasks, lessons and messages from plat.plus in the chat. It only reads.",
+  "publisher": "plat.plus",
+  "website": "https://plat.plus/",
+  "repository": "https://github.com/plat-plus/mcp",
+  "url": "https://plat.plus/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "plat.plus. Read your plat.plus courses, tasks, course pages, sessions, files and messages. Read-only."
+}

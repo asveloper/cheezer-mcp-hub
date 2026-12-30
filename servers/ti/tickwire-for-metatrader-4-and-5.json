@@ -1,0 +1,11 @@
+{
+  "name": "Tickwire for MetaTrader 4 and 5",
+  "description": "Hosted MetaTrader MT4/MT5 with REST, WebSocket, idempotent orders and a free sandbox.",
+  "publisher": "Desmath3",
+  "website": "https://tickwire.io/",
+  "repository": "https://github.com/Desmath3/metatrader-mcp",
+  "url": "https://api.tickwire.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 4
+}

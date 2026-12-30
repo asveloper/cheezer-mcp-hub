@@ -1,0 +1,10 @@
+{
+  "name": "PeerPanda",
+  "description": "Follow what your competitors do in PeerPanda. It only reads.",
+  "publisher": "PeerPanda",
+  "website": "https://getpeerpanda.com/",
+  "url": "https://mcp.getpeerpanda.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

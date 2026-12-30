@@ -1,0 +1,23 @@
+{
+  "name": "testRigor",
+  "description": "Manage test suites, run tests and read the results in testRigor.",
+  "publisher": "testRigor",
+  "website": "https://testrigor.com/",
+  "url": "https://api2.testrigor.com/api/v1/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "testRigor API key",
+      "hint": "Your testRigor Personal Access Token (PAT). Generate one at app.testrigor.com, API Tokens option on user menu.",
+      "secret": true,
+      "in": "header",
+      "header": "personal-access-token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Manage test suites, run tests, view results, and automate QA workflows via AI with testRigor."
+}

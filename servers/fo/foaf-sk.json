@@ -1,0 +1,10 @@
+{
+  "name": "foaf.sk",
+  "description": "Look up companies in Slovakia, the people behind them and their yearly figures on foaf.sk.",
+  "publisher": "foaf.sk",
+  "website": "https://foaf.sk/",
+  "url": "https://mcp.foaf.sk/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SOCRadar",
+  "description": "Ask about the threats from the internet that SOCRadar found against your company.",
+  "publisher": "SOCRadar",
+  "website": "https://socradar.com/",
+  "url": "https://mcp.socradar.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

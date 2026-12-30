@@ -1,0 +1,10 @@
+{
+  "name": "easyWerkstatt",
+  "description": "Look up the customers, vehicles and invoices of your car repair shop in easyWerkstatt.",
+  "publisher": "easyWerkstatt",
+  "website": "https://easywerkstatt.com/",
+  "url": "https://mcp.easywerkstatt.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

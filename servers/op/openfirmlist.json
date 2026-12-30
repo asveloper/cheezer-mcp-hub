@@ -1,0 +1,11 @@
+{
+  "name": "OpenFirmList",
+  "description": "Look for factories, suppliers or buyers of a product worldwide, also by customs code.",
+  "publisher": "OpenFirmList",
+  "website": "https://openfirmlist.com/developers",
+  "url": "https://openfirmlist.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenFirmList. Find manufacturers, suppliers and potential buyers worldwide by product, place, sector and HS code."
+}

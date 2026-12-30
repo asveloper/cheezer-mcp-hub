@@ -1,0 +1,11 @@
+{
+  "name": "Dex",
+  "description": "Keep up with the people you know in Dex: contacts, notes and reminders to get in touch.",
+  "publisher": "Dex",
+  "website": "https://getdex.com/",
+  "url": "https://mcp.getdex.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

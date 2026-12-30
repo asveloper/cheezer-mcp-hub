@@ -1,0 +1,11 @@
+{
+  "name": "Uberdesigner",
+  "description": "Take a design template, or describe your product, and have it built.",
+  "publisher": "seanaiux",
+  "website": "https://uberdesigner.ai/",
+  "repository": "https://github.com/seanaiux/uberdesigner-skills",
+  "url": "https://uberdesigner.ai/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 4
+}

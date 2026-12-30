@@ -1,0 +1,10 @@
+{
+  "name": "BigGeo",
+  "description": "Work with maps and data about places in BigGeo: datasets, borders and addresses.",
+  "publisher": "BigGeo",
+  "website": "https://biggeo.com/",
+  "url": "https://mcp.biggeo.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

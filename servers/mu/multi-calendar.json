@@ -1,0 +1,11 @@
+{
+  "name": "Multi Calendar",
+  "description": "Outlook.com, Microsoft 365, Google, iCloud, Yahoo, AOL, CalDAV: free time, events, bookings, polls.",
+  "publisher": "lumman-lab",
+  "website": "https://lumman.co/",
+  "repository": "https://github.com/lumman-lab/multi-calendar",
+  "url": "https://calendar.lumman.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

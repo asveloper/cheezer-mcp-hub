@@ -1,0 +1,11 @@
+{
+  "name": "Cerebrium Docs",
+  "description": "Search the Cerebrium docs: deployment, cerebrium.toml, hardware, endpoints. Also sends feedback.",
+  "publisher": "CerebriumAI",
+  "website": "https://cerebrium.ai/docs",
+  "repository": "https://github.com/CerebriumAI/cerebrium-skills",
+  "url": "https://cerebrium.ai/docs/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

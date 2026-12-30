@@ -1,0 +1,11 @@
+{
+  "name": "ServiceM8",
+  "description": "Keep track of the jobs, clients and quotes of your trade business in ServiceM8.",
+  "publisher": "ServiceM8",
+  "website": "https://servicem8.com/",
+  "url": "https://api.servicem8.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

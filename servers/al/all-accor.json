@@ -1,0 +1,12 @@
+{
+  "name": "ALL Accor",
+  "description": "Search Accor hotels worldwide, compare rooms and rates and go on to book.",
+  "publisher": "Accor",
+  "website": "https://all.accor.com/",
+  "url": "https://mcp.dams.aws.accor.com/green/v1/mcp/apps",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "travel, booking, trips"
+}

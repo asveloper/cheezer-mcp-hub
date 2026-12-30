@@ -1,0 +1,10 @@
+{
+  "name": "MoodTrue",
+  "description": "Find Spotify playlists that fit your mood with MoodTrue.",
+  "publisher": "MoodTrue",
+  "website": "https://moodtrue.com/",
+  "url": "https://mcp.moodtrue.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Journeyfront",
+  "description": "Keep track of people who apply at your call centre and of their tests in Journeyfront.",
+  "publisher": "Journeyfront",
+  "website": "https://journeyfront.com/",
+  "url": "https://mcp.journeyfront.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

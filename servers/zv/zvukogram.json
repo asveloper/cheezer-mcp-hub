@@ -1,0 +1,25 @@
+{
+  "name": "Zvukogram",
+  "description": "Search over 83,000 sound effects and 30,000 music tracks on Zvukogram.",
+  "publisher": "Zvukogram",
+  "website": "https://zvukogram.com/",
+  "repository": "https://github.com/zvukogramcom/zvukogram-mcp",
+  "url": "https://zvukogram.com/mcp/",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Zvukogram API key",
+      "hint": "Zvukogram profile API key (zvukogram.com/profile) for daily Free (50 SFX + 20 music searches & downloads/day) and Pro / Pro+ / Studio quotas. Omit for guest trial access (50 SFX + 20 music).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Zvukogram Audio Search. Semantic & acoustic search across 83.7k+ SFX, 30.6k+ music tracks & 4.2k+ moments with mix hints."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Porkbun (official)",
+  "description": "Domains, DNS, SSL, hosting and Cloudflare via the Porkbun API.",
+  "publisher": "oborseth",
+  "website": "https://porkbun.com/",
+  "repository": "https://github.com/oborseth/Porkbun-MCP",
+  "url": "https://mcp.porkbun.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 39
+}

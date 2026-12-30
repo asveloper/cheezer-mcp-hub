@@ -1,0 +1,12 @@
+{
+  "name": "Runbear",
+  "description": "Set up a helper for your team in Slack with Runbear and choose its apps and times.",
+  "publisher": "Runbear",
+  "website": "https://docs.runbear.io/",
+  "url": "https://api.runbear.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Runbear. Create and manage Runbear team AI agents, their apps, triggers, and schedules, and deploy to Slack."
+}

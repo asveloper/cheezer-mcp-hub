@@ -1,0 +1,10 @@
+{
+  "name": "song.so",
+  "description": "Look after the link pages of your music releases on song.so.",
+  "publisher": "song.so",
+  "website": "https://song.so/",
+  "url": "https://mcp.song.so/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

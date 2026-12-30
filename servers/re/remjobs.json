@@ -1,0 +1,11 @@
+{
+  "name": "RemJobs",
+  "description": "Find startups worldwide by city, industry and remote work with open roles.",
+  "publisher": "RemJobs",
+  "website": "https://www.remjobs.works/",
+  "url": "https://www.remjobs.works/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RemJobs. Find startups worldwide by city, industry, remote hiring or YC batch, with founders and open roles."
+}

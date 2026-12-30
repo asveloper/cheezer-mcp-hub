@@ -1,0 +1,10 @@
+{
+  "name": "DigitalRoute UsageCloud",
+  "description": "Work with the usage data by which your company bills its customers, in UsageCloud.",
+  "publisher": "DigitalRoute",
+  "website": "https://digitalroute.io/",
+  "url": "https://mcp.digitalroute.io/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

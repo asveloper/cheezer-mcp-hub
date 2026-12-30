@@ -1,0 +1,11 @@
+{
+  "name": "Watchtower",
+  "description": "Watches reliability, change safety, security and cloud cost across your code and clouds.",
+  "publisher": "cerebrixos-org",
+  "website": "https://watchtower.cerebrixos.com/",
+  "repository": "https://github.com/cerebrixos-org/brand-mcp-servers",
+  "url": "https://watchtower.cerebrixos.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

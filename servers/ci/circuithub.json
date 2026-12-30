@@ -1,0 +1,11 @@
+{
+  "name": "CircuitHub",
+  "description": "Order finished circuit boards at CircuitHub, check your design and follow your orders.",
+  "publisher": "CircuitHub",
+  "website": "https://circuithub.com/",
+  "url": "https://mcp.circuithub.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

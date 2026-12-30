@@ -1,0 +1,21 @@
+{
+  "name": "Logz.io (other regions)",
+  "description": "Logz.io outside the U.S.: search logs, metrics and traces of your systems.",
+  "publisher": "Logz.io",
+  "website": "https://logz.io/",
+  "url": "https://api-{region}.logz.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "Logz.io region",
+      "hint": "eu, uk, au, ca or jp: the part after app- in the address of your Logz.io.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

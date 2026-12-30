@@ -1,0 +1,11 @@
+{
+  "name": "Jobo Job Search",
+  "description": "Search a live index of millions of open jobs from employer career sites and 200+ ATS platforms.",
+  "publisher": "JoboAI",
+  "website": "https://jobo.world/",
+  "repository": "https://github.com/JoboAI/jobo-mcp",
+  "url": "https://jobs-mcp.jobo.world/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CompanyData.dk",
+  "description": "Look up Danish companies: yearly accounts, owners and changes.",
+  "publisher": "CompanyData.dk",
+  "website": "https://companydata.dk/",
+  "url": "https://api.companydata.dk/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CompanyData.dk. Danish company registry (CVR): company search, financials, ownership, beneficial owners and more."
+}

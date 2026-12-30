@@ -1,0 +1,12 @@
+{
+  "name": "Imagera",
+  "description": "Generate and edit images, video, voice and music, and upscale media on Imagera credits.",
+  "publisher": "alexadams6ix",
+  "website": "https://imagera.ai/",
+  "repository": "https://github.com/alexadams6ix/imagera-skills",
+  "url": "https://mcp.imagera.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "aliases": ["imagera"],
+  "stars": 2
+}

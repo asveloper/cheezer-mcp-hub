@@ -1,0 +1,13 @@
+{
+  "name": "Cryptopolitan",
+  "description": "Read and search crypto news, analysis and price outlooks of Cryptopolitan.",
+  "publisher": "Cryptopolitan",
+  "website": "https://cryptopolitan.com/",
+  "repository": "https://github.com/4dmrkey/cryptopolitan-mcp",
+  "url": "https://agent.cryptopolitan.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Cryptopolitan MCP. Real-time crypto news, analysis, and price predictions for AI agents via MCP."
+}

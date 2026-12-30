@@ -1,0 +1,12 @@
+{
+  "name": "Chat Thing",
+  "description": "Build and manage chatbots for customer support in Chat Thing.",
+  "publisher": "Chat Thing",
+  "website": "https://chatthing.ai/",
+  "url": "https://app.chatthing.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Chat Thing. Build and manage AI-native customer support agents from Claude or any MCP client."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "The Hog",
+  "description": "Collect data on companies, people at work and social posts with The Hog.",
+  "publisher": "The Hog",
+  "website": "https://thehog.ai/",
+  "url": "https://mcp.thehog.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

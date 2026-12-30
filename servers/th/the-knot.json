@@ -1,0 +1,11 @@
+{
+  "name": "The Knot",
+  "description": "Find vendors for your wedding on The Knot, read reviews and write to them.",
+  "publisher": "The Knot Worldwide",
+  "website": "https://theknot.com/",
+  "url": "https://mcp.theknot.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6
+}

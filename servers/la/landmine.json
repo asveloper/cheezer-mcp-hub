@@ -1,0 +1,12 @@
+{
+  "name": "landmine",
+  "description": "Find known bugs in the exact versions of the npm and PyPI packages you use, and ways around them.",
+  "publisher": "landmine",
+  "website": "https://landmine.tech/",
+  "repository": "https://github.com/devanshranjan10/landmines",
+  "url": "https://landmine.tech/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "landmine. Known open GitHub issues in exact npm and PyPI versions, with workarounds, for coding agents."
+}

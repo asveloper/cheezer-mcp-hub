@@ -1,0 +1,13 @@
+{
+  "name": "CheckFlow",
+  "description": "Work through checklists in CheckFlow, tick off steps and make templates for what you do often.",
+  "publisher": "CheckFlow",
+  "website": "https://docs.checkflow.io/",
+  "repository": "https://github.com/checkflowio/checkflow-mcp",
+  "url": "https://api.checkflow.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CheckFlow. Run checklists, complete tasks and build process templates in your CheckFlow workspace."
+}

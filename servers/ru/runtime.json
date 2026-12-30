@@ -1,0 +1,11 @@
+{
+  "name": "Runtime",
+  "description": "Build, edit and publish websites with their CMS content, brand and company knowledge.",
+  "publisher": "codeandwander",
+  "website": "https://tryruntime.com/",
+  "repository": "https://github.com/codeandwander/runtime-plugins",
+  "url": "https://app.tryruntime.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

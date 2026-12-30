@@ -1,0 +1,23 @@
+{
+  "name": "VergeCommon",
+  "description": "Start and run a neighborhood conservation co-op: public co-ops, pooling drafts, woodland checks.",
+  "publisher": "jdhart81",
+  "website": "https://vergecommon.com/",
+  "repository": "https://github.com/jdhart81/viridis-agent-fleet",
+  "url": "https://vergecommon.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it, the five public discovery and planning tools work, rate limited.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

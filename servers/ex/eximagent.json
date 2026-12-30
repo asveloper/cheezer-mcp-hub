@@ -1,0 +1,12 @@
+{
+  "name": "EximAgent",
+  "description": "Find buyers abroad, customs codes and tariffs, and check companies against sanctions lists.",
+  "publisher": "EximAgent",
+  "website": "https://eximagent.ai/",
+  "repository": "https://github.com/EximAgent/cursor-plugin",
+  "url": "https://mcp.eximagent.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "EximAgent. HS codes, tariffs, OFAC screening and buyer search from customs shipment records."
+}

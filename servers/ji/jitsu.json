@@ -1,0 +1,13 @@
+{
+  "name": "Jitsu",
+  "description": "Collect data on what people do in your app or website and send it to your databases with Jitsu.",
+  "publisher": "Jitsu",
+  "website": "https://jitsu.com/",
+  "repository": "https://github.com/jitsucom/jitsu",
+  "url": "https://use.jitsu.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Jitsu. Manage Jitsu data pipelines: destinations, streams, connections, functions, live events."
+}

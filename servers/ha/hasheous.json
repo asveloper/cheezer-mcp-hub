@@ -1,0 +1,10 @@
+{
+  "name": "Hasheous",
+  "description": "Search a database of games and find out by its checksum which game a file is.",
+  "publisher": "Hasheous",
+  "website": "https://hasheous.org/",
+  "url": "https://hasheous.org/api/v1/Mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true
+}

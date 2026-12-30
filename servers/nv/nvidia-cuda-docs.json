@@ -1,0 +1,12 @@
+{
+  "name": "NVIDIA CUDA Docs",
+  "description": "Search NVIDIA's CUDA documentation and code samples.",
+  "publisher": "NVIDIA",
+  "website": "https://developer.nvidia.com/nsight-ai",
+  "url": "https://api.copilot.nsight.ngc.nvidia.com/mcp/cuda-docs",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "NVIDIA CUDA Docs. Search NVIDIA CUDA documentation and code samples from AI coding agents."
+}

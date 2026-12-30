@@ -1,0 +1,12 @@
+{
+  "name": "Common Elements",
+  "description": "Look up U.S. homeowner associations, their records and licenses, and the state laws.",
+  "publisher": "Common Elements",
+  "website": "https://commonelements.com/",
+  "repository": "https://github.com/CommonElements/common-elements-claude-plugins",
+  "url": "https://commonelements.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Common Elements. Community association records, statutes, licenses, RFPs and the change feed. OAuth or API key."
+}

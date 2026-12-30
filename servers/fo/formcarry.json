@@ -1,0 +1,12 @@
+{
+  "name": "formcarry",
+  "description": "Let formcarry take in the forms on your website, answer senders and show what they wrote.",
+  "publisher": "formcarry",
+  "website": "https://formcarry.com/",
+  "url": "https://mcp.formcarry.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "formcarry. Set up form handling for your site (email alerts, auto replies, webhooks) and query submissions."
+}

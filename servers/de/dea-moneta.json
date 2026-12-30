@@ -1,0 +1,11 @@
+{
+  "name": "Dea Moneta",
+  "description": "Search coin auctions, their lots and books about coins. It only reads.",
+  "publisher": "Dea Moneta",
+  "website": "https://www.deamoneta.com/ai",
+  "url": "https://api.deamoneta.com/mcp/public",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Dea Moneta. Search active numismatic auctions, coin lots and specialist books. Read-only, no login."
+}

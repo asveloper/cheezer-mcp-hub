@@ -1,0 +1,12 @@
+{
+  "name": "Sling",
+  "description": "Work with the data pipelines of your Sling projects.",
+  "publisher": "Sling",
+  "website": "https://slingdata.io/platform",
+  "repository": "https://github.com/slingdata-io/sling-cli",
+  "url": "https://api.slingdata.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Sling Platform. Hosted Sling Platform MCP over HTTP with OAuth. No install: connect an AI app to Sling projects."
+}

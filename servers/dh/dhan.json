@@ -1,0 +1,11 @@
+{
+  "name": "Dhan",
+  "description": "See your shares, funds, orders and market prices at the Indian broker Dhan.",
+  "publisher": "Dhan",
+  "website": "https://dhan.co/",
+  "url": "https://mcp.dhan.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AiLinkAny",
+  "description": "Control your authorized Windows computers via OAuth: files, shell, apps, and task status.",
+  "publisher": "AiLinkAny",
+  "website": "https://ailinkany.com/",
+  "repository": "https://github.com/AiLinkAnyCom/ailinkany",
+  "url": "https://mcp.ailinkany.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

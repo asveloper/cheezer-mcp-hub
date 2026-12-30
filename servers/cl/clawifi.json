@@ -1,0 +1,11 @@
+{
+  "name": "Clawifi",
+  "description": "Web search and page reading: search, read, map, crawl and extract, with sources.",
+  "publisher": "ReARCLabs",
+  "website": "https://clawifi.dev/",
+  "repository": "https://github.com/ReARCLabs/clawifi-mcp",
+  "url": "https://api.clawifi.dev/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

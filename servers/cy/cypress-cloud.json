@@ -1,0 +1,13 @@
+{
+  "name": "Cypress Cloud",
+  "description": "Look into test results and accessibility reports in Cypress Cloud.",
+  "publisher": "Cypress",
+  "website": "https://cypress.io/",
+  "repository": "https://github.com/cypress-io/ai-toolkit",
+  "url": "https://mcp.cypress.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Cypress Cloud MCP. Direct access to Cypress tests results and accessibility reports in your AI workflow."
+}

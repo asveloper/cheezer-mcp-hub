@@ -1,0 +1,12 @@
+{
+  "name": "disclose.io Lookup",
+  "description": "Find out whom to tell when you find a security hole in a website, package or code project.",
+  "publisher": "disclose.io",
+  "website": "https://lookup.disclose.io/",
+  "url": "https://lookup.disclose.io/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "disclose.io Lookup — Security Contacts. Find a security contact or vulnerability disclosure policy for a domain, package or repo. No key."
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Terz",
+  "description": "See how often the npm packages you look after were downloaded by day, week and month.",
+  "publisher": "terzdev",
+  "repository": "https://github.com/terzdev/terz-plugin",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "terzdev/terz-plugin",
+      "commit": "2e596dd74afa57c92e416cd854dd1bb3996af7ce",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["server/terz-mcp.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 110592
+  },
+  "tools": [
+    {
+      "name": "terz_check_package",
+      "title": "Check npm downloads",
+      "description": "Send one public package name to api.npmjs.org for daily, weekly and monthly download counts. Use only for packages you maintain or are authorized to measure. Never send private names.",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "XCortex",
+  "description": "Plan your days in XCortex: add tasks, move them, tick them off and follow your goals.",
+  "publisher": "XCortex",
+  "website": "https://xcortex.com/connect",
+  "repository": "https://github.com/xcortex-app/xcortex-mcp",
+  "url": "https://xcortex.com/mcp/connect",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "XCortex. Your AI planner: add, find, move and complete tasks, plan your days and track goals."
+}

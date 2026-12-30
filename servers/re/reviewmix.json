@@ -1,0 +1,11 @@
+{
+  "name": "ReviewMix",
+  "description": "Read and answer the Google reviews of your business in ReviewMix.",
+  "publisher": "ReviewMix",
+  "website": "https://reviewmix.eu/",
+  "url": "https://mcp.reviewmix.eu/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ReviewMix. Google reviews, testimonials and private feedback in your AI assistant. Reply to reviews if allowed."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "vox.ai",
+  "description": "Work with the phone helpers that take and make calls for your company in vox.ai from South Korea.",
+  "publisher": "vox.ai",
+  "website": "https://tryvox.co/",
+  "url": "https://mcp.tryvox.co/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Corma",
+  "description": "See which software your company uses, who may use it and what it costs, in Corma.",
+  "publisher": "Corma",
+  "website": "https://corma.io/",
+  "url": "https://mcp.corma.io/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

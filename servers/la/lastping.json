@@ -1,0 +1,12 @@
+{
+  "name": "LastPing",
+  "description": "Get an alert when a cron job, build or helper of yours fails or never starts, with LastPing.",
+  "publisher": "LastPing",
+  "website": "https://lastping.dev/agents/",
+  "repository": "https://github.com/lastping-dev/lastping-app",
+  "url": "https://mcp.lastping.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LastPing. AI agent monitoring: alerts when your agents fail, stall or need you"
+}

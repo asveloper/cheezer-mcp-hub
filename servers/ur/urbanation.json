@@ -1,0 +1,12 @@
+{
+  "name": "Urbanation",
+  "description": "See figures on new flats for sale and for rent in the Toronto area from Urbanation. It only reads.",
+  "publisher": "Urbanation",
+  "website": "https://urbanation.ca/",
+  "url": "https://mcp.urbanation.ca/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "real estate, property"
+}

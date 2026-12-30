@@ -1,0 +1,12 @@
+{
+  "name": "TakeMeUp.cv",
+  "description": "Write your CV in one of 14 languages, the way each country wants it, with a cover letter.",
+  "publisher": "TakeMeUp.cv",
+  "website": "https://takemeup.cv/",
+  "repository": "https://github.com/dsdev-d/takemeup-mcp",
+  "url": "https://takemeup.cv/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TakeMeUp.cv – CV & Resume Builder. CV & resume builder: country formats in 14 languages, ATS checks, cover letters, job tracker."
+}

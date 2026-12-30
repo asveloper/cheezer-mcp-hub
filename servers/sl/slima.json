@@ -1,0 +1,12 @@
+{
+  "name": "Slima",
+  "description": "Write your novel, keep its chapters in order and get feedback on them in Slima.",
+  "publisher": "Slima",
+  "website": "https://slima.ai/",
+  "repository": "https://github.com/slima-ai/slima-mcp",
+  "url": "https://mcp.slima.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MCP Server for Slima - AI Writing IDE for Novel Authors with AI Beta Reader."
+}

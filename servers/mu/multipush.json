@@ -1,0 +1,23 @@
+{
+  "name": "MultiPush",
+  "description": "Plan posts for 8 networks, look over prepared answers and see how the posts did, with MultiPush.",
+  "publisher": "MultiPush",
+  "website": "https://multi-push.com/",
+  "repository": "https://github.com/eugene-kyrychenko/multipush-skills",
+  "url": "https://multi-push.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MultiPush API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "MultiPush. Schedule posts to Facebook, Instagram, X, Threads, LinkedIn and Bluesky, and answer reply drafts."
+}

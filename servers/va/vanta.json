@@ -1,0 +1,11 @@
+{
+  "name": "Vanta",
+  "description": "Check controls, tests, documents and risks for SOC 2, ISO 27001 and others in Vanta.",
+  "publisher": "Vanta",
+  "website": "https://www.vanta.com/",
+  "url": "https://mcp.vanta.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

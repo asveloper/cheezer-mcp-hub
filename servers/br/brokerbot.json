@@ -1,0 +1,10 @@
+{
+  "name": "BrokerBot",
+  "description": "Work with BrokerBot, which does office work and checks the rules for real estate brokers.",
+  "publisher": "BrokerBot",
+  "website": "https://brokerbot.ai/",
+  "url": "https://mcp.brokerbot.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

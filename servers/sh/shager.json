@@ -1,0 +1,11 @@
+{
+  "name": "Shager",
+  "description": "Schedule posts and videos to many social accounts at once, with a tracked link for each account.",
+  "publisher": "Shager",
+  "website": "https://shager.ai/en/agents",
+  "repository": "https://github.com/shagerai/shager-mcp",
+  "url": "https://app.shager.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

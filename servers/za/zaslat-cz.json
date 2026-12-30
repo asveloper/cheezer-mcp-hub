@@ -1,0 +1,10 @@
+{
+  "name": "Zaslat.cz",
+  "description": "Compare prices for sending parcels from the Czech Republic and track them with Zaslat.cz.",
+  "publisher": "Zaslat.cz",
+  "website": "https://zaslat.cz/",
+  "url": "https://mcp.zaslat.cz/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

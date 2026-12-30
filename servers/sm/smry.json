@@ -1,0 +1,13 @@
+{
+  "name": "smry",
+  "description": "Read web articles and keep them with notes, highlights and feeds in smry.",
+  "publisher": "smry",
+  "website": "https://r.smry.ai/",
+  "repository": "https://github.com/mrmps/SMRY",
+  "url": "https://api.smry.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "smry Product. Read public sources and manage a smry library, feeds, notes, highlights, files, and page monitors."
+}

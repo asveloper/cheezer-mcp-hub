@@ -1,0 +1,10 @@
+{
+  "name": "ReceitaWS",
+  "description": "Check a Brazilian company number (CNPJ) and get the link to the company's data at ReceitaWS.",
+  "publisher": "ReceitaWS",
+  "website": "https://receitaws.com.br/",
+  "url": "https://mcp.receitaws.com.br/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true
+}

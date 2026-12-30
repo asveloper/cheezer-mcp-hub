@@ -1,0 +1,11 @@
+{
+  "name": "PickedJobs",
+  "description": "Look through tech jobs chosen by people, get new ones by email and see what companies pay.",
+  "publisher": "PickedJobs",
+  "website": "https://pickedjobs.com/docs/agents",
+  "url": "https://pickedjobs.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PickedJobs. Search curated tech jobs, save searches with email alerts, check new jobs, company and pay stats."
+}

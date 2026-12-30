@@ -1,0 +1,11 @@
+{
+  "name": "Cloverly",
+  "description": "Look up the carbon credits, requests and deals of your climate projects in Cloverly. It only reads.",
+  "publisher": "Cloverly",
+  "website": "https://cloverly.com/",
+  "url": "https://mcp.cloverly.com/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

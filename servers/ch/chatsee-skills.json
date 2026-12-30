@@ -1,0 +1,10 @@
+{
+  "name": "Chatsee Skills",
+  "description": "Monitor your AI agent with ChatSee and fix its failures, prompt-level and code-level, from your coding agent: telemetry setup, Guardian queries, remediations and account sign-up, structural code fixes. No ChatSee account yet?",
+  "publisher": "Chatsee",
+  "repository": "https://github.com/ChatSee/chatsee-skills",
+  "url": "https://app.chatsee.ai/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 12
+}

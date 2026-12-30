@@ -1,0 +1,11 @@
+{
+  "name": "OCaml Packages",
+  "description": "Look up packages of the language OCaml: their versions, docs, changes and dependencies.",
+  "publisher": "OCaml",
+  "website": "https://ocaml.org/",
+  "url": "https://ocaml.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4
+}

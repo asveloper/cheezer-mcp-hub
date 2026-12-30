@@ -1,0 +1,11 @@
+{
+  "name": "Comms",
+  "description": "Send and receive iMessage, RCS and SMS from US phone numbers: inbox, contacts, AI agents, lines.",
+  "publisher": "Osis-AI-LLC",
+  "website": "https://comms.osis.co/",
+  "repository": "https://github.com/Osis-AI-LLC/comms-plugins",
+  "url": "https://comms.osis.co/api/v1/comms/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

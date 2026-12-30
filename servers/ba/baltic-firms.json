@@ -1,0 +1,22 @@
+{
+  "name": "Baltic Firms",
+  "description": "Companies of Lithuania, Latvia and Estonia from official registers: profiles, finances, notices.",
+  "publisher": "vjvasiljev",
+  "website": "https://www.balticfirms.eu/en/developers",
+  "repository": "https://github.com/vjvasiljev/balticfirms-mcp",
+  "url": "https://www.balticfirms.eu/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "balticfirms_api_key",
+      "label": "Baltic Firms API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

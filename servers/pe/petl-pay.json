@@ -1,0 +1,10 @@
+{
+  "name": "Petl Pay",
+  "description": "Pay subcontractors of your building firm in the UK and work out the CIS tax in Petl Pay.",
+  "publisher": "Petl Pay",
+  "website": "https://petlpay.com/",
+  "url": "https://mcp.petlpay.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

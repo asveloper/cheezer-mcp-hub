@@ -1,0 +1,11 @@
+{
+  "name": "BlinkPDF",
+  "description": "Make, fill, read and change PDF files with BlinkPDF.",
+  "publisher": "BlinkPDF",
+  "website": "https://blinkpdf.io/",
+  "url": "https://mcp.blinkpdf.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Render Markdown and LLM output into accessible PDF/UA-1 PDFs. No headless Chromium."
+}

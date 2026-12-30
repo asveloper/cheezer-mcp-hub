@@ -1,0 +1,23 @@
+{
+  "name": "CompressGIF",
+  "description": "Make GIF files smaller, down to the size you need.",
+  "publisher": "CompressGIF",
+  "website": "https://compressgif.net/",
+  "url": "https://compressgif.net/api/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CompressGIF API key",
+      "hint": "Create an API key at compressgif.net/settings/apikeys. API and MCP share credits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CompressGIF. Compress GIFs from HTTPS URLs, poll results, and check credits. Hosted MCP with API key auth."
+}

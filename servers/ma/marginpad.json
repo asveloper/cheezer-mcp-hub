@@ -1,0 +1,24 @@
+{
+  "name": "MarginPad",
+  "description": "Practice crypto futures with play money and follow live market data on MarginPad.",
+  "publisher": "MarginPad",
+  "website": "https://marginpad.io/",
+  "repository": "https://github.com/marginpad/sdk",
+  "url": "https://marginpad.io/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MarginPad API key",
+      "hint": "MarginPad Bot API key (mpb_...). Optional: without it the market-data tools work, the paper-trading tools need it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Free crypto-futures paper trading and live market data for AI agents. 31 tools; no key for data."
+}

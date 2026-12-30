@@ -1,0 +1,13 @@
+{
+  "name": "SportScore",
+  "description": "See live scores, tables and top scorers in football, basketball, cricket and tennis.",
+  "publisher": "SportScore",
+  "website": "https://sportscore.com/developers/",
+  "repository": "https://github.com/Backspace-me/sportscore-mcp",
+  "url": "https://mcp.sportscore.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SportScore. Live scores, standings, top scorers, brackets for football, basketball, cricket, tennis. Free API."
+}

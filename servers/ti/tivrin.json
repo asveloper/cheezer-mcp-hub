@@ -1,0 +1,13 @@
+{
+  "name": "Tivrin",
+  "description": "Search jobs in India and over 28 markets on Tivrin and see what a role usually pays.",
+  "publisher": "Tivrin",
+  "website": "https://tivrin.com/",
+  "repository": "https://github.com/tivrin/tivrin-mcp-server",
+  "url": "https://tivrin.com/mcp/public",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "aliases": ["tivrin"],
+  "reviewed": true,
+  "searchText": "Tivrin. AI job search, stated pay, blind shortlist & 1-click apply across 500,000+ roles & 28+ markets."
+}

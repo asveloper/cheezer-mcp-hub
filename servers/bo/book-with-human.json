@@ -1,0 +1,10 @@
+{
+  "name": "Book With Human",
+  "description": "Real human assistants call venues that do not offer online booking and lock in your slot.",
+  "publisher": "IRL-MCPs",
+  "repository": "https://github.com/IRL-MCPs/book-with-human-mcp",
+  "url": "https://bookwithhuman.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

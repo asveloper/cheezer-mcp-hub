@@ -1,0 +1,21 @@
+{
+  "name": "WaiverKit",
+  "description": "Look after the waivers your customers sign in WaiverKit, with templates and check-in.",
+  "publisher": "WaiverKit",
+  "website": "https://waiverkit.io/",
+  "url": "https://waiverkit.io/api/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "WaiverKit API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "WaiverKit. Official remote MCP server for WaiverKit waivers, templates, booking connections, and check-in."
+}

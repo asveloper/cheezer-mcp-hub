@@ -1,0 +1,11 @@
+{
+  "name": "DomaineDesNoms",
+  "description": "Look after your domains, DNS entries and mail at the French registrar DomaineDesNoms.",
+  "publisher": "DomaineDesNoms",
+  "website": "https://domainedesnoms.fr/",
+  "url": "https://mcp.domainedesnoms.fr/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

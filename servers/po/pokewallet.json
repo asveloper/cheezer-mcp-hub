@@ -1,0 +1,23 @@
+{
+  "name": "PokéWallet",
+  "description": "Look up prices and data of Pokémon, One Piece and other trading cards in PokéWallet.",
+  "publisher": "PokéWallet",
+  "website": "https://pokewallet.io/",
+  "repository": "https://github.com/pokewallet-lab/pokewallet-sdk",
+  "url": "https://mcp.pokewallet.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "PokéWallet API key",
+      "hint": "In your PokéWallet account. 1,000 requests a day cost nothing.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PokéWallet. Card prices and data for Pokémon, One Piece and 10 more TCGs, from TCGplayer and Cardmarket."
+}

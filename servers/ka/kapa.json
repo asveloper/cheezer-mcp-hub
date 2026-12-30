@@ -1,0 +1,10 @@
+{
+  "name": "Kapa",
+  "description": "Set up a Kapa project that answers questions from your docs, and inspect it.",
+  "publisher": "Kapa",
+  "repository": "https://github.com/kapa-ai/kapa-plugin",
+  "url": "https://mcp.kapa.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Shop Nobi",
+  "description": "Search products across online stores with Shop Nobi and get prices, availability, and merchant links.",
+  "publisher": "Locusive",
+  "repository": "https://github.com/Locusive/shop-nobi-gemini-extension",
+  "url": "https://api.nobi.ai/v1/shop/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0
+}

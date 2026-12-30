@@ -1,0 +1,10 @@
+{
+  "name": "Elefant",
+  "description": "Research law, verify citations and review documents with Elefant.",
+  "publisher": "elefantlegal",
+  "repository": "https://github.com/elefantlegal/elefant-agent-plugin",
+  "url": "https://mcp.elefant.legal/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

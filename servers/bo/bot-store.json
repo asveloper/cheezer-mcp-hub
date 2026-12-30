@@ -1,0 +1,10 @@
+{
+  "name": "Bot Store",
+  "description": "Find and open Grok Bot templates from bot.store, compare actual marketplace listings and prepare a user-chosen bot's checkout handoff. Use when the user names bot.store, chooses its marketplace or shares a bot.store URL.",
+  "publisher": "Humanleap",
+  "repository": "https://github.com/Humanleap/bot-store-agent-plugin",
+  "url": "https://bot.store/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

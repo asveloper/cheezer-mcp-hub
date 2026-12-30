@@ -1,0 +1,12 @@
+{
+  "name": "FlightByte",
+  "description": "Look up any flight by number and date and get its delays, gate changes and landing.",
+  "publisher": "FlightByte",
+  "website": "https://flightbyte.dev/docs/ai",
+  "repository": "https://github.com/flightbyte-dev/flightbyte-mcp",
+  "url": "https://mcp.flightbyte.dev/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FlightByte. Live flight status, flight watches with signed webhooks, and FlightByte docs search.. travel, booking, trips"
+}

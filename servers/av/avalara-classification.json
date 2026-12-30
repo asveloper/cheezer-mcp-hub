@@ -1,0 +1,13 @@
+{
+  "name": "Avalara Classification",
+  "description": "Find and check customs codes and tariffs for goods sold abroad with Avalara.",
+  "publisher": "Avalara",
+  "website": "https://developer.avalara.com/",
+  "repository": "https://github.com/avadev/mcp",
+  "url": "https://mcp.avalara.com/classification",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Avalara Classification. Classify, validate & verify HS codes and access tariff compliance data for cross-border trade"
+}

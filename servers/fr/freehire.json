@@ -1,0 +1,13 @@
+{
+  "name": "freehire",
+  "description": "Search over 8 million jobs, save them and follow your applications on freehire.",
+  "publisher": "freehire",
+  "website": "https://freehire.me/",
+  "repository": "https://github.com/strelov1/freehire-mcp",
+  "url": "https://freehire.me/api/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "freehire. Search 8.3M+ unique open jobs from 487 sources. Save jobs and track applications with AI."
+}

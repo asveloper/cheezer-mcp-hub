@@ -1,0 +1,11 @@
+{
+  "name": "HK Money",
+  "description": "View company reports, metrics and published meetings with your HK website permissions.",
+  "publisher": "eyal-hk",
+  "website": "https://admin.hak.co.il/ai-connections/help",
+  "repository": "https://github.com/eyal-hk/hk-money-mcp",
+  "url": "https://api.hak.co.il/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Telegram Agent by Nova (CIVAI)",
+  "description": "List Telegram chats and group members, resolve users, and send messages from a linked account.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/telegram-agent",
+  "repository": "https://github.com/civai-technologies/telegram-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/telegram-agent",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

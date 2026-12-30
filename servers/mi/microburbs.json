@@ -1,0 +1,23 @@
+{
+  "name": "Microburbs",
+  "description": "Look up values, sales, rents, schools and risks of homes and suburbs in Australia.",
+  "publisher": "Microburbs",
+  "website": "https://www.microburbs.com.au/developers/api-docs",
+  "url": "https://api.microburbs.com.au/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Microburbs API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Microburbs Australian Property Data. Australian property and suburb data: valuations, sales, rents, schools, risk and zoning."
+}

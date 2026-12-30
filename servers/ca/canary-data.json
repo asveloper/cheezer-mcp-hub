@@ -1,0 +1,10 @@
+{
+  "name": "Canary Data",
+  "description": "Analyze companies and markets with Canary Data's investment research tools.",
+  "publisher": "Canary Data",
+  "website": "https://canarydata.ai/",
+  "url": "https://api.canary-data.com/mcp",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "reviewed": true
+}

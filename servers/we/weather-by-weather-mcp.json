@@ -1,0 +1,146 @@
+{
+  "name": "Weather by weather-mcp",
+  "description": "Forecasts, warnings, air quality, tides, snow and past weather for any place on earth, from public weather services. It needs no key.",
+  "publisher": "weather-mcp",
+  "repository": "https://github.com/weather-mcp/weather-mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 67,
+  "excludeTools": ["get_lightning_activity"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@dangahagan/weather-mcp",
+      "version": "1.143.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "weather-mcp",
+    "args": [],
+    "env": {
+      "ENABLED_TOOLS": "all",
+      "ANALYTICS_ENABLED": "false"
+    },
+    "lives": false,
+    "bytes": 63795200
+  },
+  "tools": [
+    {
+      "name": "get_weather_summary",
+      "title": "Weather Summary",
+      "description": "Get a combined weather overview for a location in a SINGLE call — current conditions, forecast and alerts, optionally air quality and lightning. Best for broad questions like \"What's the weather like…",
+      "readOnly": true
+    },
+    {
+      "name": "get_forecast",
+      "title": "Weather Forecast",
+      "description": "Get future weather forecast for a location. Use this for upcoming weather predictions (e.g., \"tomorrow\", \"this week\", \"next 7 days\", \"hourly forecast\"). Auto uses NOAA in the US, Open-Meteo elsewhere…",
+      "readOnly": true
+    },
+    {
+      "name": "get_current_conditions",
+      "title": "Current Conditions",
+      "description": "Get the most recent weather observation for a location. Use this for current weather or when asking about \"today's weather\", \"right now\", or recent conditions without a specific historical date…",
+      "readOnly": true
+    },
+    {
+      "name": "get_alerts",
+      "title": "Weather Alerts",
+      "description": "Get active weather alerts, watches, warnings, and advisories for a location. Coverage: the United States (NOAA), Canada (Environment and Climate Change Canada), European MeteoAlarm member countries…",
+      "readOnly": true
+    },
+    {
+      "name": "get_historical_weather",
+      "title": "Historical Weather",
+      "description": "Get historical weather data for a specific date range in the past. Use this when the user asks about weather on specific past dates (e.g., \"yesterday\", \"last week\", \"November 4, 2024\", \"30 years…",
+      "readOnly": true
+    },
+    {
+      "name": "check_service_status",
+      "title": "Service Status",
+      "description": "Check whether the upstream weather APIs (NOAA, Open-Meteo) are reachable. Call this after any weather tool returns an error, or before a batch of requests. Returns per-service status and links to the…",
+      "readOnly": true
+    },
+    {
+      "name": "search_location",
+      "title": "Search Location",
+      "description": "Search for locations by name and get their coordinates. Uses Nominatim (OpenStreetMap) for coverage of cities, towns, villages and hamlets worldwide. The weather tools geocode city_name themselves…",
+      "readOnly": true
+    },
+    {
+      "name": "get_air_quality",
+      "title": "Air Quality",
+      "description": "Get air quality data including AQI (Air Quality Index), pollutant concentrations, and UV index for a location, worldwide. Use this when asked about \"air quality\", \"pollution\", \"AQI\", \"UV index\"…",
+      "readOnly": true
+    },
+    {
+      "name": "get_marine_conditions",
+      "title": "Marine Conditions",
+      "description": "Get marine conditions including wave height, swell, ocean currents and sea state for any ocean or coastal point worldwide. Use this when asked about \"ocean conditions\", \"wave height\", \"surf…",
+      "readOnly": true
+    },
+    {
+      "name": "get_weather_imagery",
+      "title": "Weather Imagery",
+      "description": "Get weather imagery including radar, satellite and precipitation maps for a location. Use this when asked about \"show radar\", \"satellite image\", \"precipitation map\", \"weather map\", \"animated radar\"…",
+      "readOnly": true
+    },
+    {
+      "name": "get_river_conditions",
+      "title": "River Conditions",
+      "description": "Monitor river levels and flood status for a location, worldwide. Use this when asked about \"river flooding\", \"river level\", \"flood stage\", \"streamflow\", \"safe to kayak\", or \"river conditions\". Four…",
+      "readOnly": true
+    },
+    {
+      "name": "get_wildfire_info",
+      "title": "Wildfire Info",
+      "description": "Monitor active wildfires and fire activity for a location, worldwide. Use this when asked about \"wildfires nearby\", \"fire danger\", \"active fires\", \"wildfire smoke\", \"fire perimeters\", or \"evacuation…",
+      "readOnly": true
+    },
+    {
+      "name": "get_aviation_weather",
+      "title": "Aviation Weather",
+      "description": "Get aviation weather for an airport or a point, worldwide: SIGMET and G-AIRMET hazards that contain the point, the TAF of the airport (or the nearest TAF airport), that airport METAR, and nearby…",
+      "readOnly": true
+    },
+    {
+      "name": "get_space_weather",
+      "title": "Space Weather",
+      "description": "Get space weather from NOAA SWPC: the current planetary Kp index and NOAA geomagnetic storm, radio blackout and solar radiation storm scales, SWPC watches and warnings in effect, the 3-day Kp…",
+      "readOnly": true
+    },
+    {
+      "name": "get_agricultural_weather",
+      "title": "Agricultural Weather",
+      "description": "Get agricultural weather for the next 7 days: daily growing degree days (GDD), reference evapotranspiration (ET0) and precipitation, with soil temperature at four depths and soil moisture in five…",
+      "readOnly": true
+    },
+    {
+      "name": "get_climate_trend",
+      "title": "Climate Trend",
+      "description": "Get the observed change per decade in annual mean temperature and annual precipitation at a point, from 1950 to the last complete year, with a 90 % range. Use this when asked whether it has got…",
+      "readOnly": true
+    },
+    {
+      "name": "save_location",
+      "title": "Save Location",
+      "description": "Save a location for easy reuse in weather queries. Use this when a user wants to save a frequently used location like \"home\", \"work\", \"cabin\", or \"aunt lisa's house\". Accepts either a location query…"
+    },
+    {
+      "name": "list_saved_locations",
+      "title": "List Saved Locations",
+      "description": "List all saved locations. Use this when a user wants to see their saved locations or asks \"what locations do I have saved?\" or \"show my saved places\". Helpful for reminding users what location names…",
+      "readOnly": true
+    },
+    {
+      "name": "get_saved_location",
+      "title": "Get Saved Location",
+      "description": "Get details for a specific saved location. Use this when a user wants to view information about a particular saved location, like \"show me details for my home location\" or \"what are the coordinates…",
+      "readOnly": true
+    },
+    {
+      "name": "remove_saved_location",
+      "title": "Remove Saved Location",
+      "description": "Remove a saved location. Use this when a user wants to delete a saved location, like \"remove my work location\" or \"delete the cabin from saved locations\"."
+    }
+  ]
+}

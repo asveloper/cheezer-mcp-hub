@@ -1,0 +1,12 @@
+{
+  "name": "Telemetrio",
+  "description": "Look up Telegram channels, posts and bots with their growth, and run Telegram ads.",
+  "publisher": "Telemetrio",
+  "website": "https://telemetr.io/",
+  "url": "https://api.tlmtr.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Telemetrio: Telegram analytics. Telegram analytics MCP: search channels, posts and bots, check growth and reach, run Telegram Ads."
+}

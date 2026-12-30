@@ -1,0 +1,11 @@
+{
+  "name": "Titan Email",
+  "description": "Search and send email and manage calendar, tasks and contacts in Titan.",
+  "publisher": "Titan Email",
+  "website": "https://titan.email/",
+  "url": "https://api.titan.email/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

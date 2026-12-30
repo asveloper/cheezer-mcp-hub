@@ -1,0 +1,23 @@
+{
+  "name": "H6s",
+  "description": "Collect transactions, tax invoices and cash receipts of a South Korean business.",
+  "publisher": "Bolta",
+  "website": "https://h6s.ai/",
+  "repository": "https://github.com/bolta-io/h6s-toolkit",
+  "url": "https://mcp.h6s.ai/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "H6s API key",
+      "hint": "At h6s.ai, on your dashboard.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0
+}

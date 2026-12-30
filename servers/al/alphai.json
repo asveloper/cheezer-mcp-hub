@@ -1,0 +1,11 @@
+{
+  "name": "AlphAI",
+  "description": "Financial news: search, stories, insider, earnings reads, macro, scored 1-10.",
+  "publisher": "makeev",
+  "website": "https://alphai.io/",
+  "repository": "https://github.com/makeev/alphai-plugin",
+  "url": "https://mcp.alphai.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 1
+}

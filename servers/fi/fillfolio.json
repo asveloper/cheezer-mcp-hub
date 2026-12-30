@@ -1,0 +1,10 @@
+{
+  "name": "Fillfolio",
+  "description": "Read-only Fillfolio portfolios, spending and budgets for Free and paid accounts.",
+  "publisher": "Fillfolio",
+  "repository": "https://github.com/fillfolio/portfolio-mcp-skills",
+  "url": "https://free-mcp.fillfolio.com/mcp",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "stars": 0
+}

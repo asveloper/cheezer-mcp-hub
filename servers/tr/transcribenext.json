@@ -1,0 +1,10 @@
+{
+  "name": "TranscribeNext",
+  "description": "Turn recordings and meetings into text with TranscribeNext and look things up in it later.",
+  "publisher": "TranscribeNext",
+  "website": "https://transcribenext.com/",
+  "url": "https://mcp.transcribenext.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

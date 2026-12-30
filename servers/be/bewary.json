@@ -1,0 +1,23 @@
+{
+  "name": "Bewary",
+  "description": "Threat intelligence: checks URLs, domains, phones, emails, wallets and IBANs for scams.",
+  "publisher": "Bewary",
+  "website": "https://bewary.app/",
+  "repository": "https://github.com/bewary-app/bewary",
+  "url": "https://api.bewary.app/mcp",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "bewary_api_key",
+      "label": "Bewary API key",
+      "hint": "A free key gets 1,000 credits a month, no card: bewary.app/account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

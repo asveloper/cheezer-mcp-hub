@@ -1,0 +1,12 @@
+{
+  "name": "YoutubeToText",
+  "description": "Get the words of a YouTube video as text or as a subtitle file, or put them into the picture.",
+  "publisher": "YoutubeToText",
+  "website": "https://youtubetotext.ai/",
+  "repository": "https://github.com/Supreme-Ventures-BV/youtubetotext-mcp",
+  "url": "https://api.youtubetotext.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "YoutubeToText. Transcribe YouTube videos to text, make subtitle files (SRT or VTT) and burn subtitles into a video."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "zmanim.site",
+  "description": "Zmanim (halachic times), Shabbat times, candle lighting and Jewish calendar, Israel and worldwide.",
+  "publisher": "Meilopi",
+  "website": "https://zmanim.site/",
+  "repository": "https://github.com/Meilopi/zmanim-mcp",
+  "url": "https://api.zmanim.site/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Law.com",
+  "description": "Read news and analyses on law firms, courts and the legal market in the US from Law.com.",
+  "publisher": "ALM",
+  "website": "https://law.com/",
+  "url": "https://mcp.law.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

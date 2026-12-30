@@ -1,0 +1,10 @@
+{
+  "name": "Insites",
+  "description": "Build, deploy and manage Insites sites through Insites CloudShell. Sign in with your Insites account.",
+  "publisher": "Insites",
+  "repository": "https://github.com/insites-io/insites-gemini-extension",
+  "url": "https://cloudshell.insites.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

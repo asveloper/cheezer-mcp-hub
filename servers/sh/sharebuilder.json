@@ -1,0 +1,11 @@
+{
+  "name": "ShareBuilder",
+  "description": "Work with the leads, contacts and ad sales of your radio or TV station in ShareBuilder.",
+  "publisher": "ShareBuilders",
+  "website": "https://share-builders.com/",
+  "url": "https://mcp.share-builders.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "CRM"
+}

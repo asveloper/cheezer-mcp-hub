@@ -1,0 +1,12 @@
+{
+  "name": "AlterLab",
+  "description": "Get the content of web pages as text, data or a picture, also of many at once, with AlterLab.",
+  "publisher": "AlterLab",
+  "website": "https://alterlab.io/",
+  "repository": "https://github.com/RapierCraft/alterlab-mcp-server",
+  "url": "https://mcp.alterlab.io/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Web scraping MCP server — scrape, extract structured data, screenshot any site with anti-bot bypass."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "fal",
+  "description": "Generate images, video, audio and 3D objects with hundreds of models on fal.",
+  "publisher": "fal",
+  "repository": "https://github.com/rehan-remade/universal-modder",
+  "url": "https://mcp.fal.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "fal API key",
+      "hint": "On fal.ai, in the dashboard under Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 10401
+}

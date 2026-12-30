@@ -1,0 +1,11 @@
+{
+  "name": "Box",
+  "description": "Find, summarize and create files in Box and ask questions about them.",
+  "publisher": "Box",
+  "website": "https://www.box.com/",
+  "url": "https://mcp.box.com",
+  "category": "productivity",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

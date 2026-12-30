@@ -1,0 +1,12 @@
+{
+  "name": "Bzzoiro Sports Data",
+  "description": "Look up football scores, lineups, player statistics and standings.",
+  "publisher": "Bzzoiro",
+  "website": "https://sports.bzzoiro.com/",
+  "repository": "https://github.com/bzzoiro/bzzoiro-sports-mcp",
+  "url": "https://sports.bzzoiro.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Bzzoiro Sports Data. Football data for AI: scores, lineups, xG, player stats, standings, predictions and bookmaker odds"
+}

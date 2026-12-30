@@ -1,0 +1,12 @@
+{
+  "name": "OpenGraph.io",
+  "description": "Get the text, a preview or a screenshot of a web page with OpenGraph.io.",
+  "publisher": "OpenGraph.io",
+  "website": "https://opengraph.io/",
+  "repository": "https://github.com/securecoders/opengraph-io-mcp",
+  "url": "https://mcp.opengraph.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenGraph.io MCP Server. Fetch web/social data, screenshots, scrape/extract content, generate images, audit SEO & links."
+}

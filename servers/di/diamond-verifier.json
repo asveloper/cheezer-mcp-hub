@@ -1,0 +1,11 @@
+{
+  "name": "Diamond Verifier",
+  "description": "Check references, DOIs and journals and run meta-analyses for academic writing.",
+  "publisher": "David-Porto-Baraldes",
+  "website": "https://homouniversalis.ai/oracle/scholar",
+  "repository": "https://github.com/David-Porto-Baraldes/Viveka_Web",
+  "url": "https://homouniversalis.ai/mcp/diamond",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

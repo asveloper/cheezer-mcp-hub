@@ -1,0 +1,11 @@
+{
+  "name": "ScrapeOps",
+  "description": "Fetch web pages with ScrapeOps, which picks a fitting scraping service for each site.",
+  "publisher": "ScrapeOps",
+  "website": "https://scrapeops.io/",
+  "url": "https://mcp.scrapeops.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

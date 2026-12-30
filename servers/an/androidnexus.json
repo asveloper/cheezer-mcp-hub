@@ -1,0 +1,11 @@
+{
+  "name": "AndroidNexus",
+  "description": "Android device management: fleet health, device search and detail, and confirmed policy changes.",
+  "publisher": "devicenexus",
+  "website": "https://androidnexus.ai/",
+  "repository": "https://github.com/devicenexus/androidnexus-ai-plugins",
+  "url": "https://api.androidnexus.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

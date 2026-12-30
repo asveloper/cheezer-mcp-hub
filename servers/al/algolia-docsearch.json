@@ -1,0 +1,12 @@
+{
+  "name": "Algolia DocSearch",
+  "description": "Search the public documentation of many developer tools, with links to the source.",
+  "publisher": "Algolia",
+  "website": "https://docsearch.algolia.com/",
+  "url": "https://docsearch-mcp.algolia.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Algolia DocSearch. Search public developer documentation and retrieve relevant excerpts with source links."
+}

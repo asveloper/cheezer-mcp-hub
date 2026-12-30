@@ -1,0 +1,12 @@
+{
+  "name": "ISO 20022 Navigator",
+  "description": "Look up the messages and codes banks use under ISO 20022 and what replaces the old MT ones.",
+  "publisher": "ISO 20022 Navigator",
+  "website": "https://www.isonavigator.io/",
+  "repository": "https://github.com/kreativeManish/iso20022-navigator-mcp",
+  "url": "https://mcp.isonavigator.io/iso20022",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ISO 20022 Navigator. Look up ISO 20022 messages, bank transaction codes, legacy MT replacements, schemes and code sets."
+}

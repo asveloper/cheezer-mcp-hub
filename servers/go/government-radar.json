@@ -1,0 +1,11 @@
+{
+  "name": "Government Radar",
+  "description": "Official Canadian federal and provincial government news releases from the last 7 days.",
+  "publisher": "Government Radar",
+  "website": "https://www.govradar.ca/",
+  "repository": "https://github.com/governmentradar/govradar-gemini-extension",
+  "url": "https://www.govradar.ca/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

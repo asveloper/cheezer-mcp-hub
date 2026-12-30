@@ -1,0 +1,10 @@
+{
+  "name": "AdvisorWorld Reference Data",
+  "description": "Compare U.S. state taxes on income, retirement and estates, with the source of every figure.",
+  "publisher": "AdvisorWorld.com",
+  "website": "https://advisorworld.com/",
+  "url": "https://api.advisorworld.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true
+}

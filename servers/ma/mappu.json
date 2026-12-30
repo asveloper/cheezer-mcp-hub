@@ -1,0 +1,11 @@
+{
+  "name": "Mappu",
+  "description": "Save trip plans made with your assistant to Mappu, and find Mappu walks and audio guides.",
+  "publisher": "fenutech",
+  "website": "https://www.mappu.ai/assistants",
+  "repository": "https://github.com/fenutech/mappu-mcp",
+  "url": "https://api.mappu.ai/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0
+}

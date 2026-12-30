@@ -1,0 +1,11 @@
+{
+  "name": "LOW.MS",
+  "description": "Start and stop your game servers at LOW.MS, read what they report and make backups.",
+  "publisher": "LOW.MS",
+  "website": "https://low.ms/",
+  "url": "https://mcp.low.ms/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

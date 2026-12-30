@@ -1,0 +1,12 @@
+{
+  "name": "Mailshake",
+  "description": "Manage sales email campaigns, leads and replies in Mailshake.",
+  "publisher": "Mailshake",
+  "website": "https://mailshake.com/",
+  "url": "https://api.mailshake.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Mailshake. Official MCP server for Mailshake, the cold email and sales engagement platform.. email marketing, newsletters, mailing"
+}

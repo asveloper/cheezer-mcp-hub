@@ -1,0 +1,23 @@
+{
+  "name": "FileClerk",
+  "description": "UK company filing deadlines, filed figures and iXBRL validation.",
+  "publisher": "fileclerk-uk",
+  "website": "https://fileclerk.co.uk/",
+  "repository": "https://github.com/fileclerk-uk/fileclerk-plugin",
+  "url": "https://fileclerk.co.uk/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "x-api-key",
+      "hint": "The register reads at this address need no key: 60 lookups per hour. A free FileClerk API key raises that to 1,000 per hour.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

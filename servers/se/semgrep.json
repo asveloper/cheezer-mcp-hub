@@ -1,0 +1,10 @@
+{
+  "name": "Semgrep",
+  "description": "Scan your code for security holes and other faults with Semgrep.",
+  "publisher": "Semgrep",
+  "website": "https://semgrep.ai/",
+  "url": "https://mcp.semgrep.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Legora Docs",
+  "description": "Find help on Legora, where law firms search, check and write legal papers.",
+  "publisher": "Legora",
+  "website": "https://legora.com/",
+  "url": "https://support.legora.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

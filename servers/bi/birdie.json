@@ -1,0 +1,11 @@
+{
+  "name": "Birdie",
+  "description": "Search screen recordings in Birdie for transcripts, console logs, requests and steps to a bug.",
+  "publisher": "Birdie",
+  "website": "https://birdie.so/",
+  "url": "https://app.birdie.so/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Birdie. Search Birdie screen recordings: transcripts, console logs, network requests, repro steps, frames."
+}

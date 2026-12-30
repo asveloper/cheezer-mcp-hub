@@ -1,0 +1,12 @@
+{
+  "name": "Shotlingo",
+  "description": "Design pictures of your app for the app stores, translate them into 41 languages and upload them.",
+  "publisher": "Shotlingo",
+  "website": "https://shotlingo.com/",
+  "repository": "https://github.com/AlperenGuntekin/shotlingo-mcp",
+  "url": "https://mcp.shotlingo.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Shotlingo. App Store and Google Play screenshot generator: design, localize into 41 languages, render, upload."
+}

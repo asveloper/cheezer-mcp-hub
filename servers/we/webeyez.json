@@ -1,0 +1,23 @@
+{
+  "name": "Webeyez",
+  "description": "Find errors, drop-offs and lost revenue in the visits to your online store with Webeyez.",
+  "publisher": "Webeyez",
+  "website": "https://webeyez.com/",
+  "url": "https://api.app.webeyez.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Webeyez access token",
+      "hint": "In Webeyez under User Settings.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Webeyez. Session replays, JS errors, funnel drop-offs and revenue-loss diagnostics.. e-commerce, ecommerce, online store"
+}

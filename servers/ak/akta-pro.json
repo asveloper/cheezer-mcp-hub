@@ -1,0 +1,13 @@
+{
+  "name": "akta.pro",
+  "description": "Look up private companies, news about them and lists by your own rules.",
+  "publisher": "akta.pro",
+  "website": "https://akta.pro/",
+  "repository": "https://github.com/akta-pro/akta.pro-MCP",
+  "url": "https://mcp.akta.pro/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "akta.pro. Private company data, news, and signals API for AI agents."
+}

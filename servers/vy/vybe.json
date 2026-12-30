@@ -1,0 +1,25 @@
+{
+  "name": "Vybe",
+  "description": "Look up Solana wallets, trades, markets and profits through the data service Vybe.",
+  "publisher": "Vybe Network",
+  "website": "https://docs.vybenetwork.com/",
+  "repository": "https://github.com/vybenetwork/solana-mcp-vybe",
+  "url": "https://docs.vybenetwork.com/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Vybe API key",
+      "hint": "API key for authenticated Solana API calls (get yours at vybe.fyi)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Solana MCP by Vybe. Solana MCP for wallets, trades, markets, PnL, transfers, onchain data, signable swaps and API tools."
+}

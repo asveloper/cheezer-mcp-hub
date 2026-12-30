@@ -1,0 +1,10 @@
+{
+  "name": "Tailscale Docs",
+  "description": "Get answers from the docs of Tailscale, which joins your devices in a private network.",
+  "publisher": "Tailscale",
+  "website": "https://kapa.ai/",
+  "url": "https://tailscale.mcp.kapa.ai/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

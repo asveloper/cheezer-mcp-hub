@@ -1,0 +1,24 @@
+{
+  "name": "AdAdvisor",
+  "description": "Look into the campaigns, ads and costs of your Meta ad accounts through AdAdvisor.",
+  "publisher": "AdAdvisor",
+  "website": "https://www.adadvisor.ai/",
+  "url": "https://api.adadvisor.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AdAdvisor API key",
+      "hint": "Get key: adadvisor.ai/docs/user-guide/getting-started-with-mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AdAdvisor MCP Server. Query Meta Ads performance data — accounts, campaigns, ad sets, ads, metrics & settings."
+}

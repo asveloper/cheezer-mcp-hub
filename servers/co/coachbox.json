@@ -1,0 +1,10 @@
+{
+  "name": "Coachbox",
+  "description": "See the training of the endurance athletes you coach in Coachbox. It only reads.",
+  "publisher": "Coachbox",
+  "website": "https://coachbox.app/",
+  "url": "https://mcp.coachbox.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

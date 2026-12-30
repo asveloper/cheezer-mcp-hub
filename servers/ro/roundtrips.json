@@ -1,0 +1,11 @@
+{
+  "name": "RoundTrips",
+  "description": "Plan a trip with your group, with votes, days and shared costs, in RoundTrips.",
+  "publisher": "RoundTrips",
+  "website": "https://roundtrips.org/connect/",
+  "url": "https://mcp.roundtrips.org/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RoundTrips. Plan and coordinate a group trip from your AI assistant: invites, votes, days and shared costs."
+}

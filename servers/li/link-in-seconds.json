@@ -1,0 +1,22 @@
+{
+  "name": "Link in Seconds",
+  "description": "Turn a file into a link you can send to anybody and see how often it was opened.",
+  "publisher": "Link in Seconds",
+  "website": "https://linkinseconds.com/",
+  "url": "https://linkinseconds.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Link in Seconds API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Link in Seconds. Upload a file and get a shareable link. List your links and see their view stats."
+}

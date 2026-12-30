@@ -1,0 +1,11 @@
+{
+  "name": "Enform",
+  "description": "Build surveys and forms in Enform, share them and read what people answered.",
+  "publisher": "Enform",
+  "website": "https://enform.co/",
+  "url": "https://api.enform.co/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Enform. Build, publish and share surveys and forms, then read what people answered."
+}

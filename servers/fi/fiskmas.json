@@ -1,0 +1,22 @@
+{
+  "name": "Fiskmas",
+  "description": "Hosting: your AI client deploys Docker apps to live HTTPS URLs.",
+  "publisher": "Fiskmas",
+  "repository": "https://github.com/fiskmas-dev/fiskmas-grok-plugin",
+  "url": "https://mcp.fiskmas.dev/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "fiskmas_token",
+      "label": "Fiskmås API token",
+      "hint": "Create a free account at fiskmas.dev (or via MCP create_account). Same token is docker login for registry.fiskmas.dev.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

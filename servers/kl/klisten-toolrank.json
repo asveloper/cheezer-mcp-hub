@@ -1,0 +1,22 @@
+{
+  "name": "Klisten ToolRank",
+  "description": "Search a catalog of agent tools.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-toolrank-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/toolrank",
+  "category": "development",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_toolrank_api_key",
+      "label": "Tool Rank API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["toolrank_tools_list", "toolrank_tools_get"]
+}

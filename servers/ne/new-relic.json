@@ -1,0 +1,24 @@
+{
+  "name": "New Relic",
+  "description": "Query metrics, logs and traces and look into alerts and incidents in New Relic.",
+  "publisher": "New Relic",
+  "website": "https://newrelic.com/",
+  "url": "https://mcp.newrelic.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "New Relic user key",
+      "hint": "In New Relic under API keys. It starts with NRAK-.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "New Relic MCP Server. Access New Relic observability data through MCP - query metrics, logs, traces, entities, and more. monitoring, observability"
+}

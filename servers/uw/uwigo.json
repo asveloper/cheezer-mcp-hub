@@ -1,0 +1,10 @@
+{
+  "name": "Uwigo",
+  "description": "Work with the books of your clients in Uwigo, software for accounting offices in Chile.",
+  "publisher": "Uwigo",
+  "website": "https://uwigo.com/",
+  "url": "https://mcp.uwigo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

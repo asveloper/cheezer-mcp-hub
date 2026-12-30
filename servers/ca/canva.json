@@ -1,0 +1,14 @@
+{
+  "name": "Canva",
+  "description": "Search your Canva designs, create new ones, fill in templates and export them.",
+  "publisher": "Canva",
+  "website": "https://canva.com/",
+  "repository": "https://github.com/canva-sdks/canva-gemini-extension",
+  "url": "https://api.canva.com/connect/v1/mcp",
+  "category": "design",
+  "signIn": ["own_app"],
+  "aliases": ["canva"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 38
+}

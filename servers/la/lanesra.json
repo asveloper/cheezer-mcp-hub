@@ -1,0 +1,11 @@
+{
+  "name": "Lanesra",
+  "description": "Track AI brand visibility and citations, set up projects and manage capture schedules.",
+  "publisher": "Lanesra-aeo",
+  "website": "https://lanesra.ai/",
+  "repository": "https://github.com/Lanesra-aeo/integrations",
+  "url": "https://app.lanesra.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 4
+}

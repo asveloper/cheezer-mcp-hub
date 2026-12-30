@@ -1,0 +1,24 @@
+{
+  "name": "CheapCheapHosting",
+  "description": "Put up a website at CheapCheapHosting, change its files and databases, and buy a domain.",
+  "publisher": "CheapCheapHosting",
+  "website": "https://cheapcheaphosting.com/",
+  "repository": "https://github.com/codecasastudios/cheapcheaphosting-mcp",
+  "url": "https://cheapcheaphosting.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CheapCheapHosting API key",
+      "hint": "For signup_free_site, search_domains, buy_domain & check_domain_order for site management and deploys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CheapCheapHosting. Direct PayPal domain buying + hosting for HTML, PHP, WordPress, Node.js, Postgres & MySQL."
+}

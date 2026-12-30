@@ -1,0 +1,11 @@
+{
+  "name": "Headron",
+  "description": "Select checks by changed file, enforce verification gates, and verify tamper-evident receipts.",
+  "publisher": "HLIntel",
+  "website": "https://headron.tech/",
+  "repository": "https://github.com/HLIntel/Headron",
+  "url": "https://headron.tech/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 4
+}

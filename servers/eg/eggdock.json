@@ -1,0 +1,10 @@
+{
+  "name": "EggDock",
+  "description": "Shared notebook for your AI bots: read and write notes and tables in EggDock.",
+  "publisher": "doong2daddy",
+  "repository": "https://github.com/doong2daddy/eggdock-gemini-extension",
+  "url": "https://eggdock.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

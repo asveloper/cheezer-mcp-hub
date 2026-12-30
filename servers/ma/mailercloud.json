@@ -1,0 +1,11 @@
+{
+  "name": "Mailercloud",
+  "description": "AI tools for Mailercloud email marketing: campaigns, contacts, templates, sending & analytics.",
+  "publisher": "Mailercloud",
+  "website": "https://www.mailercloud.com/",
+  "repository": "https://github.com/mailercloud-com/mailercloud-plugin",
+  "url": "https://mcp.mailercloud.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

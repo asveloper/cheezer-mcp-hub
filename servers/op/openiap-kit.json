@@ -1,0 +1,10 @@
+{
+  "name": "OpenIAP Kit",
+  "description": "Check the in-app purchases of your iPhone and Android apps with the kit of OpenIAP.",
+  "publisher": "OpenIAP",
+  "website": "https://openiap.dev/",
+  "url": "https://kit.openiap.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

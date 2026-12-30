@@ -1,0 +1,23 @@
+{
+  "name": "LawDiver for Trademark",
+  "description": "Look up U.S. trademarks and how the trademark office and the courts decided on them.",
+  "publisher": "LawDiver",
+  "website": "https://lawdiver.com/",
+  "repository": "https://github.com/lawdiver/LawDiver-trademark-api",
+  "url": "https://lawdiver.com/mcp/trademark",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LawDiver for Trademark API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LawDiver for Trademark. Trademark research: USPTO marks, TMEP/TBMP, TTAB decisions and federal trademark caselaw."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Hanover Park",
+  "description": "Look up portfolio, accounting, performance and investor data of an investment firm.",
+  "publisher": "Hanover Park",
+  "website": "https://www.hanoverpark.com/",
+  "url": "https://app.hanoverpark.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

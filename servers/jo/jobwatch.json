@@ -1,0 +1,200 @@
+{
+  "name": "Jobwatch",
+  "description": "Watch the job boards of companies, rank new matches, track each application and prepare for interviews.",
+  "publisher": "vinayvobbili",
+  "repository": "https://github.com/vinayvobbili/jobwatch",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 2,
+  "excludeTools": [
+    "open_page",
+    "tailor_resume",
+    "set_keyword",
+    "draft_followup",
+    "import_job_list",
+    "list_unplaced_jobs"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "jobwatch",
+      "version": "0.17.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "jobwatch-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 45907968
+  },
+  "tools": [
+    {
+      "name": "find_board",
+      "description": "Find a company's job board by name or by a job/careers link. Returns entries for the watchlist. A guessed board name can belong to another company: check the sample titles before adding one. Google…",
+      "readOnly": true
+    },
+    {
+      "name": "list_boards",
+      "description": "The boards on the watchlist (entry, display name, careers: the board's own page, careers_link: the company's own careers site when the watchlist gives one, search_words when it has them), search (the…",
+      "readOnly": true
+    },
+    {
+      "name": "set_search",
+      "description": "Set what the person is looking for: job titles, places, pay, keywords and their resume. Give only what they told you, and only what changes; what you omit stays. Use it during setup, and when they…"
+    },
+    {
+      "name": "add_board",
+      "description": "Add a company's board to the watchlist, so fetch_jobs checks it from now on. Find the entry with find_board first and check its sample titles: a guessed board name can belong to another company…"
+    },
+    {
+      "name": "remove_board",
+      "description": "Take a board off the watchlist, so fetch_jobs stops checking it. Jobs and applications already recorded from it are kept. The watchlist is rewritten, with a copy of the old one kept as .bak."
+    },
+    {
+      "name": "list_suggested_boards",
+      "description": "Companies to watch: those whose jobs came in from job-alert emails (import_job_alerts), add_application or posts in HN's Who is hiring thread (fetch_jobs, when it's watched) while their board isn't…"
+    },
+    {
+      "name": "dismiss_suggested_board",
+      "description": "Stop suggesting a company in list_suggested_boards, when the person doesn't want to watch it. Its jobs stay tracked. To watch one instead, use add_board with its add_board arguments."
+    },
+    {
+      "name": "fetch_jobs",
+      "description": "Check every board in the watchlist and record new roles. Returns counts, each board that failed to load (skipped; the rest are still recorded), warnings: a board whose hosted job pages are offline…"
+    },
+    {
+      "name": "get_digest",
+      "description": "New jobs that pass the watchlist's filters, best first (fit score when scored, then keyword relevance), with people the user knows at each company. Call fetch_jobs first to pick up today's postings…"
+    },
+    {
+      "name": "get_job",
+      "description": "Everything about one job, by key or posting id: the full posting text, pay, tracking (status, note, next step, follow-up), its fit score against the resume (score, must-haves met, gaps, and…",
+      "readOnly": true
+    },
+    {
+      "name": "mark_job",
+      "description": "Record a job's status: new, shown, queued (to apply to next), applied, screening, interviewing, offer, rejected, withdrawn or skipped (omit status to keep it and only update the rest). key is the…"
+    },
+    {
+      "name": "mark_company_jobs",
+      "description": "Give every job at one company a status in one call (\"skip everything at Initech\", \"queue all of Globex's new roles\"), instead of one mark_job per job. A job the person applied to is left alone unless…"
+    },
+    {
+      "name": "add_application",
+      "description": "Add a job jobwatch didn't find (a referral, a recruiter, LinkedIn...), so everything is in one place: an application (only after the person has applied themselves), or status queued for one they're…"
+    },
+    {
+      "name": "import_job_alerts",
+      "description": "Track the jobs in job-alert emails (LinkedIn, Built In, Indeed, Jobright; other senders with a generic reader). Search the person's mail for them first, e.g. from:jobalerts-noreply@linkedin.com…"
+    },
+    {
+      "name": "read_status_emails",
+      "description": "Read emails about the person's applications (a \"thank you for applying\" confirmation, a rejection, an interview invitation or scheduling link, a take-home assignment, an offer, a recruiter's reply)…",
+      "readOnly": true
+    },
+    {
+      "name": "list_applications",
+      "description": "Every application (applied or a later stage) and where it stands, follow-ups due soonest first; sources and ingested say where each job came from and when (as get_job gives them); candidate_home is…",
+      "readOnly": true
+    },
+    {
+      "name": "get_comps",
+      "description": "Open applications side by side, to compare offers and processes, from the person's records only. Each opportunity: status, applied_at, next_step, follow_up, next_date (with whether it is their…",
+      "readOnly": true
+    },
+    {
+      "name": "set_comp",
+      "description": "Keep what a recruiter told the person about pay for a job, so get_comps can put it next to the others, and what the job is for their career (role, career_note), and how likely the person thinks an…"
+    },
+    {
+      "name": "set_company_staffing",
+      "description": "Mark a company as a staffing firm (an agency, or a job board that reposts other companies' jobs), or say it isn't one: the watchlist's staffing_firms and not_staffing_firms lists. Only the person…"
+    },
+    {
+      "name": "set_company_health",
+      "description": "Keep what is known of a company's health, per company, for get_comps to show and weigh. Search the web yourself (jobwatch fetches none of these sites) and record what you found with its source links…"
+    },
+    {
+      "name": "list_queued_jobs",
+      "description": "Jobs queued to apply to, in the order to apply to them (first one first), with fit scores, notes, people the user knows there (ask them for a referral before applying) and warnings to check first…",
+      "readOnly": true
+    },
+    {
+      "name": "check_postings",
+      "description": "Check that the postings of queued jobs and open applications still take applications, and record the ones that closed or came back. result is open, closed, reopened, or unknown (check it yourself)…"
+    },
+    {
+      "name": "list_jobs",
+      "description": "Tracked jobs with their tracking fields, newest first, including closed postings. sources is every way each job was seen (as get_job gives it) and ingested when jobwatch first recorded it. A plain…",
+      "readOnly": true
+    },
+    {
+      "name": "find_duplicates",
+      "description": "Jobs tracked twice: pairs of tracked jobs, open or closed, where the person queued, applied to or skipped one and the other is the same opening (strong: a shared req or posting id, from a title…",
+      "readOnly": true
+    },
+    {
+      "name": "read_profile",
+      "description": "Who an interviewer or contact is: their roles, from the text of their LinkedIn experience page, for interview prep. Each: title, company, start, end (\"Present\" if current), duration, location…",
+      "readOnly": true
+    },
+    {
+      "name": "get_company",
+      "description": "Everything tracked at one company, whatever the status of its jobs (new, queued, applied, screening, interviewing, offer, rejected, withdrawn, skipped) and open or closed. company, counts (jobs by…",
+      "readOnly": true
+    },
+    {
+      "name": "rate_contact",
+      "description": "Record what the person says about someone they know at a company: use (a good person to ask for a referral: listed first wherever contacts are), skip (never suggest them, e.g. never answers messages)…"
+    },
+    {
+      "name": "add_contact",
+      "description": "Add someone the person knows who is not one of their LinkedIn connections (a friend, an ex-colleague, someone met in person) so jobwatch lists them wherever it lists the people they know at a…"
+    },
+    {
+      "name": "remove_contact",
+      "description": "Forget someone added with add_contact, with what was said about them (rate_contact's choice and note). Only for people added by hand: a LinkedIn connection can't be removed here, only skipped with…"
+    },
+    {
+      "name": "save_application_package",
+      "description": "Keep what was sent with an application, as copies: files (local paths to the resume PDF, cover letter... exactly as uploaded), answers (the form's questions and the answers given, [{question…"
+    },
+    {
+      "name": "get_application_package",
+      "description": "What was sent with an application: files kept (with their folder), form answers, note, the day the posting was saved as it read then (posting.md in the folder), and resume_score: what a screener said…",
+      "readOnly": true
+    },
+    {
+      "name": "get_rounds",
+      "description": "An application's interview rounds as a timeline: items in order, each with id, number, state (done; held: its time passed and no outcome is recorded yet; next; scheduled: a later one), kind and…",
+      "readOnly": true
+    },
+    {
+      "name": "set_round",
+      "description": "Add, edit, finish or delete one interview round of an application (see get_rounds for the rounds and their ids). Use it to record a round that happened or is booked when the person says so, or how…"
+    },
+    {
+      "name": "find_contact",
+      "description": "Whom to contact about one job, and a short personal note to them. people: who the posting names (hiring manager, recruiter, interviewers, team lead), who the user's notes name at that company, and…"
+    },
+    {
+      "name": "find_past_answers",
+      "description": "Form answers the person gave on earlier applications (kept by save_application_package), newest application first: key, company, title, applied, question and answer; without a query each question…",
+      "readOnly": true
+    },
+    {
+      "name": "get_interview_prep",
+      "description": "A prep sheet for a recruiter call or interview: stage and next step, each requirement and responsibility in the posting next to the closest resume line (quoted, never written), gaps to be honest…",
+      "readOnly": true
+    },
+    {
+      "name": "save_story",
+      "description": "Add a story to the person's story file (the watchlist's stories:, or stories.yaml beside it, which the watchlist then names), for drafted interview answers and mock interviews. Use it after…"
+    },
+    {
+      "name": "list_skill_gaps",
+      "description": "Skills today's matching jobs and the person's applications ask for, most in demand first, each with on_resume, how many jobs mention it, how many scored jobs list it as a missing must-have, and ways…",
+      "readOnly": true
+    }
+  ]
+}

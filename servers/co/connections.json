@@ -1,0 +1,11 @@
+{
+  "name": "Connections",
+  "description": "Post deals, host events, import contacts and keep notes and memory across every assistant.",
+  "publisher": "Lunarwerx",
+  "website": "https://studio.connections.icu/connect",
+  "repository": "https://github.com/Lunarwerx/connections-gemini-extension",
+  "url": "https://studio.connections.icu/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 1
+}

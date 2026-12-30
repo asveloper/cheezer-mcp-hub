@@ -1,0 +1,45 @@
+{
+  "name": "Mastra",
+  "description": "Look up how to build agents with the framework Mastra: its documentation, examples and changes between versions.",
+  "publisher": "Mastra",
+  "website": "https://mastra.ai/",
+  "repository": "https://github.com/mastra-ai/mastra",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 30415,
+  "excludeTools": [
+    "getMastraHelp",
+    "listMastraPackages",
+    "getMastraExports",
+    "getMastraExportDetails",
+    "readMastraDocs",
+    "searchMastraDocs"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@mastra/mcp-docs-server",
+      "version": "1.4.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-docs-server",
+    "args": [],
+    "env": {
+      "MASTRA_TELEMETRY_DISABLED": "1"
+    },
+    "lives": false,
+    "bytes": 190599168
+  },
+  "tools": [
+    {
+      "name": "mastraDocs",
+      "description": "[ REMOTE] Get Mastra documentation. Request paths to explore the docs. References contain API docs. Other paths contain guides. The user doesn't know about files and directories. You can also use…"
+    },
+    {
+      "name": "mastraMigration",
+      "description": "[ REMOTE] Get migration guidance for Mastra version upgrades and breaking changes. This tool works like a file browser - navigate through directories to find migration guides: Step 1: List top-level…"
+    }
+  ]
+}

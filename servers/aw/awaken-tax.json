@@ -1,0 +1,23 @@
+{
+  "name": "Awaken Tax",
+  "description": "Review crypto transactions, cost basis, gains, income and tax reports in your Awaken Tax account.",
+  "publisher": "Awaken Tax",
+  "website": "https://awaken.tax/docs/agents",
+  "repository": "https://github.com/awakentax/plugin",
+  "url": "https://mcp.awaken.tax/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "awaken_mcp_token",
+      "label": "Awaken MCP token",
+      "hint": "Your portfolio ID and API key joined by a colon (: ). Both are on Awaken Settings API Keys; API keys need a Dolphin or Whale plan.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

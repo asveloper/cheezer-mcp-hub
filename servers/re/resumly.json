@@ -1,0 +1,12 @@
+{
+  "name": "Resumly",
+  "description": "Find jobs that fit you and write a resume for each of them with Resumly.",
+  "publisher": "Resumly",
+  "website": "https://resumly.ai/",
+  "url": "https://mcp.resumly.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "recruiting, hiring, careers"
+}

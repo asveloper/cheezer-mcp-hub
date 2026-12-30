@@ -1,0 +1,13 @@
+{
+  "name": "100Hires",
+  "description": "Take care of hiring in 100Hires: open jobs, people who applied and their interviews.",
+  "publisher": "100Hires",
+  "website": "https://100hires.com/",
+  "repository": "https://github.com/100Hires/mcp",
+  "url": "https://mcp.100hires.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "100Hires - AI ATS & Recruitment Software. Official 100Hires MCP: AI ATS & Recruitment Software for candidates, jobs, applications, interviews."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Recruit CRM",
+  "description": "Look up the jobs, candidates and deals of your recruiting company in Recruit CRM.",
+  "publisher": "Recruit CRM",
+  "website": "https://recruitcrm.io/",
+  "url": "https://agent.recruitcrm.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "recruiting, hiring, careers"
+}

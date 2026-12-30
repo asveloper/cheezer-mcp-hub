@@ -1,0 +1,23 @@
+{
+  "name": "LawDiver for Tax",
+  "description": "Look into U.S. tax law: the code, rules, IRS papers, court decisions and treaties.",
+  "publisher": "LawDiver",
+  "website": "https://lawdiver.com/",
+  "repository": "https://github.com/lawdiver/lawdiver-tax-claude-plugin",
+  "url": "https://lawdiver.com/mcp/tax",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LawDiver for Tax API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LawDiver for Tax. Federal tax research: IRC, Treasury Regs, IRS guidance, Tax Court opinions and tax treaties."
+}

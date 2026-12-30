@@ -1,0 +1,12 @@
+{
+  "name": "briefsenden.com",
+  "description": "Send PDF files as real letters by post from Germany, see the cost and follow where they are.",
+  "publisher": "briefsenden.com",
+  "website": "https://www.briefsenden.com/",
+  "repository": "https://github.com/AutoLetter/briefsenden-agent",
+  "url": "https://www.briefsenden.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "briefsenden.com. Send PDFs as real printed letters by post, incl. registered mail: preview, cost, status, addresses."
+}

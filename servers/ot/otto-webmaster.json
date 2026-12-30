@@ -1,0 +1,11 @@
+{
+  "name": "Otto Webmaster",
+  "description": "Otto reads the marketing accounts you connect; 38 skills turn that data into the next post.",
+  "publisher": "Otto Webmaster",
+  "website": "https://ottowebmaster.com/",
+  "repository": "https://github.com/ottowebmaster/gemini-cli-extension",
+  "url": "https://otto.islaintel.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

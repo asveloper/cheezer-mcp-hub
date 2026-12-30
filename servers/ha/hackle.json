@@ -1,0 +1,12 @@
+{
+  "name": "Hackle",
+  "description": "Manage experiments, feature flags and messages in the Korean service Hackle.",
+  "publisher": "Hackle",
+  "website": "https://hackle.io/",
+  "repository": "https://github.com/hackle-io/hackle-mcp",
+  "url": "https://mcp.hackle.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hackle. Remote MCP server for the Hackle Admin API: experiments, feature flags, remote config, messaging."
+}

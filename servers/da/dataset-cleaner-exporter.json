@@ -1,0 +1,10 @@
+{
+  "name": "Dataset Cleaner & Exporter",
+  "description": "Dedupe, flatten and clean messy JSON rows (emails, phones, URLs, HTML) in one call, as JSON or CSV.",
+  "publisher": "Nero-Engine",
+  "repository": "https://github.com/Nero-Engine/dataset-cleaner-exporter-mcp",
+  "url": "https://dataset-cleaner-exporter.nerolabs.workers.dev/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 1
+}

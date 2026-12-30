@@ -1,0 +1,10 @@
+{
+  "name": "TCG PowerTools",
+  "description": "Look after the trading cards you sell with TCG PowerTools.",
+  "publisher": "TCG PowerTools",
+  "website": "https://tcgpowertools.com/",
+  "url": "https://mcp.tcgpowertools.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

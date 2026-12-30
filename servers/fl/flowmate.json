@@ -1,0 +1,10 @@
+{
+  "name": "FlowMate",
+  "description": "Build, run and monitor FlowMate integration flows across your business apps.",
+  "publisher": "FlowMate",
+  "repository": "https://github.com/FlowMateIO/FlowMate-MCP-Server",
+  "url": "https://api.flowmate.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

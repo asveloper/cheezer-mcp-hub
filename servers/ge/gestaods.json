@@ -1,0 +1,11 @@
+{
+  "name": "GestãoDS",
+  "description": "Work with the patients, appointments and money of your medical practice in GestãoDS from Brazil.",
+  "publisher": "GestãoDS",
+  "website": "https://gestaods.com.br/",
+  "url": "https://mcp.gestaods.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

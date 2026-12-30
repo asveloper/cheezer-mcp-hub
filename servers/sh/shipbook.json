@@ -1,0 +1,12 @@
+{
+  "name": "Shipbook",
+  "description": "Search your apps' logs and error insights in Shipbook.",
+  "publisher": "Shipbook",
+  "website": "https://www.shipbook.io/",
+  "repository": "https://github.com/ShipBook/shipbook-mcp",
+  "url": "https://api.shipbook.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Shipbook. Debug production issues using Shipbook logs and Loglytics error insights."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Shiptify",
+  "description": "Look after the transports and loading docks of your company in Shiptify.",
+  "publisher": "Shiptify",
+  "website": "https://shiptify.com/",
+  "url": "https://mcp.shiptify.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

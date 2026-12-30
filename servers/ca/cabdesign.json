@@ -1,0 +1,11 @@
+{
+  "name": "CabDesign",
+  "description": "Design cabinet rooms and work on your CabDesign projects CLI.",
+  "publisher": "CabDesign",
+  "website": "https://cabdesign.app/",
+  "repository": "https://github.com/cabdesign-app/cabdesign-plugins",
+  "url": "https://studio.cabdesign.app/v1",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

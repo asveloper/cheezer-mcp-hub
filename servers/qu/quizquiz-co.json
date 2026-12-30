@@ -1,0 +1,12 @@
+{
+  "name": "quizquiz.co",
+  "description": "Make a pub quiz with picture and music rounds and play it on any screen with quizquiz.co.",
+  "publisher": "quizquiz.co",
+  "website": "https://quizquiz.co/",
+  "repository": "https://github.com/davidbenicek/quizquiz-mcp",
+  "url": "https://mcp.quizquiz.co/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "quizquiz.co Quiz Builder. Turn your chat into a ready-to-play pub quiz on quizquiz.co, with picture and music rounds."
+}

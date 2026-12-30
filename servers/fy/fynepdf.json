@@ -1,0 +1,11 @@
+{
+  "name": "FynePDF",
+  "description": "Compress, merge, convert, OCR, redact and sign PDFs, generate new ones, and read them with AI.",
+  "publisher": "FynePDF",
+  "website": "https://fynepdf.com/",
+  "repository": "https://github.com/fynepdf/fynepdf-mcp",
+  "url": "https://api.fynepdf.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

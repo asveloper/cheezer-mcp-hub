@@ -1,0 +1,11 @@
+{
+  "name": "LinearBits",
+  "description": "Access LinearBits learning progress, coding problems, study plans, canvases, ERP, and Jobs.",
+  "publisher": "LinearBits",
+  "website": "https://linearbits.com/",
+  "repository": "https://github.com/LinearBits/linear-mcp",
+  "url": "https://linearbits.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

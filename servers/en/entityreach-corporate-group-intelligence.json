@@ -1,0 +1,16 @@
+{
+  "name": "EntityReach Corporate Group Intelligence",
+  "description": "Enterprise account-research resources, product information and reproducible corporate-group samples.",
+  "publisher": "sens663",
+  "website": "https://entityreach.com/",
+  "repository": "https://github.com/sens663/entityreach-mcp",
+  "url": "https://entityreach.com/api/public-mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "get_entityreach_product_information",
+    "list_entityreach_public_resources",
+    "get_entityreach_group_sample_analysis"
+  ]
+}

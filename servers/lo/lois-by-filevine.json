@@ -1,0 +1,11 @@
+{
+  "name": "LOIS by Filevine",
+  "description": "Ask questions about the documents of a legal matter kept in Filevine.",
+  "publisher": "Filevine",
+  "website": "https://filevine.com/",
+  "url": "https://prod-us.lois-connector.filevine.com/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Uwear",
+  "description": "Turn photos of clothes into pictures of models wearing them, in places you choose.",
+  "publisher": "Uwear",
+  "website": "https://uwear.ai/",
+  "url": "https://api.uwear.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Uwear. AI photoshoot studio: garments, avatars, locations, and art direction"
+}

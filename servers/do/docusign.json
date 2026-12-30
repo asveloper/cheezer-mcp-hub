@@ -1,0 +1,12 @@
+{
+  "name": "Docusign",
+  "description": "Create, send and manage agreements and signatures in Docusign.",
+  "publisher": "Docusign",
+  "website": "https://www.docusign.com/",
+  "url": "https://mcp.docusign.com/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "e-signature, electronic signature"
+}

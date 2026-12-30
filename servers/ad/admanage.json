@@ -1,0 +1,13 @@
+{
+  "name": "AdManage",
+  "description": "Launch, report on and manage ads across 15 channels with AdManage.",
+  "publisher": "AdManage",
+  "website": "https://admanage.ai/",
+  "repository": "https://github.com/Admanage-ai/admanage-mcp",
+  "url": "https://mcp.admanage.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AdManage MCP. Report on and manage ad campaigns across 15 channels. OAuth connections start read-only."
+}

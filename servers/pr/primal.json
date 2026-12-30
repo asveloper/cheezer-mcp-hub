@@ -1,0 +1,11 @@
+{
+  "name": "Primal",
+  "description": "Read and write posts on the open social network Nostr with your Primal account.",
+  "publisher": "Primal",
+  "website": "https://primal.net/",
+  "url": "https://mcp.primal.net/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

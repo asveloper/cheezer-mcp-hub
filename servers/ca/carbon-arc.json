@@ -1,0 +1,11 @@
+{
+  "name": "Carbon Arc",
+  "description": "Query Carbon Arc's data on consumer spending, companies and markets, paying for what you use.",
+  "publisher": "Carbon Arc",
+  "website": "https://www.carbonarc.ai/",
+  "url": "https://mcp.carbonarc.ai",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Carbon Arc. The infrastructure for the AI economy: primitives for inference, agents, and decisions."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Nock",
+  "description": "Brazilian B2B prospecting: buying signals, company and people search, enrichment and outreach.",
+  "publisher": "nock-ltda",
+  "website": "https://usenock.com/",
+  "repository": "https://github.com/nock-ltda/nock-mcp",
+  "url": "https://api.usenock.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

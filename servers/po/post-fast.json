@@ -1,0 +1,11 @@
+{
+  "name": "post.fast",
+  "description": "Draft, schedule and publish social media posts. You approve each one.",
+  "publisher": "go-brand",
+  "website": "https://post.fast/",
+  "repository": "https://github.com/go-brand/postfast-plugin",
+  "url": "https://api.post.fast/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

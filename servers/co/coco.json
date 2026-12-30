@@ -1,0 +1,12 @@
+{
+  "name": "Coco",
+  "description": "Find open TED tenders and public requests for product recommendations. Compare dated evidence and open the original sources with Coco.",
+  "publisher": "COCO-FOUNDATION",
+  "website": "https://cocoagent.co/",
+  "repository": "https://github.com/COCO-FOUNDATION/coco-connectors",
+  "url": "https://cocoagent.co/v1/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["find_coco_leads", "find_customer_requests", "get_coco_capabilities"]
+}

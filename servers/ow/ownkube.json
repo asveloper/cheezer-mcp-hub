@@ -1,0 +1,11 @@
+{
+  "name": "Ownkube",
+  "description": "Put apps and databases online on Ownkube, read their logs and go back to an older version.",
+  "publisher": "Ownkube",
+  "website": "https://ownkube.io/agents",
+  "url": "https://app.ownkube.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ownkube. Secure runtime for prod. Deploy and run apps and databases on Ownkube from your coding agent."
+}

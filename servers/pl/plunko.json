@@ -1,0 +1,11 @@
+{
+  "name": "Plunko",
+  "description": "Search Norwegian companies, save them as lead tables, follow signals and enrich rows.",
+  "publisher": "Codehagen",
+  "website": "https://plunko.no/integrasjoner/api",
+  "repository": "https://github.com/Codehagen/plunko-agent",
+  "url": "https://plunko.no/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

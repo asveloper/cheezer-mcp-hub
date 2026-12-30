@@ -1,0 +1,13 @@
+{
+  "name": "Blooio",
+  "description": "Text people from Blooio by iMessage, SMS, RCS or WhatsApp and manage chats and contacts.",
+  "publisher": "Blooio",
+  "website": "https://blooio.com/",
+  "repository": "https://github.com/Blooio/blooio-mcp",
+  "url": "https://mcp.blooio.com/v4",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Blooio. Send and receive iMessage, SMS, RCS, and WhatsApp, and manage contacts, chats, and numbers."
+}

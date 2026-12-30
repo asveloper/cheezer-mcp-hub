@@ -1,0 +1,11 @@
+{
+  "name": "Woodstitch",
+  "description": "Paid human listeners judge TTS audio blind: preference, CMOS, MOS or human-vs-AI detection.",
+  "publisher": "woodstitch-llc",
+  "website": "https://woodstitch.com/docs",
+  "repository": "https://github.com/woodstitch-llc/gemini-extension",
+  "url": "https://api.woodstitch.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

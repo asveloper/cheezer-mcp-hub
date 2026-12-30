@@ -1,0 +1,11 @@
+{
+  "name": "BeanHub",
+  "description": "Read and update hosted Beancount books over OAuth. No CLI access token.",
+  "publisher": "LaunchPlatform",
+  "website": "https://docs.beanhub.io/",
+  "repository": "https://github.com/LaunchPlatform/beanhub-mcp",
+  "url": "https://api.beanhub.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

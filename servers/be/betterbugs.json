@@ -1,0 +1,11 @@
+{
+  "name": "BetterBugs",
+  "description": "Work with bug reports that have screenshots, recordings and logs in BetterBugs.",
+  "publisher": "BetterBugs",
+  "website": "https://betterbugs.io/",
+  "url": "https://mcp.betterbugs.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

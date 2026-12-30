@@ -1,0 +1,11 @@
+{
+  "name": "DB Fiddle",
+  "description": "Try out SQL on a test database that is gone afterwards, with DB Fiddle.",
+  "publisher": "DB Fiddle",
+  "website": "https://db-fiddle.com/",
+  "url": "https://mcp.db-fiddle.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

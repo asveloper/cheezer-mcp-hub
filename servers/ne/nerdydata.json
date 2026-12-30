@@ -1,0 +1,12 @@
+{
+  "name": "NerdyData",
+  "description": "Find websites that use a certain technology or piece of code and get lists of them from NerdyData.",
+  "publisher": "NerdyData",
+  "website": "https://nerdydata.com/",
+  "repository": "https://github.com/nerdydata/nerdydata",
+  "url": "https://mcp.nerdydata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Search websites by source code, technology stack, analyze domains, and download lead lists."
+}

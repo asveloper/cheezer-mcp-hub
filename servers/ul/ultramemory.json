@@ -1,0 +1,23 @@
+{
+  "name": "UltraMemory",
+  "description": "Keep one memory for all the AI apps you use.",
+  "publisher": "LogicLabsAI",
+  "website": "https://ultramemory.io/",
+  "repository": "https://github.com/LogicLabsAI/ultramemory-gemini-extension",
+  "url": "https://api.ultramemory.us/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "ultramemory_api_key",
+      "label": "API Key",
+      "hint": "UltraMemory API key get one at app.ultramemory.us/app/connect.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

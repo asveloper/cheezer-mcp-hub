@@ -1,0 +1,10 @@
+{
+  "name": "Tender Radar",
+  "description": "Find public tenders in Europe and beyond that fit your business with Tender Radar.",
+  "publisher": "Tender Radar",
+  "website": "https://tenderradar.io/",
+  "url": "https://mcp.tenderradar.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

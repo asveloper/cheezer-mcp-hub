@@ -1,0 +1,11 @@
+{
+  "name": "CoinDesk",
+  "description": "Get live and past crypto prices, trading volumes and the CoinDesk indices.",
+  "publisher": "CoinDesk",
+  "website": "https://www.coindesk.com/",
+  "url": "https://mcp.coindesk.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

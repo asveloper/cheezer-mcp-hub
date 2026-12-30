@@ -1,0 +1,22 @@
+{
+  "name": "SmarterASP.NET",
+  "description": "Look after your websites, databases, domains and mailboxes hosted at SmarterASP.NET.",
+  "publisher": "SmarterASP.NET",
+  "website": "https://www.smarterasp.net/",
+  "url": "https://mcp.site4now.net/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "SmarterASP.NET hosting API key",
+      "hint": "In the Control Panel under Account Settings, Hosting API Keys. A key can be read-only or allow changes.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

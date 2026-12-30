@@ -1,0 +1,21 @@
+{
+  "name": "MobileAction",
+  "description": "Study apps, keywords and ads in the app stores and the figures of your own app with MobileAction.",
+  "publisher": "MobileAction",
+  "website": "https://www.mobileaction.co/",
+  "url": "https://mcp.mobileaction.co/mcp?token={api_key}",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "MobileAction API key",
+      "hint": "Comes with an API Solutions plan of MobileAction. Your contact person there gives it to you.",
+      "secret": true,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "SEO"
+}

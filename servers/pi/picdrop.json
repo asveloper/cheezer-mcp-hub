@@ -1,0 +1,11 @@
+{
+  "name": "picdrop",
+  "description": "Look after the photo galleries you share with clients in picdrop and see what they picked.",
+  "publisher": "picdrop",
+  "website": "https://picdrop.com/",
+  "url": "https://mcp.picdrop.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

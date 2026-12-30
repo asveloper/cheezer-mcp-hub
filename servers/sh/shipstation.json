@@ -1,0 +1,11 @@
+{
+  "name": "ShipStation",
+  "description": "Look up orders, compare shipping rates and make labels in ShipStation.",
+  "publisher": "ShipStation",
+  "website": "https://shipstation.com/",
+  "url": "https://mcp.shipstation.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Chimnie",
+  "description": "Look up a home in the UK: what it is like, what it is worth, its risks and building plans near it.",
+  "publisher": "Chimnie",
+  "website": "https://www.chimnie.com/",
+  "repository": "https://github.com/chimnie/property-data-mcp",
+  "url": "https://mcp.chimnie.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Chimnie API key",
+      "hint": "Your Chimnie API key as a token. Create a key in the Chimnie dashboard.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Chimnie UK Property Data. UK property data by address, UPRN or UDPRN: attributes, valuation, risk and planning."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Food Web Kitchens",
+  "description": "Find commercial kitchens to rent for your food business with Food Web.",
+  "publisher": "Food Web",
+  "website": "https://foodweb.network/",
+  "url": "https://mcp.foodweb.network/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

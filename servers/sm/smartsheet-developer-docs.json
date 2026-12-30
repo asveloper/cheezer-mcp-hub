@@ -1,0 +1,11 @@
+{
+  "name": "Smartsheet Developer Docs",
+  "description": "Look up how to read and change sheets, rows and reports with Smartsheet's API.",
+  "publisher": "Smartsheet",
+  "website": "https://smartsheet.com/",
+  "url": "https://developers.smartsheet.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

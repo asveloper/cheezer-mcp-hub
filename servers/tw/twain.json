@@ -1,0 +1,11 @@
+{
+  "name": "Twain",
+  "description": "Research people you want to sell to and write first messages to them with Twain.",
+  "publisher": "Twain",
+  "website": "https://twain.ai/",
+  "url": "https://mcp.api.twain.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

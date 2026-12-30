@@ -1,0 +1,24 @@
+{
+  "name": "DEEP Data",
+  "description": "Look up weather, storms, exchange rates and food prices in the Caribbean, with sources.",
+  "publisher": "DEEP Works",
+  "website": "https://data.wearedeepworks.com/",
+  "repository": "https://github.com/googledeveloper-deepworks/deep-data-mcp",
+  "url": "https://data.wearedeepworks.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DEEP Data API key",
+      "hint": "Free anonymous access is rate-limited; pass from data.wearedeepworks.com/signup for higher limits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "DEEP Data — Weather, Storms, FX, Commodity & Caribbean Open-Data MCP. Live weather, storms, FX, oil & food alerts, World Bank & Caribbean open data with citations."
+}

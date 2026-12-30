@@ -1,0 +1,37 @@
+{
+  "name": "DuckDuckGo by nickclyde",
+  "description": "Search the web with DuckDuckGo and read the pages it finds. It needs no key.",
+  "publisher": "nickclyde",
+  "repository": "https://github.com/nickclyde/duckduckgo-mcp-server",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 1623,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "duckduckgo-mcp-server",
+      "version": "0.8.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "extras": ["browser"]
+    },
+    "command": "duckduckgo-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 86896640
+  },
+  "tools": [
+    {
+      "name": "search",
+      "description": "Search the web using DuckDuckGo. Returns a list of results with titles, URLs, and snippets. Use this to find current information, research topics, or locate specific websites. For best results, use…"
+    },
+    {
+      "name": "fetch_content",
+      "description": "Fetch and extract the main text content from a webpage. Strips out navigation, headers, footers, scripts, and styles to return clean readable text. Use this after searching to read the full content…"
+    },
+    {
+      "name": "expand_link",
+      "description": "Expand a shortened ref:// link token from search results back into the full URL. Search results replace very long URLs with short ref:// tokens to save space. fetch_content accepts those tokens…"
+    }
+  ]
+}

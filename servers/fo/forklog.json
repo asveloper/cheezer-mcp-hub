@@ -1,0 +1,12 @@
+{
+  "name": "ForkLog",
+  "description": "Search and read ForkLog's crypto news in English, Russian and Ukrainian.",
+  "publisher": "ForkLog",
+  "website": "https://forklog.com/en/for-agents/#connect",
+  "url": "https://forklog.com/en/wp-json/fl-agent/v1/mcp/news",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "ForkLog Reader (English default). Search and cite public ForkLog RU, EN, UA reporting and the r3al1ty feed and archive."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "1acre Land Intelligence",
+  "description": "Look up land parcels in India and their borders by survey number or place.",
+  "publisher": "1acre",
+  "website": "https://1acre.in/",
+  "repository": "https://github.com/1acre-in/1acre-mcp",
+  "url": "https://mcp.1acre.in/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "1acre Land Intelligence. Look up Indian land parcels by survey number or lat/lon. Returns parcel boundaries."
+}

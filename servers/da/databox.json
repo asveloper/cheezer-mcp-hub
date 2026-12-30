@@ -1,0 +1,11 @@
+{
+  "name": "Databox",
+  "description": "See the key numbers of your business from many sources in Databox.",
+  "publisher": "Databox",
+  "website": "https://databox.com/",
+  "url": "https://mcp.databox.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Shipvela",
+  "description": "Create website projects, deploy GitHub sites and read logs/usage.",
+  "publisher": "stefanautomateed",
+  "website": "https://shipvela.com/",
+  "repository": "https://github.com/stefanautomateed/shipvela-codex",
+  "url": "https://shipvela.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["shipvela"],
+  "stars": 0
+}

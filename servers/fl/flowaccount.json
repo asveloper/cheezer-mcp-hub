@@ -1,0 +1,12 @@
+{
+  "name": "FlowAccount",
+  "description": "Look after the invoices, expenses and books of your company in Thailand in FlowAccount.",
+  "publisher": "FlowAccount",
+  "website": "https://flowaccount.com/",
+  "url": "https://mcp.flowaccount.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "accounting, bookkeeping"
+}

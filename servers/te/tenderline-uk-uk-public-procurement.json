@@ -1,0 +1,12 @@
+{
+  "name": "Tenderline.uk UK Public Procurement",
+  "description": "UK public procurement intelligence: tenders, buyers, suppliers and market competition.",
+  "publisher": "vividanalyticsuk",
+  "website": "https://tenderline.uk/ai-assistant",
+  "repository": "https://github.com/vividanalyticsuk/tenderline-ai-integrations",
+  "url": "https://mcp.tenderline.uk/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "aliases": ["tenderline"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "dbatools Docs",
+  "description": "Search the commands and articles of dbatools, which runs SQL Server from PowerShell.",
+  "publisher": "dbatools",
+  "website": "https://dbatools.io/",
+  "url": "https://mcp.dbatools.io/",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

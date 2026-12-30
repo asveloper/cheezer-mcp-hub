@@ -1,0 +1,12 @@
+{
+  "name": "Roxyon",
+  "description": "Build apps with LumenJS and put them and your web projects online on Roxyon.",
+  "publisher": "BEA Technology",
+  "website": "https://roxyon.com/",
+  "repository": "https://github.com/bea-technology/roxyon-devtools",
+  "url": "https://mcp.roxyon.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Build LumenJS apps, use the Roxyon BaaS, and deploy apps and web projects to Roxyon infrastructure."
+}

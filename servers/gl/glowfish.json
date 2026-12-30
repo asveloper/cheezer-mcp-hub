@@ -1,0 +1,10 @@
+{
+  "name": "Glowfish",
+  "description": "Run your servers, websites and game servers at the German host Glowfish and order new ones.",
+  "publisher": "Glowfish",
+  "website": "https://glowfish.de/",
+  "url": "https://mcp.glowfish.de/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

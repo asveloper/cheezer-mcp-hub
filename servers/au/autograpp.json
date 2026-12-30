@@ -1,0 +1,11 @@
+{
+  "name": "Autograpp",
+  "description": "Certify digital authorship without uploading files; manage Argentine copyright and trademarks.",
+  "publisher": "lucastomasi",
+  "website": "https://autogr.app/",
+  "repository": "https://github.com/lucastomasi/autograpp-gemini-extension",
+  "url": "https://autogr.app/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "KD Power",
+  "description": "KD Power: search mobile spare parts by phone model; shopkeepers and distributors can order, track orders and check transactions.",
+  "publisher": "hirockstar",
+  "repository": "https://github.com/hirockstar/plugins",
+  "url": "https://kdpower.in/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

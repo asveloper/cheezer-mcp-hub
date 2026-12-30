@@ -1,0 +1,11 @@
+{
+  "name": "AuditFellow",
+  "description": "Your audit methodology: findings, risks, controls and workpapers in your team format.",
+  "publisher": "AuditFellow",
+  "website": "https://auditfellow.app/",
+  "repository": "https://github.com/auditfellow/auditfellow-gemini",
+  "url": "https://auditfellow.app/mcp/oauth",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PatrolTech",
+  "description": "Security patrol management: missed rounds, suspicious scans, incidents and checkpoint setup.",
+  "publisher": "PatrolTech",
+  "website": "https://patroltech.online/",
+  "repository": "https://github.com/PatrolTech/ai-integrations",
+  "url": "https://mcp.patroltech.online/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

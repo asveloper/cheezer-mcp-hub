@@ -1,0 +1,23 @@
+{
+  "name": "PrecioCenso",
+  "description": "Mercado Libre search, products, price history and price drops in Latin America. No key needed.",
+  "publisher": "eduair94",
+  "website": "https://mercadolibre.checkleaked.cc/",
+  "repository": "https://github.com/eduair94/preciocenso-mcp",
+  "url": "https://mercadolibre-api.checkleaked.cc/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "x-api-key",
+      "hint": "Without a key the lists are cut to ten. Free trial key at mercadolibre.checkleaked.cc/en/start.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

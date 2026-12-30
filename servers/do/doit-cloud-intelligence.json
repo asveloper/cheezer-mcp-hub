@@ -1,0 +1,11 @@
+{
+  "name": "DoiT Cloud Intelligence",
+  "description": "Ask about cloud costs, reports, unusual spending and savings in DoiT.",
+  "publisher": "DoiT",
+  "website": "https://doit.com/",
+  "url": "https://mcp.doit.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

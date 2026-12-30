@@ -1,0 +1,12 @@
+{
+  "name": "JP Bids",
+  "description": "Search public tenders in Japan, compare them and see what they ask for. It only reads.",
+  "publisher": "JP Bids",
+  "website": "https://bid-jp.com/",
+  "repository": "https://github.com/SUGUKURU-CO-LTD/jp-bids-mcp",
+  "url": "https://mcp.bid-jp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "官公需入札ワークスペース (JP Bids). 官公需入札を検索・比較・要件整理・16列CSV出力できる無料・読み取り専用MCPサーバー（7ツール＋AI Bid Workspace）。"
+}

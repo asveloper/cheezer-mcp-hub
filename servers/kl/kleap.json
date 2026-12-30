@@ -1,0 +1,11 @@
+{
+  "name": "Kleap",
+  "description": "Build, edit, publish, and manage websites and web apps with Kleap hosting, domains, and analytics.",
+  "publisher": "Kleap",
+  "website": "https://kleap.co/",
+  "repository": "https://github.com/kleaphq/cli",
+  "url": "https://kleap.co/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

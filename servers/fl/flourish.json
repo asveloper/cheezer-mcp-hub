@@ -1,0 +1,11 @@
+{
+  "name": "Flourish",
+  "description": "Turn a table into interactive charts and maps you can edit and publish in Flourish.",
+  "publisher": "Flourish",
+  "website": "https://flourish.studio/",
+  "url": "https://app.flourish.studio/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

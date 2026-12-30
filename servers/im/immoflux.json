@@ -1,0 +1,10 @@
+{
+  "name": "ImmoFlux",
+  "description": "Work with the properties, clients and contracts of your real estate agency in ImmoFlux from Romania.",
+  "publisher": "ImmoFlux",
+  "website": "https://immoflux.ro/",
+  "url": "https://mcp.immoflux.ro/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

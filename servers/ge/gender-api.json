@@ -1,0 +1,11 @@
+{
+  "name": "Gender API",
+  "description": "Find out whether a first name belongs to a man or a woman, for 193 countries.",
+  "publisher": "Gender API",
+  "website": "https://gender-api.com/",
+  "url": "https://mcp.gender-api.com/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Gender-API.com. Detect gender and country of origin from first names, full names and email addresses."
+}

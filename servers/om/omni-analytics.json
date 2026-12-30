@@ -1,0 +1,11 @@
+{
+  "name": "Omni Analytics",
+  "description": "Ask about your business data with the shared definitions of your Omni models.",
+  "publisher": "Omni",
+  "website": "https://www.omni.co/",
+  "url": "https://callbacks.omniapp.co/callback/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

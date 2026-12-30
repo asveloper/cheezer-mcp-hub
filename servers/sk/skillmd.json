@@ -1,0 +1,12 @@
+{
+  "name": "SkillMD",
+  "description": "Search, read and check agent skills in the SkillMD registry.",
+  "publisher": "SkillMD",
+  "website": "https://skillmd.com/",
+  "repository": "https://github.com/skillmds/SkillMD",
+  "url": "https://api.skillmd.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search, fetch, lint, and install Agent Skills (SKILL.md) from the SkillMD registry."
+}

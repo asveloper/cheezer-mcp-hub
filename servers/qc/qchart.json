@@ -1,0 +1,12 @@
+{
+  "name": "QChart",
+  "description": "Look up safety marks, certificates, tests and recalls of products in many countries.",
+  "publisher": "QChart",
+  "website": "https://qchart.org/",
+  "repository": "https://github.com/talkcard/qchart-mcp",
+  "url": "https://qchart.org/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "QChart Product Safety & Certification Research. Read-only product safety, certification, test & recall lookup across 41 locales and 1,072 schemes."
+}

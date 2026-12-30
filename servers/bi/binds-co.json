@@ -1,0 +1,10 @@
+{
+  "name": "binds.co",
+  "description": "See what your customers say about your company in binds.co from Brazil. It only reads.",
+  "publisher": "binds.co",
+  "website": "https://binds.co/",
+  "url": "https://mcp.binds.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

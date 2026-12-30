@@ -1,0 +1,11 @@
+{
+  "name": "Bites",
+  "description": "Order food from local restaurants for delivery or pickup, at the prices of the restaurant.",
+  "publisher": "Bites",
+  "website": "https://withbites.com/",
+  "url": "https://mcp.withbites.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

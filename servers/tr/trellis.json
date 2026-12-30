@@ -1,0 +1,11 @@
+{
+  "name": "Trellis",
+  "description": "Look up cases, rulings and judges of U.S. state courts in Trellis.",
+  "publisher": "Trellis",
+  "website": "https://trellis.law/",
+  "url": "https://mcp.trellis.law/gemini",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

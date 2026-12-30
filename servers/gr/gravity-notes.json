@@ -1,0 +1,11 @@
+{
+  "name": "Gravity Notes",
+  "description": "Save and search notes in Gravity Notes, an app that keeps them all in one list.",
+  "publisher": "Gravity Notes",
+  "website": "https://www.gravitynotes.app/",
+  "url": "https://mcp.gravitynotes.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Gravity. Save, search and rescue notes in your Gravity list from Claude, ChatGPT and other AI apps."
+}

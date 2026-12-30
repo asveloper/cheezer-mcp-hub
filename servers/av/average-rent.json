@@ -1,0 +1,12 @@
+{
+  "name": "Average Rent",
+  "description": "Compare asking rents, price cuts and market trends of apartments in U.S. cities.",
+  "publisher": "Average Rent",
+  "website": "https://average-rent.com/",
+  "repository": "https://github.com/miningstore/average-rent",
+  "url": "https://average-rent.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Average Rent. Compare US apartment asking rents, market trends, and price cuts. Sign in with Average Rent."
+}

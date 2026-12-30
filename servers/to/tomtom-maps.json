@@ -1,0 +1,11 @@
+{
+  "name": "TomTom Maps",
+  "description": "Show maps, find places, plan routes and check traffic with TomTom.",
+  "publisher": "TomTom",
+  "website": "https://www.tomtom.com/",
+  "url": "https://mcp.tomtom.com/maps",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

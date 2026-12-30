@@ -1,0 +1,11 @@
+{
+  "name": "KI-Radar24",
+  "description": "Find AI tools, AI agencies and AI freelancers in Europe from the KI-Radar24 directory.",
+  "publisher": "KI-Radar24",
+  "website": "https://ki-radar24.de/ki-assistenten/",
+  "repository": "https://github.com/ki-radar24/ki-radar24-gemini",
+  "url": "https://ki-radar24.de/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

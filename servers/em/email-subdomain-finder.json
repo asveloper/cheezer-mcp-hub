@@ -1,0 +1,23 @@
+{
+  "name": "Email & Subdomain Finder",
+  "description": "Find the public email addresses and subdomains that belong to a domain.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/theharvester-osint",
+  "repository": "https://github.com/AnshumanAtrey/theharvester-osint",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/theharvester-osint",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

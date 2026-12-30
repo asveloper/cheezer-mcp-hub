@@ -1,0 +1,12 @@
+{
+  "name": "remoet",
+  "description": "Follow the companies you want to work for and see their new jobs in tech.",
+  "publisher": "remoet.dev",
+  "website": "https://remoet.dev/",
+  "repository": "https://github.com/remoet-labs/remoet-mcp",
+  "url": "https://api.remoet.dev/mcp/oauth",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Job platform for AI agents. Track tech jobs from companies that match your stack."
+}

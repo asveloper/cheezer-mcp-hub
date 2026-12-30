@@ -1,0 +1,11 @@
+{
+  "name": "Synoptic",
+  "description": "Read posts from X, Telegram, press offices and the SEC as they come and run your own feed.",
+  "publisher": "Synoptic",
+  "website": "https://www.synoptic.com/",
+  "url": "https://mcp.api.synoptic.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Synoptic. Follow live feeds from Twitter/X, Telegram, press releases, SEC filings and more; publish your own."
+}

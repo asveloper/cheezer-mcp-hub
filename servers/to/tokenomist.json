@@ -1,0 +1,11 @@
+{
+  "name": "Tokenomist",
+  "description": "See when locked crypto tokens are released and how many, with data from Tokenomist.",
+  "publisher": "Tokenomist",
+  "website": "https://tokenomist.ai/",
+  "url": "https://mcp.tokenomist.ai/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

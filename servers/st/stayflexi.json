@@ -1,0 +1,12 @@
+{
+  "name": "Stayflexi",
+  "description": "Read reports on the bookings, rooms and income of your hotel in Stayflexi.",
+  "publisher": "Stayflexi",
+  "website": "https://stayflexi.com/",
+  "url": "https://mcp.stayflexi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

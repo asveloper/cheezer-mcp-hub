@@ -1,0 +1,98 @@
+{
+  "name": "AWS Pricing",
+  "description": "Look up what each AWS service costs in each region and work out what a plan would cost.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "Access key ID",
+      "hint": "Of a user with only the rights this needs, in the AWS console under IAM.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "Secret access key",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_session_token",
+      "label": "Session token",
+      "hint": "Only for temporary keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_SESSION_TOKEN"
+    },
+    {
+      "id": "aws_region",
+      "label": "Region",
+      "hint": "Such as eu-central-1.",
+      "secret": false,
+      "in": "env",
+      "variable": "AWS_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "excludeTools": ["analyze_cdk_project", "analyze_terraform_project"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.aws-pricing-mcp-server",
+      "version": "1.1.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.aws-pricing-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 78409728
+  },
+  "tools": [
+    {
+      "name": "get_pricing",
+      "description": "Get detailed pricing information from AWS Price List API with optional filters. PARAMETERS: - service_code (required): AWS service code (e.g., 'AmazonEC2', 'AmazonS3', 'AmazonES') - region…",
+      "readOnly": true
+    },
+    {
+      "name": "get_bedrock_patterns",
+      "description": "Get architecture patterns for Amazon Bedrock applications, including component relationships and cost considerations",
+      "readOnly": true
+    },
+    {
+      "name": "generate_cost_report",
+      "description": "Generate a detailed cost analysis report based on pricing data for one or more AWS services. This tool requires AWS pricing data and provides options for adding detailed cost information. IMPORTANT…"
+    },
+    {
+      "name": "get_pricing_service_codes",
+      "description": "Get AWS service codes available in the Price List API. PURPOSE: Discover which AWS services have pricing information available in the AWS Price List API. PARAMETERS: - filter (optional)…",
+      "readOnly": true
+    },
+    {
+      "name": "get_pricing_service_attributes",
+      "description": "Get filterable attributes available for an AWS service in the Pricing API. PURPOSE: Discover what pricing dimensions (filters) are available for a specific AWS service. WORKFLOW: Use this after…",
+      "readOnly": true
+    },
+    {
+      "name": "get_pricing_attribute_values",
+      "description": "Get valid values for pricing filter attributes. PURPOSE: Discover what values are available for specific pricing filter attributes of an AWS service. WORKFLOW: Use this after…",
+      "readOnly": true
+    },
+    {
+      "name": "get_price_list_urls",
+      "description": "Get download URLs for bulk pricing data files. PURPOSE: Access complete AWS pricing datasets as downloadable files for historical analysis and bulk processing. WORKFLOW: Use this for historical…",
+      "readOnly": true
+    }
+  ]
+}

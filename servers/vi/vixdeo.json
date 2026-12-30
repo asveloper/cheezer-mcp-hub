@@ -1,0 +1,11 @@
+{
+  "name": "Vixdeo",
+  "description": "AI video producer: directs your idea or script into a finished, fact-checked video.-native.",
+  "publisher": "draxork",
+  "website": "https://vixdeo.com/",
+  "repository": "https://github.com/draxork/vixdeo-skill",
+  "url": "https://vixdeo.com/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

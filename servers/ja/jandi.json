@@ -1,0 +1,11 @@
+{
+  "name": "JANDI",
+  "description": "Work with the chats of your team in JANDI, a messenger for work from South Korea.",
+  "publisher": "JANDI",
+  "website": "https://jandi.com/",
+  "url": "https://mcp.jandi.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "live.link",
+  "description": "Save privately. Publish sites and documents, sell sites or create payment links. By YourAI, Inc.",
+  "publisher": "Melade-Inc",
+  "website": "https://live.link/docs",
+  "repository": "https://github.com/Melade-Inc/live-link-skill",
+  "url": "https://app.live.link/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

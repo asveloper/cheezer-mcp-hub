@@ -1,0 +1,34 @@
+{
+  "name": "SendPulse",
+  "description": "Work with email campaigns, CRM, chatbots and courses in SendPulse.",
+  "publisher": "SendPulse",
+  "website": "https://sendpulse.com/",
+  "repository": "https://github.com/sendpulse/mcp-server",
+  "url": "https://mcp.sendpulse.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "client_id",
+      "label": "SendPulse API ID",
+      "hint": "In SendPulse under Account settings, API.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-SP-ID",
+      "template": "{value}"
+    },
+    {
+      "id": "client_secret",
+      "label": "SendPulse API secret",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-SP-SECRET",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "SendPulse. Empower AI agents with SendPulse email, CRM, chatbot, SMTP, and course automation. email marketing, newsletters, mailing"
+}

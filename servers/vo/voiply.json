@@ -1,0 +1,10 @@
+{
+  "name": "Voiply",
+  "description": "See the data of your internet phone service at Voiply. It only reads.",
+  "publisher": "Voiply",
+  "website": "https://voiply.com/",
+  "url": "https://mcp.voiply.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

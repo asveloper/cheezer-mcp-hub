@@ -1,0 +1,11 @@
+{
+  "name": "Balanços.AI",
+  "description": "Read the yearly accounts of companies in Brazil from official sources. It only reads.",
+  "publisher": "Balanços.AI",
+  "website": "https://balancos.ai/",
+  "url": "https://mcp.balancos.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Balanços.AI. Balanços, DREs, DFPs e ITRs da CVM e IF.data do BCB. Brazilian companies' financial statements."
+}

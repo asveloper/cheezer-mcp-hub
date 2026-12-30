@@ -1,0 +1,11 @@
+{
+  "name": "FuturaIM",
+  "description": "See your orders, account and payments at the Brazilian online print shop FuturaIM.",
+  "publisher": "FuturaIM",
+  "website": "https://futuraim.com.br/",
+  "url": "https://mcp.futuraim.com.br/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

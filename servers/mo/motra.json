@@ -1,0 +1,10 @@
+{
+  "name": "Motra",
+  "description": "Look at your workouts, as Motra counted them with your smartwatch.",
+  "publisher": "Motra",
+  "website": "https://motra.com/",
+  "url": "https://mcp.motra.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

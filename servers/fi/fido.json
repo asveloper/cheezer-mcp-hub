@@ -1,0 +1,11 @@
+{
+  "name": "Fido",
+  "description": "Plan the assignments of sign language interpreters in Fido.",
+  "publisher": "Fido",
+  "website": "https://fetchfido.ai/ai-apps/",
+  "url": "https://mcp.fetchfido.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Fido. Scheduling built for sign language interpreting: assignments, availability, Suggestions, exports."
+}

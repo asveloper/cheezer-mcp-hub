@@ -1,0 +1,11 @@
+{
+  "name": "USAFacts",
+  "description": "Query official U.S. government statistics with the source of each number.",
+  "publisher": "USAFacts",
+  "website": "https://usafacts.org/",
+  "url": "https://data.mcp.usafacts.org/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Helipod",
+  "description": "Put apps online and manage servers, Postgres, domains and email on Helipod.",
+  "publisher": "Helipod",
+  "website": "https://docs.helipod.io/docs/helipod/ai-agents",
+  "repository": "https://github.com/helipodapp/mcp",
+  "url": "https://api.helipod.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Helipod. Run your Helipod cloud: deploy apps, read logs, manage VPS, Postgres, domains, email and AI Gateway."
+}

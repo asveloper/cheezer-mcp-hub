@@ -1,0 +1,11 @@
+{
+  "name": "Textmagic",
+  "description": "Send text messages to one person or whole groups and manage your contacts in Textmagic.",
+  "publisher": "Textmagic",
+  "website": "https://textmagic.com/",
+  "url": "https://mcp.textmagic.com/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

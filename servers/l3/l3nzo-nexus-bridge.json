@@ -1,0 +1,11 @@
+{
+  "name": "L3NZO-NEXUS Bridge",
+  "description": "Pass messages between AI apps on your computer and phone.",
+  "publisher": "l3nzo-software-services",
+  "website": "https://l3nzo-nexus-mcp.web.app/",
+  "repository": "https://github.com/l3nzo-software-services/l3nzo-nexus-mcp",
+  "url": "https://l3nzo-nexus-relay.vasanthvarman07.workers.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sequence",
+  "description": "Manage quotes, contracts, billing schedules and invoices in Sequence.",
+  "publisher": "Sequence",
+  "website": "https://www.sequencehq.com/",
+  "url": "https://eu.sequencehq.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

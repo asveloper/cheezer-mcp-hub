@@ -1,0 +1,11 @@
+{
+  "name": "GENIAL",
+  "description": "Work with the meeting notes and the assistant of your company in GENIAL, from France.",
+  "publisher": "GENIAL",
+  "website": "https://wearegenial.com/",
+  "url": "https://mcp.wearegenial.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "meeting notes, transcription"
+}

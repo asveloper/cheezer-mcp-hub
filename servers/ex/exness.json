@@ -1,0 +1,12 @@
+{
+  "name": "Exness",
+  "description": "Read how to trade by code at the broker Exness and work with your account there.",
+  "publisher": "Exness",
+  "website": "https://www.exness-api.com/",
+  "url": "https://api.exness.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Exness Official. Search Exness API documentation and access account tools with OAuth-scoped permissions."
+}

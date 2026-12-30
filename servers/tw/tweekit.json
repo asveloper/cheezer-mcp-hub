@@ -1,0 +1,34 @@
+{
+  "name": "TweekIT",
+  "description": "Turn 450 kinds of files into ones your apps can read and show, with TweekIT.",
+  "publisher": "TweekIT",
+  "website": "https://www.tweekit.io/",
+  "repository": "https://github.com/equilibrium-team/tweekit-mcp",
+  "url": "https://mcp.tweekit.io/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ApiKey",
+      "hint": "TweekIT API key issued from the TweekIT account portal.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "ApiKey",
+      "template": "{value}"
+    },
+    {
+      "id": "key1",
+      "label": "ApiSecret",
+      "hint": "API secret paired with the ApiKey for authenticated conversions.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "ApiSecret",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TweekIT MCP Server. Preflight and convert 450+ file types for AI via TweekIT MCP & SDK (Cloud CGN or On-Prem Miner)."
+}

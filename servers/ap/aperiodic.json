@@ -1,0 +1,11 @@
+{
+  "name": "Aperiodic",
+  "description": "Get order flow and liquidity data of tokenized stocks, gold and crypto futures.",
+  "publisher": "Aperiodic",
+  "website": "https://aperiodic.io/",
+  "url": "https://aperiodic.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Aperiodic — Market Data for Tokenized Assets & Crypto. Stock, gold, oil, FX & crypto perps: microstructure, liquidity, order flow and raw data, live."
+}

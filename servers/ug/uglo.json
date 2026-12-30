@@ -1,0 +1,10 @@
+{
+  "name": "Uglo",
+  "description": "For all your cloud drives: cross-drive search, read and copy.",
+  "publisher": "abcamus",
+  "repository": "https://github.com/abcamus/uglo-gemini-extension",
+  "url": "https://api.uglohub.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

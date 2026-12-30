@@ -1,0 +1,11 @@
+{
+  "name": "wamo",
+  "description": "See the balance, card payments and bills of your company's account at wamo. It only reads.",
+  "publisher": "wamo",
+  "website": "https://wamo.io/",
+  "url": "https://mcp.wamo.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

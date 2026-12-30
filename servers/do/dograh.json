@@ -1,0 +1,22 @@
+{
+  "name": "Dograh",
+  "description": "Build phone assistants in Dograh, change what they say and read the transcripts of their calls.",
+  "publisher": "Dograh",
+  "website": "https://dograh.com/",
+  "url": "https://api.dograh.com/api/v1/mcp/",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Dograh API key",
+      "hint": "At app.dograh.com/api-keys.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

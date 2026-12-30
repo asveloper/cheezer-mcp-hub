@@ -1,0 +1,10 @@
+{
+  "name": "Turso",
+  "description": "Look after your SQLite databases at Turso and ask what is in them.",
+  "publisher": "Turso",
+  "website": "https://turso.io/",
+  "url": "https://mcp.turso.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

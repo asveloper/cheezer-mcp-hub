@@ -1,0 +1,10 @@
+{
+  "name": "QubeHub",
+  "description": "See the free flats, prices and buyers of your building projects in QubeHub. It only reads.",
+  "publisher": "QubeHub",
+  "website": "https://qubehub.ai/",
+  "url": "https://mcp.qubehub.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

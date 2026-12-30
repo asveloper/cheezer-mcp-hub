@@ -1,0 +1,11 @@
+{
+  "name": "Kapshur",
+  "description": "Manage the link pages of all your clients in Kapshur and find dead links on them.",
+  "publisher": "Kapshur",
+  "website": "https://kapshur.co/",
+  "url": "https://api.kapshur.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kapshur: link in bio for agencies. Manage every client's link in bio page: pages, short links, post tiles, check-up fixes, reports."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tirokdo",
+  "description": "Find gift ideas and organize a Secret Santa with the French service Tirokdo.",
+  "publisher": "Tirokdo",
+  "website": "https://www.tirokdo.com/",
+  "url": "https://api.tirokdo.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tirokdo - Idées cadeaux et Secret Santa. Secret Santa Tirokdo : idées cadeaux, lettres au Père Noël, création et suivi des tirages organisés"
+}

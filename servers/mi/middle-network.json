@@ -1,0 +1,23 @@
+{
+  "name": "middle.network",
+  "description": "86 DNS/DNSSEC, email auth/burners, SSL/TLS, PQC/CBOM, ping/MTR, WHOIS/RDAP, BGP/ASN & decoders.",
+  "publisher": "middle-dot-network",
+  "website": "https://middle.network/",
+  "repository": "https://github.com/middle-dot-network/agent-plugin",
+  "url": "https://mcp.middle.network/",
+  "category": "security",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "middle_network_api_key",
+      "label": "middle.network API Key",
+      "hint": "API key (starts with mn_live_). Create a free key at middle.network/account/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

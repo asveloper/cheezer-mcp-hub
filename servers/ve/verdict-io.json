@@ -1,0 +1,10 @@
+{
+  "name": "verdict.io",
+  "description": "Search court decisions and check whether a legal text quotes them correctly with verdict.io.",
+  "publisher": "verdict.io",
+  "website": "https://verdict.io/",
+  "url": "https://mcp.verdict.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

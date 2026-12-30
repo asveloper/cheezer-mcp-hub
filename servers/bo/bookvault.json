@@ -1,0 +1,12 @@
+{
+  "name": "Bookvault",
+  "description": "Order printed copies of your books at Bookvault and follow the orders.",
+  "publisher": "Bookvault",
+  "website": "https://bookvault.app/",
+  "url": "https://mcp.bookvault.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "accounting, bookkeeping"
+}

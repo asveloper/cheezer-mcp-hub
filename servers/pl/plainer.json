@@ -1,0 +1,11 @@
+{
+  "name": "Plainer",
+  "description": "Read the files you keep in Plainer, after you allow it in the browser.",
+  "publisher": "fainir",
+  "website": "https://plainer.app/connections",
+  "repository": "https://github.com/fainir/plainer-code",
+  "url": "https://plainer.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

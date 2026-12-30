@@ -1,0 +1,11 @@
+{
+  "name": "Tripletex",
+  "description": "Work with invoices, vouchers and projects in Tripletex, used by companies in Norway.",
+  "publisher": "Tripletex",
+  "website": "https://tripletex.no/",
+  "url": "https://mcp.tripletex.no/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

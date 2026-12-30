@@ -1,0 +1,10 @@
+{
+  "name": "handelsregister.ai",
+  "description": "Look up companies in the German commercial register, with documents and insolvencies.",
+  "publisher": "handelsregister.ai",
+  "website": "https://handelsregister.ai/",
+  "url": "https://mcp.handelsregister.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

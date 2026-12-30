@@ -1,0 +1,10 @@
+{
+  "name": "Roamze",
+  "description": "Find trails and campsites, check the weather there and plan outdoor trips in Roamze.",
+  "publisher": "Roamze",
+  "website": "https://roamze.com/",
+  "url": "https://mcp.roamze.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

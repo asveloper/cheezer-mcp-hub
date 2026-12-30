@@ -1,0 +1,10 @@
+{
+  "name": "Zendo",
+  "description": "Note what you spend and see your bills and cards in Zendo, a helper on WhatsApp from Brazil.",
+  "publisher": "Zendo",
+  "website": "https://zendo.com.br/",
+  "url": "https://mcp.zendo.com.br/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

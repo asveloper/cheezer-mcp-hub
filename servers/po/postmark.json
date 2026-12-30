@@ -1,0 +1,163 @@
+{
+  "name": "Postmark",
+  "description": "Send mail through Postmark, with or without a template, and see how your messages were delivered and opened.",
+  "publisher": "Postmark",
+  "website": "https://postmarkapp.com/",
+  "repository": "https://github.com/ActiveCampaign/postmark-mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "postmark_server_token",
+      "label": "Server API token",
+      "hint": "At account.postmarkapp.com, on your server's page under API Tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "POSTMARK_SERVER_TOKEN"
+    },
+    {
+      "id": "default_sender_email",
+      "label": "Sender address",
+      "hint": "One that Postmark has confirmed.",
+      "secret": false,
+      "in": "env",
+      "variable": "DEFAULT_SENDER_EMAIL"
+    },
+    {
+      "id": "default_message_stream",
+      "label": "Message stream",
+      "hint": "outbound for most.",
+      "secret": false,
+      "in": "env",
+      "variable": "DEFAULT_MESSAGE_STREAM"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 67,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@activecampaign/postmark-mcp",
+      "version": "2.1.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "postmark-mcp",
+    "args": [],
+    "env": {
+      "POSTMARK_SKIP_VERIFY": "true"
+    },
+    "lives": false,
+    "bytes": 25374720
+  },
+  "tools": [
+    {
+      "name": "sendEmail",
+      "description": "Send a single transactional email via Postmark. Accepts one recipient or an array of up to 50. The From address must be a verified sender signature. Open and link tracking are enabled automatically…"
+    },
+    {
+      "name": "sendEmailWithTemplate",
+      "description": "Send a single email rendered from a saved Postmark template. Supply either templateId (numeric) or templateAlias (string) plus a templateModel object that provides the template variables. The From…"
+    },
+    {
+      "name": "sendBatch",
+      "description": "Send up to 500 independent emails in a single synchronous Postmark API call (POST /email/batch). Each message has its own recipient, subject, and body. Returns per-message results — the overall HTTP…"
+    },
+    {
+      "name": "sendBatchWithTemplate",
+      "description": "Send the same Postmark template to up to 500 recipients in a single call, with per-recipient template models (POST /email/batchWithTemplates). Supply either templateId or templateAlias. Returns…"
+    },
+    {
+      "name": "listTemplates",
+      "description": "List saved email templates on this Postmark server. Returns up to 100 templates with name, ID, alias, subject, type (Standard or Layout), and layout binding. Use getTemplate to retrieve a template's…",
+      "readOnly": true
+    },
+    {
+      "name": "getTemplate",
+      "description": "Retrieve the full content of a single Postmark template — HTML body, text body, subject, type (Standard/Layout), and layout association — by numeric ID or string alias.",
+      "readOnly": true
+    },
+    {
+      "name": "createTemplate",
+      "description": "Create a new email template on this Postmark server. Requires a name and at least one of htmlBody or textBody. Subject is required for Standard templates and must be omitted for Layout templates…"
+    },
+    {
+      "name": "editTemplate",
+      "description": "Update an existing Postmark template's name, subject, HTML body, text body, alias, or layout binding. At least one field must be provided. Overwrites existing content in place — this cannot be…"
+    },
+    {
+      "name": "deleteTemplate",
+      "description": "Permanently delete a Postmark template by numeric ID or string alias. This cannot be undone. Layout templates cannot be deleted while Standard templates are still bound to them."
+    },
+    {
+      "name": "validateTemplate",
+      "description": "Validate Postmark Mustachio template syntax and variable references without saving anything. Checks subject, HTML body, and/or text body for errors and optionally renders them against a test data…",
+      "readOnly": true
+    },
+    {
+      "name": "searchOutboundMessages",
+      "description": "Search outbound message history on this Postmark server. Filter by recipient, sender, subject, tag, delivery status, message stream, or date range. Returns up to 500 messages per call with basic…",
+      "readOnly": true
+    },
+    {
+      "name": "getMessageDetails",
+      "description": "Retrieve the full delivery details and event timeline (Delivered, Opened, Clicked, Bounced, etc.) for a single outbound message by its Postmark MessageID. Use searchOutboundMessages to find a…",
+      "readOnly": true
+    },
+    {
+      "name": "diagnoseDelivery",
+      "description": "Diagnose why an email may not have reached a recipient. Runs message search, suppression lookup, and bounce history checks in parallel and returns a plain-English recommendation. Use this as a first…",
+      "readOnly": true
+    },
+    {
+      "name": "searchBounces",
+      "description": "Search the Postmark bounce log. Filter by bounce type, email address, tag, message ID, message stream, and date range. Returns bounce records with type, description, timestamp, and whether each…",
+      "readOnly": true
+    },
+    {
+      "name": "getBounceDump",
+      "description": "Retrieve the raw SMTP conversation transcript for a specific bounce record. Useful for diagnosing exactly how a remote mail server rejected a message. Dumps are only retained for 30 days after the…",
+      "readOnly": true
+    },
+    {
+      "name": "activateBounce",
+      "description": "Reactivate a deactivated email address so it can receive mail again on Postmark. Only works on bounces where CanActivate is true (typically HardBounce). SpamComplaint bounces cannot be reactivated…"
+    },
+    {
+      "name": "listSuppressions",
+      "description": "List suppressed email addresses on a Postmark message stream. Optionally filter by suppression reason (HardBounce, SpamComplaint, ManualSuppression), origin (Recipient, Customer, Admin), email…",
+      "readOnly": true
+    },
+    {
+      "name": "createSuppressions",
+      "description": "Add up to 50 email addresses to the suppression list for a Postmark message stream. Suppressed addresses will not receive mail on that stream. Each address in the response indicates whether…"
+    },
+    {
+      "name": "deleteSuppressions",
+      "description": "Remove up to 50 addresses from the suppression list on a Postmark message stream, allowing them to receive mail again. SpamComplaint suppressions cannot be deleted via API. Deleting a HardBounce…"
+    },
+    {
+      "name": "getDeliveryStats",
+      "description": "Retrieve outbound email statistics for this Postmark server. The default 'summary' stat returns headline open rate, click rate, bounce rate, and spam rate. Specify a stat value (opens, clicks…",
+      "readOnly": true
+    },
+    {
+      "name": "getServerInfo",
+      "description": "Retrieve this Postmark server's configuration: name, ID, color, SMTP activation status, inbound address, open and link tracking settings, and any legacy server-level webhook URLs. Use listWebhooks…",
+      "readOnly": true
+    },
+    {
+      "name": "listWebhooks",
+      "description": "List all webhooks configured on this Postmark server via the Webhooks API. Optionally filter by message stream. Shows each webhook's URL, numeric ID, stream, and enabled event triggers. Use the ID…",
+      "readOnly": true
+    },
+    {
+      "name": "createWebhook",
+      "description": "Register a new Postmark webhook that will receive HTTP POST notifications when specified events occur (opens, clicks, bounces, etc.). Requires an HTTPS URL and at least one enabled trigger. Webhooks…"
+    },
+    {
+      "name": "deleteWebhook",
+      "description": "Permanently delete a Postmark webhook by its numeric ID. Postmark will stop sending event notifications to that URL immediately. Use listWebhooks to find the ID."
+    }
+  ]
+}

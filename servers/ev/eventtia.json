@@ -1,0 +1,11 @@
+{
+  "name": "Eventtia",
+  "description": "Manage Eventtia events, attendees, registrations, agendas and check-ins.",
+  "publisher": "Eventtia",
+  "website": "https://www.eventtia.com/",
+  "repository": "https://github.com/Eventtia/connect-mcp-server",
+  "url": "https://connect-mcp.eventtia.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

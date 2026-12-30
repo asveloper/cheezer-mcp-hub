@@ -1,0 +1,11 @@
+{
+  "name": "Hostinger Mail",
+  "description": "Work with the mail in your mailbox at Hostinger.",
+  "publisher": "Hostinger",
+  "website": "https://hostinger.com/",
+  "url": "https://mcp.mail.hostinger.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

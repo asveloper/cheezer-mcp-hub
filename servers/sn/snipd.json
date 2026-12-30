@@ -1,0 +1,11 @@
+{
+  "name": "Snipd",
+  "description": "Find the podcasts, notes and highlights you saved in the app Snipd.",
+  "publisher": "Snipd",
+  "website": "https://snipd.com/",
+  "url": "https://mcp.snipd.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

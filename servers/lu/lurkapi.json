@@ -1,0 +1,11 @@
+{
+  "name": "LurkAPI",
+  "description": "Live public posts, profiles, ads, comments and transcripts from 16 social platforms and the web.",
+  "publisher": "mesmerlord",
+  "website": "https://lurkapi.com/",
+  "repository": "https://github.com/mesmerlord/lurkapi-claude-plugin",
+  "url": "https://api.lurkapi.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

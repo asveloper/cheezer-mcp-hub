@@ -1,0 +1,11 @@
+{
+  "name": "Model Status",
+  "description": "Is this AI model id retired, when does it shut off, and what does its provider say replaces it?",
+  "publisher": "joelp22-maker",
+  "website": "https://referencesource.org/ai-model-deprecation-and-retirement",
+  "repository": "https://github.com/joelp22-maker/referencesource-gemini-extension",
+  "url": "https://referencesource.org/mcp/models",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

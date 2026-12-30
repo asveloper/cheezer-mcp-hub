@@ -1,0 +1,11 @@
+{
+  "name": "Olimpia",
+  "description": "Deploy apps, Postgres, Redis and buckets in Buenos Aires.",
+  "publisher": "olimpiacloud",
+  "website": "https://olimpia.dev/",
+  "repository": "https://github.com/olimpiacloud/olimpia-skills",
+  "url": "https://api.olimpia.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ZalTrack",
+  "description": "Follow the prices of clothes at Zalando in 28 countries and get a message when one drops.",
+  "publisher": "ZalTrack",
+  "website": "https://www.zaltrack.dev/",
+  "repository": "https://github.com/zaltrackdev/zaltrack-mcp",
+  "url": "https://www.zaltrack.dev/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ZalTrack API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ZalTrack. Track Zalando prices and products with a scheduled watchlist, price history and alerts."
+}

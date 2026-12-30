@@ -1,0 +1,11 @@
+{
+  "name": "shopVOX",
+  "description": "Look up the quotes, orders and customers of your print or sign shop in shopVOX.",
+  "publisher": "shopVOX",
+  "website": "https://shopvox.com/",
+  "url": "https://mcp.shopvox.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

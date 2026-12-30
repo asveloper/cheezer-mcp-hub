@@ -1,0 +1,11 @@
+{
+  "name": "Mentimeter",
+  "description": "Create interactive presentations with polls, quizzes and questions in Mentimeter.",
+  "publisher": "Mentimeter",
+  "website": "https://www.mentimeter.com/",
+  "url": "https://ai.mentimeter.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

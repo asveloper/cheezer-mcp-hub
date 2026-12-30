@@ -1,0 +1,11 @@
+{
+  "name": "FormTango",
+  "description": "Form backend: create form endpoints, get framework snippets and read submissions.",
+  "publisher": "FormTango",
+  "website": "https://formtango.com/ai",
+  "repository": "https://github.com/formtango/gemini-extension",
+  "url": "https://formtango.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tariffsapi",
+  "description": "US import duty rates by HTS code and origin from Tariffs API (tariffsapi.com).",
+  "publisher": "Danrod16",
+  "repository": "https://github.com/Danrod16/tariffsapi-mcp",
+  "url": "https://tariffsapi.com/api/v1/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "tariffsapi_api_key",
+      "label": "Tariffsapi API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

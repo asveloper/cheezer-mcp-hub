@@ -1,0 +1,11 @@
+{
+  "name": "AgendaForge",
+  "description": "Event management for organizers: events, sessions, speakers, agendas, forms, approval-gated writes.",
+  "publisher": "AgendaForge",
+  "website": "https://agendaforge.app/",
+  "repository": "https://github.com/agendaforge/mcp",
+  "url": "https://mcp.agendaforge.app/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

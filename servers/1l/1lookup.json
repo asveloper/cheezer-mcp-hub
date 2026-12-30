@@ -1,0 +1,12 @@
+{
+  "name": "1Lookup",
+  "description": "Check phone numbers, email and IP addresses, one or many: carrier, kind, delivery and risk.",
+  "publisher": "1Lookup",
+  "website": "https://www.1lookup.io/",
+  "url": "https://app.1lookup.io/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "1Lookup. Validate phones, emails and IPs, one or in bulk: carrier, line type, DNC, deliverability and risk."
+}

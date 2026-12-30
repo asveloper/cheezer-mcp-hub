@@ -1,0 +1,12 @@
+{
+  "name": "Re:port Flow",
+  "description": "Make reports and forms in Japanese as PDF files from templates.",
+  "publisher": "Re:port Flow",
+  "website": "https://re-port-flow.com/",
+  "repository": "https://github.com/re-port-flow/reportflow-mcp",
+  "url": "https://mcp.re-port-flow.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Re:port Flow MCP. Generate PDF reports from Re:port Flow templates via Claude and other AI agents."
+}

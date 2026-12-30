@@ -1,0 +1,10 @@
+{
+  "name": "CertPanel",
+  "description": "See security checks, certificates and outages of your websites in CertPanel. It only reads.",
+  "publisher": "CertPanel",
+  "website": "https://certpanel.com/",
+  "url": "https://mcp.certpanel.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

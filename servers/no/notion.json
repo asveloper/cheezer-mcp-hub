@@ -1,0 +1,13 @@
+{
+  "name": "Notion",
+  "description": "Search, create and edit pages, databases and comments in your Notion workspace.",
+  "publisher": "Notion",
+  "website": "https://notion.com/",
+  "url": "https://mcp.notion.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "aliases": ["notion"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Notion's official MCP server: search, read, and update your Notion workspace from AI tools."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Verifox",
+  "description": "Check whether email addresses still work and find business emails with Verifox.",
+  "publisher": "Verifox",
+  "website": "https://verifox.ai/",
+  "repository": "https://github.com/verifoxturnix1/verifox-mcp",
+  "url": "https://mcp.verifox.ai/mcp",
+  "category": "sales",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Verifox API key",
+      "hint": "Your Verifox API key (foxkey_...). Get 1,000 free credits at verifox.ai/dashboard/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Verify email deliverability & find business emails (single or bulk) via the Verifox API."
+}

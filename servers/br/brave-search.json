@@ -1,0 +1,80 @@
+{
+  "name": "Brave Search",
+  "description": "Search the web, news, pictures, videos and places with Brave's own index.",
+  "publisher": "Brave",
+  "website": "https://brave.com/",
+  "repository": "https://github.com/brave/brave-search-mcp-server",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "brave_api_key",
+      "label": "Brave Search API key",
+      "hint": "At api-dashboard.search.brave.com, under API Keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "BRAVE_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "stars": 1671,
+  "excludeTools": ["brave_summarizer", "brave_answers"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@brave/brave-search-mcp-server",
+      "version": "2.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "brave-search-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 29163520
+  },
+  "tools": [
+    {
+      "name": "brave_web_search",
+      "title": "brave_web_search",
+      "description": "Performs web searches using the Brave Search API and returns comprehensive search results with rich metadata. When to use: - General web searches for information, facts, or current topics…",
+      "readOnly": true
+    },
+    {
+      "name": "brave_local_search",
+      "title": "brave_local_search",
+      "description": "Brave Local Search API provides enrichments for location search results. Access to this API is available only through the Brave Search API Pro plans; confirm the user's plan before using this tool…",
+      "readOnly": true
+    },
+    {
+      "name": "brave_video_search",
+      "title": "brave_video_search",
+      "description": "Searches for videos using Brave's Video Search API and returns structured video results with metadata. When to use: - When you need to find videos related to a specific topic, keyword, or query…",
+      "readOnly": true
+    },
+    {
+      "name": "brave_image_search",
+      "title": "brave_image_search",
+      "description": "Performs an image search using the Brave Search API. Helpful for when you need pictures of people, places, things, graphic design ideas, art inspiration, and more. When relaying results in a markdown…",
+      "readOnly": true
+    },
+    {
+      "name": "brave_news_search",
+      "title": "brave_news_search",
+      "description": "This tool searches for news articles using Brave's News Search API based on the user's query. Use it when you need current news information, breaking news updates, or articles about specific topics…",
+      "readOnly": true
+    },
+    {
+      "name": "brave_llm_context",
+      "title": "brave_llm_context",
+      "description": "Retrieves pre-extracted, relevance-ranked web content using Brave's LLM Context API, optimized for AI agents, LLM grounding, and RAG pipelines. Unlike a traditional web search that returns links and…",
+      "readOnly": true
+    },
+    {
+      "name": "brave_place_search",
+      "title": "brave_place_search",
+      "description": "Searches Brave's Place Search API. A single call may populate any combination of 'results' (POIs), 'cities', 'countries', 'regions', 'neighborhoods', 'addresses', 'streets', 'mixed' (result…",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Monito",
+  "description": "Test a web app in a real browser from plain English. Passed, failed or cannot verify, with evidence.",
+  "publisher": "BartoszJarocki",
+  "website": "https://www.monito.dev/",
+  "repository": "https://github.com/BartoszJarocki/monito.dev-mcp",
+  "url": "https://www.monito.dev/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Valuein",
+  "description": "Look up U.S. company figures as they stood on the day of each SEC filing, with Valuein.",
+  "publisher": "Valuein",
+  "website": "https://valuein.biz/",
+  "repository": "https://github.com/valuein/valuein",
+  "url": "https://mcp.valuein.biz/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data. Point-in-time, survivorship-free SEC EDGAR fundamentals + smart-money signals for AI agents."
+}

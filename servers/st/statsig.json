@@ -1,0 +1,11 @@
+{
+  "name": "Statsig",
+  "description": "Explore experiments, feature flags and metrics of your Statsig project.",
+  "publisher": "Statsig",
+  "website": "https://www.statsig.com/",
+  "url": "https://api.statsig.com/v3/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

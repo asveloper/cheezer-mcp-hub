@@ -1,0 +1,23 @@
+{
+  "name": "D1 Standings",
+  "description": "See standings, polls and team records of U.S. college football and basketball.",
+  "publisher": "D1 Standings",
+  "website": "https://www.d1standings.com/",
+  "repository": "https://github.com/ticklayer/d1standings",
+  "url": "https://www.d1standings.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "D1 Standings API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "D1Standings — US Division I College Sports Standings & Polls. Division I college sports standings, polls, Power Index, Quad-1-4 resumes & 2004-present data."
+}

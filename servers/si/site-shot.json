@@ -1,0 +1,14 @@
+{
+  "name": "Site-Shot",
+  "description": "Take a picture of a whole web page, without its ads and cookie notices, with Site-Shot.",
+  "publisher": "Site-Shot",
+  "website": "https://www.site-shot.com/",
+  "repository": "https://github.com/site-shot/site-shot-mcp",
+  "url": "https://www.site-shot.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 3,
+  "searchText": "Site-Shot. Website screenshot API for AI agents: full-page, ad & cookie-banner removal, paid-plan geo"
+}

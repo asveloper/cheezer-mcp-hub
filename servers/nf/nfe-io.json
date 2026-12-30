@@ -1,0 +1,11 @@
+{
+  "name": "NFE.io",
+  "description": "Issue electronic invoices for services in Brazil and look up companies and tax rates with NFE.io.",
+  "publisher": "NFE.io",
+  "website": "https://nfe.io/",
+  "url": "https://mcp.nfe.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

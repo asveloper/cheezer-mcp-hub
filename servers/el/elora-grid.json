@@ -1,0 +1,11 @@
+{
+  "name": "Elora Grid",
+  "description": "Draw electrical plans in 2D and 3D and find parts with their data sheets in Elora Grid.",
+  "publisher": "Elora Grid",
+  "website": "https://mcp.eloragrid.ai/docs",
+  "url": "https://mcp.eloragrid.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Elora Grid. AI electrical drafting: create and edit 2D/3D drawings. Find equipment CAD, datasheets and manuals."
+}

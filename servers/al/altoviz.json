@@ -1,0 +1,11 @@
+{
+  "name": "Altoviz",
+  "description": "Write quotes and invoices and follow payments in Altoviz, from France.",
+  "publisher": "Altoviz",
+  "website": "https://altoviz.com/",
+  "url": "https://mcp.altoviz.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Altoviz MCP Server. Altoviz invoicing app for french small businesses"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tipalti",
+  "description": "Read bills, payees, payments, balances and cards in Tipalti. It only reads.",
+  "publisher": "Tipalti",
+  "website": "https://tipalti.com/",
+  "url": "https://mcp.tipalti.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

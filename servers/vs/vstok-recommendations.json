@@ -1,0 +1,11 @@
+{
+  "name": "VStok recommendations",
+  "description": "Review verified VStok recommendations and execution status.",
+  "publisher": "novolgit",
+  "repository": "https://github.com/novolgit/vstok-agent-plugins",
+  "url": "https://api.vstok.net/api/mcp/v1",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": ["list_projects", "list_actionable_recommendations", "get_recommendation_context", "get_execution"]
+}

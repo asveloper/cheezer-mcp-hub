@@ -1,0 +1,12 @@
+{
+  "name": "LeadPlan",
+  "description": "Manage website widgets and the leads they bring in the Russian service LeadPlan.",
+  "publisher": "LeadPlan",
+  "website": "https://leadplan.ru/",
+  "repository": "https://github.com/DashaMail/leadplan-mcp",
+  "url": "https://mcp.leadplan.ru/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LeadPlan. Website widgets and lead capture: sites, widgets, leads, stats. OAuth 2.1, per-section access."
+}

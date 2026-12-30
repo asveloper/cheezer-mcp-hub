@@ -1,0 +1,11 @@
+{
+  "name": "PawnCounter",
+  "description": "Ask about your pawn shop: sales and margins, aged stock, the loan book, item history, and the counter's offers and counts. Your own PawnCounter data, read-only; connect with a one-time code from the PawnCounter app. By Adelyons.",
+  "publisher": "adelyons-mcp",
+  "website": "https://mcp.adelyons.com/pawncounter",
+  "repository": "https://github.com/adelyons-mcp/pawncounter",
+  "url": "https://mcp.adelyons.com/pawncounter/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

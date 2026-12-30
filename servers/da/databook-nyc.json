@@ -1,0 +1,24 @@
+{
+  "name": "Databook NYC",
+  "description": "Search New York City contracts, payments, jobs, budgets and council laws.",
+  "publisher": "Databook NYC",
+  "website": "https://databook.nyc/",
+  "repository": "https://github.com/sarapis/databook",
+  "url": "https://api.databook.nyc/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Databook NYC API key",
+      "hint": "A free personal key from databook.nyc/my/ai-tools: a higher rate limit, and the three tools that file answers or reviews. Every other tool works without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Databook NYC. New York City government data: contracts, payments, jobs, budgets, capital projects, Council laws."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Gridinsoft Inspector",
+  "description": "Check where a link leads and whether a website is known to be dangerous.",
+  "publisher": "Gridinsoft",
+  "website": "https://inspector.gridinsoft.com/",
+  "repository": "https://github.com/gridinsoft/mcp-inspector",
+  "url": "https://inspector.gridinsoft.com/mcp/server",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Gridinsoft Inspector. Check link destinations locally for free. Connect Inspector for domain reputation and URL reports."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LaunchDarkly",
+  "description": "Create, change and check feature flags and other settings of your apps in LaunchDarkly.",
+  "publisher": "LaunchDarkly",
+  "website": "https://launchdarkly.com/",
+  "url": "https://mcp.launchdarkly.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

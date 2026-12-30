@@ -1,0 +1,12 @@
+{
+  "name": "Mailpro",
+  "description": "Manage contacts and send email and SMS campaigns with Mailpro.",
+  "publisher": "Mailpro",
+  "website": "https://www.mailpro.com/",
+  "url": "https://api.mailpro.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Mailpro. Email and SMS marketing from your AI assistant: contacts, campaigns, stats, sends with approval."
+}

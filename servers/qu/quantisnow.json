@@ -1,0 +1,13 @@
+{
+  "name": "Quantisnow",
+  "description": "Read stock news, prices, SEC filings, insider trades and fund holdings on Quantisnow.",
+  "publisher": "Quantisnow",
+  "website": "https://www.quantisnow.com/",
+  "repository": "https://github.com/quantisnow/quantisnow-mcp",
+  "url": "https://www.quantisnow.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Quantisnow. US stocks: news, prices, SEC EDGAR full-text search, insider trades, 13F, XBRL, stock screener."
+}

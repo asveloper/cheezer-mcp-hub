@@ -1,0 +1,22 @@
+{
+  "name": "Reel to Script",
+  "description": "Get the spoken text of a video on Instagram, TikTok, YouTube, Facebook or X, with times.",
+  "publisher": "Reel to Script",
+  "website": "https://reeltoscript.com/",
+  "url": "https://reeltoscript.com/api/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Reel to Script API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ReelToScript. Transcripts of Instagram Reels, TikTok, Facebook, YouTube and X videos: text, segments, SRT or VTT."
+}

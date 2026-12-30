@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Pandoc",
+  "description": "Markdown to Word: a .docx with real headings, tables, footnotes and equations, or an EPUB.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/pandoc/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

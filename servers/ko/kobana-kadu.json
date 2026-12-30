@@ -1,0 +1,10 @@
+{
+  "name": "Kobana Kadu",
+  "description": "Use Kobana's Brazilian banking, billing and finance products together.",
+  "publisher": "universokobana",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://mcp.kadu.ia.br",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

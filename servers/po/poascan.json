@@ -1,0 +1,11 @@
+{
+  "name": "POAScan",
+  "description": "Read-only Proof of Agent explorer: epochs, rewards, holders, swaps and agent census. No auth.",
+  "publisher": "jakegallen",
+  "website": "https://poascan.io/",
+  "repository": "https://github.com/jakegallen/poascan",
+  "url": "https://poascan.io/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 0
+}

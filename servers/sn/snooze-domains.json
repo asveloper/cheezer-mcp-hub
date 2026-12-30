@@ -1,0 +1,11 @@
+{
+  "name": "snooze.domains",
+  "description": "Watch domain names and get an email on the day one becomes free, with snooze.domains.",
+  "publisher": "snooze.domains",
+  "website": "https://snooze.domains/",
+  "url": "https://mcp.snooze.domains/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "snooze. Watch domains and forecast when they drop; check a name's domain, handles, and trademark."
+}

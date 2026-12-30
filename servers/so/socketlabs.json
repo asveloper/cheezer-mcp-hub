@@ -1,0 +1,11 @@
+{
+  "name": "SocketLabs",
+  "description": "See how many of your company's emails arrive and which do not, in SocketLabs.",
+  "publisher": "SocketLabs",
+  "website": "https://socketlabs.com/",
+  "url": "https://mcp.socketlabs.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

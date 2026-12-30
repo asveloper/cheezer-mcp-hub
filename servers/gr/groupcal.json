@@ -1,0 +1,10 @@
+{
+  "name": "GroupCal",
+  "description": "See the calendars you share with others in GroupCal and add or change events.",
+  "publisher": "GroupCal",
+  "website": "https://groupcal.app/",
+  "url": "https://mcp.groupcal.app/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Supadata",
+  "description": "Get transcripts and details of videos on YouTube, TikTok, Instagram and X and read web pages.",
+  "publisher": "Supadata",
+  "website": "https://supadata.ai/",
+  "repository": "https://github.com/supadata-ai/mcp",
+  "url": "https://api.supadata.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Supadata. Video transcripts, metadata and structured data from YouTube, TikTok, Instagram, X; web scraping."
+}

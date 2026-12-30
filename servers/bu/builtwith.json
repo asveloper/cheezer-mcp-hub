@@ -1,0 +1,24 @@
+{
+  "name": "BuiltWith",
+  "description": "Find out which technology a website is built with and who else uses it.",
+  "publisher": "BuiltWith",
+  "website": "https://builtwith.com/",
+  "url": "https://api.builtwith.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BuiltWith API key",
+      "hint": "For accountless tools.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "BuiltWith. Official BuiltWith tools for website technologies, company research, relationships, and trends."
+}

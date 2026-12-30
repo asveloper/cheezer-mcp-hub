@@ -1,0 +1,11 @@
+{
+  "name": "AutoPrintFarm",
+  "description": "Run a 3D print farm: Bambu, Prusa and Klipper printers, print queue, stock, Etsy/Shopify orders.",
+  "publisher": "AutoPrintFarm",
+  "website": "https://docs.autoprintfarm.com/connect-ai",
+  "repository": "https://github.com/AutoPrintFarm/autoprintfarm-mcp",
+  "url": "https://api.autoprintfarm.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

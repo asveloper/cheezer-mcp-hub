@@ -1,0 +1,11 @@
+{
+  "name": "Tax1099",
+  "description": "Prepare and file U.S. tax forms such as 1099 and W-2 with Tax1099.",
+  "publisher": "Tax1099",
+  "website": "https://tax1099.com/",
+  "url": "https://mcp.tax1099.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

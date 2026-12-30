@@ -1,0 +1,11 @@
+{
+  "name": "ChargebackDesk",
+  "description": "See the disputes in your Stripe account and prepare an answer to each of them.",
+  "publisher": "ChargebackDesk",
+  "website": "https://thechargebackdesk.com/assistants",
+  "url": "https://app.thechargebackdesk.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "ChargebackDesk. Stripe disputes for US sellers: finds them, drafts each response from Stripe's records for your OK."
+}

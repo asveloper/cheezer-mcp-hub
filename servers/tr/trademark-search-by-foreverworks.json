@@ -1,0 +1,12 @@
+{
+  "name": "Trademark Search by Foreverworks",
+  "description": "Find out if a name you like is taken as a trademark in the U.S. or the EU.",
+  "publisher": "Foreverworks",
+  "website": "https://foreverworks.github.io/",
+  "repository": "https://github.com/foreverworks/mcps",
+  "url": "https://mcp.foreverworks.com/trademarks",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Trademark search. Check whether a name is already a registered or pending trademark in the US or the EU."
+}

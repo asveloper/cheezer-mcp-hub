@@ -1,0 +1,23 @@
+{
+  "name": "Open Labor Project",
+  "description": "Look up labor times, torque, fluids and error codes for car repairs.",
+  "publisher": "Open Labor Project",
+  "website": "https://openlaborproject.com/",
+  "url": "https://openlaborproject.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Open Labor Project API key",
+      "hint": "Free Open Labor Project API key (instant signup at openlaborproject.com/developers)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Open Labor Project - Auto Repair Data. Labor times, torque specs, fluid capacities, DTC codes and battery specs for vehicles 1955-present."
+}

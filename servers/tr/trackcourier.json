@@ -1,0 +1,11 @@
+{
+  "name": "TrackCourier",
+  "description": "Track parcels of Speed Post, DTDC, Delhivery, Blue Dart and other Indian couriers.",
+  "publisher": "TrackCourier.io",
+  "website": "https://api.trackcourier.io/",
+  "url": "https://api.trackcourier.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TrackCourier.io. Track shipments from Speed Post, DTDC, Delhivery, Blue Dart and other Indian couriers with one API."
+}

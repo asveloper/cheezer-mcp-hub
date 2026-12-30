@@ -1,0 +1,11 @@
+{
+  "name": "Bulko Cold Email and SMTP Relay",
+  "description": "Cold email campaigns, email verification and replies. Agents can sign up by emailed code.",
+  "publisher": "blureshot",
+  "website": "https://bulko.io/",
+  "repository": "https://github.com/blureshot/bulko-mcp",
+  "url": "https://bulko.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

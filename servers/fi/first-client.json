@@ -1,0 +1,11 @@
+{
+  "name": "First Client",
+  "description": "Find local US businesses that need a website, with proof, a price range, a message to send and a demo page. Searching is free and needs no account.",
+  "publisher": "tensorust-ai",
+  "website": "https://firstclient.tensorust.com/",
+  "repository": "https://github.com/tensorust-ai/first-client-skills",
+  "url": "https://firstclient.tensorust.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

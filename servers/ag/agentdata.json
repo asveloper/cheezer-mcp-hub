@@ -1,0 +1,12 @@
+{
+  "name": "AgentData",
+  "description": "See which companies use a certain software, with proof and dates, to find new customers.",
+  "publisher": "AgentData",
+  "website": "https://useagentdata.com/",
+  "repository": "https://github.com/nick-timms/agentdata-mcp-server",
+  "url": "https://mcp.useagentdata.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AgentData. Customer lists of B2B software: every company using a technology, with evidence and dates."
+}

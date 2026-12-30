@@ -1,0 +1,12 @@
+{
+  "name": "NuBerea",
+  "description": "Study the Bible in its old languages: what words mean, their grammar and the manuscripts.",
+  "publisher": "NuBerea",
+  "website": "https://nuberea.com/",
+  "repository": "https://github.com/streamsapps/nuberea-mcp",
+  "url": "https://mcp.nuberea.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NuBerea. AI-powered biblical research tools — lexicons, morphology, manuscripts, and more."
+}

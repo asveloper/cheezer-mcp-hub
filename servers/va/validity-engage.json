@@ -1,0 +1,11 @@
+{
+  "name": "Validity Engage",
+  "description": "Check whether your marketing emails reach the inbox and look at competitors' emails.",
+  "publisher": "Validity",
+  "website": "https://www.validity.com/",
+  "url": "https://engage-api.vfe-prod.validityhq.net/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

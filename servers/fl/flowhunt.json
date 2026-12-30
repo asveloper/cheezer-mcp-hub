@@ -1,0 +1,11 @@
+{
+  "name": "FlowHunt",
+  "description": "Build and run automatic helpers for marketing, sales and support in FlowHunt.",
+  "publisher": "FlowHunt",
+  "website": "https://flowhunt.io/",
+  "url": "https://mcp.flowhunt.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Devfolio",
+  "description": "Find hackathons on Devfolio, apply to them and work with your team and projects.",
+  "publisher": "Devfolio",
+  "website": "https://devfolio.co/",
+  "url": "https://mcp.devfolio.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

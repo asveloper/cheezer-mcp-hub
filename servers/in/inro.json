@@ -1,0 +1,13 @@
+{
+  "name": "Inrō",
+  "description": "Answer Instagram messages and comments automatically and publish posts with Inrō.",
+  "publisher": "Inrō",
+  "website": "https://www.inro.social/",
+  "repository": "https://github.com/inro-app/instagram-mcp",
+  "url": "https://api.inro.social/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Inrō for Instagram. Instagram MCP for DM and comment automation, AI Agent and content publishing via Meta's official API"
+}

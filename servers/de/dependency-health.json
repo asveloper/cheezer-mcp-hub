@@ -1,0 +1,11 @@
+{
+  "name": "Dependency Health",
+  "description": "Package alive? Verdict with evidence: deprecated, archived, stale or active; plus runtime EOL dates.",
+  "publisher": "superbot-helper",
+  "website": "https://dephealth.dsh.sh/",
+  "repository": "https://github.com/superbot-helper/dephealth-mcp",
+  "url": "https://dephealth.dsh.sh/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

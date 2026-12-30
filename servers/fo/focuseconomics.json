@@ -1,0 +1,11 @@
+{
+  "name": "FocusEconomics",
+  "description": "Look up what economists expect for growth, prices and rates in many countries.",
+  "publisher": "FocusEconomics",
+  "website": "https://focus-economics.com/",
+  "url": "https://mcp.focus-economics.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

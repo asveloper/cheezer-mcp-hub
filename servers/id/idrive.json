@@ -1,0 +1,11 @@
+{
+  "name": "IDrive",
+  "description": "Find, upload and share the files you keep in IDrive and look after your backups.",
+  "publisher": "IDrive",
+  "website": "https://idrive.com/",
+  "url": "https://mcp.idrive.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

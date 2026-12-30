@@ -1,0 +1,12 @@
+{
+  "name": "NetDocuments",
+  "description": "Search and open documents and emails your firm stores in NetDocuments.",
+  "publisher": "NetDocuments",
+  "website": "https://www.netdocuments.com/",
+  "url": "https://web-api.us.netdocuments.app/connect/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-commerce, ecommerce, online store"
+}

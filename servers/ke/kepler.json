@@ -1,0 +1,10 @@
+{
+  "name": "Kepler",
+  "description": "Analyze companies and build financial models with a source for each number.",
+  "publisher": "Kepler",
+  "website": "https://kepler.ai/",
+  "url": "https://mcp.kepler.ai/api/mcp/v1",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

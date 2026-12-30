@@ -1,0 +1,87 @@
+{
+  "name": "Contri",
+  "description": "Tells whether a GitHub issue is free to take, its project alive and a maintainer likely to reply.",
+  "publisher": "alphasafal",
+  "repository": "https://github.com/alphasafal/contri",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "github_token",
+      "label": "GitHub token",
+      "hint": "Allows more requests an hour. At github.com/settings/tokens, for public repositories, no rights needed.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GITHUB_TOKEN"
+    }
+  ],
+  "stars": 4,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "contri-mcp",
+      "version": "0.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "contri-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 22192128
+  },
+  "tools": [
+    {
+      "name": "check_issue",
+      "title": "Can I take this issue?",
+      "description": "Is this issue free to take? One verdict (Looks free, Claimed by @x, Claim went quiet, Open PR #n, Assigned, Closed, Partly checked) from assignees, claim comments and referencing PRs, with evidence…",
+      "readOnly": true
+    },
+    {
+      "name": "check_issues",
+      "title": "Can I take any of these issues?",
+      "description": "check_issue for up to 10 issues in one call, verdicts only by default. Same cost per issue.",
+      "readOnly": true
+    },
+    {
+      "name": "repo_health",
+      "title": "Is this project alive?",
+      "description": "Is the project alive? PRs merged in 90 days (bots excluded), human authors, commits, weekly merges, median time to merge, open counts, latest release. 2 requests signed in, ~7 anonymous.",
+      "readOnly": true
+    },
+    {
+      "name": "team_responsiveness",
+      "title": "Will a maintainer reply?",
+      "description": "Will a maintainer reply? Median first team reply to outside PRs and issues, who is still waiting, and the maintainer roster. Call once per repository before check_issue: it improves claim detection…",
+      "readOnly": true
+    },
+    {
+      "name": "find_issues",
+      "title": "Find issues to take",
+      "description": "Open issues in one repository, newest activity first; defaults to beginner labels without an assignee. Comment claims are not checked: confirm with check_issue(s). 3 requests signed in, 2 anonymous.",
+      "readOnly": true
+    },
+    {
+      "name": "discover_projects",
+      "title": "Discover projects",
+      "description": "Active public projects ranked by recent human merges and open good-first-issues, by language or topic. 1 request per language signed in, ~7 anonymous.",
+      "readOnly": true
+    },
+    {
+      "name": "contribution_brief",
+      "title": "Contribution brief",
+      "description": "A source-linked brief for one issue plus links to the project's README, contributing guide, code of conduct and templates. One request more than check_issue.",
+      "readOnly": true
+    },
+    {
+      "name": "sign_in",
+      "title": "Sign in with GitHub",
+      "description": "GitHub device-flow sign-in (60 → 5,000 requests an hour, public read-only, no scopes). Ask the user first. Show the returned code and link exactly; CONTRI notices the approval by itself. Call again…"
+    },
+    {
+      "name": "sign_out",
+      "title": "Sign out of GitHub",
+      "description": "Forgets the sign_in credential, including the saved copy. A GITHUB_TOKEN in the MCP config must be removed there."
+    }
+  ]
+}

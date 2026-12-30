@@ -1,0 +1,21 @@
+{
+  "name": "Nodion",
+  "description": "Put apps, databases and websites online at Nodion, a cloud host in Europe.",
+  "publisher": "Nodion",
+  "website": "https://www.nodion.com/",
+  "url": "https://mcp.nodion.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Nodion API key",
+      "hint": "In Nodion under Account, Security. Nodion shows it only once, it starts with nodion_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

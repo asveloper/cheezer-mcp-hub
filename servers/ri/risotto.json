@@ -1,0 +1,20 @@
+{
+  "name": "Risotto",
+  "description": "Search IT help desk tickets and answers and run Risotto's actions.",
+  "publisher": "Risotto",
+  "website": "https://tryrisotto.com/",
+  "url": "https://api.tryrisotto.com/o/{organization}/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "organization",
+      "label": "Risotto organization ID",
+      "hint": "In Risotto under Settings, Integrations, MCP: the part of the address that starts with org_.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

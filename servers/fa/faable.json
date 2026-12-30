@@ -1,0 +1,12 @@
+{
+  "name": "Faable",
+  "description": "Put apps online from GitHub, read their logs and manage their users at Faable, hosted in the EU.",
+  "publisher": "Faable",
+  "website": "https://faable.com/",
+  "repository": "https://github.com/faablecloud/faable",
+  "url": "https://mcp.faable.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Faable — Deploy & Auth. Deploy apps from GitHub, read build/runtime logs, and manage your app's users from your AI agent."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "SEOcrawl",
+  "description": "Watch how your site does in search, find its faults and write reports with SEOcrawl.",
+  "publisher": "SEOcrawl",
+  "website": "https://seocrawl.ai/",
+  "repository": "https://github.com/SEOcrawl/seocrawl-mcp",
+  "url": "https://mcp.seocrawl.ai",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SEOcrawl AI. SEO MCP server: Search Console, GA4, Crawler and AI visibility across 6 AI engines"
+}

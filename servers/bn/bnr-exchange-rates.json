@@ -1,0 +1,12 @@
+{
+  "name": "BNR Exchange Rates",
+  "description": "See the rate the National Bank of Romania set for a currency on a certain day and convert amounts.",
+  "publisher": "Foreverworks",
+  "website": "https://foreverworks.github.io/",
+  "repository": "https://github.com/foreverworks/mcps",
+  "url": "https://mcp.foreverworks.com/bnr",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BNR exchange rates. Look up the National Bank of Romania's rate for any day, and convert amounts to and from RON."
+}

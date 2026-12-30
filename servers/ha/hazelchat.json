@@ -1,0 +1,11 @@
+{
+  "name": "Hazelchat",
+  "description": "Check your Hazelchat website agent: visitor questions, gaps and enquiries; add answers to its draft.",
+  "publisher": "hazelchat-co",
+  "website": "https://hazelchat.co/docs/ai-assistants/",
+  "repository": "https://github.com/hazelchat-co/gemini-extension",
+  "url": "https://app.hazelchat.co/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

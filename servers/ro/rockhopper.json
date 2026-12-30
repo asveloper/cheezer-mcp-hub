@@ -1,0 +1,10 @@
+{
+  "name": "Rockhopper",
+  "description": "Compare versions of spreadsheets, see every change and review them in Rockhopper.",
+  "publisher": "Rockhopper",
+  "website": "https://www.rockhopper.co/",
+  "url": "https://mcp.rockhopper.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

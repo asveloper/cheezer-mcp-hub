@@ -1,0 +1,11 @@
+{
+  "name": "CAC Search by Nova (CIVAI)",
+  "description": "Look up Nigerian companies on the Corporate Affairs Commission register.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-bgpt-cacnigeria-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-bgpt-cacnigeria",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

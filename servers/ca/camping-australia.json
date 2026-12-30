@@ -1,0 +1,11 @@
+{
+  "name": "Camping Australia",
+  "description": "Find a campsite, paid or free, in Australia, North America, New Zealand, Argentina or Chile.",
+  "publisher": "Camping Australia",
+  "website": "https://campingaustralia.com.au/",
+  "url": "https://mcp.campingaustralia.com.au/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Camping Australia. Search campsites, caravan parks and free camps in Australia, the US, Canada, NZ, Argentina, Chile."
+}

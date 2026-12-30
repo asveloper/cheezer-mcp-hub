@@ -1,0 +1,11 @@
+{
+  "name": "ImageFactory AdOps",
+  "description": "AI ad ops from chat: create ad banners and run campaigns on Meta, Google, Naver, Kakao and TikTok.",
+  "publisher": "ImagesFactory",
+  "website": "https://www.imagefactory.co.kr/",
+  "repository": "https://github.com/ImagesFactory/imagefactory-adops-plugin",
+  "url": "https://www.imagefactory.co.kr/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

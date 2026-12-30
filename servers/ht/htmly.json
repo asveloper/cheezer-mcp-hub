@@ -1,0 +1,10 @@
+{
+  "name": "HTMLy",
+  "description": "Publish static HTML sites on HTMLy (htmly.com.br). with OAuth plus the htmly-publish skill.",
+  "publisher": "htmlybr",
+  "repository": "https://github.com/htmlybr/skills",
+  "url": "https://htmly.com.br/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 3
+}

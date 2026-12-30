@@ -1,0 +1,10 @@
+{
+  "name": "Fleetee",
+  "description": "Look after the bookings, contracts and cars of your car rental firm in Fleetee, a tool in French.",
+  "publisher": "Fleetee",
+  "website": "https://fleetee.io/",
+  "url": "https://mcp.fleetee.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

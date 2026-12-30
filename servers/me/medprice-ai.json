@@ -1,0 +1,12 @@
+{
+  "name": "MedPrice AI",
+  "description": "Compare what hospitals in the U.S. charge for a treatment.",
+  "publisher": "MedPrice AI",
+  "website": "https://medprice.ai/",
+  "repository": "https://github.com/medprice-ai/mcp-medprice-ai",
+  "url": "https://mcp.medprice.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MedPrice AI. Hosted MCP server exposing US hospital procedure cost data to AI assistants"
+}

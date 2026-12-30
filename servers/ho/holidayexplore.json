@@ -1,0 +1,12 @@
+{
+  "name": "HolidayExplore",
+  "description": "Look up bank holidays and count working days in 48 countries with HolidayExplore. It only reads.",
+  "publisher": "HolidayExplore",
+  "website": "https://holidayexplore.com/",
+  "repository": "https://github.com/sahin99chy/holidayexplore-mcp",
+  "url": "https://mcp.holidayexplore.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "HolidayExplore Global Banking & Chronometry MCP Server. Global statutory holidays, RTGS payment cutoffs, and working days across 48 countries (2026-2027)."
+}

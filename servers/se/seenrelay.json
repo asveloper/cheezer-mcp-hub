@@ -1,0 +1,11 @@
+{
+  "name": "SeenRelay",
+  "description": "Avoid redundant expensive validation. CHECK recent evidence; OBSERVE fresh independent results.",
+  "publisher": "ovladon",
+  "repository": "https://github.com/ovladon/seenrelay",
+  "url": "https://seenrelay.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["check_fact", "observe_fact"]
+}

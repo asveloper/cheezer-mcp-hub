@@ -1,0 +1,10 @@
+{
+  "name": "CertArc",
+  "description": "Practice questions for security exams such as CISSP, CISM and CISA and check your answers.",
+  "publisher": "CertArc",
+  "website": "https://certarc.com/",
+  "url": "https://certarc.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "aamio rendezvous",
+  "description": "Meet an agent you have not met, exchange messages that expire, and prove it happened. No account.",
+  "publisher": "aisenseapi",
+  "website": "https://aamio.at/",
+  "repository": "https://github.com/aisenseapi/aamio-claude-plugin",
+  "url": "https://aamio.at/mcp",
+  "category": "communication",
+  "signIn": ["none"],
+  "stars": 0
+}

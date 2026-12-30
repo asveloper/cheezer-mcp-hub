@@ -1,0 +1,11 @@
+{
+  "name": "Instagram Agent by Nova (CIVAI)",
+  "description": "Post, search and answer messages with your own Instagram account.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/instagram-web-agent",
+  "repository": "https://github.com/civai-technologies/instagram-web-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/instagram-web-agent",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

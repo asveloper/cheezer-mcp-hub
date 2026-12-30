@@ -1,0 +1,11 @@
+{
+  "name": "Neotask",
+  "description": "Run your Neotask workspace: companies, agents, tasks, runs, boards and approvals.",
+  "publisher": "Neotask",
+  "website": "https://neotask.ai/",
+  "repository": "https://github.com/NeotaskInc/neotask-mcp",
+  "url": "https://neotask.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "mindmap.io",
+  "description": "Make a mind map of any topic and ask further questions at each of its points.",
+  "publisher": "mindmap.io",
+  "website": "https://mindmap.io/",
+  "repository": "https://github.com/MohGanji/mindmapio-mcp",
+  "url": "https://mindmap.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "mindmap.io. Create mindmaps of any topic from Claude, Cursor or any AI agent. Every node can be an AI chat."
+}

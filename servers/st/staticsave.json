@@ -1,0 +1,10 @@
+{
+  "name": "StaticSave",
+  "description": "Keep style sheets, scripts, data files and pictures for your websites online at StaticSave.",
+  "publisher": "StaticSave",
+  "website": "https://staticsave.com/",
+  "url": "https://mcp.staticsave.com/",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mem0",
+  "description": "Keep facts in Mem0 that your assistants can look up and change in later chats.",
+  "publisher": "Mem0",
+  "website": "https://mem0.ai/",
+  "url": "https://mcp.mem0.ai/mcp/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Persistent memory for AI agents: add, search, update, and delete long-term memories."
+}

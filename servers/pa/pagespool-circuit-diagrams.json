@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Circuit Diagrams",
+  "description": "Circuit diagram maker: from a battery with a lamp to an Arduino with its modules, to print.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/schemdraw/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "WizeLens",
+  "description": "Read-only access to your WizeLens traces, errors, slow queries, logs, metrics, and alerts.",
+  "publisher": "wizeworksllc",
+  "website": "https://wizelens.com/docs/ai-access/",
+  "repository": "https://github.com/wizeworksllc/wizelens-plugins",
+  "url": "https://mcp.wizelens.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "MangaBaka",
+  "description": "Look up manga and light novels, see whether they are finished and find the next one to read.",
+  "publisher": "MangaBaka",
+  "website": "https://mangabaka.org/",
+  "url": "https://api.mangabaka.org/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true
+}

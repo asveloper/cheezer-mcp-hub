@@ -1,0 +1,24 @@
+{
+  "name": "HeyReach",
+  "description": "Run LinkedIn outreach in HeyReach: campaigns, leads, messages and results.",
+  "publisher": "HeyReach",
+  "website": "https://www.heyreach.io/",
+  "url": "https://mcp.heyreach.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HeyReach API key",
+      "hint": "Workspace-scoped MCP key, generated in the HeyReach app.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-MCP-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HeyReach. Automate HeyReach: campaigns, voice notes, ElevenLabs voices, leads, unibox, webhooks, analytics."
+}

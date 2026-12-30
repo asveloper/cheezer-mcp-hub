@@ -1,0 +1,11 @@
+{
+  "name": "Traffic Parrot",
+  "description": "Read the docs of Traffic Parrot, which stands in for other systems in tests, and ask for a trial.",
+  "publisher": "Traffic Parrot",
+  "website": "https://trafficparrot.com/",
+  "url": "https://mcp.trafficparrot.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Traffic Parrot. Traffic Parrot simulates APIs and messaging. Request or withdraw a trial, read docs, send feedback."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "CareerMax",
+  "description": "Find fresh jobs and send applications you have approved with CareerMax.",
+  "publisher": "CareerMax",
+  "website": "https://careermax.ai/ai-agent",
+  "repository": "https://github.com/rahulphenomenon/careermax",
+  "url": "https://mcp.careermax.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CareerMax. AI agent for your job search: fresh ranked jobs, applications filled with your approval, referrals."
+}

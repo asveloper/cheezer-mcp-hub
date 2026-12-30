@@ -1,0 +1,9 @@
+{
+  "name": "Alteryx",
+  "description": "Run Alteryx workflows and explore the data assets in your Alteryx One workspace.",
+  "publisher": "Alteryx",
+  "url": "https://us1.alteryxcloud.com/mcp/v1",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

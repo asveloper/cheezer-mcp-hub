@@ -1,0 +1,11 @@
+{
+  "name": "Resly",
+  "description": "Look after bookings, messages and prices of your holiday homes in Resly, from Australia.",
+  "publisher": "Resly",
+  "website": "https://resly.com.au/",
+  "url": "https://mcp.resly.com.au/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Fieldproxy India",
+  "description": "Run your field service in Fieldproxy, from the quote to the paid job, for accounts in India.",
+  "publisher": "Fieldproxy",
+  "website": "https://www.fieldproxy.ai/",
+  "repository": "https://github.com/Fieldproxy/fieldproxy-mcp",
+  "url": "https://api-india-1.fieldproxy.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Fieldproxy. Field service management: jobs, dispatch, invoices, quotes and building apps, confirm before change."
+}

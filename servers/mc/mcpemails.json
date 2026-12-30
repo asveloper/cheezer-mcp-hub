@@ -1,0 +1,11 @@
+{
+  "name": "MCPEmails",
+  "description": "Never-stored live email: read, send and triage Gmail, Outlook / Microsoft 365, or any IMAP mailbox.",
+  "publisher": "Albretsen",
+  "website": "https://mcpemails.com/",
+  "repository": "https://github.com/Albretsen/mcpemails-plugin",
+  "url": "https://mcpemails.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mcprush.com",
+  "description": "Deploy, host and sell MCP servers and skills.",
+  "publisher": "mcprush.com",
+  "website": "https://mcprush.com/",
+  "repository": "https://github.com/mcprush/mcprush-gemini-extension",
+  "url": "https://mcprush.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

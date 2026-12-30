@@ -1,0 +1,11 @@
+{
+  "name": "Autodesk Product Help",
+  "description": "Search Autodesk's help for AutoCAD, Revit, Fusion and its other products.",
+  "publisher": "Autodesk",
+  "website": "https://www.autodesk.com/",
+  "url": "https://developer.api.autodesk.com/knowledge/public/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7
+}

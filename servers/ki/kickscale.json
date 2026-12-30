@@ -1,0 +1,11 @@
+{
+  "name": "Kickscale",
+  "description": "Look up what was said in your sales meetings and how your deals stand, in Kickscale.",
+  "publisher": "Kickscale",
+  "website": "https://kickscale.com/",
+  "url": "https://mcp.kickscale.com/",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

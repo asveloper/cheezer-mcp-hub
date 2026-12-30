@@ -1,0 +1,11 @@
+{
+  "name": "Pluang",
+  "description": "See prices and your portfolio in Pluang, an investment app in Indonesia, and place orders.",
+  "publisher": "Pluang",
+  "website": "https://pluang.com/",
+  "url": "https://mcp.pluang.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

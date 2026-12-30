@@ -1,0 +1,11 @@
+{
+  "name": "Trigger.dev",
+  "description": "Look into the runs, errors and deployments of your background jobs in Trigger.dev.",
+  "publisher": "Trigger.dev",
+  "website": "https://trigger.dev/",
+  "url": "https://mcp.trigger.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

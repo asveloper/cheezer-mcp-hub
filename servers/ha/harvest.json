@@ -1,0 +1,11 @@
+{
+  "name": "Harvest",
+  "description": "Track time and review projects, budgets and invoices in Harvest.",
+  "publisher": "Harvest",
+  "website": "https://www.getharvest.com/",
+  "url": "https://api.harvestapp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

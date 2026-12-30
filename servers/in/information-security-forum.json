@@ -1,0 +1,11 @@
+{
+  "name": "Information Security Forum",
+  "description": "Look up guides and tools for security as a member of the Information Security Forum.",
+  "publisher": "Information Security Forum",
+  "website": "https://securityforum.org/",
+  "url": "https://mcp.securityforum.org/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

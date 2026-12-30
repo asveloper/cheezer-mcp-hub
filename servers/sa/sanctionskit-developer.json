@@ -1,0 +1,12 @@
+{
+  "name": "SanctionsKit developer",
+  "description": "Sanctions API docs and request validation, with account-linked synthetic sandbox testing.",
+  "publisher": "SanctionsKit",
+  "website": "https://www.sanctionskit.com/",
+  "repository": "https://github.com/SanctionsKit/sanctions-kit-mcp-plugin",
+  "url": "https://www.sanctionskit.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 1,
+  "includeTools": ["search_docs", "get_doc", "get_api_schema", "validate_screening_request"]
+}

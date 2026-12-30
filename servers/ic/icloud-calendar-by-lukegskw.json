@@ -1,0 +1,75 @@
+{
+  "name": "iCloud Calendar by lukegskw",
+  "description": "Read and edit the events in your iCloud calendars, with several alarms for an event.",
+  "publisher": "lukegskw",
+  "repository": "https://github.com/lukegskw/caldav-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "caldav_username",
+      "label": "Apple account",
+      "hint": "Its email address.",
+      "secret": false,
+      "in": "env",
+      "variable": "CALDAV_USERNAME"
+    },
+    {
+      "id": "caldav_password",
+      "label": "App-specific password",
+      "hint": "Made at account.apple.com, under Sign-In and Security. Your normal password does not work.",
+      "secret": true,
+      "in": "env",
+      "variable": "CALDAV_PASSWORD"
+    }
+  ],
+  "stars": 9,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@lukegskw/caldav-mcp",
+      "version": "0.2.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "caldav-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 33849344
+  },
+  "tools": [
+    {
+      "name": "list_calendars",
+      "title": "List calendars",
+      "description": "List calendars available in the configured iCloud account. Use this first to obtain the opaque calendar_id required by list_events and create_event; writable is a best-effort capability indicator.",
+      "readOnly": true
+    },
+    {
+      "name": "list_events",
+      "title": "List calendar events",
+      "description": "List events that overlap the start-inclusive, end-exclusive interval and expand recurring series into occurrences, across at most 366 days. Use list_calendars first to obtain calendar_id and use…",
+      "readOnly": true
+    },
+    {
+      "name": "get_event",
+      "title": "Get calendar event",
+      "description": "Read one event by resource_id, preferably from a previous result, or by the calendar_id and uid pair. Use list_events for range searches. Request raw iCalendar only for controlled diagnostics because…",
+      "readOnly": true
+    },
+    {
+      "name": "create_event",
+      "title": "Create calendar event",
+      "description": "Create a new event in a writable iCloud calendar and return the stored representation; existing events are not changed. Use list_calendars first to obtain calendar_id, and use update_event when the…"
+    },
+    {
+      "name": "update_event",
+      "title": "Update calendar event",
+      "description": "Modify an existing event or entire recurring series; individual expanded occurrences are not supported. Target it by resource_id or by calendar_id with uid. Omitted patch fields are preserved, null…"
+    },
+    {
+      "name": "delete_event",
+      "title": "Delete calendar event",
+      "description": "Permanently delete an event or entire recurring series; individual expanded occurrences are not supported. Target it by resource_id or by calendar_id with uid, and supply expected_etag when available…"
+    }
+  ]
+}

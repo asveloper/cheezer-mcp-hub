@@ -1,0 +1,11 @@
+{
+  "name": "Voa",
+  "description": "Read the records of your patients in Voa and prepare medical papers to check and save.",
+  "publisher": "Voa",
+  "website": "https://docs.voa.health/",
+  "url": "https://api.voa.health/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Voa. Access Voa patient records and prepare clinical documents for review and confirmed saving.. medicine, healthcare"
+}

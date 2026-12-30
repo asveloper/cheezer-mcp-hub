@@ -1,0 +1,12 @@
+{
+  "name": "Segwise",
+  "description": "See which of your ads work and why in Segwise, and make new pictures and videos for them.",
+  "publisher": "Segwise",
+  "repository": "https://github.com/SegwiseHQ/segwise-mcp",
+  "url": "https://mcp.segwise.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Segwise MCP. Analyze ad performance, manage brand context, generate static ads, and create and edit videos."
+}

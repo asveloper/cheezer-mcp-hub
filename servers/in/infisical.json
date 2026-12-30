@@ -1,0 +1,11 @@
+{
+  "name": "Infisical",
+  "description": "Look up and change the secrets and certificates of your apps in Infisical.",
+  "publisher": "Infisical",
+  "website": "https://infisical.com/",
+  "url": "https://app.infisical.com/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Supero",
+  "description": "Give your app sign-in, permissions, data and workflows and deploy it.",
+  "publisher": "supero-platform",
+  "repository": "https://github.com/supero-platform/supero-mcp",
+  "url": "https://mcp.supero.dev/mcp?features=core",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

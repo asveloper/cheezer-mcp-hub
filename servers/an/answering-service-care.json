@@ -1,0 +1,13 @@
+{
+  "name": "Answering Service Care",
+  "description": "See the messages Answering Service Care took for you, your to-dos and who is on call.",
+  "publisher": "Answering Service Care",
+  "website": "https://answeringservicecare.com/",
+  "repository": "https://github.com/Answering-Service-Care/answering-service-care-plugin",
+  "url": "https://mcp.answeringservicecare.com/api/v2/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Answering Service Care Client Portal. Messages, To Dos and on-call schedules from Answering Service Care, with your Client Portal login."
+}

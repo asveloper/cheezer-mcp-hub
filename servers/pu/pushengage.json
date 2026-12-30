@@ -1,0 +1,12 @@
+{
+  "name": "PushEngage",
+  "description": "Send push notifications, build audiences and read campaign results in PushEngage.",
+  "publisher": "PushEngage",
+  "website": "https://www.pushengage.com/api/ai-agents/",
+  "url": "https://mcp.pushengage.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "PushEngage. Send push notifications, build audiences and read campaign analytics in PushEngage."
+}

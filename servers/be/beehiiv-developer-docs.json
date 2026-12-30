@@ -1,0 +1,11 @@
+{
+  "name": "beehiiv Developer Docs",
+  "description": "Read how to work with newsletters, posts and readers through beehiiv's API.",
+  "publisher": "beehiiv",
+  "website": "https://beehiiv.com/",
+  "url": "https://developers.beehiiv.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

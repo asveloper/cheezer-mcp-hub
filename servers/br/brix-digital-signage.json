@@ -1,0 +1,11 @@
+{
+  "name": "Brix Digital Signage",
+  "description": "Manage digital signage screens: health, content, casts, emergency messages, proof of play.",
+  "publisher": "BenLoveitt",
+  "website": "https://brixsignage.com/",
+  "repository": "https://github.com/BenLoveitt/brix-signage",
+  "url": "https://api.brixsignage.com/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "WindowsForum",
+  "description": "Search Windows news, forum threads and Microsoft support articles on WindowsForum.",
+  "publisher": "WindowsForum",
+  "website": "https://windowsforum.com/",
+  "url": "https://mcp.windowsforum.com/",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "WindowsForum MCP Server. Search WindowsForum.com threads, posts, and Windows news; fetch documents and Microsoft KB info."
+}

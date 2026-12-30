@@ -1,0 +1,12 @@
+{
+  "name": "Walnut Invest",
+  "description": "Connect your investments with Walnut and ask how they do and what you could change.",
+  "publisher": "Walnut",
+  "website": "https://walnutinvest.com/",
+  "url": "https://walnutinvest.com/api/connector/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Connect your portfolio to Claude, ChatGPT, or Codex to analyze it and make smarter investments."
+}

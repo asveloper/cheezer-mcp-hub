@@ -1,0 +1,22 @@
+{
+  "name": "Refcat",
+  "description": "Search real screens and flows from apps, websites, emails and games.",
+  "publisher": "Refcat",
+  "website": "https://refcat.app/",
+  "url": "https://mcp.refcat.app/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Refcat API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Refcat. Search 1M real UI flows and 3.3M screens from shipped apps, sites, emails and games."
+}

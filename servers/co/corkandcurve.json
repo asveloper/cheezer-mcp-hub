@@ -1,0 +1,23 @@
+{
+  "name": "Corkandcurve",
+  "description": "Verified wineries and wine bars in 31 regions with provenance, wine festivals, tours and stays.",
+  "publisher": "lewismvaughan",
+  "website": "https://corkandcurve.com/",
+  "repository": "https://github.com/lewismvaughan/tablejourney-mcp",
+  "url": "https://corkandcurve.com/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Your own attribution tag and rate limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

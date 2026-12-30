@@ -1,0 +1,11 @@
+{
+  "name": "VibeAsk",
+  "description": "Playtest with real players: they pick between two game screens and say why. For coding agents.",
+  "publisher": "VibeAsk",
+  "website": "https://vibeask.io/docs/skills",
+  "repository": "https://github.com/vibeask/skills",
+  "url": "https://vibeask.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

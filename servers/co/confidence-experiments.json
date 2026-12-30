@@ -1,0 +1,10 @@
+{
+  "name": "Confidence Experiments",
+  "description": "Look at the A/B tests of your app in Confidence, Spotify's tool for trying out changes.",
+  "publisher": "Spotify",
+  "website": "https://confidence.dev/",
+  "url": "https://mcp.confidence.dev/mcp/experiments",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

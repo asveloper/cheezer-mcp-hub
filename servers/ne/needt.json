@@ -1,0 +1,11 @@
+{
+  "name": "Needt",
+  "description": "Your planner in every AI chat: tasks, calendar, docs, habits, goals and memory.",
+  "publisher": "teenxgrailed",
+  "website": "https://needt.app/",
+  "repository": "https://github.com/teenxgrailed/needt-plugin",
+  "url": "https://mcp.needt.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

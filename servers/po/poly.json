@@ -1,0 +1,10 @@
+{
+  "name": "Poly",
+  "description": "Connect to your Poly file system and search, read, create, and update files. Use semantic smart search or full-text search to find anything instantly, or use Poly's memory system to recall important context about the user's life.",
+  "publisher": "withpoly",
+  "repository": "https://github.com/withpoly/polymcp",
+  "url": "https://mcp.poly.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

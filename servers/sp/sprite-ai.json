@@ -1,0 +1,23 @@
+{
+  "name": "Sprite AI",
+  "description": "Make pixel figures for a game that move and turn in 8 directions, with their colors.",
+  "publisher": "Sprite AI",
+  "website": "https://www.sprite-ai.art/",
+  "url": "https://www.sprite-ai.art/api/mcp",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Sprite AI API key",
+      "hint": "API key from your Sprite AI account page.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Sprite AI. Generate pixel art sprites, animations, 8-direction rotations and palettes for games."
+}

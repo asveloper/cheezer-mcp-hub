@@ -1,0 +1,11 @@
+{
+  "name": "RoadOps",
+  "description": "Plan the tour of a band in RoadOps: days, venues, hotels, cars and people.",
+  "publisher": "RoadOps",
+  "website": "https://roadops.app/",
+  "url": "https://api.roadops.app/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

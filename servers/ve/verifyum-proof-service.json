@@ -1,0 +1,11 @@
+{
+  "name": "Verifyum proof service",
+  "description": "Privacy-preserving file proofs on Solana. Files are hashed locally. Currently free, no API key.",
+  "publisher": "aisenseapi",
+  "website": "https://verifyum.com/agents",
+  "repository": "https://github.com/aisenseapi/verifyum-agent-plugin",
+  "url": "https://api.verifyum.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

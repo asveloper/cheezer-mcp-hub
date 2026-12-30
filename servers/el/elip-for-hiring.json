@@ -1,0 +1,12 @@
+{
+  "name": "Elip for Hiring",
+  "description": "Look at the people Elip suggests for your open roles and ask to be introduced to them.",
+  "publisher": "Elip",
+  "website": "https://tryelip.ai/agents",
+  "repository": "https://github.com/tryTejasAI/elip-plugin",
+  "url": "https://hiring.mcp.tryelip.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Elip for Hiring. Talk to Elip, your AI recruiter: open roles, review candidates, ask for intros and manage calls."
+}

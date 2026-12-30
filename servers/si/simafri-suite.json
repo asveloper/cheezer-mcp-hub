@@ -1,0 +1,13 @@
+{
+  "name": "Simafri Suite",
+  "description": "Read and write the emails of your own domain in Simafri Suite, with contacts and files.",
+  "publisher": "Simafri",
+  "website": "https://www.simafri.com/en/suite/",
+  "repository": "https://github.com/simafri/simafri-suite-mcp",
+  "url": "https://suite-mcp.simafri.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Simafri Suite. Professional email, calendar, contacts and files on your own domain."
+}

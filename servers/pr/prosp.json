@@ -1,0 +1,21 @@
+{
+  "name": "Prosp",
+  "description": "Run LinkedIn campaigns and see your leads and their replies in Prosp.",
+  "publisher": "Prosp",
+  "website": "https://prosp.ai/",
+  "url": "https://mcp.prosp.ai/mcp",
+  "category": "sales",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Prosp API key",
+      "hint": "The API key of your Prosp workspace.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Linkwoven",
+  "description": "Share HTML, PDFs and Markdown by private link, invite people, and see who viewed them.",
+  "publisher": "Linkwoven",
+  "website": "https://linkwoven.com/docs/agents",
+  "repository": "https://github.com/Linkwoven/linkwoven-plugins",
+  "url": "https://api.linkwoven.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

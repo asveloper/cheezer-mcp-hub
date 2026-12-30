@@ -1,0 +1,11 @@
+{
+  "name": "EasyParcel",
+  "description": "Compare parcel prices and follow your shipments in Malaysia and Singapore with EasyParcel.",
+  "publisher": "EasyParcel",
+  "website": "https://easyparcel.com/",
+  "url": "https://mcp.easyparcel.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

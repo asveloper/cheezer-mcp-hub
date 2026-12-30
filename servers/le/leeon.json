@@ -1,0 +1,10 @@
+{
+  "name": "LEEON",
+  "description": "Read the lessons of your online courses at LEEON in Germany and mark what you have finished.",
+  "publisher": "LEEON",
+  "website": "https://leeon.com/",
+  "url": "https://mcp.leeon.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

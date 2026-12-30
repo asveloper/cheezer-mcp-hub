@@ -1,0 +1,11 @@
+{
+  "name": "Coris",
+  "description": "Check your merchants for fraud, disputes and other risks in Coris. It only reads.",
+  "publisher": "Coris",
+  "website": "https://docs.coris.ai/",
+  "url": "https://mcp.coris.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Coris. Read your Coris merchant portfolio: merchants, alerts, rules, disputes and risk reports."
+}

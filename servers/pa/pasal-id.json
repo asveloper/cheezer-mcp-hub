@@ -1,0 +1,12 @@
+{
+  "name": "Pasal.id",
+  "description": "Search Indonesian laws, verify citations, read articles, and filter MK/MA doctrine & chamber.",
+  "publisher": "Aturio",
+  "website": "https://pasal.id/",
+  "repository": "https://github.com/Aturio/pasal-id-mcp",
+  "url": "https://mcp.pasal.id/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "aliases": ["pasal.id"],
+  "stars": 4
+}

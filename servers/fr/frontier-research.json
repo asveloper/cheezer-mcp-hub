@@ -1,0 +1,11 @@
+{
+  "name": "Frontier Research",
+  "description": "Who cites a researcher, FWCI, h-index percentiles by field and career stage, retraction checks.",
+  "publisher": "founden-bot",
+  "website": "https://frontierresearch.co/assistants",
+  "repository": "https://github.com/founden-bot/citation-skills",
+  "url": "https://frontierresearch.co/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0
+}

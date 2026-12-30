@@ -1,0 +1,11 @@
+{
+  "name": "Ground State Foundry voice products",
+  "description": "Connect live voice products (accent, translation, voice isolation) to any phone system.",
+  "publisher": "Ground",
+  "website": "https://groundstatefoundry.com/skills",
+  "repository": "https://github.com/Ground-State-Foundry/voice-skill",
+  "url": "https://api.groundstatefoundry.com/mcp",
+  "category": "communication",
+  "signIn": ["none"],
+  "stars": 1
+}

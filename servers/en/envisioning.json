@@ -1,0 +1,23 @@
+{
+  "name": "Envisioning",
+  "description": "Read research on coming technologies, their terms and how good past forecasts were.",
+  "publisher": "Envisioning",
+  "website": "https://www.envisioning.com/agents",
+  "url": "https://www.envisioning.com/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Envisioning API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Envisioning. Search Envisioning's technology research, vocabulary and Hindsight graded forecasts. Read-only."
+}

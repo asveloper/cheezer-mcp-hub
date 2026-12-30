@@ -1,0 +1,10 @@
+{
+  "name": "Revdoku",
+  "description": "Revdoku publishes your docs as a site from a GitHub repository. AI agents read the site, visitors ask questions, and support requests arrive as tickets.",
+  "publisher": "Revdoku",
+  "repository": "https://github.com/revdoku/revdoku",
+  "url": "https://mcp.revdoku.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

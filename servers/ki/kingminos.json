@@ -1,0 +1,12 @@
+{
+  "name": "KingMinos",
+  "description": "Look up companies and business contacts in several sources at once with KingMinos.",
+  "publisher": "OutboundSync",
+  "website": "https://kingminos.com/",
+  "repository": "https://github.com/outboundsync/kingminos-mcp",
+  "url": "https://mcp.kingminos.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "KingMinos. B2B company and person enrichment for agents. Multiple data providers, pay only for results."
+}

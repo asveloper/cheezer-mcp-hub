@@ -1,0 +1,13 @@
+{
+  "name": "Flux Cloud",
+  "description": "Deploy apps, rent GPUs and follow usage and costs on Flux Cloud.",
+  "publisher": "Flux",
+  "website": "https://runonflux.com/",
+  "repository": "https://github.com/RunOnFlux/flux-cloud-mcp",
+  "url": "https://mcp.runonflux.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Flux Cloud. Deploy and manage apps, GPU rentals and serverless endpoints on Flux Cloud, priced in USD."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "OpsLevel",
+  "description": "Look up which services your company runs, how good they are and their docs in OpsLevel.",
+  "publisher": "OpsLevel",
+  "website": "https://docs.opslevel.com/",
+  "repository": "https://github.com/OpsLevel/opslevel-mcp-remote",
+  "url": "https://app.opslevel.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OpsLevel. Query your OpsLevel internal developer portal: catalog, maturity data, and tech docs."
+}

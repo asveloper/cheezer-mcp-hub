@@ -1,0 +1,56 @@
+{
+  "name": "SolidJS Skills by lvcoi",
+  "description": "Search and read guides for writing SolidJS, and look up its API.",
+  "publisher": "lvcoi",
+  "repository": "https://github.com/lvcoi/solidJSkills",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 9,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "lvcoi/solidJSkills",
+      "commit": "053846142433d13e092339e0b7f87ac0685ebab6",
+      "before": "2026-12-30T00:00:00.000Z",
+      "folder": "mcp-server",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["src/index.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 26103808
+  },
+  "tools": [
+    {
+      "name": "list_docs",
+      "description": "List all docs under skills/, guides/, tools/templates/, references/, and solidJSdocs/."
+    },
+    {
+      "name": "read_doc",
+      "description": "Read one document by repository-relative path. Allowed roots: skills/, guides/, tools/templates/, references/, solidJSdocs/."
+    },
+    {
+      "name": "search_docs",
+      "description": "Search docs by case-insensitive substring match over file paths."
+    },
+    {
+      "name": "list_corpus_docs",
+      "description": "List normalized SolidJS corpus documents with stable metadata fields (doc_id, package, topic, source_path)."
+    },
+    {
+      "name": "read_corpus_doc",
+      "description": "Read one corpus document by doc_id, returning metadata from manifest and the chosen source body (normalized or raw)."
+    },
+    {
+      "name": "search_corpus",
+      "description": "Search normalized corpus metadata and rank matches using doc_id/path/headings/tags/symbols; returns stable manifest-backed results."
+    },
+    {
+      "name": "resolve_solid_api",
+      "description": "Resolve a Solid API symbol to manifest-backed docs using symbol, heading, and path matching."
+    }
+  ]
+}

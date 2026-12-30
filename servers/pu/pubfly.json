@@ -1,0 +1,11 @@
+{
+  "name": "Pubfly",
+  "description": "App Store, Google Play and Microsoft Store releases: status, listings, TestFlight, App Review watch.",
+  "publisher": "DevinoSolutions",
+  "website": "https://pubfly.io/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.pubfly.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

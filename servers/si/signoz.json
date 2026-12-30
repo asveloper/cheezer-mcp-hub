@@ -1,0 +1,22 @@
+{
+  "name": "SigNoz",
+  "description": "Query metrics, traces and logs and manage dashboards and alerts in SigNoz Cloud.",
+  "publisher": "SigNoz",
+  "website": "https://signoz.io/",
+  "repository": "https://github.com/SigNoz/signoz-mcp-server",
+  "url": "https://mcp.{region}.signoz.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "SigNoz region",
+      "hint": "us, us2, eu, eu2, in or in2: the region of your SigNoz Cloud account, under Settings, Ingestion.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

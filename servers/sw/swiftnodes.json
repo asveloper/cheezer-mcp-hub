@@ -1,0 +1,24 @@
+{
+  "name": "SwiftNodes",
+  "description": "Find and use blockchain endpoints for over 125 chains with SwiftNodes.",
+  "publisher": "SwiftNodes",
+  "website": "https://swiftnodes.io/",
+  "repository": "https://github.com/swiftnodes/swiftnodes-mcp",
+  "url": "https://rpc.swiftnodes.io/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SwiftNodes API key",
+      "hint": "Enables rpc_call and get_account. Free keys at swiftnodes.io.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SwiftNodes RPC. Blockchain RPC for 125+ chains: endpoints, method support, probing and RPC calls with your key."
+}

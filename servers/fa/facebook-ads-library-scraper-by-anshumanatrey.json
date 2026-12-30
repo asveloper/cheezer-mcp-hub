@@ -1,0 +1,23 @@
+{
+  "name": "Facebook Ads Library Scraper by AnshumanAtrey",
+  "description": "Search ads in Meta's public Ad Library by brand or keyword.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/facebook-ads-library-api",
+  "repository": "https://github.com/AnshumanAtrey/facebook-ads-library-api",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/facebook-ads-library-api",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

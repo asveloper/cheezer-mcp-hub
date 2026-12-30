@@ -1,0 +1,10 @@
+{
+  "name": "Erathos",
+  "description": "Bring data from more than 100 sources into your data warehouse with Erathos.",
+  "publisher": "Erathos",
+  "website": "https://erathos.com/",
+  "url": "https://mcp.erathos.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

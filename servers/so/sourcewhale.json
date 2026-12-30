@@ -1,0 +1,11 @@
+{
+  "name": "SourceWhale",
+  "description": "Look up companies, calls and campaigns you use to find job candidates in SourceWhale.",
+  "publisher": "SourceWhale",
+  "website": "https://sourcewhale.app/",
+  "url": "https://mcp.sourcewhale.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OpenTofu Registry",
+  "description": "Look up providers, modules and their docs in the OpenTofu registry.",
+  "publisher": "OpenTofu",
+  "website": "https://opentofu.org/",
+  "url": "https://mcp.opentofu.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

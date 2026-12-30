@@ -1,0 +1,23 @@
+{
+  "name": "RpcNode",
+  "description": "Call blockchains, check network health and screen wallets for risk.",
+  "publisher": "RpcNode",
+  "website": "https://rpcnode.dev/",
+  "url": "https://mcp.rpcnode.dev/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "RpcNode API key",
+      "hint": "From your RpcNode account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "RpcNode. Call blockchain RPCs, check network health, watch addresses and screen wallets for AML risk."
+}

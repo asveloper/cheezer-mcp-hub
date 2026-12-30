@@ -1,0 +1,10 @@
+{
+  "name": "Extero",
+  "description": "Look up the notes that your vet team took hands-free with Extero, a small device to wear.",
+  "publisher": "NxVET",
+  "website": "https://nx.vet/",
+  "url": "https://mcp.nx.vet/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

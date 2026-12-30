@@ -1,0 +1,11 @@
+{
+  "name": "Notejoy",
+  "description": "Read and write the notes you share with your team in Notejoy.",
+  "publisher": "Notejoy",
+  "website": "https://notejoy.com/",
+  "url": "https://mcp.notejoy.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

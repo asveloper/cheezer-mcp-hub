@@ -1,0 +1,11 @@
+{
+  "name": "Darwin",
+  "description": "Find agents, run tasks, build private drafts and prepare releases with Darwin.",
+  "publisher": "darwin-studios",
+  "website": "https://darwin.so/ai",
+  "repository": "https://github.com/darwin-studios/darwin-gemini-cli",
+  "url": "https://mcp.darwin.so/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

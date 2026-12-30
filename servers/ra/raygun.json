@@ -1,0 +1,13 @@
+{
+  "name": "Raygun",
+  "description": "Look into errors, deployments and performance of your apps in Raygun.",
+  "publisher": "Raygun",
+  "website": "https://raygun.com/",
+  "repository": "https://github.com/MindscapeHQ/mcp-server-raygun",
+  "url": "https://api.raygun.com/v3/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Raygun. Investigate errors, track deployments, analyze performance, and manage application monitoring"
+}

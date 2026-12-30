@@ -1,0 +1,12 @@
+{
+  "name": "vciy",
+  "description": "Look up known software flaws and check whether a version or a scan result is really affected.",
+  "publisher": "Voxell",
+  "website": "https://vciy.com/",
+  "repository": "https://github.com/VoxellInc/vciy-mcp",
+  "url": "https://app.vciy.com/api/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "vciy & Vesper: CVE, CISA KEV, OpenVEX, Trivy/Grype SBOM & Backport Triage. CVE, CISA KEV, CVSS, OpenVEX, SBOM, Trivy/Grype false-positive & backport triage + signed VDRs."
+}

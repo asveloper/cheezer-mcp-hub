@@ -1,0 +1,11 @@
+{
+  "name": "Docker Docs",
+  "description": "Look up how something works in Docker's own documentation.",
+  "publisher": "Docker",
+  "website": "https://docker.com/",
+  "url": "https://mcp-docs.docker.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

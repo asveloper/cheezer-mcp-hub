@@ -1,0 +1,24 @@
+{
+  "name": "Citedy",
+  "description": "Write articles for search engines, watch competitors and find trends with Citedy.",
+  "publisher": "Citedy",
+  "website": "https://www.citedy.com/",
+  "repository": "https://github.com/Citedy/citedy-seo-agent",
+  "url": "https://mcp.citedy.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Citedy API key",
+      "hint": "Token with your Citedy API key (prefixed citedy_agent_). Get yours at citedy.com/dashboard/settings.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Citedy SEO Agent. AI marketing: SEO articles, trend scouting, competitor analysis, social media, lead magnets"
+}

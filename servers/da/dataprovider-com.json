@@ -1,0 +1,11 @@
+{
+  "name": "Dataprovider.com",
+  "description": "Look up which companies and programs are behind 400 million domains in Dataprovider.com.",
+  "publisher": "Dataprovider.com",
+  "website": "https://dataprovider.com/",
+  "url": "https://mcp.dataprovider.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

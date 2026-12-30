@@ -1,0 +1,12 @@
+{
+  "name": "FreeAgent",
+  "description": "Look up the invoices, expenses and bank payments of a UK business in FreeAgent.",
+  "publisher": "FreeAgent",
+  "website": "https://freeagent.com/",
+  "url": "https://api.freeagent.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "accounting, bookkeeping"
+}

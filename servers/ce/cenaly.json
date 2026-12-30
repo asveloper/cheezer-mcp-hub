@@ -1,0 +1,11 @@
+{
+  "name": "Cenaly",
+  "description": "Run your business in Cenaly: accounts, bank, customers, documents, tasks and mail.",
+  "publisher": "Cenaly",
+  "website": "https://cenaly.com/",
+  "url": "https://api.cenaly.com/llm/mcp/account",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cenaly business account. Your AI on your Cenaly business: accounting, bank, CRM, documents, tasks, mail, site, operations."
+}

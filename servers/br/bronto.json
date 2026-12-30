@@ -1,0 +1,19 @@
+{
+  "name": "Bronto",
+  "description": "Search logs and metrics in Bronto and turn what you find into monitors and reports.",
+  "publisher": "Bronto",
+  "website": "https://bronto.io/",
+  "url": "https://mcp.{region}.bronto.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "Region",
+      "hint": "eu or us, as in the address you sign in at.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true
+}

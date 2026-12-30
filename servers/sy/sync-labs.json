@@ -1,0 +1,12 @@
+{
+  "name": "sync. labs",
+  "description": "Lipsync videos, dub them into other languages, make talking videos and open sync. Studio.",
+  "publisher": "synchronicity-labs",
+  "website": "https://sync.so/",
+  "repository": "https://github.com/synchronicity-labs/skills",
+  "url": "https://mcp.sync.so/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "aliases": ["sync"],
+  "stars": 9
+}

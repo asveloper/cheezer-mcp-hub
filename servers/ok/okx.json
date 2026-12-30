@@ -1,0 +1,11 @@
+{
+  "name": "OKX",
+  "description": "Look up crypto markets, news and large traders' moves and view your OKX portfolio.",
+  "publisher": "OKX",
+  "website": "https://www.okx.com/",
+  "url": "https://www.okx.com/api/v1/mcp/trading-oauth-simple",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

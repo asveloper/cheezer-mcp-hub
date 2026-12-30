@@ -1,0 +1,13 @@
+{
+  "name": "Testiny",
+  "description": "Write test cases in Testiny, note which ones pass and see how a test run goes.",
+  "publisher": "Testiny",
+  "website": "https://www.testiny.io/",
+  "repository": "https://github.com/testinyapp/mcp-server",
+  "url": "https://app.testiny.io/api/v1/mcp-server",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Testiny Test Management. Create and manage test cases, test runs and results in Testiny from your AI assistant."
+}

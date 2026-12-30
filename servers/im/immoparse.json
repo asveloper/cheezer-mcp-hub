@@ -1,0 +1,10 @@
+{
+  "name": "ImmoParse",
+  "description": "Keep an eye on the real estate market in Belgium with ImmoParse.",
+  "publisher": "ImmoParse",
+  "website": "https://immoparse.be/",
+  "url": "https://mcp.immoparse.be/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

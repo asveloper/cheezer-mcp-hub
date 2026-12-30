@@ -1,0 +1,11 @@
+{
+  "name": "Alauda Home Equity",
+  "description": "Estimate what you could borrow against your home in the U.S. and compare the loans for it.",
+  "publisher": "Alauda",
+  "website": "https://www.alauda.ai/for-ai-agents",
+  "url": "https://mcp.alauda.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Alauda Home Equity. Estimate home equity, compare borrowing options and look up HELOC rates and lender terms."
+}

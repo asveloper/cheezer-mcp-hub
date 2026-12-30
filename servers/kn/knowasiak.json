@@ -1,0 +1,11 @@
+{
+  "name": "Knowasiak",
+  "description": "Find businesses, people and posts in Knowasiak's business community, and read them in full.",
+  "publisher": "Knowasiak",
+  "website": "https://knowasiak.com/help/connect-your-ai-assistant",
+  "repository": "https://github.com/Knowasiak/knowasiak-mcp",
+  "url": "https://knowasiak.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

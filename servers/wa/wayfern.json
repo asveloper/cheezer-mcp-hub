@@ -1,0 +1,11 @@
+{
+  "name": "Wayfern",
+  "description": "Search the web, scrape, crawl, map and extract pages as markdown or JSON, on one credit balance.",
+  "publisher": "zhom",
+  "website": "https://wayfern.com/",
+  "repository": "https://github.com/zhom/wayfern-mcp",
+  "url": "https://api.wayfern.com/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

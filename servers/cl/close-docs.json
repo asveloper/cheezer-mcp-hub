@@ -1,0 +1,11 @@
+{
+  "name": "Close Docs",
+  "description": "Search the docs for developers of the sales software Close or ask a question about them.",
+  "publisher": "Close",
+  "website": "https://close.com/",
+  "url": "https://developer.close.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DBGorilla",
+  "description": "Look into query plans, workload and structure of your databases.",
+  "publisher": "DBGorilla",
+  "website": "https://www.dbgorilla.com/",
+  "repository": "https://github.com/dbgorilla/dbgorilla-plugins",
+  "url": "https://app.dbgorilla.com/mcp/readonly",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

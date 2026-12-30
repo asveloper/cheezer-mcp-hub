@@ -1,0 +1,11 @@
+{
+  "name": "Adobe Experience Manager",
+  "description": "Find, create and update pages, assets and content fragments in Adobe Experience Manager.",
+  "publisher": "Adobe",
+  "website": "https://business.adobe.com/products/experience-manager",
+  "url": "https://mcp.adobeaemcloud.com/adobe/mcp/aem",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

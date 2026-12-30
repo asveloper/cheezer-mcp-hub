@@ -1,0 +1,11 @@
+{
+  "name": "Quibbly",
+  "description": "See your LinkedIn inbox and who watched the videos you sent there, and draft replies with Quibbly.",
+  "publisher": "Quibbly",
+  "website": "https://quibbly.co/",
+  "url": "https://server.quibbly.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Quibbly. Your LinkedIn inbox, connections and video views for AI. Works with any CRM. Drafts only."
+}

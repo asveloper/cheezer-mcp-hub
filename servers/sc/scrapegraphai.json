@@ -1,0 +1,11 @@
+{
+  "name": "ScrapeGraphAI",
+  "description": "Get the data you describe out of web pages with ScrapeGraphAI.",
+  "publisher": "ScrapeGraphAI",
+  "website": "https://scrapegraphai.com/",
+  "url": "https://mcp.scrapegraphai.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SNOMED CT Docs",
+  "description": "Search the guides to SNOMED CT, the shared medical terms used in health records.",
+  "publisher": "SNOMED International",
+  "website": "https://snomed.org/",
+  "url": "https://docs.snomed.org/~gitbook/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "medicine, healthcare"
+}

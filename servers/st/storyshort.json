@@ -1,0 +1,11 @@
+{
+  "name": "StoryShort",
+  "description": "Make faceless AI short videos from a story idea: script, voiceover, captions, scenes.",
+  "publisher": "airdropfi",
+  "website": "https://storyshort.app/en/developers",
+  "repository": "https://github.com/airdropfi/storyshort-gemini-extension",
+  "url": "https://storyshort.app/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

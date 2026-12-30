@@ -1,0 +1,13 @@
+{
+  "name": "Rezi",
+  "description": "Create resumes, fit them to a job and search jobs with Rezi.",
+  "publisher": "Rezi",
+  "website": "https://www.rezi.ai/",
+  "repository": "https://github.com/rezi-io/rezi-mcp",
+  "url": "https://api.rezi.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Rezi Resume MCP. Free resume MCP server by Rezi: create and tailor resumes, and search jobs.. recruiting, hiring, careers"
+}

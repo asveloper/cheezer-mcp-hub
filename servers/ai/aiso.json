@@ -1,0 +1,23 @@
+{
+  "name": "Aiso",
+  "description": "See how chat assistants speak of your brand and rivals and which searches they run to do so.",
+  "publisher": "Aiso",
+  "website": "https://getaiso.com/",
+  "url": "https://app.getaiso.com/api/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Aiso API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Aiso. Inspect AI brand visibility, tracked prompts, competitors, citations and search fan-outs."
+}

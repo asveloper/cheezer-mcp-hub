@@ -1,0 +1,12 @@
+{
+  "name": "PakBus",
+  "description": "Plan trips by bus and metro in the cities of Pakistan, with times, fares and changes.",
+  "publisher": "PakBus",
+  "website": "https://pakbus.app/assistants",
+  "repository": "https://github.com/pakbusapp/pakbus-mcp",
+  "url": "https://pakbus.app/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "PakBus. Bus and metro journeys in and between Pakistani cities, live times, fares and service changes."
+}

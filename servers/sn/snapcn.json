@@ -1,0 +1,61 @@
+{
+  "name": "snapcn",
+  "description": "Find ready-made components for Remotion videos and plan a video from them.",
+  "publisher": "Shadcn Labs",
+  "website": "https://snapcn.dev/",
+  "repository": "https://github.com/shadcn-labs/snapcn",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "snapcn_api_key",
+      "label": "snapcn Pro key",
+      "hint": "It needs the paid plan snapcn Pro. At snapcn.dev/account.",
+      "secret": true,
+      "in": "env",
+      "variable": "SNAPCN_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 822,
+  "excludeTools": ["snapcn_preview", "snapcn_analyze_recording"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@snapcn/mcp",
+      "version": "0.1.5",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "snapcn-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 29306880
+  },
+  "tools": [
+    {
+      "name": "snapcn_search_components",
+      "title": "Search snapcn components",
+      "description": "Find snapcn Remotion components for a scene by describing the beat in plain English. Returns ranked candidates with natural length, vibe and use/avoid notes. Use this instead of writing animation…",
+      "readOnly": true
+    },
+    {
+      "name": "snapcn_component",
+      "title": "Get a snapcn component",
+      "description": "Everything needed to use one snapcn component: install command, full prop table with defaults and ranges, a working example, when not to use it, and its frame budget.",
+      "readOnly": true
+    },
+    {
+      "name": "snapcn_plan_video",
+      "title": "Plan a video",
+      "description": "Turn a one-line video brief into a beat-by-beat plan: archetype, duration, one registry component per beat with frame budgets, a single install command, and a ready TransitionSeries skeleton.",
+      "readOnly": true
+    },
+    {
+      "name": "snapcn_rules",
+      "title": "snapcn motion rules",
+      "description": "The snapcn motion, design and anti-slop rules. Read before writing any scene chrome of your own — backdrops, cards, lower-thirds, easing.",
+      "readOnly": true
+    }
+  ]
+}

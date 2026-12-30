@@ -1,0 +1,11 @@
+{
+  "name": "GRTwo Docs",
+  "description": "Publish documents from the chat as web pages and get a link to share.",
+  "publisher": "GRTwo Digital",
+  "website": "https://grtwo.com/",
+  "url": "https://www.grtwo.app/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GRTwo Docs. Publish and share Markdown/HTML docs from AI assistants. Requires grtwo.app Pro. OAuth or API key."
+}

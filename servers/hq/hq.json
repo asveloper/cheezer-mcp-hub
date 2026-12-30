@@ -1,0 +1,11 @@
+{
+  "name": "HQ",
+  "description": "Work with your team's files, projects and policies in HQ.",
+  "publisher": "HQ",
+  "website": "https://hqforwork.com/",
+  "url": "https://hq-mcp.hq.computer/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "HQ. Connect AI tools to your team's HQ workspaces, company files, projects, policies, and secrets."
+}

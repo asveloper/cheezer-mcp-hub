@@ -1,0 +1,11 @@
+{
+  "name": "BenchGecko",
+  "description": "AI model prices per provider, benchmark scores with their sources, and BenchGecko's own model tests.",
+  "publisher": "BenchGecko",
+  "website": "https://benchgecko.ai/",
+  "repository": "https://github.com/BenchGecko/benchgecko-mcp",
+  "url": "https://benchgecko.ai/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

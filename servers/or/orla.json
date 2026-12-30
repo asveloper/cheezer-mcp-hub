@@ -1,0 +1,11 @@
+{
+  "name": "Orla",
+  "description": "Keep your own books: accounts, transactions, budgets, net worth and shared debts.",
+  "publisher": "Digital Flow",
+  "website": "https://orla.finance/",
+  "url": "https://app.orla.finance/api/mcp/personal",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Orla. Orla is a back-office and payments automation platform. This connector keeps books but cannot pay."
+}

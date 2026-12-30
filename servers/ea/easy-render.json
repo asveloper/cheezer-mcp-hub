@@ -1,0 +1,11 @@
+{
+  "name": "Easy Render",
+  "description": "Image-to-3D for product photos: free angle preview, then a textured GLB and USDZ with AR.",
+  "publisher": "Easy Render",
+  "website": "https://easyrender.ai/",
+  "repository": "https://github.com/easyrenderai/easyrender-image-to-3d",
+  "url": "https://easyrender.ai/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

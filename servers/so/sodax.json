@@ -1,0 +1,25 @@
+{
+  "name": "SODAX",
+  "description": "Compare ways to swap coins between 17 networks, follow a swap and read the developer docs.",
+  "publisher": "SODAX",
+  "website": "https://sodax.com/",
+  "repository": "https://github.com/gosodax/sodax-mcp",
+  "url": "https://mcp.sodax.com/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SODAX API key",
+      "hint": "SODAX API key. Optional for the builder tools; required for the swap tools. Forwarded on the server's data API, solver and Swaps API calls.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SODAX MCP. Cross-network DeFi data, SDK docs, and swap tools that quote and track swaps the user's wallet signs"
+}

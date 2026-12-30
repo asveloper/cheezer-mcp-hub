@@ -1,0 +1,10 @@
+{
+  "name": "Wiz by TradingWizard",
+  "description": "AI chart analysis, market data, alerts and watchlists. A signal is analysis, never an order.",
+  "publisher": "HugoRS00",
+  "repository": "https://github.com/HugoRS00/wiz-gemini-extension",
+  "url": "https://www.tradingwizard.ai/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

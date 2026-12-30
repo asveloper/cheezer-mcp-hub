@@ -1,0 +1,11 @@
+{
+  "name": "Postyard",
+  "description": "Email on your own domains: read, search, draft, reply and send from real mailboxes.",
+  "publisher": "postyard-mail",
+  "website": "https://postyard.dev/",
+  "repository": "https://github.com/postyard-mail/agent-plugin",
+  "url": "https://api.postyard.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SupaPark",
+  "description": "See waiting times and plan your day at Disney World and Disneyland with SupaPark.",
+  "publisher": "SupaPark",
+  "website": "https://supapark.com/",
+  "url": "https://mcp.supapark.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

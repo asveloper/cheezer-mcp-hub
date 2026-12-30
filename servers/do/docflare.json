@@ -1,0 +1,11 @@
+{
+  "name": "Docflare",
+  "description": "Send documents to be signed and follow who has signed in Docflare.",
+  "publisher": "Docflare",
+  "website": "https://docflare.app/",
+  "url": "https://mcp.docflare.app/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Docflare. Send PDFs for e-signature from your AI assistant, track status and get the signed copy."
+}

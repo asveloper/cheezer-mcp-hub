@@ -1,0 +1,53 @@
+{
+  "name": "CryptoPanic by kukapay",
+  "description": "The latest headlines on crypto from CryptoPanic, with a paid plan there.",
+  "publisher": "kukapay",
+  "repository": "https://github.com/kukapay/cryptopanic-mcp-server",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "cryptopanic_api_key",
+      "label": "CryptoPanic API key",
+      "hint": "At cryptopanic.com/developers/api. The free plan ended in April 2026.",
+      "secret": true,
+      "in": "env",
+      "variable": "CRYPTOPANIC_API_KEY"
+    },
+    {
+      "id": "cryptopanic_api_plan",
+      "label": "CryptoPanic plan",
+      "hint": "The plan of your key, such as growth.",
+      "secret": false,
+      "in": "env",
+      "variable": "CRYPTOPANIC_API_PLAN"
+    }
+  ],
+  "aliases": ["cryptopanic"],
+  "stars": 75,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "kukapay/cryptopanic-mcp-server",
+      "commit": "922f2e07d83e2d009b4d20518d2acec2e9e2642a",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "python": "3.13",
+        "with": ["mcp<2"]
+      }
+    },
+    "command": "python",
+    "args": ["main.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 147992576
+  },
+  "tools": [
+    {
+      "name": "get_crypto_news",
+      "description": "Fetch the latest cryptocurrency news from CryptoPanic. Args: kind (str, optional): Type of content to fetch. Valid options are: - 'news': Fetch news articles (default). - 'media': Fetch media content…"
+    }
+  ]
+}

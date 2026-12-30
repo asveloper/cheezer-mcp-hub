@@ -1,0 +1,12 @@
+{
+  "name": "SupoClip",
+  "description": "Cut a long video into short upright clips with captions for TikTok, Reels and Shorts.",
+  "publisher": "SupoClip",
+  "website": "https://www.supoclip.com/",
+  "repository": "https://github.com/FujiwaraChoki/supoclip",
+  "url": "https://mcp.supoclip.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SupoClip. Turn long videos into captioned vertical clips for Shorts, Reels and TikTok."
+}

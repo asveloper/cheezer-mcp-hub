@@ -1,0 +1,65 @@
+{
+  "name": "Any OpenAPI by ivo-toby",
+  "description": "Call any web API that has an OpenAPI description: find its endpoints, see what they take and send requests.",
+  "publisher": "Ivo Toby",
+  "repository": "https://github.com/ivo-toby/mcp-openapi-server",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "openapi_spec_path",
+      "label": "Address of the OpenAPI file",
+      "hint": "Such as https://api.example.com/openapi.json.",
+      "secret": false,
+      "in": "env",
+      "variable": "OPENAPI_SPEC_PATH"
+    },
+    {
+      "id": "api_base_url",
+      "label": "Address of the API",
+      "hint": "With the path before its endpoints, as under servers in that file, such as https://api.example.com/v1.",
+      "secret": false,
+      "in": "env",
+      "variable": "API_BASE_URL"
+    },
+    {
+      "id": "api_headers",
+      "label": "Headers with your key",
+      "hint": "Such as Authorization:Bearer abc123.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "API_HEADERS"
+    }
+  ],
+  "stars": 302,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@ivotoby/openapi-mcp-server",
+      "version": "1.18.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "openapi-mcp-server",
+    "args": [],
+    "env": {
+      "TOOLS_MODE": "dynamic"
+    },
+    "lives": false,
+    "bytes": 35102720
+  },
+  "tools": [
+    {
+      "name": "list-api-endpoints",
+      "description": "List all available API endpoints"
+    },
+    {
+      "name": "get-api-endpoint-schema",
+      "description": "Get the JSON schema for a specified API endpoint"
+    },
+    {
+      "name": "invoke-api-endpoint",
+      "description": "Invoke an API endpoint with provided parameters"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kiwi.com",
+  "description": "Search flights worldwide and get booking links from Kiwi.com.",
+  "publisher": "Kiwi.com",
+  "website": "https://kiwi.com/",
+  "url": "https://mcp.kiwi.com",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "travel, booking, trips"
+}

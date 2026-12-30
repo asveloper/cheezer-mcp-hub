@@ -1,0 +1,23 @@
+{
+  "name": "TILLA",
+  "description": "Aligned market data: crypto, stocks, FX and macro on one clock. Local or hosted.",
+  "publisher": "TillaCrypto",
+  "website": "https://tillacrypto.com/",
+  "repository": "https://github.com/TillaCrypto/tilla",
+  "url": "https://mcp.tillacrypto.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Your TILLA API key (tk_live_...). Optional for the free tools. Get a free one at tillacrypto.com.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

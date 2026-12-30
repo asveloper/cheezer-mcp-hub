@@ -1,0 +1,21 @@
+{
+  "name": "Coralogix",
+  "description": "Search logs, metrics, traces and alerts in Coralogix to find the cause of a problem.",
+  "publisher": "Coralogix",
+  "website": "https://coralogix.com/",
+  "url": "https://api.{region}.coralogix.com/mgmt/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "Region",
+      "hint": "The part of your Coralogix address before coralogix.com: eu1, eu2, us1, us2, ap1, ap2 or ap3.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Coralogix. Query logs, metrics, traces, dashboards and alerts on the Coralogix platform.. monitoring, observability"
+}

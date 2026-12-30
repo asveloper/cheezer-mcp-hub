@@ -1,0 +1,58 @@
+{
+  "name": "CCXT by Nayshins",
+  "description": "Prices, trading volumes and candles of ten large crypto exchanges, such as Binance, Coinbase and Kraken.",
+  "publisher": "Nayshins",
+  "repository": "https://github.com/Nayshins/mcp-server-ccxt",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["ccxt"],
+  "stars": 84,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Nayshins/mcp-server-ccxt",
+      "commit": "f7ddee5eb4a335e42541e0c45c6785aa6c88591b",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "with": ["mcp<2", "ccxt<4.4.61"]
+      }
+    },
+    "command": "ccxt-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 81027072
+  },
+  "tools": [
+    {
+      "name": "get-price",
+      "description": "Get current price of a cryptocurrency pair from a specific exchange"
+    },
+    {
+      "name": "get-market-summary",
+      "description": "Get detailed market summary for a cryptocurrency pair from a specific exchange"
+    },
+    {
+      "name": "get-top-volumes",
+      "description": "Get top cryptocurrencies by trading volume from a specific exchange"
+    },
+    {
+      "name": "list-exchanges",
+      "description": "List all supported cryptocurrency exchanges"
+    },
+    {
+      "name": "get-historical-ohlcv",
+      "description": "Get historical OHLCV (candlestick) data for a trading pair"
+    },
+    {
+      "name": "get-price-change",
+      "description": "Get price change statistics over different time periods"
+    },
+    {
+      "name": "get-volume-history",
+      "description": "Get trading volume history over time"
+    }
+  ]
+}

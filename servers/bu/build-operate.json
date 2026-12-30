@@ -1,0 +1,11 @@
+{
+  "name": "Build & Operate",
+  "description": "Search 20 step-by-step AI automation recipes, 91 tool guides, and EUR cost estimates.",
+  "publisher": "build-and-operate",
+  "website": "https://buildandoperate.net/",
+  "repository": "https://github.com/build-and-operate/mcp-server",
+  "url": "https://mcp.buildandoperate.net/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

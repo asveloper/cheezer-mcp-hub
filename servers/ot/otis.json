@@ -1,0 +1,12 @@
+{
+  "name": "Otis",
+  "description": "Keep track of hours and expenses for clients, send the invoices you approve and note payments.",
+  "publisher": "Otisbase",
+  "website": "https://otisbase.com/",
+  "repository": "https://github.com/otisbase/otis-mcp",
+  "url": "https://mcp.otisbase.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Otis. Free client billing for AI assistants: hours, expenses, timers, invoices and payments.. accounting, bookkeeping"
+}

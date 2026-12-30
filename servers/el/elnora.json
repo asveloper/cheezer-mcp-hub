@@ -1,0 +1,12 @@
+{
+  "name": "Elnora",
+  "description": "Plan lab experiments and look after their protocols in Elnora.",
+  "publisher": "Elnora",
+  "website": "https://elnora.ai/",
+  "repository": "https://github.com/Elnora-AI/elnora-mcp-server",
+  "url": "https://mcp.elnora.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Elnora MCP Server. AI-powered bioprotocol optimization — generate, search, and manage lab protocols via MCP"
+}

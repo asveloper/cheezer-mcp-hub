@@ -1,0 +1,11 @@
+{
+  "name": "EmpirioLabs AI",
+  "description": "Every EmpirioLabs model and platform feature as tools: chat, media, search, jobs, GPU Cloud, agents.",
+  "publisher": "EmpirioLabs AI",
+  "website": "https://docs.empiriolabs.ai/",
+  "repository": "https://github.com/EmpirioLabs-AI/mcp",
+  "url": "https://mcp.empiriolabs.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

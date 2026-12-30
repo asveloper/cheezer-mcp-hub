@@ -1,0 +1,13 @@
+{
+  "name": "Rentometer",
+  "description": "Look up comparable rents and rent statistics of an area with Rentometer.",
+  "publisher": "Rentometer",
+  "website": "https://www.rentometer.com/connect",
+  "repository": "https://github.com/rentometer/mcp-server",
+  "url": "https://www.rentometer.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Rentometer. Rent comps, rent statistics and area data from Rentometer for rental market analysis."
+}

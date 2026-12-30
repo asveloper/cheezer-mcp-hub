@@ -1,0 +1,11 @@
+{
+  "name": "GreatWait",
+  "description": "Reliable one-off and recurring HTTPS callbacks for apps and agents.",
+  "publisher": "flowxo",
+  "website": "https://docs.greatwait.dev/",
+  "repository": "https://github.com/flowxo/greatwait-plugins",
+  "url": "https://api.greatwait.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

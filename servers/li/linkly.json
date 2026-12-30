@@ -1,0 +1,14 @@
+{
+  "name": "Linkly",
+  "description": "Create and manage short links and see who clicks them in Linkly.",
+  "publisher": "Linkly",
+  "website": "https://linklyhq.com/",
+  "repository": "https://github.com/Linkly-HQ/linkly-mcp-server",
+  "url": "https://mcp.linklyhq.com",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 1,
+  "searchText": "Create and manage short links, track clicks, and automate URL management"
+}

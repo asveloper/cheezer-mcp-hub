@@ -1,0 +1,12 @@
+{
+  "name": "Scrive",
+  "description": "Keep track of contracts and their electronic signatures in Scrive.",
+  "publisher": "Scrive",
+  "website": "https://scrive.com/",
+  "url": "https://mcp.scrive.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "e-signature, electronic signature"
+}

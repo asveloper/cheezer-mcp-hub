@@ -1,0 +1,12 @@
+{
+  "name": "Blumify",
+  "description": "Get YouTube videos and podcasts as text, have them summed up and ask about them in Blumify.",
+  "publisher": "Blumify",
+  "website": "https://blumify.io/developers",
+  "url": "https://blumify.io/api/media/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Blumify. Transcribe YouTube videos and podcasts, then summarize, ask, translate and follow creators."
+}

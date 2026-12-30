@@ -1,0 +1,11 @@
+{
+  "name": "Adobe Analytics",
+  "description": "Run reports on the visitors of your websites and apps in Adobe Analytics and manage segments.",
+  "publisher": "Adobe",
+  "website": "https://adobe.io/",
+  "url": "https://aa-mcp.adobe.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

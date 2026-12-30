@@ -1,0 +1,11 @@
+{
+  "name": "Handwriting OCR",
+  "description": "Turn photos and scans of handwriting into text with Handwriting OCR.",
+  "publisher": "Handwriting OCR",
+  "website": "https://handwritingocr.com/",
+  "url": "https://mcp.handwritingocr.com/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

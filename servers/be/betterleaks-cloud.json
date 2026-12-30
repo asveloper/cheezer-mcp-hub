@@ -1,0 +1,23 @@
+{
+  "name": "Betterleaks Cloud",
+  "description": "Scan GitHub repositories for leaked secrets and check whether they still work.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/betterleaks-cloud",
+  "repository": "https://github.com/AnshumanAtrey/betterleaks-cloud",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/betterleaks-cloud",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

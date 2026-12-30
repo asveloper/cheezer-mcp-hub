@@ -1,0 +1,11 @@
+{
+  "name": "brightplace",
+  "description": "Search flats to rent, ask for a visit and work out your budget with brightplace.",
+  "publisher": "brightplace",
+  "website": "https://brightplace.ai/",
+  "url": "https://mcp.brightplace.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

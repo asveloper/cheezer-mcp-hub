@@ -1,0 +1,11 @@
+{
+  "name": "Turismocity",
+  "description": "Compare flights and hotels on Turismocity, known in Argentina and its neighbours.",
+  "publisher": "Turismocity",
+  "website": "https://turismocity.com/",
+  "url": "https://mcp.turismocity.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

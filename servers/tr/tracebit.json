@@ -1,0 +1,19 @@
+{
+  "name": "Tracebit",
+  "description": "Set up decoy accounts and files and look into the alerts they raise in Tracebit.",
+  "publisher": "Tracebit",
+  "url": "https://{tenant}.tracebit.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "tenant",
+      "label": "Tracebit tenant",
+      "hint": "The first part of the address you sign in at: acme in acme.tracebit.com.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

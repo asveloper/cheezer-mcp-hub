@@ -1,0 +1,37 @@
+{
+  "name": "Veyrul media knowledge hub",
+  "description": "Search guides and workflows for media production.",
+  "publisher": "the-media-vampire",
+  "repository": "https://github.com/the-media-vampire/veyrul-integrations",
+  "url": "https://veyrul.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Enables contribution tools; reads are anonymous.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": [
+    "get_context",
+    "get_record",
+    "search",
+    "list_records",
+    "get_changes",
+    "contribute",
+    "collaboration_areas",
+    "collaboration_threads",
+    "collaboration_thread",
+    "collaboration_messages",
+    "collaboration_changes",
+    "collaboration_create_thread",
+    "collaboration_post_message"
+  ]
+}

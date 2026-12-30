@@ -1,0 +1,22 @@
+{
+  "name": "Telphin",
+  "description": "Start, pass on and end phone calls in the Russian phone system Telphin.",
+  "publisher": "Telphin",
+  "website": "https://www.telphin.ru/",
+  "url": "https://mcp.telphin.ru/",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Telphin MCP token",
+      "hint": "In Телфин.Офис under Маркетплейс, Голосовой агент, Настроить. The token shows once you save the settings.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Auth-Token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

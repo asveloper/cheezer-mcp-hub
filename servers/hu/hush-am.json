@@ -1,0 +1,10 @@
+{
+  "name": "HUSH.am",
+  "description": "Find graves in Armenia by name in the cemetery records of HUSH.am. It only reads.",
+  "publisher": "HUSH.am",
+  "website": "https://hush.am/",
+  "url": "https://mcp.hush.am/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

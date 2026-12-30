@@ -1,0 +1,12 @@
+{
+  "name": "Wiley Scholar Gateway",
+  "description": "Search the full text of over 2,000 Wiley journals and get passages with citations.",
+  "publisher": "Wiley",
+  "website": "https://www.wiley.com/",
+  "url": "https://connector.scholargateway.ai/v2/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Wiley Scholar Gateway. Search the full text of 2,000+ peer-reviewed Wiley journals and get passages with citations."
+}

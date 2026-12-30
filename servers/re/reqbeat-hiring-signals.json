@@ -1,0 +1,23 @@
+{
+  "name": "Reqbeat Hiring Signals",
+  "description": "Find companies hiring for a role and geo, qualify them, and watch them for changes.",
+  "publisher": "Reqbeat",
+  "website": "https://reqbeat.com/",
+  "repository": "https://github.com/reqbeat/mcp-server",
+  "url": "https://mcp.reqbeat.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Reqbeat plane API key. Required to call a tool: without it a call returns a signup link, not data.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

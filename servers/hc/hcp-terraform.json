@@ -1,0 +1,24 @@
+{
+  "name": "HCP Terraform",
+  "description": "Manage workspaces, runs and variables in HCP Terraform and look up modules and providers.",
+  "publisher": "HashiCorp",
+  "website": "https://www.hashicorp.com/products/terraform",
+  "repository": "https://github.com/hashicorp/terraform-mcp-server",
+  "url": "https://mcp.terraform.io/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "HCP Terraform token",
+      "hint": "A user or team API token: in HCP Terraform under Account settings, Tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "stars": 1579
+}

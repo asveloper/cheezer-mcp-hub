@@ -1,0 +1,12 @@
+{
+  "name": "Safe Rate",
+  "description": "Get estimates of U.S. mortgage rates, compare lenders and see Treasury market data.",
+  "publisher": "Safe Rate",
+  "website": "https://saferate.com/",
+  "repository": "https://github.com/SafeRate/saferate-mcp",
+  "url": "https://mcp.saferate.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Safe Rate. US mortgage rate estimates, lender rankings and research, and US Treasury market data."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Oneleet",
+  "description": "Check your controls, risks and access rights for SOC 2, ISO 27001 and others in Oneleet.",
+  "publisher": "Oneleet",
+  "website": "https://oneleet.com/",
+  "url": "https://api.oneleet.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

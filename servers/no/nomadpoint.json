@@ -1,0 +1,11 @@
+{
+  "name": "NomadPoint",
+  "description": "Travel intelligence: plan trips and track visa days per traveller across 39,601 entry rules.",
+  "publisher": "eladkishon",
+  "website": "https://nomadpoint.app/",
+  "repository": "https://github.com/eladkishon/nomadpoint-skills",
+  "url": "https://nomadpoint.app/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

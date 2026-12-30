@@ -1,0 +1,11 @@
+{
+  "name": "Hydrant",
+  "description": "Track issues, projects and dependencies in a workspace you control.",
+  "publisher": "Background-Craft",
+  "website": "https://hydrant.dev/help/agents/connect",
+  "repository": "https://github.com/Background-Craft/hydrant-skills",
+  "url": "https://hydrant.dev/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

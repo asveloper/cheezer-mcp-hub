@@ -1,0 +1,11 @@
+{
+  "name": "Audionotes",
+  "description": "Read the notes that Audionotes made from your recordings, meetings and files.",
+  "publisher": "Audionotes",
+  "website": "https://audionotes.app/",
+  "url": "https://api.audionotes.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

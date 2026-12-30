@@ -1,0 +1,12 @@
+{
+  "name": "Gamma",
+  "description": "Create presentations, documents, social posts and web pages in Gamma.",
+  "publisher": "Gamma",
+  "website": "https://gamma.app/about",
+  "url": "https://mcp.gamma.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "access": "approval",
+  "reviewed": true,
+  "known": 6
+}

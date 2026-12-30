@@ -1,0 +1,11 @@
+{
+  "name": "Odin",
+  "description": "Read Odin security findings and remediation, link fix pull requests and track retests.",
+  "publisher": "BorgDevelopment",
+  "website": "https://docs.borghq.io/",
+  "repository": "https://github.com/BorgDevelopment/odin-plugin",
+  "url": "https://odin.borghq.io/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Capgo",
+  "description": "Build Capacitor apps and send live updates to them with Capgo.",
+  "publisher": "Capgo",
+  "website": "https://capgo.app/",
+  "repository": "https://github.com/Cap-go/mcp",
+  "url": "https://api.capgo.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Capgo. Build Capacitor apps, upload and deploy live update bundles, and manage releases with Capgo."
+}

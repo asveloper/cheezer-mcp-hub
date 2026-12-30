@@ -1,0 +1,11 @@
+{
+  "name": "Alrighty",
+  "description": "Search, sort, write and send your email in Alrighty.",
+  "publisher": "Alrighty",
+  "website": "https://alrighty.me/",
+  "url": "https://mcp.alrighty.me/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Alrighty. Read, search and draft email in your iCloud, Gmail, Outlook and IMAP accounts through Alrighty."
+}

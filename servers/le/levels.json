@@ -1,0 +1,11 @@
+{
+  "name": "Levels",
+  "description": "Look at your glucose, meals and lab results in Levels and log new entries.",
+  "publisher": "Levels",
+  "website": "https://levels.com/",
+  "url": "https://app.levels.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

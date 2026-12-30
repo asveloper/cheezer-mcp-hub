@@ -1,0 +1,12 @@
+{
+  "name": "New Relic EU",
+  "description": "Watch your apps and servers in New Relic and look into faults, for accounts in the EU.",
+  "publisher": "New Relic",
+  "website": "https://docs.newrelic.com/",
+  "url": "https://mcp.eu.newrelic.com/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "New Relic MCP Server. Monitor, troubleshoot, and optimize your technology stack with Intelligent Observability."
+}

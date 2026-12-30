@@ -1,0 +1,10 @@
+{
+  "name": "Snoozester",
+  "description": "Plan wake up calls to your phones with Snoozester and change when they ring.",
+  "publisher": "Snoozester",
+  "website": "https://snoozester.com/",
+  "url": "https://mcp.snoozester.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

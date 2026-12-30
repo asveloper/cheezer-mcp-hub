@@ -1,0 +1,12 @@
+{
+  "name": "Dreamlit",
+  "description": "Write, test and send the emails of your app, such as welcome and reminder mails, in Dreamlit.",
+  "publisher": "Dreamlit AI",
+  "website": "https://dreamlit.ai/",
+  "repository": "https://github.com/dreamlit-ai/dreamlit-mcp",
+  "url": "https://mcp.dreamlit.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dreamlit. Create, test, publish, and manage Dreamlit notification workflows from AI clients."
+}

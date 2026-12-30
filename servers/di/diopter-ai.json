@@ -1,0 +1,11 @@
+{
+  "name": "Diopter AI",
+  "description": "Find out during a call whether the voice or face on the other end is a fake, with Diopter.",
+  "publisher": "Diopter",
+  "website": "https://diopter.ai/",
+  "url": "https://diopter.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Diopter AI. Real-time detection of deepfakes, voice cloning and AI social engineering on live calls."
+}

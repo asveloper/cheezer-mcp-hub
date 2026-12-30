@@ -1,0 +1,10 @@
+{
+  "name": "Intangible",
+  "description": "Build 3D scenes, place cameras and render images and video for previs and set design. Sign in with Intangible.",
+  "publisher": "Intangible",
+  "repository": "https://github.com/intangible-inc/intangible-mcp",
+  "url": "https://mcp.intangible.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "MotaWord",
+  "description": "Order professional and certified translations from MotaWord.",
+  "publisher": "MotaWord",
+  "website": "https://motaword.com/",
+  "url": "https://api.motaword.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MotaWord MCP Server for professional and certified translations and localization"
+}

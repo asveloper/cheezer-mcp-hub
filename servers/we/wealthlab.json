@@ -1,0 +1,10 @@
+{
+  "name": "WealthLab",
+  "description": "Find Indian stocks that rise faster than the market and check their figures in WealthLab.",
+  "publisher": "WealthLab",
+  "website": "https://wealthlab.in/",
+  "url": "https://mcp.wealthlab.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

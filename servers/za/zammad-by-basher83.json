@@ -1,0 +1,214 @@
+{
+  "name": "Zammad by basher83",
+  "description": "Read, write and answer the tickets of a Zammad help desk, and look up its users, groups and knowledge base.",
+  "publisher": "basher83",
+  "repository": "https://github.com/basher83/Zammad-MCP",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "zammad_url",
+      "label": "Address of your Zammad",
+      "hint": "Such as https://example.zammad.com/api/v1.",
+      "secret": false,
+      "in": "env",
+      "variable": "ZAMMAD_URL"
+    },
+    {
+      "id": "zammad_http_token",
+      "label": "Zammad access token",
+      "hint": "In Zammad on your profile's page under Token Access.",
+      "secret": true,
+      "in": "env",
+      "variable": "ZAMMAD_HTTP_TOKEN"
+    }
+  ],
+  "stars": 53,
+  "excludeTools": ["zammad_export_tickets", "zammad_list_events"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "basher83/Zammad-MCP",
+      "commit": "2a7d6b810073625db5e6b1d20d7b68258d6261af",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "python": "3.13"
+      }
+    },
+    "command": "mcp-zammad",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 178692096
+  },
+  "tools": [
+    {
+      "name": "zammad_search_tickets",
+      "title": "Search Tickets",
+      "description": "Search for tickets with filters and pagination. Combine a free-text query with state, priority, group, owner (login), and customer (email) filters. Search by ticket number here to get the internal ID…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_get_ticket",
+      "title": "Get Ticket Details",
+      "description": "Get detailed information about a specific ticket by ID. Use the internal ticket ID, not the ticket number shown in Zammad; if you only have the number, find the ID with zammad_search_tickets. An…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_create_ticket",
+      "title": "Create New Ticket",
+      "description": "Create a new ticket in Zammad with initial article. The customer must already exist in Zammad; create one with zammad_create_user if needed. Group, state, and priority take names from…"
+    },
+    {
+      "name": "zammad_update_ticket",
+      "title": "Update Ticket",
+      "description": "Update an existing ticket's fields. Use the internal ticket ID. State, priority, and group take names; the customer must already exist. To comment use zammad_add_article; to tag use…"
+    },
+    {
+      "name": "zammad_add_article",
+      "title": "Add Ticket Article",
+      "description": "Add an article (comment/note/email) to an existing ticket with optional attachments. Use the internal ticket_id, not the ticket number. Set internal=true for a note that only agents see. text/plain…"
+    },
+    {
+      "name": "zammad_get_article_attachments",
+      "title": "Get Article Attachments",
+      "description": "Get list of attachments for a specific article in a ticket. Returns metadata only: id, filename, size, content_type, and created_at. Only article_id is looked up; ticket_id is not checked. To get…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_download_attachment",
+      "title": "Download Attachment",
+      "description": "Download attachment file content from a ticket article. Returns the file content as base64. max_bytes defaults to 10,000,000; a larger file raises an error unless you raise the limit or pass null for…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_merge_tickets",
+      "title": "Merge Tickets",
+      "description": "Merge a source ticket into a target ticket. All articles from the source ticket are moved to the target and the source is closed with state \"merged\". This cannot be undone."
+    },
+    {
+      "name": "zammad_add_ticket_tag",
+      "title": "Add Ticket Tag",
+      "description": "Add a tag to a ticket (idempotent operation). Adding a tag the ticket already has changes nothing. Use the internal ticket_id. To remove a tag use zammad_remove_ticket_tag."
+    },
+    {
+      "name": "zammad_remove_ticket_tag",
+      "title": "Remove Ticket Tag",
+      "description": "Remove a tag from a ticket (idempotent operation). Removing a tag the ticket does not have changes nothing. Use the internal ticket_id. To add a tag use zammad_add_ticket_tag."
+    },
+    {
+      "name": "zammad_bulk_update_tickets",
+      "title": "Bulk Update Tickets",
+      "description": "Apply the same changes to up to 100 tickets in one call (update, assign, tag, close). Supply at least one field, tag, or note. The call is not atomic: successful_ticket_ids lists tickets where every…"
+    },
+    {
+      "name": "zammad_get_user",
+      "title": "Get User Details",
+      "description": "Get detailed information about a specific user by ID. Use the internal user ID; to find a user by email or name use zammad_search_users. For the authenticated account use zammad_get_current_user.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_search_users",
+      "title": "Search Users",
+      "description": "Search for users by query string with pagination. Use it to find users by email, name, or other text. With a known ID use zammad_get_user.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_create_user",
+      "title": "Create User",
+      "description": "Create a new user (customer) in Zammad. Search with zammad_search_users first to avoid duplicates. A new user can then be the customer of zammad_create_ticket."
+    },
+    {
+      "name": "zammad_get_organization",
+      "title": "Get Organization Details",
+      "description": "Get detailed information about a specific organization by ID. Use the internal organization ID; to find one by name use zammad_search_organizations. Returns the standard organization fields; custom…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_search_organizations",
+      "title": "Search Organizations",
+      "description": "Search for organizations by query string with pagination. Use it to find organizations by name or other text. With a known ID use zammad_get_organization.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_get_current_user",
+      "title": "Get Current User",
+      "description": "Get information about the currently authenticated user. Use it to check which Zammad account the server's configured credentials belong to. The result is a User object with fields such as id, login…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_get_ticket_stats",
+      "title": "Get Ticket Statistics",
+      "description": "Get aggregated ticket statistics with counts by state. Scans matching tickets page by page, so it can be slow on large instances; counts_truncated is true when the scan hit its limit. An unknown…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_list_groups",
+      "title": "List Groups",
+      "description": "Get complete list of all available groups (cached). List all groups instead of searching. Group names work in zammad_create_ticket, zammad_update_ticket, and zammad_search_tickets.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_list_ticket_states",
+      "title": "List Ticket States",
+      "description": "Get complete list of all available ticket states (cached). List all states instead of searching. State names work in zammad_create_ticket, zammad_update_ticket, and zammad_search_tickets.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_list_ticket_priorities",
+      "title": "List Ticket Priorities",
+      "description": "Get complete list of all available ticket priorities (cached). List all priorities instead of searching. Priority names work in zammad_create_ticket, zammad_update_ticket, and zammad_search_tickets.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_list_tags",
+      "title": "List Tags",
+      "description": "Get all tags defined in the Zammad system. Requires the admin.tag permission, which regular agents do not have. For the tags of one ticket use zammad_get_ticket_tags.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_get_ticket_tags",
+      "title": "Get Ticket Tags",
+      "description": "Get tags assigned to a specific ticket. Use the internal ticket ID. To list every tag in the system use zammad_list_tags.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_list_knowledge_bases",
+      "title": "List Knowledge Bases",
+      "description": "List all knowledge bases available in Zammad. Errors (auth, network, HTTP 5xx, ...) are raised as ZammadAPIError so the MCP client sees a real tool error. Requires knowledge_base.reader or…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_get_knowledge_base",
+      "title": "Get Knowledge Base",
+      "description": "Get details of a specific knowledge base by ID. Use zammad_list_knowledge_bases to discover available KB IDs. Requires knowledge_base.reader or knowledge_base.editor permission.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_get_kb_category",
+      "title": "Get KB Category",
+      "description": "Get a knowledge base category by ID. Requires knowledge_base.reader or knowledge_base.editor permission.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_list_kb_answers",
+      "title": "List KB Answers",
+      "description": "List answers within a KB category. Each item has the resolved title in _title and the plain-text body in _body. Requires knowledge_base.reader or knowledge_base.editor permission.",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_search_kb_answers",
+      "title": "Search KB Answers",
+      "description": "Case-insensitive substring search of KB answers (title and body). Each result also carries its _category_id. Requires knowledge_base.reader or knowledge_base.editor permission. Searches across all…",
+      "readOnly": true
+    },
+    {
+      "name": "zammad_get_kb_answer",
+      "title": "Get KB Answer",
+      "description": "Get a knowledge base answer by ID, including resolved title and body. Requires knowledge_base.reader or knowledge_base.editor permission. Find answer IDs with zammad_list_kb_answers or…",
+      "readOnly": true
+    }
+  ]
+}

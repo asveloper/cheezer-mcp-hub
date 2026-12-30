@@ -1,0 +1,11 @@
+{
+  "name": "Mailopoly",
+  "description": "Read and act on all your incoming mail in one inbox with Mailopoly.",
+  "publisher": "Mailopoly",
+  "website": "https://www.mailopoly.com/",
+  "url": "https://fastapi.prod.aws.mailopoly.com/mcp-server",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Your unified inbox — everything that reaches you, understood and actionable from your AI assistant."
+}

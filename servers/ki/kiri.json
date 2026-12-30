@@ -1,0 +1,11 @@
+{
+  "name": "Kiri",
+  "description": "Plan blocks of focused work and start a timer with background sounds in Kiri.",
+  "publisher": "Kiri",
+  "website": "https://project-kiri.com/ai-apps",
+  "url": "https://api.project-kiri.com/mcp",
+  "category": "productivity",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Kiri Focus Timer. Focus timer, Pomodoro calculator and background sounds. Returns a link that opens the Kiri timer."
+}

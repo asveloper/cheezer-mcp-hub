@@ -1,0 +1,10 @@
+{
+  "name": "CheckDi",
+  "description": "Compare prices of insurance in Thailand on CheckDi.",
+  "publisher": "เช็คดิ",
+  "website": "https://checkdi.com/",
+  "url": "https://mcp.checkdi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

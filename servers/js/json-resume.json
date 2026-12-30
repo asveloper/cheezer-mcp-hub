@@ -1,0 +1,13 @@
+{
+  "name": "JSON Resume",
+  "description": "Keep your resume as one JSON file: check it, give it a design, export it, compare it to jobs.",
+  "publisher": "JSON Resume",
+  "website": "https://jsonresume.org/",
+  "repository": "https://github.com/jsonresume/jsonresume.org",
+  "url": "https://jsonresume.org/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "JSON Resume. Read, write, validate and theme your resume.json; export PDF and Word; match it to HN jobs.. recruiting, hiring, careers"
+}

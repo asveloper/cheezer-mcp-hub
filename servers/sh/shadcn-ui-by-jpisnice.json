@@ -1,0 +1,103 @@
+{
+  "name": "shadcn/ui by Jpisnice",
+  "description": "Get the code of shadcn/ui's components, blocks and examples for React, Vue, Svelte or React Native.",
+  "publisher": "Jpisnice",
+  "repository": "https://github.com/Jpisnice/shadcn-ui-mcp-server",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "framework",
+      "label": "Framework",
+      "hint": "react, vue, svelte or react-native. Without it: react.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "FRAMEWORK"
+    },
+    {
+      "id": "github_personal_access_token",
+      "label": "GitHub token",
+      "hint": "Only for more than 60 requests an hour. It needs no rights.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GITHUB_PERSONAL_ACCESS_TOKEN"
+    }
+  ],
+  "stars": 3136,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@jpisnice/shadcn-ui-mcp-server",
+      "version": "3.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "shadcn-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 49614848
+  },
+  "tools": [
+    {
+      "name": "get_component",
+      "title": "Get Component",
+      "description": "Get the source code for a specific shadcn/ui v4 component",
+      "readOnly": true
+    },
+    {
+      "name": "get_component_demo",
+      "title": "Get Component Demo",
+      "description": "Get demo code illustrating how a shadcn/ui v4 component should be used",
+      "readOnly": true
+    },
+    {
+      "name": "list_components",
+      "title": "List Components",
+      "description": "Get all available shadcn/ui v4 components",
+      "readOnly": true
+    },
+    {
+      "name": "get_component_metadata",
+      "title": "Get Component Metadata",
+      "description": "Get metadata for a specific shadcn/ui v4 component",
+      "readOnly": true
+    },
+    {
+      "name": "get_directory_structure",
+      "title": "Get Directory Structure",
+      "description": "Get the directory structure of the shadcn-ui v4 repository",
+      "readOnly": true
+    },
+    {
+      "name": "get_block",
+      "title": "Get Block",
+      "description": "Get source code for a specific shadcn/ui v4 block (e.g., dashboard-01, login-02, sidebar-01)",
+      "readOnly": true
+    },
+    {
+      "name": "list_blocks",
+      "title": "List Blocks",
+      "description": "Get all available shadcn/ui v4 blocks with categorization",
+      "readOnly": true
+    },
+    {
+      "name": "apply_theme",
+      "title": "Apply Theme",
+      "description": "Apply a TweakCN theme preset to the project"
+    },
+    {
+      "name": "list_themes",
+      "title": "List Themes",
+      "description": "List available tweakcn themes",
+      "readOnly": true
+    },
+    {
+      "name": "get_theme",
+      "title": "Get Theme",
+      "description": "Get details of a specific tweakcn theme",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Varadhi",
+  "description": "Use tools from apps on your own phone, with per-assistant permissions set on the phone.",
+  "publisher": "TigerManOnFire",
+  "website": "https://varadhi.dev/",
+  "repository": "https://github.com/TigerManOnFire/varadhi-gemini-extension",
+  "url": "https://relay.varadhi.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

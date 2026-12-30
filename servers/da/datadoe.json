@@ -1,0 +1,22 @@
+{
+  "name": "DataDoe",
+  "description": "Look into the sales, stock and ads of an Amazon seller or vendor account.",
+  "publisher": "Deltologic",
+  "website": "https://www.datadoe.com/",
+  "repository": "https://github.com/Deltologic/datadoe-mcp",
+  "url": "https://mcp.datadoe.com/mcp/v1",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "datadoe_mcp_key",
+      "label": "Datadoe MCP key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "datadoe-mcp-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 18
+}

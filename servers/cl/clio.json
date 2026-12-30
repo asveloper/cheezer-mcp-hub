@@ -1,0 +1,11 @@
+{
+  "name": "Clio",
+  "description": "Research case law and follow court dockets with citations, in Clio.",
+  "publisher": "Clio",
+  "website": "https://www.clio.com/",
+  "url": "https://mcp.api.clio.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Salesforce Data 360",
+  "description": "Ask about the customer data in Salesforce Data 360. An admin makes an External Client App for it.",
+  "publisher": "Salesforce",
+  "website": "https://www.salesforce.com/data/",
+  "url": "https://api.salesforce.com/platform/mcp/v1/data/data360",
+  "category": "data",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

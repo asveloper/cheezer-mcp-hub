@@ -1,0 +1,12 @@
+{
+  "name": "SealTrust",
+  "description": "Check whether a product is genuine and read its digital product passport. It only reads.",
+  "publisher": "SealTrust",
+  "website": "https://sealtrust.io/",
+  "repository": "https://github.com/SealTrust-Solutions/mcp-server",
+  "url": "https://mcp.sealtrust.io/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SealTrust. Verify product authenticity and read EU Digital Product Passports through SealTrust's public API."
+}

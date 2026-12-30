@@ -1,0 +1,24 @@
+{
+  "name": "Panes",
+  "description": "Use a Windows computer in the cloud: run programs and commands and work with its files.",
+  "publisher": "Panes",
+  "website": "https://usepanes.com/",
+  "repository": "https://github.com/logancsack/panes-office-workflows",
+  "url": "https://api.usepanes.com/mcp/agent",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Panes API key",
+      "hint": "For discovery/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Panes. Windows Server computers for AI agents: PowerShell, desktop UI, files; Office with eligible M365."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "AppReviewBot",
+  "description": "AppReviewBot — monitor App Store and Google Play reviews: list apps, read reviews, analytics, anomalies, and reply as the developer.",
+  "publisher": "AppReviewBot",
+  "repository": "https://github.com/AppReviewBot/gemini-extension",
+  "url": "https://dash.appreviewbot.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

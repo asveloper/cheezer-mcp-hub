@@ -1,0 +1,10 @@
+{
+  "name": "Respage",
+  "description": "Work with the requests of people who want to rent your flats in Respage, made for the U.S.",
+  "publisher": "Respage",
+  "website": "https://respage.com/",
+  "url": "https://mcp.respage.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

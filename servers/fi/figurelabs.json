@@ -1,0 +1,10 @@
+{
+  "name": "FigureLabs",
+  "description": "Make figures for scientific papers from a text or a picture with FigureLabs.",
+  "publisher": "FigureLabs",
+  "website": "https://figurelabs.ai/",
+  "url": "https://mcp.figurelabs.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "USDOTRadar FMCSA Carrier Lookup",
+  "description": "FMCSA carrier lookup by USDOT or MC number: safety rating, crashes, new trucking authorities.",
+  "publisher": "blureshot",
+  "website": "https://usdotradar.com/fmcsa-carrier-api/",
+  "repository": "https://github.com/blureshot/usdotradar-mcp",
+  "url": "https://usdotradar.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it the free tools work with a daily limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

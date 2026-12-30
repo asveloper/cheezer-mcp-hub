@@ -1,0 +1,11 @@
+{
+  "name": "Zephyr Project Docs",
+  "description": "Get answers from the docs of Zephyr, a free operating system for small devices.",
+  "publisher": "Zephyr Project",
+  "website": "https://zephyrproject.org/",
+  "url": "https://zephyrproject.mcp.kapa.ai/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

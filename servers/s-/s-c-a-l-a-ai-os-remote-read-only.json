@@ -1,0 +1,11 @@
+{
+  "name": "S.C.A.L.A. AI OS (remote, read-only)",
+  "description": "Read-only S.C.A.L.A. AI OS connector: CRM, finance, SARA, vertical KPIs, workflows. OAuth sign-in.",
+  "publisher": "Alessandro114",
+  "website": "https://get-scala.com/",
+  "repository": "https://github.com/Alessandro114/scala-gemini-extension",
+  "url": "https://mcp.get-scala.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Monogoto",
+  "description": "Look after the mobile and satellite connections of your devices in Monogoto.",
+  "publisher": "Monogoto",
+  "website": "https://monogoto.io/",
+  "url": "https://mcp.monogoto.io/v1/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

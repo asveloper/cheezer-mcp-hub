@@ -1,0 +1,11 @@
+{
+  "name": "Getty Images",
+  "description": "Search and license photos, illustrations and videos from Getty Images.",
+  "publisher": "Getty Images",
+  "website": "https://gettyimages.com/",
+  "url": "https://mcp.gettyimages.com/v1",
+  "category": "media",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 6
+}

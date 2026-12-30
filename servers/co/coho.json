@@ -1,0 +1,10 @@
+{
+  "name": "COHO",
+  "description": "Find rooms in shared homes in UK cities on COHO, or look after those you let.",
+  "publisher": "COHO",
+  "website": "https://coho.life/",
+  "url": "https://mcp.coho.life/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

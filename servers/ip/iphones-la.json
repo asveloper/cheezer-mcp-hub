@@ -1,0 +1,11 @@
+{
+  "name": "iPhones.LA",
+  "description": "Get US iPhone and iPad cash and trade-in estimates, check ZIP coverage and search shop inventory.",
+  "publisher": "myleskcb",
+  "website": "https://iphones.la/",
+  "repository": "https://github.com/myleskcb/iphones-la-quotes",
+  "url": "https://iphones.la/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0
+}

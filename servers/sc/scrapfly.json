@@ -1,0 +1,13 @@
+{
+  "name": "Scrapfly",
+  "description": "Scrape websites and turn pages into structured data with Scrapfly.",
+  "publisher": "Scrapfly",
+  "website": "https://scrapfly.io/",
+  "repository": "https://github.com/scrapfly/scrapfly-mcp",
+  "url": "https://mcp.scrapfly.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Scrape any website, extract structured data, and collect web content at scale with AI agents"
+}

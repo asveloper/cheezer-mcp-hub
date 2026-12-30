@@ -1,0 +1,11 @@
+{
+  "name": "Vietcap",
+  "description": "Look up share prices, research and news on companies in Vietnam from the broker Vietcap.",
+  "publisher": "Vietcap",
+  "website": "https://vietcap.com.vn/",
+  "url": "https://mcp.vietcap.com.vn/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

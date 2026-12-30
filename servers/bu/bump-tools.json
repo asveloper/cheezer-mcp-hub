@@ -1,0 +1,12 @@
+{
+  "name": "Bump Tools",
+  "description": "Check and master audio files, tag them and sort out music royalties.",
+  "publisher": "Bump",
+  "website": "https://bump.fm/",
+  "url": "https://tools.bump.fm/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "aliases": ["bump-tools"],
+  "reviewed": true,
+  "searchText": "Bump.fm Artist Audio & Rig Tools MCP. 36 artist audio DSP, mastering, royalty, stem, DJ & hardware tools. Free Bump.fm Artist Account."
+}

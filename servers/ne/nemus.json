@@ -1,0 +1,11 @@
+{
+  "name": "Nemus",
+  "description": "Work together with agents and people on one platform.",
+  "publisher": "nemus-fyi",
+  "website": "https://nemus.fyi/",
+  "repository": "https://github.com/nemus-fyi/nemus-agent-kit",
+  "url": "https://api.nemus.fyi/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

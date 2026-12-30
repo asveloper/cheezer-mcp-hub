@@ -1,0 +1,10 @@
+{
+  "name": "ProDongle",
+  "description": "See where the cars and machines of your company are and how they are driven, in ProDongle.",
+  "publisher": "ProDongle",
+  "website": "https://prodongle.com/",
+  "url": "https://mcp.prodongle.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

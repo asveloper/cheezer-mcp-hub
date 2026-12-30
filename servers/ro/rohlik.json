@@ -1,0 +1,11 @@
+{
+  "name": "Rohlik",
+  "description": "Look for groceries and see your cart and orders at Rohlik in the Czech Republic.",
+  "publisher": "Rohlik Group",
+  "website": "https://rohlik.cz/",
+  "url": "https://mcp.rohlik.cz/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

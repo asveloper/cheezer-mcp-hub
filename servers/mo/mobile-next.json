@@ -1,0 +1,13 @@
+{
+  "name": "Mobile Next",
+  "description": "Try your app on real iPhones and Android phones in the cloud of Mobile Next.",
+  "publisher": "Mobile Next",
+  "website": "https://mobilenext.ai/docs/cloud/introduction",
+  "repository": "https://github.com/mobile-next/mobilenext-mcp",
+  "url": "https://app.mobilenext.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Mobile Next MCP. Real iOS and Android devices in the cloud for AI agents. Remote server, nothing to install."
+}

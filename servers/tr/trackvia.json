@@ -1,0 +1,11 @@
+{
+  "name": "TrackVia",
+  "description": "Look up the jobs, assets and records of your crews in the field in TrackVia.",
+  "publisher": "TrackVia",
+  "website": "https://trackvia.com/",
+  "url": "https://mcp.trackvia.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

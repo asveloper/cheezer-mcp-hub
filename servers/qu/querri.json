@@ -1,0 +1,10 @@
+{
+  "name": "Querri",
+  "description": "Ask questions of your company's data, build views and dashboards, and see charts — Querri.",
+  "publisher": "Querri",
+  "repository": "https://github.com/Querri-inc/querri-mcp-gemini",
+  "url": "https://app.querri.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

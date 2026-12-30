@@ -1,0 +1,53 @@
+{
+  "name": "LLM Slim",
+  "description": "Stores messages word for word and finds those that answer a question.",
+  "publisher": "Thanatos9404",
+  "repository": "https://github.com/Thanatos9404/llmslim",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 31,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "llmslim",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "extras": ["mcp"]
+    },
+    "command": "llmslim",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 258162688
+  },
+  "tools": [
+    {
+      "name": "remember",
+      "title": "Remember",
+      "description": "Store a message in long-term memory, word for word. Passwords, keys, one-time codes and card numbers are masked first, and the answer says so. Args: text: The message to keep, in the speaker's own…"
+    },
+    {
+      "name": "recall",
+      "title": "Recall",
+      "description": "Find what earlier conversations said about a question: the stored messages that answer it, under their dates and whole where they fit (the most relevant parts of longer ones), within a token budget…",
+      "readOnly": true
+    },
+    {
+      "name": "list_memories",
+      "title": "List memories",
+      "description": "List the most recently stored messages with their ids, newest first. Args: limit: How many to list, at most 100. session: Optional conversation id to list only that conversation.",
+      "readOnly": true
+    },
+    {
+      "name": "forget",
+      "title": "Forget",
+      "description": "Delete one stored message by its id (from remember or list_memories). This cannot be undone. Args: memory_id: The id of the message to delete."
+    },
+    {
+      "name": "fit_context",
+      "title": "Fit context",
+      "description": "Shrink a long text (a document, log or tool output) to a token budget, keeping the parts that answer the query, in their original order. JSON with a list keeps every item of the list as one compact…",
+      "readOnly": true
+    }
+  ]
+}

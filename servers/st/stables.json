@@ -1,0 +1,13 @@
+{
+  "name": "Stables",
+  "description": "Send money across borders with stablecoins through Stables and see the price first.",
+  "publisher": "Stables",
+  "website": "https://docs.stables.money/get-started/getting-started/quickstart/building-with-ai",
+  "repository": "https://github.com/stables-money/mcp-server",
+  "url": "https://mcp.stables.money/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Stables. Stablecoin payments for AI agents: customers, quotes, transfers, payment routes."
+}

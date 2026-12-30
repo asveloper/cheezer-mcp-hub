@@ -1,0 +1,13 @@
+{
+  "name": "Quivo Connector",
+  "description": "Follow orders, shipments, returns and stock in your Quivo Connector account.",
+  "publisher": "Quivo",
+  "website": "https://api-docs.quivo.co/",
+  "repository": "https://github.com/Quivo-GmbH/quivo-connector-mcp",
+  "url": "https://mcp.quivo.co/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Quivo Connector. Orders, shipments, returns, products and stock in your Quivo Connector account."
+}

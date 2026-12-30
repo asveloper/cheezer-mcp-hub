@@ -1,0 +1,13 @@
+{
+  "name": "Common Ninja",
+  "description": "Create, change and manage widgets for your website in Common Ninja.",
+  "publisher": "Common Ninja",
+  "website": "https://www.commoninja.com/",
+  "repository": "https://github.com/CommonNinja/commonninja-mcp-server",
+  "url": "https://mcp.commoninja.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Create, update, and manage live Common Ninja website widgets in natural language. 100+ widget types."
+}

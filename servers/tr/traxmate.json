@@ -1,0 +1,10 @@
+{
+  "name": "Traxmate",
+  "description": "See where the things you track are right now in Traxmate. It only reads.",
+  "publisher": "Traxmate",
+  "website": "https://traxmate.io/",
+  "url": "https://mcp.traxmate.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

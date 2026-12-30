@@ -1,0 +1,11 @@
+{
+  "name": "Nubox",
+  "description": "Ask about the books of your company in Nubox, made for Chile. It only reads.",
+  "publisher": "Nubox",
+  "website": "https://nubox.com/",
+  "url": "https://mcp.nubox.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

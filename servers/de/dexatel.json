@@ -1,0 +1,11 @@
+{
+  "name": "Dexatel",
+  "description": "Work with the text messages your company sends to its customers in Dexatel.",
+  "publisher": "Dexatel",
+  "website": "https://dexatel.com/",
+  "url": "https://mcp.dexatel.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

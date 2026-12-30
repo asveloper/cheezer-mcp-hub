@@ -1,0 +1,11 @@
+{
+  "name": "Vetster",
+  "description": "Find a vet in North America for a video visit with your pet at Vetster.",
+  "publisher": "Vetster",
+  "website": "https://vetster.com/",
+  "url": "https://mcp.vetster.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

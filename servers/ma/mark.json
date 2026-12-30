@@ -1,0 +1,10 @@
+{
+  "name": "Mark",
+  "description": "Plan, review and approve social posts, check search and AI-assistant visibility, and research keywords in your Mark workspace. Connects to Mark's and adds marketing skills.",
+  "publisher": "Life-With-Data",
+  "repository": "https://github.com/Life-With-Data/mark-agent-plugin",
+  "url": "https://app.use-mark.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

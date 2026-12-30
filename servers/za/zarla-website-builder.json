@@ -1,0 +1,11 @@
+{
+  "name": "Zarla Website Builder",
+  "description": "Build, edit and publish websites. No code — Zarla hosts it.",
+  "publisher": "zarlahq",
+  "website": "https://www.zarla.com/",
+  "repository": "https://github.com/zarlahq/website-builder-mcp",
+  "url": "https://www.zarla.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

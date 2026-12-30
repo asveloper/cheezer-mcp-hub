@@ -1,0 +1,12 @@
+{
+  "name": "Market Brew",
+  "description": "See why a page ranks where it does, by Market Brew's own model of a search engine.",
+  "publisher": "Market Brew",
+  "website": "https://brew.marketbrew.ai/",
+  "url": "https://brew.marketbrew.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Market Brew. Read-only Market Brew search engine modeling and AI visibility data via OAuth."
+}

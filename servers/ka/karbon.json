@@ -1,0 +1,11 @@
+{
+  "name": "Karbon",
+  "description": "Look up the clients, jobs and tasks of your accounting firm in Karbon.",
+  "publisher": "Karbon",
+  "website": "https://karbonhq.com/",
+  "url": "https://mcp.karbonhq.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "WorldIP.io",
+  "description": "Look up who owns an IP address and where it is.",
+  "publisher": "WorldIP.io",
+  "website": "https://worldip.io/",
+  "repository": "https://github.com/tuxxin/worldip-sdk",
+  "url": "https://worldip.io/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "WorldIP.io. Free IP intelligence: owner, ASN, geolocation, reverse DNS and hosted-domain counts for any IP."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Retool",
+  "description": "Build and run internal apps and workflows in your Retool organization.",
+  "publisher": "Retool",
+  "website": "https://retool.com/",
+  "url": "https://mcp.retool.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

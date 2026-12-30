@@ -1,0 +1,52 @@
+{
+  "name": "OFM Rebalancing Flow",
+  "description": "See day by day what 15 US funds for preferred stocks bought and sold.",
+  "publisher": "OFM Capital",
+  "repository": "https://github.com/fmadzharov/ofmcapital-rebalancing-flow-public",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "fmadzharov/ofmcapital-rebalancing-flow-public",
+      "commit": "c2c70b957e987909cb6dd54f3514f5229f2f4c91",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "python3",
+    "args": ["mcp-server/ofm_rebalancing_flow_mcp.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 307200
+  },
+  "tools": [
+    {
+      "name": "list_etfs",
+      "description": "List all 15 US preferred-stock ETFs tracked by OFM Capital's Rebalancing Flow, including issuers, management style (passive/active), latest reported holdings date, date verification, freshness…",
+      "readOnly": true
+    },
+    {
+      "name": "get_etf_changes",
+      "description": "Get daily reported holdings increases, decreases, additions, removals, and coverage status for one preferred-stock ETF (e.g., PFF, PGX, FPE, PFFA) on its latest or a specific holdings date.",
+      "readOnly": true
+    },
+    {
+      "name": "find_instrument",
+      "description": "Search preferred stocks and baby bonds by ticker or issuer name (e.g., 'BAC', 'BANC-F', 'Bank of America') and optionally inspect compact cross-ETF holdings for the top match.",
+      "readOnly": true
+    },
+    {
+      "name": "get_period_summary",
+      "description": "Summarize multi-day or monthly flow-adjusted choice estimates (exchange-listed and separate $1,000-par OTC), investor creation/redemption flows, exits, and date-verification notes across…",
+      "readOnly": true
+    },
+    {
+      "name": "get_daily_brief",
+      "description": "Get the cross-ETF daily brief across all 15 preferred-stock ETFs for a holdings date (flows, largest flow-adjusted choice estimates, OTC summary, exits, and date-verification status).",
+      "readOnly": true
+    }
+  ]
+}

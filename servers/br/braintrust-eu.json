@@ -1,0 +1,11 @@
+{
+  "name": "Braintrust EU",
+  "description": "Look into the experiments, logs and prompts of your apps in Braintrust, for accounts in the EU.",
+  "publisher": "Braintrust",
+  "website": "https://www.braintrust.dev/",
+  "url": "https://api-eu.braintrust.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

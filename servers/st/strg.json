@@ -1,0 +1,11 @@
+{
+  "name": "STRG",
+  "description": "Store and look after your files in the S3 storage of STRG.",
+  "publisher": "STRG",
+  "website": "https://strg.com/",
+  "url": "https://mcp.strg.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "STRG - S3-compatible object storage for people and agents. An MCP server for STRG, the S3-compatible object storage network, for all management operations"
+}

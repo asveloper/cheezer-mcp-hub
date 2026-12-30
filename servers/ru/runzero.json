@@ -1,0 +1,11 @@
+{
+  "name": "runZero",
+  "description": "Look up the devices in your network and what runZero found out about them.",
+  "publisher": "runZero",
+  "website": "https://runzero.com/",
+  "url": "https://console.runzero.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

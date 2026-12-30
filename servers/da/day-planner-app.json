@@ -1,0 +1,12 @@
+{
+  "name": "Day Planner App",
+  "description": "Turn a day into colored blocks that you can move around and share by a link.",
+  "publisher": "Day Planner App",
+  "website": "https://www.dayplannerapp.com/agents",
+  "repository": "https://github.com/arianbahrami/dayplanner-mcp",
+  "url": "https://www.dayplannerapp.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Day Planner App — Visual Daily Planner. Free visual daily planner MCP: turn any day into draggable color blocks with a shareable URL."
+}

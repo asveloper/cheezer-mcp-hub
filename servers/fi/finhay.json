@@ -1,0 +1,11 @@
+{
+  "name": "Finhay",
+  "description": "See market prices and your shares and funds in Finhay, from Vietnam. It only reads.",
+  "publisher": "Finhay",
+  "website": "https://finhay.com.vn/",
+  "url": "https://mcp.finhay.com.vn/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

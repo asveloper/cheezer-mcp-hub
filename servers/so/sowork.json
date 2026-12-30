@@ -1,0 +1,11 @@
+{
+  "name": "SoWork",
+  "description": "See who is around in your team's virtual office and find notes of your meetings, in SoWork.",
+  "publisher": "SoWork",
+  "website": "https://sowork.com/",
+  "url": "https://mcp.sowork.com/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

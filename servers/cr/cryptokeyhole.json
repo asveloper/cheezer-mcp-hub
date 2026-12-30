@@ -1,0 +1,11 @@
+{
+  "name": "CryptoKeyhole",
+  "description": "Read-only market and on-chain data for Bitcoin, Ethereum and more; on-chain from our own nodes.",
+  "publisher": "CryptoKeyhole",
+  "website": "https://cryptokeyhole.com/",
+  "repository": "https://github.com/cryptokeyhole/cryptokeyhole-mcp",
+  "url": "https://cryptokeyhole.com/api/v1/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 0
+}

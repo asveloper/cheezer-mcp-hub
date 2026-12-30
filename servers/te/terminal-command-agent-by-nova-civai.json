@@ -1,0 +1,11 @@
+{
+  "name": "Terminal Command Agent by Nova (CIVAI)",
+  "description": "Run shell commands in your own private cloud computer.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/terminal-command-agent",
+  "repository": "https://github.com/civai-technologies/terminal-command-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/terminal-command-agent",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

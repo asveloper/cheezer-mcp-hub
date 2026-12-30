@@ -1,0 +1,11 @@
+{
+  "name": "Speechyou",
+  "description": "Search and read your voice notes and meeting transcripts in Speechyou.",
+  "publisher": "Speechyou",
+  "website": "https://speechyou.com/",
+  "url": "https://app.speechyou.com/api/mcp/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Speechyou MCP. Search and read Speechyou voice notes and meeting transcripts with secure OAuth access.. meeting notes, transcription"
+}

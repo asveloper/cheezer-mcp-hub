@@ -1,0 +1,11 @@
+{
+  "name": "ConvertAPI",
+  "description": "Convert files between 200+ formats and merge, compress, OCR, watermark or redact PDFs.",
+  "publisher": "ConvertAPI",
+  "website": "https://www.convertapi.com/",
+  "repository": "https://github.com/ConvertAPI/convertapi-mcp",
+  "url": "https://mcp.convertapi.io",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 3
+}

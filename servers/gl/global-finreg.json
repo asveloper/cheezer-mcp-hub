@@ -1,0 +1,11 @@
+{
+  "name": "Global FinReg",
+  "description": "Look up companies by LEI and register, renew or move an LEI.",
+  "publisher": "Global FinReg",
+  "website": "https://www.globalfinreg.com/en/ai",
+  "url": "https://api2.globalfinreg.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Global FinReg. LEI lookup, entity maps and company filings; register, renew and transfer LEIs with Global FinReg."
+}

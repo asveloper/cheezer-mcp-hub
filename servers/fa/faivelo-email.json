@@ -1,0 +1,11 @@
+{
+  "name": "Faivelo Email",
+  "description": "Business email on your own domain: mailboxes, send and read mail, drafts, aliases and DNS checks.",
+  "publisher": "ethannschwartz",
+  "website": "https://faivelo.com/ai-agents",
+  "repository": "https://github.com/ethannschwartz/faivelo-mcp",
+  "url": "https://faivelo.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

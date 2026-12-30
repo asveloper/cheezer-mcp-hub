@@ -1,0 +1,11 @@
+{
+  "name": "DrugBank",
+  "description": "Look up drugs, targets, interactions and development pipelines in DrugBank.",
+  "publisher": "DrugBank",
+  "website": "https://www.drugbank.com/",
+  "url": "https://mcp.drugbank.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PlaneTrack",
+  "description": "Follow flights, airport boards and the aircraft above you.",
+  "publisher": "PlaneTrack",
+  "website": "https://planetrack.ai/",
+  "url": "https://planetrack.ai/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PlaneTrack API key",
+      "hint": "PlaneTrack API key (free at planetrack.ai) for the metered tools: live_aircraft_near, aircraft_track, flight_history, flight_reliability, overhead_summary.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Live flight status, airport boards, aircraft lookups and what is overhead, from PlaneTrack.ai.. travel, booking, trips"
+}

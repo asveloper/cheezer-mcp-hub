@@ -1,0 +1,10 @@
+{
+  "name": "uithub",
+  "description": "Turn a GitHub project into text that you can put into a chat, with uithub.",
+  "publisher": "uithub",
+  "website": "https://uithub.com/",
+  "url": "https://mcp.uithub.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

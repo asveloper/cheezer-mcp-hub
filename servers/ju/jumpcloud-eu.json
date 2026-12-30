@@ -1,0 +1,11 @@
+{
+  "name": "JumpCloud EU",
+  "description": "Manage users, devices, groups and access in JumpCloud, for organizations in the EU.",
+  "publisher": "JumpCloud",
+  "website": "https://jumpcloud.com/",
+  "url": "https://mcp.eu.jumpcloud.com/v1",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

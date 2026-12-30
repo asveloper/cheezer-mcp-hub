@@ -1,0 +1,10 @@
+{
+  "name": "Lumonic",
+  "description": "Analyze portfolio companies, loans and reports of a private credit or equity investor.",
+  "publisher": "Lumonic",
+  "website": "https://www.lumonic.com/",
+  "url": "https://mcp.lumonic.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "YouCam Beauty",
+  "description": "Try on makeup, hair and beards and analyze skin and face in photos with YouCam.",
+  "publisher": "Perfect Corp",
+  "website": "https://yce.perfectcorp.com/ai-api",
+  "url": "https://mcp-api-01.makeupar.com/mcp/beauty",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "YouCam Beauty API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "YouCam for Beauty & Personal Care. Provides YouCam API for skin, face & body analysis, beauty/makeup try-on, and hair & beard styling."
+}

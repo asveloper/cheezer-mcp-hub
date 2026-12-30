@@ -1,0 +1,21 @@
+{
+  "name": "Klamingo Financial & Macro Intelligence",
+  "description": "25 U.S. series, SEC/Fed feeds, 7 tools. Sandbox: 9 instant / 100 verified calls. SDK v0.3.1.",
+  "publisher": "klamingo-dev",
+  "website": "https://api.klamingo.dev/",
+  "repository": "https://github.com/klamingo-dev/klamingo-sdk",
+  "url": "https://api.klamingo.dev/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "klamingo_api_key",
+      "label": "Klamingo API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

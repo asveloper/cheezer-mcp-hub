@@ -1,0 +1,14 @@
+{
+  "name": "freispace",
+  "description": "Ask about projects, bookings, staff and invoices in freispace, the planner for media production.",
+  "publisher": "freispace",
+  "website": "https://freispace.com/",
+  "repository": "https://github.com/freispace/mcp-server-analytics",
+  "url": "https://mcp.freispace.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 2,
+  "searchText": "freispace. Query schedules, bookings, staff, projects, availability, and tasks at https://freispace.com."
+}

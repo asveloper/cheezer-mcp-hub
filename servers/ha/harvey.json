@@ -1,0 +1,11 @@
+{
+  "name": "Harvey",
+  "description": "Ask legal questions, search document vaults and research law with Harvey.",
+  "publisher": "Harvey",
+  "website": "https://www.harvey.ai/",
+  "url": "https://api.harvey.ai/hosted_mcp/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 4
+}

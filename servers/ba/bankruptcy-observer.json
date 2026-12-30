@@ -1,0 +1,25 @@
+{
+  "name": "Bankruptcy Observer",
+  "description": "Look up bankruptcies of U.S. companies: cases, dockets, documents and summaries.",
+  "publisher": "Bankruptcy Observer",
+  "website": "https://bankruptcyobserver.com/",
+  "repository": "https://github.com/jmtroller/mcp-documentation",
+  "url": "https://mcp.bankruptcyobserver.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Bankruptcy Observer API key",
+      "hint": "For free-tier lookups. X-API-Key also supported.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Bankruptcy Observer. US business bankruptcy MCP: filings, dockets, documents, case summaries. Free tier + subscription."
+}

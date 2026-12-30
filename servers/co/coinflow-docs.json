@@ -1,0 +1,10 @@
+{
+  "name": "Coinflow Docs",
+  "description": "Look up how to add checkout, subscriptions and payouts to your platform with Coinflow.",
+  "publisher": "Coinflow",
+  "website": "https://coinflow.cash/",
+  "url": "https://docs.coinflow.cash/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Radar do Voto",
+  "description": "See how towns in Brazil voted and what their elected politicians did, on Radar do Voto.",
+  "publisher": "Radar do Voto",
+  "website": "https://radardovoto.com/",
+  "url": "https://mcp.radardovoto.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

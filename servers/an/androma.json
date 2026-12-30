@@ -1,0 +1,10 @@
+{
+  "name": "Androma",
+  "description": "Read, write and improve theorems, proofs and definitions in Androma, a shared library of math.",
+  "publisher": "Androma",
+  "website": "https://androma.org/",
+  "url": "https://mcp.androma.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

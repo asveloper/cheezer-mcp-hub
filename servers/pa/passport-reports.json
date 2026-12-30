@@ -1,0 +1,22 @@
+{
+  "name": "Passport Reports",
+  "description": "See how strong a passport is and where you need a visa. Needs a key from the maker.",
+  "publisher": "Passport Reports",
+  "website": "https://mcp.passportreports.com/access",
+  "url": "https://mcp.passportreports.com/partners/mcp",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Passport Reports API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Passport Reports: Passport Ranking and Visa Checker. Passport Ranking, Visa Checker and Visa Requirements. Developer approval required."
+}

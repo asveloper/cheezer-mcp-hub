@@ -1,0 +1,34 @@
+{
+  "name": "ZeroTerm",
+  "description": "Filter 18,000 U.S. stocks, read company filings and insider trades and see interest rates.",
+  "publisher": "ZeroTerm",
+  "website": "https://www.zeroterm.com/",
+  "repository": "https://github.com/ticklayer/zeroterm",
+  "url": "https://www.zeroterm.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-ZeroTerm-Api-Key",
+      "hint": "User-owned BYOK API key for live market tools (stateless passthrough, zero persistence).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-ZeroTerm-Api-Key",
+      "template": "{value}"
+    },
+    {
+      "id": "key1",
+      "label": "X-ZeroTerm-Api-Secret",
+      "hint": "User-owned Alpaca API secret key (required only when X-ZeroTerm-Provider is alpaca).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-ZeroTerm-Api-Secret",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ZeroTerm Financial Data & BYOK Terminal. Zero-JS SEC EDGAR, Treasury, Twelve Data EOD, quant/insiders/dividends/RRG & 4-provider BYOK MCP."
+}

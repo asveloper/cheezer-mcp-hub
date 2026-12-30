@@ -1,0 +1,13 @@
+{
+  "name": "Youth4work",
+  "description": "Search jobs, talents, mock tests and colleges in India on Youth4work.",
+  "publisher": "Youth4work",
+  "website": "https://mcp.youth4work.com/",
+  "repository": "https://github.com/rchtjn-ec/youth4work-mcp",
+  "url": "https://mcp.youth4work.com/public/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Youth4work (public, no sign-in). Read-only search of Youth4work public jobs, talent, mock tests and colleges."
+}

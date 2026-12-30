@@ -1,0 +1,12 @@
+{
+  "name": "ALM X++",
+  "description": "Write and check X++ code for Microsoft Dynamics 365 Finance, with over 200,000 objects to look up.",
+  "publisher": "ALM X++",
+  "website": "https://www.almxpp.com/",
+  "repository": "https://github.com/alimbenhelal-pro/ALM-XPP-MCP",
+  "url": "https://api.almxpp.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "ALM X++ MCP Server. D365 F&O: 90 AI tools over 200K+ objects, 25M+ cross-refs, 24M+ label translations."
+}

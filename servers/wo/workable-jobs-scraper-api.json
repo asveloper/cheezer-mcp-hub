@@ -1,0 +1,23 @@
+{
+  "name": "Workable Jobs Scraper & API",
+  "description": "Search open jobs on every company job board hosted by Workable.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/workable-job-search",
+  "repository": "https://github.com/AnshumanAtrey/workable-job-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/workable-job-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

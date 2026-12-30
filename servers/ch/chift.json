@@ -1,0 +1,11 @@
+{
+  "name": "Chift",
+  "description": "Connect your app to the accounting, till and payment programs of your customers with Chift.",
+  "publisher": "Chift",
+  "website": "https://chift.eu/",
+  "url": "https://mcp.chift.eu/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

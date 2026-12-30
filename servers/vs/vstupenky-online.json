@@ -1,0 +1,12 @@
+{
+  "name": "vstupenky.online",
+  "description": "Sell tickets for your event in Czechia: seats, prices, orders and the check at the door.",
+  "publisher": "vstupenky.online",
+  "website": "https://vstupenky.online/",
+  "repository": "https://github.com/festappnet/festapp",
+  "url": "https://mcp.vstupenky.online/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "vstupenky.online. Set up events, seating and ticket prices, then manage orders, sales and check-in with AI."
+}

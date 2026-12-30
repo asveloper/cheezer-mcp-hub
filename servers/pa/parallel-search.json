@@ -1,0 +1,14 @@
+{
+  "name": "Parallel Search",
+  "description": "Search the web, read pages and get research reports with sources.",
+  "publisher": "Parallel",
+  "website": "https://parallel.ai/",
+  "repository": "https://github.com/parallel-web/search-mcp",
+  "url": "https://mcp.parallel.ai/mcp",
+  "category": "search",
+  "signIn": ["none"],
+  "aliases": ["parallel-search"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 43
+}

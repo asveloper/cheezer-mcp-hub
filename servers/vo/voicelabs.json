@@ -1,0 +1,11 @@
+{
+  "name": "VoiceLabs",
+  "description": "AI voice generation: text-to-speech and voice cloning.",
+  "publisher": "DevinoSolutions",
+  "website": "https://voicelabs.now/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.voicelabs.now/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

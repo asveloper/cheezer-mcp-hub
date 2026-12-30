@@ -1,0 +1,12 @@
+{
+  "name": "FlowLeap Patent AI",
+  "description": "Search European and U.S. patents, see which ones quote them and what a company holds.",
+  "publisher": "FlowLeap",
+  "website": "https://www.flowleap.co/",
+  "repository": "https://github.com/flowleap-ai/flowleap-mcp",
+  "url": "https://api.flowleap.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FlowLeap Patent AI. EPO/USPTO search, citations, OCR, plus PATSTAT Portfolio Analytics, guarded SQL and Graph Analytics."
+}

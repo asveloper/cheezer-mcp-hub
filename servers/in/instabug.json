@@ -1,0 +1,11 @@
+{
+  "name": "Luciq",
+  "description": "Look into the crashes and bug reports of your mobile app in Luciq, once called Instabug.",
+  "publisher": "Instabug",
+  "website": "https://instabug.com/",
+  "url": "https://api.instabug.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

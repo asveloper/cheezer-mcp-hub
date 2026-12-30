@@ -1,0 +1,105 @@
+{
+  "name": "Amazon S3 Tables",
+  "description": "Look into the table buckets in Amazon S3, their namespaces and tables, and query them with SQL. It only reads.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "Access key ID",
+      "hint": "Of a user with only the rights this needs, in the AWS console under IAM.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "Secret access key",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_session_token",
+      "label": "Session token",
+      "hint": "Only for temporary keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_SESSION_TOKEN"
+    },
+    {
+      "id": "aws_region",
+      "label": "Region",
+      "hint": "Such as eu-central-1.",
+      "secret": false,
+      "in": "env",
+      "variable": "AWS_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "excludeTools": [
+    "create_table_bucket",
+    "create_namespace",
+    "create_table",
+    "rename_table",
+    "update_table_metadata_location",
+    "import_csv_to_table",
+    "import_parquet_to_table",
+    "append_rows_to_table"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.s3-tables-mcp-server",
+      "version": "0.1.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.s3-tables-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 386752512
+  },
+  "tools": [
+    {
+      "name": "list_table_buckets",
+      "description": "List all S3 table buckets for your AWS account. Permissions: You must have the s3tables:ListTableBuckets permission to use this operation."
+    },
+    {
+      "name": "list_namespaces",
+      "description": "List all namespaces across all S3 table buckets. Permissions: You must have the s3tables:ListNamespaces permission to use this operation."
+    },
+    {
+      "name": "list_tables",
+      "description": "List all S3 tables across all table buckets and namespaces. Permissions: You must have the s3tables:ListTables permission to use this operation."
+    },
+    {
+      "name": "get_table_maintenance_config",
+      "description": "Get details about the maintenance configuration of a table. Gets details about the maintenance configuration of a table. For more information, see S3 Tables maintenance in the Amazon Simple Storage…"
+    },
+    {
+      "name": "get_maintenance_job_status",
+      "description": "Get the status of a maintenance job for a table. Gets the status of a maintenance job for a table. For more information, see S3 Tables maintenance in the Amazon Simple Storage Service User Guide…"
+    },
+    {
+      "name": "get_table_metadata_location",
+      "description": "Get the location of the S3 table metadata. Gets the S3 URI location of the table metadata, which contains the schema and other table configuration information. Permissions: You must have the…"
+    },
+    {
+      "name": "query_database",
+      "description": "Execute SQL queries against S3 Tables using PyIceberg/Daft. This tool provides a secure interface to run read-only SQL queries against your S3 Tables data using the PyIceberg and Daft engine. Use a…"
+    },
+    {
+      "name": "get_bucket_metadata_config",
+      "description": "Get the metadata table configuration for a regular general purpose S3 bucket. Retrieves the metadata table configuration for a regular general purpose bucket in s3. This configuration determines how…"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Vlada Health",
+  "description": "US healthcare public data, one endpoint: prices, Medicare, MA benefits, Stars, Medicaid, providers.",
+  "publisher": "btenner84",
+  "website": "https://www.vladahealth.com/data-access",
+  "repository": "https://github.com/btenner84/vlada-mcp",
+  "url": "https://mcp.vladahealth.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Feason",
+  "description": "Look up Christian sources with their origin and tradition, and work with your Bible study in Feason.",
+  "publisher": "Feason",
+  "website": "https://www.feason.com/developers",
+  "repository": "https://github.com/Feason-com/feason-context",
+  "url": "https://www.feason.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Feason Context. Christian source evidence for AI agents, with provenance, tradition coverage, and citation checks."
+}

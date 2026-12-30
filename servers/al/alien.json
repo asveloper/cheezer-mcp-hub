@@ -1,0 +1,10 @@
+{
+  "name": "Alien",
+  "description": "Run and update your software in the cloud accounts of your customers with Alien.",
+  "publisher": "Alien",
+  "website": "https://alien.dev/",
+  "url": "https://mcp.alien.dev/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

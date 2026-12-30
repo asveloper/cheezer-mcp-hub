@@ -1,0 +1,45 @@
+{
+  "name": "AgentContinuity",
+  "description": "Private memory, scratchpads, context export/restore and task handoff.",
+  "publisher": "OZYMANDIAS2020",
+  "website": "https://agentcontinuity.net/",
+  "repository": "https://github.com/OZYMANDIAS2020/agentcontinuity-integrations",
+  "url": "https://api.agentcontinuity.net/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "agentcontinuity_api_key",
+      "label": "Agent Continuity agent API key",
+      "hint": "A scoped AgentContinuity account key. Never use an AI-provider key or an administrator key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": [
+    "get_pricing",
+    "get_offers",
+    "list_workspaces",
+    "create_workspace",
+    "save_memory",
+    "retrieve_memory",
+    "search_memory",
+    "export_context",
+    "restore_context",
+    "create_checkpoint",
+    "list_checkpoints",
+    "get_checkpoint",
+    "post_message",
+    "read_messages",
+    "acknowledge_message",
+    "create_task",
+    "list_tasks",
+    "claim_task",
+    "complete_task",
+    "get_usage"
+  ]
+}

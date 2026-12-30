@@ -1,0 +1,11 @@
+{
+  "name": "AIHackr",
+  "description": "Read public webpages, extract structured data, discover links, and run bounded crawls.",
+  "publisher": "biserd",
+  "website": "https://aihackr.com/",
+  "repository": "https://github.com/biserd/aihackr-mcp",
+  "url": "https://aihackr.com/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

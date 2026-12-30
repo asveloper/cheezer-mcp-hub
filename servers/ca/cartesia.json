@@ -1,0 +1,13 @@
+{
+  "name": "Cartesia",
+  "description": "Turn text into speech, transcribe audio and clone and manage voices with Cartesia.",
+  "publisher": "Cartesia",
+  "website": "https://docs.cartesia.ai/",
+  "repository": "https://github.com/cartesia-ai/cartesia-mcp",
+  "url": "https://mcp.cartesia.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Cartesia. Cartesia voice AI: text-to-speech, speech-to-text, voice cloning, and voice management."
+}

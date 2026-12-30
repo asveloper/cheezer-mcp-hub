@@ -1,0 +1,141 @@
+{
+  "name": "WebDAV by langmail",
+  "description": "Find, read, save and sort files on any storage that speaks WebDAV, such as Nextcloud, ownCloud or a box at Hetzner.",
+  "publisher": "langmail",
+  "repository": "https://github.com/langmail/webdav-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "webdav_url",
+      "label": "Address of the storage",
+      "hint": "Such as https://cloud.example.com/remote.php/dav/files/alex/.",
+      "secret": false,
+      "in": "env",
+      "variable": "WEBDAV_URL"
+    },
+    {
+      "id": "webdav_username",
+      "label": "User name",
+      "secret": false,
+      "in": "env",
+      "variable": "WEBDAV_USERNAME"
+    },
+    {
+      "id": "webdav_password",
+      "label": "Password",
+      "hint": "An app password where your provider has them.",
+      "secret": true,
+      "in": "env",
+      "variable": "WEBDAV_PASSWORD"
+    }
+  ],
+  "stars": 1,
+  "excludeTools": ["download_file"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "webdav-mcp",
+      "version": "1.9.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "webdav-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 44249088
+  },
+  "tools": [
+    {
+      "name": "list_folder",
+      "title": "List folder",
+      "description": "List what is directly in one folder of the user's WebDAV files: its files and subfolders, not their contents. Use it for \"what's in Documents?\" or to look around before reading or saving a file…",
+      "readOnly": true
+    },
+    {
+      "name": "search_files",
+      "title": "Search files",
+      "description": "Find files anywhere below a folder of the user's WebDAV files by words in their name, their kind and when they were last modified. Use it for \"find my 2025 invoices\" (name invoice, year 2025), \"where…",
+      "readOnly": true
+    },
+    {
+      "name": "read_file",
+      "title": "Read file",
+      "description": "Read what a file in the user's WebDAV files says. Use it for \"what does the lease say about the notice period?\", \"what is the total on this invoice?\" or \"summarize Notes.md\": text files come back as…",
+      "readOnly": true
+    },
+    {
+      "name": "save_file",
+      "title": "Save file",
+      "description": "Save a new file in the user's WebDAV files: text you wrote (a report, notes, a summary, CSV or Markdown) or a file from this computer. Use it for \"save these notes as Notes/2026-12-07.md\" or \"put…"
+    },
+    {
+      "name": "create_folder",
+      "title": "Create folder",
+      "description": "Create a folder in the user's WebDAV files. Use it for \"make a folder Projects/2027\" or before save_file when the folder to save into does not exist yet. Missing folders on the way are created too…"
+    },
+    {
+      "name": "move_files",
+      "title": "Move files",
+      "description": "Move files and folders into another folder in the user's WebDAV files, up to 100 in one call. Use it for \"put all my 2025 receipts in Tax 2025\" or \"move these scans to Archive\": pass every path at…"
+    },
+    {
+      "name": "copy_files",
+      "title": "Copy files",
+      "description": "Copy files and folders into a folder in the user's WebDAV files, up to 100 in one call, keeping the originals. Use it for \"copy the 2025 contracts to Shared\" or \"make a copy of budget.xlsx called…"
+    },
+    {
+      "name": "rename_file",
+      "title": "Rename file",
+      "description": "Rename a file or folder in the user's WebDAV files, keeping it in the same folder. Use it for \"rename scan001.pdf to 2025 Lease.pdf\" or \"call the Misc folder Old stuff\". Pass its path and the new…"
+    },
+    {
+      "name": "replace_file",
+      "title": "Replace file",
+      "description": "Replace the content of an existing file in the user's WebDAV files with text you wrote or a file from this computer. Use it for \"update the notes file\", \"add today's meeting to Notes.md\" or \"replace…"
+    },
+    {
+      "name": "delete_files",
+      "title": "Delete files",
+      "description": "Delete files and folders from the user's WebDAV files, up to 100 in one call. Use it for \"delete these\", \"throw away the drafts in Old\" or \"remove the folder Temp\": pass every path at once, such as…"
+    },
+    {
+      "name": "list_deleted_files",
+      "title": "List deleted files",
+      "description": "List the files and folders the user deleted that are still in the server's trash (Nextcloud keeps one). Use it for \"I deleted the budget spreadsheet, can I get it back?\" or \"what did I delete last…",
+      "readOnly": true
+    },
+    {
+      "name": "restore_deleted_files",
+      "title": "Restore deleted files",
+      "description": "Put files and folders the user deleted back where they were, from the server's trash (Nextcloud keeps one), up to 100 in one call. Use it for \"I deleted the lease PDF, get it back\" or \"restore the…"
+    },
+    {
+      "name": "list_file_versions",
+      "title": "List file versions",
+      "description": "List the earlier versions the server keeps of one file (Nextcloud keeps them each time a file is saved again). Use it for \"how did this file change?\", \"when was the budget last edited before Friday?\"…",
+      "readOnly": true
+    },
+    {
+      "name": "list_shares",
+      "title": "List shares",
+      "description": "List who can open the user's files through the server's sharing (Nextcloud and ownCloud): the people, groups, email addresses and public links. Use it for \"who can see my Contracts folder?\" or \"what…",
+      "readOnly": true
+    },
+    {
+      "name": "create_share_links",
+      "title": "Create share links",
+      "description": "Make a link to a file or folder on Nextcloud or ownCloud that anyone who has it can open, without an account. Use it for \"send me a link to the wedding photos\" or \"make a link my family can use to…"
+    },
+    {
+      "name": "share_files",
+      "title": "Share files",
+      "description": "Share files or folders on Nextcloud or ownCloud with people, groups or email addresses, for viewing or editing and optionally until a date. Use it for \"share my Tax 2025 folder with Sam so they can…"
+    },
+    {
+      "name": "stop_sharing",
+      "title": "Stop sharing",
+      "description": "Stop sharing a file or folder on Nextcloud or ownCloud: take away access from people, groups or email addresses, or turn off its public links. Use it for \"stop sharing Contracts with Sam\", \"turn off…"
+    }
+  ]
+}

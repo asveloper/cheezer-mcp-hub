@@ -1,0 +1,10 @@
+{
+  "name": "Scoutify",
+  "description": "Search open jobs at many companies and apply for them with your CV through Scoutify.",
+  "publisher": "Scoutify",
+  "website": "https://scoutify.com/",
+  "url": "https://mcp.scoutify.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Entiva",
+  "description": "Look up Indian companies and ask about the official filings you got from Entiva. It only reads.",
+  "publisher": "Entiva",
+  "website": "https://entiva.in/",
+  "url": "https://mcp.entiva.in/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

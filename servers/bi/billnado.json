@@ -1,0 +1,10 @@
+{
+  "name": "Billnado",
+  "description": "Write invoices and handle bills over Peppol in Billnado, from Belgium.",
+  "publisher": "Billnado",
+  "website": "https://billnado.be/",
+  "url": "https://mcp.billnado.be/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

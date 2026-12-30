@@ -1,0 +1,11 @@
+{
+  "name": "autarc",
+  "description": "Look up the heat pump and solar projects of your installation firm in autarc, from Germany.",
+  "publisher": "autarc",
+  "website": "https://autarc.energy/",
+  "url": "https://mcp.autarc.energy/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

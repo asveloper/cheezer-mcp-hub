@@ -1,0 +1,11 @@
+{
+  "name": "CourtListener",
+  "description": "Search U.S. court opinions, dockets, judges and oral arguments in CourtListener.",
+  "publisher": "Free Law Project",
+  "website": "https://free.law/",
+  "url": "https://mcp.courtlistener.com",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

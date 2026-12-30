@@ -1,0 +1,11 @@
+{
+  "name": "Check Waiting Times",
+  "description": "See how long patients wait at each hospital in England on Check Waiting Times. It only reads.",
+  "publisher": "Check Waiting Times",
+  "website": "https://checkwaitingtimes.co.uk/",
+  "url": "https://mcp.checkwaitingtimes.co.uk/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

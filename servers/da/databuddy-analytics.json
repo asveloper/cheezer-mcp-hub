@@ -1,0 +1,11 @@
+{
+  "name": "Databuddy Analytics",
+  "description": "Web and product analytics: traffic, funnels, errors, Web Vitals, replays, and why a metric moved.",
+  "publisher": "Databuddy Analytics",
+  "website": "https://www.databuddy.cc/",
+  "repository": "https://github.com/databuddy-analytics/skills",
+  "url": "https://api.databuddy.cc/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

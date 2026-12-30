@@ -1,0 +1,12 @@
+{
+  "name": "Remote.It",
+  "description": "List your devices, open connections to them and run scripts with Remote.It.",
+  "publisher": "Remote.It",
+  "website": "https://www.remote.it/",
+  "url": "https://cloud.remote.it/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Remote.It. Remote.It hosted MCP: inventory devices, open connections, manage services and run scripts."
+}

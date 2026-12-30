@@ -1,0 +1,12 @@
+{
+  "name": "Enclave",
+  "description": "Read and sort security findings, code scans and the map of your cloud in Enclave.",
+  "publisher": "Enclave",
+  "website": "https://docs.enclave.ai/",
+  "url": "https://mcp.enclave.ai/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Enclave. Read and triage verified security findings, PR scans, workflows, cloud graph and the Threat Feed."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ArCar",
+  "description": "Search classic cars, motorcycles and other vehicles for sale in Argentina on ArCar.",
+  "publisher": "ArCar",
+  "website": "https://www.arcar.org/",
+  "url": "https://www.arcar.org/rapi/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ArCar. Autos antiguos, motos y otros vehículos publicados en arcar.org, Argentina"
+}

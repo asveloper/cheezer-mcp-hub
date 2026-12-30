@@ -1,0 +1,10 @@
+{
+  "name": "Klibs.io",
+  "description": "Find libraries for apps in Kotlin Multiplatform and their latest versions.",
+  "publisher": "JetBrains",
+  "website": "https://klibs.io/",
+  "url": "https://api.klibs.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

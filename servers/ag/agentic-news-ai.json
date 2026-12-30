@@ -1,0 +1,12 @@
+{
+  "name": "agentic-news.ai",
+  "description": "Get a news briefing on the topics you choose, from about 3,000 publishers a day.",
+  "publisher": "agentic-news.ai",
+  "website": "https://agentic-news.ai/",
+  "repository": "https://github.com/u00dxk2/agentic-news",
+  "url": "https://api.agentic-news.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Agentic News. AI-powered news intelligence — 21 tools for personalized monitoring, briefings, and semantic search"
+}

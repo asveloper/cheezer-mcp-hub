@@ -1,0 +1,12 @@
+{
+  "name": "iPon",
+  "description": "Search electronics and PC parts, manage your cart and orders at the Hungarian shop iPon.",
+  "publisher": "iPon",
+  "website": "https://ipon.hu/",
+  "url": "https://ipon.hu/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "iPon webshop. Search iPon's electronics and PC parts, manage your cart, follow and place orders (sign-in needed)."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "F1Laps",
+  "description": "Read your laps, telemetry, setups and progress in the F1 game with F1Laps.",
+  "publisher": "F1Laps",
+  "website": "https://www.f1laps.com/",
+  "repository": "https://github.com/F1Laps/mcp",
+  "url": "https://www.f1laps.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "F1Laps. Read-only F1 game laps, telemetry, setups, leaderboard benchmarks, and progress."
+}

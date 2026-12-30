@@ -1,0 +1,23 @@
+{
+  "name": "FetchMCP API",
+  "description": "Fetch public web pages live and get clean Markdown, text or HTML.",
+  "publisher": "fetchmcp-net",
+  "website": "https://fetchmcp.net/",
+  "repository": "https://github.com/fetchmcp-net/cli",
+  "url": "https://fetchmcp.net/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "fetchmcp_api_key",
+      "label": "API key",
+      "hint": "Your FetchMCP API key, from fetchmcp.net.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

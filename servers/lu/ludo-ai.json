@@ -1,0 +1,25 @@
+{
+  "name": "Ludo AI",
+  "description": "Make game art: sprites, animations, 3D models, sounds and voices.",
+  "publisher": "Ludo",
+  "website": "https://ludo.ai/",
+  "repository": "https://github.com/Ludo-AI/ludo-mcp",
+  "url": "https://mcp.ludo.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Ludo AI API key",
+      "hint": "At app.ludo.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "ApiKey {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Ludo AI Game Assets. Generate game assets with AI: sprites, animations, 3D models with rigging, video, music, SFX, voices"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Nutshell",
+  "description": "Search leads, contacts and companies and read sales reports in Nutshell.",
+  "publisher": "Nutshell",
+  "website": "https://www.nutshell.com/",
+  "url": "https://app.nutshell.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "CRM"
+}

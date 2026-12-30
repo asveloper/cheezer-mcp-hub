@@ -1,0 +1,11 @@
+{
+  "name": "SendSquared",
+  "description": "Work with the guest list and emails of your hotel or holiday homes in SendSquared.",
+  "publisher": "SendSquared",
+  "website": "https://sendsquared.com/",
+  "url": "https://mcp.sendsquared.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

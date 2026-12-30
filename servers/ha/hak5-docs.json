@@ -1,0 +1,11 @@
+{
+  "name": "Hak5 Docs",
+  "description": "Search the manuals of Hak5's gear for security tests, such as the WiFi Pineapple.",
+  "publisher": "Hak5",
+  "website": "https://hak5.org/",
+  "url": "https://documentation.hak5.org/hak5-docs/~gitbook/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

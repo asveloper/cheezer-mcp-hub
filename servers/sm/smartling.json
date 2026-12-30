@@ -1,0 +1,12 @@
+{
+  "name": "Smartling",
+  "description": "Translate content and manage translation projects, jobs and quality issues in Smartling.",
+  "publisher": "Smartling",
+  "website": "https://www.smartling.com/",
+  "url": "https://mcp.smartling.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Smartling MCP Server"
+}

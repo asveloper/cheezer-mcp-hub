@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Website SEO Check",
+  "description": "Website SEO checker: what to fix on a public website so that search engines can find it.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/siteone/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

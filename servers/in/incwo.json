@@ -1,0 +1,12 @@
+{
+  "name": "incwo",
+  "description": "Look up customers, papers and emails in the French business software incwo.",
+  "publisher": "incwo",
+  "website": "https://www.incwo.com/",
+  "url": "https://www.incwo.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Incwo MCP. Secure MCP server for exploring incwo CRM data, documents, and email workflows."
+}

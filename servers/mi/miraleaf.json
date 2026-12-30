@@ -1,0 +1,10 @@
+{
+  "name": "Miraleaf",
+  "description": "Propose LaTeX edits, check citations, and review research manuscripts in Miraleaf.",
+  "publisher": "Miraleaf",
+  "repository": "https://github.com/miraleaf/gemini-cli-extension",
+  "url": "https://miraleaf.lunemira.com/api/sdk/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "stars": 0
+}

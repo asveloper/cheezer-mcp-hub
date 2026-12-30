@@ -1,0 +1,11 @@
+{
+  "name": "Hyperflow Apollo",
+  "description": "Query indexed blockchain data from many chains.",
+  "publisher": "hyperflowfinance",
+  "website": "https://www.apollographql.com/",
+  "repository": "https://github.com/hyperflowfinance/hyperflow-plugins",
+  "url": "https://api.hyperflowlabs.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

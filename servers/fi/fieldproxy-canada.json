@@ -1,0 +1,13 @@
+{
+  "name": "Fieldproxy Canada",
+  "description": "Send your field workers to the next job and write bills in Fieldproxy, for accounts in Canada.",
+  "publisher": "Fieldproxy",
+  "website": "https://www.fieldproxy.ai/",
+  "repository": "https://github.com/Fieldproxy/fieldproxy-mcp",
+  "url": "https://api-canada.fieldproxy.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Fieldproxy. Field service management: jobs, dispatch, invoices, quotes and building apps, confirm before change."
+}

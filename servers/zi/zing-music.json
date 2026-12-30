@@ -1,0 +1,10 @@
+{
+  "name": "Zing Music",
+  "description": "Find Jewish music, artists, podcasts and playlists on Zing Music.",
+  "publisher": "Zing Music",
+  "website": "https://zingmusic.app/",
+  "url": "https://mcp.zingmusic.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

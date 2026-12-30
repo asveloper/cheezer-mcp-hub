@@ -1,0 +1,10 @@
+{
+  "name": "Exocharts",
+  "description": "Look at order flow charts for futures and crypto in Exocharts.",
+  "publisher": "Exocharts",
+  "website": "https://exocharts.com/",
+  "url": "https://mcp.exocharts.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

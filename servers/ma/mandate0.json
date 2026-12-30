@@ -1,0 +1,11 @@
+{
+  "name": "Mandate0",
+  "description": "Shop connected stores inside the spending limits you set: search, check out, get the receipt.",
+  "publisher": "Mandate0",
+  "website": "https://www.mandate0.com/",
+  "repository": "https://github.com/mandate0hq/mandate0-plugins",
+  "url": "https://platform.mandate0.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

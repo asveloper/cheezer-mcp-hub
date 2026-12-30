@@ -1,0 +1,14 @@
+{
+  "name": "beehiiv",
+  "description": "Draft newsletters, read audience figures and manage subscribers and posts in beehiiv.",
+  "publisher": "beehiiv",
+  "website": "https://www.beehiiv.com/",
+  "repository": "https://github.com/beehiiv/agents",
+  "url": "https://mcp.beehiiv.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 2,
+  "searchText": "beehiiv. Manage beehiiv newsletters, posts, podcasts, community, subscribers, and analytics."
+}

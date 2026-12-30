@@ -1,0 +1,10 @@
+{
+  "name": "Rod Responsa",
+  "description": "Search Turkish laws and court decisions and check contracts with Rod Responsa.",
+  "publisher": "Rod Responsa",
+  "website": "https://rodresponsa.com/",
+  "url": "https://mcp.rodresponsa.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

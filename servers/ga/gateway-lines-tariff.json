@@ -1,0 +1,11 @@
+{
+  "name": "Gateway Lines Tariff",
+  "description": "US import duty, HTS classification and tariff changes from the Gateway Lines tariff engine.",
+  "publisher": "xcodesjs",
+  "website": "https://tariff.gatewaylines.com/",
+  "repository": "https://github.com/xcodesjs/gateway-tariff-plugin",
+  "url": "https://mcp.gatewaylines.com",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Beam Dynamics",
+  "description": "Look after the cameras, licenses and contracts of a TV or media company in Beam Dynamics.",
+  "publisher": "Beam Dynamics",
+  "website": "https://beamdynamics.io/",
+  "url": "https://mcp.beamdynamics.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

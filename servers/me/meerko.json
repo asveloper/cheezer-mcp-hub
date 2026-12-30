@@ -1,0 +1,12 @@
+{
+  "name": "Meerko",
+  "description": "Find customers for your company, check their work emails and write to them from your own inbox.",
+  "publisher": "Meerko",
+  "website": "https://meerko.ai/",
+  "repository": "https://github.com/polynode-co/meerko",
+  "url": "https://api.meerko.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Meerko. Find leads, verify work emails, send sequences from your own inbox and draft answers to replies."
+}

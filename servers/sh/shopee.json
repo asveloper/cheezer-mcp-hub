@@ -1,0 +1,12 @@
+{
+  "name": "Shopee",
+  "description": "Search the goods of Shopee, an online shop for Southeast Asia and Taiwan.",
+  "publisher": "Shopee",
+  "website": "https://shopee.com/",
+  "url": "https://mcp.shopee.com/openai/v1",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-commerce, ecommerce, online store"
+}

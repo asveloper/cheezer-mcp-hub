@@ -1,0 +1,12 @@
+{
+  "name": "Astronomy",
+  "description": "Work out where planets and the Moon stand in the sky, when they rise, and eclipses.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "repository": "https://github.com/cyanheads/astronomy-mcp-server",
+  "url": "https://astronomy.caseyjhand.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Offline observational astronomy: positions, rise/set, moon phases, eclipses, and seasons."
+}

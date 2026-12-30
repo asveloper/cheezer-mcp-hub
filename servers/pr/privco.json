@@ -1,0 +1,11 @@
+{
+  "name": "PrivCo",
+  "description": "Find private companies in the U.S. with estimated revenue and contacts in PrivCo.",
+  "publisher": "PrivCo",
+  "website": "https://privco.com/",
+  "url": "https://mcp.privco.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

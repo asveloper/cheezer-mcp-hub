@@ -1,0 +1,10 @@
+{
+  "name": "Kit (startupkit.app)",
+  "description": "Work with hiring, candidates, security reports, outreach and training of a startup in Kit.",
+  "publisher": "startupkit-app",
+  "repository": "https://github.com/startupkit-app/antigravity-plugin",
+  "url": "https://startupkit.app/api/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

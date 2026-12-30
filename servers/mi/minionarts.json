@@ -1,0 +1,11 @@
+{
+  "name": "MinionArts",
+  "description": "Plan storyboards, manage creative projects, and run image and video workflows in MinionArts.",
+  "publisher": "gourav-minionarts",
+  "website": "https://www.minionarts.com/",
+  "repository": "https://github.com/gourav-minionarts/minionarts-mcp",
+  "url": "https://api.minionarts.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

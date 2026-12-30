@@ -1,0 +1,11 @@
+{
+  "name": "Reducer",
+  "description": "Turn texts into episodes of your own private podcast with Reducer.",
+  "publisher": "Reducer",
+  "website": "https://reducerai.com/how-it-works/",
+  "url": "https://mcp.reducerai.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Reducer. Turn text your AI assistant writes or finds into episodes of your own private podcast feed."
+}

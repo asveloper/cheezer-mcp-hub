@@ -1,0 +1,11 @@
+{
+  "name": "Agent Outbox",
+  "description": "Send messages to your own Telegram chats, groups and channels through the bot Agent Outbox.",
+  "publisher": "RoxInbox",
+  "website": "https://outbox.roxinbox.io/",
+  "url": "https://outbox.roxinbox.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Agent Outbox for Telegram. Let AI assistants post to your Telegram chats, groups and channels. Not affiliated with Telegram."
+}

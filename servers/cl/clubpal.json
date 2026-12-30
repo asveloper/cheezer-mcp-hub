@@ -1,0 +1,11 @@
+{
+  "name": "ClubPal",
+  "description": "See the members, bookings and payments of your British sports club in ClubPal. It only reads.",
+  "publisher": "ClubPal",
+  "website": "https://www.clubpal.app/docs/general/connect-an-ai-assistant",
+  "url": "https://mcp.clubpal.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ClubPal. Read-only access to a ClubPal club's members, renewals, sessions, bookings and payments."
+}

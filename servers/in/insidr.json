@@ -1,0 +1,10 @@
+{
+  "name": "Insidr",
+  "description": "Look after your artist page and see your music on Insidr, where fans subscribe to artists.",
+  "publisher": "Insidr Music",
+  "website": "https://insidrmusic.com/",
+  "url": "https://mcp.insidrmusic.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

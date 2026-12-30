@@ -1,0 +1,12 @@
+{
+  "name": "Open Trademarks",
+  "description": "Check whether a name is a trademark in the US, the EU or Israel with Open Trademarks.",
+  "publisher": "Open Trademarks",
+  "website": "https://opentrademarks.org/",
+  "repository": "https://github.com/just-done/open-trademarks",
+  "url": "https://mcp.opentrademarks.org/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Open Trademarks. Free trademark search across the US, EU and Israeli registers. A register search, not legal advice."
+}

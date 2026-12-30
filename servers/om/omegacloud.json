@@ -1,0 +1,11 @@
+{
+  "name": "OmegaCloud",
+  "description": "Order servers at the French web host OmegaCloud and look after them.",
+  "publisher": "OmegaCloud",
+  "website": "https://omega-cloud.fr/",
+  "url": "https://mcp.omega-cloud.fr/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OmegaCloud. Run bots and apps 24/7 on OmegaCloud VPS, ordered, set up and managed by your AI."
+}

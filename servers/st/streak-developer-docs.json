@@ -1,0 +1,12 @@
+{
+  "name": "Streak Developer Docs",
+  "description": "Learn how to work with contacts and deals in Streak, a CRM inside Gmail, by API.",
+  "publisher": "Streak",
+  "website": "https://streak.com/",
+  "url": "https://developer.streak.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CRM"
+}

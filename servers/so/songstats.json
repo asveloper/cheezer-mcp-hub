@@ -1,0 +1,10 @@
+{
+  "name": "Songstats",
+  "description": "Explore authorized artist, label, collaborator, track, audience, and playlist analytics with Songstats.",
+  "publisher": "Songstats",
+  "repository": "https://github.com/Songstats/songstats-ai-plugin",
+  "url": "https://api.songstats.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

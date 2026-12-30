@@ -1,0 +1,11 @@
+{
+  "name": "BrewPage",
+  "description": "Publish HTML, Markdown, sites, KV, JSON, files and forms/polls that save answers; keep owner token.",
+  "publisher": "kochetkov-ma",
+  "website": "https://brewpage.app/",
+  "repository": "https://github.com/kochetkov-ma/brewpage-openapi",
+  "url": "https://brewpage.app/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 7
+}

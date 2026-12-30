@@ -1,0 +1,11 @@
+{
+  "name": "FacturaDirecta",
+  "description": "Manage invoices and customers in the Spanish invoicing app FacturaDirecta.",
+  "publisher": "FacturaDirecta",
+  "website": "https://facturadirecta.com/",
+  "url": "https://mcp.facturadirecta.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

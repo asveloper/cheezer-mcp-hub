@@ -1,0 +1,13 @@
+{
+  "name": "Panda Video",
+  "description": "Upload, sort and set up videos, subtitles and shorts and read their figures in Panda Video.",
+  "publisher": "Panda Video",
+  "website": "https://www.pandavideo.com/",
+  "repository": "https://github.com/pandavideo/panda-video-mcp",
+  "url": "https://mcp.pandavideo.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Panda Video. Video hosting: upload, organize and configure videos, analytics, AI subtitles and Shorts."
+}

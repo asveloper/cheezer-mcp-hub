@@ -1,0 +1,21 @@
+{
+  "name": "DocKernel",
+  "description": "DocKernel Technical Documentation OS — industry-specific, payment-gated, zero-retention documentation Q&A, roadmap gap auditing, Markdown/MDX standards verification, and SHA-256 attestation tools Streamable HTTP.",
+  "publisher": "ranganathpaveda-collab",
+  "repository": "https://github.com/ranganathpaveda-collab/dockernel-gemini-extension",
+  "url": "https://dockernel.techwrittech.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "dockernel_api_key",
+      "label": "Dockernel API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "HireQuotient",
+  "description": "Find job candidates for care, insurance, building and factories and check them in HireQuotient.",
+  "publisher": "HireQuotient",
+  "website": "https://hirequotient.com/",
+  "url": "https://mcp.hirequotient.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "recruiting, hiring, careers"
+}

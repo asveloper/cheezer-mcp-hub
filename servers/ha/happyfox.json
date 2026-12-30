@@ -1,0 +1,11 @@
+{
+  "name": "HappyFox",
+  "description": "Look up, answer and update the tickets of your HappyFox help desk.",
+  "publisher": "HappyFox",
+  "website": "https://happyfox.com/",
+  "url": "https://app.happyfox.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ElevenLabs US",
+  "description": "Create speech, music, sounds and voice assistants in ElevenLabs on its servers in the U.S.",
+  "publisher": "ElevenLabs",
+  "website": "https://elevenlabs.io/",
+  "repository": "https://github.com/elevenlabs/plugin",
+  "url": "https://api.us.elevenlabs.io/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "ElevenLabs. Manage ElevenLabs voice agents and generate speech, music, sound effects, images, and video."
+}

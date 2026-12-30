@@ -1,0 +1,11 @@
+{
+  "name": "Superdirector",
+  "description": "AI video production house: plan launch films, edit Reels, direct Blender 3D and research trends.",
+  "publisher": "enlightenanimation",
+  "website": "https://superdirector.app/",
+  "repository": "https://github.com/enlightenanimation/superdirector-gemini-extension",
+  "url": "https://superdirector.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

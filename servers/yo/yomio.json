@@ -1,0 +1,12 @@
+{
+  "name": "Yomio",
+  "description": "See what you spend, item by item from your receipts, in the app Yomio.",
+  "publisher": "Yomio",
+  "website": "https://yomio.app/",
+  "repository": "https://github.com/ArtemGontar/yomio",
+  "url": "https://mcp.yomio.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Yomio. Read Yomio expense, income, account, budget, and spending data in an MCP-compatible AI client."
+}

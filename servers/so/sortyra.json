@@ -1,0 +1,11 @@
+{
+  "name": "Sortyra",
+  "description": "Manage product feeds and move online stores between platforms with URL redirects.",
+  "publisher": "Sortyra",
+  "website": "https://sortyra.com/",
+  "repository": "https://github.com/sortyra/sortyra-gemini-cli",
+  "url": "https://app.sortyra.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

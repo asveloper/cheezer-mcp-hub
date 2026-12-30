@@ -1,0 +1,10 @@
+{
+  "name": "SecurityContext",
+  "description": "Look up known security holes in open source code, packages and libraries.",
+  "publisher": "ProjectDiscovery",
+  "website": "https://securitycontext.com/",
+  "url": "https://mcp.securitycontext.com/",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true
+}

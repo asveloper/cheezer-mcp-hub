@@ -1,0 +1,13 @@
+{
+  "name": "Fieldproxy US",
+  "description": "Plan jobs for your field workers and write quotes and bills in Fieldproxy, for U.S. accounts.",
+  "publisher": "Fieldproxy",
+  "website": "https://www.fieldproxy.ai/",
+  "repository": "https://github.com/Fieldproxy/fieldproxy-mcp",
+  "url": "https://api-us-east-1.fieldproxy.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Fieldproxy. Field service management: jobs, dispatch, invoices, quotes and building apps, confirm before change."
+}

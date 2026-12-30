@@ -1,0 +1,11 @@
+{
+  "name": "Science Exchange",
+  "description": "Look up lab service suppliers and the research orders of your company in Science Exchange.",
+  "publisher": "Science Exchange",
+  "website": "https://scienceexchange.com/",
+  "url": "https://mcp.scienceexchange.com/",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

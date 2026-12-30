@@ -1,0 +1,11 @@
+{
+  "name": "Deck (deck.co)",
+  "description": "Connect your app to websites that offer no API and fetch data or do tasks there, through Deck.",
+  "publisher": "Deck",
+  "website": "https://deck.co/",
+  "url": "https://mcp.deck.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

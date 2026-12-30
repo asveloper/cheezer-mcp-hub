@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Video Editor",
+  "description": "Trim, rotate, speed-adjust, and mute MP4, MOV, WebM, and MKV videos directly in chat.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/video-editor",
+  "repository": "https://github.com/monipix/ai-video-editor-skill",
+  "url": "https://video-editor.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

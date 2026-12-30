@@ -1,0 +1,12 @@
+{
+  "name": "Normi",
+  "description": "Look up what homes in France sold for and how much energy they use with Normi.",
+  "publisher": "Normi",
+  "website": "https://normi.fr/",
+  "repository": "https://github.com/NormiHQ/Normi",
+  "url": "https://mcp.normi.fr/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "18M+ French property sales, DPE and BDNB for AI agents. Most answers take 1 call and about 0.1 s."
+}

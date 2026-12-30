@@ -1,0 +1,11 @@
+{
+  "name": "Turklex",
+  "description": "Search Turkish laws and court decisions with source and full text in Turklex. It only reads.",
+  "publisher": "Turklex",
+  "website": "https://turklex.ai/",
+  "url": "https://mcp.turklex.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Turklex. Search Turkish legislation and court decisions; results come with citation and full text."
+}

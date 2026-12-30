@@ -1,0 +1,12 @@
+{
+  "name": "Lumin",
+  "description": "Create contracts from templates, edit PDFs and send them for signature in Lumin.",
+  "publisher": "Lumin",
+  "website": "https://www.luminpdf.com/",
+  "url": "https://mcp.luminpdf.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-signature, electronic signature"
+}

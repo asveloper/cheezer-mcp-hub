@@ -1,0 +1,11 @@
+{
+  "name": "Kalpana Batch",
+  "description": "Generate ad creatives and product images in bulk from a spreadsheet, for every product or campaign.",
+  "publisher": "shreekaramtech",
+  "website": "https://kalpana.one/",
+  "repository": "https://github.com/shreekaramtech/kalpana-agent",
+  "url": "https://mcp.kalpana.one/mcp/batch",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

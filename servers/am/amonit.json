@@ -1,0 +1,11 @@
+{
+  "name": "Amonit",
+  "description": "On-call alerting: who's on call, open alerts, ack, resolve, overrides. Free plan up to 5 users.",
+  "publisher": "Amonit",
+  "website": "https://www.amonit.dev/docs/ai-assistant/",
+  "repository": "https://github.com/amonitdev/amonit-mcp-plugins",
+  "url": "https://mcp.amonit.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

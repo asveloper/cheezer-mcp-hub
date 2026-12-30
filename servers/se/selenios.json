@@ -1,0 +1,11 @@
+{
+  "name": "Selenios",
+  "description": "Manage jobs, candidates, their scores and interview transcripts in Selenios.",
+  "publisher": "Selenios",
+  "website": "https://www.selenios.com/",
+  "url": "https://back.selenios.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Selenios. AI recruiting platform: manage jobs, pipelines, candidate scores and interview transcripts.. recruiting, hiring, careers"
+}

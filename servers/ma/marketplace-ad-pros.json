@@ -1,0 +1,12 @@
+{
+  "name": "Marketplace Ad Pros",
+  "description": "See and change your Amazon ads and look up your data as a seller or supplier there.",
+  "publisher": "Marketplace Ad Pros",
+  "website": "https://marketplaceadpros.com/",
+  "repository": "https://github.com/MarketplaceAdPros/amazon-ads-mcp-server",
+  "url": "https://app.marketplaceadpros.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Marketplace Ad Pros: Amazon Ads & Seller Central. Amazon Ads, Seller Central, Vendor Central and AMC data for AI agents. Read-only by default."
+}

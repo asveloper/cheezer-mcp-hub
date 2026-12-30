@@ -1,0 +1,12 @@
+{
+  "name": "TemplateFox",
+  "description": "Make PDFs and pictures, such as invoices or labels, from your own templates in TemplateFox.",
+  "publisher": "TemplateFox",
+  "website": "https://templatefox.com/",
+  "repository": "https://github.com/TemplateFoxPDF/mcp-server",
+  "url": "https://mcp.templatefox.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TemplateFox. Write image templates with your own AI assistant, then render images and PDFs from them"
+}

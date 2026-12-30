@@ -1,0 +1,12 @@
+{
+  "name": "MorseKit",
+  "description": "Turn text into Morse code and back, listen to it and look up its signs.",
+  "publisher": "MorseKit",
+  "website": "https://morsekit.com/",
+  "repository": "https://github.com/First-Point/morsekit-mcp",
+  "url": "https://morsekit.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MorseKit Morse Code. Morse code in 9 alphabets: translate, WAV audio, Q codes and prosigns, Morse found in video games"
+}

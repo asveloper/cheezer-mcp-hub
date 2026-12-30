@@ -1,0 +1,11 @@
+{
+  "name": "TestDino",
+  "description": "Look into failed and flaky Playwright tests in TestDino.",
+  "publisher": "TestDino",
+  "website": "https://testdino.com/",
+  "url": "https://mcp.testdino.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Veridu",
+  "description": "Have new code and pull requests looked over by several reviewers before they go in, with Veridu.",
+  "publisher": "Veridu",
+  "website": "https://veridu.io/",
+  "repository": "https://github.com/michaelw-pr/veridu-plugin",
+  "url": "https://api.veridu.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Veridu. Verify AI-generated code before you commit: independent reviewers check it. PR review too."
+}

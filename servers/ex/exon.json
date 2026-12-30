@@ -1,0 +1,10 @@
+{
+  "name": "Exon",
+  "description": "Look after your web hosting and its cPanel at Exon, a Czech hosting service.",
+  "publisher": "Exon",
+  "website": "https://exon.io/",
+  "url": "https://mcp.exon.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

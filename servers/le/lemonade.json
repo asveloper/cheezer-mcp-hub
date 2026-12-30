@@ -1,0 +1,12 @@
+{
+  "name": "Lemonade",
+  "description": "Get quotes for car, pet and renters insurance and manage your policy at Lemonade.",
+  "publisher": "Lemonade",
+  "website": "https://www.lemonade.com/",
+  "url": "https://conversations.lemonade.com/api/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Lemonade Insurance. Get Lemonade Car, Pet and Renters quotes, ask about policies and claims, and manage your policy."
+}

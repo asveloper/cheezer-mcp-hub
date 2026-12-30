@@ -1,0 +1,24 @@
+{
+  "name": "Superserve",
+  "description": "Run code in a small virtual machine of its own in the Superserve cloud.",
+  "publisher": "Superserve",
+  "website": "https://superserve.ai/",
+  "repository": "https://github.com/superserve-ai/superserve",
+  "url": "https://mcp.superserve.ai",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Superserve API key",
+      "hint": "Token your Superserve API key.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Superserve. MCP server for Superserve sandboxes: create, exec, and manage Firecracker microVMs"
+}

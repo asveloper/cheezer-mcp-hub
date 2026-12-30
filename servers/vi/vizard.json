@@ -1,0 +1,11 @@
+{
+  "name": "Vizard",
+  "description": "Turn long videos into short clips or describe a video and have it made, with Vizard.",
+  "publisher": "Vizard",
+  "website": "https://vizard.ai/",
+  "url": "https://mcp.vizard.ai/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

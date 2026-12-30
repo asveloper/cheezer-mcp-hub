@@ -1,0 +1,11 @@
+{
+  "name": "KeyPedia",
+  "description": "Look up how well makers of drugs and medical devices keep to the rules of the FDA, in KeyPedia.",
+  "publisher": "KeyPedia",
+  "website": "https://keypedia.com/",
+  "url": "https://mcp.keypedia.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

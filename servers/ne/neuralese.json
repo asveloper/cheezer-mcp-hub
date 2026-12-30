@@ -1,0 +1,22 @@
+{
+  "name": "Neuralese",
+  "description": "AI agent innovation, sovereignty, privacy, and research tools over Streamable HTTP (88 tools).",
+  "publisher": "whassan007",
+  "repository": "https://github.com/whassan007/neuralese-agent",
+  "url": "https://neuralese.lc/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "neuralese_token",
+      "label": "Neuralese token",
+      "hint": "Agent token (safir_ag_...) from neuralese.lc/connect.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

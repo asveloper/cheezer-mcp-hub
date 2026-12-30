@@ -1,0 +1,10 @@
+{
+  "name": "InsiderSet",
+  "description": "See which U.S. shares big investors and company insiders buy and sell, in InsiderSet.",
+  "publisher": "InsiderSet",
+  "website": "https://insiderset.com/",
+  "url": "https://mcp.insiderset.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

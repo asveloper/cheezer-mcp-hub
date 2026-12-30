@@ -1,0 +1,23 @@
+{
+  "name": "tide",
+  "description": "Ask about transactions, wallets, coins and money flows on the Sui blockchain in plain words.",
+  "publisher": "tide",
+  "website": "https://tide.ad/",
+  "url": "https://api.tide.ad/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "tide API key",
+      "hint": "For higher limits and SQL. Free keys at tide.ad/developers/keys. Works without it at the keyless tier.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "tide. Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL."
+}

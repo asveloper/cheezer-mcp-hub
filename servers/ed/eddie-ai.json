@@ -1,0 +1,11 @@
+{
+  "name": "Eddie AI",
+  "description": "Turn hours of interview video into a first cut of a story with Eddie AI.",
+  "publisher": "Eddie AI",
+  "website": "https://heyeddie.ai/",
+  "url": "https://mcp.heyeddie.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

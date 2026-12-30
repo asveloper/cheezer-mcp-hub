@@ -1,0 +1,22 @@
+{
+  "name": "Feng-GUI",
+  "description": "See which parts of a picture, video or web page people look at first, with Feng-GUI.",
+  "publisher": "Feng-GUI",
+  "website": "https://feng-gui.com/",
+  "url": "https://mcp.feng-gui.com/",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Feng-GUI API key",
+      "hint": "In the settings of your Feng-GUI account. The account needs the role 'api'.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

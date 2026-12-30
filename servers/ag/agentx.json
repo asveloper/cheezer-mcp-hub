@@ -1,0 +1,11 @@
+{
+  "name": "AgentX",
+  "description": "Cloud console for a fleet of AI coding agents running on your own machines. OAuth.",
+  "publisher": "AgentX",
+  "website": "https://www.agentxhq.com/",
+  "repository": "https://github.com/agentxhq/agentx-mcp",
+  "url": "https://www.agentxhq.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

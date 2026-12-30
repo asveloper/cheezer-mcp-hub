@@ -1,0 +1,11 @@
+{
+  "name": "AgentSpeaks",
+  "description": "Call its owner by phone from your agent, send texts and read the history.",
+  "publisher": "Olorin-ai-git",
+  "website": "https://agentspeaks.ai/",
+  "repository": "https://github.com/Olorin-ai-git/agentspeaks-gemini-extension",
+  "url": "https://console.agentspeaks.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

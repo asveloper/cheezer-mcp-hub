@@ -1,0 +1,13 @@
+{
+  "name": "Vonage Docs",
+  "description": "Search Vonage's documentation for its phone, SMS and video services, with code samples.",
+  "publisher": "Vonage",
+  "website": "https://developer.vonage.com/",
+  "repository": "https://github.com/Vonage/vonage-mcp-server-documentation",
+  "url": "https://documentation-mcp.vonage.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "MCP server for Vonage API documentation, code snippets, tutorials, and troubleshooting."
+}

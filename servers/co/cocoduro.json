@@ -1,0 +1,10 @@
+{
+  "name": "cocoduro",
+  "description": "Plan a shopping list for your household in cocoduro, with offers and recipes, in German.",
+  "publisher": "cocoduro",
+  "website": "https://cocoduro.de/",
+  "url": "https://mcp.cocoduro.de/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

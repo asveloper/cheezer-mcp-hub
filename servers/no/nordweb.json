@@ -1,0 +1,10 @@
+{
+  "name": "Nordweb",
+  "description": "Look after the websites, domains and email you have at Nordweb in Finland.",
+  "publisher": "Nordweb",
+  "website": "https://nordweb.fi/",
+  "url": "https://mcp.nordweb.fi/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

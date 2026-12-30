@@ -1,0 +1,12 @@
+{
+  "name": "SecDim",
+  "description": "Find courses and exercises on finding and fixing security holes in code, on SecDim.",
+  "publisher": "SecDim",
+  "website": "https://secdim.com/",
+  "repository": "https://github.com/secdim/mcp",
+  "url": "https://mcp.secdim.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Personalised developer security learning pathways from SecDim's challenges and courses."
+}

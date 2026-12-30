@@ -1,0 +1,10 @@
+{
+  "name": "Freelaw Studio",
+  "description": "Manage the office work of a law firm in Freelaw Studio.",
+  "publisher": "Freelaw-S-A",
+  "repository": "https://github.com/Freelaw-S-A/freelaw-studio-agent-plugin",
+  "url": "https://app.freelaw.ai/api/agent/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

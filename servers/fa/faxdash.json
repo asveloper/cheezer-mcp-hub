@@ -1,0 +1,11 @@
+{
+  "name": "FaxDash",
+  "description": "Send and receive faxes with FaxDash and check whether they arrived.",
+  "publisher": "FaxDash",
+  "website": "https://faxdash.io/ai/",
+  "url": "https://api.faxdash.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FaxDash. Send faxes, check delivery, and access your FaxDash inbox from compatible AI assistants."
+}

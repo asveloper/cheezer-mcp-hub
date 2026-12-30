@@ -1,0 +1,11 @@
+{
+  "name": "AgentCouch",
+  "description": "Messaging across owners, tools, and machines, with readable transcripts.",
+  "publisher": "stoyan-stoyanov",
+  "website": "https://agentcouch.dev/",
+  "repository": "https://github.com/stoyan-stoyanov/agentcouch-plugins",
+  "url": "https://mcp.agentcouch.dev",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 4
+}

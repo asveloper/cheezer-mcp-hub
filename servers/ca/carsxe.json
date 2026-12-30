@@ -1,0 +1,25 @@
+{
+  "name": "CarsXE",
+  "description": "Look up vehicles by VIN or plate: specs, market value, history, recalls, images and error codes.",
+  "publisher": "CarsXE",
+  "website": "https://api.carsxe.com/",
+  "repository": "https://github.com/carsxe/carsxe-gemini-extension",
+  "url": "https://mcp.carsxe.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "CarsXE API key",
+      "hint": "At api.carsxe.com, on your dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "CarsXE. Vehicle data for agents: plate/VIN decode, recalls, market value, specs, OCR, images, OBD."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Perplexity Computer",
+  "description": "Hand a task or a dashboard to Perplexity Computer, an assistant that works on it by itself.",
+  "publisher": "Perplexity",
+  "website": "https://www.perplexity.ai/",
+  "url": "https://www.perplexity.ai/rest/computer/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FeatPaper",
+  "description": "Share a PDF as a link with FeatPaper and see who read which page of it.",
+  "publisher": "FeatPaper",
+  "website": "https://featpaper.com/",
+  "url": "https://mcp.featpaper.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

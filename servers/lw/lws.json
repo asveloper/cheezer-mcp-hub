@@ -1,0 +1,10 @@
+{
+  "name": "LWS",
+  "description": "Look after your domains, websites and servers at the French web host LWS.",
+  "publisher": "LWS",
+  "website": "https://lws.net/",
+  "url": "https://mcp.lws.net/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

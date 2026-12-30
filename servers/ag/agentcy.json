@@ -1,0 +1,11 @@
+{
+  "name": "Agentcy",
+  "description": "Design, edit and schedule on-brand social posts in your The Agentcy workspace.",
+  "publisher": "KaizerApp",
+  "website": "https://theagentcy.app/en",
+  "repository": "https://github.com/KaizerApp/theagentcy-plugin",
+  "url": "https://theagentcy.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

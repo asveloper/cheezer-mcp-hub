@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Executive",
+  "description": "Market and world intelligence — the daily editorial read, risk radar and dated archive.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/executive/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

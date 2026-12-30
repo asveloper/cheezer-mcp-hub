@@ -1,0 +1,10 @@
+{
+  "name": "InfoTrie",
+  "description": "Look up news, prices and filings of companies for investors in the data of InfoTrie. It only reads.",
+  "publisher": "InfoTrie",
+  "website": "https://infotrie.com/",
+  "url": "https://mcp.infotrie.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Treza",
+  "description": "Build, run, schedule, and publish AI video pipelines to YouTube and TikTok.",
+  "publisher": "Treza",
+  "website": "https://www.trezalabs.com/connect",
+  "repository": "https://github.com/treza-labs/treza-plugin",
+  "url": "https://www.trezalabs.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

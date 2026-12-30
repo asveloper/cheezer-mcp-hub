@@ -1,0 +1,11 @@
+{
+  "name": "stake.link",
+  "description": "Look up pools, rates and rewards for staking LINK and other coins on stake.link. It only reads.",
+  "publisher": "stake.link",
+  "website": "https://stake.link/",
+  "url": "https://mcp.stake.link/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

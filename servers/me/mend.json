@@ -1,0 +1,11 @@
+{
+  "name": "Mend",
+  "description": "Find and fix vulnerable code and open source packages with Mend.",
+  "publisher": "Mend",
+  "website": "https://www.mend.io/",
+  "url": "https://mcp.mend.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

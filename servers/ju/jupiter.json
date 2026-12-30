@@ -1,0 +1,10 @@
+{
+  "name": "Jupiter",
+  "description": "Find recipes of food creators by dish, ingredient, diet or time.",
+  "publisher": "Jupiter",
+  "website": "https://jupiter.co/",
+  "url": "https://connect.jupiter.co/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Barona Careers",
+  "description": "Search open jobs in Finland and other countries on Barona Careers.",
+  "publisher": "Barona",
+  "website": "https://baronacareers.com/",
+  "url": "https://mcp.baronacareers.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

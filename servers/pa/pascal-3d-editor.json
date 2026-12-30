@@ -1,0 +1,14 @@
+{
+  "name": "Pascal 3D Editor",
+  "description": "Create, check and save 3D scenes of buildings in the Pascal editor.",
+  "publisher": "Pascal",
+  "website": "https://editor.pascal.app/",
+  "repository": "https://github.com/pascalorg/editor",
+  "url": "https://editor.pascal.app/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 27077,
+  "searchText": "Pascal 3D Editor. Create, inspect, validate, and save editable 3D building scenes with Pascal's MCP server."
+}

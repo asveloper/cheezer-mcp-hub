@@ -1,0 +1,11 @@
+{
+  "name": "Orb",
+  "description": "Look up customers, plans and invoices in Orb, which bills your customers by what they use.",
+  "publisher": "Orb",
+  "website": "https://withorb.com/",
+  "url": "https://mcp.withorb.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Grape",
+  "description": "Find and write notes in Grape, an app for notes, scans and recordings.",
+  "publisher": "Grape",
+  "website": "https://grape.cool/",
+  "url": "https://mcp.grape.cool/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Grape. Read and write the notes and folders of your Grape account, the AI note-taking app."
+}

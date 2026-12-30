@@ -1,0 +1,11 @@
+{
+  "name": "GovChime",
+  "description": "Look up U.S. federal tenders, awards, vendors and agencies in GovChime.",
+  "publisher": "GovChime",
+  "website": "https://www.govchime.com/",
+  "url": "https://mcp.govchime.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GovChime. US federal contracting data: opportunities, awards, vendors, agencies and DLA records."
+}

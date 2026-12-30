@@ -1,0 +1,11 @@
+{
+  "name": "Besty",
+  "description": "See the bookings, guest messages and calendars of your holiday homes in Besty.",
+  "publisher": "Besty",
+  "website": "https://getbesty.ai/",
+  "url": "https://mcp.getbesty.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

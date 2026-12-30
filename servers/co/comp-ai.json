@@ -1,0 +1,11 @@
+{
+  "name": "Comp AI",
+  "description": "Follow what your company needs to pass security audits such as SOC 2 in Comp AI.",
+  "publisher": "Comp AI",
+  "website": "https://trycomp.ai/",
+  "url": "https://mcp.trycomp.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

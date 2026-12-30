@@ -1,0 +1,13 @@
+{
+  "name": "Audiala",
+  "description": "Find audio guides for over 44,000 places in 1,900 cities on Audiala.",
+  "publisher": "Audiala",
+  "website": "https://mcp.audiala.com/",
+  "repository": "https://github.com/audiala/mcp-server",
+  "url": "https://mcp.audiala.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Audiala. Audio guides for 44,000+ places in 1,900+ cities, with narrated previews in ChatGPT and Claude."
+}

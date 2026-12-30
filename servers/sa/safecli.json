@@ -1,0 +1,11 @@
+{
+  "name": "SafeCLI",
+  "description": "Check public DNS, HTTPS and website journeys. See what needs verification after a deploy.",
+  "publisher": "hilling-cybersec",
+  "website": "https://safecli.org/docs/agents",
+  "repository": "https://github.com/hilling-cybersec/safecli",
+  "url": "https://safecli.org/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

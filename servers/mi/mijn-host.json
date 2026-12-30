@@ -1,0 +1,11 @@
+{
+  "name": "mijn.host",
+  "description": "Look after your domains, DNS and servers at mijn.host in the Netherlands.",
+  "publisher": "mijn.host",
+  "website": "https://mijn.host/",
+  "url": "https://mcp.mijn.host/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

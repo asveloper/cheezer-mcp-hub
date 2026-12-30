@@ -1,0 +1,10 @@
+{
+  "name": "BlueVoyant Supplier Risk",
+  "description": "Look into the cyber risk of your suppliers with BlueVoyant.",
+  "publisher": "Bluevoyant",
+  "repository": "https://github.com/Bluevoyant/tprm-mcp",
+  "url": "https://mcp.bluevoyant.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

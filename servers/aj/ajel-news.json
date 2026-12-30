@@ -1,0 +1,13 @@
+{
+  "name": "Ajel News",
+  "description": "Search Saudi and world news and guides to public services in ten languages from Ajel.",
+  "publisher": "Ajel",
+  "website": "https://ajel.sa/ai",
+  "repository": "https://github.com/ajel-sa/ajel-news-mcp",
+  "url": "https://mcp.ajel.sa/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Ajel News. Search breaking Saudi and global news, archives, and service guides in 10 languages."
+}

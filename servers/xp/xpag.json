@@ -1,0 +1,10 @@
+{
+  "name": "XPag",
+  "description": "Take payments in Latin America by Pix, SPEI or OXXO with XPag and look them up.",
+  "publisher": "XPag",
+  "website": "https://xpag.global/",
+  "url": "https://mcp.xpag.global/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

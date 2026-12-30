@@ -1,0 +1,23 @@
+{
+  "name": "500Toolbox",
+  "description": "Check the DNS, certificate, links and SEO of a website and work with PDF files and images.",
+  "publisher": "500Toolbox",
+  "website": "https://www.500toolbox.com/",
+  "url": "https://api.500toolbox.com/api/v1/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "500Toolbox API key",
+      "hint": "API key from 500Toolbox. Free tier with free monthly credits at 500toolbox.com/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "500Toolbox. 30 utility tools for AI agents: PDF, image, screenshots, DNS, SSL and SEO checks."
+}

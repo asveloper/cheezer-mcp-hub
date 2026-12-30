@@ -1,0 +1,11 @@
+{
+  "name": "GoodBarber",
+  "description": "No-code app builder: manage your GoodBarber app, shop, community, bookings, content. 2026-07-28.",
+  "publisher": "GoodBarber",
+  "website": "https://www.goodbarber.com/",
+  "repository": "https://github.com/goodbarber/goodbarber-skills",
+  "url": "https://mcp.goodbarber.dev/v2/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 4
+}

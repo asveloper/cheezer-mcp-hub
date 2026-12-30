@@ -1,0 +1,10 @@
+{
+  "name": "DeviceCloud",
+  "description": "Run your Maestro tests of mobile apps in the cloud on DeviceCloud.",
+  "publisher": "DeviceCloud",
+  "website": "https://devicecloud.dev/",
+  "url": "https://api.devicecloud.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

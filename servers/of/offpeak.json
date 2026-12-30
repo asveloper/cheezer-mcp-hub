@@ -1,0 +1,11 @@
+{
+  "name": "Offpeak",
+  "description": "Search US jobs by driving commute, pay, and seniority. Save jobs, filters, and searches.",
+  "publisher": "vicentesurraco",
+  "website": "https://offpeak.fyi/",
+  "repository": "https://github.com/vicentesurraco/offpeak-mcp",
+  "url": "https://offpeak.fyi/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

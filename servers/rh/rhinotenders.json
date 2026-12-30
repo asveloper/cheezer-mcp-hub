@@ -1,0 +1,23 @@
+{
+  "name": "RhinoTenders",
+  "description": "Search public tenders, organizations and companies in Algeria.",
+  "publisher": "RhinoTenders",
+  "website": "https://rhinotenders.com/",
+  "repository": "https://github.com/Meridtechnology/rhinotenders-mcp",
+  "url": "https://api.rhinotenders.com/api/v1/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "RhinoTenders API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "RhinoTenders Procurement Intelligence. Read-only MCP server for Algerian public procurement tenders, organizations & KYB intelligence."
+}

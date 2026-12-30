@@ -1,0 +1,12 @@
+{
+  "name": "StatusDrift",
+  "description": "Watch whether your websites are up and look after outages and status pages in StatusDrift.",
+  "publisher": "StatusDrift",
+  "website": "https://statusdrift.com/",
+  "repository": "https://github.com/apptlysoft/statusdrift-ai",
+  "url": "https://mcp.statusdrift.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "StatusDrift. Uptime monitoring, incidents, status pages, on-call and SLA reports from StatusDrift.. monitoring, observability"
+}

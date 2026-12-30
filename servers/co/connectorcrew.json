@@ -1,0 +1,11 @@
+{
+  "name": "ConnectorCrew",
+  "description": "Check an MCP server against the rules of the big app directories.",
+  "publisher": "Secular-Labs",
+  "website": "https://connectorcrew.com/",
+  "repository": "https://github.com/Secular-Labs/connectorcrew-mcp",
+  "url": "https://connectorcrew.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

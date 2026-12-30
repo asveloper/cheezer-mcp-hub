@@ -1,0 +1,10 @@
+{
+  "name": "Eyepatch",
+  "description": "Look through ads you like and collect them in your swipe file at Eyepatch.",
+  "publisher": "Eyepatch",
+  "website": "https://eyepatchads.com/",
+  "url": "https://eyepatchads.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

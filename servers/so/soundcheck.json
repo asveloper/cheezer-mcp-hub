@@ -1,0 +1,11 @@
+{
+  "name": "Soundcheck",
+  "description": "Find crew for live events and keep setlists and call lists in Soundcheck.",
+  "publisher": "Soundcheck",
+  "website": "https://soundchecklive.io/",
+  "url": "https://mcp.soundchecklive.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Soundcheck. Staff live events: gigs, crew, setlists, call lists, ingest. Hosted MCP with OAuth."
+}

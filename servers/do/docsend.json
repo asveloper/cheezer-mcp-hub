@@ -1,0 +1,11 @@
+{
+  "name": "DocSend",
+  "description": "Manage data rooms and see who opened the documents you share with DocSend.",
+  "publisher": "Dropbox",
+  "website": "https://www.docsend.com/features/virtual-data-room/",
+  "url": "https://docsend.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

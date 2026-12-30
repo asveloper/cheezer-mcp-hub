@@ -1,0 +1,11 @@
+{
+  "name": "Baserow",
+  "description": "Read and build Baserow databases, automations, dashboards and applications.",
+  "publisher": "Baserow",
+  "website": "https://baserow.io/",
+  "repository": "https://github.com/baserow/baserow-mcp",
+  "url": "https://api.baserow.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 4
+}

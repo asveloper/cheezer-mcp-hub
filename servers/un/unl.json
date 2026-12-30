@@ -1,0 +1,11 @@
+{
+  "name": "Unl",
+  "description": "Record why something was decided, so agents follow it later.",
+  "publisher": "neilmortimer-kar",
+  "website": "https://unlimitless.ai/",
+  "repository": "https://github.com/neilmortimer-kar/unl-connector",
+  "url": "https://api.unlimitless.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

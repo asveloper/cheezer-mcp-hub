@@ -1,0 +1,11 @@
+{
+  "name": "Beamfar",
+  "description": "Read-only website monitoring: uptime, incidents, likely causes, deploy checks, changes and security.",
+  "publisher": "Beamfar",
+  "website": "https://beamfar.com/",
+  "repository": "https://github.com/Beamfar/integrations",
+  "url": "https://api.beamfar.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

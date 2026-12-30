@@ -1,0 +1,11 @@
+{
+  "name": "Voluum",
+  "description": "Manage and analyze campaigns, traffic sources and offers in the Voluum ad tracker.",
+  "publisher": "Voluum",
+  "website": "https://voluum.com/",
+  "url": "https://mcp.voluum.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

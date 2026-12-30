@@ -1,0 +1,12 @@
+{
+  "name": "chucho",
+  "description": "Find holiday homes worldwide, check the owner's price and book without a middleman.",
+  "publisher": "chucho",
+  "website": "https://chucho.ai/install.md",
+  "repository": "https://github.com/chucho-ai/agent",
+  "url": "https://chucho.ai/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "chucho — Book Direct. Find vacation rentals worldwide by describing the trip, check host prices and book direct.. travel, booking, trips"
+}

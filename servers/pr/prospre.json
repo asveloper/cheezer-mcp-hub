@@ -1,0 +1,13 @@
+{
+  "name": "Prospre",
+  "description": "Log food, plan meals and build your shopping list in Prospre.",
+  "publisher": "Prospre",
+  "website": "https://www.prospre.io/",
+  "repository": "https://github.com/prospre/prospre-plugin",
+  "url": "https://www.prospre.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Prospre. Log food, plan meals, fix the diary, build the grocery list and move macro targets in Prospre."
+}

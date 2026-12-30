@@ -1,0 +1,11 @@
+{
+  "name": "TieredTravel",
+  "description": "See what a day costs in 100 cities by budget and find walking routes.",
+  "publisher": "TieredTravel",
+  "website": "https://tieredtravel.com/",
+  "url": "https://tieredtravel.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TieredTravel. Daily travel costs at budget, mid-range and luxury for 100 cities, plus self-guided walking routes"
+}

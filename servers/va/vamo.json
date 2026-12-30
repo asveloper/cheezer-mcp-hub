@@ -1,0 +1,11 @@
+{
+  "name": "Vamo",
+  "description": "Find engineers ranked by what they build on GitHub, matched to location and professional history.",
+  "publisher": "Vamo",
+  "website": "https://vamotalent.com/",
+  "repository": "https://github.com/vamo-ai/vamo-skills",
+  "url": "https://mcp.vamotalent.ai/mcp/search",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

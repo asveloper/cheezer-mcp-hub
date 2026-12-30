@@ -1,0 +1,12 @@
+{
+  "name": "ZapCap",
+  "description": "Put moving captions on a video, have it speak another language and cut clips from it with ZapCap.",
+  "publisher": "ZapCap",
+  "website": "https://zapcap.ai/api/",
+  "url": "https://platform.zapcap.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ZapCap. Caption videos with animated subtitles, translate, dub and cut short clips from any AI assistant."
+}

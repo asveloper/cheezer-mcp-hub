@@ -1,0 +1,10 @@
+{
+  "name": "AXL",
+  "description": "Build a landing page, publish after approval, and capture form signups in AXL CRM.",
+  "publisher": "AXL",
+  "repository": "https://github.com/axlhq/webinar-skill",
+  "url": "https://app.axl.tech/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

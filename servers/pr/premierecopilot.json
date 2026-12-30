@@ -1,0 +1,11 @@
+{
+  "name": "PremiereCopilot",
+  "description": "Edit your Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects and titles.",
+  "publisher": "PremiereCopilot",
+  "website": "https://www.premierecopilot.com/",
+  "repository": "https://github.com/premierecopilot/video-editing-skill",
+  "url": "https://mcp.premierecopilot.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 4
+}

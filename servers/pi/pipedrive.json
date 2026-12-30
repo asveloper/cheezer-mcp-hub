@@ -1,0 +1,12 @@
+{
+  "name": "Pipedrive",
+  "description": "Find deals, update contacts and manage activities in Pipedrive.",
+  "publisher": "Pipedrive",
+  "website": "https://pipedrive.com/",
+  "url": "https://mcp.pipedrive.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "CRM"
+}

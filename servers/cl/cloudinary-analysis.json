@@ -1,0 +1,35 @@
+{
+  "name": "Cloudinary Analysis",
+  "description": "Check, tag and describe the pictures you keep in Cloudinary.",
+  "publisher": "Cloudinary",
+  "website": "https://cloudinary.com/",
+  "repository": "https://github.com/cloudinary/analysis-mcp",
+  "url": "https://analysis.mcp.cloudinary.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "cloudinary-api-key",
+      "hint": "Your Cloudinary API key. Found in Dashboard Settings Access Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "cloudinary-api-key",
+      "template": "{value}"
+    },
+    {
+      "id": "key1",
+      "label": "cloudinary-api-secret",
+      "hint": "Your Cloudinary API secret. Found in Dashboard Settings Access Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "cloudinary-api-secret",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Cloudinary Analysis. Run AI-powered analysis on images including moderation, captioning, tagging, and more."
+}

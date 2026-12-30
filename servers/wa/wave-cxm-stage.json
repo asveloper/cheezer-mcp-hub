@@ -1,0 +1,10 @@
+{
+  "name": "Wave Cxm Stage",
+  "description": "Try changes to a loyalty program in Wave CXM's test environment.",
+  "publisher": "Desquared",
+  "repository": "https://github.com/Desquared/AI-Marketplace",
+  "url": "https://stage.api.wavecxm.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SyncBooster",
+  "description": "Plan and publish the social media posts of a small company in Poland with SyncBooster.",
+  "publisher": "SyncBooster",
+  "website": "https://syncbooster.pl/",
+  "url": "https://api.syncbooster.pl/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SyncBooster. Schedule and publish posts to Facebook, Instagram, LinkedIn, Google Business, X, YouTube and TikTok."
+}

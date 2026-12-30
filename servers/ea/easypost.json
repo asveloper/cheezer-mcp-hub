@@ -1,0 +1,23 @@
+{
+  "name": "EasyPost",
+  "description": "Compare shipping rates, buy labels, track parcels and insure them with EasyPost.",
+  "publisher": "EasyPost",
+  "website": "https://www.easypost.com/",
+  "url": "https://app-api.easypost.com/mcp",
+  "category": "commerce",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "EasyPost production API key",
+      "hint": "In EasyPost under API Keys. It buys real, paid labels.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

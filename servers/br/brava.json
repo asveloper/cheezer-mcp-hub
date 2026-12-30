@@ -1,0 +1,11 @@
+{
+  "name": "Brava",
+  "description": "Manage your stablecoin portfolio; you sign its changes with your own wallet.",
+  "publisher": "brava-finance",
+  "website": "https://brava.finance/",
+  "repository": "https://github.com/brava-finance/brava-agents",
+  "url": "https://mcp.brava.finance",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

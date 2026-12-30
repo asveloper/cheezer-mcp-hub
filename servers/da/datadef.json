@@ -1,0 +1,22 @@
+{
+  "name": "Datadef",
+  "description": "Generate, edit, and export data-architecture diagrams from your AI. Column lineage, PNG in chat.",
+  "publisher": "tlouvart",
+  "website": "https://datadef.io/",
+  "repository": "https://github.com/tlouvart/datadef-mcp",
+  "url": "https://datadef.io/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "datadef_api_key",
+      "label": "Datadef API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

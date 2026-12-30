@@ -1,0 +1,23 @@
+{
+  "name": "QRcodly",
+  "description": "Make QR codes and short links with your own colors and logo in QRcodly.",
+  "publisher": "QRcodly",
+  "website": "https://www.qrcodly.de/",
+  "repository": "https://github.com/FloB95/qrcodly",
+  "url": "https://mcp.qrcodly.de/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "QRcodly API key",
+      "hint": "Token for API authentication.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "QRcodly. Create, manage, and share QR codes and short URLs"
+}

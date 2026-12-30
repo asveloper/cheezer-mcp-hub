@@ -1,0 +1,11 @@
+{
+  "name": "Slash",
+  "description": "See the bank accounts, cards and payments of your company at Slash in the US.",
+  "publisher": "Slash",
+  "website": "https://slash.com/",
+  "url": "https://mcp.slash.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

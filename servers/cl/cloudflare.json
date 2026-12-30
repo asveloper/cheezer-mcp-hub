@@ -1,0 +1,11 @@
+{
+  "name": "Cloudflare",
+  "description": "Build and deploy Workers and websites and manage domains and settings of your Cloudflare account.",
+  "publisher": "Cloudflare",
+  "website": "https://cloudflare.com/",
+  "url": "https://mcp.cloudflare.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

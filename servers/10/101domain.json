@@ -1,0 +1,22 @@
+{
+  "name": "101domain",
+  "description": "Search domain names and look after your domains and their DNS at 101domain.",
+  "publisher": "101domain",
+  "website": "https://www.101domain.com/",
+  "url": "https://mcp.101domain.com/",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "101domain API key",
+      "hint": "At 101domain under Developer Settings. Choose its rights when you make it, they cannot be added later.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

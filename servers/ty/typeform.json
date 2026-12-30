@@ -1,0 +1,12 @@
+{
+  "name": "Typeform",
+  "description": "Build and edit forms, manage automations and analyze the answers in Typeform.",
+  "publisher": "Typeform",
+  "website": "https://www.typeform.com/",
+  "url": "https://api.typeform.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Typeform. Build and edit forms, manage automations and contacts, and analyze responses."
+}

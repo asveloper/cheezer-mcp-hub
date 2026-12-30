@@ -1,0 +1,24 @@
+{
+  "name": "Prospre Nutrients",
+  "description": "Look up nutrition facts of foods, chain menus, barcodes and supplements.",
+  "publisher": "Prospre",
+  "website": "https://nutrition.prospre.io/",
+  "url": "https://nutrition.prospre.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Prospre Nutrients API key",
+      "hint": "Without a key, the register tool returns one that works at once.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nutrients: proof-backed nutrition data. Proof-backed nutrition for foods, chain menus, barcodes, supplements. Agents add what's missing."
+}

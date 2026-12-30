@@ -1,0 +1,11 @@
+{
+  "name": "Invoice Mama",
+  "description": "Look up your invoices, estimates and customers in Invoice Mama and write drafts.",
+  "publisher": "Invoice Mama",
+  "website": "https://invoicemama.com/",
+  "url": "https://mcp.invoicemama.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Invoice Mama. Look up invoices, estimates, and customers. Save a draft. Nothing is sent."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Tracetify",
+  "description": "See how a competitor started, what made it grow and what it launches, with links to the sources.",
+  "publisher": "Tracetify",
+  "website": "https://tracetify.com/",
+  "repository": "https://github.com/tracetify/tracetify-mcp",
+  "url": "https://tracetify.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Tracetify API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Find competitors, trace how they grew, watch what they ship — plus your Search Console."
+}

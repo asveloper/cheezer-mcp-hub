@@ -1,0 +1,10 @@
+{
+  "name": "yaEnergetik",
+  "description": "Look up how much power your company uses, from its meters, in yaEnergetik from Russia. It only reads.",
+  "publisher": "yaEnergetik",
+  "website": "https://yaenergetik.ru/",
+  "url": "https://mcp.yaenergetik.ru/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

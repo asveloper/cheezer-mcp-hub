@@ -1,0 +1,12 @@
+{
+  "name": "Checkout.com",
+  "description": "Look into payments, refunds and payment links and search the API docs of Checkout.com.",
+  "publisher": "Checkout.com",
+  "website": "https://www.checkout.com/",
+  "url": "https://mcp.checkout.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Checkout.com. Search Checkout.com docs and API reference, plus manage payments, refunds, and payment links."
+}

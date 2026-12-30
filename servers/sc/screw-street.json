@@ -1,0 +1,10 @@
+{
+  "name": "Screw Street",
+  "description": "Look up figures, owners, insider trades and filings of U.S. companies at Screw Street.",
+  "publisher": "Screw Street",
+  "website": "https://screwstreet.com/",
+  "url": "https://mcp.screwstreet.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

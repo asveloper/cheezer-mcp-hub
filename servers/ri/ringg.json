@@ -1,0 +1,11 @@
+{
+  "name": "Ringg",
+  "description": "Build assistants in Ringg that make and answer phone calls, and see how they do.",
+  "publisher": "Ringg AI",
+  "website": "https://ringg.ai/",
+  "url": "https://mcp.ringg.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

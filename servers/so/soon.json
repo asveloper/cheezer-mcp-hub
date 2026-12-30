@@ -1,0 +1,10 @@
+{
+  "name": "Soon",
+  "description": "Plan and run your Soon work schedule: read rosters, find coverage gaps, run Auto-fill, create and publish shifts, and handle leave. Connects to Soon over OAuth with your own team and board permissions.",
+  "publisher": "Soon",
+  "repository": "https://github.com/SoonHQ/soon-plugin",
+  "url": "https://mcp.soon.works/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Suggix",
+  "description": "Manage customer feedback, the roadmap and the changelog of your product in Suggix.",
+  "publisher": "Suggix",
+  "website": "https://www.suggix.com/",
+  "repository": "https://github.com/suggix/mcp",
+  "url": "https://mcp.suggix.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Suggix API key",
+      "hint": "Your Suggix MCP key as a token (.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Suggix MCP. Connect AI agents to Suggix to manage feedback, roadmap items, changelogs, and users."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PhotoRobot",
+  "description": "Work with the product photos and 3D views from your PhotoRobot studio.",
+  "publisher": "PhotoRobot",
+  "website": "https://photorobot.com/",
+  "url": "https://mcp.photorobot.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

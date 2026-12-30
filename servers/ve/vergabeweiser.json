@@ -1,0 +1,11 @@
+{
+  "name": "Vergabeweiser",
+  "description": "See which German public offices are buying what, how long you can bid and who won before.",
+  "publisher": "Vergabeweiser",
+  "website": "https://vergabeweiser.de/api",
+  "url": "https://vergabeweiser.de/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Vergabeweiser. German public tenders and contract awards: search, deadlines, winners, market figures. Open data."
+}

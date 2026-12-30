@@ -1,0 +1,11 @@
+{
+  "name": "Scalix Cloud",
+  "description": "Agent-native cloud: Postgres, containers, functions, AI, storage, computers. 50 tools. OAuth/API key.",
+  "publisher": "scalixworld",
+  "website": "https://scalix.world/",
+  "repository": "https://github.com/scalixworld/scalix-cloud-mcp",
+  "url": "https://api.scalix.world/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

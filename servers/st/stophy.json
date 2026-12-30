@@ -1,0 +1,22 @@
+{
+  "name": "Stophy",
+  "description": "Scrape web pages and control a browser through an API.",
+  "publisher": "stophydotdev",
+  "website": "https://docs.stophy.dev/",
+  "repository": "https://github.com/stophydotdev/stophy",
+  "url": "https://mcp.stophy.dev/mcp",
+  "category": "search",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "stophy_api_key",
+      "label": "Stophy API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

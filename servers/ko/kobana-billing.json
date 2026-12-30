@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Billing",
+  "description": "Customers, subscriptions, invoices, NFS-e and proposals in Kobana Automatic Billing.",
+  "publisher": "universokobana",
+  "website": "https://docs.billing.kobana.com.br/",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://mcp.billing.kobana.com.br",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

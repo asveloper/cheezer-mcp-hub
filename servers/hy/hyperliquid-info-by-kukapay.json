@@ -1,0 +1,96 @@
+{
+  "name": "Hyperliquid Info by kukapay",
+  "description": "Prices, order books and funding rates of Hyperliquid, and the positions and trades of any address there.",
+  "publisher": "kukapay",
+  "repository": "https://github.com/kukapay/hyperliquid-info-mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["hyperliquid-info"],
+  "stars": 30,
+  "excludeTools": ["get_user_order_by_cloid"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "kukapay/hyperliquid-info-mcp",
+      "commit": "56bd18458f6f86ce14419ac8fffdfe329334a01a",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "python": "3.12",
+        "with": ["mcp<2"]
+      }
+    },
+    "command": "python",
+    "args": ["main.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 201822208
+  },
+  "tools": [
+    {
+      "name": "get_user_state",
+      "description": "Query user state including trading positions, margin, and withdrawable balance. Parameters: account_address (str): The Hyperliquid account address (e.g…"
+    },
+    {
+      "name": "get_user_open_orders",
+      "description": "Fetch all open orders for a specific user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). ctx (Context): The MCP…"
+    },
+    {
+      "name": "get_all_mids",
+      "description": "Retrieve the mid prices for all trading pairs available on the exchange. Parameters: ctx (Context): The MCP context object for accessing server state. Returns: str: A JSON string containing a…"
+    },
+    {
+      "name": "get_user_trade_history",
+      "description": "Fetch the trade fill history for a specific user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). ctx (Context): The…"
+    },
+    {
+      "name": "get_perp_dexs",
+      "description": "Retrieve metadata about perpetual markets available on the Hyperliquid decentralized exchange. Parameters: ctx (Context): The MCP context object for accessing server state. Returns: str: A JSON…"
+    },
+    {
+      "name": "get_coin_funding_history",
+      "description": "Fetch the funding rate history for a specific coin. Parameters: coin_name (str): The trading symbol (e.g., 'BTC', 'ETH'). start_time (str): The start time for the funding history in ISO 8601 format…"
+    },
+    {
+      "name": "get_user_funding_history",
+      "description": "Fetch the funding payment history for a specific user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). start_time…"
+    },
+    {
+      "name": "get_l2_snapshot",
+      "description": "Fetch the Level 2 order book snapshot for a specific coin. Parameters: coin_name (str): The trading symbol (e.g., 'BTC', 'ETH'). ctx (Context): The MCP context object for accessing server state…"
+    },
+    {
+      "name": "get_candles_snapshot",
+      "description": "Fetch the candlestick data snapshot for a specific coin. Parameters: coin_name (str): The trading symbol (e.g., 'BTC', 'ETH'). interval (str): The candlestick interval (e.g., '1m', '5m', '1h')…"
+    },
+    {
+      "name": "get_user_fees",
+      "description": "Fetch the fee structure and rates for a specific user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). ctx (Context)…"
+    },
+    {
+      "name": "get_user_staking_summary",
+      "description": "Fetch the staking summary for a specific user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). ctx (Context): The MCP…"
+    },
+    {
+      "name": "get_user_staking_rewards",
+      "description": "Fetch the staking rewards history for a specific user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). ctx (Context)…"
+    },
+    {
+      "name": "get_user_order_by_oid",
+      "description": "Fetch details of a specific order by its order ID for a user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). oid…"
+    },
+    {
+      "name": "get_user_sub_accounts",
+      "description": "Fetch the sub-accounts associated with a specific user account. Parameters: account_address (str): The Hyperliquid account address (e.g., '0xcd5051944f780a621ee62e39e493c489668acf4d'). ctx (Context)…"
+    },
+    {
+      "name": "get_perp_metadata",
+      "description": "Fetch metadata about perpetual markets on the Hyperliquid exchange. Parameters: include_asset_ctxs (bool, optional): If True, includes asset contexts with metadata. Defaults to False. ctx (Context…"
+    },
+    {
+      "name": "get_spot_metadata",
+      "description": "Fetch metadata about spot markets on the Hyperliquid exchange. Parameters: include_asset_ctxs (bool, optional): If True, includes asset contexts with metadata. Defaults to False. ctx (Context…"
+    }
+  ]
+}

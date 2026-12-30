@@ -1,0 +1,10 @@
+{
+  "name": "Rootline",
+  "description": "Look after the payments, splits and fees of your platform at Rootline.",
+  "publisher": "Rootline",
+  "website": "https://rootline.com/",
+  "url": "https://mcp.rootline.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

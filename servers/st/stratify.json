@@ -1,0 +1,22 @@
+{
+  "name": "Stratify",
+  "description": "Backtest NIFTY option strategies on real 1-minute data, with an honest out-of-sample panel.",
+  "publisher": "Srinath-exe",
+  "website": "https://stratify.aeon-labs.site/",
+  "repository": "https://github.com/Srinath-exe/stratify-gemini-extension",
+  "url": "https://stratify-mcp.aeon-labs.site/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "stratify_api_key",
+      "label": "Stratify API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

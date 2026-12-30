@@ -1,0 +1,11 @@
+{
+  "name": "Clearstory",
+  "description": "Follow changes to your building jobs and what they cost in Clearstory. It only reads.",
+  "publisher": "Clearstory",
+  "website": "https://clearstory.build/",
+  "url": "https://mcp.clearstory.build/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

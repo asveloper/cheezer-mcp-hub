@@ -1,0 +1,12 @@
+{
+  "name": "Boxline",
+  "description": "Work out the cost of borrowing through box spreads at Interactive Brokers, with live rates.",
+  "publisher": "Boxline",
+  "website": "https://useboxline.com/",
+  "repository": "https://github.com/vuto-ai/boxline-ibkr",
+  "url": "https://useboxline.com/api/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Boxline IBKR Box Spread & SOFR Liquidity Engine. Live NY Fed SOFR, ECB ESTR, 4-leg IBKR SPX/ESTX50 box pricing, Form 6781 tax & RIA math."
+}

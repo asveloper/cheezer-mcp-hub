@@ -1,0 +1,11 @@
+{
+  "name": "FlashSlides",
+  "description": "Generate PowerPoint (.pptx) presentations from topics, outlines, YouTube links, or documents.",
+  "publisher": "alik472",
+  "website": "https://flashslides.com/",
+  "repository": "https://github.com/alik472/flashslides-gemini-extension",
+  "url": "https://flashslides.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

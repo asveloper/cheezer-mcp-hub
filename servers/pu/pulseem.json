@@ -1,0 +1,21 @@
+{
+  "name": "Pulseem",
+  "description": "Send SMS, WhatsApp messages and email and read the reports with Pulseem.",
+  "publisher": "Pulseem",
+  "website": "https://www.pulseem.com/",
+  "url": "https://mcp.api.pulseem.com/mcp_{token}/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "token",
+      "label": "Pulseem token",
+      "hint": "In the Pulseem console, for the connector Direct API: the part after mcp_ in its address.",
+      "secret": true,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PulsyAI. Send SMS, WhatsApp & email, manage contacts and campaigns, and pull reports via Pulseem."
+}

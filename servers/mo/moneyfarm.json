@@ -1,0 +1,11 @@
+{
+  "name": "Moneyfarm",
+  "description": "See your portfolio at Moneyfarm, an online wealth manager in Italy and the UK.",
+  "publisher": "Moneyfarm",
+  "website": "https://moneyfarm.com/",
+  "url": "https://mcp.moneyfarm.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

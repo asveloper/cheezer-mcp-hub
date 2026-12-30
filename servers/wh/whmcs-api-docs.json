@@ -1,0 +1,11 @@
+{
+  "name": "WHMCS API Docs",
+  "description": "Read how to automate billing and customers of a web host with the API of WHMCS.",
+  "publisher": "WHMCS",
+  "website": "https://whmcs.com/",
+  "url": "https://developers.whmcs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

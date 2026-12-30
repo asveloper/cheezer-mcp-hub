@@ -1,0 +1,11 @@
+{
+  "name": "Parcl Labs",
+  "description": "Look up home prices and other housing figures for towns and regions in the US at Parcl Labs.",
+  "publisher": "Parcl Labs",
+  "website": "https://parcllabs.com/",
+  "url": "https://mcp.parcllabs.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

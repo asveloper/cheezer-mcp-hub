@@ -1,0 +1,11 @@
+{
+  "name": "Suntropy Connect Monitoring",
+  "description": "Read-only PV monitoring for 13 inverter brands (Huawei, SolarEdge, Fronius…): plants, energy, alarms.",
+  "publisher": "enerlence",
+  "website": "https://www.suntropy.ai/",
+  "repository": "https://github.com/enerlence/claude-plugins",
+  "url": "https://connect-gateway.suntropy.ai/monitoring/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

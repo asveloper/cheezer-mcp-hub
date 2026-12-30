@@ -1,0 +1,10 @@
+{
+  "name": "Watchers",
+  "description": "Look after the community chats and live streams that Watchers puts into your app or website.",
+  "publisher": "Watchers",
+  "website": "https://watchers.io/",
+  "url": "https://mcp.watchers.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

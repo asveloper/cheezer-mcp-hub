@@ -1,0 +1,21 @@
+{
+  "name": "Spektion",
+  "description": "See which weak spots on your company's computers can really be attacked, in Spektion. It only reads.",
+  "publisher": "Spektion",
+  "website": "https://spektion.com/",
+  "url": "https://mcp.spektion.com/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Spektion Public API key",
+      "hint": "In the Spektion Console under Settings, API Keys. Create a Public API Key there.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

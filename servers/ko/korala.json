@@ -1,0 +1,11 @@
+{
+  "name": "Korala",
+  "description": "Document signing: draft agreements, prepare signing requests, send them and track who has signed.",
+  "publisher": "Korala",
+  "website": "https://docs.korala.ai/ai-agents",
+  "repository": "https://github.com/korala-ai/gemini-extension",
+  "url": "https://api.korala.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

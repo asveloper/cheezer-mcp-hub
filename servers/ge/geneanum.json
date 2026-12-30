@@ -1,0 +1,10 @@
+{
+  "name": "Geneanum",
+  "description": "Search old records of families from Malta, Sicily, Tunisia and France on Geneanum.",
+  "publisher": "Geneanum",
+  "website": "https://geneanum.com/",
+  "url": "https://mcp.geneanum.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

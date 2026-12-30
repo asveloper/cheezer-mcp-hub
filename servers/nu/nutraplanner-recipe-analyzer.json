@@ -1,0 +1,11 @@
+{
+  "name": "NutraPlanner Recipe Analyzer",
+  "description": "Recipe nutrition and food lookups from Health Canada's Canadian Nutrient File 2026, by NutraPlanner.",
+  "publisher": "samctur",
+  "website": "https://nutraplanner.com/",
+  "repository": "https://github.com/samctur/nutraplanner-recipe-analyzer-mcp",
+  "url": "https://nutraplanner.com/api/public/v1/cnf/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Voice Monkey",
+  "description": "Let your Alexa speak, start routines and show pictures with Voice Monkey.",
+  "publisher": "Voice Monkey",
+  "website": "https://voicemonkey.io/",
+  "url": "https://mcp.voicemonkey.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

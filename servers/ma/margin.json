@@ -1,0 +1,23 @@
+{
+  "name": "Margin",
+  "description": "Watch your AI design pages, slides and posts live, in your brand. Edit them or pin a note to revise.",
+  "publisher": "margin-design",
+  "website": "https://margin.design/",
+  "repository": "https://github.com/margin-design/margin-agent",
+  "url": "https://margin.design/mcp",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Apps that sign in leave it out.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Revolut X",
+  "description": "View balances, prices and orders of your Revolut X crypto account and trade.",
+  "publisher": "Revolut",
+  "website": "https://revolut.com/",
+  "url": "https://mcp.revolut.com/revolut-x",
+  "category": "crypto",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 5
+}

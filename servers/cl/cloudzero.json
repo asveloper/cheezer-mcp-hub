@@ -1,0 +1,11 @@
+{
+  "name": "CloudZero",
+  "description": "Ask what your cloud costs and why in CloudZero.",
+  "publisher": "CloudZero",
+  "website": "https://cloudzero.com/",
+  "url": "https://czca-server.discovery.cloudzero.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

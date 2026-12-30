@@ -1,0 +1,12 @@
+{
+  "name": "Notebird",
+  "description": "Keep track of the people your church looks after: notes on visits and what to do next.",
+  "publisher": "Notebird",
+  "website": "https://www.notebird.app/developers",
+  "repository": "https://github.com/cleverbearhq/notebird-mcp",
+  "url": "https://mcp.notebird.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Notebird. Pastoral care for churches: find people, log care notes, and manage follow-up tasks."
+}

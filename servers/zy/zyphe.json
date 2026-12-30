@@ -1,0 +1,24 @@
+{
+  "name": "Zyphe",
+  "description": "Check companies and customers for money laundering risks and set up identity checks in Zyphe.",
+  "publisher": "Zyphe",
+  "website": "https://docs.zyphe.com/",
+  "url": "https://api.zyphe.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Zyphe API key",
+      "hint": "The plain token is shown only once at creation; regenerate it if lost.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Zyphe. Run KYB and AML case reviews and configure Zyphe verification flows, forms and API keys."
+}

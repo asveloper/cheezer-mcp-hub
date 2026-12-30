@@ -1,0 +1,11 @@
+{
+  "name": "WebScrapingAPI",
+  "description": "Fetch web pages as HTML or data, also as seen from other countries, with WebScrapingAPI.",
+  "publisher": "WebScrapingAPI",
+  "website": "https://webscrapingapi.com/",
+  "url": "https://mcp.webscrapingapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

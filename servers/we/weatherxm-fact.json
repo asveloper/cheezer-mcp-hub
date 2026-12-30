@@ -1,0 +1,12 @@
+{
+  "name": "WeatherXM FACT",
+  "description": "Compare how accurate 45 weather models are against 8,900 stations.",
+  "publisher": "WeatherXM",
+  "website": "https://fact.weatherxm.com/",
+  "url": "https://fact.weatherxm.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "WeatherXM FACT — Forecast Accuracy & Ground-Truth Verification. Scores 45 NWP & AI weather models (ECMWF, GFS, ICON, meteoblue, MOSAIC) against 8,927 stations."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Hayabuild",
+  "description": "Fast Mac builds: build, test and simulate iOS/macOS apps, ship to TestFlight.",
+  "publisher": "chekusu",
+  "website": "https://haya.build/",
+  "repository": "https://github.com/chekusu/hayabuild-agent-plugin",
+  "url": "https://api.haya.build/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

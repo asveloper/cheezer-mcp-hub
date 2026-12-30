@@ -1,0 +1,10 @@
+{
+  "name": "CloudPark",
+  "description": "See the figures of your car parks in CloudPark, from Brazil. It only reads.",
+  "publisher": "CloudPark",
+  "website": "https://cloudpark.com.br/",
+  "url": "https://mcp.cloudpark.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

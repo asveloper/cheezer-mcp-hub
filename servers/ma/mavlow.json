@@ -1,0 +1,10 @@
+{
+  "name": "Mavlow",
+  "description": "Send social drafts into Mavlow for review, scheduling, and publishing.",
+  "publisher": "kbgamble",
+  "repository": "https://github.com/kbgamble/mavlow-gemini",
+  "url": "https://mcp.mavlow.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

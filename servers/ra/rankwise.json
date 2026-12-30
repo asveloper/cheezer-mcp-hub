@@ -1,0 +1,11 @@
+{
+  "name": "Rankwise",
+  "description": "Work on your ranking in Google and in the answers of AI assistants.",
+  "publisher": "0xrome",
+  "website": "https://tryrankwise.com/",
+  "repository": "https://github.com/0xrome/rankwise-plugin",
+  "url": "https://tryrankwise.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

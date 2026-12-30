@@ -1,0 +1,10 @@
+{
+  "name": "ValidSign",
+  "description": "Send documents to be signed online with ValidSign from the Netherlands and look them up.",
+  "publisher": "ValidSign",
+  "website": "https://validsign.eu/",
+  "url": "https://mcp.validsign.eu/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

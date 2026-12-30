@@ -1,0 +1,11 @@
+{
+  "name": "LawVu",
+  "description": "Look up matters, contracts and legal spending of an in-house legal team in LawVu.",
+  "publisher": "LawVu",
+  "website": "https://lawvu.com/",
+  "url": "https://mcp.lawvu.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

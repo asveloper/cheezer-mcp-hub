@@ -1,0 +1,11 @@
+{
+  "name": "Up Bank",
+  "description": "Ask about your money at Up, a bank in Australia.",
+  "publisher": "Up",
+  "website": "https://up.com.au/",
+  "url": "https://mcp.up.com.au/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SnapVisor",
+  "description": "Upload screenshots, review diffs, approve. No CI needed.",
+  "publisher": "DevinoSolutions",
+  "website": "https://snapvisor.io/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://mcp.snapvisor.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

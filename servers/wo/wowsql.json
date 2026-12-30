@@ -1,0 +1,12 @@
+{
+  "name": "WoWSQL",
+  "description": "Look after your Postgres databases and files at the host WoWSQL from India.",
+  "publisher": "WoWSQL",
+  "website": "https://wowsql.com/",
+  "repository": "https://github.com/WoWSQL/MCP-Server",
+  "url": "https://mcp.wowsql.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WoWSQL. Managed Postgres MCP: projects, SQL, docs search, and storage buckets via OAuth."
+}

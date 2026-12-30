@@ -1,0 +1,12 @@
+{
+  "name": "Applystead",
+  "description": "See which companies are hiring on their own sites and let Applystead send your applications.",
+  "publisher": "Applystead",
+  "website": "https://applystead.com/developers",
+  "repository": "https://github.com/usr-bin-roygbiv/applystead-mcp",
+  "url": "https://applystead.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Applystead. Search open jobs from employers' own career sites: roles, companies and posting status."
+}

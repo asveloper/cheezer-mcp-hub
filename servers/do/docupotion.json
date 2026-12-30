@@ -1,0 +1,10 @@
+{
+  "name": "DocuPotion",
+  "description": "Make documents from your data in Attio and have them signed with DocuPotion.",
+  "publisher": "DocuPotion",
+  "website": "https://docupotion.com/",
+  "url": "https://mcp.docupotion.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

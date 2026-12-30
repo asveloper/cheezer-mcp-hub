@@ -1,0 +1,11 @@
+{
+  "name": "Tokenrip",
+  "description": "Shared workspaces for documents, tables and tasks, with handoffs between chats and assistants.",
+  "publisher": "Tokenrip",
+  "website": "https://tokenrip.com/",
+  "repository": "https://github.com/tokenrip/cli",
+  "url": "https://api.tokenrip.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 6
+}

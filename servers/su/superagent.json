@@ -1,0 +1,11 @@
+{
+  "name": "Superagent",
+  "description": "Have your code and web apps checked for security holes by Superagent.",
+  "publisher": "Superagent",
+  "website": "https://superagent.sh/",
+  "url": "https://www.superagent.sh/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

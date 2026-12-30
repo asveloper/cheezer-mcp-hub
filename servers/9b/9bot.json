@@ -1,0 +1,11 @@
+{
+  "name": "9bot",
+  "description": "Manage, automate and analyze WhatsApp groups, communities and channels with 9bot.",
+  "publisher": "9bot",
+  "website": "https://9bot.com.br/",
+  "repository": "https://github.com/9-bot/mcp",
+  "url": "https://mcp.9bot.com.br/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

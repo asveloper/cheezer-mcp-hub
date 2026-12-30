@@ -1,0 +1,11 @@
+{
+  "name": "Scrollhound",
+  "description": "Find audience questions in YouTube comments, public GitHub issues and Hacker News stories. Check each result at its source.",
+  "publisher": "DoddleSoft",
+  "repository": "https://github.com/DoddleSoft/scrollhound-mcp",
+  "url": "https://api.scrollhound.com/audience",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": ["get_post", "search_mentions", "trending_topics"]
+}

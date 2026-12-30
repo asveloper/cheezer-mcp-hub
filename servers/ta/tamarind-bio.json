@@ -1,0 +1,11 @@
+{
+  "name": "Tamarind Bio",
+  "description": "Run models for designing proteins and drugs, such as AlphaFold, in Tamarind Bio.",
+  "publisher": "Tamarind Bio",
+  "website": "https://tamarind.bio/",
+  "url": "https://mcp.tamarind.bio/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

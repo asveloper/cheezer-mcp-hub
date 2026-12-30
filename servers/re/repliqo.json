@@ -1,0 +1,11 @@
+{
+  "name": "Repliqo",
+  "description": "Work through the shared email inboxes of several brands or clients in Repliqo.",
+  "publisher": "Repliqo",
+  "website": "https://repliqo.app/ai-agent-email",
+  "url": "https://api.repliqo.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Repliqo. Shared email for people and AI agents: read, triage, draft and send mail in your team's inboxes."
+}

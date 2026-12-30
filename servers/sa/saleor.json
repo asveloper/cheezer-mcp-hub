@@ -1,0 +1,11 @@
+{
+  "name": "Saleor",
+  "description": "Look up the products, orders and customers of your online shop built with Saleor.",
+  "publisher": "Saleor",
+  "website": "https://saleor.app/",
+  "url": "https://mcp.saleor.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

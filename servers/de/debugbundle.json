@@ -1,0 +1,13 @@
+{
+  "name": "DebugBundle",
+  "description": "Look into your app's errors, incidents and health checks and what users did before them.",
+  "publisher": "DebugBundle",
+  "website": "https://debugbundle.com/",
+  "repository": "https://github.com/debugbundle/debugbundle-gemini",
+  "url": "https://mcp.debugbundle.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "monitoring, observability"
+}

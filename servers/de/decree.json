@@ -1,0 +1,12 @@
+{
+  "name": "Decree",
+  "description": "Look up the laws of Oman in English and Arabic and see which version is in force.",
+  "publisher": "Decree",
+  "website": "https://decree.om/",
+  "url": "https://mcp.decree.om/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Decree — Omani Legislation (EN + AR). Search, read and cite Omani legislation in English and Arabic, with version and currency guidance."
+}

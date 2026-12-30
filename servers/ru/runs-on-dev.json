@@ -1,0 +1,10 @@
+{
+  "name": "runs-on.dev",
+  "description": "Claim a free web address of your own under runs-on.dev and put a small site on it.",
+  "publisher": "runs-on.dev",
+  "website": "https://runs-on.dev/",
+  "url": "https://runs-on.dev/.well-known/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Pixieset",
+  "description": "See the photo galleries you share with clients in Pixieset. It only reads.",
+  "publisher": "Pixieset",
+  "website": "https://pixieset.com/",
+  "url": "https://mcp.pixieset.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

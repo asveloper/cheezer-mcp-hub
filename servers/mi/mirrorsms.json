@@ -1,0 +1,11 @@
+{
+  "name": "MirrorSMS",
+  "description": "Read SMS and verification codes from your own phone, and set up SMS forwarding, via OAuth.",
+  "publisher": "MirrorSMS",
+  "website": "https://mirrorsms.com/",
+  "repository": "https://github.com/MirrorSMS/mirrorsms-mcp",
+  "url": "https://mirrorsms.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

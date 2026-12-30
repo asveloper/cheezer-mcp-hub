@@ -1,0 +1,12 @@
+{
+  "name": "Rius",
+  "description": "See what your chat assistants did, where they failed and what they cost, in Rius.",
+  "publisher": "Rius",
+  "website": "https://docs.glassflow.ai/",
+  "repository": "https://github.com/glassflow/rius-mcp-server",
+  "url": "https://mcp.eu.console.rius-glassflow.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rius. Query your AI agents' traces, errors, cost and alerts in Rius, the agent observability platform."
+}

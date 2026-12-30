@@ -1,0 +1,10 @@
+{
+  "name": "SensiBook",
+  "description": "Look up companies in India with their directors and registration data on SensiBook.",
+  "publisher": "SensiBook",
+  "website": "https://sensibook.com/",
+  "url": "https://xapi1.sensibook.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

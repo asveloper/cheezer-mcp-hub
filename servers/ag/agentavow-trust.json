@@ -1,0 +1,11 @@
+{
+  "name": "AgentAvow Trust",
+  "description": "Check an agent tool or package for trust and adoption before you connect it.",
+  "publisher": "AgentAvow",
+  "website": "https://agentavow.com/",
+  "repository": "https://github.com/AgentAvow/agentavow-gemini",
+  "url": "https://agentavow.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

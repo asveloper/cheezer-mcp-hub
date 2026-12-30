@@ -1,0 +1,10 @@
+{
+  "name": "contentfry",
+  "description": "Collect posts from social networks with contentfry to show them on websites and screens.",
+  "publisher": "contentfry",
+  "website": "https://contentfry.com/",
+  "url": "https://mcp.contentfry.com/",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

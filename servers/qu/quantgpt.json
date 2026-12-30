@@ -1,0 +1,12 @@
+{
+  "name": "QuantGPT",
+  "description": "Test trading ideas on decades of prices from the U.S. markets within seconds.",
+  "publisher": "QuantGPT",
+  "website": "https://quantgpt.co/",
+  "repository": "https://github.com/quantgptco/quantgpt-mcp",
+  "url": "https://terminal.quantgpt.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QuantGPT. The data and trading platform for AI: decades of US market data, backtests in seconds."
+}

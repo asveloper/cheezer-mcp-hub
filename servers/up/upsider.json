@@ -1,0 +1,11 @@
+{
+  "name": "UPSIDER",
+  "description": "See the company cards and payments of your firm at UPSIDER in Japan and add receipts.",
+  "publisher": "UPSIDER",
+  "website": "https://up-sider.com/",
+  "url": "https://mcp.up-sider.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

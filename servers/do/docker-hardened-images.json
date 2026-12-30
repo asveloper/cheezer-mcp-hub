@@ -1,0 +1,10 @@
+{
+  "name": "Docker Hardened Images",
+  "description": "Look up Docker's hardened images, the packages in them and their known security holes.",
+  "publisher": "Docker",
+  "website": "https://dhi.io/",
+  "url": "https://dhi.io/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true
+}

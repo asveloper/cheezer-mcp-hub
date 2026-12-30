@@ -1,0 +1,10 @@
+{
+  "name": "Canopy Remote Device Management",
+  "description": "Check on the kiosks, tills, cameras and screens of your company from afar in Canopy.",
+  "publisher": "Canopy",
+  "website": "https://gocanopy.io/",
+  "url": "https://mcp.gocanopy.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

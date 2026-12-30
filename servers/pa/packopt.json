@@ -1,0 +1,12 @@
+{
+  "name": "PackOpt",
+  "description": "Find the right box for an order and compare what UPS, FedEx, USPS and DHL would charge.",
+  "publisher": "PackOpt",
+  "website": "https://packopt.xyz/",
+  "repository": "https://github.com/bittee/packopt-mcp",
+  "url": "https://packopt.xyz/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "PACKOPT. Exact <1ms Rust 3D bin-packing, 2026 DIM/Cubic freight tariffs, pallet Ti-Hi & EU PPWR Art. 24."
+}

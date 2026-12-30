@@ -1,0 +1,12 @@
+{
+  "name": "Circle",
+  "description": "Manage the members, discussions, events, courses and payments of your Circle community.",
+  "publisher": "Circle",
+  "website": "https://api.circle.so/",
+  "url": "https://app.circle.so/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Circle. Manage your digital business: members, website, discussions, events, courses, payments, and more."
+}

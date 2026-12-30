@@ -1,0 +1,10 @@
+{
+  "name": "Rollout",
+  "description": "Read and write data in many CRMs for real estate and mortgages through Rollout.",
+  "publisher": "Rollout",
+  "website": "https://rollout.com/",
+  "url": "https://mcp.rollout.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

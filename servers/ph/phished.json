@@ -1,0 +1,11 @@
+{
+  "name": "Phished",
+  "description": "Run phishing simulations and security training for your staff in Phished.",
+  "publisher": "Phished",
+  "website": "https://phished.io/",
+  "url": "https://mcp.phished.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

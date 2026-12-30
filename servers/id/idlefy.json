@@ -1,0 +1,11 @@
+{
+  "name": "Idlefy",
+  "description": "Keep cloud servers off while nobody uses them and start one for a few hours with Idlefy.",
+  "publisher": "Idlefy",
+  "website": "https://idlefy.com/",
+  "url": "https://mcp.idlefy.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Idlefy. Lease AWS and GCP VMs for a set time and let them stop themselves."
+}

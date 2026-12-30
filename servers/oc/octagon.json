@@ -1,0 +1,10 @@
+{
+  "name": "Octagon",
+  "description": "Look into companies through their reports, earnings calls and market data with Octagon.",
+  "publisher": "Octagon AI",
+  "website": "https://octagonagents.com/",
+  "url": "https://mcp.octagonagents.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

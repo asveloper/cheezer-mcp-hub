@@ -1,0 +1,20 @@
+{
+  "name": "DataGrail",
+  "description": "Manage privacy requests, consent and data maps of your company in DataGrail.",
+  "publisher": "DataGrail",
+  "website": "https://datagrail.io/",
+  "url": "https://{company}.datagrail.io/api/v2/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "company",
+      "label": "DataGrail address",
+      "hint": "The first part of the address you sign in at: acme in acme.datagrail.io.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

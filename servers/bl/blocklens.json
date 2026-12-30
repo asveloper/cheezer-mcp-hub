@@ -1,0 +1,10 @@
+{
+  "name": "Blocklens",
+  "description": "Look up more than 200 figures about Bitcoin and its funds in Blocklens. It only reads.",
+  "publisher": "Blocklens",
+  "website": "https://blocklens.co/",
+  "url": "https://mcp.blocklens.co/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "FiscalCloud",
+  "description": "Issue bills for the Mexican tax office in FiscalCloud and look up pay slips and books.",
+  "publisher": "FiscalCloud",
+  "website": "https://fiscalcloud.mx/",
+  "url": "https://mcp.fiscalcloud.mx/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

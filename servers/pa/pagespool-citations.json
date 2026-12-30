@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Citations",
+  "description": "Citation generator: APA, MLA, Chicago and more from a DOI, ISBN or link, plus BibTeX and RIS.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/citations/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 2
+}

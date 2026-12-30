@@ -1,0 +1,10 @@
+{
+  "name": "Article Galaxy",
+  "description": "Find scientific articles in Article Galaxy and get them through your organization.",
+  "publisher": "Research Solutions",
+  "website": "https://articlegalaxy.com/",
+  "url": "https://mcp.articlegalaxy.com/ag/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

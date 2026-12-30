@@ -1,0 +1,11 @@
+{
+  "name": "Redox",
+  "description": "Look after the connections between your health app and hospital systems in Redox.",
+  "publisher": "Redox",
+  "website": "https://redoxengine.com/",
+  "url": "https://api.redoxengine.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

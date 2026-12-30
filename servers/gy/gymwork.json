@@ -1,0 +1,10 @@
+{
+  "name": "Gymwork",
+  "description": "See today's workout and your past ones and make a training plan in Gymwork, from Korea.",
+  "publisher": "Gymwork",
+  "website": "https://gymwork.pro/",
+  "url": "https://mcp.gymwork.pro/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

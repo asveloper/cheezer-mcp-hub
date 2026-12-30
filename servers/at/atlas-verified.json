@@ -1,0 +1,11 @@
+{
+  "name": "Atlas Verified",
+  "description": "Check suppliers of organic goods: their certificates, sanctions lists and import records.",
+  "publisher": "Atlas Verified",
+  "website": "https://atlasverified.ai/",
+  "url": "https://api.atlasverified.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AI-powered organic supply chain verification: certification, OFAC, FDA import checks."
+}

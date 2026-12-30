@@ -1,0 +1,11 @@
+{
+  "name": "Astra Security",
+  "description": "Look into the weak points Astra found in your company's websites and apps.",
+  "publisher": "Astra Security",
+  "website": "https://getastra.com/",
+  "url": "https://mcp.getastra.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

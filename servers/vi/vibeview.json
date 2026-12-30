@@ -1,0 +1,12 @@
+{
+  "name": "VibeView",
+  "description": "Try out your app on phones and TV boxes in the cloud, from iPhone to Roku, with VibeView.",
+  "publisher": "VibeView",
+  "website": "https://vibeview.io/docs/agent-control",
+  "repository": "https://github.com/vibeview/skills",
+  "url": "https://mcp.vibeview.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "VibeView. Drive cloud iOS, Android, Apple TV, Android TV and Roku devices to verify app changes."
+}

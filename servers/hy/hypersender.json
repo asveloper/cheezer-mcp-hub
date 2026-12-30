@@ -1,0 +1,12 @@
+{
+  "name": "Hypersender",
+  "description": "Send WhatsApp and text messages and one-time codes from your own numbers with Hypersender.",
+  "publisher": "Hypersender",
+  "website": "https://hypersender.com/",
+  "repository": "https://github.com/hypersender/hypersender-mcp",
+  "url": "https://app.hypersender.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hypersender. Send WhatsApp and SMS from your own numbers and send OTP codes from AI assistants."
+}

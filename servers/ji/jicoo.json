@@ -1,0 +1,12 @@
+{
+  "name": "Jicoo",
+  "description": "Look up the bookings and meeting notes of your team in Jicoo, a scheduling tool from Japan.",
+  "publisher": "Jicoo",
+  "website": "https://jicoo.com/",
+  "url": "https://mcp.jicoo.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "meeting notes, transcription"
+}

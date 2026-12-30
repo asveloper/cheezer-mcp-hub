@@ -1,0 +1,11 @@
+{
+  "name": "Finary",
+  "description": "Read your net worth, accounts, investments, spending and budgets in Finary.",
+  "publisher": "Finary",
+  "website": "https://finary.com/",
+  "url": "https://public-api.finary.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

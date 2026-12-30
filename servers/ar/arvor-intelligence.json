@@ -1,0 +1,22 @@
+{
+  "name": "Arvor Intelligence",
+  "description": "Brazil location intelligence by CEP, address or city. Pay per use; 6 tools need no key.",
+  "publisher": "ArvorCo",
+  "repository": "https://github.com/ArvorCo/arvor-intelligence-mcp",
+  "url": "https://ai.arvor.co/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "arvor_api_key",
+      "label": "Arvor API key",
+      "hint": "Arvor Intelligence API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

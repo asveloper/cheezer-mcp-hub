@@ -1,0 +1,11 @@
+{
+  "name": "WireUp",
+  "description": "Read and send messages in your own WhatsApp.",
+  "publisher": "eitza-tech",
+  "website": "https://wireup.chat/",
+  "repository": "https://github.com/eitza-tech/wireup-for-gemini",
+  "url": "https://wireup.chat/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

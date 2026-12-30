@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Ebook Converter",
+  "description": "Convert ebooks between EPUB, MOBI, AZW3, PDF, DOCX and other formats.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/calibre/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "GoSQLX",
+  "description": "Check SQL for mistakes and security holes and lay it out neatly. No database needed.",
+  "publisher": "GoSQLX",
+  "website": "https://gosqlx.dev/",
+  "repository": "https://github.com/ajitpratap0/GoSQLX",
+  "url": "https://mcp.gosqlx.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GoSQLX. SQL validation, formatting, parsing, metadata extraction, linting, and security analysis."
+}

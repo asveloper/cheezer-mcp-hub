@@ -1,0 +1,10 @@
+{
+  "name": "Synth Swarms",
+  "description": "Start and watch groups of helpers in Synth Swarms and see your usage and bills.",
+  "publisher": "Synth",
+  "website": "https://usesynth.ai/",
+  "url": "https://mcp.usesynth.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

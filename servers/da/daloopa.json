@@ -1,0 +1,11 @@
+{
+  "name": "Daloopa",
+  "description": "Get company financials and key figures, each linked to its source document.",
+  "publisher": "Daloopa",
+  "website": "https://daloopa.com/",
+  "url": "https://mcp.daloopa.com/server/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

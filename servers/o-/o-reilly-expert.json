@@ -1,0 +1,12 @@
+{
+  "name": "O'Reilly Expert",
+  "description": "Ask tech questions and get answers with sources from O'Reilly's books. Needs Expert access.",
+  "publisher": "O'Reilly Media",
+  "website": "https://learning.oreilly.com/",
+  "url": "https://api.oreilly.com/api/expert/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "O'Reilly Expert MCP Server. Grounded, citable answers to tech questions from O'Reilly's library. Requires Expert MCP access."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "DataFirst",
+  "description": "See price levels and big option trades that may move U.S. shares, in DataFirst.",
+  "publisher": "DataFirst",
+  "website": "https://datafirsttrading.com/",
+  "url": "https://mcp.datafirsttrading.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

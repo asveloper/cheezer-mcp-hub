@@ -1,0 +1,13 @@
+{
+  "name": "OpenTweet",
+  "description": "Write a thread once and have OpenTweet put it on X, Bluesky and LinkedIn at the right time.",
+  "publisher": "OpenTweet",
+  "website": "https://opentweet.io/",
+  "repository": "https://github.com/opentweetio/mcp-server",
+  "url": "https://mcp.opentweet.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Schedule and publish posts and threads on X, Bluesky and LinkedIn from any AI assistant. 56 tools."
+}

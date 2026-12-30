@@ -1,0 +1,11 @@
+{
+  "name": "Elastic Cloud",
+  "description": "Search your data and logs in Elastic Cloud and look after your serverless projects there.",
+  "publisher": "Elastic",
+  "website": "https://elastic.co/",
+  "url": "https://mcp.elastic.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

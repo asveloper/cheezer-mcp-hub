@@ -1,0 +1,10 @@
+{
+  "name": "beacon.host",
+  "description": "Put a web page or a small website online at beacon.host without an account.",
+  "publisher": "beacon.host",
+  "website": "https://chorus.host/",
+  "url": "https://chorus.host/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

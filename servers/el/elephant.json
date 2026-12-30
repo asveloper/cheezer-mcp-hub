@@ -1,0 +1,12 @@
+{
+  "name": "Elephant",
+  "description": "Ask questions about your own PDFs and documents and get answers that cite the source.",
+  "publisher": "Calypso",
+  "website": "https://www.calypso.so/elephant",
+  "repository": "https://github.com/calypso-so/elephant-mcp",
+  "url": "https://mcp.calypso.so/elephant/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Elephant: PDF AI & Docs Q&A. PDF AI for your own documents: ask from any MCP client and get answers that cite the source."
+}

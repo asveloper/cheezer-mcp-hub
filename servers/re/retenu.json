@@ -1,0 +1,11 @@
+{
+  "name": "Retenu",
+  "description": "Search the reels you saved from Instagram, TikTok and YouTube, which Retenu turns into notes.",
+  "publisher": "Retenu",
+  "website": "https://retenu.app/",
+  "url": "https://api.retenu.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Retenu. Search the Instagram, TikTok and YouTube reels you saved, as clear notes: recipes, places, AI tips."
+}

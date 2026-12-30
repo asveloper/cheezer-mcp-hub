@@ -1,0 +1,37 @@
+{
+  "name": "Line Art Animation",
+  "description": "Browse and read a kit for animated ink drawings in SVG: guides, a TypeScript library and examples.",
+  "publisher": "JDhruv14",
+  "repository": "https://github.com/JDhruv14/line-art-animation",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 1816,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "JDhruv14/line-art-animation",
+      "commit": "f9be468823ce9efa763be038dca1a90077d2404e",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["mcp/server.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 7782400
+  },
+  "tools": [
+    {
+      "name": "list_kit_files",
+      "description": "List the bundled line-art guides, SVG/TypeScript library, examples, and capture and clip-analysis scripts.",
+      "readOnly": true
+    },
+    {
+      "name": "read_kit_file",
+      "description": "Read a bundled line-art kit file by its path from list_kit_files. Returns its text and local source path.",
+      "readOnly": true
+    }
+  ]
+}

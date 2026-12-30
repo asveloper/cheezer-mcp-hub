@@ -1,0 +1,10 @@
+{
+  "name": "Ricepon",
+  "description": "Find restaurants in Hong Kong with Ricepon, use their coupons and book a table.",
+  "publisher": "Ricepon",
+  "website": "https://ricepon.com/",
+  "url": "https://mcp.ricepon.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "QVeris",
+  "description": "Professional data and tools for AI: find services, review scope, call them, and audit usage.",
+  "publisher": "QVeris",
+  "website": "https://qveris.ai/",
+  "repository": "https://github.com/QVerisAI/qveris-agent-toolkit",
+  "url": "https://mcp.qveris.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "qveris_api_key",
+      "label": "QVeris API Key",
+      "hint": "Your QVeris API key. Get one at qveris.ai/account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 262
+}

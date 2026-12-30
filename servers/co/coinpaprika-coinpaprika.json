@@ -1,0 +1,14 @@
+{
+  "name": "CoinPaprika",
+  "description": "Look up coins, crypto exchanges and past price charts on CoinPaprika.",
+  "publisher": "CoinPaprika",
+  "website": "https://docs.coinpaprika.com/",
+  "repository": "https://github.com/coinpaprika/coinpaprika-mcp",
+  "url": "https://mcp.coinpaprika.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 30,
+  "searchText": "CoinPaprika. Real-time crypto market data: prices, tickers, exchanges, OHLCV candles, and metadata."
+}

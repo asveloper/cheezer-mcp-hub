@@ -1,0 +1,12 @@
+{
+  "name": "HomeJab",
+  "description": "Get prices for photos of a home you sell, book the shoot and fetch the pictures.",
+  "publisher": "HomeJab",
+  "website": "https://homejab.com/",
+  "url": "https://mcp.prod.homejab.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HomeJab. Get real estate photography quotes, check availability, book shoots and retrieve delivered media."
+}

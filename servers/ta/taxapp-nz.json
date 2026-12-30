@@ -1,0 +1,12 @@
+{
+  "name": "taxapp.nz",
+  "description": "Keep your records for New Zealand tax in taxapp.nz and ask about what you owe.",
+  "publisher": "taxapp.nz",
+  "website": "https://taxapp.nz/guides/ai-assistants/",
+  "repository": "https://github.com/burger-mtbkr/taxapp-mcp",
+  "url": "https://mcp.taxapp.nz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "taxapp.nz. Your taxapp.nz records and NZ tax; adds and edits records only if an owner allows. Sign-in required."
+}

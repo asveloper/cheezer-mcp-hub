@@ -1,0 +1,12 @@
+{
+  "name": "Keenable Web Search",
+  "description": "Search the web and read any page as clean markdown with Keenable, a search engine built. Keyless: no signup or API key needed.",
+  "publisher": "keenableai",
+  "website": "https://docs.keenable.ai/",
+  "repository": "https://github.com/keenableai/keenable-antigravity",
+  "url": "https://api.keenable.ai/mcp-public",
+  "category": "search",
+  "signIn": ["none"],
+  "aliases": ["keenable"],
+  "stars": 2
+}

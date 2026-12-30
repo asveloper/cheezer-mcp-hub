@@ -1,0 +1,10 @@
+{
+  "name": "Axiom",
+  "description": "List datasets, schemas, run APL queries, and use prompts for exploration, anomalies, and monitoring.",
+  "publisher": "Axiom",
+  "repository": "https://github.com/axiomhq/skills",
+  "url": "https://mcp.axiom.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 22
+}

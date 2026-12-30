@@ -1,0 +1,12 @@
+{
+  "name": "CertIndex",
+  "description": "Look up which certificates were issued for a domain, its subdomains and when they run out.",
+  "publisher": "CertIndex",
+  "website": "https://www.ctindex.io/",
+  "repository": "https://github.com/certindex/certindex-mcp",
+  "url": "https://api.ctindex.io/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "CertIndex MCP. Certificate Transparency search for AI agents: certs, subdomains, issuance history, expiry."
+}

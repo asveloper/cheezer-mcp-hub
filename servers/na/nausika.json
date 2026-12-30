@@ -1,0 +1,11 @@
+{
+  "name": "Nausika",
+  "description": "Plan sea routes and check the weather, tides and places to sail with Nausika.",
+  "publisher": "Nausika",
+  "website": "https://nausika.app/",
+  "url": "https://mcp.nausika.app/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Nausika. Mediterranean marine, nautical, sailing: forecasts, tides, sea routes, anchorages, POIs for AI."
+}

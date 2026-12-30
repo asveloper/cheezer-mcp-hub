@@ -1,0 +1,12 @@
+{
+  "name": "Klisten ModelRoute",
+  "description": "Look up AI models and when their details were last updated.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-modelroute-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["modelroute_catalog"]
+}

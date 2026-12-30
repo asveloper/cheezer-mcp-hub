@@ -1,0 +1,10 @@
+{
+  "name": "JetHost",
+  "description": "See your websites, domains, bills and logs at the web host JetHost.",
+  "publisher": "JetHost",
+  "website": "https://jethost.com/",
+  "url": "https://mcp.jethost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

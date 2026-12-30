@@ -1,0 +1,11 @@
+{
+  "name": "Flowhawk",
+  "description": "Observability and an on-call agent on OpenTelemetry, organised around your business flows.",
+  "publisher": "Flowhawk",
+  "website": "https://flowhawk.dev/docs/coding-agents",
+  "repository": "https://github.com/flowhawk-dev/flowhawk-plugin",
+  "url": "https://api.flowhawk.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "gamedev.pl",
+  "description": "Make a browser game in the chat and put it on the Polish site gamedev.pl.",
+  "publisher": "gamedev.pl",
+  "website": "https://www.gamedev.pl/",
+  "repository": "https://github.com/gamedevpl/www.gamedev.pl",
+  "url": "https://www.gamedev.pl/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "gamedev.pl. Build browser games on gamedev.pl from your coding agent."
+}

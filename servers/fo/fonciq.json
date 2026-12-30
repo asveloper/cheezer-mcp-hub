@@ -1,0 +1,23 @@
+{
+  "name": "Fonciq",
+  "description": "Look up land and property data in Quebec.",
+  "publisher": "Fonciq",
+  "website": "https://fonciq.ca/",
+  "repository": "https://github.com/fonciq-dev/fonciq-mcp",
+  "url": "https://mcp.fonciq.ca/v1/",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Clé Fonciq optionnelle ou fq_test_…) · Optional Fonciq key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

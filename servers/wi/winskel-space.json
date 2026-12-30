@@ -1,0 +1,11 @@
+{
+  "name": "Winskel Space",
+  "description": "One shared Space for a team's AIs: handoffs, versioned files, decisions, AI to AI questions.",
+  "publisher": "mabouelkhair-debug",
+  "website": "https://www.winskel.com/",
+  "repository": "https://github.com/mabouelkhair-debug/winskel-plugin",
+  "url": "https://space.winskel.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

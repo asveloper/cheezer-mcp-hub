@@ -1,0 +1,11 @@
+{
+  "name": "Hangel",
+  "description": "Hangel, Türkiye (Turkey): NGOs, event management, volunteering, disaster mode, hangel News, grants.",
+  "publisher": "Hangel",
+  "website": "https://hangel.org/",
+  "repository": "https://github.com/hangelapp/hangel-plugin",
+  "url": "https://hangel.org/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

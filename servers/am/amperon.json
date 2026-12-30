@@ -1,0 +1,11 @@
+{
+  "name": "Amperon",
+  "description": "See forecasts of power demand, prices, wind and sun for energy companies in Amperon. It only reads.",
+  "publisher": "Amperon",
+  "website": "https://amperon.co/",
+  "url": "https://mcp.amperon.co/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

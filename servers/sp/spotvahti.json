@@ -1,0 +1,11 @@
+{
+  "name": "SpotVahti",
+  "description": "Finnish electricity prices, EV charging, wind forecasts, grid conditions and electricity contracts.",
+  "publisher": "synthentica",
+  "website": "https://spotvahti.fi/en/ai/",
+  "repository": "https://github.com/synthentica/spotvahti-ai",
+  "url": "https://spotvahti.fi/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

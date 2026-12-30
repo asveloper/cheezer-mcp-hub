@@ -1,0 +1,11 @@
+{
+  "name": "EasyBook",
+  "description": "Book hairdressers, spas and clinics in Albania and compare their prices on EasyBook.",
+  "publisher": "EasyBook",
+  "website": "https://easybook.ai/",
+  "url": "https://mcp.easybook.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "EasyBook. Find businesses, see free times and book, reschedule or cancel appointments on EasyBook."
+}

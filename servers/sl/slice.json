@@ -1,0 +1,11 @@
+{
+  "name": "Slice",
+  "description": "Turn long podcast episodes into short clips with captions, and into text, with Slice.",
+  "publisher": "Slice",
+  "website": "https://tryslicemedia.com/agents",
+  "url": "https://mcp.tryslicemedia.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Slice. Turn long podcast episodes, video or audio, into captioned vertical clips and transcripts."
+}

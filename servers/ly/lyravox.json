@@ -1,0 +1,11 @@
+{
+  "name": "Lyravox",
+  "description": "Turn text into speech in 98 languages and make short video clips with Lyravox.",
+  "publisher": "Lyravox",
+  "website": "https://lyravox.app/",
+  "url": "https://lyravox.app/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lyravox. Text to speech in 640+ languages, motion graphics and short AI video clips. Returns MP3 and MP4."
+}

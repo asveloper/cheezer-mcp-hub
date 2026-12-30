@@ -1,0 +1,11 @@
+{
+  "name": "ClipUGC",
+  "description": "UGC videos for your app with AI influencers who keep the same face. Hosted (OAuth) or local.",
+  "publisher": "ClipUGC",
+  "website": "https://clipugc.com/",
+  "repository": "https://github.com/clipugc/ClipUGC-CLI",
+  "url": "https://clipugc.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 5
+}

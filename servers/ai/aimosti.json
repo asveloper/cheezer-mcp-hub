@@ -1,0 +1,11 @@
+{
+  "name": "Aimosti",
+  "description": "Look up what your DNA file from 23andMe or AncestryDNA can tell about genes and medicines.",
+  "publisher": "Aimosti",
+  "website": "https://www.aimosti.com/developers",
+  "url": "https://www.aimosti.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Aimosti DNA reference. Sourced reference on what DNA files read, pharmacogenes, medications and conditions."
+}

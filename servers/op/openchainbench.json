@@ -1,0 +1,12 @@
+{
+  "name": "OpenChainBench",
+  "description": "Compare how fast RPC services, bridges and price feeds of blockchains answer right now.",
+  "publisher": "OpenChainBench",
+  "website": "https://openchainbench.com/",
+  "repository": "https://github.com/ChainBench/OpenChainBench",
+  "url": "https://openchainbench.com/api/mcp/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OpenChainBench. Live, neutral benchmarks for public RPC latency, oracles, bridges, perp DEX, and prediction markets."
+}

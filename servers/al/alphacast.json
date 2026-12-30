@@ -1,0 +1,10 @@
+{
+  "name": "Alphacast",
+  "description": "Find and work with economic and financial data in Alphacast.",
+  "publisher": "Alphacast",
+  "website": "https://alphacast.io/",
+  "url": "https://mcp.alphacast.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

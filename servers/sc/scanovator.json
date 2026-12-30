@@ -1,0 +1,10 @@
+{
+  "name": "Scanovator",
+  "description": "Look after the routes, drivers and orders of your own delivery fleet in Scanovator.",
+  "publisher": "Scanovator",
+  "website": "https://scanovator.com/",
+  "url": "https://mcp.scanovator.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

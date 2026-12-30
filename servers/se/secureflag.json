@@ -1,0 +1,11 @@
+{
+  "name": "SecureFlag",
+  "description": "Learn to write safe code and look for weak points in the design of your software with SecureFlag.",
+  "publisher": "SecureFlag",
+  "website": "https://secureflag.com/",
+  "url": "https://mcp.secureflag.com/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cleo Integration Cloud",
+  "description": "Follow the orders and other data you trade with your partners in Cleo Integration Cloud.",
+  "publisher": "Cleo",
+  "website": "https://cleointegration.cloud/",
+  "url": "https://mcp.cleointegration.cloud/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

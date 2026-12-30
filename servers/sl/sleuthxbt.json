@@ -1,0 +1,11 @@
+{
+  "name": "SleuthXBT",
+  "description": "Onchain data: tokens, wallets, holders, Hyperliquid and funding rates in plain English.",
+  "publisher": "mfti-star",
+  "website": "https://sleuthxbt.com/",
+  "repository": "https://github.com/mfti-star/sleuthxbt-mcp",
+  "url": "https://sleuthxbt.com/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

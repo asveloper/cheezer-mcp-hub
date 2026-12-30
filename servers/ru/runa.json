@@ -1,0 +1,10 @@
+{
+  "name": "Runa",
+  "description": "Search your meetings, their transcripts, documents and calendar in Runa.",
+  "publisher": "Runa",
+  "website": "https://joinruna.com/",
+  "url": "https://mcp.joinruna.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

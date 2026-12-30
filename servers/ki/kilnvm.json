@@ -1,0 +1,24 @@
+{
+  "name": "KilnVM",
+  "description": "Check Terraform, Kubernetes, Docker and OpenAPI files with common tools in a closed-off computer.",
+  "publisher": "KilnVM",
+  "website": "https://kilnvm.dev/",
+  "repository": "https://github.com/kilnvm/sdks",
+  "url": "https://api.kilnvm.dev/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "KilnVM API key",
+      "hint": "API key for authenticated workspace labs and higher quotas.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "KilnVM DevSecOps & CLI MicroVM Sandbox. Run 30+ pre-installed DevSecOps, OpenAPI, Rego, AST & SQL CLIs in isolated Linux microVMs."
+}

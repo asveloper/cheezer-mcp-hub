@@ -1,0 +1,23 @@
+{
+  "name": "disclosedby",
+  "description": "See which companies a vendor passes personal data on to, quoted from its own published lists.",
+  "publisher": "disclosedby",
+  "website": "https://disclosedby.com/",
+  "url": "https://disclosedby.com/api/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "disclosedby API key",
+      "hint": "Only for the account tools; the open tools need no key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "disclosedby, the subprocessor record. Dated quotes of GDPR art. 28 subprocessor lists: who lists whom, fourth parties, what changed, when."
+}

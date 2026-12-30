@@ -1,0 +1,12 @@
+{
+  "name": "Noveum.ai",
+  "description": "See what your language model app did step by step, test it and make it better in Noveum.",
+  "publisher": "Noveum.ai",
+  "website": "https://noveum.ai/",
+  "url": "https://noveum.ai/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Noveum.ai. Trace, evaluate, and optimize your LLM, RAG, and agent apps with Noveum observability."
+}

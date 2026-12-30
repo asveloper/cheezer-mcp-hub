@@ -1,0 +1,11 @@
+{
+  "name": "BlaBlaPrice",
+  "description": "Post a request, compare sellers' offers, let buyer and seller agents bargain in chat. 28 countries.",
+  "publisher": "BlaBlaPrice",
+  "website": "https://blablaprice.com/",
+  "repository": "https://github.com/blablaprice/mcp",
+  "url": "https://blablaprice.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

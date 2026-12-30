@@ -1,0 +1,11 @@
+{
+  "name": "FamilyLore",
+  "description": "Reads handwritten family letters in old scripts and translates them, with notes on what they meant.",
+  "publisher": "yojowa",
+  "website": "https://familylore.ai/",
+  "repository": "https://github.com/yojowa/familylore-plugin",
+  "url": "https://familylore.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

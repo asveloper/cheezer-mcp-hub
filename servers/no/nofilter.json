@@ -1,0 +1,11 @@
+{
+  "name": "NoFilter",
+  "description": "Find public photo spots and places to visit around a travel destination.",
+  "publisher": "BrodaNoel",
+  "website": "https://getnofilter.com/",
+  "repository": "https://github.com/BrodaNoel/nofilter-mcp",
+  "url": "https://getnofilter.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Microsoft Sentinel",
+  "description": "Look into security incidents and alerts in Microsoft Sentinel. Needs an app in Microsoft Entra.",
+  "publisher": "Microsoft",
+  "website": "https://www.microsoft.com/security/business/siem-and-xdr/microsoft-sentinel",
+  "url": "https://sentinel.microsoft.com/mcp/triage",
+  "category": "security",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "monitoring, observability"
+}

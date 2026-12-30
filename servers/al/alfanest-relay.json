@@ -1,0 +1,11 @@
+{
+  "name": "AlfaNest Relay",
+  "description": "Pass events between agents with locks and approvals over a hosted message bus.",
+  "publisher": "alfanestlabs",
+  "website": "https://relay.alfanestlabs.com/",
+  "repository": "https://github.com/alfanestlabs/alfanest-relay",
+  "url": "https://relay.alfanestlabs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

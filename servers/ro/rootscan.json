@@ -1,0 +1,12 @@
+{
+  "name": "Rootscan",
+  "description": "Scan a website for security gaps for free, with proof and a way to close each one.",
+  "publisher": "Rootscan",
+  "website": "https://rootscan.ai/",
+  "repository": "https://github.com/saahilgoel/rootscan-mcp",
+  "url": "https://mcp.rootscan.ai/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Rootscan free website security check. Free passive website security scan; pentest handoff needs ownership verification. No key."
+}

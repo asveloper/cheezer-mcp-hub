@@ -1,0 +1,12 @@
+{
+  "name": "NexusTrade",
+  "description": "Research, backtest and copy trading strategies in NexusTrade.",
+  "publisher": "NexusTrade",
+  "website": "https://nexustrade.io/developers",
+  "repository": "https://github.com/austin-starks/nexustrade-ts",
+  "url": "https://nexustrade.io/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NexusTrade Financial MCP. Quant research, backtesting, marketplace subscriptions, editable forks, copy trading, and execution."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Kova",
+  "description": "Saves a declared investment strategy so any agent can check a portfolio against it.",
+  "publisher": "kovatools",
+  "website": "https://kovatools.com/agents",
+  "repository": "https://github.com/kovatools/kova-agent-plugin",
+  "url": "https://kovatools.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

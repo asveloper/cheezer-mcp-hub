@@ -1,0 +1,12 @@
+{
+  "name": "Blazium Games Developer",
+  "description": "Publish your games on Blazium Games: store pages, builds, crash reports, keys and payouts.",
+  "publisher": "Blazium Games",
+  "website": "https://docs.blazium.games/",
+  "repository": "https://github.com/blazium-games/games_docs",
+  "url": "https://mcp.blazium.games/developer",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Blazium Games. Publish and run games: store pages, builds, crash reports, analytics, keys and payouts."
+}

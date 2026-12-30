@@ -1,0 +1,11 @@
+{
+  "name": "Multi Drive",
+  "description": "Every Google Drive, OneDrive and Dropbox account: find, read, move and rename files.",
+  "publisher": "lumman-lab",
+  "website": "https://lumman.co/",
+  "repository": "https://github.com/lumman-lab/multi-drive",
+  "url": "https://drive.lumman.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

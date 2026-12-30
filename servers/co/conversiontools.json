@@ -1,0 +1,10 @@
+{
+  "name": "Conversiontools",
+  "description": "Convert 140+ file formats - documents, data (JSON, CSV, XML, Parquet), images, audio, video, e-books, OCR, AI extraction, text-to-speech, speech-to-text, subtitles (SRT, VTT, ASS), and more.",
+  "publisher": "Conversiontools",
+  "repository": "https://github.com/conversiontools/gemini-extension",
+  "url": "https://mcp.conversiontools.io/mcp?toolsets=all",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 3
+}

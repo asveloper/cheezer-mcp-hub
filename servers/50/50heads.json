@@ -1,0 +1,12 @@
+{
+  "name": "50heads",
+  "description": "Ask fifty real people one short question on their phones and see what they think, with 50heads.",
+  "publisher": "50heads",
+  "website": "https://50heads.com/agents",
+  "repository": "https://github.com/50heads/mcp",
+  "url": "https://mcp.50heads.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "50heads. Ask fifty verified people a five-second question and see what they think."
+}

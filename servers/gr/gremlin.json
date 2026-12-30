@@ -1,0 +1,11 @@
+{
+  "name": "Gremlin",
+  "description": "Test how your systems cope with failures and see their weak points in Gremlin.",
+  "publisher": "Gremlin",
+  "website": "https://gremlin.com/",
+  "url": "https://mcp.gremlin.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

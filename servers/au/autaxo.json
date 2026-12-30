@@ -1,0 +1,10 @@
+{
+  "name": "Autaxo",
+  "description": "Look after the cars and sales contracts of your car dealership in Germany in Autaxo.",
+  "publisher": "Autaxo",
+  "website": "https://autaxo.de/",
+  "url": "https://mcp.autaxo.de/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

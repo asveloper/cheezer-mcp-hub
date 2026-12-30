@@ -1,0 +1,29 @@
+{
+  "name": "Splunk Cloud",
+  "description": "Search your logs and events in Splunk Cloud. Splunk's MCP Server app has to be installed there.",
+  "publisher": "Splunk",
+  "website": "https://www.splunk.com/",
+  "url": "https://{stack}.splunkcloud.com:8089/services/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "stack",
+      "label": "Splunk stack",
+      "hint": "The first part of your address: acme in acme.splunkcloud.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "Splunk MCP token",
+      "hint": "Made in Splunk's MCP Server app. Port 8089 has to be open for us.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

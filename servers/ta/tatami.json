@@ -1,0 +1,39 @@
+{
+  "name": "Tatami",
+  "description": "See which emails of your company arrive, which bounce and why, in Tatami from Bento.",
+  "publisher": "Bento",
+  "website": "https://tatamimonitor.com/",
+  "url": "https://mcp.tatamimonitor.com/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Tatami API key",
+      "hint": "In Tatami under Developers, MCP server, Create API key.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "team_id",
+      "label": "Team ID",
+      "hint": "The number of your team, on the same page.",
+      "secret": false,
+      "in": "header",
+      "header": "X-Tatami-Team-Id",
+      "template": "{value}"
+    },
+    {
+      "id": "project_id",
+      "label": "Project ID",
+      "hint": "The number of your project, on the same page.",
+      "secret": false,
+      "in": "header",
+      "header": "X-Tatami-Project-Id",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

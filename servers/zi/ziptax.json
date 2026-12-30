@@ -1,0 +1,24 @@
+{
+  "name": "Ziptax",
+  "description": "Look up the sales tax that holds at an address in the U.S. or Canada.",
+  "publisher": "Ziptax",
+  "website": "https://docs.zip.tax/",
+  "repository": "https://github.com/ZipTax/ziptax-mcp",
+  "url": "https://mcp.zip-tax.com/",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Ziptax API key",
+      "hint": "Your Ziptax API key. Get a free key at platform.zip.tax.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Ziptax Sales Tax API. Real-time US and Canadian sales and use tax rates by address or geo coordinates."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Posty",
+  "description": "Write, schedule and publish posts to 20 social platforms, from Facebook and Instagram to TikTok.",
+  "publisher": "norbertlevente",
+  "website": "https://posty.hu/",
+  "repository": "https://github.com/norbertlevente/posty-gemini",
+  "url": "https://api.posty.hu/mcp-oauth",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

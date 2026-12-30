@@ -1,0 +1,11 @@
+{
+  "name": "CoinFello",
+  "description": "Read a crypto wallet and swap, bridge, send, earn and automate onchain, inside a daily limit.",
+  "publisher": "CoinFello",
+  "website": "https://docs.coinfello.com/",
+  "repository": "https://github.com/CoinFello/coinfello",
+  "url": "https://app.coinfello.com/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Traktrain",
+  "description": "Sell the beats you make for rappers and singers on Traktrain and follow sales and members.",
+  "publisher": "Traktrain",
+  "website": "https://traktrain.com/",
+  "repository": "https://github.com/traktrain/traktrain-agent",
+  "url": "https://traktrain.com/mcp/v1",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Traktrain MCP. 0%-fee beat store, 1080p 3D music videos for YouTube & Shorts, memberships & live sales analytics."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Investtech",
+  "description": "See your portfolio, watchlists and chart analysis of shares in Investtech, from Norway.",
+  "publisher": "Investtech",
+  "website": "https://investtech.com/",
+  "url": "https://mcp.investtech.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

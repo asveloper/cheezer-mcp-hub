@@ -1,0 +1,24 @@
+{
+  "name": "Holdings",
+  "description": "Write invoices to customers and get paid by card or U.S. bank transfer with Holdings.",
+  "publisher": "Holdings",
+  "website": "https://getholdings.com/invoicing",
+  "repository": "https://github.com/holdings-io/workspace",
+  "url": "https://mcp.getholdings.com/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Holdings API key",
+      "hint": "Create a free key in your Holdings workspace under Settings → API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Holdings. Let your AI send invoices and take payment — card or ACH. Free."
+}

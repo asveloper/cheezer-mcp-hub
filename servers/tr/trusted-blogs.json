@@ -1,0 +1,12 @@
+{
+  "name": "trusted blogs",
+  "description": "Find blogs for sponsored posts by topic and language on the German market trusted blogs.",
+  "publisher": "trusted blogs",
+  "website": "https://trusted-blogs.com/",
+  "url": "https://api.trusted-blogs.com/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Find vetted blogs for sponsored posts and link building, with topics and SEO metrics. Read-only."
+}

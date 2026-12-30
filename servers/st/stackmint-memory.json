@@ -1,0 +1,11 @@
+{
+  "name": "Stackmint Memory",
+  "description": "Shared, source-backed team memory, with OAuth Spaces and human sign-off.",
+  "publisher": "stackmint-ai",
+  "website": "https://stackmint.ai/en/memory",
+  "repository": "https://github.com/stackmint-ai/stackmint-memory-mcp",
+  "url": "https://mcp-memory.stackmint.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

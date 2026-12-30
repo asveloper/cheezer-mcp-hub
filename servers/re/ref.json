@@ -1,0 +1,25 @@
+{
+  "name": "Ref.tools",
+  "description": "Search public docs and your own private docs and get only the part you need with Ref.",
+  "publisher": "Ref",
+  "website": "https://ref.tools/",
+  "repository": "https://github.com/ref-tools/ref-tools-mcp",
+  "url": "https://api.ref.tools/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Ref.tools API key",
+      "hint": "API key for authentication.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Ref-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Token-efficient search for coding agents over public and private documentation."
+}

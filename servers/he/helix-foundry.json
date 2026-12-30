@@ -1,0 +1,11 @@
+{
+  "name": "Helix Foundry",
+  "description": "Company context and memory: typed ontology knowledge graph with cited answers.",
+  "publisher": "HelixDB",
+  "website": "https://foundry.helix-db.com/",
+  "repository": "https://github.com/HelixDB/skills",
+  "url": "https://mcp.helix-db.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 9
+}

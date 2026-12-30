@@ -1,0 +1,11 @@
+{
+  "name": "Whichbutton",
+  "description": "Visual feedback you drew on your own site, for your coding agent to fix and resolve.",
+  "publisher": "Fazalkadivar21",
+  "website": "https://www.whichbutton.xyz/",
+  "repository": "https://github.com/Fazalkadivar21/whichbutton-plugin",
+  "url": "https://app.whichbutton.xyz/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

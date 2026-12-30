@@ -1,0 +1,10 @@
+{
+  "name": "Dashplan",
+  "description": "Look after the clients of your financial advice firm in Dashplan, from Brazil.",
+  "publisher": "Dashplan",
+  "website": "https://dashplan.com.br/",
+  "url": "https://mcp.dashplan.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "invideo",
+  "description": "Make and edit videos on a timeline: generate, cut, caption, color and export in invideo.",
+  "publisher": "InVideo",
+  "website": "https://invideo.io/",
+  "repository": "https://github.com/invideoio/skills",
+  "url": "https://mcp.invideo.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "invideo. Make and edit videos on a real timeline: generate media, cut, caption, color and export."
+}

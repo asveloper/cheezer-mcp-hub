@@ -1,0 +1,11 @@
+{
+  "name": "PulseGuard",
+  "description": "Edge prompt-injection & secret firewall, BM25 token compressor & loop/outage circuit breaker.",
+  "publisher": "quorumpulse",
+  "website": "https://quorumpulse.com/",
+  "repository": "https://github.com/quorumpulse/mcp",
+  "url": "https://quorumpulse.com/guard/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

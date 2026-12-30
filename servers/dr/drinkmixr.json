@@ -1,0 +1,24 @@
+{
+  "name": "DrinkMixr",
+  "description": "Search over 500 cocktails and see which you can mix from what you have at home.",
+  "publisher": "DrinkMixr",
+  "website": "https://drinkmixr.app/",
+  "repository": "https://github.com/BGreezy/Bartender-App",
+  "url": "https://drinkmixr.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DrinkMixr API key",
+      "hint": "For the 3 read tools (search_catalog, get_recipe, cabinet_match). Required for bartender_chat, generate_image, save_drink, list_saved. Free key from drinkmixr.app/account -> Connect your AI.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "DrinkMixr MCP. Your AI bartender: search 500+ cocktails, match your cabinet, invent drinks, save favorites."
+}

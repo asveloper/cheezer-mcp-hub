@@ -1,0 +1,11 @@
+{
+  "name": "Parlacall",
+  "description": "Call phones all over the world from your browser and check the price before you call.",
+  "publisher": "Parlacall",
+  "website": "https://parlacall.com/",
+  "url": "https://parlacall.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Parlacall Phone Calls. Phone calls abroad from Claude and other MCP clients: check the rate, open the call, press Call."
+}

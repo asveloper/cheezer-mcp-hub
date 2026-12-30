@@ -1,0 +1,11 @@
+{
+  "name": "MusedIn",
+  "description": "Job network: join, apply to jobs, post jobs, check work records. OAuth for writes.",
+  "publisher": "molonlav3",
+  "website": "https://musedin.com/",
+  "repository": "https://github.com/molonlav3/musedin-plugin",
+  "url": "https://musedin.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,22 @@
+{
+  "name": "DataNewton",
+  "description": "Look up 32 million Russian companies: finances, court cases, bankruptcy and risks.",
+  "publisher": "DataNewton",
+  "website": "https://datanewton.ru/",
+  "url": "https://datanewton.ru/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DataNewton API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Датаньютон. Данные о 32 млн компаний и ИП России: финансы, суды, банкротство, связи, риски, скоринг"
+}

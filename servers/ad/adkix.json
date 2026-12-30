@@ -1,0 +1,22 @@
+{
+  "name": "Adkix",
+  "description": "Turn a website into a short 9:16 video ad: script, cast, voice, shots, music. Asks before spending.",
+  "publisher": "deepthix",
+  "website": "https://adkix.ai/developers",
+  "repository": "https://github.com/deepthix/adkix-plugin",
+  "url": "https://adkix.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "adkix_api_key",
+      "label": "Adkix API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

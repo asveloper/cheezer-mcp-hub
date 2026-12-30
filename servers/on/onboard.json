@@ -1,0 +1,13 @@
+{
+  "name": "Onboard",
+  "description": "Follow how new customers get started with your product in Onboard, with plans and tasks.",
+  "publisher": "Onboard",
+  "website": "https://docs.onboard.io/",
+  "repository": "https://github.com/viaonboard/onboard-platform",
+  "url": "https://rest.onboard.io/mcp/rpc",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Onboard. Your AI copilot for customer onboarding — projects, KPIs, tasks, and safe writes."
+}

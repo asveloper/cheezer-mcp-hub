@@ -1,0 +1,10 @@
+{
+  "name": "Moonvers",
+  "description": "Deploy and run AI-built apps on Moonvers: hosting, PostgreSQL, domains, rollbacks, analytics.",
+  "publisher": "Moonvers",
+  "repository": "https://github.com/moonvers/moonvers-skill",
+  "url": "https://mcp.moonvers.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

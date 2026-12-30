@@ -1,0 +1,23 @@
+{
+  "name": "FilexFlow",
+  "description": "File, image and video jobs: OCR, statements to Excel, memory, short videos, visas.",
+  "publisher": "FilexFlowIt",
+  "website": "https://filexflow.com/",
+  "repository": "https://github.com/FilexFlowIt/filexflow-mcp",
+  "url": "https://filexflow.com/mcp/",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Agent pass or fxk_... API key. Without it: free uses, then one-click pay links in the answers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

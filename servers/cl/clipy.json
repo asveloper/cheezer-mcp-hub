@@ -1,0 +1,13 @@
+{
+  "name": "Clipy",
+  "description": "Find what was shown and said in your Clipy screen recordings and send them to others.",
+  "publisher": "Clipy",
+  "website": "https://clipy.online/",
+  "repository": "https://github.com/clipy-recorder/clipy-mcp",
+  "url": "https://clipy.online/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Clipy. Screen recording MCP server: search, read and send Clipy recordings, transcripts and key moments."
+}

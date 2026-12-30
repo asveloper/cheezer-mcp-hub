@@ -1,0 +1,11 @@
+{
+  "name": "RestoSignals",
+  "description": "US restaurants and bars 1-6 months before opening, scored, with owner contact; license lookup.",
+  "publisher": "paperandbeyond23-gif",
+  "website": "https://restosignals.com/",
+  "repository": "https://github.com/paperandbeyond23-gif/restosignals-mcp",
+  "url": "https://api.restosignals.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

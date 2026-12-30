@@ -1,0 +1,12 @@
+{
+  "name": "BumiAtlas Austria",
+  "description": "Look up a plot of land in Austria by its number or place and see how it is used.",
+  "publisher": "BumiAtlas",
+  "website": "https://bumiatlas.com/",
+  "repository": "https://github.com/BumiAtlas/austria-cadastral-parcels-mcp",
+  "url": "https://bumiatlas.com/mcp/austria",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Austria Cadastral Parcels (BEV Kataster · Grundstücke). Austrian BEV cadastral parcels by KG and Grundstücksnummer or coordinates, with land uses."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "SocialClaw",
+  "description": "Plan posts for 11 networks in SocialClaw, send them out and see whether they arrived.",
+  "publisher": "SocialClaw",
+  "website": "https://getsocialclaw.com/",
+  "repository": "https://github.com/ndesv21/socialclaw",
+  "url": "https://getsocialclaw.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SocialClaw API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Connect any AI agent to 11+ social platforms: schedule, publish & track posts via hosted MCP."
+}

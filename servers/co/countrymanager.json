@@ -1,0 +1,11 @@
+{
+  "name": "countrymanager",
+  "description": "Read the App Store and Google Play reviews of your app by country and draft replies to them.",
+  "publisher": "countrymanager",
+  "website": "https://countrymanager.app/",
+  "url": "https://countrymanager.app/api/loc/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "countrymanager. App Store and Google Play reviews by country: themes, ratings and reply drafts in their language."
+}

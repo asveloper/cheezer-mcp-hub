@@ -1,0 +1,12 @@
+{
+  "name": "APILayer",
+  "description": "Get data such as exchange rates, flights and IP locations for your own app from APILayer.",
+  "publisher": "APILayer",
+  "website": "https://apilayer.com/",
+  "url": "https://mcp.apilayer.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

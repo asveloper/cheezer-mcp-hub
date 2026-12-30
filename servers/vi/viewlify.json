@@ -1,0 +1,24 @@
+{
+  "name": "Viewlify",
+  "description": "Find TikTok videos in your field that did far better than usual, and hashtags on the rise.",
+  "publisher": "Viewlify",
+  "website": "https://viewlify.app/tiktok-data-api",
+  "repository": "https://github.com/benjaminb10/viewlify-mcp",
+  "url": "https://viewlify.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Viewlify API key",
+      "hint": "Key from viewlify.app Settings API & MCP. Without it, the public tools return a 5-result preview.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Viewlify. TikTok videos that beat their creator's usual views, trends, hashtags and sounds by niche."
+}

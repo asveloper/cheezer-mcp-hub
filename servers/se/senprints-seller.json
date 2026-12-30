@@ -1,0 +1,11 @@
+{
+  "name": "SenPrints Seller",
+  "description": "Follow sales, orders and campaigns of your print shop on SenPrints.",
+  "publisher": "SenPrints",
+  "website": "https://mcp.senprints.com/",
+  "url": "https://api.senprints.com/mcp/seller",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SenPrints Seller Connector. Review POD sales, track orders, and manage campaigns for your own SenPrints seller account.. e-commerce, ecommerce, online store"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Campaignly",
+  "description": "Plan and start ads for a local business on Google, Meta and LinkedIn and see what they bring.",
+  "publisher": "Campaignly",
+  "website": "https://campaignly.net/",
+  "repository": "https://github.com/krisclaudegit/campaignly-mcp",
+  "url": "https://campaignly.net/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Campaignly. Plan, launch and report on local marketing campaigns across Google, Meta and LinkedIn."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FactoryFix",
+  "description": "Find workers for factories and trades, post jobs and write to candidates with FactoryFix.",
+  "publisher": "FactoryFix",
+  "website": "https://factoryfix.com/",
+  "url": "https://mcp.factoryfix.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

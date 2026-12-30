@@ -1,0 +1,21 @@
+{
+  "name": "HolyDB",
+  "description": "Look up Mass and confession times in U.S. Catholic churches, saints and papal texts in HolyDB.",
+  "publisher": "HolyDB",
+  "website": "https://holydb.com/",
+  "url": "https://mcp.holydb.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HolyDB API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "US Catholic churches, Mass and Confession times, the liturgical calendar, saints, papal documents."
+}

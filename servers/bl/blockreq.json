@@ -1,0 +1,33 @@
+{
+  "name": "BlockReq",
+  "description": "Read blockchain and wallet data, token trades and BlockReq's docs.",
+  "publisher": "BlockReq",
+  "website": "https://blockreq.com/docs/build/ai-assistants/",
+  "url": "https://mcp.blockreq.com/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "BlockReq API key",
+      "hint": "Uses your own endpoint instead of the public trial.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "data_api_key",
+      "label": "BlockReq Data API key",
+      "hint": "Uses your own limits for data on exchanges and wallets.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Data-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "BlockReq. Read-only BlockReq docs, EVM JSON-RPC, and on-chain DEX and wallet data"
+}

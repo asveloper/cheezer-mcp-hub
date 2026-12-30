@@ -1,0 +1,27 @@
+{
+  "name": "certXiv",
+  "description": "Search and read certXiv articles and check reference lists for citations that do not exist.",
+  "publisher": "tommac",
+  "website": "https://certxiv.org/",
+  "repository": "https://github.com/tommac/certxiv-mcp",
+  "url": "https://certxiv.org/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": [
+    "search_papers",
+    "get_paper",
+    "read_paper",
+    "get_claim_evidence",
+    "get_verification_job",
+    "list_challenges",
+    "check_citations",
+    "cite_paper",
+    "search_passages",
+    "get_review_rubric",
+    "submission_guide",
+    "list_peer_reviews",
+    "search",
+    "fetch"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Keepa",
+  "description": "Look up how the price of a product on Amazon has changed, with Keepa.",
+  "publisher": "Keepa",
+  "website": "https://keepa.com/",
+  "url": "https://keepa.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

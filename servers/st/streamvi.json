@@ -1,0 +1,10 @@
+{
+  "name": "StreamVi",
+  "description": "Stream to YouTube, VK and Twitch at the same time, follow the chat and see figures in StreamVi.",
+  "publisher": "StreamVi",
+  "website": "https://streamvi.io/",
+  "url": "https://mcp.streamvi.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

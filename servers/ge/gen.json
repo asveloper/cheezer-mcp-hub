@@ -1,0 +1,11 @@
+{
+  "name": "GEN",
+  "description": "Create and edit AI videos and ads and publish them to social media.",
+  "publisher": "poweredbyGEN",
+  "website": "https://gen.pro/docs",
+  "repository": "https://github.com/poweredbyGEN/gen-gemini-extension",
+  "url": "https://mcp.gen.pro",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

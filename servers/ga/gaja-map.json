@@ -1,0 +1,23 @@
+{
+  "name": "Gaja Map",
+  "description": "Find places and ways without stairs in South Korea, with buses and trains in real time.",
+  "publisher": "Gaja Map",
+  "website": "https://gajamap.com/developers/",
+  "url": "https://api.gajamap.com/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Gaja Map API key",
+      "hint": "Works without a key, with a daily limit; for more (free keys at gajamap.com/developers)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Gaja Map (가자맵): Korea places and transit. Korea places, addresses, transit directions, live arrivals, and step-free routes from open data."
+}

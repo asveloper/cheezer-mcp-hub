@@ -1,0 +1,10 @@
+{
+  "name": "SpotPay",
+  "description": "Look after your wallet and card at SpotPay, for sending money at home and abroad.",
+  "publisher": "SpotPay",
+  "website": "https://spotpay.ai/",
+  "url": "https://mcp.spotpay.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

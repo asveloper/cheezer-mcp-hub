@@ -1,0 +1,22 @@
+{
+  "name": "Lika Rika",
+  "description": "Look after the shared money of a couple: spending, budgets and savings, in Lika Rika from Sweden.",
+  "publisher": "Lika Rika",
+  "website": "https://likarika.se/",
+  "url": "https://mcp.likarika.se/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Lika Rika API key",
+      "hint": "Token with API key from Settings API Keys at likarika.se.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Lika Rika. Manage shared household finances for two people - expenses, budgets, savings, and settlements."
+}

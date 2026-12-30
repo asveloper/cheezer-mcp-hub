@@ -1,0 +1,11 @@
+{
+  "name": "Flaim Fantasy",
+  "description": "Fantasy analysis for your ESPN, Yahoo, and Sleeper leagues. Reads your leagues, never changes them.",
+  "publisher": "internet-dot",
+  "website": "https://flaim.app/",
+  "repository": "https://github.com/internet-dot/flaim",
+  "url": "https://api.flaim.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

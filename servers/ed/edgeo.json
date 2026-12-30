@@ -1,0 +1,78 @@
+{
+  "name": "EdGEO",
+  "description": "Audit a page for search engines and AI search, with the evidence for each finding.",
+  "publisher": "edgarcia-id",
+  "repository": "https://github.com/edgarcia-id/edgeo",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "gemini_api_key",
+      "label": "Gemini API key",
+      "hint": "Only to test how Gemini answers. At aistudio.google.com.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GEMINI_API_KEY"
+    }
+  ],
+  "stars": 2,
+  "excludeTools": ["edgeo_search_console_sites", "edgeo_search_console_query"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "edgeo-mcp",
+      "version": "0.1.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "edgeo-mcp",
+    "args": ["serve"],
+    "env": {},
+    "lives": false,
+    "bytes": 32112640
+  },
+  "tools": [
+    {
+      "name": "edgeo_audit_page",
+      "title": "Audit a public webpage",
+      "description": "Fetch and audit one public HTTP/HTTPS HTML page for observable technical SEO and page-structure signals. Does not render JavaScript, measure Core Web Vitals, or verify search indexing.",
+      "readOnly": true
+    },
+    {
+      "name": "edgeo_crawl_site",
+      "title": "Crawl and audit a public site",
+      "description": "Run a bounded same-host HTML crawl seeded from the start URL and same-host sitemap URLs. Defaults to 50 attempted URLs and accepts up to 200. Preserves trailing slashes when requesting URLs, reads…",
+      "readOnly": true
+    },
+    {
+      "name": "edgeo_analyze_visibility",
+      "title": "Analyze supplied AI answers",
+      "description": "Analyze caller-supplied answers with transparent brand alias and citation checks. Keeps prompt types and failures separate; does not call models or automatically label recommendations.",
+      "readOnly": true
+    },
+    {
+      "name": "edgeo_compare_visibility_runs",
+      "title": "Compare two sets of supplied AI answers",
+      "description": "Compare complete answers only when the normalized prompt and recorded source, provider, model, surface, locale, search mode, and prompt type match. Returns paired mention and citation changes with…",
+      "readOnly": true
+    },
+    {
+      "name": "edgeo_summarize_search_console",
+      "title": "Summarize supplied Search Console rows",
+      "description": "Summarize user-supplied Search Console rows by provided feature label, including clicks, impressions, CTR, and impression-weighted average position. Does not connect to Google or infer an AI feature…",
+      "readOnly": true
+    },
+    {
+      "name": "edgeo_import_search_console_csv",
+      "title": "Import a Search Console CSV locally",
+      "description": "Parse a user-provided CSV or TSV export in memory, recognize common English and Indonesian Search Console headers, and return a transparent summary. The file contents are not uploaded or persisted by…",
+      "readOnly": true
+    },
+    {
+      "name": "edgeo_query_model",
+      "title": "Collect one AI model answer",
+      "description": "Send one prompt to a configured local Ollama model or, with explicit consent and GEMINI_API_KEY configured, Google Gemini API. Returns an observation ready for EdGEO visibility analysis. Provider API…",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LangWatch",
+  "description": "Look into the model calls of your app, test them and see what they cost in LangWatch.",
+  "publisher": "LangWatch",
+  "website": "https://langwatch.ai/",
+  "url": "https://app.langwatch.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

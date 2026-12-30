@@ -1,0 +1,11 @@
+{
+  "name": "Kreatix",
+  "description": "Social media scheduler, many accounts on 16 networks: Instagram, TikTok, YouTube, Facebook, X.",
+  "publisher": "abrahimceylan",
+  "website": "https://kreatix.cc/ai-agents/",
+  "repository": "https://github.com/abrahimceylan/kreatix-mcp",
+  "url": "https://api.kreatix.cc/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Younesa",
+  "description": "US company data from SEC filings: statements, filings, insiders, 13F. Sourced, never a verdict.",
+  "publisher": "BeyondNoww",
+  "website": "https://younesa.com/",
+  "repository": "https://github.com/BeyondNoww/younesa-us-stock-data",
+  "url": "https://mcp.younesa.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

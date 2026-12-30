@@ -1,0 +1,11 @@
+{
+  "name": "GetMovely",
+  "description": "UK house prices and homes for sale: Land Registry sold prices, EPC, price estimates, stamp duty.",
+  "publisher": "PlalalaDa",
+  "website": "https://getmovely.co.uk/",
+  "repository": "https://github.com/PlalalaDa/getmovely-mcp",
+  "url": "https://getmovely.co.uk/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

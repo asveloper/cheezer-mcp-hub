@@ -1,0 +1,12 @@
+{
+  "name": "Field Ascend",
+  "description": "Look after jobs, customers, equipment and bills of your field service firm in Field Ascend.",
+  "publisher": "Field Ascend",
+  "website": "https://field-ascend.com/",
+  "repository": "https://github.com/field-ascend-dev/field-ascend-mcp",
+  "url": "https://mcp.field-ascend.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Field Ascend. Field service management: jobs, customers, sites, equipment, quotes, invoices, PPM and schedules."
+}

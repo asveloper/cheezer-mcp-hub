@@ -1,0 +1,30 @@
+{
+  "name": "mediarithmics",
+  "description": "See and build the audiences your company keeps in mediarithmics and where they are sent.",
+  "publisher": "mediarithmics",
+  "website": "https://www.mediarithmics.com/",
+  "url": "https://mcp.mediarithmics.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "mediarithmics API token",
+      "hint": "In Navigator under Settings, My Account, API Tokens, or for a service account under Organisation, API Authentication.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "{value}"
+    },
+    {
+      "id": "organisation_id",
+      "label": "Organisation ID",
+      "hint": "The ID of the organisation in mediarithmics that you want to work on.",
+      "secret": false,
+      "in": "header",
+      "header": "X-Mics-Organisation-Id",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

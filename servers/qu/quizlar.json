@@ -1,0 +1,11 @@
+{
+  "name": "Quizlar",
+  "description": "Learn a topic by voice with a study plan and cards that come back in Quizlar.",
+  "publisher": "Quizlar",
+  "website": "https://quizlar.app/",
+  "url": "https://mcp.quizlar.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Quizlar — voice-powered AI flashcards with spaced repetition. Voice-led, FSRS-scheduled flashcards from YouTube, PDFs, web, or text. Auto-graded quizzes."
+}

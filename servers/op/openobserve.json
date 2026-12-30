@@ -1,0 +1,12 @@
+{
+  "name": "OpenObserve",
+  "description": "Search the logs, metrics and traces of your systems in OpenObserve.",
+  "publisher": "OpenObserve",
+  "website": "https://openobserve.ai/",
+  "url": "https://cloud.openobserve.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "monitoring, observability"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Voicify",
+  "description": "Look after the voice assistant that takes calls for your restaurant, hotel or clinic in Voicify.",
+  "publisher": "Voicify",
+  "website": "https://voicify.com/",
+  "url": "https://mcp.voicify.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

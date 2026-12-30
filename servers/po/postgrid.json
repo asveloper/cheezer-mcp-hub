@@ -1,0 +1,11 @@
+{
+  "name": "PostGrid",
+  "description": "Send letters to your customers by post and check their addresses with PostGrid.",
+  "publisher": "PostGrid",
+  "website": "https://postgrid.com/",
+  "url": "https://mcp.postgrid.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Playgama",
+  "description": "Manage your HTML5 games, their builds, leaderboards and statistics on Playgama.",
+  "publisher": "Playgama",
+  "website": "https://playgama.com/",
+  "repository": "https://github.com/Playgama/developer-cabinet-mcp",
+  "url": "https://developer.playgama.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Playgama Developer Console. Manage Playgama HTML5 games, builds, telemetry, leaderboards, qualification, and catalog updates."
+}

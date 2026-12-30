@@ -1,0 +1,10 @@
+{
+  "name": "Stereolabs Docs",
+  "description": "Learn how to use the ZED cameras of Stereolabs, which see in 3D, and their SDK.",
+  "publisher": "Stereolabs",
+  "website": "https://stereolabs.com/",
+  "url": "https://docs.stereolabs.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

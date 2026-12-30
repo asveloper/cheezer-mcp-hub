@@ -1,0 +1,12 @@
+{
+  "name": "Algolia",
+  "description": "Look into the indexes, searches and analytics of your Algolia account.",
+  "publisher": "Algolia",
+  "website": "https://www.algolia.com/",
+  "url": "https://mcp.algolia.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Algolia Productivity. Connect LLM tools to your Algolia account with user-scoped access for internal workflows."
+}

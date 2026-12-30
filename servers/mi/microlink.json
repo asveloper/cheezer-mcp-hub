@@ -1,0 +1,13 @@
+{
+  "name": "Microlink",
+  "description": "Turn a web page into a screenshot, PDF, Markdown or structured data.",
+  "publisher": "Microlink",
+  "website": "https://microlink.io/",
+  "repository": "https://github.com/microlinkhq/microlink",
+  "url": "https://mcp.microlink.io",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Microlink. Screenshots, PDFs, Markdown, metadata and structured data from any public URL."
+}

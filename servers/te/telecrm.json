@@ -1,0 +1,11 @@
+{
+  "name": "telecrm",
+  "description": "Keep track of leads, sales calls and follow-ups of your team in telecrm, from India.",
+  "publisher": "telecrm",
+  "website": "https://telecrm.in/",
+  "url": "https://mcp.telecrm.in/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

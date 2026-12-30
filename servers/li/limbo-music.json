@@ -1,0 +1,10 @@
+{
+  "name": "Limbo Music",
+  "description": "Work with the releases and royalties of your music label at Limbo Music.",
+  "publisher": "Limbo Music",
+  "website": "https://limbomusic.com/",
+  "url": "https://mcp.limbomusic.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

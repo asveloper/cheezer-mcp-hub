@@ -1,0 +1,13 @@
+{
+  "name": "Snapshot",
+  "description": "Read proposals and vote in crypto communities on the voting platform Snapshot.",
+  "publisher": "Snapshot",
+  "website": "https://docs.snapshot.box/",
+  "repository": "https://github.com/snapshot-labs/sx-monorepo",
+  "url": "https://mcp.snapshot.box",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Snapshot. Query Snapshot governance data, and vote, propose or follow spaces for the user."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NetAPI",
+  "description": "Look up registered domain names, new ones and the ranks of websites with NetAPI.",
+  "publisher": "NetAPI",
+  "website": "https://netapi.com/",
+  "repository": "https://github.com/coderockers/netapi-mcp",
+  "url": "https://mcp.netapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NetAPI. Domain data: Top 1M domain ranks, compromised checks, new domain search, registered domain lists."
+}

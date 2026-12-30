@@ -1,0 +1,11 @@
+{
+  "name": "Haskimail",
+  "description": "Send e-mails from your app and see whether they arrive with Haskimail.",
+  "publisher": "Haskimail",
+  "website": "https://haskimail.ru/",
+  "url": "https://mcp.haskimail.ru/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Haskimail. Transactional email from your AI assistant: send, templates, delivery, bounces, stats."
+}

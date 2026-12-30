@@ -1,0 +1,23 @@
+{
+  "name": "Apex Flow Web Scraper",
+  "description": "Scrape, crawl, map and search public pages. Try Markdown scraping, mapping and search without a key.",
+  "publisher": "Apexflowlabsllc",
+  "website": "https://webscraper.apexflowlabs.com/",
+  "repository": "https://github.com/Apexflowlabsllc/apex-flow-web-scraper",
+  "url": "https://webscraper.apexflowlabs.com/v1/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "For scrape, map and web search.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

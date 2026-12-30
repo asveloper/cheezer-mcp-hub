@@ -1,0 +1,12 @@
+{
+  "name": "Comfy Cloud",
+  "description": "Run ComfyUI workflows for images, video and audio on Comfy Cloud's GPUs.",
+  "publisher": "Comfy Org",
+  "website": "https://docs.comfy.org/",
+  "url": "https://cloud.comfy.org/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Comfy Cloud. Generate images, video and audio on Comfy Cloud's hosted GPUs. Sign in with your Comfy account."
+}

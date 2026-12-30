@@ -1,0 +1,11 @@
+{
+  "name": "HubPolítico",
+  "description": "Look up data on Brazilian elections and lawmaking on HubPolítico.",
+  "publisher": "HubPolítico",
+  "website": "https://hubpolitico.com.br/",
+  "url": "https://api.hubpolitico.com.br/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "HubPolítico. Brazilian election and legislative data (MCP Político, MCP Legislativo) for Claude and ChatGPT."
+}

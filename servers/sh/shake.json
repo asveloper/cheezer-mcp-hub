@@ -1,0 +1,11 @@
+{
+  "name": "Shake",
+  "description": "Look up the bugs and crashes that users report from your app with Shake.",
+  "publisher": "Shake",
+  "website": "https://shakebugs.com/",
+  "url": "https://mcp.shakebugs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

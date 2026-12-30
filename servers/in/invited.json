@@ -1,0 +1,11 @@
+{
+  "name": "Invited",
+  "description": "Your AI profile for every AI assistant. Each one answers from the facts you choose to share.",
+  "publisher": "Invited",
+  "website": "https://invited.you/",
+  "repository": "https://github.com/invited-labs/invited-mcp",
+  "url": "https://invited.you/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 7
+}

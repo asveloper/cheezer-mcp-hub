@@ -1,0 +1,13 @@
+{
+  "name": "Bugasura",
+  "description": "Keep track of bugs, test runs and requirements of your software in Bugasura.",
+  "publisher": "Bugasura",
+  "website": "https://bugasura.io/",
+  "repository": "https://github.com/Bugasura/bugasura-mcp-server",
+  "url": "https://mcp.bugasura.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Bugasura. Bug tracking and test management: issues, test cases, sprints, runs, requirements and KB."
+}

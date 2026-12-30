@@ -1,0 +1,10 @@
+{
+  "name": "VerificarEmails",
+  "description": "Check email addresses, phone numbers, names and postal addresses with VerificarEmails, from Spain.",
+  "publisher": "VerificarEmails",
+  "website": "https://verificaremails.com/",
+  "url": "https://mcp.verificaremails.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

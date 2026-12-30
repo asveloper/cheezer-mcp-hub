@@ -1,0 +1,10 @@
+{
+  "name": "Voiser",
+  "description": "Turn text into speech, write down recordings and dub videos with Voiser, from Turkey.",
+  "publisher": "Voiser",
+  "website": "https://voiser.ai/",
+  "url": "https://mcp.voiser.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

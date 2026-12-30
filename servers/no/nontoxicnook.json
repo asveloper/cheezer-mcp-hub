@@ -1,0 +1,11 @@
+{
+  "name": "nontoxicnook",
+  "description": "Find home and baby products checked for harmful substances. It only reads.",
+  "publisher": "nontoxicnook",
+  "website": "https://nontoxicnook.com/connect",
+  "url": "https://api.nontoxicnook.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Read-only tools over an independently vetted catalog of non-toxic home and baby products."
+}

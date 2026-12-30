@@ -1,0 +1,11 @@
+{
+  "name": "Workato",
+  "description": "Build, run and check automations between your company's apps in Workato.",
+  "publisher": "Workato",
+  "website": "https://workato.com/",
+  "url": "https://app.workato.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

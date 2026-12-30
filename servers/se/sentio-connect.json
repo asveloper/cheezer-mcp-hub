@@ -1,0 +1,12 @@
+{
+  "name": "Sentio Connect",
+  "description": "Track public wallets: token balances, prices, portfolio value, DeFi positions and holding history.",
+  "publisher": "sentioxyz",
+  "website": "https://connect.sentio.xyz/",
+  "repository": "https://github.com/sentioxyz/sentio-connect",
+  "url": "https://connect.sentio.xyz/v1/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["sentio"],
+  "stars": 0
+}

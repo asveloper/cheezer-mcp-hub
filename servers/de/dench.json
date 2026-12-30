@@ -1,0 +1,10 @@
+{
+  "name": "Dench",
+  "description": "Connect Dench, the AI revenue engine and CRM, so your agent can find leads, run outreach, and manage your pipeline.",
+  "publisher": "Dench",
+  "repository": "https://github.com/DenchHQ/dench-plugins",
+  "url": "https://mcp.dench.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

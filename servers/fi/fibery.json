@@ -1,0 +1,12 @@
+{
+  "name": "Fibery",
+  "description": "Set up and change your team's workspace in Fibery, from roadmaps to customer lists.",
+  "publisher": "Fibery",
+  "website": "https://fibery.com/",
+  "url": "https://mcp.fibery.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Fibery. Official Fibery MCP server: query and update your workspace from any AI client via OAuth."
+}

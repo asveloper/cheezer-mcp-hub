@@ -1,0 +1,10 @@
+{
+  "name": "Line-Up",
+  "description": "Work with the ticket sales of your theater, show or tour in Line-Up.",
+  "publisher": "Line-Up",
+  "website": "https://line-up.tickets/",
+  "url": "https://mcp.line-up.tickets/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Databakkes",
+  "description": "Look up Belgian companies in the official registers and their yearly accounts.",
+  "publisher": "Databakkes",
+  "website": "https://databakkes.be/",
+  "url": "https://mcp.databakkes.be/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Databakkes. Belgian company data from the official registers: KBO, NBB annual accounts and the Staatsblad."
+}

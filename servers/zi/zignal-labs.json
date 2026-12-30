@@ -1,0 +1,11 @@
+{
+  "name": "Zignal Labs",
+  "description": "See what people write online about a topic and get early warnings in Zignal Labs. It only reads.",
+  "publisher": "Zignal Labs",
+  "website": "https://zignallabs.com/",
+  "url": "https://mcp.zignallabs.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Tabi Studio",
+  "description": "Design real garments from words: sewing patterns, fit, sizes, images and rigged 3D clothing.",
+  "publisher": "GravelLabs",
+  "website": "https://www.tabi.sh/developers",
+  "repository": "https://github.com/GravelLabs/tabi-skill",
+  "url": "https://www.tabi.sh/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "tabi_api_key",
+      "label": "Tabi API key",
+      "hint": "A test key is free. Get one here: tabi.sh/developers/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

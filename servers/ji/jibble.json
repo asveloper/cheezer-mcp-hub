@@ -1,0 +1,10 @@
+{
+  "name": "Jibble",
+  "description": "Track time, review timesheets and manage time off, projects and schedules in your Jibble organization.",
+  "publisher": "Jibble-Group",
+  "repository": "https://github.com/Jibble-Group/mcp-server-guide",
+  "url": "https://mcp.jibble.io",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

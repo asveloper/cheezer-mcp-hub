@@ -1,0 +1,10 @@
+{
+  "name": "Lumo",
+  "description": "Write drafts of LINE messages to your customers and see results in Lumo, from Japan.",
+  "publisher": "Lumo",
+  "website": "https://lumo.cx/",
+  "url": "https://mcp.lumo.cx/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

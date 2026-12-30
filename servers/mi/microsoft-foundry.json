@@ -1,0 +1,11 @@
+{
+  "name": "Microsoft Foundry",
+  "description": "Work with models and their deployments in Microsoft Foundry. Needs an app in Microsoft Entra.",
+  "publisher": "Microsoft",
+  "website": "https://azure.microsoft.com/products/ai-foundry",
+  "url": "https://mcp.ai.azure.com",
+  "category": "development",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

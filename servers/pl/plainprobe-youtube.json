@@ -1,0 +1,10 @@
+{
+  "name": "Plainprobe Youtube",
+  "description": "YouTube transcripts: read videos, playlists or channels, find the exact second something is said, and write a digest of a channel's recent videos. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript).",
+  "publisher": "Plainprobe",
+  "repository": "https://github.com/Plainprobe/plainprobe-skills",
+  "url": "https://mcp.apify.com/?tools=plainprobe/youtube-transcript-ai",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

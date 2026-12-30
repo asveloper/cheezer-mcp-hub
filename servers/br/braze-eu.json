@@ -1,0 +1,11 @@
+{
+  "name": "Braze EU",
+  "description": "Look at campaigns, message flows, segments and their results in Braze, for accounts in the EU.",
+  "publisher": "Braze",
+  "website": "https://www.braze.com/",
+  "url": "https://mcp.braze.eu/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Read AI",
+  "description": "Search summaries, transcripts and action items of meetings recorded with Read AI.",
+  "publisher": "Read AI",
+  "website": "https://read.ai/",
+  "url": "https://api.read.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

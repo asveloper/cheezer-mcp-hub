@@ -1,0 +1,10 @@
+{
+  "name": "Licify",
+  "description": "Search and study public tenders in Chile with Licify.",
+  "publisher": "Licify",
+  "website": "https://licify.cl/",
+  "url": "https://mcp.licify.cl/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

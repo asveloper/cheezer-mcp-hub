@@ -1,0 +1,10 @@
+{
+  "name": "cheminfo",
+  "description": "Look up chemicals, predict their spectra and work out solutions with the tools of cheminfo.",
+  "publisher": "cheminfo",
+  "website": "https://cheminfo.org/",
+  "url": "https://mcp.cheminfo.org/v1/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true
+}

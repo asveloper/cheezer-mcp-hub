@@ -1,0 +1,13 @@
+{
+  "name": "Coronium",
+  "description": "Look after your mobile proxies at Coronium: see what is in stock and at what price, test and swap them.",
+  "publisher": "Coronium",
+  "website": "https://www.coronium.io/",
+  "repository": "https://github.com/coroniumio/coronium-proxy-mcp",
+  "url": "https://api.coronium.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Coronium mobile proxies. Manage Coronium 4G/5G mobile proxies: plans, stock, quotes, test, rotate, replace. Buying is opt-in."
+}

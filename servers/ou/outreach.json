@@ -1,0 +1,11 @@
+{
+  "name": "Outreach",
+  "description": "Look up accounts, deals, sequences and calls of your sales team in Outreach.",
+  "publisher": "Outreach",
+  "website": "https://outreach.io/",
+  "url": "https://api.outreach.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

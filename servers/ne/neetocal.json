@@ -1,0 +1,13 @@
+{
+  "name": "NeetoCal",
+  "description": "Book and move meetings in NeetoCal and set when people can reach you by link.",
+  "publisher": "Neeto",
+  "website": "https://www.neeto.com/",
+  "repository": "https://github.com/neetozone/neeto-mcp-registry",
+  "url": "https://connect.neetocal.com/mcp/messages",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "NeetoCal. Book, reschedule and manage meetings, scheduling links and availability in your NeetoCal workspace."
+}

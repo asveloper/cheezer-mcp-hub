@@ -1,0 +1,11 @@
+{
+  "name": "VRR",
+  "description": "Find bus and train connections and departures around the Ruhr in Germany with VRR.",
+  "publisher": "Verkehrsverbund Rhein-Ruhr",
+  "website": "https://vrr.de/",
+  "url": "https://mcp.vrr.de/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

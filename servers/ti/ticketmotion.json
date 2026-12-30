@@ -1,0 +1,11 @@
+{
+  "name": "TicketMotion",
+  "description": "Search and buy tickets for concerts, sports and theatre worldwide.",
+  "publisher": "TicketMotion",
+  "website": "https://www.ticketmotion.com/en-US",
+  "url": "https://api.ticketmotion.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TicketMotion. Search concerts, sports and theatre events worldwide, compare tickets and prices, and buy them."
+}

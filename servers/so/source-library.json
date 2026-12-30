@@ -1,0 +1,13 @@
+{
+  "name": "Source Library",
+  "description": "Search 15,000 rare old texts in English translation: philosophy, religion and science.",
+  "publisher": "Source Library",
+  "website": "https://sourcelibrary.org/developers",
+  "repository": "https://github.com/Embassy-of-the-Free-Mind/sourcelibrary-v2",
+  "url": "https://sourcelibrary.org/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Source Library. Search 15K rare pre-modern texts translated to English: philosophy, religion, science, literature."
+}

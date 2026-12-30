@@ -1,0 +1,10 @@
+{
+  "name": "Basit Kargo",
+  "description": "Compare parcel prices and follow your shipments in Turkey with Basit Kargo.",
+  "publisher": "Basit Kargo",
+  "website": "https://basitkargo.com/",
+  "url": "https://mcp.basitkargo.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

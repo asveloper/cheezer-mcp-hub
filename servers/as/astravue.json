@@ -1,0 +1,11 @@
+{
+  "name": "Astravue",
+  "description": "Manage projects, tasks, time tracking and team workload in Astravue.",
+  "publisher": "Astravue",
+  "website": "https://astravue.com/",
+  "url": "https://api.astravue.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Astravue MCP. Manage projects, tasks, time tracking, and team collaboration through natural language.. project management, to-do lists, todo"
+}

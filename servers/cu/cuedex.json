@@ -1,0 +1,22 @@
+{
+  "name": "Cuedex",
+  "description": "Video memory: search trusted YouTube channels and answer with cited video timestamps.",
+  "publisher": "AdarshJ173",
+  "website": "https://cuedex.dev/",
+  "repository": "https://github.com/AdarshJ173/cuedex-mcp",
+  "url": "https://api.cuedex.dev/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "cuedx_api_key",
+      "label": "Cuedx API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

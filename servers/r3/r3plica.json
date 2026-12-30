@@ -1,0 +1,12 @@
+{
+  "name": "R3PLICA",
+  "description": "Find 3D models of real products by design brands for SketchUp, Unreal Engine and CAD on R3PLICA.",
+  "publisher": "R3PLICA",
+  "website": "https://www.r3plica.space/",
+  "repository": "https://github.com/R3PLICAsrl/r3-cli",
+  "url": "https://mcp.r3plica.space/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "R3PLICA AI Connector. Catalog of certified digital replicas from premium design brands, for any MCP-compatible AI agent."
+}

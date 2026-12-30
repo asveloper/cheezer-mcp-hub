@@ -1,0 +1,11 @@
+{
+  "name": "Drint",
+  "description": "Packaging dielines (FEFCO/ECMA), 3D box and bag mockups, and your Drint projects in the chat.",
+  "publisher": "Drint",
+  "website": "https://drint.io/",
+  "repository": "https://github.com/drint-io/drint-mcp",
+  "url": "https://drint.io/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

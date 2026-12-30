@@ -1,0 +1,11 @@
+{
+  "name": "Hercules",
+  "description": "Describe an app your company needs and have Hercules build and change it.",
+  "publisher": "Hercules",
+  "website": "https://hercules.app/",
+  "url": "https://hercules.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

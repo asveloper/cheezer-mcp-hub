@@ -1,0 +1,11 @@
+{
+  "name": "Hivemind HR",
+  "description": "Look after candidates, tests and interviews for your open jobs in Hivemind.",
+  "publisher": "Hivemind",
+  "website": "https://hivemind.hr/",
+  "url": "https://mcp.hivemind.hr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

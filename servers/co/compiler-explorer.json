@@ -1,0 +1,13 @@
+{
+  "name": "Compiler Explorer",
+  "description": "Compile code with thousands of compilers, look at the assembly and share a link.",
+  "publisher": "Compiler Explorer",
+  "website": "https://godbolt.org/",
+  "repository": "https://github.com/compiler-explorer/compiler-explorer",
+  "url": "https://godbolt.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Compiler Explorer. Compile code with thousands of compilers, inspect the assembly, and share godbolt.org links"
+}

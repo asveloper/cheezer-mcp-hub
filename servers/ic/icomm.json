@@ -1,0 +1,10 @@
+{
+  "name": "icomm",
+  "description": "See the campaigns and customer data of your company in icomm. It only reads.",
+  "publisher": "icomm",
+  "website": "https://icommarketing.com/",
+  "url": "https://mcp.icommarketing.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

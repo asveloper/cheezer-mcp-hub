@@ -1,0 +1,23 @@
+{
+  "name": "Job Opportunities API",
+  "description": "Search open jobs taken from the websites of employers and see which companies are hiring.",
+  "publisher": "Job Opportunities API",
+  "website": "https://jobopportunitiesapi.org/",
+  "url": "https://api.jobopportunitiesapi.org/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Job Opportunities API API key",
+      "hint": "Required for search_jobs, get_job, company_hiring's full roster, and changes_since. Not required for market_signals or coverage (keyless statistics).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "JOA — Job Opportunities API. Search live employer-direct job postings, company hiring signal, market stats and the change feed."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Blazium Games",
+  "description": "Find, review, buy and install games on Blazium Games. You approve each purchase.",
+  "publisher": "Blazium Games",
+  "website": "https://docs.blazium.games/",
+  "repository": "https://github.com/blazium-games/games_docs",
+  "url": "https://mcp.blazium.games/player",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Blazium Games Player. Find, review, buy and install games on Blazium Games, with human approval for purchases."
+}

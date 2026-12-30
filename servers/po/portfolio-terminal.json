@@ -1,0 +1,12 @@
+{
+  "name": "Portfolio Terminal",
+  "description": "See what is inside an ETF, who holds a stock and what fees and taxes take from your savings.",
+  "publisher": "Portfolio Terminal",
+  "website": "https://portfolio-terminal.com/",
+  "url": "https://portfolio-terminal.com/api/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Portfolio Terminal. Dated ETF, stock and calendar data, plus tax-loss, withholding and fee math on your holdings."
+}

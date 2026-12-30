@@ -1,0 +1,80 @@
+{
+  "name": "Cert Airlock",
+  "description": "Check TLS certificates and their renewal against the shorter lifetimes that come into force until 2029.",
+  "publisher": "GodParticle72774",
+  "repository": "https://github.com/GodParticle72774/compliance-agent-skills",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["cert_audit_fleet_batch", "cert_export_sarif_and_inventory"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "cert-airlock-100",
+      "version": "1.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "cert-airlock-100",
+    "args": ["--transport", "stdio"],
+    "env": {},
+    "lives": false,
+    "bytes": 17465344
+  },
+  "tools": [
+    {
+      "name": "cert_parse_pem",
+      "description": "Parse PEM X.509 certificate(s) and check SC-081v3 validity/expiry offline. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_validity_policy",
+      "description": "Evaluate validity and DCV reuse days against the CA/B Forum SC-081v3 schedule (200d/100d/47d). (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_chain_and_hostname",
+      "description": "Verify leaf-to-root X.509 signature chain, expiry, and RFC 6125 SAN hostname match. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_audit_k8s_and_terraform",
+      "description": "Audit Kubernetes cert-manager/Ingress YAML and Terraform HCL against the 100d/47d cliff. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_audit_acme_timers",
+      "description": "Audit cron schedules, systemd timers, and certbot renewal configs for SC-081v3 automation. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_audit_ct_log_snapshot",
+      "description": "Audit offline CT-log JSON snapshots (max 3 preview records) against SC-081v3. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_audit_bimi_svg",
+      "description": "Validate BIMI Tiny-PS SVG compliance and optional VMC X.509 EKU OID 1.3.6.1.5.5.7.3.31. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_audit_sc081v3_drift",
+      "description": "Evaluate SC-081v3 200d/100d/47d validity, DCV reuse, and Day-67 2/3-lifecycle renewal drift offline. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_evaluate_acme_ari",
+      "description": "Evaluate RFC 9773 ACME Renewal Information window, SHA-256 jitter target, and Retry-After header. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_export_nist_cbom",
+      "description": "Export a NIST IR 8547 quantum-readiness Cryptographic Bill of Materials (CBOM) JSON document. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "cert_audit_chrome_p256_ca",
+      "description": "Audit PEM/DER X.509 chains for Chrome 164 (Mar 15, 2027) ECDSA P-256 CA:TRUE distrust; leaf certs exempt. (Free)",
+      "readOnly": true
+    }
+  ]
+}

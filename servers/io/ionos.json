@@ -1,0 +1,22 @@
+{
+  "name": "IONOS",
+  "description": "Look after your domains, DNS, certificates, web space and servers at IONOS.",
+  "publisher": "IONOS",
+  "website": "https://www.ionos.com/",
+  "url": "https://mcp.ionos.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "IONOS Personal Access Token",
+      "hint": "Make one as the page developer.hosting.ionos.com/mcp/getting-started shows, with only the rights you need.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

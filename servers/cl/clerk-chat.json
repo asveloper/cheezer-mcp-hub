@@ -1,0 +1,11 @@
+{
+  "name": "Clerk Chat",
+  "description": "Look up the text messages and contacts of your company's phone numbers in Clerk Chat.",
+  "publisher": "Clerk Chat",
+  "website": "https://clerk.chat/",
+  "url": "https://mcp.clerk.ai/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

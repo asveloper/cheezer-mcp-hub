@@ -1,0 +1,23 @@
+{
+  "name": "Google Trends Scraper API by AnshumanAtrey",
+  "description": "Look up Google Trends for a topic and what is trending now.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/google-trends-api-scraper",
+  "repository": "https://github.com/AnshumanAtrey/google-trends-api-scraper",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/google-trends-api-scraper",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

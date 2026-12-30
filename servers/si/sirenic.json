@@ -1,0 +1,11 @@
+{
+  "name": "Sirenic",
+  "description": "Look up official French and European company data, with an API key or paid per call.",
+  "publisher": "sirenic-eu",
+  "website": "https://api.sirenic.eu/",
+  "repository": "https://github.com/sirenic-eu/sirenic-gemini-extension",
+  "url": "https://api.sirenic.eu/mcp/connecteur",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

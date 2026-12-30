@@ -1,0 +1,12 @@
+{
+  "name": "Fabrica",
+  "description": "Find land for sale in the US and look up any plot by its address with Fabrica.",
+  "publisher": "Fabrica",
+  "website": "https://docs.fabrica.land/docs/ai-agents",
+  "repository": "https://github.com/fabrica-land/fabrica-mcp",
+  "url": "https://mcp.fabrica.land/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Fabrica. US land for sale and any US parcel by address or APN: maps, Property checks, taxes, trust documents."
+}

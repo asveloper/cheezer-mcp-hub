@@ -1,0 +1,11 @@
+{
+  "name": "Fin Codes API",
+  "description": "Validate IBANs and bank codes, verify payee names, and screen names against sanctions lists.",
+  "publisher": "Fin Codes API",
+  "website": "https://fincodesapi.com/",
+  "repository": "https://github.com/fincodesapi/fincodesapi-mcp",
+  "url": "https://mcp.fincodesapi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

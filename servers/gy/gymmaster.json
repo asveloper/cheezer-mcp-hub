@@ -1,0 +1,11 @@
+{
+  "name": "GymMaster",
+  "description": "Look up the members, bookings and visits of your gym in GymMaster.",
+  "publisher": "GymMaster",
+  "website": "https://gymmasteronline.com/",
+  "url": "https://mcp.gymmasteronline.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

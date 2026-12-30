@@ -1,0 +1,13 @@
+{
+  "name": "call4me",
+  "description": "Let call4me phone a place for you: to book, call off, ask something or wait on hold.",
+  "publisher": "call4me",
+  "website": "https://call4.me/",
+  "repository": "https://github.com/skeptrunedev/call4me",
+  "url": "https://call4.me/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "call4me. MCP server for making phone calls: your agent books, cancels, asks and waits on hold for you."
+}

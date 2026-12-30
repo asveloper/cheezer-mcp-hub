@@ -1,0 +1,11 @@
+{
+  "name": "Dubai Financial Market",
+  "description": "Look up shares and market data of the Dubai Financial Market.",
+  "publisher": "Dubai Financial Market",
+  "website": "https://dfm.ae/",
+  "url": "https://mcp.dfm.ae/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

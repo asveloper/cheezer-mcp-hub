@@ -1,0 +1,11 @@
+{
+  "name": "MeetGeek",
+  "description": "Search the recordings, transcripts and summaries of your meetings in MeetGeek.",
+  "publisher": "MeetGeek",
+  "website": "https://meetgeek.ai/",
+  "url": "https://mcp.meetgeek.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Wizerp",
+  "description": "See the invoices, stock and sales of your firm in Wizerp, from Mexico. It only reads.",
+  "publisher": "Wizerp",
+  "website": "https://wizerp.com/",
+  "url": "https://mcp.wizerp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

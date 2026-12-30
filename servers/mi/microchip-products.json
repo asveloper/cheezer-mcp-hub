@@ -1,0 +1,11 @@
+{
+  "name": "Microchip Products",
+  "description": "Look up the chips of Microchip: their specs, documents, stock and compliance.",
+  "publisher": "Microchip",
+  "website": "https://microchip.com/",
+  "url": "https://api.microchip.com/mcp/resources",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ZeroSettle",
+  "description": "See the revenue, subscriptions and customers of your app in ZeroSettle. It only reads.",
+  "publisher": "ZeroSettle",
+  "website": "https://docs.zerosettle.io/ai/overview",
+  "repository": "https://github.com/zerosettle/zerosettle-mcp",
+  "url": "https://mcp.zerosettle.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ZeroSettle. Read-only revenue, subscriptions, customers, and experiments tools for ZeroSettle accounts."
+}

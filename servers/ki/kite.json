@@ -1,0 +1,12 @@
+{
+  "name": "Kite",
+  "description": "Build a Discord bot in the chat and let Kite keep it running day and night.",
+  "publisher": "Kite",
+  "website": "https://kite.onl/",
+  "repository": "https://github.com/merlinfuchs/kite",
+  "url": "https://kite.onl/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kite Discord Bot Builder. Build and fix Discord bots from a chat. Kite hosts them 24/7, with no code to deploy."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dial Milo",
+  "description": "Set up AI phone receptionists and run outbound calling campaigns with Dial Milo.",
+  "publisher": "JobXDubai",
+  "website": "https://dialmilo.com/agents",
+  "repository": "https://github.com/JobXDubai/dialmilo-mcp",
+  "url": "https://dialmilo.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

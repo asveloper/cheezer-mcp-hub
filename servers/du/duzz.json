@@ -1,0 +1,12 @@
+{
+  "name": "Duzz",
+  "description": "Test an app on real iPhones, Android phones and Windows computers in the cloud.",
+  "publisher": "Duzz",
+  "website": "https://duzz.ai/",
+  "repository": "https://github.com/duzz-ai/duzz-mcp",
+  "url": "https://mcp.duzz.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Duzz Devices MCP (iOS, Android, Chrome, Windows GPU). Real iPhone/iOS, Android mobile, Chrome & Windows GPU cloud devices for AI agents (Remote OAuth)."
+}

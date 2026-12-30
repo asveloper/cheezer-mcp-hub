@@ -1,0 +1,61 @@
+{
+  "name": "Jules by dllewellyn",
+  "description": "Follow the tasks of Google's coding agent Jules, answer its questions and approve its plans.",
+  "publisher": "dllewellyn",
+  "repository": "https://github.com/dllewellyn/jules-manager-extension",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "jules_api_key",
+      "label": "Jules API key",
+      "hint": "At jules.google.com, under Settings, API keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "JULES_API_KEY"
+    }
+  ],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "dllewellyn/jules-manager-extension",
+      "commit": "4a4052738e0eedd61e5a3ee6ef80d390b45fe05f",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["index.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 26963968
+  },
+  "tools": [
+    {
+      "name": "jm_list_sessions",
+      "description": "Lists recent Jules sessions to check their status."
+    },
+    {
+      "name": "jm_get_session",
+      "description": "Gets detailed information about a specific Jules session, including outputs (like PR URLs)."
+    },
+    {
+      "name": "jm_get_activities",
+      "description": "Retrieves the chat history and activity log for a session to understand why it is blocked."
+    },
+    {
+      "name": "jm_send_message",
+      "description": "Sends a message to a Jules agent to unblock it, provide feedback, or request a Pull Request."
+    },
+    {
+      "name": "jm_approve_plan",
+      "description": "Approves the current plan for a Jules session so it can begin implementation."
+    },
+    {
+      "name": "jm_ensure_pr",
+      "description": "Checks if a session is COMPLETED and has no PR. If so, it requests the agent to create one."
+    }
+  ]
+}

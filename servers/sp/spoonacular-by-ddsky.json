@@ -1,0 +1,58 @@
+{
+  "name": "Spoonacular by ddsky",
+  "description": "Find recipes by what you have at home or may eat, with their ingredients and nutrition.",
+  "publisher": "David Urbansky",
+  "repository": "https://github.com/ddsky/spoonacular-mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "spoonacular_api_key",
+      "label": "Spoonacular API key",
+      "hint": "At spoonacular.com/food-api under Profile.",
+      "secret": true,
+      "in": "env",
+      "variable": "SPOONACULAR_API_KEY"
+    }
+  ],
+  "stars": 6,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "spoonacular-mcp",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "spoonacular-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25346048
+  },
+  "tools": [
+    {
+      "name": "search_recipes",
+      "description": "Search for recipes based on ingredients, diet, cuisine, and other criteria"
+    },
+    {
+      "name": "get_recipe_information",
+      "description": "Get detailed information about a specific recipe by ID"
+    },
+    {
+      "name": "search_ingredients",
+      "description": "Search for ingredients by name"
+    },
+    {
+      "name": "analyze_nutrition",
+      "description": "Analyze nutrition information for a list of ingredients"
+    },
+    {
+      "name": "find_recipes_by_ingredients",
+      "description": "Find recipes that can be made with the ingredients you have"
+    },
+    {
+      "name": "get_random_recipes",
+      "description": "Get random recipes, optionally filtered by tags"
+    }
+  ]
+}

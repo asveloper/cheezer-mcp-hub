@@ -1,0 +1,11 @@
+{
+  "name": "Geloky",
+  "description": "Turn addresses into coordinates and back and work out road distances and routes.",
+  "publisher": "Geloky",
+  "website": "https://geloky.com/",
+  "url": "https://geloky.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Geloky Geocoding. Geocode and reverse geocode addresses, road distances and multi-stop routes. $0.001 per lookup."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Giggy AI",
+  "description": "Turn text into speech in many voices, and recordings into text, with Giggy.",
+  "publisher": "Giggy AI",
+  "website": "https://giggy.ai/docs/speech-api",
+  "repository": "https://github.com/giggy-ai/giggy-mcp",
+  "url": "https://giggy.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Giggy AI API key",
+      "hint": "Token using the user's Giggy API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Giggy Speech MCP. Giggy speech tools for AI agents: discover voices, generate speech and transcribe recordings."
+}

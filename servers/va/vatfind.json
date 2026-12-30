@@ -1,0 +1,11 @@
+{
+  "name": "VATFind",
+  "description": "Find VAT numbers and EINs, resolve company identities, and monitor company-record changes.",
+  "publisher": "sens663",
+  "website": "https://vatfind.com/agents",
+  "repository": "https://github.com/sens663/vatfind-mcp",
+  "url": "https://vatfind.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

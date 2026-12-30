@@ -1,0 +1,10 @@
+{
+  "name": "AdriaHost Mail",
+  "description": "Read, search and write emails in your mailbox at the host AdriaHost in Serbia.",
+  "publisher": "AdriaHost",
+  "website": "https://adriahost.com/",
+  "url": "https://mcp.adriahost.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

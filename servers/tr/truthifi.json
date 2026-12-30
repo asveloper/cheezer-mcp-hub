@@ -1,0 +1,11 @@
+{
+  "name": "Truthifi",
+  "description": "One verified household record for your AI: accounts, holdings, fees and Score. Can't move money.",
+  "publisher": "Truthifi",
+  "website": "https://truthifi.com/",
+  "repository": "https://github.com/Truthifi/truthifi-mcp",
+  "url": "https://api.truthifi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

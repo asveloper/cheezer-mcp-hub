@@ -1,0 +1,11 @@
+{
+  "name": "ConnectMachine",
+  "description": "Manage your ConnectMachine contacts, networks, events, and digital business cards.",
+  "publisher": "ConnectMachine",
+  "website": "https://connectmachine.ai/",
+  "repository": "https://github.com/connectmachine/mcp-server",
+  "url": "https://mcp.connectmachine.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 9
+}

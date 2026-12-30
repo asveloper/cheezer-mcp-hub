@@ -1,0 +1,11 @@
+{
+  "name": "Golgy",
+  "description": "Turn what you learned in a chat into short questions that come back before you forget it.",
+  "publisher": "Golgy",
+  "website": "https://golgy.xyz/",
+  "url": "https://app.golgy.xyz/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Golgy. Visual active-recall diagrams and FSRS spaced repetition for what you study with AI."
+}

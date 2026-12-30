@@ -1,0 +1,10 @@
+{
+  "name": "Learnster",
+  "description": "Work with the courses for the people in your company in Learnster.",
+  "publisher": "Learnster",
+  "website": "https://learnster.com/",
+  "url": "https://mcp.learnster.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

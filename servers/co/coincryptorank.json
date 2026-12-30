@@ -1,0 +1,24 @@
+{
+  "name": "CoinCryptoRank",
+  "description": "Compare crypto prices, funding rates and price gaps between 60 exchanges.",
+  "publisher": "CoinCryptoRank",
+  "website": "https://coincryptorank.com/",
+  "repository": "https://github.com/qqdd27/coincryptorank-mcp",
+  "url": "https://coincryptorank.com/api/v1/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CoinCryptoRank API key",
+      "hint": "Your CoinCryptoRank MCP API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CoinCryptoRank MCP. Real-time crypto market data, funding rates, arbitrage and trading tools from 60+ exchanges."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Robtex",
+  "description": "Look up DNS, IP addresses, networks and the reputation of domains on Robtex.",
+  "publisher": "Robtex",
+  "website": "https://robtex.com/",
+  "url": "https://mcp.robtex.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "DNS, IP, AS, domain reputation, and Lightning Network intelligence (44 tools)"
+}

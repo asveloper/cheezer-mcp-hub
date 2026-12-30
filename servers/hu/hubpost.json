@@ -1,0 +1,11 @@
+{
+  "name": "HubPost",
+  "description": "Schedule and publish posts and short videos to every major social platform.",
+  "publisher": "hubpost-co",
+  "website": "https://hubpost.co/",
+  "repository": "https://github.com/hubpost-co/hubpost-plugin",
+  "url": "https://mcp.hubpost.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

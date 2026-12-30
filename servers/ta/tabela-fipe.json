@@ -1,0 +1,11 @@
+{
+  "name": "Tabela FIPE",
+  "description": "Look up Brazilian car prices by brand, model and year, with their history.",
+  "publisher": "fipe.api.br",
+  "website": "https://fipe.api.br/",
+  "url": "https://mcp.fipe.api.br/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tabela FIPE. Brazilian vehicle prices from the Tabela FIPE: brands, models, years, prices, history and plates."
+}

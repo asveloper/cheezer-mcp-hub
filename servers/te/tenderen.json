@@ -1,0 +1,11 @@
+{
+  "name": "Tenderen",
+  "description": "Find public tenders in Norway and the EU and manage your bids in Tenderen.",
+  "publisher": "Tenderen",
+  "website": "https://tenderen.com/",
+  "url": "https://tenderen.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tenderen. European public procurement intelligence and AI bid management across Doffin, TED, and EU portals."
+}

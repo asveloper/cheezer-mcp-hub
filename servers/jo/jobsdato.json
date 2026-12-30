@@ -1,0 +1,11 @@
+{
+  "name": "JobsDato",
+  "description": "Search open jobs from employers' career pages and apply to them once you agree.",
+  "publisher": "JobsDato",
+  "website": "https://jobsdato.com/connect",
+  "url": "https://jobsdato.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "JobsDato. Search open jobs read straight from employer career pages (ATS) and job boards; apply with your yes."
+}

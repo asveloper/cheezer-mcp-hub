@@ -1,0 +1,11 @@
+{
+  "name": "Knot",
+  "description": "Share your team's current decisions between all your agents.",
+  "publisher": "ConnectKnot",
+  "website": "https://connectknot.com/",
+  "repository": "https://github.com/ConnectKnot/knot-gemini-extension",
+  "url": "https://api.connectknot.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "OutreachGenie Workspace",
+  "description": "LinkedIn prospecting: lists, outreach flows, and campaigns in OutreachGenie.",
+  "publisher": "OutreachGenie",
+  "website": "https://www.outreachgenie.ai/",
+  "repository": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
+  "url": "https://api.outreachgenie.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "aliases": ["outreachgenie"],
+  "stars": 1,
+  "includeTools": [
+    "verify_runtime_auth",
+    "get_workspace_context",
+    "list_prospect_lists",
+    "get_prospect_list",
+    "list_prospects_in_list",
+    "lookup_prospect_by_linkedin_url",
+    "list_flows",
+    "get_flow",
+    "list_flow_template_fields"
+  ]
+}

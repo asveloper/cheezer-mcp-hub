@@ -1,0 +1,11 @@
+{
+  "name": "Pushary",
+  "description": "Human-in-the-loop: ask a person and get approvals or answers by push notification.",
+  "publisher": "Pushary",
+  "website": "https://pushary.com/",
+  "repository": "https://github.com/Pushary/gemini-cli-extension",
+  "url": "https://pushary.com/api/mcp/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "LogPacer",
+  "description": "Connect your coding agent to the hosted LogPacer, with skills for setting up collection, instrumenting apps and investigating logs.",
+  "publisher": "LogPacer",
+  "repository": "https://github.com/LogPacer/logpacer-marketplace",
+  "url": "https://app.logpacer.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

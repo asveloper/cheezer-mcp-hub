@@ -1,0 +1,23 @@
+{
+  "name": "Siêu Thị Thẻ",
+  "description": "Vietnam prepaid card exchange, softcard store, VietQR top-up & B2B APIs (16 tools, OAuth 2.1).",
+  "publisher": "phamdoanduc",
+  "website": "https://sieuthithe.vn/",
+  "repository": "https://github.com/phamdoanduc/sieuthithe-plugin",
+  "url": "https://sieuthithe.vn/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "sieuthithe_api_key",
+      "label": "Siêu Thị Thẻ AI / MCP Token",
+      "hint": "Scoped AI token (stt_mcp_...) from sieuthithe.vn/mcp/permissions to unlock all 15 tools (4 public tools work without a token).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

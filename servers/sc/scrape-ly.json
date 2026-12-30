@@ -1,0 +1,11 @@
+{
+  "name": "Scrape.ly",
+  "description": "Find and run ready-made scrapers and read the data they collect.",
+  "publisher": "Scrape.ly",
+  "website": "https://scrape.ly/",
+  "repository": "https://github.com/scrapely-app/scrapely-mcp",
+  "url": "https://mcp.scrape.ly",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

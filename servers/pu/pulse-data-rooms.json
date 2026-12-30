@@ -1,0 +1,10 @@
+{
+  "name": "Pulse Data Rooms",
+  "description": "Search the documents in your data room and see who opened what.",
+  "publisher": "usepulse-co",
+  "repository": "https://github.com/usepulse-co/pulse-gemini-extension",
+  "url": "https://api.usepulse.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

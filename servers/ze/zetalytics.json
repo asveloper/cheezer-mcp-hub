@@ -1,0 +1,10 @@
+{
+  "name": "ZETAlytics",
+  "description": "Query over 2 trillion ZETAlytics passive DNS records, including historical domain, IP and nameserver records.",
+  "publisher": "ZETAlytics",
+  "repository": "https://github.com/ZETAlytics/zetalytics-plugins",
+  "url": "https://zonecruncher.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

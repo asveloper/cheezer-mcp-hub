@@ -1,0 +1,13 @@
+{
+  "name": "Avalara E-Invoicing",
+  "description": "See where your electronic invoices stand and whether they follow the rules, in Avalara.",
+  "publisher": "Avalara",
+  "website": "https://developer.avalara.com/",
+  "repository": "https://github.com/avadev/mcp",
+  "url": "https://mcp.avalara.com/elr",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Avalara E-Invoicing & Live Reporting. Provides access to Avalara E-Invoicing and Live Reporting APIs for document statuses and compliance"
+}

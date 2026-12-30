@@ -1,0 +1,10 @@
+{
+  "name": "ShareCube",
+  "description": "Share web pages, videos and pictures as one link and read the comments people leave on them.",
+  "publisher": "ShareCube",
+  "website": "https://sharecube.io/",
+  "url": "https://app.sharecube.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

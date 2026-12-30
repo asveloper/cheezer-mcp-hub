@@ -1,0 +1,11 @@
+{
+  "name": "MarketXLS",
+  "description": "Look up stock prices, options and company figures with your MarketXLS account.",
+  "publisher": "MarketXLS",
+  "website": "https://marketxls.com/",
+  "url": "https://connect.mcp.marketxls.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

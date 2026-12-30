@@ -1,0 +1,11 @@
+{
+  "name": "Freshservice",
+  "description": "Create and update tickets and answer staff in the IT help desk Freshservice.",
+  "publisher": "Freshworks",
+  "website": "https://freshservice.com/",
+  "url": "https://mcp.freshservice.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

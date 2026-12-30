@@ -1,0 +1,10 @@
+{
+  "name": "Datalyst",
+  "description": "Note symptoms, habits, medicines and lab results in Datalyst and find what goes together.",
+  "publisher": "Datalyst",
+  "website": "https://datalyst.one/",
+  "url": "https://www.datalyst.one/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

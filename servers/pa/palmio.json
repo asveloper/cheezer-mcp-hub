@@ -1,0 +1,11 @@
+{
+  "name": "Palmio",
+  "description": "Search public tenders in France and see who won contracts and when they end, with Palmio.",
+  "publisher": "Palmio",
+  "website": "https://palmio.ai/connecteur-ia-marches-publics.html",
+  "url": "https://mcp.palmio.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Palmio: French public procurement (marchés publics). French public tenders: BOAMP notices, contract winners and expiry (DECP), price indices, CPV codes"
+}

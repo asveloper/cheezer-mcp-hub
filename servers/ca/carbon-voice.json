@@ -1,0 +1,10 @@
+{
+  "name": "Carbon Voice",
+  "description": "Read and send voice messages in Carbon Voice and find what was said in them.",
+  "publisher": "Carbon Voice",
+  "website": "https://carbonvoice.app/",
+  "url": "https://mcp.carbonvoice.app",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

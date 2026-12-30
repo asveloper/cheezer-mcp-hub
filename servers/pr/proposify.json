@@ -1,0 +1,11 @@
+{
+  "name": "Proposify",
+  "description": "Write sales proposals in Proposify and follow them until they are signed.",
+  "publisher": "Proposify",
+  "website": "https://proposify.com/",
+  "url": "https://mcp.proposify.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

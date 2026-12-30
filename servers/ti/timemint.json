@@ -1,0 +1,10 @@
+{
+  "name": "TimeMint",
+  "description": "See working hours, leave and overtime of your staff in TimeMint, made for Thailand. It only reads.",
+  "publisher": "TimeMint",
+  "website": "https://timemint.co/",
+  "url": "https://mcp.timemint.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

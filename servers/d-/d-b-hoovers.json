@@ -1,0 +1,11 @@
+{
+  "name": "D&B Hoovers",
+  "description": "Research companies, contacts and buying signals in D&B Hoovers.",
+  "publisher": "Dun & Bradstreet",
+  "website": "https://www.dnb.com/",
+  "url": "https://mcp.hoovers.dnb.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

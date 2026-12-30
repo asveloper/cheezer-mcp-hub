@@ -1,0 +1,10 @@
+{
+  "name": "Cost Optimizer",
+  "description": "Cost figures, model advice and a local prompt check from your cost-optimizer account. Its skills only propose: they do not change a model, a budget or a plan.",
+  "publisher": "SpinStateLabs",
+  "repository": "https://github.com/SpinStateLabs/cost-optimizer-plugins",
+  "url": "https://cost-optimizer.force-field.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

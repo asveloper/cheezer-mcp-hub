@@ -1,0 +1,14 @@
+{
+  "name": "Swagger",
+  "description": "Design, check and document your APIs and manage their versions in Swagger.",
+  "publisher": "SmartBear",
+  "website": "https://smartbear.com/",
+  "repository": "https://github.com/SmartBear/swagger-agent-skills",
+  "url": "https://swagger.mcp.smartbear.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 0,
+  "searchText": "Swagger MCP. MCP server for AI access to Swagger by SmartBear."
+}

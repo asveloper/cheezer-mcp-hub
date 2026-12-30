@@ -1,0 +1,11 @@
+{
+  "name": "Detrack",
+  "description": "See the deliveries, drivers and vehicles of your company in Detrack and change its settings.",
+  "publisher": "Detrack",
+  "website": "https://detrack.com/",
+  "url": "https://mcp.detrack.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

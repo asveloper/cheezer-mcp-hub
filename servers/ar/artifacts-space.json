@@ -1,0 +1,10 @@
+{
+  "name": "Artifacts Space",
+  "description": "Save plans, specs, reports, and notes as artifacts your team can read, comment on, and share, with full version history.",
+  "publisher": "Artifacts Space",
+  "repository": "https://github.com/artifacts-space/skills",
+  "url": "https://artifacts.space/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 1
+}

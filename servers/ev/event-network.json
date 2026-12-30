@@ -1,0 +1,10 @@
+{
+  "name": "Event Network",
+  "description": "Search Event Network's public directory and, after New Systems sign-in, read your own jobs, listings, matching jobs, purchase groups, technical riders and shared calendar availability.",
+  "publisher": "lexusblack",
+  "repository": "https://github.com/lexusblack/event-network-gemini-extension",
+  "url": "https://mcp.eventnetwork.eu/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SingleBrain Gateway",
+  "description": "One key for your own marketing accounts plus DataForSEO, Exa, Perplexity and Apollo, paid per call.",
+  "publisher": "SingleGrain-Team",
+  "website": "https://gateway.singlebrain.com/?sg_template=dir-mcp-registry",
+  "repository": "https://github.com/SingleGrain-Team/singlebrain-gateway-plugin",
+  "url": "https://gateway.singlebrain.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

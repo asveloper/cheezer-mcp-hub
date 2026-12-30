@@ -1,0 +1,12 @@
+{
+  "name": "ProjectManager API Docs",
+  "description": "Learn how to work with projects and tasks through the API of ProjectManager.",
+  "publisher": "ProjectManager",
+  "website": "https://projectmanager.com/",
+  "url": "https://developer.projectmanager.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "project management, to-do lists, todo"
+}

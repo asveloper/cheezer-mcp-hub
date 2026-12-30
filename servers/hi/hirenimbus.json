@@ -1,0 +1,12 @@
+{
+  "name": "HireNimbus",
+  "description": "Find people for work in your home, see prices and book them with HireNimbus.",
+  "publisher": "HireNimbus",
+  "website": "https://hirenimbus.com/",
+  "repository": "https://github.com/Hire-Nimbus/nimbus-mcp-server",
+  "url": "https://mcp.hirenimbus.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "HireNimbus home services MCP. Find and book verified local home service professionals through AI agents."
+}

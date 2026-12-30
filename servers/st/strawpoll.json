@@ -1,0 +1,11 @@
+{
+  "name": "StrawPoll",
+  "description": "Create polls, ranked choice votes, meeting polls and surveys, share the link, and read the results.",
+  "publisher": "StrawPoll",
+  "website": "https://strawpoll.com/help/ai-assistants",
+  "repository": "https://github.com/strawpoll-com/gemini-cli-strawpoll",
+  "url": "https://strawpoll.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

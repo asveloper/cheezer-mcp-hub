@@ -1,0 +1,10 @@
+{
+  "name": "ShowsUp",
+  "description": "Meeting reminders that cut no-shows. See your meetings, check reminder sequences and prepare messages; anything that reaches a prospect waits for your approval.",
+  "publisher": "olliebuckthorpe",
+  "repository": "https://github.com/olliebuckthorpe/showsup-gemini-extension",
+  "url": "https://api.showsup.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

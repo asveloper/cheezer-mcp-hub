@@ -1,0 +1,23 @@
+{
+  "name": "Fordeal",
+  "description": "Compare prices of products, energy, phone plans and insurance in Czechia and Slovakia.",
+  "publisher": "Fordeal",
+  "website": "https://fordeal.ai/",
+  "repository": "https://github.com/banbosh/fordeal",
+  "url": "https://fordeal.ai/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Fordeal API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Fordeal. Price comparison for CZ/SK: product prices, shops, digital plans via Streamable HTTP."
+}

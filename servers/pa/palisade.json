@@ -1,0 +1,13 @@
+{
+  "name": "Palisade",
+  "description": "Keep others from sending email in your name: watch SPF, DKIM and DMARC of your domains.",
+  "publisher": "Palisade",
+  "website": "https://www.palisade.email/",
+  "repository": "https://github.com/palisadeemail/palisade-mcp",
+  "url": "https://api.palisade.email/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "Palisade. Monitor and manage email authentication (SPF, DKIM, DMARC, MTA-STS, BIMI) for your domains."
+}

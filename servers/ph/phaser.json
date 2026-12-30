@@ -1,0 +1,22 @@
+{
+  "name": "Phaser",
+  "description": "Have a browser game made with Phaser, with its code, art and music, and get a link to play it.",
+  "publisher": "Phaser",
+  "website": "https://phaser.io/",
+  "url": "https://mcp.phaser.io/agent/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Phaser access token",
+      "hint": "Sign in at phaser.io and take it from phaser.io/agent/mcp/manual. It starts with pga_ and needs credits on your account.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

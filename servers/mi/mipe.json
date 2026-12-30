@@ -1,0 +1,10 @@
+{
+  "name": "mipe",
+  "description": "Find and book hairdressers, restaurants and yoga classes in Switzerland with mipe.",
+  "publisher": "mipe",
+  "website": "https://mipe.app/",
+  "url": "https://mcp.mipe.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

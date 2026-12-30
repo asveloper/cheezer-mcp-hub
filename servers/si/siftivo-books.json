@@ -1,0 +1,12 @@
+{
+  "name": "Siftivo Books",
+  "description": "Get book tips from what you have read, and keep your shelves, ratings and the order of series.",
+  "publisher": "Siftivo",
+  "website": "https://siftivo.com/developers",
+  "repository": "https://github.com/btg5679/siftivo-claude-plugin",
+  "url": "https://api.siftivo.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Siftivo Books. Book recommendations from your reading history, plus your shelves, ratings and series order."
+}

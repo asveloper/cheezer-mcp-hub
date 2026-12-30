@@ -1,0 +1,11 @@
+{
+  "name": "Zocks",
+  "description": "Search notes and insights from client meetings as a financial adviser in Zocks.",
+  "publisher": "Zocks",
+  "website": "https://www.zocks.io/",
+  "url": "https://mcp.zocks.io/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

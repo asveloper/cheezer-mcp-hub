@@ -1,0 +1,24 @@
+{
+  "name": "Nomads.com",
+  "description": "Compare cities for living and working remotely by cost, internet, safety and weather.",
+  "publisher": "Nomads.com",
+  "website": "https://nomads.com/",
+  "url": "https://nomads.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Nomads.com key",
+      "hint": "At nomads.com/settings. Only needed for your trips, favorites and meetups.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Nomads.com. Find the best cities to live and work remotely: cost of living, internet, safety, weather and more."
+}

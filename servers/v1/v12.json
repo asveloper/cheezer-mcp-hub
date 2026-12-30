@@ -1,0 +1,11 @@
+{
+  "name": "V12",
+  "description": "Have the code in your repositories checked for security flaws by V12 and see what it found.",
+  "publisher": "V12",
+  "website": "https://v12.sh/",
+  "url": "https://v12.sh/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mtdt",
+  "description": "Move changes between your Salesforce orgs and back them up in mtdt.",
+  "publisher": "mtdt",
+  "website": "https://mtdt.io/",
+  "url": "https://mcp.mtdt.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "mtdt — Salesforce DevOps. mtdt.io MCP: Salesforce DevOps platform connector (metadata deployments, backups and more)"
+}

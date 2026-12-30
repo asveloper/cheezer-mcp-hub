@@ -1,0 +1,10 @@
+{
+  "name": "JustSERP",
+  "description": "Get the results of Google searches as data through JustSERP.",
+  "publisher": "JustSERP",
+  "website": "https://justserp.com/",
+  "url": "https://mcp.justserp.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Teammates.ai",
+  "description": "AI teammates that build, staff, and autonomously run your business on one shared company brain.",
+  "publisher": "Teammates.ai",
+  "website": "https://teammates.ai/",
+  "repository": "https://github.com/Teammates-AI/ai-teammates",
+  "url": "https://api-hq.teammates.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

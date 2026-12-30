@@ -1,0 +1,12 @@
+{
+  "name": "Granola",
+  "description": "Ask about your meeting notes, transcripts and decisions kept in Granola.",
+  "publisher": "Granola",
+  "website": "https://www.granola.ai/",
+  "url": "https://mcp.granola.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "meeting notes, transcription"
+}

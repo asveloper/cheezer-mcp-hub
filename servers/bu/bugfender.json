@@ -1,0 +1,11 @@
+{
+  "name": "Bugfender",
+  "description": "Look into the logs and crashes of your mobile and web apps in Bugfender.",
+  "publisher": "Bugfender",
+  "website": "https://bugfender.com/",
+  "url": "https://mcp.bugfender.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

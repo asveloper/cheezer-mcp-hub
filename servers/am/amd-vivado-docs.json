@@ -1,0 +1,11 @@
+{
+  "name": "AMD Vivado Docs",
+  "description": "Search AMD's docs on Vivado, the software for designing programmable chips.",
+  "publisher": "AMD",
+  "website": "https://amd.com/",
+  "url": "https://ross.amd.com/mcp/doc-search",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FlowFeed",
+  "description": "Real-time macro news for AI: central banks, data releases, market news, economic calendar.",
+  "publisher": "loyt1",
+  "website": "https://flowfeed.cc/",
+  "repository": "https://github.com/loyt1/flowfeed-mcp",
+  "url": "https://mcp.flowfeed.cc/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Usage.ai",
+  "description": "See what your cloud costs, which discounts pay off and which ones to take, in Usage.ai.",
+  "publisher": "Usage.ai",
+  "website": "https://usage.ai/",
+  "url": "https://mcp.usage.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

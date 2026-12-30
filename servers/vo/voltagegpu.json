@@ -1,0 +1,21 @@
+{
+  "name": "VoltageGPU",
+  "description": "Rent graphics cards and protected virtual machines at VoltageGPU, billed by the second.",
+  "publisher": "VoltageGPU",
+  "website": "https://voltagegpu.com/",
+  "url": "https://voltagegpu.com/api/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "VoltageGPU API key",
+      "hint": "At voltagegpu.com/api-keys. An agent key can only spend what you allow it a day.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

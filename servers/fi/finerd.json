@@ -1,0 +1,10 @@
+{
+  "name": "Finerd",
+  "description": "Finerd personal finance assistant. Query your transactions, accounts, categories, and merchants in natural language.",
+  "publisher": "Finerd",
+  "repository": "https://github.com/finerd-Inc/mcp",
+  "url": "https://api.finerd.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 1
+}

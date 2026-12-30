@@ -1,0 +1,11 @@
+{
+  "name": "DealHub",
+  "description": "Create and change sales quotes in DealHub and look into your sales playbooks.",
+  "publisher": "DealHub",
+  "website": "https://dealhub.io/",
+  "url": "https://mcp.dealhub.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

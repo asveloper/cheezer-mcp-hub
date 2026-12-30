@@ -1,0 +1,10 @@
+{
+  "name": "Coverse",
+  "description": "Read and change tables in Coverse, a Russian service for shared documents.",
+  "publisher": "Coverse",
+  "website": "https://coverse.team/",
+  "url": "https://mcp.app.coverse.team/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "NodeWright Registry",
+  "description": "Search the official MCP Registry with verified vendor ranking and live health checks. Read-only.",
+  "publisher": "nodewright-llc",
+  "website": "https://mcp.nodewright.com/",
+  "repository": "https://github.com/nodewright-llc/mcp-registry",
+  "url": "https://mcp.nodewright.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

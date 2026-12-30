@@ -1,0 +1,13 @@
+{
+  "name": "didlogic",
+  "description": "Manage your phone numbers, call routes, SMS and bills at the phone service didlogic.",
+  "publisher": "didlogic",
+  "website": "https://mcp.didlogic.com/",
+  "repository": "https://github.com/didlogic-cy/didlogic-mcp",
+  "url": "https://mcp.didlogic.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "didlogic. Your didlogic account in AI assistants: numbers, SIP accounts, routing, SMS, calls and billing."
+}

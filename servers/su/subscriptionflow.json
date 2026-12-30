@@ -1,0 +1,12 @@
+{
+  "name": "SubscriptionFlow",
+  "description": "Look up customers in SubscriptionFlow and change their subscriptions and invoices.",
+  "publisher": "SubscriptionFlow",
+  "website": "https://subscriptionflow.com/",
+  "url": "https://mcp.subscriptionflow.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SubscriptionFlow. Read and update SubscriptionFlow billing data: customers, invoices, subscriptions and reports."
+}

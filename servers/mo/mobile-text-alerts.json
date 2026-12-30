@@ -1,0 +1,13 @@
+{
+  "name": "Mobile Text Alerts",
+  "description": "Send SMS messages and manage contacts in Mobile Text Alerts.",
+  "publisher": "Mobile Text Alerts",
+  "website": "https://mobile-text-alerts.com/",
+  "repository": "https://github.com/mobiletextalerts/actions-mcp",
+  "url": "https://mcp.mobile-text-alerts.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "The Mobile Text Alerts SMS MCP server enables your AI to send SMS messages & manage contacts"
+}

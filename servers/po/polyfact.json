@@ -1,0 +1,11 @@
+{
+  "name": "Polyfact",
+  "description": "Follow parliament sittings, amendments, bills and public records.",
+  "publisher": "Polyfact",
+  "website": "https://www.polyfact.com/",
+  "url": "https://mcp.polyfact.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Polyfact. Parliamentary monitoring: sittings transcribed live, amendments, bills and public records, sourced."
+}

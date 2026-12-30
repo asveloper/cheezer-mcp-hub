@@ -1,0 +1,12 @@
+{
+  "name": "Midvash Bible",
+  "description": "Read, search and compare 119 free Bible versions in 69 languages, with commentaries.",
+  "publisher": "Midvash",
+  "website": "https://mcp.midvash.com/",
+  "repository": "https://github.com/midvash/bible-mcp",
+  "url": "https://mcp.midvash.com/mcp/registry",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Bible by Midvash. Free, no-key Bible MCP: 119 free versions in 69 languages, search, commentary and Strong's."
+}

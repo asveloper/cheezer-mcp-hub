@@ -1,0 +1,10 @@
+{
+  "name": "CashFlow Engine",
+  "description": "Search a backtested options-strategy library, measure portfolios, run Monte Carlo and the Hunter. Analysis only: it cannot trade.",
+  "publisher": "CashFlow Engine",
+  "repository": "https://github.com/CashflowEngine/cashflow-engine-plugin",
+  "url": "https://mcp.cashflowengine.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

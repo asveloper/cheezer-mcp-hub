@@ -1,0 +1,10 @@
+{
+  "name": "Myop",
+  "description": "Turn the pages of your app into small apps that run inside chats with Myop.",
+  "publisher": "Myop",
+  "website": "https://myop.dev/",
+  "url": "https://mcp.myop.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

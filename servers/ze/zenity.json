@@ -1,0 +1,11 @@
+{
+  "name": "Zenity",
+  "description": "See the assistants and automations your company runs and their security risks, in Zenity.",
+  "publisher": "Zenity",
+  "website": "https://zenity.io/",
+  "url": "https://mcp.zenity.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

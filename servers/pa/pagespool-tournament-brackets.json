@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Tournament Brackets",
+  "description": "Tournament bracket maker: a knockout for 2 to 64 teams, or groups first, as a PDF to print.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/graphviz/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 2
+}

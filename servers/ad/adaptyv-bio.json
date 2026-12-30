@@ -1,0 +1,10 @@
+{
+  "name": "Adaptyv Bio",
+  "description": "Order lab tests of protein designs at Adaptyv Bio and read back the binding data.",
+  "publisher": "Adaptyv Bio",
+  "url": "https://mcp.adaptyvbio.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

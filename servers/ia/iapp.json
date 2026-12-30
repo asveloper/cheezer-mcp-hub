@@ -1,0 +1,10 @@
+{
+  "name": "iApp",
+  "description": "Read Thai papers, turn Thai speech into text and more with iApp, from Thailand.",
+  "publisher": "iApp Technology",
+  "website": "https://iapp.co.th/",
+  "url": "https://mcp.iapp.co.th/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

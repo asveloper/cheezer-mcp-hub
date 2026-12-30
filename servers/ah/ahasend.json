@@ -1,0 +1,13 @@
+{
+  "name": "AhaSend",
+  "description": "Send email and manage domains, templates and contacts in AhaSend.",
+  "publisher": "AhaSend",
+  "website": "https://ahasend.com/",
+  "repository": "https://github.com/AhaSend/ahasend-mcp",
+  "url": "https://mcp.ahasend.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AhaSend. Send email, check deliverability, set up domains, and run templates, contacts and campaigns."
+}

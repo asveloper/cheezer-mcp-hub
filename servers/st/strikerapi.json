@@ -1,0 +1,25 @@
+{
+  "name": "StrikerAPI",
+  "description": "Look up results, lineups, standings and shots from 75 football competitions.",
+  "publisher": "StrikerAPI",
+  "website": "https://strikerapi.com/",
+  "repository": "https://github.com/sports-data-hq/soccer-mcp-server",
+  "url": "https://mcp.strikerapi.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "StrikerAPI API key",
+      "hint": "Your StrikerAPI API key. Get a free key (500 credits every month) at strikerapi.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "StrikerAPI. Soccer data and odds API (StrikerAPI): 39 tools over REST and MCP, 500 free credits a month."
+}

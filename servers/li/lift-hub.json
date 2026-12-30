@@ -1,0 +1,23 @@
+{
+  "name": "Lift Hub",
+  "description": "AI secretary: one inbox, memory, minutes, goals, social, Notion, accounting. Sends after approval.",
+  "publisher": "ummshun",
+  "website": "https://lift-ai.jp/en/hub/",
+  "repository": "https://github.com/ummshun/lift-hub",
+  "url": "https://mcp.lift-ai.jp/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "lift_hub_token",
+      "label": "Connector token",
+      "hint": "Lift Hub connector token issued by Lift Solutions (starts with lhc1.)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

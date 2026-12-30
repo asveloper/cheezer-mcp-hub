@@ -1,0 +1,12 @@
+{
+  "name": "Zoom Rooms",
+  "description": "Manage meeting rooms, their devices and calendars in Zoom Rooms.",
+  "publisher": "Zoom",
+  "website": "https://www.zoom.com/",
+  "url": "https://mcp.zoom.us/mcp/rooms/streamable",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Zoom Rooms MCP Server. Zoom Rooms server for managing rooms, devices, locations, tags, and calendar resources."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MentionMCP",
+  "description": "AI agent radar: 19 live sources, 12 tools, GEO, competitor change radar, B2B & marketplace reviews.",
+  "publisher": "smocke20-lab",
+  "website": "https://mentionmcp.com/",
+  "repository": "https://github.com/smocke20-lab/mentionmcp-plugin",
+  "url": "https://mentionmcp.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

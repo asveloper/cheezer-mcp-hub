@@ -1,0 +1,10 @@
+{
+  "name": "bitERP",
+  "description": "Look after the clients, invoices and sales of your business in bitERP.",
+  "publisher": "bitERP",
+  "website": "https://biterp.ai/",
+  "url": "https://mcp.biterp.ai/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

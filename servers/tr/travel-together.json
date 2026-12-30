@@ -1,0 +1,10 @@
+{
+  "name": "Travel Together",
+  "description": "Plan trips with friends, share the plan and split the costs in Travel Together.",
+  "publisher": "Travel Together",
+  "website": "https://traveltogetherapp.com/",
+  "url": "https://mcp.traveltogetherapp.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

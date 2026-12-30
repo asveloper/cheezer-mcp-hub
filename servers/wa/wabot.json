@@ -1,0 +1,11 @@
+{
+  "name": "Wabot",
+  "description": "WhatsApp Business API on your own number: templates, chats, contacts, campaigns and AI replies.",
+  "publisher": "PinetechITSolutions",
+  "website": "https://wabot.shop/",
+  "repository": "https://github.com/PinetechITSolutions/wabot-whatsapp",
+  "url": "https://api.wabot.shop/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

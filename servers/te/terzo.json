@@ -1,0 +1,11 @@
+{
+  "name": "Terzo",
+  "description": "Look up contracts with suppliers and what your company spends in Terzo.",
+  "publisher": "Terzo",
+  "website": "https://terzo.ai/",
+  "url": "https://mcp.terzo.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OpenWhispr",
+  "description": "Find the notes and transcripts of what you dictated or recorded in OpenWhispr.",
+  "publisher": "OpenWhispr",
+  "website": "https://openwhispr.com/",
+  "url": "https://mcp.openwhispr.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

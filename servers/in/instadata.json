@@ -1,0 +1,23 @@
+{
+  "name": "Instadata",
+  "description": "Get public Instagram profiles, posts, reels, ads and transcripts.",
+  "publisher": "nikhonit",
+  "website": "https://instadata.dev/",
+  "repository": "https://github.com/nikhonit/instagram-api-skills",
+  "url": "https://mcp.instadata.dev",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "instadata_key",
+      "label": "Instadata API key",
+      "hint": "Create a key at instadata.dev/app/keys. Sent only to the Instadata MCP endpoint.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

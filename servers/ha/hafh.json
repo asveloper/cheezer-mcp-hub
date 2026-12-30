@@ -1,0 +1,12 @@
+{
+  "name": "HafH",
+  "description": "Find hotels in Japan and abroad with HafH and see your membership, coins and bookings.",
+  "publisher": "HafH",
+  "website": "https://hafh.com/",
+  "url": "https://mcp.hafh.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

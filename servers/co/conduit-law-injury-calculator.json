@@ -1,0 +1,13 @@
+{
+  "name": "Conduit Law Injury Calculator",
+  "description": "Estimate what an injury claim in the U.S. could bring and until when you must file it.",
+  "publisher": "Conduit Law",
+  "website": "https://conduit.law/",
+  "repository": "https://github.com/premie/conduit-law-injury-calculator-mcp",
+  "url": "https://conduit.law/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Conduit Law Injury Settlement Calculator. Free, zero-PII injury settlement ranges, filing deadlines and cited injury law for all 50 states."
+}

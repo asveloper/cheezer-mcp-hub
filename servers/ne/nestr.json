@@ -1,0 +1,12 @@
+{
+  "name": "Nestr",
+  "description": "Work with the circles, roles and projects of a team that leads itself, in Nestr.",
+  "publisher": "Nestr",
+  "website": "https://nestr.io/",
+  "repository": "https://github.com/nestr-dev/nestr-mcp",
+  "url": "https://mcp.nestr.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Connect AI to Nestr for Holacracy, Sociocracy, and self-organizing teams."
+}

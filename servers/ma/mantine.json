@@ -1,0 +1,52 @@
+{
+  "name": "Mantine",
+  "description": "Look up Mantine's React components and hooks: how to use them, their props and examples.",
+  "publisher": "Mantine",
+  "website": "https://mantine.dev/",
+  "repository": "https://github.com/mantinedev/mantine",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 32154,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@mantine/mcp-server",
+      "version": "9.9.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 17514496
+  },
+  "tools": [
+    {
+      "name": "search_docs",
+      "title": "Search Mantine documentation",
+      "description": "Search all Mantine documentation — components, hooks, @mantine/form, styling, theming, guides and FAQ. Returns ranked matches; a match may point at a specific section, which can then be fetched with…"
+    },
+    {
+      "name": "get_item_doc",
+      "title": "Get Mantine documentation",
+      "description": "Get documentation for a Mantine component, hook, guide or FAQ page. Without a section it returns an outline (description plus section list) — pass a section to fetch just that part, or full:true for…"
+    },
+    {
+      "name": "get_item_props",
+      "title": "Get Mantine props or signature",
+      "description": "Get props for a Mantine component, or the TypeScript signature for a hook. Pages documenting an API in prose point at the relevant section instead."
+    },
+    {
+      "name": "list_items",
+      "title": "List Mantine documentation items",
+      "description": "List Mantine documentation items, filtered by kind, nav group, category, package or a text query."
+    },
+    {
+      "name": "get_api",
+      "title": "Resolve a Mantine symbol",
+      "description": "Resolve a Mantine symbol (useForm, useDisclosure, UseFormReturnType) to its TypeScript signature and exported types, without knowing which page documents it."
+    }
+  ]
+}

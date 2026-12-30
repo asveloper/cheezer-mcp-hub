@@ -1,0 +1,12 @@
+{
+  "name": "Wolfram",
+  "description": "Calculate exactly and look up facts with Wolfram Language and Wolfram Alpha.",
+  "publisher": "Wolfram Research",
+  "website": "https://www.wolfram.com/",
+  "url": "https://agenttools.wolfram.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Integrates Wolfram Language and Wolfram|Alpha accessing curated data and sophisticated algorithms."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Rewardvane Library",
+  "description": "Look up credit cards and payment cards and which pays most for a purchase.",
+  "publisher": "houshanai",
+  "repository": "https://github.com/houshanai/rewardvane-plugins",
+  "url": "https://rewardvane.com/api/public/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 1
+}

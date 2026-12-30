@@ -1,0 +1,10 @@
+{
+  "name": "Masnet",
+  "description": "Search Chile's public tenders, prices and orders with Masnet.",
+  "publisher": "masnet-spa",
+  "repository": "https://github.com/masnet-spa/gemini-extension",
+  "url": "https://mcp.masnet.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BioTuring",
+  "description": "Work with the data on single cells and tissues in the databases of BioTuring.",
+  "publisher": "BioTuring",
+  "website": "https://bioturing.com/",
+  "url": "https://mcp.bioturing.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BioTuring MCP. GPU-accelerated compute engine for BioTuring's biological databases"
+}

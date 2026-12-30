@@ -1,0 +1,24 @@
+{
+  "name": "GetFreeCarCheck",
+  "description": "Look up the tests, mileage, recalls and road tax of a car in the UK by its number plate.",
+  "publisher": "GetFreeCarCheck",
+  "website": "https://getfreecarcheck.co.uk/",
+  "repository": "https://github.com/getfreecarcheck/car-data-api",
+  "url": "https://api.getfreecarcheck.co.uk/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GetFreeCarCheck API key",
+      "hint": "Every tool, number plate checks included, answers with no key. Send your free GetFreeCarCheck API key (getfreecarcheck.co.uk/developers) for lookups of your own.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "GetFreeCarCheck: UK car reliability and MOT data. UK car reliability, MOT faults, mileage, recalls, ULEZ and car tax from 92m+ DVSA MOT tests."
+}

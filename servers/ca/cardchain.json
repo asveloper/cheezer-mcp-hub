@@ -1,0 +1,10 @@
+{
+  "name": "CardChain",
+  "description": "Look up what sports cards are worth and whether it pays to have them graded.",
+  "publisher": "CardChain",
+  "website": "https://cardchain.ai/",
+  "url": "https://api.cardchain.ai/mcp/chatgpt",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

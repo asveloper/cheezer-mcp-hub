@@ -1,0 +1,11 @@
+{
+  "name": "Formal",
+  "description": "Control who may reach your company's databases and servers, with Formal.",
+  "publisher": "Formal",
+  "website": "https://formal.ai/",
+  "url": "https://mcp.formal.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

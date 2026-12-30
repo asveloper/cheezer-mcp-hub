@@ -1,0 +1,10 @@
+{
+  "name": "inmydata",
+  "description": "Ask about the orders, contracts and documents of your business in inmydata.",
+  "publisher": "inmydata",
+  "website": "https://inmydata.com/",
+  "url": "https://oe-mcp.inmydata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

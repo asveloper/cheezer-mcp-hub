@@ -1,0 +1,10 @@
+{
+  "name": "DNSControl Docs",
+  "description": "Search the docs of DNSControl, which keeps the DNS entries of your domains as code.",
+  "publisher": "DNSControl",
+  "website": "https://dnscontrol.org/",
+  "url": "https://docs.dnscontrol.org/~gitbook/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

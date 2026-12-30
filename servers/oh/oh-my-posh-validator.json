@@ -1,0 +1,13 @@
+{
+  "name": "Oh My Posh Validator",
+  "description": "Check a theme for Oh My Posh, which styles the command line, for mistakes.",
+  "publisher": "Oh My Posh",
+  "website": "https://ohmyposh.dev/",
+  "repository": "https://github.com/JanDeDobbeleer/oh-my-posh",
+  "url": "https://ohmyposh.dev/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Oh My Posh Validator. Validate oh-my-posh configurations and segment snippets against the official schema."
+}

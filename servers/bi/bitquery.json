@@ -1,0 +1,11 @@
+{
+  "name": "Bitquery",
+  "description": "On-chain data: DEX trades, prices, pump.fun launches, wallet tracing, Hyperliquid, Polymarket.",
+  "publisher": "Bitquery",
+  "website": "https://docs.bitquery.io/",
+  "repository": "https://github.com/bitquery/mcp",
+  "url": "https://mcp.bitquery.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

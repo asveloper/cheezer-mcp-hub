@@ -1,0 +1,11 @@
+{
+  "name": "Ticker All",
+  "description": "Trade in your MetaTrader accounts and see their prices and orders through Ticker All.",
+  "publisher": "Ticker All",
+  "website": "https://tickerall.com/",
+  "url": "https://mcp.tickerall.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TickerAll. Connect your MetaTrader 5 accounts to Claude: trading, market data, account management."
+}

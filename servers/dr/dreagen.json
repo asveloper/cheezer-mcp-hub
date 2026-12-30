@@ -1,0 +1,11 @@
+{
+  "name": "Dreagen",
+  "description": "Agency platform that helps AIGC creators monetize: short-drama promotion and paid creator tasks.",
+  "publisher": "Dreagen",
+  "website": "https://dreagen.ai/en/ai-assistants/",
+  "repository": "https://github.com/dreagen-ai/dreagen-short-drama-toolkit",
+  "url": "https://mcp.dreagen.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

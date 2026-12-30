@@ -1,0 +1,11 @@
+{
+  "name": "Restplass",
+  "description": "Find package holidays and charter flights from Norway with current prices.",
+  "publisher": "Restplass.no",
+  "website": "https://www.restplass.no/api",
+  "url": "https://www.restplass.no/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Restplass travel search. Realtime package holiday and charter flight prices from Norway. Inventory not on Google Flights.. travel, booking, trips"
+}

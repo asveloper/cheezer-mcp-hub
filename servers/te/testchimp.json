@@ -1,0 +1,11 @@
+{
+  "name": "TestChimp",
+  "description": "Plan, write, run and maintain tests of your app with TestChimp.",
+  "publisher": "Aware Labs",
+  "website": "https://testchimp.io/",
+  "url": "https://mcp.testchimp.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TestChimp. Release evidence for its human: approved scenarios in your repo, verified tests, and a go or no-go."
+}

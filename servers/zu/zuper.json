@@ -1,0 +1,13 @@
+{
+  "name": "Zuper",
+  "description": "Manage field service jobs, schedules, estimates and invoices in Zuper.",
+  "publisher": "Zuper",
+  "website": "https://www.zuper.co/",
+  "repository": "https://github.com/ZuperHQ/mcp",
+  "url": "https://mcp.zuperpro.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Zuper. Zuper field service management: jobs, scheduling, customers, estimates, invoices, assets."
+}

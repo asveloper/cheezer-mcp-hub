@@ -1,0 +1,11 @@
+{
+  "name": "LedgerBeaver",
+  "description": "Look after supplier bills, customer invoices and bank entries of a U.S. company in LedgerBeaver.",
+  "publisher": "LedgerBeaver",
+  "website": "https://ledgerbeaver.com/",
+  "url": "https://mcp.ledgerbeaver.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LedgerBeaver Finance. Governed finance operations for AP, AR, GL, approvals, reporting, and payments."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Cal.com",
+  "description": "Manage bookings, event types and your availability in Cal.com.",
+  "publisher": "Cal.com",
+  "website": "https://cal.com/",
+  "url": "https://mcp.cal.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

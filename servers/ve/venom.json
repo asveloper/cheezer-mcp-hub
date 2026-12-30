@@ -1,0 +1,11 @@
+{
+  "name": "Venom",
+  "description": "Multiplayer for the coding agents your team already uses: shared tasks, decisions, skills and tools.",
+  "publisher": "venomlabs-dev",
+  "website": "https://venomlabs.dev/",
+  "repository": "https://github.com/venomlabs-dev/plugin",
+  "url": "https://mcp.venomlabs.dev",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

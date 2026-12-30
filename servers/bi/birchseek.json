@@ -1,0 +1,11 @@
+{
+  "name": "BirchSeek",
+  "description": "Research keywords, write cited SEO articles, approve each gate and publish to your site.",
+  "publisher": "BirchSeek",
+  "website": "https://birchseek.com/",
+  "repository": "https://github.com/birchseek/agent-plugin",
+  "url": "https://api.birchseek.com/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

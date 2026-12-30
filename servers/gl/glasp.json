@@ -1,0 +1,12 @@
+{
+  "name": "Glasp",
+  "description": "Search your web and Kindle highlights and notes in Glasp.",
+  "publisher": "Glasp",
+  "website": "https://glasp.co/",
+  "url": "https://glasp.co/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Search your Glasp web and Kindle highlights and notes. Read-only except bookmark saves you approve."
+}

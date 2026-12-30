@@ -1,0 +1,11 @@
+{
+  "name": "Checkin",
+  "description": "See the events that you run with Checkin, a ticket service from Norway. It only reads.",
+  "publisher": "Checkin",
+  "website": "https://checkin.no/",
+  "url": "https://mcp.checkin.no/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

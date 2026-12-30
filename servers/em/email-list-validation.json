@@ -1,0 +1,23 @@
+{
+  "name": "Email List Validation",
+  "description": "Find out which addresses on your mailing list work before you write to them.",
+  "publisher": "Email List Validation",
+  "website": "https://app.emaillistvalidation.com/agent-gateway",
+  "url": "https://app.emaillistvalidation.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Email List Validation API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Email List Validation Email Verification. Verify emails (valid/invalid/risky/unknown): MX, SMTP, catch-all, disposable. Free agent key."
+}

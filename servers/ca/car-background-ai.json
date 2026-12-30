@@ -1,0 +1,11 @@
+{
+  "name": "Car Background AI",
+  "description": "Replace car photo backgrounds, hide license plates and add dealer logos for vehicle listings.",
+  "publisher": "Car",
+  "website": "https://carbackground.ai/",
+  "repository": "https://github.com/carbackground/mcp",
+  "url": "https://api.carbackground.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

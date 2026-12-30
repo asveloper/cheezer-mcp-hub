@@ -1,0 +1,11 @@
+{
+  "name": "Namespace ENS",
+  "description": "Look up ENS names, their owners and profiles and get a new name ready with Namespace.",
+  "publisher": "Namespace",
+  "repository": "https://github.com/thenamespace/ens-mcp",
+  "url": "https://ens-mcp.namespace.ninja/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ENS. ENS names: resolve, read profiles and ownership, list names, prepare registrations and changes"
+}

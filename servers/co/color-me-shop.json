@@ -1,0 +1,13 @@
+{
+  "name": "Color Me Shop",
+  "description": "Manage your online shop on the Japanese platform Color Me Shop.",
+  "publisher": "GMO Pepabo",
+  "website": "https://help.shop-pro.jp/hc/ja/articles/49646901116819",
+  "repository": "https://github.com/pepabo/colormeshop-mcp",
+  "url": "https://agent.colorme.app/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Color Me Shop MCP Server. Official remote MCP server for Color Me Shop.. e-commerce, ecommerce, online store"
+}

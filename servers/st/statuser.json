@@ -1,0 +1,23 @@
+{
+  "name": "Statuser",
+  "description": "Watch services and manage incidents and status pages in Statuser.",
+  "publisher": "Statuser",
+  "website": "https://statuser.cloud/",
+  "repository": "https://github.com/statuser-cloud/mcp",
+  "url": "https://mcp.statuser.cloud",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Statuser API key",
+      "hint": "Statuser API key as a token.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Statuser. Monitor services, manage incidents and status pages in Statuser.cloud from your AI assistant.. monitoring, observability"
+}

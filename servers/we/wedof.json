@@ -1,0 +1,10 @@
+{
+  "name": "Wedof",
+  "description": "Look up the files and trainees of your training company in Wedof, from France. It only reads.",
+  "publisher": "Wedof",
+  "website": "https://wedof.fr/",
+  "url": "https://mcp.wedof.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

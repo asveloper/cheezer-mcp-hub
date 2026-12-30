@@ -1,0 +1,11 @@
+{
+  "name": "Balance",
+  "description": "Look after invoices and payments of the companies that buy from you, in Balance.",
+  "publisher": "Balance",
+  "website": "https://getbalance.com/",
+  "url": "https://mcp.getbalance.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,21 @@
+{
+  "name": "PulsePost",
+  "description": "Schedule, publish and manage social media posts across X, Threads, Bluesky, Mastodon, YouTube, TikTok, Pinterest, Telegram and more with PulsePost.",
+  "publisher": "PulsePost",
+  "repository": "https://github.com/PulsePostApp/pulsepost-gemini-extension",
+  "url": "https://nindzia.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "pulsepost_api_key",
+      "label": "Pulse Post API key",
+      "hint": "Your PulsePost API key (PulsePost Settings Agents / Dev). Keys starting with pp_ belong to the current platform.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

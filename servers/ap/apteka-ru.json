@@ -1,0 +1,11 @@
+{
+  "name": "Apteka.ru",
+  "description": "Find medicine at the Russian online pharmacy Apteka.ru, order it and see your orders.",
+  "publisher": "Apteka.ru",
+  "website": "https://apteka.ru/",
+  "url": "https://mcp.apteka.ru/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

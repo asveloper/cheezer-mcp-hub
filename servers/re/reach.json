@@ -1,0 +1,11 @@
+{
+  "name": "Reach",
+  "description": "Read and answer LinkedIn messages, search Sales Navigator and publish posts.",
+  "publisher": "kanbox-io",
+  "website": "https://www.reachmcp.com/",
+  "repository": "https://github.com/kanbox-io/reachmcp-mcp-server",
+  "url": "https://app.reachmcp.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 1
+}

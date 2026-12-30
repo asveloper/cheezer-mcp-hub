@@ -1,0 +1,10 @@
+{
+  "name": "UptimeScout",
+  "description": "See whether online services are down, where and since when, with UptimeScout. It only reads.",
+  "publisher": "UptimeScout",
+  "website": "https://uptimescout.com/",
+  "url": "https://mcp.uptimescout.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

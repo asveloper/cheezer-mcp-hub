@@ -1,0 +1,11 @@
+{
+  "name": "ティッカーコード (TickerCode)",
+  "description": "Japanese stock disclosures (TDnet/EDINET), news, financials and watchlists.",
+  "publisher": "ティッカーコード (TickerCode)",
+  "website": "https://ticker-code.com/",
+  "repository": "https://github.com/tickercode/gemini-cli-extension",
+  "url": "https://api.ticker-code.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

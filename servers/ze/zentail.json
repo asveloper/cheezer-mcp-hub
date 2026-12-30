@@ -1,0 +1,12 @@
+{
+  "name": "Zentail",
+  "description": "See how your products do on all marketplaces in Zentail: listings, faults, stock and orders.",
+  "publisher": "Zentail",
+  "website": "https://developer.zentail.com/",
+  "url": "https://app.zentail.com/v2/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Zentail. Read your Zentail catalog, listings, listing errors, inventory and orders across marketplaces."
+}

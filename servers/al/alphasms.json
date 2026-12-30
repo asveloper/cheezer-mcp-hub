@@ -1,0 +1,11 @@
+{
+  "name": "AlphaSMS",
+  "description": "Send SMS and Viber messages to your customers with AlphaSMS, from Ukraine.",
+  "publisher": "AlphaSMS",
+  "website": "https://alphasms.ua/",
+  "url": "https://mcp.alphasms.ua/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

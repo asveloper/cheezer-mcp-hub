@@ -1,0 +1,10 @@
+{
+  "name": "QS Research",
+  "description": "Read AI price forecasts for U.S. stocks, funds and indexes.",
+  "publisher": "henryzhangpku",
+  "repository": "https://github.com/henryzhangpku/katy-claude-plugin",
+  "url": "https://research.quantsignals.xyz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "RealUptime",
+  "description": "Watch whether your websites are up, follow errors and incidents, and keep a public status page.",
+  "publisher": "RealUptime",
+  "website": "https://docs.realuptime.io/",
+  "url": "https://mcp.realuptime.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "RealUptime API key",
+      "hint": "API key from dashboard.realuptime.io/settings/api-keys (. Works on every plan; plan limits apply to what a key can create.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "RealUptime. RealUptime Monitoring and Errors: monitors, status pages, alerts, incidents and error issues.. monitoring, observability"
+}

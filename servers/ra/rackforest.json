@@ -1,0 +1,11 @@
+{
+  "name": "RackForest",
+  "description": "Look after your cloud servers at the host RackForest in Hungary.",
+  "publisher": "RackForest",
+  "website": "https://rackforest.com/",
+  "url": "https://mcp.rackforest.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

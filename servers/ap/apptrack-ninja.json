@@ -1,0 +1,12 @@
+{
+  "name": "AppTrack Ninja",
+  "description": "See where an app stands in the App Store and Google Play, which words it ranks for and its ads.",
+  "publisher": "AppTrack Ninja",
+  "website": "https://apptrack.ninja/",
+  "repository": "https://github.com/sulubeyn/apptrack-ninja-mcp",
+  "url": "https://mcp.apptrack.ninja",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AppTrack Ninja. App Store and Google Play intelligence: apps, charts, keyword ranks, versions, ads, creatives."
+}

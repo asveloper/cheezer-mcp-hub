@@ -1,0 +1,11 @@
+{
+  "name": "Aura CRM",
+  "description": "Bangladesh merchant CRM: WhatsApp/Messenger/Instagram inbox, leads, catalog, COD risk, courier, GA4.",
+  "publisher": "auraajenticai",
+  "website": "https://auraajenticai.cloud/",
+  "repository": "https://github.com/auraajenticai/aura-cloud-plugin",
+  "url": "https://client.auraajenticai.cloud/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

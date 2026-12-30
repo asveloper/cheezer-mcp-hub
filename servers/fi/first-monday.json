@@ -1,0 +1,12 @@
+{
+  "name": "First Monday",
+  "description": "Find remote jobs that can really hire someone who lives in your country.",
+  "publisher": "First Monday",
+  "website": "https://firstmonday.ai/",
+  "repository": "https://github.com/firstmonday-ai/first-monday-mcp",
+  "url": "https://mcp.firstmonday.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "First Monday. Remote jobs, and for 23 countries whether each can hire someone living there, quoting the post."
+}

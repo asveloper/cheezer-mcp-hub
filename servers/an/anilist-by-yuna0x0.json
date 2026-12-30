@@ -1,0 +1,285 @@
+{
+  "name": "AniList by yuna0x0",
+  "description": "Look up anime and manga, their characters, staff and studios on AniList, and with a key your own lists.",
+  "publisher": "yuna0x0",
+  "repository": "https://github.com/yuna0x0/anilist-mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "anilist_token",
+      "label": "AniList token",
+      "hint": "Only for your own lists. Make a client at anilist.co/settings/developer. The program's page on GitHub says how to get its token.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ANILIST_TOKEN"
+    }
+  ],
+  "stars": 90,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "anilist-mcp",
+      "version": "1.4.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "anilist-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 32325632
+  },
+  "tools": [
+    {
+      "name": "favourite_studio",
+      "title": "Favourite/Unfavourite Studio",
+      "description": "[Requires Login] Favourite or unfavourite a studio by its ID"
+    },
+    {
+      "name": "get_genres",
+      "title": "Get Genres",
+      "description": "Get all available genres on AniList",
+      "readOnly": true
+    },
+    {
+      "name": "get_media_tags",
+      "title": "Get Media Tags",
+      "description": "Get all available media tags on AniList",
+      "readOnly": true
+    },
+    {
+      "name": "get_site_statistics",
+      "title": "Get Site Statistics",
+      "description": "Get AniList site statistics over the last seven days",
+      "readOnly": true
+    },
+    {
+      "name": "get_studio",
+      "title": "Get Studio Information",
+      "description": "Get information about a studio by its AniList ID or name",
+      "readOnly": true
+    },
+    {
+      "name": "delete_activity",
+      "title": "Delete an AniList Activity",
+      "description": "[Requires Login] Delete the current authorized user's activity post"
+    },
+    {
+      "name": "get_activity",
+      "title": "Get an AniList Activity",
+      "description": "Get a specific AniList activity by its ID",
+      "readOnly": true
+    },
+    {
+      "name": "get_user_activity",
+      "title": "Get a User's AniList Activities",
+      "description": "Fetch activities from a user",
+      "readOnly": true
+    },
+    {
+      "name": "post_message_activity",
+      "title": "Post or Update an AniList Message Activity",
+      "description": "[Requires Login] Post a new message activity or update an existing one"
+    },
+    {
+      "name": "post_text_activity",
+      "title": "Post or Update an AniList Text Activity",
+      "description": "[Requires Login] Post a new text activity or update an existing one"
+    },
+    {
+      "name": "add_list_entry",
+      "title": "Add List Entry",
+      "description": "[Requires Login] Add an entry to the authorized user's list"
+    },
+    {
+      "name": "get_user_anime_list",
+      "title": "Get User Anime List",
+      "description": "Get a user's anime list",
+      "readOnly": true
+    },
+    {
+      "name": "get_user_manga_list",
+      "title": "Get User Manga List",
+      "description": "Get a user's manga list",
+      "readOnly": true
+    },
+    {
+      "name": "remove_list_entry",
+      "title": "Remove List Entry",
+      "description": "[Requires Login] Remove an entry from the authorized user's list"
+    },
+    {
+      "name": "update_list_entry",
+      "title": "Update List Entry",
+      "description": "[Requires Login] Update an entry on the authorized user's list"
+    },
+    {
+      "name": "get_anime",
+      "title": "Get Anime Details",
+      "description": "Get detailed information about anime by AniList ID(s)",
+      "readOnly": true
+    },
+    {
+      "name": "favourite_anime",
+      "title": "Favourite/Unfavourite Anime",
+      "description": "[Requires Login] Favourite or unfavourite an anime by its ID"
+    },
+    {
+      "name": "favourite_manga",
+      "title": "Favourite/Unfavourite Manga",
+      "description": "[Requires Login] Favourite or unfavourite a manga by its ID"
+    },
+    {
+      "name": "get_manga",
+      "title": "Get Manga Details",
+      "description": "Get detailed information about manga by AniList ID(s)",
+      "readOnly": true
+    },
+    {
+      "name": "get_character",
+      "title": "Get Character Info",
+      "description": "Get information about a character by their AniList ID or name",
+      "readOnly": true
+    },
+    {
+      "name": "favourite_character",
+      "title": "Favourite/Unfavourite Character",
+      "description": "[Requires Login] Favourite or unfavourite a character by its ID"
+    },
+    {
+      "name": "favourite_staff",
+      "title": "Favourite/Unfavourite Staff Member",
+      "description": "[Requires Login] Favourite or unfavourite a staff member by their ID"
+    },
+    {
+      "name": "get_todays_birthday_characters",
+      "title": "Get Today's Birthday Characters",
+      "description": "Get all characters whose birthday is today",
+      "readOnly": true
+    },
+    {
+      "name": "get_todays_birthday_staff",
+      "title": "Get Today's Birthday Staff Members",
+      "description": "Get all staff members whose birthday is today",
+      "readOnly": true
+    },
+    {
+      "name": "get_staff",
+      "title": "Get Staff Member Info",
+      "description": "Get information about staff member by their AniList ID or name",
+      "readOnly": true
+    },
+    {
+      "name": "get_recommendation",
+      "title": "Get AniList Recommendation by ID",
+      "description": "Get an AniList recommendation by its ID",
+      "readOnly": true
+    },
+    {
+      "name": "get_recommendations_for_media",
+      "title": "Get AniList Recommendations for Media",
+      "description": "Get AniList recommendations for a specific media",
+      "readOnly": true
+    },
+    {
+      "name": "search_activity",
+      "title": "AniList Activity Search",
+      "description": "Search for activities on AniList",
+      "readOnly": true
+    },
+    {
+      "name": "search_anime",
+      "title": "AniList Anime Search",
+      "description": "Search for anime with query term and filters",
+      "readOnly": true
+    },
+    {
+      "name": "search_character",
+      "title": "AniList Character Search",
+      "description": "Search for characters based on a query term",
+      "readOnly": true
+    },
+    {
+      "name": "search_manga",
+      "title": "AniList Manga Search",
+      "description": "Search for manga with query term and filters",
+      "readOnly": true
+    },
+    {
+      "name": "search_staff",
+      "title": "AniList Staff Search",
+      "description": "Search for staff members based on a query term",
+      "readOnly": true
+    },
+    {
+      "name": "search_studio",
+      "title": "AniList Studio Search",
+      "description": "Search for studios based on a query term",
+      "readOnly": true
+    },
+    {
+      "name": "search_user",
+      "title": "AniList User Search",
+      "description": "Search for users on AniList",
+      "readOnly": true
+    },
+    {
+      "name": "delete_thread",
+      "title": "Delete AniList Thread",
+      "description": "[Requires Login] Delete a thread by its ID"
+    },
+    {
+      "name": "get_thread",
+      "title": "Get AniList Thread",
+      "description": "Get a specific thread by its AniList ID",
+      "readOnly": true
+    },
+    {
+      "name": "get_thread_comments",
+      "title": "Get AniList Thread Comments",
+      "description": "Get comments for a specific thread",
+      "readOnly": true
+    },
+    {
+      "name": "get_full_user_info",
+      "title": "Get Full User Info",
+      "description": "Get a user's complete profile and stats information",
+      "readOnly": true
+    },
+    {
+      "name": "follow_user",
+      "title": "Follow/Unfollow User",
+      "description": "[Requires Login] Follow or unfollow a user by their ID"
+    },
+    {
+      "name": "get_authorized_user",
+      "title": "Get Authorized User",
+      "description": "[Requires Login] Get profile information of the currently authorized user",
+      "readOnly": true
+    },
+    {
+      "name": "get_user_recent_activity",
+      "title": "Get User Recent Activity",
+      "description": "Get recent activity from a user",
+      "readOnly": true
+    },
+    {
+      "name": "get_user_profile",
+      "title": "Get User Profile",
+      "description": "Get a user's AniList profile",
+      "readOnly": true
+    },
+    {
+      "name": "get_user_stats",
+      "title": "Get User Stats",
+      "description": "Get a user's AniList statistics",
+      "readOnly": true
+    },
+    {
+      "name": "update_user",
+      "title": "Update User Settings",
+      "description": "[Requires Login] Update user settings"
+    }
+  ]
+}

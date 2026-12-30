@@ -1,0 +1,82 @@
+{
+  "name": "Gemini File Search by Kanshi Tanaike",
+  "description": "Manage the stores of Google's File Search, add texts and ask them questions.",
+  "publisher": "Kanshi Tanaike",
+  "repository": "https://github.com/tanaikech/FileSearchStore-extension",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "gemini_api_key",
+      "label": "Gemini API key",
+      "hint": "At aistudio.google.com.",
+      "secret": true,
+      "in": "env",
+      "variable": "GEMINI_API_KEY"
+    }
+  ],
+  "stars": 15,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "tanaikech/FileSearchStore-extension",
+      "commit": "d53fdad48a3194aa3de39a56ceae5a809c988dca",
+      "before": "2026-12-30T00:00:00.000Z",
+      "folder": "mcp-server",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["src/file-search-store-extension.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 53964800
+  },
+  "tools": [
+    {
+      "name": "file_search_store_create",
+      "description": "Use this to create a new file search store."
+    },
+    {
+      "name": "file_search_store_list",
+      "description": "Use this to get a list of file search stores."
+    },
+    {
+      "name": "file_search_store_delete",
+      "description": "Use this to delete the file search store."
+    },
+    {
+      "name": "file_search_store_get",
+      "description": "Use this to get the metadata of the file search store."
+    },
+    {
+      "name": "file_search_store_upload_media",
+      "description": "Use this to upload a file or a raw text to the file search store."
+    },
+    {
+      "name": "file_search_store_import_file",
+      "description": "Use this to upload a file or a raw text to the file search store."
+    },
+    {
+      "name": "operation_get",
+      "description": "Use this to get the latest state of a long-running operation. Clients can use this method to poll the operation result at intervals as recommended by the API service."
+    },
+    {
+      "name": "document_delete",
+      "description": "Use this to delete a document."
+    },
+    {
+      "name": "document_get",
+      "description": "Use this to get information about a specific Document."
+    },
+    {
+      "name": "document_list",
+      "description": "Use this to list all Documents in a file search store."
+    },
+    {
+      "name": "generate_content",
+      "description": "Use this to generate content using the file search stores with Gemini API."
+    }
+  ]
+}

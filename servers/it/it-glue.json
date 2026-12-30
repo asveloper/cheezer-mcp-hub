@@ -1,0 +1,11 @@
+{
+  "name": "IT Glue",
+  "description": "Look up the IT documentation of your clients in IT Glue: devices, systems and guides.",
+  "publisher": "Kaseya",
+  "website": "https://itglue.com/",
+  "url": "https://mcp.itglue.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

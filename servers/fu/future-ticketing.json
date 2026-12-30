@@ -1,0 +1,11 @@
+{
+  "name": "Future Ticketing",
+  "description": "Look up the ticket sales of your club or venue in Future Ticketing from Ireland. It only reads.",
+  "publisher": "Future Ticketing",
+  "website": "https://futureticketing.ie/",
+  "url": "https://mcp.futureticketing.ie/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

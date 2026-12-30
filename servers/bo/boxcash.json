@@ -1,0 +1,10 @@
+{
+  "name": "BoxCash",
+  "description": "Look up balances, bills to pay and to receive and cards in BoxCash, in Brazil.",
+  "publisher": "dcpagotto",
+  "repository": "https://github.com/dcpagotto/boxcash-gemini-extension",
+  "url": "https://boxcash.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

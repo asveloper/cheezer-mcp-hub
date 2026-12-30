@@ -1,0 +1,11 @@
+{
+  "name": "SlashForms",
+  "description": "Create and publish forms, edit their landing pages, and read submissions and analytics.",
+  "publisher": "SlashForms",
+  "website": "https://slashforms.ai/",
+  "repository": "https://github.com/slashforms/slashforms-plugin",
+  "url": "https://api.slashforms.ai/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

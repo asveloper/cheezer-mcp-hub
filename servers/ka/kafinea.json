@@ -1,0 +1,10 @@
+{
+  "name": "Kafinea",
+  "description": "Work with the customers, offers and bills of your company in Kafinea from France.",
+  "publisher": "Madiasoft",
+  "website": "https://kafinea.com/",
+  "url": "https://mcp.kafinea.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "InfraPulse",
+  "description": "24-provider cloud/AI/registry status & 30d uptime, CVE/KEV checks, DNS/HTTP triage & LLM pricing.",
+  "publisher": "quorumpulse",
+  "website": "https://quorumpulse.com/",
+  "repository": "https://github.com/quorumpulse/mcp",
+  "url": "https://quorumpulse.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

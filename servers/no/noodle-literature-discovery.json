@@ -1,0 +1,12 @@
+{
+  "name": "Noodle Literature Discovery",
+  "description": "Search biomedical papers and follow their citations and related work.",
+  "publisher": "Helena Bioinformatics",
+  "website": "https://noodle.helena.bio/",
+  "repository": "https://github.com/helena-bioinformatics/noodle-mcp",
+  "url": "https://api.helena.bio/noodle/v1/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Noodle Biomedical Literature Discovery MCP. Search biomedical papers, inspect publication records, and traverse citation or semantic graphs."
+}

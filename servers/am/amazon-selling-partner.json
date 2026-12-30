@@ -1,0 +1,11 @@
+{
+  "name": "Amazon Selling Partner",
+  "description": "Check listings, orders, stock and sales of your Amazon seller account.",
+  "publisher": "Amazon",
+  "website": "https://sellercentral.amazon.com/",
+  "url": "https://sellingpartner-ai.amazon.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

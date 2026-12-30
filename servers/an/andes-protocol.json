@@ -1,0 +1,11 @@
+{
+  "name": "Andes Protocol",
+  "description": "Search public tenders in Chile (ChileCompra) with Andes Protocol.",
+  "publisher": "Andes Protocol",
+  "website": "https://www.andesprotocol.com/",
+  "url": "https://mcp.andesprotocol.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Andes Protocol. Public procurement for AI agents: Chile tenders and Compra Ágil, fit, buyer and supplier history."
+}

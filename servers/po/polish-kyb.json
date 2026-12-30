@@ -1,0 +1,22 @@
+{
+  "name": "Polish KYB",
+  "description": "Know-your-business checks for Polish companies: KRS, owners, insolvency, sanctions, gazette notices.",
+  "publisher": "ContentWriterco",
+  "website": "https://compabase.com/due-diligence",
+  "repository": "https://github.com/ContentWriterco/Polish-KYB-MCP",
+  "url": "https://compabase.com/api/mcp/kyb",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "compabase_mcp",
+      "label": "Compabase MCP key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

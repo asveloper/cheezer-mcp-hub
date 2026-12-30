@@ -1,0 +1,11 @@
+{
+  "name": "Discovery Education",
+  "description": "Find videos, lessons and activities for school classes in Discovery Education.",
+  "publisher": "Discovery Education",
+  "website": "https://discoveryeducation.com/",
+  "url": "https://mcp.discoveryeducation.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

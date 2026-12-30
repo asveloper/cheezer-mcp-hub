@@ -1,0 +1,11 @@
+{
+  "name": "Graviola",
+  "description": "Search people and work contact details to find business customers.",
+  "publisher": "heuv-technologies",
+  "website": "https://graviola.dev/",
+  "repository": "https://github.com/heuv-technologies/graviola",
+  "url": "https://mcp.graviola.dev/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 146
+}

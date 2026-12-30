@@ -1,0 +1,12 @@
+{
+  "name": "eShoppingAdvisor",
+  "description": "Read verified reviews of online shops in Italy on eShoppingAdvisor before you buy.",
+  "publisher": "eShoppingAdvisor",
+  "website": "https://eshoppingadvisor.com/",
+  "url": "https://mcp.eshoppingadvisor.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e-commerce, ecommerce, online store"
+}

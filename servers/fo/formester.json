@@ -1,0 +1,13 @@
+{
+  "name": "Formester",
+  "description": "Read, search and update the answers sent to your Formester forms.",
+  "publisher": "Formester",
+  "website": "https://formester.com/",
+  "repository": "https://github.com/formester/mcp",
+  "url": "https://app.formester.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Give AI agents access to form submissions — read, search, update, and process file attachments."
+}

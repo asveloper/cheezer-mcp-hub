@@ -1,0 +1,13 @@
+{
+  "name": "TalkJS",
+  "description": "Set up and manage TalkJS chat for your app.",
+  "publisher": "TalkJS",
+  "website": "https://talkjs.com/",
+  "repository": "https://github.com/talkjs/skills",
+  "url": "https://mcp.talkjs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TalkJS. Let your AI assistant configure and manage TalkJS chat in your app."
+}

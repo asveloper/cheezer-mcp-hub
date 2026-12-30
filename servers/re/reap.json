@@ -1,0 +1,11 @@
+{
+  "name": "reap",
+  "description": "Cut long videos into short clips with captions and dubbing and publish them.",
+  "publisher": "reap",
+  "website": "https://reap.video/",
+  "url": "https://mcp.reap.video/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

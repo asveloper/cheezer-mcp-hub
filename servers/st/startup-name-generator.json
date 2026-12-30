@@ -1,0 +1,21 @@
+{
+  "name": "Startup Name Generator",
+  "description": "Generate startup names with an available .com, checked live, then screen US and EU trademarks.",
+  "publisher": "Startup Name Generator",
+  "website": "https://startupnamegenerator.com/",
+  "repository": "https://github.com/startupnamegenerator/gemini-extension",
+  "url": "https://startupnamegenerator.com/api/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "startupnamegenerator_api_key",
+      "label": "Startupnamegenerator API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

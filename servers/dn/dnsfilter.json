@@ -1,0 +1,11 @@
+{
+  "name": "DNSFilter",
+  "description": "See which websites were opened or blocked in your network, with DNSFilter.",
+  "publisher": "DNSFilter",
+  "website": "https://dnsfilter.com/",
+  "url": "https://mcp.dnsfilter.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "StoreFeeder",
+  "description": "Look after the orders, stock and parcels of your UK online shops in StoreFeeder.",
+  "publisher": "Royal Mail Group",
+  "website": "https://storefeeder.com/",
+  "url": "https://mcp.storefeeder.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

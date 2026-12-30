@@ -1,0 +1,22 @@
+{
+  "name": "Tensorust UAS Pro",
+  "description": "TFR check: is there a TFR here now, can my drone fly; drone Remote ID serial lookup (FAA), free.",
+  "publisher": "tensorust-ai",
+  "website": "https://uas.tensorust.com/",
+  "repository": "https://github.com/tensorust-ai/drone-airspace-tfr-mcp",
+  "url": "https://uas.tensorust.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "HubFit",
+  "description": "Look after the clients, check-ins and tasks of your fitness coaching in HubFit.",
+  "publisher": "HubFit",
+  "website": "https://hubfit.com/",
+  "url": "https://mcp.hubfit.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

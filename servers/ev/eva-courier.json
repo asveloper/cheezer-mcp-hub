@@ -1,0 +1,10 @@
+{
+  "name": "Eva Courier",
+  "description": "Follow your parcels, stock and the money collected for you at Eva Courier in Peru.",
+  "publisher": "Eva Courier",
+  "website": "https://evacourier.pe/",
+  "url": "https://mcp.evacourier.pe/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

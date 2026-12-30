@@ -1,0 +1,11 @@
+{
+  "name": "InfraNodus",
+  "description": "Turn texts into a map of their ideas and see what is missing, with InfraNodus.",
+  "publisher": "InfraNodus",
+  "website": "https://infranodus.com/",
+  "url": "https://mcp.infranodus.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

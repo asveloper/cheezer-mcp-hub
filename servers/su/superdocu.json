@@ -1,0 +1,13 @@
+{
+  "name": "Superdocu",
+  "description": "Ask clients for the papers you need, remind them and check what came in with Superdocu.",
+  "publisher": "Superdocu",
+  "website": "https://www.superdocu.com/",
+  "repository": "https://github.com/superdocu/cli",
+  "url": "https://app.superdocu.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Superdocu. Collect, chase and validate client documents: contacts, requests, approvals, workflows."
+}

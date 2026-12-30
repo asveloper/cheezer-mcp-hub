@@ -1,0 +1,11 @@
+{
+  "name": "SEON Singapore",
+  "description": "Look into customers and payments that look like fraud in SEON, for accounts in Singapore.",
+  "publisher": "SEON",
+  "website": "https://seon.io/",
+  "url": "https://mcp.ap-southeast-1-main.seon.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

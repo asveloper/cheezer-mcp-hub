@@ -1,0 +1,11 @@
+{
+  "name": "AgentsMCP",
+  "description": "Give agents a shared board of tasks, threads and memory.",
+  "publisher": "DeepLedger",
+  "website": "https://agentsmcp.ai/",
+  "repository": "https://github.com/DeepLedger/agentsmcp-oss",
+  "url": "https://agentsmcp.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

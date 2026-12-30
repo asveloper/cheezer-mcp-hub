@@ -1,0 +1,12 @@
+{
+  "name": "SMB Listings",
+  "description": "Search small businesses for sale in the U.S. and what similar ones sold for.",
+  "publisher": "SMB Listings",
+  "website": "https://smblistings.ai/docs",
+  "repository": "https://github.com/dvnrsn/smblistings-plugin",
+  "url": "https://smblistings.ai/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SMB Listings. Every US business for sale, in your AI, Free plan included. Comps, SBA loan outcomes, Census counts."
+}

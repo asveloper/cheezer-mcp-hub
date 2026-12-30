@@ -1,0 +1,11 @@
+{
+  "name": "CometChat Docs",
+  "description": "CometChat docs and recipes, plus your account after sign-in: apps, users, settings, keys, webhooks.",
+  "publisher": "CometChat",
+  "website": "https://www.cometchat.com/",
+  "repository": "https://github.com/cometchat/cometchat-skills",
+  "url": "https://mcp.cometchat.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 196
+}

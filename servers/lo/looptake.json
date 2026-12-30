@@ -1,0 +1,11 @@
+{
+  "name": "Looptake",
+  "description": "Open-source AI video studio: script, cast, generate, edit and post videos.",
+  "publisher": "loruorg",
+  "website": "https://looptake.com/",
+  "repository": "https://github.com/loruorg/looptake",
+  "url": "https://looptake.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 3
+}

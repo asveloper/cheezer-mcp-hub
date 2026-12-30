@@ -1,0 +1,10 @@
+{
+  "name": "Fiber AI V3",
+  "description": "Search companies and people and look up contact details with Fiber's newest tools.",
+  "publisher": "fiber-ai",
+  "repository": "https://github.com/fiber-ai/fiber-ai-plugin",
+  "url": "https://mcp.fiber.ai/mcp/v3",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 2
+}

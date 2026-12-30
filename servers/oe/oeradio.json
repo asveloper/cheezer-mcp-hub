@@ -1,0 +1,12 @@
+{
+  "name": "OERadio",
+  "description": "Look up band plans and work out cable loss and power for amateur radio. It only reads.",
+  "publisher": "OERadio",
+  "website": "https://oeradio.at/",
+  "repository": "https://github.com/achildrenmile/oeradio-mcp",
+  "url": "https://oeradio-mcp.oeradio.at/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Amateur radio MCP server with band plans, EIRP, cable loss, antenna gains, and more"
+}

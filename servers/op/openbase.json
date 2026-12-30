@@ -1,0 +1,11 @@
+{
+  "name": "OpenBase",
+  "description": "Look up French companies: officers, accounts, notices and court decisions.",
+  "publisher": "OpenBase",
+  "website": "https://openbase.fr/",
+  "url": "https://openbase.fr/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OpenBase — entreprises françaises. French company data: SIREN registry, officers, annual accounts, BODACC, court decisions. No key."
+}

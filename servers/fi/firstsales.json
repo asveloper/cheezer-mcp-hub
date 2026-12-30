@@ -1,0 +1,12 @@
+{
+  "name": "FirstSales",
+  "description": "Look up companies, deals and campaign results in the CRM FirstSales and add contacts.",
+  "publisher": "FirstSales",
+  "website": "https://firstsales.io/",
+  "url": "https://api.app.firstsales.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "FirstSales. OAuth CRM tools for companies, deals, campaign insights and contact creation in FirstSales.. CRM"
+}

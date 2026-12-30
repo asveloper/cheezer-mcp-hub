@@ -1,0 +1,12 @@
+{
+  "name": "Simplifyd Cloud",
+  "description": "Run services, databases and domains on Simplifyd Cloud, made for Nigeria and Kenya.",
+  "publisher": "Simplifyd",
+  "website": "https://simplifyd.com/",
+  "repository": "https://github.com/simplifyd-systems/cloud-mcp",
+  "url": "https://mcp.simplifyd.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Simplifyd Cloud. Deploy and manage services, databases, domains and DNS on Simplifyd Cloud."
+}

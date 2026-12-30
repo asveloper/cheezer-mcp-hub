@@ -1,0 +1,11 @@
+{
+  "name": "Calendly",
+  "description": "Share your availability, book and move meetings and look up events in Calendly.",
+  "publisher": "Calendly",
+  "website": "https://calendly.com/",
+  "url": "https://mcp.calendly.com",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ContactMonkey",
+  "description": "See how many employees open and read your company's emails, with ContactMonkey. It only reads.",
+  "publisher": "ContactMonkey",
+  "website": "https://contactmonkey.com/",
+  "url": "https://mcp.contactmonkey.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "HR, human resources"
+}

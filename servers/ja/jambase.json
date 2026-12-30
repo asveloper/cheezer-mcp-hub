@@ -1,0 +1,11 @@
+{
+  "name": "JamBase",
+  "description": "Find concerts and festivals by artist, place and date on JamBase.",
+  "publisher": "JamBase",
+  "website": "https://jambase.com/",
+  "url": "https://mcp.jambase.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

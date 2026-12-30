@@ -1,0 +1,11 @@
+{
+  "name": "SyncGaze",
+  "description": "Your SyncGaze Mail: search, summarise and draft mail. Sending needs your approval.",
+  "publisher": "SyncGaze",
+  "website": "https://mail.syncgaze.in/connect-ai/",
+  "repository": "https://github.com/SyncGaze/ai-plugins",
+  "url": "https://mcp.syncgaze.in/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

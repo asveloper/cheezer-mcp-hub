@@ -1,0 +1,11 @@
+{
+  "name": "BrowserPair",
+  "description": "Work in your own signed-in Chrome, with approvals and verified results.",
+  "publisher": "BrowserPair",
+  "website": "https://browserpair.com/",
+  "repository": "https://github.com/BrowserPair/browserpair-integrations",
+  "url": "https://mcp.browserpair.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

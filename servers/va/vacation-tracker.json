@@ -1,0 +1,13 @@
+{
+  "name": "Vacation Tracker",
+  "description": "Request and manage leave and holidays in Vacation Tracker.",
+  "publisher": "Vacation Tracker",
+  "website": "https://vacationtracker.io/",
+  "repository": "https://github.com/vacationtracker/mcp-server",
+  "url": "https://mcp.vacationtracker.io",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Vacation Tracker. Manage leave, PTO and holidays in Vacation Tracker from Claude, ChatGPT, Copilot and other AI tools.. HR, human resources"
+}

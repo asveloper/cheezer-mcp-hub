@@ -1,0 +1,11 @@
+{
+  "name": "DechoNet",
+  "description": "34 security tools: phishing links, exposure maps, DNS, SSL, PQC, history, pivots.",
+  "publisher": "node-man",
+  "website": "https://dechonet.com/",
+  "repository": "https://github.com/node-man/dechonet-mcp",
+  "url": "https://dechonet.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 1
+}

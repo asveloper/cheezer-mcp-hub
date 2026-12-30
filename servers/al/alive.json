@@ -1,0 +1,11 @@
+{
+  "name": "Alive",
+  "description": "Manage rooms, files, views, agents and deployments in Alive.",
+  "publisher": "alive-engine",
+  "website": "https://docs.alive.dev/",
+  "repository": "https://github.com/alive-engine/alive-plugin",
+  "url": "https://engine.alive.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wapliss",
+  "description": "Read, summarize and send WhatsApp messages.",
+  "publisher": "Wapliss",
+  "website": "https://wapliss.com/",
+  "repository": "https://github.com/wapliss/whatsapp-for-gemini",
+  "url": "https://wapliss.com/mcp/v1",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

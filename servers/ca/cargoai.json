@@ -1,0 +1,10 @@
+{
+  "name": "CargoAi",
+  "description": "Compare air cargo rates, request quotes and track shipments in CargoAi.",
+  "publisher": "CargoAi",
+  "website": "https://www.cargoai.co/",
+  "url": "https://api.cargoai.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

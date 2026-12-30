@@ -1,0 +1,10 @@
+{
+  "name": "Tera",
+  "description": "See what your company spends and where it can save in Tera.",
+  "publisher": "Tera",
+  "website": "https://tera.cloud/",
+  "url": "https://mcp.tera.cloud/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

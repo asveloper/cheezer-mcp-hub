@@ -1,0 +1,11 @@
+{
+  "name": "Ravenpost",
+  "description": "Schedule & publish social media posts to Instagram, TikTok, X, LinkedIn, YouTube, Pinterest & more.",
+  "publisher": "target1m",
+  "website": "https://ravenpo.st/",
+  "repository": "https://github.com/target1m/ravenpost-mcp",
+  "url": "https://api.ravenpo.st/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

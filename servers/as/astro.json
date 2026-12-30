@@ -1,0 +1,12 @@
+{
+  "name": "Astro",
+  "description": "Set up voice channels and voice roles on your Discord server with the bot Astro.",
+  "publisher": "Astro",
+  "website": "https://astro-bot.space/",
+  "repository": "https://github.com/bot-astro/astro-mcp",
+  "url": "https://mcp.astro-bot.space/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Astro. Configure the Astro Discord bot: temporary voice channels, voice roles, interfaces, templates"
+}

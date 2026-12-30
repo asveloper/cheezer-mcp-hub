@@ -1,0 +1,12 @@
+{
+  "name": "Bitcoin.com Explorer",
+  "description": "Look up Bitcoin blocks, transactions and addresses, explained in plain words.",
+  "publisher": "Bitcoin.com",
+  "website": "https://www.bitcoin.com/explorer/api/",
+  "url": "https://www.bitcoin.com/api/explorer/mcp/",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Bitcoin.com Explorer. Read-only Bitcoin mainnet data: blocks, transactions and addresses, explained in plain English."
+}

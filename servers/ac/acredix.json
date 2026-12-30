@@ -1,0 +1,11 @@
+{
+  "name": "Acredix",
+  "description": "Check the papers of the contractors who work for your company in Chile in Acredix.",
+  "publisher": "Acredix",
+  "website": "https://acredix.cl/",
+  "url": "https://mcp.acredix.cl/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Acredix. Acredita contratistas en Chile: lee expedientes, revisa documentos con IA y genera formatos."
+}

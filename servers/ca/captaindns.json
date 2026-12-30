@@ -1,0 +1,13 @@
+{
+  "name": "CaptainDNS",
+  "description": "Check the DNS, email protection and certificates of a domain and plan changes to them.",
+  "publisher": "CaptainDNS",
+  "website": "https://www.captaindns.com/",
+  "repository": "https://github.com/CaptainDNS/captaindns-mcp",
+  "url": "https://mcp.captaindns.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CaptainDNS. DNS, DNSSEC, email authentication (SPF, DKIM, DMARC, BIMI, MTA-STS), TLS and HTTP checks."
+}

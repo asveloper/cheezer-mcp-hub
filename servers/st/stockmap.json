@@ -1,0 +1,11 @@
+{
+  "name": "StockMap",
+  "description": "US stock research: a model's nightly 14-day read on each stock, its reasons, and its graded record.",
+  "publisher": "yojowa",
+  "website": "https://stockmap.io/assistants",
+  "repository": "https://github.com/yojowa/stockmap-plugin",
+  "url": "https://stockmap.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

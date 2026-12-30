@@ -1,0 +1,11 @@
+{
+  "name": "Astra 3D",
+  "description": "Turn a picture or a sentence into a 3D model with materials. Download it as GLB or STL.",
+  "publisher": "linksee-dev",
+  "website": "https://astra3d.ai/",
+  "repository": "https://github.com/linksee-dev/astra3d-cli",
+  "url": "https://astra3d.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Trident Security",
+  "description": "Test your website, API and cloud for security holes and see what was found, in Trident.",
+  "publisher": "Trident Security",
+  "website": "https://trident.security/",
+  "url": "https://mcp.trident.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

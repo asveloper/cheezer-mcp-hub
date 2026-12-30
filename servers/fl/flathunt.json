@@ -1,0 +1,12 @@
+{
+  "name": "FlatHunt",
+  "description": "Find furnished flats and rooms in Berlin and other European cities and set alerts on FlatHunt.",
+  "publisher": "FlatHunt",
+  "website": "https://flat-hunt.com/",
+  "repository": "https://github.com/Mixalloff/flat-hunt-mcp",
+  "url": "https://mcp.flat-hunt.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FlatHunt. Search furnished Berlin housing, compare listings, and manage favorites and saved-search alerts."
+}

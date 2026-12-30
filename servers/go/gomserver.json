@@ -1,0 +1,10 @@
+{
+  "name": "GOMserver",
+  "description": "Work with electronic invoices in the Dominican Republic, Guatemala and El Salvador in GOMserver.",
+  "publisher": "GOM Solutions",
+  "website": "https://nubegom.com/",
+  "url": "https://mcp.nubegom.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

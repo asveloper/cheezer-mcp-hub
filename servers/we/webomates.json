@@ -1,0 +1,11 @@
+{
+  "name": "Webomates",
+  "description": "Look up the test cases for your software in Webomates. It only reads.",
+  "publisher": "Webomates",
+  "website": "https://webomates.com/",
+  "url": "https://mcp.webomates.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

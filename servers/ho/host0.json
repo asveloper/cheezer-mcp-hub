@@ -1,0 +1,11 @@
+{
+  "name": "Host0",
+  "description": "Manage apps your agent published to host0: sharing, versions, analytics and shared data.",
+  "publisher": "Host0",
+  "website": "https://host0.ai/",
+  "repository": "https://github.com/host0-ai/skills",
+  "url": "https://mcp.host0.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

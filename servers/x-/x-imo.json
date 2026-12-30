@@ -1,0 +1,10 @@
+{
+  "name": "X-IMO",
+  "description": "Look up the properties, clients and deals of your real estate agency in Portugal in X-IMO. It only reads.",
+  "publisher": "X-IMO",
+  "website": "https://ximo.pt/",
+  "url": "https://mcp.ximo.pt/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

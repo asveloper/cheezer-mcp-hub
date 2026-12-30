@@ -1,0 +1,10 @@
+{
+  "name": "zInspector",
+  "description": "Look after inspections, tasks and messages for the homes you rent out, in zInspector.",
+  "publisher": "zInspector",
+  "website": "https://zinspector.com/",
+  "url": "https://mcp.zinspector.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

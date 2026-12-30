@@ -1,0 +1,12 @@
+{
+  "name": "Nymrel",
+  "description": "Audit websites, find domains, check golf club gaps and score video hooks. File reads need OAuth.",
+  "publisher": "Nymrel",
+  "website": "https://nymrel.com/",
+  "repository": "https://github.com/nymrel/nymrel-plugin",
+  "url": "https://mcp.nymrel.com/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["nymrel_audit_website", "nymrel_find_domain", "nymrel_golf_bag_gap", "nymrel_social_clip_score"]
+}

@@ -1,0 +1,214 @@
+{
+  "name": "Lunch Money by juftin",
+  "description": "Look into your transactions, budgets and accounts in Lunch Money and sort new spending.",
+  "publisher": "Justin Flannery",
+  "repository": "https://github.com/juftin/lunchmoney-app",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "lunchmoney_access_token",
+      "label": "Lunch Money access token",
+      "hint": "At my.lunchmoney.app/developers.",
+      "secret": true,
+      "in": "env",
+      "variable": "LUNCHMONEY_ACCESS_TOKEN"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "lunchmoney-app",
+      "version": "0.15.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "lunchmoney-app",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 149102592
+  },
+  "tools": [
+    {
+      "name": "list_accounts",
+      "description": "List complete manual and Plaid account collections."
+    },
+    {
+      "name": "list_manual_accounts",
+      "description": "List all manual accounts."
+    },
+    {
+      "name": "list_plaid_accounts",
+      "description": "List all Plaid accounts."
+    },
+    {
+      "name": "get_manual_account",
+      "description": "Return one manual account when available."
+    },
+    {
+      "name": "get_plaid_account",
+      "description": "Return one Plaid account when available."
+    },
+    {
+      "name": "create_manual_account",
+      "description": "Create a manual account."
+    },
+    {
+      "name": "update_manual_account",
+      "description": "Update a manual account."
+    },
+    {
+      "name": "delete_manual_account",
+      "description": "Delete a manual account."
+    },
+    {
+      "name": "trigger_plaid_fetch",
+      "description": "Trigger a Lunch Money Plaid transaction fetch."
+    },
+    {
+      "name": "get_budget_settings",
+      "description": "Return budget-period settings."
+    },
+    {
+      "name": "upsert_budget",
+      "description": "Set one category's budget value."
+    },
+    {
+      "name": "clear_budget",
+      "description": "Clear one category's budget value."
+    },
+    {
+      "name": "list_categories",
+      "description": "List categories with hierarchy controls."
+    },
+    {
+      "name": "get_category",
+      "description": "Return one category when available."
+    },
+    {
+      "name": "create_category",
+      "description": "Create a category."
+    },
+    {
+      "name": "update_category",
+      "description": "Update a category."
+    },
+    {
+      "name": "delete_category",
+      "description": "Delete a category."
+    },
+    {
+      "name": "list_recurring_items",
+      "description": "List recurring items with optional matching information."
+    },
+    {
+      "name": "get_recurring_item",
+      "description": "Return one recurring item."
+    },
+    {
+      "name": "get_category_spending",
+      "description": "Return grouped spending over an inclusive period."
+    },
+    {
+      "name": "get_spending_trends",
+      "description": "Return calendar-bucketed spending and income trends."
+    },
+    {
+      "name": "get_account_summary",
+      "description": "Return a budget summary for the requested period."
+    },
+    {
+      "name": "sync_data",
+      "description": "Synchronize transactions, accounts, categories, and tags from Lunch Money API."
+    },
+    {
+      "name": "get_sync_status",
+      "description": "Return the result of the latest attempted scheduled synchronization."
+    },
+    {
+      "name": "list_tags",
+      "description": "List all tags."
+    },
+    {
+      "name": "get_tag",
+      "description": "Return one tag when available."
+    },
+    {
+      "name": "create_tag",
+      "description": "Create a tag."
+    },
+    {
+      "name": "update_tag",
+      "description": "Update a tag."
+    },
+    {
+      "name": "delete_tag",
+      "description": "Delete a tag."
+    },
+    {
+      "name": "list_transactions",
+      "description": "List filtered transactions."
+    },
+    {
+      "name": "review_transactions",
+      "description": "Return unreviewed transactions, their metadata, categories, and accounts."
+    },
+    {
+      "name": "get_transaction",
+      "description": "Return one transaction graph when available."
+    },
+    {
+      "name": "create_transactions",
+      "description": "Create transactions upstream."
+    },
+    {
+      "name": "bulk_update_transactions",
+      "description": "Bulk-update transactions upstream."
+    },
+    {
+      "name": "bulk_delete_transactions",
+      "description": "Bulk-delete transactions upstream."
+    },
+    {
+      "name": "update_transaction",
+      "description": "Update one transaction upstream."
+    },
+    {
+      "name": "delete_transaction",
+      "description": "Delete one transaction upstream."
+    },
+    {
+      "name": "group_transactions",
+      "description": "Create a transaction group."
+    },
+    {
+      "name": "ungroup_transactions",
+      "description": "Ungroup a transaction group."
+    },
+    {
+      "name": "split_transaction",
+      "description": "Split a transaction."
+    },
+    {
+      "name": "unsplit_transaction",
+      "description": "Unsplit a transaction."
+    },
+    {
+      "name": "upload_attachment",
+      "description": "Upload a transaction attachment."
+    },
+    {
+      "name": "get_attachment",
+      "description": "Return a short-lived attachment URL."
+    },
+    {
+      "name": "delete_attachment",
+      "description": "Delete a transaction attachment."
+    },
+    {
+      "name": "get_user_info",
+      "description": "Return the authenticated Lunch Money user."
+    }
+  ]
+}

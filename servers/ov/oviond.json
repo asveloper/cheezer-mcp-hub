@@ -1,0 +1,12 @@
+{
+  "name": "Oviond",
+  "description": "Make reports in your agency's own look for its clients, from over 100 data sources, in Oviond.",
+  "publisher": "Oviond",
+  "website": "https://oviond.com/",
+  "url": "https://api.oviond.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Build branded agency client reports from 100+ marketing datasources."
+}

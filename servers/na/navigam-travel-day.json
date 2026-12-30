@@ -1,0 +1,11 @@
+{
+  "name": "NAVIGAM Travel Day",
+  "description": "Plan a sample walking day in 16 languages with meal breaks, maps and nearby searches. No bookings.",
+  "publisher": "doveriso-maker",
+  "website": "https://navigam-travel-pilot.vercel.app/",
+  "repository": "https://github.com/doveriso-maker/navigam-travel-skill",
+  "url": "https://navigam-travel-pilot.vercel.app/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0
+}

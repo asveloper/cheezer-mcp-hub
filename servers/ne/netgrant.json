@@ -1,0 +1,12 @@
+{
+  "name": "NetGrant",
+  "description": "Find grants, tax credits and loans for companies in Canada in the free database NetGrant.",
+  "publisher": "NetGrant",
+  "website": "https://netgrant.ca/",
+  "repository": "https://github.com/saman-ns/netgrant-mcp",
+  "url": "https://mcp.netgrant.ca/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "NetGrant — Canadian funding. Search 1,300+ live Canadian funding opportunities — grants, tax credits, accelerators, and loans."
+}

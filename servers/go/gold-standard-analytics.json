@@ -1,0 +1,11 @@
+{
+  "name": "Gold Standard Analytics",
+  "description": "Quote, order and track analytical lab testing, read results and verify certificates of analysis.",
+  "publisher": "Gold Standard Analytics",
+  "website": "https://www.goldstandardanalytics.com/developers/docs",
+  "repository": "https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents",
+  "url": "https://www.goldstandardanalytics.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

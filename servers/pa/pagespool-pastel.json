@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Pastel",
+  "description": "Color palette generator: matching colors for a website, a brand, a room or a wedding, to print.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/pastel/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

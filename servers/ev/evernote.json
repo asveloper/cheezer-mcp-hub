@@ -1,0 +1,12 @@
+{
+  "name": "Evernote",
+  "description": "Search, edit and organize your notes in Evernote and create new ones.",
+  "publisher": "Evernote",
+  "website": "https://evernote.com/",
+  "url": "https://mcp.evernote.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Evernote. Search and edit your Evernote notes, attachments, and tasks from any AI tool."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Happenings Connect",
+  "description": "Run your Happenings pages from your AI through the page CLI: events, tickets, sales and members.",
+  "publisher": "happenings-dk",
+  "website": "https://happenings.social/guide/connect",
+  "repository": "https://github.com/happenings-dk/happenings-ai",
+  "url": "https://api.happenings.social/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,24 @@
+{
+  "name": "AvatarSay",
+  "description": "Create characters for role-playing games with a portrait, voice lines and talking clips.",
+  "publisher": "AvatarSay",
+  "website": "https://avatarsay.com/",
+  "repository": "https://github.com/fourgit/avatarsay-mcp",
+  "url": "https://avatarsay.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AvatarSay API key",
+      "hint": "For discovery & roll_rpg_npc; required for generation tools: (from avatarsay.com/dashboard)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AvatarSay — Fictional Character, RPG NPC & Talking Video MCP. Roll RPG NPCs (Foundry VTT & SillyTavern V2), import stylized art, MP3 barks & talking MP4s."
+}

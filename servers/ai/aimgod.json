@@ -1,0 +1,12 @@
+{
+  "name": "Aimgod",
+  "description": "Plan your day with tasks, habits, goals and focus time in Aimgod.",
+  "publisher": "Aimgod",
+  "website": "https://aimgod.com/",
+  "repository": "https://github.com/sendziuk/aimgod-mcp",
+  "url": "https://app.aimgod.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Aimgod. Calm day planner: tasks, habits, goals and focus, planned by your AI."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Minds",
+  "description": "Run AI market research: synthetic customer panels for concept testing, message testing, segments.",
+  "publisher": "minds-ai-co",
+  "website": "https://getminds.ai/",
+  "repository": "https://github.com/minds-ai-co/minds-mcp",
+  "url": "https://getminds.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 4
+}

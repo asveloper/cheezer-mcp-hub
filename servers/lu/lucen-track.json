@@ -1,0 +1,11 @@
+{
+  "name": "Lucen Track",
+  "description": "Enter the hours you worked and look up projects and reports in Lucen Track.",
+  "publisher": "Lucen Software",
+  "website": "https://lucensoftware.com/",
+  "url": "https://track-api.lucensoftware.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

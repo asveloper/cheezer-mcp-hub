@@ -1,0 +1,11 @@
+{
+  "name": "OfficeEvals",
+  "description": "Compare AI models on real office jobs. Only test files and uploads need sign-in or an API key.",
+  "publisher": "kevintheo-ai",
+  "website": "https://officeevals.com/",
+  "repository": "https://github.com/kevintheo-ai/officeevals-mcp",
+  "url": "https://officeevals.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

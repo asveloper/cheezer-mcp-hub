@@ -1,0 +1,11 @@
+{
+  "name": "File2Host",
+  "description": "Upload files and get a link to share them, with folders and passwords.",
+  "publisher": "File2Host",
+  "website": "https://f2h.io/en/agents",
+  "url": "https://api.f2h.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "File2Host. Upload files and get a share link anyone can open. Organize folders, add passwords, collect files.. cloud storage, file sharing"
+}

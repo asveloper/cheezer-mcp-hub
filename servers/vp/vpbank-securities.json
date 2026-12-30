@@ -1,0 +1,10 @@
+{
+  "name": "VPBank Securities",
+  "description": "Work with your account at VPBank Securities, a stock broker in Vietnam.",
+  "publisher": "VPBank Securities",
+  "website": "https://vpbanks.com.vn/",
+  "url": "https://mcp.vpbanks.com.vn/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

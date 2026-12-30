@@ -1,0 +1,22 @@
+{
+  "name": "Bitbybit CAD Cloud",
+  "description": "Calculate 3D parts from models with sizes you can set, and convert STEP files, at Bitbybit.",
+  "publisher": "Bitbybit",
+  "website": "https://learn.bitbybit.dev/",
+  "url": "https://api.bitbybit.dev/mcp",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Bitbybit CAD Cloud API key",
+      "hint": "A CAD Cloud API key with the scopes of the tools you want to use.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Bitbybit CAD Cloud MCP. Run 3D CAD operations, pipelines, parametric models and STEP conversions on CAD Cloud with a key"
+}

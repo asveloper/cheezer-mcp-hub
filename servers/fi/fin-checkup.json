@@ -1,0 +1,83 @@
+{
+  "name": "Fin Checkup",
+  "description": "Check the finances of Korean listed companies by 17 ratios from their DART filings.",
+  "publisher": "Younghwan Chae",
+  "repository": "https://github.com/younghwan91/fin-checkup",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "dart_api_key",
+      "label": "OpenDART key",
+      "hint": "Free at opendart.fss.or.kr. For companies beyond the shipped data.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "DART_API_KEY"
+    }
+  ],
+  "stars": 1,
+  "excludeTools": ["setup_guide"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "younghwan91/fin-checkup",
+      "commit": "be4a24f595584ac96d6a383762de6344572a9a31",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "with": ["mcp>=2.3.0,<3"]
+      }
+    },
+    "command": "fin-checkup-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 139268096
+  },
+  "tools": [
+    {
+      "name": "search_companies",
+      "title": "회사 찾기 (search companies)",
+      "description": "한국 상장사를 회사 이름·6자리 종목코드·초성(예: ㅅㅅㅈㅈ → 삼성전자)·흔한 별칭(현대차 → 현대자동차)·DART 영문 회사명(Samsung → 삼성전자)으로 찾는다. 결과 순서는 '얼마나 맞았나 → 짧은 이름 → 이름순' 이며 지표 순위가 아니다. total 은 자르기 전 맞은 수 — count 보다 크면 '외 N곳' 이 있다고 말한다. 진단 전에…",
+      "readOnly": true
+    },
+    {
+      "name": "diagnose_company",
+      "title": "재무 진단 (diagnose company)",
+      "description": "회사 하나의 재무 신호등 진단. 이름이나 종목코드를 받아 회사를 찾고, 지표 17개마다 신호·값·단위·계산식·경계값·동종업계 중앙값·작년 값·'왜 이 색' 문장·머리 문장(headline), 회사 페이지와 같은 질문 묶음 5개(groups, 판정 없음), 재무제표 위험 신호, 최근 위험 공시(DART 원문 링크), 출처, 면책 문구, 그리고 보여 주는…",
+      "readOnly": true
+    },
+    {
+      "name": "explain_metric",
+      "title": "지표 해설 (explain metric)",
+      "description": "재무 지표 하나를 쉬운 말로 설명한다: 정의·왜 보나·계산식·업종별 경계값과 그 근거·한계·⊘ 해당 없음 업종과 대신 볼 것. 키(debt_ratio)나 이름(부채비율)을 받는다. Explain one metric in plain words: definition, formula, thresholds by sector and their basis…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_companies",
+      "title": "회사 비교 (compare companies)",
+      "description": "회사 2~4곳의 지표를 정해진 순서로 나란히 놓는다. 회사 순서는 입력 순서이며 우열을 매기지 않는다 — 어느 회사가 낫다고 말하지 말 것. Side-by-side table of 2-4 companies in a fixed metric order. Columns follow the input order; there is no winner and you…",
+      "readOnly": true
+    },
+    {
+      "name": "recent_risk_disclosures",
+      "title": "최근 위험 공시 (recent risk disclosures)",
+      "description": "최근 위험 공시(관리종목·감사의견·감자·전환사채·유상증자·최대주주 변경 등, 공시 제목 기준 분류)의 사실 목록과 DART 원문 링크. 회사를 주면 그 회사만, 비우면 시장 전체(같은 사건은 하나로). 해석·전망을 덧붙이지 말 것. Facts-only list of recent risk-type DART disclosures with original…",
+      "readOnly": true
+    },
+    {
+      "name": "data_status",
+      "title": "데이터 상태 (data status)",
+      "description": "데이터가 언제 기준인지: 빌드 날짜와 며칠 전인지(build_age_days), 수집기가 마지막으로 확인한 날(checked_on), 사업연도, 데이터에 든 연도들, 기대한 사업연도가 반영됐는지(fresh), 단계별 결과(stages), 공시 수집 기간, 회사 수, 출처 모드. Data freshness: build date and its age in…",
+      "readOnly": true
+    },
+    {
+      "name": "setup_status",
+      "title": "설치 상태 (setup status)",
+      "description": "fin-checkup 이 어떻게 설치·설정됐나: 출처 모드(site · site+dart · dart · local), 공개 사이트 연결, 개인 DART 인증키가 설정됐는지(예/아니오와 어디서 오는지만 — 키 값은 절대 돌려주지 않는다), DART 에서 받아 오기가 켜졌는지, 개인 캐시의 사업연도, 다음에 할 일. check_key=true 면 DART…",
+      "readOnly": true
+    }
+  ]
+}

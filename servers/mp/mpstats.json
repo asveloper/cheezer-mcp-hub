@@ -1,0 +1,22 @@
+{
+  "name": "MPSTATS",
+  "description": "See what sells on Wildberries, Ozon and Yandex Market and how much, with MPSTATS.",
+  "publisher": "MPSTATS",
+  "website": "https://mpstats.io/",
+  "url": "https://mcp.mpstats.io/mcp",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "MPSTATS API token",
+      "hint": "In your MPSTATS account, where the link for MCP stands too. It needs a subscription.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Banking",
+  "description": "Boletos, Pix, payments, transfers, bank statements and customers on 40+ Brazilian banks.",
+  "publisher": "universokobana",
+  "website": "https://docs.banking.kobana.com.br/",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://mcp.banking.kobana.com.br",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

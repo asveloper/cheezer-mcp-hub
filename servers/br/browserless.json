@@ -1,0 +1,23 @@
+{
+  "name": "Browserless",
+  "description": "Browser automation, scraping, screenshots and PDFs.",
+  "publisher": "Browserless",
+  "website": "https://docs.browserless.io/",
+  "repository": "https://github.com/browserless/gemini-extension",
+  "url": "https://mcp.browserless.io/mcp",
+  "category": "search",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "browserless_token",
+      "label": "API Token",
+      "hint": "Your Browserless.io API token. Get one at browserless.io.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

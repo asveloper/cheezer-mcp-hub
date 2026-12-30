@@ -1,0 +1,12 @@
+{
+  "name": "LetX",
+  "description": "Write papers in LaTeX together with others, start from over 1,000 templates and get a PDF.",
+  "publisher": "LetX",
+  "website": "https://letx.app/",
+  "repository": "https://github.com/Shahriar-Labs/letx-plugin",
+  "url": "https://api.letx.app/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LetX. Collaborative LaTeX editor: search 1000+ templates, edit projects, and compile them to PDF."
+}

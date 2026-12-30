@@ -1,0 +1,10 @@
+{
+  "name": "mazdek AI",
+  "description": "Kurdish language tools: translation (250+ languages), Kurdish spell and grammar checking, diacritics, Soranî transliteration and speech-to-text.",
+  "publisher": "mazdek-stack",
+  "repository": "https://github.com/mazdek-stack/mazdek-ai-mcp",
+  "url": "https://api.mazdek.ai/api/mcp/full",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

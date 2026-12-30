@@ -1,0 +1,13 @@
+{
+  "name": "Storydoc",
+  "description": "Create and manage presentations in Storydoc.",
+  "publisher": "Storydoc",
+  "website": "https://storydoc.com/",
+  "repository": "https://github.com/DoTell-org/mcp",
+  "url": "https://mcp.storydoc.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Storydoc. Generate and manage Storydoc presentations from any MCP-compatible client."
+}

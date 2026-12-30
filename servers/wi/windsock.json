@@ -1,0 +1,11 @@
+{
+  "name": "Windsock",
+  "description": "Aircraft valuations, registry lookup, cost of ownership, market metrics, reports and logbooks.",
+  "publisher": "team-windsock",
+  "website": "https://windsock.ai/",
+  "repository": "https://github.com/team-windsock/windsock-mcp",
+  "url": "https://windsock.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

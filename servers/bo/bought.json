@@ -1,0 +1,11 @@
+{
+  "name": "Bought",
+  "description": "Search and buy second-hand fashion on Bought and list your own things.",
+  "publisher": "Bought",
+  "website": "https://bought.app/",
+  "url": "https://api.bought.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Bought. Search and buy secondhand fashion, shoes, bags and more on Bought, and list your own items for sale."
+}

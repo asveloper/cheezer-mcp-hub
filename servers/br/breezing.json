@@ -1,0 +1,10 @@
+{
+  "name": "Breezing",
+  "description": "Categorize and reconcile crypto transactions and book them in Xero, QuickBooks or Bexio.",
+  "publisher": "Breezing",
+  "website": "https://breezing.io/",
+  "url": "https://mcp.breezing.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

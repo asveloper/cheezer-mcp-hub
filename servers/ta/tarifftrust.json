@@ -1,0 +1,21 @@
+{
+  "name": "TariffTrust",
+  "description": "US import duties and fees for an HTS code, an origin and a value, each with its source.",
+  "publisher": "TariffTrust",
+  "website": "https://tarifftrust.com/",
+  "repository": "https://github.com/tarifftrust/gemini-cli-extension",
+  "url": "https://api.tarifftrust.com/mcp/",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "tarifftrust_api_key",
+      "label": "Tariff Trust API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

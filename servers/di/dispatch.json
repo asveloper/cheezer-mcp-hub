@@ -1,0 +1,11 @@
+{
+  "name": "Dispatch",
+  "description": "Get a price for a delivery in the U.S., order it and follow it with Dispatch.",
+  "publisher": "Dispatch",
+  "website": "https://dispatchit.com/",
+  "url": "https://mcp.dispatchit.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

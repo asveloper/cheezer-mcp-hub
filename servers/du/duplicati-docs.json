@@ -1,0 +1,11 @@
+{
+  "name": "Duplicati Docs",
+  "description": "Search the manual of Duplicati, free software for encrypted backups.",
+  "publisher": "Duplicati",
+  "website": "https://duplicati.com/",
+  "url": "https://docs.duplicati.com/~gitbook/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

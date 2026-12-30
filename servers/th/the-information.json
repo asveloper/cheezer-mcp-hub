@@ -1,0 +1,11 @@
+{
+  "name": "The Information",
+  "description": "Search and read tech and business news from The Information with a corporate subscription.",
+  "publisher": "The Information",
+  "website": "https://theinformation.com/",
+  "url": "https://mcp.theinformation.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

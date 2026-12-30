@@ -1,0 +1,11 @@
+{
+  "name": "Meridian PMO",
+  "description": "PMO for agencies: projects, work items, cycles, tests, pages, risks, status reports, timesheets.",
+  "publisher": "meridian4pm",
+  "website": "https://www.meridian4pm.com/",
+  "repository": "https://github.com/meridian4pm/meridian-gemini-extension",
+  "url": "https://www.meridian4pm.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

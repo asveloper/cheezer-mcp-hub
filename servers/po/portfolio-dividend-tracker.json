@@ -1,0 +1,10 @@
+{
+  "name": "Portfolio Dividend Tracker",
+  "description": "See your shares, dividends and real return from all your brokers in Portfolio Dividend Tracker.",
+  "publisher": "Portfolio Dividend Tracker",
+  "website": "https://portfoliodividendtracker.com/",
+  "url": "https://mcp.portfoliodividendtracker.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

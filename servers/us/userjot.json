@@ -1,0 +1,13 @@
+{
+  "name": "UserJot",
+  "description": "Answer support, sort feature wishes and write help articles and changelogs in UserJot.",
+  "publisher": "UserJot",
+  "website": "https://userjot.com/",
+  "repository": "https://github.com/UserJot/userjot-plugin",
+  "url": "https://api.userjot.com/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "UserJot. Answer support conversations, write help articles, triage feature requests, and publish changelogs.. helpdesk, help desk, customer support"
+}

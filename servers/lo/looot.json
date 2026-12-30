@@ -1,0 +1,12 @@
+{
+  "name": "Looot",
+  "description": "One key and one balance for 2,500+ data APIs from 90+ providers. Your AI agent pays per call.",
+  "publisher": "Looot",
+  "website": "https://looot.ai/",
+  "repository": "https://github.com/loootai/looot-mcp",
+  "url": "https://api.looot.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "aliases": ["looot"],
+  "stars": 4
+}

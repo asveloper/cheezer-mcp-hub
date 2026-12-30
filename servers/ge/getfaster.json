@@ -1,0 +1,11 @@
+{
+  "name": "Getfaster",
+  "description": "One memory for your team's AI agents: read what the team knows, and save decisions, facts and fixes.",
+  "publisher": "Getfaster",
+  "website": "https://getfaster.dev/",
+  "repository": "https://github.com/getfaster-dev/getfaster",
+  "url": "https://getfaster.dev/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

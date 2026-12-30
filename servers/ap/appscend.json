@@ -1,0 +1,11 @@
+{
+  "name": "AppScend",
+  "description": "iOS App Store review: find and fix what Apple would reject, set up App Store Connect, submit.",
+  "publisher": "AppScend",
+  "website": "https://appscend.ai/",
+  "repository": "https://github.com/appscend-ai/appscend-mcp",
+  "url": "https://api.appscend.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

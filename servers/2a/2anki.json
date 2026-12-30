@@ -1,0 +1,12 @@
+{
+  "name": "2anki",
+  "description": "Turn texts, files, web pages or photos into flashcards for Anki.",
+  "publisher": "2anki.net",
+  "website": "https://2anki.net/",
+  "repository": "https://github.com/2anki/2anki.net",
+  "url": "https://2anki.net/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "2anki. Turn text, files, URLs, or photos into Anki flashcard decks from your AI assistant."
+}

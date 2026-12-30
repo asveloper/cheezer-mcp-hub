@@ -1,0 +1,11 @@
+{
+  "name": "IMPLAN",
+  "description": "Work out what a project or a rule means for jobs, income and taxes in a region, with IMPLAN.",
+  "publisher": "IMPLAN",
+  "website": "https://implan.com/",
+  "url": "https://mcp.implan.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

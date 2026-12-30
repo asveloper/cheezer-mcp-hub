@@ -1,0 +1,11 @@
+{
+  "name": "Labweave",
+  "description": "Find laboratories for experiments and compare the prices of tests and instruments.",
+  "publisher": "Labweave",
+  "website": "https://labweave.co/assistants",
+  "url": "https://labweave.co/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Labweave: find a lab, compare lab prices. Contract labs, research groups, and published prices of experiments, lab tests and instruments."
+}

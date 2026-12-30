@@ -1,0 +1,11 @@
+{
+  "name": "SemanticHub",
+  "description": "Follow news sources, read their articles grouped by topic and turn them into drafts.",
+  "publisher": "SemanticHub",
+  "website": "https://semantichub.app/",
+  "url": "https://mcp.semantichub.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SemanticHub. Monitor news sources, read clustered articles and generated texts, manage goals and workflows."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Angi",
+  "description": "Find plumbers, painters and other professionals for your home in the US on Angi.",
+  "publisher": "Angi",
+  "website": "https://angi.com/",
+  "url": "https://api.angi.com/v1/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

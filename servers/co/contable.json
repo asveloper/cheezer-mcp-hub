@@ -1,0 +1,10 @@
+{
+  "name": "Contable",
+  "description": "Ask about taxes, pay and books of your company at Contable, an online accountant in Chile.",
+  "publisher": "Contable",
+  "website": "https://contable.app/",
+  "url": "https://mcp.contable.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

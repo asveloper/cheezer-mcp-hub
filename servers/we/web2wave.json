@@ -1,0 +1,12 @@
+{
+  "name": "web2wave",
+  "description": "Manage quizzes, paywalls, tests and subscriptions of your web funnels in web2wave.",
+  "publisher": "web2wave",
+  "website": "https://web2wave.com/",
+  "repository": "https://github.com/web2wave/cursor-plugin",
+  "url": "https://mcp.web2wave.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "web2wave. Hosted MCP for web2wave quizzes, paywalls, experiments, and subscriptions."
+}

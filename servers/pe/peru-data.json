@@ -1,0 +1,11 @@
+{
+  "name": "Peru Data",
+  "description": "Look up companies, imports, exports and exchange rates of Peru with Vira.",
+  "publisher": "Vira",
+  "website": "https://mcp.vira.pe/",
+  "url": "https://mcp.vira.pe/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Peru Data MCP by Vira. Sourced data about Peru: company registry (RUC), imports/exports, exchange rate, macro."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pexafy",
+  "description": "Find free stock photos by words or by a similar image, each with its license.",
+  "publisher": "Pexafy",
+  "website": "https://pexafy.com/",
+  "repository": "https://github.com/Pexafy/pexafy-mcp",
+  "url": "https://mcp.pexafy.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Pexafy Stock Photos. Find free-to-use stock photos by words, by image or by similarity; every result names its licence."
+}

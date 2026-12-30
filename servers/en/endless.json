@@ -1,0 +1,11 @@
+{
+  "name": "Endless",
+  "description": "Search, read and create in an Endless workspace: library, projects, chats, social data and AI media.",
+  "publisher": "makingendless",
+  "website": "https://endless.app/",
+  "repository": "https://github.com/makingendless/endless-mcp",
+  "url": "https://mcp.endless.app",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

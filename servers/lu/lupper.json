@@ -1,0 +1,10 @@
+{
+  "name": "Lupper",
+  "description": "Look after customer data, groups and campaigns of your company in Lupper from Sweden.",
+  "publisher": "Lupper",
+  "website": "https://lupper.se/",
+  "url": "https://mcp.lupper.se/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "eCFR.io",
+  "description": "Search and read U.S. federal regulations with sources.",
+  "publisher": "eCFR.io",
+  "website": "https://ecfr.io/developers",
+  "repository": "https://github.com/lrehmann/ecfr-mcp",
+  "url": "https://ecfr.io/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "eCFR.io Federal Regulations. Search and read US federal regulations with legal and inline citations linking to ecfr.io."
+}

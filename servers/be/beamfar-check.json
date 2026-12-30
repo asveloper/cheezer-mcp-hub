@@ -1,0 +1,11 @@
+{
+  "name": "Beamfar Check",
+  "description": "Check any public website: is it down, SSL certificate, domain expiry, DNS, e-mail records, headers.",
+  "publisher": "Beamfar",
+  "website": "https://beamfar.com/",
+  "repository": "https://github.com/Beamfar/integrations",
+  "url": "https://api.beamfar.com/mcp/check",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

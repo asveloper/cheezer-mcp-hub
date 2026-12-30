@@ -1,0 +1,95 @@
+{
+  "name": "Anomalo",
+  "description": "Ask Anomalo which checks on your tables failed, why, and what changed in the data of your warehouse.",
+  "publisher": "Anomalo",
+  "website": "https://www.anomalo.com/",
+  "repository": "https://github.com/datagravity-ai/anomalo-gemini-extension",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "anomalo_instance_host",
+      "label": "Host of your Anomalo",
+      "hint": "The host alone, such as acme.anomalo.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "ANOMALO_INSTANCE_HOST"
+    },
+    {
+      "id": "anomalo_api_secret_token",
+      "label": "Anomalo API key",
+      "hint": "In Anomalo, under Settings, API Keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "ANOMALO_API_SECRET_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "anomalo-mcp",
+      "version": "0.7.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "anomalo-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 71610368
+  },
+  "tools": [
+    {
+      "name": "get_organizations",
+      "title": "Get Organizations",
+      "description": "Retrieves a list of accessible organizations from the Anomalo deployment, including which organization is currently active for the given API key. Schema is {id: int, name: str, is_active: bool}. Each…"
+    },
+    {
+      "name": "set_active_organization",
+      "title": "Set Active Organization",
+      "description": "Sets the active organization for API access to the Anomalo deployment. Each organization is a tenant within the Anomalo deployment. API calls are scoped to the active organization, which is sticky…"
+    },
+    {
+      "name": "get_labels",
+      "title": "Get Labels",
+      "description": "Retrieves a list of labels from the active organization in the Anomalo deployment. Labels are used to organize tables and checks within the Anomalo deployment. Each label has an id which can be used…"
+    },
+    {
+      "name": "get_configured_tables",
+      "title": "Get Configured Tables",
+      "description": "Retrieves a list of configured tables in the active organization. Optionally provide a label name that filters the returned list of tables to only those with the given label. This returns table…"
+    },
+    {
+      "name": "get_checks_for_table",
+      "title": "Get Checks For Table",
+      "description": "Retrieves a list of data quality checks that are configured for the specified table_id. Each check includes its check_id, name, description, whether it is active, and its severity level. This returns…"
+    },
+    {
+      "name": "run_data_quality_checks_on_table",
+      "title": "Run Data Quality Checks On Table",
+      "description": "Triggers a data quality check run on the specified table_id. If check_id is provided, only that specific check will be run; otherwise, all configured checks for the table will be run. check_id may be…"
+    },
+    {
+      "name": "ask_aida",
+      "title": "Ask Aida",
+      "description": "Ask AIDA (Anomalo's AI Data Analyst) a natural language question about a specific table. IMPORTANT: Before calling this tool, confirm with the user: 1. Which Anomalo instance and table you are…"
+    },
+    {
+      "name": "ask_aida_chunked",
+      "title": "Ask Aida Chunked",
+      "description": "Ask AIDA the SAME broad question split across multiple parallel conversations, one per dimension slice. Use this when a single ask_aida call would hit the AIDA processing time limit because the scope…"
+    },
+    {
+      "name": "approve_aida_query",
+      "title": "Approve Aida Query",
+      "description": "Approve or deny a pending AIDA tool call (typically a SQL query that AIDA wants to run). Only needed when ask_aida was called with auto_approve=False (the default). When AIDA pauses to request…"
+    },
+    {
+      "name": "list_aida_conversations",
+      "title": "List Aida Conversations",
+      "description": "List recent AIDA conversations, optionally filtered to a specific table. Useful for checking what questions have already been asked about a table, or retrieving a previous conversation's ID for…"
+    }
+  ]
+}

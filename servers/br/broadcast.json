@@ -1,0 +1,11 @@
+{
+  "name": "Broadcast",
+  "description": "Send texts and voice messages to your contact lists with Broadcast, once called Call Loop.",
+  "publisher": "Broadcast",
+  "website": "https://broadcast.so/",
+  "url": "https://mcp.broadcast.so/",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

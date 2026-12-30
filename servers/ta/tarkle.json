@@ -1,0 +1,11 @@
+{
+  "name": "Tarkle",
+  "description": "Upload, manage and share your business files, and request documents from clients and partners.",
+  "publisher": "Tarkle",
+  "website": "https://tarkle.tech/",
+  "repository": "https://github.com/tarkleHQ/tarkle-mcp-server",
+  "url": "https://mcp.tarkle.tech/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

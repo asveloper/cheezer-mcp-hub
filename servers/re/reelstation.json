@@ -1,0 +1,10 @@
+{
+  "name": "Reelstation",
+  "description": "Checks whether search engines and AI assistants can read a website, and says what to fix.",
+  "publisher": "microstartups-ai",
+  "repository": "https://github.com/microstartups-ai/reelstation-mcp",
+  "url": "https://mcp.reelstation.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Geonode Scraper",
+  "description": "Read, crawl and map websites and search the web with Geonode.",
+  "publisher": "Geonode",
+  "website": "https://docs.geonode.com/",
+  "url": "https://scraper.geonode.io/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Geonode Scraper API key",
+      "hint": "Geonode API key. Optional: without it only extract is available, with anonymous limits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Geonode Scraper API. Extract web pages, crawl and map sites, search the web. Extract needs no key; other tools need one."
+}

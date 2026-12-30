@@ -1,0 +1,24 @@
+{
+  "name": "SalesCloser",
+  "description": "Manage your SalesCloser calls, leads and campaigns.",
+  "publisher": "SalesCloser",
+  "website": "https://salescloser.ai/",
+  "url": "https://app.salescloser.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "SalesCloser API token",
+      "hint": "In SalesCloser under Integrations, API Tokens.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SalesCloser. Manage SalesCloser AI sales agents, leads, campaigns and calls from your AI assistant."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Alai",
+  "description": "Make a presentation from your text in Alai, change slides and save it as PDF or PowerPoint.",
+  "publisher": "Alai",
+  "website": "https://getalai.com/",
+  "repository": "https://github.com/getalai/alai-mcp-server",
+  "url": "https://slides-api.getalai.com/mcp/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Generate, edit, and export AI presentations to PDF, PPTX, or a shareable link."
+}

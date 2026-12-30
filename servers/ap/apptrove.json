@@ -1,0 +1,11 @@
+{
+  "name": "Apptrove",
+  "description": "See where the installs of your app come from and what your ads bring, in Apptrove. It only reads.",
+  "publisher": "Apptrove",
+  "website": "https://apptrove.com/",
+  "url": "https://mcp.apptrove.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

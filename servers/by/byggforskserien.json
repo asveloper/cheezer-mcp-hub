@@ -1,0 +1,11 @@
+{
+  "name": "Byggforskserien",
+  "description": "Look up how to build well in Byggforskserien, the building guides of SINTEF in Norway.",
+  "publisher": "SINTEF",
+  "website": "https://byggforsk.no/",
+  "url": "https://mcp.byggforsk.no/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

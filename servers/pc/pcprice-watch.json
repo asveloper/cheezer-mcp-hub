@@ -1,0 +1,12 @@
+{
+  "name": "pcprice.watch",
+  "description": "See what used PC parts really sell for on eBay in 7 countries.",
+  "publisher": "pcprice.watch",
+  "website": "https://www.pcprice.watch/",
+  "url": "https://www.pcprice.watch/check/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "aliases": ["pcprice.watch"],
+  "reviewed": true,
+  "searchText": "pcprice.watch used PC part prices. Real eBay sold prices for used GPUs, CPUs, RAM and more in 7 markets, and eBay listing price checks."
+}

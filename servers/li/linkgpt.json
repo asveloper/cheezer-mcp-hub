@@ -1,0 +1,23 @@
+{
+  "name": "LinkGPT",
+  "description": "See your Search Console data, find keywords and check your website for search engines.",
+  "publisher": "LinkGPT",
+  "website": "https://www.linkgpt.app/",
+  "url": "https://www.linkgpt.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LinkGPT API key",
+      "hint": "Your LinkGPT connector key, from Settings in the LinkGPT dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LinkGPT. SEO and AI search visibility: Search Console data, keyword research, AI visibility audits and fixes.. SEO"
+}

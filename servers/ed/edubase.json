@@ -1,0 +1,23 @@
+{
+  "name": "EduBase",
+  "description": "Make quizzes and exams in EduBase and see how your students did.",
+  "publisher": "EduBase",
+  "website": "https://edubase.net/",
+  "url": "https://www.edubase.net/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "EduBase API key",
+      "hint": "The secret key for the EduBase API.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "EduBase-Api-Secret",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Official EduBase MCP server: training, exams, competencies and results from your AI assistant"
+}

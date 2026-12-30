@@ -1,0 +1,11 @@
+{
+  "name": "Kobiton",
+  "description": "Reserve real iOS and Android devices, run Appium tests and test runs, and review results on Kobiton.",
+  "publisher": "Kobiton",
+  "website": "https://kobiton.com/",
+  "repository": "https://github.com/kobiton/automate",
+  "url": "https://api.kobiton.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 14
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pydantic Logfire US",
+  "description": "Query traces and metrics with SQL and manage dashboards and alerts in Logfire.",
+  "publisher": "Pydantic",
+  "website": "https://pydantic.dev/",
+  "url": "https://logfire-us.pydantic.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Pydantic Logfire. Query Logfire traces and metrics with SQL, and manage dashboards, alerts and issues.. monitoring, observability"
+}

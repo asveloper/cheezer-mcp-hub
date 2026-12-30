@@ -1,0 +1,12 @@
+{
+  "name": "BaroWatch",
+  "description": "See when the air pressure will drop, for people with migraine and for a day of fishing.",
+  "publisher": "BaroWatch",
+  "website": "https://barowatch.com/",
+  "repository": "https://github.com/StoicEnso/barowatch-mcp",
+  "url": "https://barowatch.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BaroWatch. Free zero-auth barometric pressure remote MCP server: 96h drop velocity, .ics & fishing alerts."
+}

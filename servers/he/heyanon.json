@@ -1,0 +1,13 @@
+{
+  "name": "HeyAnon",
+  "description": "Look after your crypto wallets in plain words: swap, lend and send coins or look into tokens.",
+  "publisher": "HeyAnon",
+  "website": "https://heyanon.ai/",
+  "repository": "https://github.com/RealWagmi/heyanon-ai-cursor-plugin",
+  "url": "https://api.heyanon.ai/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "HeyAnon MCP. HeyAnon on-chain agent: wallets, portfolios, DeFi and CEX actions, transfers, Gemma research."
+}

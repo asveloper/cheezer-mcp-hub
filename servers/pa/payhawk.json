@@ -1,0 +1,12 @@
+{
+  "name": "Payhawk",
+  "description": "Look up and act on cards, invoices, expenses and travel of your company in Payhawk.",
+  "publisher": "Payhawk",
+  "website": "https://payhawk.com/",
+  "url": "https://mcp.payhawk.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "accounting, bookkeeping"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Apostra",
+  "description": "Plan ads with many publishers from one place in Apostra, once called Scope3, and see how they do.",
+  "publisher": "Apostra",
+  "website": "https://docs.apostra.com/v3/overview",
+  "repository": "https://github.com/apostra-public/apostra",
+  "url": "https://api.apostra.com/mcp/v3",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Apostra (formerly Scope3 and Interchange). Plan, run, and understand advertising across sellers from one connected place."
+}

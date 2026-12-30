@@ -1,0 +1,11 @@
+{
+  "name": "Bling",
+  "description": "Manage products, orders, stock and invoices in Bling, the Brazilian business software.",
+  "publisher": "Bling",
+  "website": "https://www.bling.com.br/",
+  "url": "https://mcp.bling.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

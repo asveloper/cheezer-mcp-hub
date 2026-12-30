@@ -1,0 +1,22 @@
+{
+  "name": "Learning Commons",
+  "description": "Look up U.S. school standards, the skills behind them and the order they are learned in.",
+  "publisher": "Learning Commons",
+  "website": "https://learningcommons.org/",
+  "url": "https://kg.mcp.learningcommons.org/mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Learning Commons API key",
+      "hint": "On platform.learningcommons.org, under API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

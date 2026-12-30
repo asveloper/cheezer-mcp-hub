@@ -1,0 +1,11 @@
+{
+  "name": "OpenDQV Cloud",
+  "description": "Check records against your own rules before they are saved with OpenDQV Cloud.",
+  "publisher": "OpenDQV",
+  "website": "https://opendqv.com/",
+  "url": "https://mcp.opendqv.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenDQV Cloud. Check records against your data-quality contracts before they are written. Observe, then enforce."
+}

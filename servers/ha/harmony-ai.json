@@ -1,0 +1,13 @@
+{
+  "name": "Harmony.ai",
+  "description": "See who called, what your Harmony phone assistant told them and how well it does.",
+  "publisher": "Harmony",
+  "website": "https://harmony.ai/",
+  "repository": "https://github.com/harmony-eng/harmony-mcp-server",
+  "url": "https://api.harmony.ai/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Harmony. Manage Harmony voice AI agents, search contacts and calls, read transcripts, and view analytics."
+}

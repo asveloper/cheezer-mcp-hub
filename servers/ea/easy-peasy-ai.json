@@ -1,0 +1,23 @@
+{
+  "name": "Easy-Peasy.AI",
+  "description": "Generate text, images, videos, speech and transcripts with your Easy-Peasy.AI account.",
+  "publisher": "Easy-Peasy.AI",
+  "website": "https://easy-peasy.ai/",
+  "repository": "https://github.com/Easy-Peasy-AI/easy-peasy-mcp",
+  "url": "https://easy-peasy.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "easy_peasy_api_key",
+      "label": "API key",
+      "hint": "Your Easy-Peasy.AI API key. Create one at easy-peasy.ai/settings/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

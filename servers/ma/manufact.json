@@ -1,0 +1,11 @@
+{
+  "name": "Manufact",
+  "description": "Deploy and monitor MCP servers of your own on Manufact and see how they are used.",
+  "publisher": "Manufact",
+  "website": "https://manufact.com/",
+  "url": "https://mcp.manufact.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

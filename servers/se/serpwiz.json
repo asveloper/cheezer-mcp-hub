@@ -1,0 +1,11 @@
+{
+  "name": "SerpWiz",
+  "description": "Search Google and Google Maps and get the results as data.",
+  "publisher": "SerpWiz",
+  "website": "https://serpwiz.com/",
+  "repository": "https://github.com/serpwiz/serpwiz-mcp",
+  "url": "https://api.serpwiz.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

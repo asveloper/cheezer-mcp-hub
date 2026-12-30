@@ -1,0 +1,10 @@
+{
+  "name": "UnoPago",
+  "description": "Take payments in Venezuela and match them with your bank accounts in UnoPago.",
+  "publisher": "UnoPago",
+  "website": "https://unopago.com/",
+  "url": "https://mcp.unopago.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

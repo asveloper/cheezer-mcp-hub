@@ -1,0 +1,23 @@
+{
+  "name": "String Web Access",
+  "description": "Search the web, fetch any URL and map a site as clean, LLM-ready Markdown.",
+  "publisher": "usestring",
+  "website": "https://usestring.ai/",
+  "repository": "https://github.com/usestring/string-gemini-extension",
+  "url": "https://mcp.usestring.ai?login",
+  "category": "search",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Leave it out to sign in with your String account instead.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 13
+}

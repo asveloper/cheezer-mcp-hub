@@ -1,0 +1,11 @@
+{
+  "name": "PlantaeLight",
+  "description": "Control PlantaeLight grow lights: switch, dim, set colours, check grow progress, run recipes.",
+  "publisher": "PlantaeLight",
+  "website": "https://manual.plantaelight.com/#ai-assistants",
+  "repository": "https://github.com/plantaelight/mcp-connector",
+  "url": "https://mcp.plantaelight.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

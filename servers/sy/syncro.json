@@ -1,0 +1,12 @@
+{
+  "name": "Syncro",
+  "description": "Manage the tickets, invoices, customers and devices of your IT service in Syncro.",
+  "publisher": "Syncro",
+  "website": "https://syncromsp.com/",
+  "url": "https://mcp.services.syncromsp.com/mcp/stream",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Connect any AI assistant to Syncro: manage tickets, invoices, customers, assets, and more."
+}

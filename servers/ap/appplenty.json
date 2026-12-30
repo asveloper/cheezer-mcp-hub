@@ -1,0 +1,10 @@
+{
+  "name": "AppPlenty",
+  "description": "Build and publish full-stack web apps by chat: pages, data tables, sign-in and a private backend, with screenshots and error checks as it builds.",
+  "publisher": "Parallel-AI-Labs",
+  "repository": "https://github.com/Parallel-AI-Labs/appplenty-plugin",
+  "url": "https://app.appplenty.com/api/v0/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

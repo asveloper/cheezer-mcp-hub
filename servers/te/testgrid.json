@@ -1,0 +1,11 @@
+{
+  "name": "TestGrid",
+  "description": "Test your apps and websites on real devices in TestGrid.",
+  "publisher": "TestGrid",
+  "website": "https://testgrid.io/",
+  "url": "https://mcp.testgrid.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

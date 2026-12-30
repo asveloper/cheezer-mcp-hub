@@ -1,0 +1,12 @@
+{
+  "name": "NameOcean",
+  "description": "Look after your domains at NameOcean, with DNS, certificates, email and servers for apps.",
+  "publisher": "NameOcean",
+  "website": "https://nameocean.net/",
+  "repository": "https://github.com/NameOcean/mcp",
+  "url": "https://nameocean.net/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NameOcean. Manage domains, DNS, SSL, app servers, email, uptime monitors and webhooks on NameOcean."
+}

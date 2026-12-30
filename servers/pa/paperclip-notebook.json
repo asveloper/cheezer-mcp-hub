@@ -1,0 +1,10 @@
+{
+  "name": "Paperclip Notebook",
+  "description": "Publish, find and share reports, files and pages with your Paperclip Cloud account.",
+  "publisher": "Paperclip",
+  "website": "https://paperclip.app/",
+  "url": "https://notebook.paperclip.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Flagsmith",
+  "description": "Manage the feature flags of your apps in Flagsmith.",
+  "publisher": "Flagsmith",
+  "website": "https://flagsmith.com/",
+  "url": "https://mcp.flagsmith.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

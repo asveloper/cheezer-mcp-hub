@@ -1,0 +1,12 @@
+{
+  "name": "OpenSOSData",
+  "description": "Search the business registers of all U.S. states in real time.",
+  "publisher": "OpenSOSData",
+  "website": "https://opensosdata.com/",
+  "repository": "https://github.com/OpenSOSData/opensosdata-mcp",
+  "url": "https://mcp.opensosdata.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenSOSData – US Business Entity Search. Search US business entity records across all 53 jurisdictions in real time"
+}

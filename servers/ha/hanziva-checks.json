@@ -1,0 +1,45 @@
+{
+  "name": "HANZIVA Checks",
+  "description": "Find dead ends in branching stories, compare two file lists and foresee what a join of CSV files will do.",
+  "publisher": "HANZIVA",
+  "repository": "https://github.com/YHQT-code/hanziva-checks-mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "YHQT-code/hanziva-checks-mcp",
+      "commit": "df0c9e94fd91d27a380856c85af5e2545a192740",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["src/server.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 17448960
+  },
+  "tools": [
+    {
+      "name": "storygraph_check",
+      "title": "Check a branching story",
+      "description": "Validate supplied StoryGraph JSON or static Twee text. Returns structural diagnostics such as broken choices and branches with no reachable ending.",
+      "readOnly": true
+    },
+    {
+      "name": "bundlediff_compare",
+      "title": "Compare delivery manifests",
+      "description": "Compare two supplied FileLedger v1 JSON manifests using recorded sizes and SHA-256 hashes. Returns summary counts, with optional path-level evidence.",
+      "readOnly": true
+    },
+    {
+      "name": "csv_join_audit",
+      "title": "Audit CSV join keys",
+      "description": "Estimate inner, left, right, and full outer join row counts for two supplied CSV texts. Report duplicate, blank, and unmatched keys. Compare values as exact text and treat blank or whitespace-only…",
+      "readOnly": true
+    }
+  ]
+}

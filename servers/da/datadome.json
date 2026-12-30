@@ -1,0 +1,11 @@
+{
+  "name": "DataDome",
+  "description": "See which bots visit your websites and apps and what DataDome did about them.",
+  "publisher": "DataDome",
+  "website": "https://datadome.co/",
+  "url": "https://mcp.datadome.co/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

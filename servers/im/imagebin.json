@@ -1,0 +1,12 @@
+{
+  "name": "Imagebin",
+  "description": "Put pictures online with Imagebin, get a link to share them and sort them later.",
+  "publisher": "Imagebin",
+  "website": "https://imagebin.ca/",
+  "url": "https://imagebin.ca/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Imagebin. Upload, share, and manage images."
+}

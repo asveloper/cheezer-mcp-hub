@@ -1,0 +1,11 @@
+{
+  "name": "openstatus Service Status",
+  "description": "Check whether one of 3,000 online services has an outage right now and what happened lately.",
+  "publisher": "openstatus",
+  "website": "https://openstatus.dev/",
+  "url": "https://www.openstatus.dev/mcp/status",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

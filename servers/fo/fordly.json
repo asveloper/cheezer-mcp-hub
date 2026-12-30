@@ -1,0 +1,11 @@
+{
+  "name": "Fordly",
+  "description": "Bring chats with customers from WhatsApp, Microsoft Teams and Mattermost into Slack with Fordly.",
+  "publisher": "Fordly",
+  "website": "https://fordly.ai/",
+  "url": "https://api.fordly.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Fordly. WhatsApp, Teams and Mattermost chats in Slack, a channel each. Agents sign up and set it up here."
+}

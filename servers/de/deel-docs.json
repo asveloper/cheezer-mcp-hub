@@ -1,0 +1,12 @@
+{
+  "name": "Deel Docs",
+  "description": "Search the docs for developers of Deel, a service for staff and payroll, or ask a question.",
+  "publisher": "Deel",
+  "website": "https://deel.com/",
+  "url": "https://developer.deel.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HR, human resources"
+}

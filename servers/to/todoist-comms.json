@@ -1,0 +1,11 @@
+{
+  "name": "Todoist Comms",
+  "description": "Go through your team's inbox, threads and messages in Todoist Comms.",
+  "publisher": "Doist",
+  "repository": "https://github.com/todoist/comms-mcp",
+  "url": "https://ai.todoist.net/mcp/comms",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Todoist Comms. Official Comms MCP server. Triage your inbox, threads and messages. Hosted, no API key needed."
+}

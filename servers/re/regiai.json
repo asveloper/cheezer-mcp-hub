@@ -1,0 +1,10 @@
+{
+  "name": "RegiAI",
+  "description": "AI image, video and audio tools: upscale, restore, remove backgrounds, make videos, voiceovers, music and subtitles.",
+  "publisher": "alik472",
+  "repository": "https://github.com/alik472/regiai-gemini-extension",
+  "url": "https://regiai.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

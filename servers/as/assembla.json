@@ -1,0 +1,11 @@
+{
+  "name": "Assembla",
+  "description": "Look after your code in Perforce, SVN and Git, with tickets and a wiki, at Assembla.",
+  "publisher": "Assembla",
+  "website": "https://assembla.com/",
+  "url": "https://mcp.assembla.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

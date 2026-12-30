@@ -1,0 +1,12 @@
+{
+  "name": "Podhome",
+  "description": "Manage your podcast's episodes, chapters, transcripts and figures in Podhome.",
+  "publisher": "Podhome",
+  "website": "https://www.podhome.fm/",
+  "url": "https://serve.podhome.fm/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Podhome. Manage Podhome podcasts: episodes, chapters, transcripts, clips, people and analytics."
+}

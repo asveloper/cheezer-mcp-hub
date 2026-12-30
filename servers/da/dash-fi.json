@@ -1,0 +1,11 @@
+{
+  "name": "Dash.fi",
+  "description": "See card payments, bills and costs of your company and look after its cards in Dash.fi.",
+  "publisher": "Dash.fi",
+  "website": "https://dash.fi/",
+  "url": "https://mcp.dash.fi/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

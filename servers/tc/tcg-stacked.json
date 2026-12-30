@@ -1,0 +1,10 @@
+{
+  "name": "TCG Stacked",
+  "description": "Look up cards and prices for Magic, Pokémon, One Piece and other card games on TCG Stacked.",
+  "publisher": "Minner Labs",
+  "website": "https://tcgstacked.com/",
+  "url": "https://mcp.tcgstacked.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Everstake",
+  "description": "Look up staking on over 130 networks at Everstake, its uptime and what you could earn.",
+  "publisher": "Everstake",
+  "website": "https://everstake.com/",
+  "repository": "https://github.com/everstake/mcp",
+  "url": "https://mcp.everstake.com",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MCP server connecting AI agents to non-custodial staking data across 130+ networks.. monitoring, observability"
+}

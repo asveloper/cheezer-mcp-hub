@@ -1,0 +1,12 @@
+{
+  "name": "Voibe",
+  "description": "Turn a recording into text that shows who spoke and when, with a summary.",
+  "publisher": "Voibe",
+  "website": "https://platform.getvoibe.com/",
+  "url": "https://api.getvoibe.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Voibe. Transcribe recordings into a speaker-labelled transcript with timestamps and a summary."
+}

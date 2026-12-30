@@ -1,0 +1,11 @@
+{
+  "name": "Organizze",
+  "description": "Keep track of your accounts, cards and spending in Organizze, a money app from Brazil.",
+  "publisher": "Organizze",
+  "website": "https://organizze.com.br/",
+  "url": "https://mcp.organizze.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

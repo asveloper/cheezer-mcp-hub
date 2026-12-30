@@ -1,0 +1,12 @@
+{
+  "name": "Pagelive",
+  "description": "Put a page online from the chat in your own look, for your readers only, and see who opened it.",
+  "publisher": "Pagelive",
+  "website": "https://pagelive.io/",
+  "repository": "https://github.com/Pagelive/pagelive-mcp",
+  "url": "https://app.pagelive.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pagelive. Publish pages straight from Claude as private, branded, tracked links."
+}

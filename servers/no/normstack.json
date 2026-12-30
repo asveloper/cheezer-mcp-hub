@@ -1,0 +1,24 @@
+{
+  "name": "NormStack",
+  "description": "Check a website for accessibility, privacy and security problems and see how to fix them.",
+  "publisher": "NormStack",
+  "website": "https://normstack.io/",
+  "repository": "https://github.com/GabrielSDG/normstack-mcp",
+  "url": "https://normstack.io/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "NormStack API key",
+      "hint": "From an active NormStack Starter, Pro, or Agency plan (normstack.io/pricing)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "NormStack Web Compliance Auditor. Closed-loop 4-pillar compliance MCP v2.1 (8 tools: WCAG/EAA, EU AI Act, GDPR, OWASP, monitor)."
+}

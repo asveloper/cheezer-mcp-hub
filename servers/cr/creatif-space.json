@@ -1,0 +1,12 @@
+{
+  "name": "Creatif Space",
+  "description": "Plan posts, let clients approve them and publish to nine networks with Creatif Space.",
+  "publisher": "Creatif Space",
+  "website": "https://creatif.space/",
+  "repository": "https://github.com/creatifren/creatif.space-api",
+  "url": "https://mcp.creatif.space/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Creatif Space. Get content approved & published faster: draft, send approval links and publish from your AI chat."
+}

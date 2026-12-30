@@ -1,0 +1,13 @@
+{
+  "name": "Tallyfy",
+  "description": "Run your team's tasks, processes and approvals in Tallyfy.",
+  "publisher": "Tallyfy",
+  "website": "https://tallyfy.com/",
+  "repository": "https://github.com/tallyfy/mcp-public",
+  "url": "https://mcp.tallyfy.com/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Tallyfy Workflow Automation. Automate tasks, processes, and approvals with AI."
+}

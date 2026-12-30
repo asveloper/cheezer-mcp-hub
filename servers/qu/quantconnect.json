@@ -1,0 +1,11 @@
+{
+  "name": "QuantConnect",
+  "description": "Write trading strategies, test them on past data and run them in QuantConnect.",
+  "publisher": "QuantConnect",
+  "website": "https://quantconnect.com/",
+  "url": "https://www.quantconnect.com/api/v2/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

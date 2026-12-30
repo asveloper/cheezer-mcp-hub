@@ -1,0 +1,11 @@
+{
+  "name": "Docfarm",
+  "description": "Publish HTML documents and slides from the chat, share them and see who read them.",
+  "publisher": "Docfarm",
+  "website": "https://doc.farm/",
+  "url": "https://mcp.doc.farm",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Docfarm. Publish, edit, share and track HTML docs and decks from chat, with view analytics."
+}

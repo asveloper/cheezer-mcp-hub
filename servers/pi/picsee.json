@@ -1,0 +1,13 @@
+{
+  "name": "PicSee",
+  "description": "Make and manage short links and read their clicks with PicSee.",
+  "publisher": "PicSee",
+  "website": "https://picsee.io/help/agent-skill",
+  "repository": "https://github.com/PicSeeInc/picsee-mcp",
+  "url": "https://api.picsee.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "PicSee Short Link. Official PicSee MCP server for short links, link management, click analytics, and optional OAuth."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Vendure Docs",
+  "description": "Look up how to build a shop for business customers with Vendure in its docs and guides.",
+  "publisher": "Vendure",
+  "website": "https://docs.vendure.io/how-to-use",
+  "repository": "https://github.com/vendurehq/vendure-docs-mcp",
+  "url": "https://docs.vendure.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Vendure Docs. Docs for Vendure, the B2B ecommerce platform without the workarounds: APIs, guides, patterns."
+}

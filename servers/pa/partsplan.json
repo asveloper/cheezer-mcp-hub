@@ -1,0 +1,12 @@
+{
+  "name": "PartsPlan",
+  "description": "Look up values in datasheets of electronic parts with the page, and check parts lists.",
+  "publisher": "PartsPlan",
+  "website": "https://partsplanai.com/",
+  "repository": "https://github.com/bboinzg-dev/partsplan-plugin",
+  "url": "https://worker.partsplanai.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PartsPlan. Manufacturer datasheet values cited by document and page, BOM checks, and live stock on request."
+}

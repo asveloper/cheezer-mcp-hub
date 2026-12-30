@@ -1,0 +1,11 @@
+{
+  "name": "NotCVE",
+  "description": "Search 365,000 security holes with their severity, exploits and patches.",
+  "publisher": "NotCVE",
+  "website": "https://notcve.org/",
+  "url": "https://notcve.org/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NotCVE — CVE & Vulnerability Intelligence. CVE & vulnerability search: 365k+ CVEs/NotCVEs, CVSS, EPSS, CISA KEV, exploits, patches, versions."
+}

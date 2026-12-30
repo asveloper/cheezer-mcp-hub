@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Strategy Radar",
+  "description": "A daily board of risks and opportunities for companies, matched to your strategy in your assistant.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/strategy/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Rewind",
+  "description": "Check the backups of your shop, code and other online accounts in Rewind and start new ones.",
+  "publisher": "Rewind",
+  "website": "https://rewind.com/",
+  "url": "https://mcp.rewind.com/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Rewind API key",
+      "hint": "At app.rewind.com, under Settings, Security, API Keys. Only owners and admins can make one.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "e-commerce, ecommerce, online store"
+}

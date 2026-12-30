@@ -1,0 +1,12 @@
+{
+  "name": "Usertour",
+  "description": "Manage product tours, checklists and surveys in your app and their figures in Usertour.",
+  "publisher": "Usertour",
+  "website": "https://usertour.io/",
+  "repository": "https://github.com/usertour/usertour",
+  "url": "https://mcp.usertour.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Usertour MCP Server. Official Usertour MCP Server for in-app onboarding: flows, checklists, surveys, and analytics."
+}

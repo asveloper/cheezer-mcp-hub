@@ -1,0 +1,10 @@
+{
+  "name": "taxiCRM",
+  "description": "Look after drivers, cars and payouts of your taxi company in taxiCRM, made for Russia.",
+  "publisher": "taxiCRM",
+  "website": "https://taxicrm.ru/",
+  "url": "https://mcp.taxicrm.ru/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "MagicScreenshots",
+  "description": "Search real App Store screenshots and preview videos; generate and localize your own.",
+  "publisher": "Humanleap",
+  "website": "https://www.magicscreenshots.com/agents",
+  "repository": "https://github.com/Humanleap/magicscreenshots-agent-plugin",
+  "url": "https://www.magicscreenshots.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "API key. Only needed for generation, video downloads and listing history; get one with create_api_key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

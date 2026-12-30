@@ -1,0 +1,13 @@
+{
+  "name": "Vidalytics",
+  "description": "Manage your videos and read their viewer figures in Vidalytics.",
+  "publisher": "Vidalytics",
+  "website": "https://vidalytics.com/",
+  "repository": "https://github.com/vidalytics/vidalytics-mcp",
+  "url": "https://api.vidalytics.com/public/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Manage your Vidalytics videos and analytics from your AI assistant."
+}

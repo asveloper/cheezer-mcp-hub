@@ -1,0 +1,13 @@
+{
+  "name": "xMap",
+  "description": "Look up places, plots of land, who lives in an area and how many people pass by, with xMap.",
+  "publisher": "xMap",
+  "website": "https://xmap.ai/",
+  "repository": "https://github.com/xmap-ai/xmap-mcp",
+  "url": "https://mcp.xmap.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "xMap. Location intelligence: places nearby, brands, geocoding, land parcels, demographics and footfall."
+}

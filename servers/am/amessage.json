@@ -1,0 +1,11 @@
+{
+  "name": "aMessage",
+  "description": "Chat by verified email or phone and discover people through Open for beacons.",
+  "publisher": "aMessage",
+  "website": "https://amessage.sh/",
+  "repository": "https://github.com/amessage-org/skills",
+  "url": "https://mcp.amessage.sh",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

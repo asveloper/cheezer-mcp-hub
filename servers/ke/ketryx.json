@@ -1,0 +1,11 @@
+{
+  "name": "Ketryx",
+  "description": "Search requirements, risks, tests and releases of regulated software in Ketryx.",
+  "publisher": "Ketryx",
+  "website": "https://www.ketryx.com/",
+  "url": "https://app.ketryx.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AXLE",
+  "description": "Write mathematical proofs and have them checked in AXLE from Axiom.",
+  "publisher": "Axiom",
+  "website": "https://axiommath.ai/",
+  "url": "https://mcp.axiommath.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Inline",
+  "description": "Read and write messages in your team's chats in Inline.",
+  "publisher": "Inline",
+  "website": "https://inline.chat/",
+  "url": "https://mcp.inline.chat/mcp/v2",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

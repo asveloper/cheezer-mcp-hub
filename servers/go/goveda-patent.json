@@ -1,0 +1,12 @@
+{
+  "name": "GoVeda Patent",
+  "description": "Search, read and analyze over 220 million patents from 108 countries and offices.",
+  "publisher": "GoVeda",
+  "website": "https://www.goveda.com/",
+  "repository": "https://github.com/goveda/patent-mcp",
+  "url": "https://mcp.goveda.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GoVeda Patent. Search, read and analyze 220M+ patents from 108 jurisdictions: prior art, full text, statistics."
+}

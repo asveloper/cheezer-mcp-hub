@@ -1,0 +1,11 @@
+{
+  "name": "Lex Machina",
+  "description": "Research judges, courts, lawyers and past cases in the US in Lex Machina.",
+  "publisher": "LexisNexis",
+  "website": "https://lexmachina.com/",
+  "url": "https://mcp.lexmachina.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

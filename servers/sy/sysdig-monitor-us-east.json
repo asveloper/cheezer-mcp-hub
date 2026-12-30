@@ -1,0 +1,10 @@
+{
+  "name": "Sysdig Monitor US East",
+  "description": "Look at the metrics and alerts of your servers and containers in Sysdig Monitor, region US East.",
+  "publisher": "Sysdig",
+  "website": "https://sysdigcloud.com/",
+  "url": "https://app.sysdigcloud.com/mcp/monitor",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

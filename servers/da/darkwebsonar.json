@@ -1,0 +1,10 @@
+{
+  "name": "DarkWebSonar",
+  "description": "Watch for stolen passwords, lookalike domains and other threats to your company in DarkWebSonar.",
+  "publisher": "DarkWebSonar",
+  "website": "https://darkwebsonar.io/",
+  "url": "https://mcp.darkwebsonar.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

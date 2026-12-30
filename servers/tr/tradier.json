@@ -1,0 +1,31 @@
+{
+  "name": "Tradier",
+  "description": "Look up prices and your account at the broker Tradier and place orders for stocks and options.",
+  "publisher": "Tradier",
+  "website": "https://tradier.com/",
+  "url": "https://mcp.tradier.com/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Tradier API token",
+      "hint": "In your Tradier account under API settings. There is one token for real trades and one for paper trading.",
+      "secret": true,
+      "in": "header",
+      "header": "API_KEY",
+      "template": "{value}"
+    },
+    {
+      "id": "paper_trading",
+      "label": "Paper trading: true or false",
+      "hint": "Write true with the token for paper trading, false with the token for real trades.",
+      "secret": false,
+      "in": "header",
+      "header": "PAPER_TRADING",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

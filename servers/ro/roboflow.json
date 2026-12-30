@@ -1,0 +1,24 @@
+{
+  "name": "Roboflow",
+  "description": "Build computer vision models: datasets, labels, training and image recognition in Roboflow.",
+  "publisher": "Roboflow",
+  "website": "https://roboflow.com/",
+  "url": "https://mcp.roboflow.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Roboflow API key",
+      "hint": "On app.roboflow.com under Settings, API Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Roboflow (Official). Roboflow computer vision for AI agents: datasets, annotation, versioning, workflows, inference."
+}

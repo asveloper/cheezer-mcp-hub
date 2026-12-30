@@ -1,0 +1,10 @@
+{
+  "name": "FinData",
+  "description": "Look up the key figures that US companies report to the SEC with FinData.",
+  "publisher": "FinData",
+  "website": "https://findata.com/",
+  "url": "https://mcp.findata.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

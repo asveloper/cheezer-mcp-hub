@@ -1,0 +1,10 @@
+{
+  "name": "Popcorn",
+  "description": "Make phone calls from your own number with a Popcorn phone plan.",
+  "publisher": "Popcorn",
+  "website": "https://popcorn.space/",
+  "url": "https://api.popcorn.space/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

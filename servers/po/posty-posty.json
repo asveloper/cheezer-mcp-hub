@@ -1,0 +1,11 @@
+{
+  "name": "Posty",
+  "description": "Plan social posts with your team in Posty, have your clients approve them and publish on time.",
+  "publisher": "Posty",
+  "website": "https://posty.social/",
+  "url": "https://api.posty.social/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Posty. Plan, schedule and publish social posts, manage media, campaigns, approvals, inbox and analytics."
+}

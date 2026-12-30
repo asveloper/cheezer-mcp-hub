@@ -1,0 +1,12 @@
+{
+  "name": "Minor Hotels",
+  "description": "Search for free rooms at the hotels of Minor Hotels around the world.",
+  "publisher": "Minor Hotels",
+  "website": "https://minorhotels.com/",
+  "url": "https://mcp.minorhotels.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

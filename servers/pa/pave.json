@@ -1,0 +1,12 @@
+{
+  "name": "PAVE",
+  "description": "Look up flight training records, lessons and U.S. flight rules in PAVE, as teacher or student.",
+  "publisher": "PAVE",
+  "website": "https://pavecfi.com/connect",
+  "repository": "https://github.com/mcsandco-code/PAVE-MCP",
+  "url": "https://api.pavecfi.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PAVE. Read-only flight-training records for CFIs, students and schools: syllabus, schedule, FAR/AIM.. travel, booking, trips"
+}

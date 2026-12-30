@@ -1,0 +1,12 @@
+{
+  "name": "Kodem",
+  "description": "Ask about the weak points Kodem found in your apps and deal with them.",
+  "publisher": "Kodem Security",
+  "website": "https://www.kodemsecurity.com/",
+  "url": "https://api.kodemsecurity.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Kodem. Ask about your Kodem Security data and act on findings in plain language, with your permissions."
+}

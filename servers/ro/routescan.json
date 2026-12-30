@@ -1,0 +1,11 @@
+{
+  "name": "Routescan",
+  "description": "Look up addresses, tokens and transactions on many blockchains with Routescan.",
+  "publisher": "Routescan",
+  "website": "https://routescan.io/",
+  "url": "https://mcp.routescan.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

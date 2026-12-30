@@ -1,0 +1,12 @@
+{
+  "name": "Ural Airlines",
+  "description": "Search the flights of Ural Airlines within Russia and to other countries.",
+  "publisher": "Ural Airlines",
+  "website": "https://uralairlines.ru/",
+  "url": "https://mcp.uralairlines.ru/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

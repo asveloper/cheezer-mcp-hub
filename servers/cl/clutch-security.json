@@ -1,0 +1,11 @@
+{
+  "name": "Clutch Security",
+  "description": "See which keys, secrets and machine accounts your company has and what each may do, in Clutch.",
+  "publisher": "Clutch Security",
+  "website": "https://clutch.security/",
+  "url": "https://mcp.clutch.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

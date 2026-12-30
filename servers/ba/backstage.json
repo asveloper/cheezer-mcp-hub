@@ -1,0 +1,11 @@
+{
+  "name": "Backstage",
+  "description": "Find casting calls and jobs for actors, models and film crews on Backstage.",
+  "publisher": "Backstage",
+  "website": "https://backstage.com/",
+  "url": "https://mcp.backstage.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

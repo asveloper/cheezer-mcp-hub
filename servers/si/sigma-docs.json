@@ -1,0 +1,11 @@
+{
+  "name": "Sigma Docs",
+  "description": "Search the docs of Sigma, where teams build dashboards and apps on their data warehouse.",
+  "publisher": "Sigma Computing",
+  "website": "https://sigmacomputing.com/",
+  "url": "https://help.sigmacomputing.com/_mcp/server",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

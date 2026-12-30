@@ -1,0 +1,10 @@
+{
+  "name": "Zyda",
+  "description": "See the orders, sales, menu and reviews of your restaurant's online ordering in Zyda. It only reads.",
+  "publisher": "Zyda",
+  "website": "https://zyda.com/",
+  "url": "https://mcp.zyda.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

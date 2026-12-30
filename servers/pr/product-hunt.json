@@ -1,0 +1,12 @@
+{
+  "name": "Product Hunt",
+  "description": "Explore launches on Product Hunt, compare products by reviews and manage your own launch.",
+  "publisher": "Product Hunt",
+  "website": "https://www.producthunt.com/",
+  "url": "https://mcp.producthunt.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Product Hunt. Discover apps, AI tools and MCP servers, compare alternatives, and manage your launches and ads."
+}

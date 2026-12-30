@@ -1,0 +1,13 @@
+{
+  "name": "webclaw",
+  "description": "Get pages and whole websites as clean text or as data you define, and search the web.",
+  "publisher": "webclaw",
+  "website": "https://webclaw.io/",
+  "repository": "https://github.com/0xMassi/webclaw",
+  "url": "https://api.webclaw.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "webclaw. Web scraping, search, crawling, structured extraction and research for AI agents."
+}

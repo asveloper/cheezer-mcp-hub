@@ -1,0 +1,12 @@
+{
+  "name": "Fleetkeep",
+  "description": "Review fleet actions, search vehicles and inspect maintenance dates and reminder delivery history.",
+  "publisher": "jlucwright",
+  "website": "https://fleetkeep.co.uk/",
+  "repository": "https://github.com/jlucwright/fleetkeep-agent-plugin",
+  "url": "https://fleetkeep.co.uk/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": ["get_fleet_action_brief", "search_vehicles", "get_vehicle_action_detail"]
+}

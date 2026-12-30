@@ -1,0 +1,11 @@
+{
+  "name": "Keywordise",
+  "description": "Find jobs that match your CV, fit the CV to each job and apply through Keywordise.",
+  "publisher": "Keywordise",
+  "website": "https://keywordise.com/",
+  "url": "https://keywordise.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Keywordise for job seekers. For job seekers: matches your CV to live jobs, tailors a CV per posting and applies for you."
+}

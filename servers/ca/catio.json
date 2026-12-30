@@ -1,0 +1,10 @@
+{
+  "name": "Catio",
+  "description": "Plan the architecture of your software and get suggestions for it in Catio.",
+  "publisher": "Catio",
+  "website": "https://catio.tech/",
+  "url": "https://mcp.catio.tech/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

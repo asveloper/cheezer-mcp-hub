@@ -1,0 +1,11 @@
+{
+  "name": "DataGuard",
+  "description": "Look after data protection and information security in your company with DataGuard.",
+  "publisher": "DataGuard",
+  "website": "https://dataguard.de/",
+  "url": "https://mcp.dataguard.de/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

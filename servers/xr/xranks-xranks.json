@@ -1,0 +1,12 @@
+{
+  "name": "Xranks",
+  "description": "Look up rank, traffic, rivals, technology and owner of any website on Xranks.",
+  "publisher": "Xranks",
+  "website": "https://xranks.com/apis/documentation/",
+  "url": "https://xranks.com/api/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Xranks domain data. Rank, traffic, categories, competitors, safety, tech stack, whois and screenshots for any website."
+}

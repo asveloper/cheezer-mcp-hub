@@ -1,0 +1,10 @@
+{
+  "name": "Recipe One",
+  "description": "Keep recipes, plan meals and write shopping lists in the app Recipe One.",
+  "publisher": "Recipe One",
+  "website": "https://recipeone.app/",
+  "url": "https://mcp.recipeone.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

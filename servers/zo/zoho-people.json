@@ -1,0 +1,12 @@
+{
+  "name": "Zoho People",
+  "description": "Look up employees, attendance, leave and working time in Zoho People.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://people.zohomcp.com/mcp/message",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "HR, human resources"
+}

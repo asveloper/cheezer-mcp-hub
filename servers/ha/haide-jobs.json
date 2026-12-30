@@ -1,0 +1,10 @@
+{
+  "name": "Haide Jobs",
+  "description": "Find jobs in Israel on Haide Jobs, where firms show them in videos.",
+  "publisher": "Haide Jobs",
+  "website": "https://haide-jobs.co.il/",
+  "url": "https://mcp.haide-jobs.co.il/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Quibity",
+  "description": "Look up your eSIMs and data plans for trips abroad in Quibity.",
+  "publisher": "Quibity",
+  "website": "https://quibity.com/",
+  "url": "https://mcp.quibity.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Apple Search Ads by Nova (CIVAI)",
+  "description": "Manage Apple Search Ads from chat: sign in with Apple ID, check notifications, and pull campaign performance without opening the Ads console for every question.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-apple_ads-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-apple_ads",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

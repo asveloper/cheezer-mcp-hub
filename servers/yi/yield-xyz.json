@@ -1,0 +1,23 @@
+{
+  "name": "Yield.xyz",
+  "description": "Compare what crypto deposits earn on 75 networks and prepare to enter or leave one with Yield.xyz.",
+  "publisher": "Yield.xyz",
+  "website": "https://yield.xyz/",
+  "url": "https://mcp.yield.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Yield.xyz API key",
+      "hint": "Optional, for more calls a day: from the Onboarding page of Yield.xyz.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

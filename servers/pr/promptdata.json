@@ -1,0 +1,11 @@
+{
+  "name": "PromptData",
+  "description": "See which brands and sources AI assistants name in their answers.",
+  "publisher": "PromptData",
+  "website": "https://promptdata.dev/",
+  "repository": "https://github.com/promptdata-dev/promptdata-skills",
+  "url": "https://mcp.promptdata.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

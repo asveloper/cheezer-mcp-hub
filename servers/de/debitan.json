@@ -1,0 +1,10 @@
+{
+  "name": "Debitan",
+  "description": "See the invoices, customers and open debts of your company in Debitan. It only reads.",
+  "publisher": "Debitan",
+  "website": "https://debitan.com/",
+  "url": "https://mcp.debitan.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

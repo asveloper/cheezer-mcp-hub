@@ -1,0 +1,12 @@
+{
+  "name": "Signa",
+  "description": "Search and watch trademarks at the offices of the U.S., the EU, the UK and WIPO with Signa.",
+  "publisher": "Signa",
+  "website": "https://signa.so/",
+  "repository": "https://github.com/signa-so/signa-mcp",
+  "url": "https://api.signa.so/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Signa. Search, screen and monitor trademarks across USPTO, EUIPO, WIPO, UKIPO and more with one API."
+}

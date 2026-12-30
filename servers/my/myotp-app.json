@@ -1,0 +1,24 @@
+{
+  "name": "MyOTP.App",
+  "description": "Send one-time codes by SMS, WhatsApp or Telegram and check them with MyOTP.App.",
+  "publisher": "MyOTP.App",
+  "website": "https://mcp.myotp.app/",
+  "repository": "https://github.com/brntech/myotp-agentkit",
+  "url": "https://mcp.myotp.app/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MyOTP.App API key",
+      "hint": "MyOTP.App API key, sent per request so the hosted server never stores it. Omit it to call create_account or get_topup_quote, which need no key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "MyOTP.App. Send and verify one-time passcodes over SMS, WhatsApp and Telegram."
+}

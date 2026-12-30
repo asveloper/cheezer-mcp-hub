@@ -1,0 +1,11 @@
+{
+  "name": "MofCloud Pricing",
+  "description": "Free daily list prices for servers, GPUs, disks, egress, IPs and databases across 15 clouds.",
+  "publisher": "MofCloud",
+  "website": "https://mofcloud.com/",
+  "repository": "https://github.com/mofcloud/gemini-mofcloud-pricing",
+  "url": "https://mcp.mofcloud.com/",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

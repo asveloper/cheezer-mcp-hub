@@ -1,0 +1,11 @@
+{
+  "name": "Autosheet",
+  "description": "Have longer jobs in your Google Sheets done for you by Autosheet.",
+  "publisher": "Talarian",
+  "website": "https://talarian.io/",
+  "url": "https://mcp.autosheet.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

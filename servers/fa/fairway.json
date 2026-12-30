@@ -1,0 +1,11 @@
+{
+  "name": "Fairway",
+  "description": "Search flats for rent and see them on a map with Fairway.",
+  "publisher": "Fairway",
+  "website": "https://fairwayrent.ai/",
+  "url": "https://mcp.fairwayrent.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Neural Analog",
+  "description": "Repair a recording, master it, split it into its parts or get it as text with Neural Analog.",
+  "publisher": "Neural Analog",
+  "website": "https://neuralanalog.com/",
+  "url": "https://api.neuralanalog.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Neural Analog. Import, restore, master, split, transcribe, and download audio with Neural Analog."
+}

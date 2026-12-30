@@ -1,0 +1,10 @@
+{
+  "name": "HourSquare",
+  "description": "Look after the leave, hours, pay and staff of your company in HourSquare.",
+  "publisher": "HourSquare",
+  "website": "https://hoursquare.com/",
+  "url": "https://mcp.hoursquare.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

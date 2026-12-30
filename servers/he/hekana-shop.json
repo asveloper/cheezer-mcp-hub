@@ -1,0 +1,11 @@
+{
+  "name": "Hekana Shop",
+  "description": "Shop independent Egyptian online stores: search products, EGP prices, delivery quotes, COD checkout.",
+  "publisher": "hekanahq",
+  "website": "https://hekana.com/",
+  "repository": "https://github.com/hekanahq/hekana-shop-gemini",
+  "url": "https://api.hekana.com/api/v1/agent-commerce/shop/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0
+}

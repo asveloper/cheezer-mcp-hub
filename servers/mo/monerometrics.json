@@ -1,0 +1,12 @@
+{
+  "name": "monerometrics",
+  "description": "Watch the Monero network: blocks, miners and offers on the Haveno exchange. It only reads.",
+  "publisher": "monerometrics",
+  "website": "https://monerometrics.net/",
+  "repository": "https://github.com/nowi333/monerometrics",
+  "url": "https://api.monerometrics.net/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Live Monero network metrics: reorgs, orphans, pool centralization and the Haveno order book."
+}

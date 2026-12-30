@@ -1,0 +1,11 @@
+{
+  "name": "firmenbuchgrundbuch.at",
+  "description": "Get official extracts from the company register and the land register of Austria.",
+  "publisher": "firmenbuchgrundbuch.at",
+  "website": "https://firmenbuchgrundbuch.at/",
+  "url": "https://mcp.firmenbuchgrundbuch.at/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

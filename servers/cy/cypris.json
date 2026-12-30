@@ -1,0 +1,11 @@
+{
+  "name": "Cypris",
+  "description": "Search patents, papers and other data for research teams in Cypris.",
+  "publisher": "Cypris",
+  "website": "https://cypris.ai/",
+  "url": "https://mcp.cypris.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CarAPIS",
+  "description": "Search cars for sale on Korean, Japanese, Chinese and European sites and compare prices on CarAPIS.",
+  "publisher": "CarAPIS",
+  "website": "https://carapis.com/",
+  "url": "https://mcp.carapis.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

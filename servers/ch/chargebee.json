@@ -1,0 +1,30 @@
+{
+  "name": "Chargebee",
+  "description": "Look up customers, subscriptions, invoices and revenue in your Chargebee billing site.",
+  "publisher": "Chargebee",
+  "website": "https://chargebee.com/",
+  "url": "https://{site}.mcp.chargebee.com/data_lookup_agent",
+  "category": "finance",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "site",
+      "label": "Chargebee site",
+      "hint": "The first part of your Chargebee address: acme in acme.chargebee.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "mcp_key",
+      "label": "Chargebee MCP key",
+      "hint": "In Chargebee under Settings, Agentic AI, MCP Servers, Data Lookup, Access & Authentication.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

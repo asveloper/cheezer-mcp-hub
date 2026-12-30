@@ -1,0 +1,22 @@
+{
+  "name": "Serply",
+  "description": "Search Google, Bing, Google News and Google Scholar and read public pages.",
+  "publisher": "Serply",
+  "website": "https://serply.io/",
+  "url": "https://api.serply.io/mcp",
+  "category": "search",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Serply API key",
+      "hint": "At app.serply.io.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["serply"],
+  "reviewed": true
+}

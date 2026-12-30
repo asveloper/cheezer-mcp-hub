@@ -1,0 +1,22 @@
+{
+  "name": "OpenSea",
+  "description": "Look up NFTs, tokens, prices and wallets on OpenSea.",
+  "publisher": "OpenSea",
+  "website": "https://opensea.io/",
+  "url": "https://mcp.opensea.io/mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "OpenSea API key",
+      "hint": "At opensea.io under Settings, Developer. An account can have up to three keys.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,12 @@
+{
+  "name": "GraphOS",
+  "description": "Search Apollo's GraphQL docs and manage graphs, schemas and proposals in GraphOS.",
+  "publisher": "Apollo GraphQL",
+  "website": "https://www.apollographql.com/",
+  "url": "https://mcp.apollographql.com",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "GraphOS MCP Server. Search Apollo docs, specs, and best practices"
+}

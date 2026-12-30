@@ -1,0 +1,10 @@
+{
+  "name": "Impect",
+  "description": "Look up data about football players and matches for scouting and analysis in Impect.",
+  "publisher": "Impect",
+  "website": "https://impect.com/",
+  "url": "https://mcp.impect.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

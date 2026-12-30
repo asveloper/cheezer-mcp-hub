@@ -1,0 +1,11 @@
+{
+  "name": "IPRally",
+  "description": "Search patents and check whether an idea is new in IPRally.",
+  "publisher": "IPRally",
+  "website": "https://iprally.com/",
+  "url": "https://mcp.iprally.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

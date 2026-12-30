@@ -1,0 +1,11 @@
+{
+  "name": "ASUS WebStorage",
+  "description": "Find, read and sort the files you keep in the cloud at ASUS WebStorage.",
+  "publisher": "ASUS Cloud",
+  "website": "https://asuswebstorage.com/",
+  "url": "https://mcp.asuswebstorage.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,109 @@
+{
+  "name": "qrp shadcdn",
+  "description": "Look up shadcn/ui and ReUI components made for qrp, which needs no React, and get their code.",
+  "publisher": "nemanjan00",
+  "repository": "https://github.com/nemanjan00/qrp-shadcdn",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 1,
+  "excludeTools": ["get_project_context", "get_thumbnail"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@nemanjan00/qrp-shadcdn-mcp",
+      "version": "0.1.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "qrp-shadcdn-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 30347264
+  },
+  "tools": [
+    {
+      "name": "search",
+      "title": "Search qrp-shadcdn",
+      "description": "Ranked search over components, ReUI c-* examples, blocks and templates. Pass hints you can infer: type, component, category (block category, example family or library), group (block group). Results…",
+      "readOnly": true
+    },
+    {
+      "name": "list_components",
+      "title": "List components",
+      "description": "Every component (stock shadcn ports and ReUI primitives) with its entry point, main exports and example count, plus the package's icon exports.",
+      "readOnly": true
+    },
+    {
+      "name": "list_example_categories",
+      "title": "List example categories",
+      "description": "The families of ReUI's c-* examples (accordion, data-grid, filters…) with counts and the component each belongs to.",
+      "readOnly": true
+    },
+    {
+      "name": "get_component",
+      "title": "Get component APIs",
+      "description": "API of one or more components (up to 20 in one call): .d.ts declarations with JSDoc, documented props per export, description, docs link, npm import line and eject command. Accepts registry names…",
+      "readOnly": true
+    },
+    {
+      "name": "get_examples",
+      "title": "Get a component's examples",
+      "description": "The c-* examples of a component: its own family first, then examples that use it. Rows carry ReUI's label, bestFor and the install command.",
+      "readOnly": true
+    },
+    {
+      "name": "get_example",
+      "title": "Get an example's source",
+      "description": "One c-* example: source files, npm dependencies, registry dependencies, components used and install command, in the requested style.",
+      "readOnly": true
+    },
+    {
+      "name": "get_block",
+      "title": "Get a block or template",
+      "description": "One block (or template- ): source files, dependencies, group and category, sibling blocks, install command and, for a template, the zip download.",
+      "readOnly": true
+    },
+    {
+      "name": "list_block_groups",
+      "title": "List block groups",
+      "description": "Block groups (application, marketing, ecommerce, data-grid, chart, ai-agents, solutions) with their categories and counts, and the templates.",
+      "readOnly": true
+    },
+    {
+      "name": "list_block_categories",
+      "title": "List block categories",
+      "description": "Block categories (optionally in one group) with their blocks.",
+      "readOnly": true
+    },
+    {
+      "name": "get_install_command",
+      "title": "Get install commands",
+      "description": "Validated install commands for registry items: the shadcn CLI form, the fallback installer, direct URLs and, for components, the npm import form; plus the components.json and jsconfig the shadcn CLI…",
+      "readOnly": true
+    },
+    {
+      "name": "validate_usage",
+      "title": "Validate usage",
+      "description": "Static checks of qrp-shadcdn code against the .d.ts: unknown entry points and exports, undocumented props (onChange where a component takes onValueChange), asChild, React habits (JSX, hooks…",
+      "readOnly": true
+    },
+    {
+      "name": "get_audit_checklist",
+      "title": "Get the audit checklist",
+      "description": "The done gate: qrp correctness, API, setup, design, accessibility and security items (each naming the validate_usage code that checks it, if any) and the 5-line hand-back.",
+      "readOnly": true
+    },
+    {
+      "name": "get_agent_skill",
+      "title": "Get the Agent Skill",
+      "description": "The qrp-shadcdn Agent Skill: with no topic, the core rules, the topic index, the version and the install commands; with a topic (qrp, components, reui, compose, workflow, adapting, styles, tailwind…",
+      "readOnly": true
+    },
+    {
+      "name": "compose_page",
+      "title": "Compose a page",
+      "description": "Plan a page from an intent (\"analytics dashboard\", \"pricing page\"): ordered sections, each with the best block (or c-* example with prefer: examples) and alternates, unavailable sections, and the…",
+      "readOnly": true
+    }
+  ]
+}

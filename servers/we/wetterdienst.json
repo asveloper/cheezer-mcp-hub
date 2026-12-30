@@ -1,0 +1,10 @@
+{
+  "name": "Wetterdienst",
+  "description": "Look up weather and climate measurements of national weather services, such as Germany's DWD.",
+  "publisher": "Wetterdienst",
+  "website": "https://eobs.org/",
+  "url": "https://wetterdienst.eobs.org/mcp/v1",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Zolt",
+  "description": "See your meals, weight and goals for calories and protein in the app Zolt.",
+  "publisher": "Zolt",
+  "website": "https://zolthealth.com/",
+  "url": "https://mcp.zolthealth.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

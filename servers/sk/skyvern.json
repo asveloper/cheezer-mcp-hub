@@ -1,0 +1,24 @@
+{
+  "name": "Skyvern",
+  "description": "Let a browser click, fill forms and collect data on any website with Skyvern.",
+  "publisher": "Skyvern",
+  "website": "https://skyvern.com/",
+  "repository": "https://github.com/Skyvern-AI/skyvern",
+  "url": "https://api.skyvern.com/mcp/",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Skyvern API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Skyvern. AI-powered browser automation — navigate, click, fill forms, and extract data from any website."
+}

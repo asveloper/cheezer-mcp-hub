@@ -1,0 +1,10 @@
+{
+  "name": "Tweenvest",
+  "description": "Look up companies with scores, estimates and results and keep your portfolio in Tweenvest.",
+  "publisher": "Tweenvest",
+  "website": "https://tweenvest.com/",
+  "url": "https://mcp.tweenvest.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

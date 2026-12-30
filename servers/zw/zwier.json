@@ -1,0 +1,12 @@
+{
+  "name": "Zwier",
+  "description": "Plan a trip or party with friends in Zwier: find a date, split costs and share tasks.",
+  "publisher": "Zwier",
+  "website": "https://zwier.app/",
+  "repository": "https://github.com/elseee/wem",
+  "url": "https://mcp.zwier.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Zwier (Group event planner). Plan group events together: dates, itineraries, expenses, polls, and tasks."
+}

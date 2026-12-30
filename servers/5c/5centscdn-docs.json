@@ -1,0 +1,10 @@
+{
+  "name": "5centsCDN Docs",
+  "description": "Look up how to use the API of 5centsCDN, which delivers videos and websites. It only reads.",
+  "publisher": "5centsCDN",
+  "website": "https://5centscdn.net/",
+  "url": "https://mcp.5centscdn.net/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

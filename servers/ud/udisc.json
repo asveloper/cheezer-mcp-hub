@@ -1,0 +1,11 @@
+{
+  "name": "UDisc",
+  "description": "Find disc golf courses near you and keep track of your game with UDisc.",
+  "publisher": "UDisc",
+  "website": "https://udisc.com/",
+  "url": "https://mcp.udisc.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

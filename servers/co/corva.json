@@ -1,0 +1,10 @@
+{
+  "name": "Corva",
+  "description": "Look up live data from the drilling of your oil and gas wells in Corva.",
+  "publisher": "Corva",
+  "website": "https://corva.ai/",
+  "url": "https://mcp.corva.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

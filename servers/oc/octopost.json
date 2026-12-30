@@ -1,0 +1,22 @@
+{
+  "name": "Octopost",
+  "description": "Your agent posts, schedules, queues and threads posts on X, with a human approval queue.",
+  "publisher": "octopost-ink",
+  "website": "https://octopost.ink/",
+  "repository": "https://github.com/octopost-ink/octopost",
+  "url": "https://octopost.ink/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

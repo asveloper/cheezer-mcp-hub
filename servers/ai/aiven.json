@@ -1,0 +1,11 @@
+{
+  "name": "Aiven",
+  "description": "Manage your databases and data streams on Aiven, such as PostgreSQL, Kafka and OpenSearch.",
+  "publisher": "Aiven",
+  "website": "https://aiven.io/",
+  "url": "https://mcp.aiven.live/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

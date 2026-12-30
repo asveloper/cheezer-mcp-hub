@@ -1,0 +1,10 @@
+{
+  "name": "Contractor Foreman",
+  "description": "Run your building projects in Contractor Foreman, software for construction companies.",
+  "publisher": "Contractor Foreman",
+  "website": "https://contractorforeman.net/",
+  "url": "https://mcp.contractorforeman.net/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

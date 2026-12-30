@@ -1,0 +1,23 @@
+{
+  "name": "cinder.fi",
+  "description": "Retirement and budget planning for Canada and the US: CPP/OAS, Social Security, tax, Monte Carlo.",
+  "publisher": "cinder.fi",
+  "website": "https://cinder.fi/",
+  "repository": "https://github.com/cinderfi/cinderfi-mcp",
+  "url": "https://mcp.cinder.fi/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Token API key. Get one free at cinder.fi/mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Coevera",
+  "description": "Work with contacts, leads and tasks in Coevera, the CRM once called Pipeliner.",
+  "publisher": "Coevera",
+  "website": "https://coevera.com/",
+  "url": "https://mcp-server.coevera.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CRM"
+}

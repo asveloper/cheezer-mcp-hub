@@ -1,0 +1,12 @@
+{
+  "name": "NeetoDesk",
+  "description": "Sort support tickets, write replies and manage customers in NeetoDesk.",
+  "publisher": "Neeto",
+  "website": "https://neetodesk.com/",
+  "repository": "https://github.com/neetozone/neeto-mcp-registry",
+  "url": "https://connect.neetodesk.com/mcp/messages",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NeetoDesk. Triage tickets, draft replies, manage customers and agents, and pull support reports in NeetoDesk.. helpdesk, help desk, customer support"
+}

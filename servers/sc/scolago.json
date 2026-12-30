@@ -1,0 +1,10 @@
+{
+  "name": "Scolago",
+  "description": "Report absent staff and find people who stand in for them in Scolago.",
+  "publisher": "Scolago",
+  "website": "https://scolago.com/",
+  "url": "https://mcp.scolago.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

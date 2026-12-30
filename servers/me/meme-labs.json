@@ -1,0 +1,12 @@
+{
+  "name": "Meme Labs",
+  "description": "Find meme formats and make memes and GIFs with your own text.",
+  "publisher": "Meme Labs",
+  "website": "https://www.memelabs.dev/",
+  "repository": "https://github.com/foundryequity/memelabs-mcp",
+  "url": "https://www.memelabs.dev/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Meme Labs Meme MCP Server. Meme MCP server: find meme formats, check each text box's word limits, and render memes and GIFs."
+}

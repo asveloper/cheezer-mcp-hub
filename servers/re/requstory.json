@@ -1,0 +1,11 @@
+{
+  "name": "Requstory",
+  "description": "Map how a company works, and run B2B order to cash that ask before they act.",
+  "publisher": "3d7tech",
+  "website": "https://requstory.com/developers/api/",
+  "repository": "https://github.com/3d7tech/requstory-cli",
+  "url": "https://requstory.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MCTL Academy catalog",
+  "description": "MCTL Academy course catalog: courses, exam domains and weights, mock exam format. No sign-in.",
+  "publisher": "mctlhq",
+  "website": "https://academy.mctl.ai/",
+  "repository": "https://github.com/mctlhq/mctl-academy",
+  "url": "https://academy.mctl.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 1
+}

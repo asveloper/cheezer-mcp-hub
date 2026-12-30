@@ -1,0 +1,11 @@
+{
+  "name": "Kin",
+  "description": "See what your personal assistant Kin knows about your life and plans. It only reads.",
+  "publisher": "Kin",
+  "website": "https://mykin.ai/",
+  "url": "https://mcp.mykin.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Harmony EU",
+  "description": "Solve your company's IT and HR requests in Harmony when your workspace is in the EU.",
+  "publisher": "Harmony",
+  "website": "https://harmony.io/",
+  "url": "https://api.harmony.io/_c/eu/copilot/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ashby",
+  "description": "Search candidates, jobs and interviews and read recruiting reports in Ashby.",
+  "publisher": "Ashby",
+  "website": "https://www.ashbyhq.com/",
+  "url": "https://mcp.ashbyhq.com/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "recruiting, hiring, careers"
+}

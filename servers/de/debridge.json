@@ -1,0 +1,13 @@
+{
+  "name": "deBridge",
+  "description": "Swap tokens and move them between blockchains with deBridge.",
+  "publisher": "deBridge",
+  "website": "https://debridge.com/",
+  "repository": "https://github.com/debridge-finance/debridge-mcp",
+  "url": "https://agents.debridge.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "deBridge MCP"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wikipedia",
+  "description": "Search Wikipedia, get facts about its articles and find places they tell about.",
+  "publisher": "Wikimedia Toolforge",
+  "website": "https://toolforge.org/",
+  "url": "https://mcp.toolforge.org/",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

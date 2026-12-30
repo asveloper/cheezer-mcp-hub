@@ -1,0 +1,12 @@
+{
+  "name": "ContextQA",
+  "description": "Write tests for your app in ContextQA, run them and find out why one fails.",
+  "publisher": "ContextQA",
+  "website": "https://mcp.contextqa.com/docs",
+  "url": "https://mcp.contextqa.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ContextQA MCP. Create, run and debug application tests with ContextQA. Account and OAuth sign-in required."
+}

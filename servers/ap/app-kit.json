@@ -1,0 +1,23 @@
+{
+  "name": "App-Kit",
+  "description": "SEO audit (400 checks), text readability and grammar check, PDF to images, image conversion.",
+  "publisher": "App-Kit",
+  "website": "https://app-kit.dev/",
+  "repository": "https://github.com/app-kit-dev/mcp",
+  "url": "https://mcp.app-kit.dev/mcp",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Free token from app-kit.dev/mcp for higher limits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

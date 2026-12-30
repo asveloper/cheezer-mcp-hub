@@ -1,0 +1,11 @@
+{
+  "name": "Snyk Docs",
+  "description": "Look up how to find and fix weak points in code, packages and containers with Snyk.",
+  "publisher": "Snyk",
+  "website": "https://snyk.io/",
+  "url": "https://docs.snyk.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

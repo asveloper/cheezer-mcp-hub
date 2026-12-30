@@ -1,0 +1,11 @@
+{
+  "name": "Sandcovery",
+  "description": "Sandbox router: one API for sandbox providers, with routing by price, start time or uptime.",
+  "publisher": "coveries",
+  "website": "https://www.sandcovery.com/",
+  "repository": "https://github.com/coveries/sandcovery",
+  "url": "https://www.sandcovery.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

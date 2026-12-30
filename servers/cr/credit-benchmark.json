@@ -1,0 +1,10 @@
+{
+  "name": "Credit Benchmark",
+  "description": "Look up how likely companies are to fail to pay, as banks see it, in the data of Credit Benchmark.",
+  "publisher": "Credit Benchmark",
+  "website": "https://creditbenchmark.com/",
+  "url": "https://mcp.creditbenchmark.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

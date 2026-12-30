@@ -1,0 +1,11 @@
+{
+  "name": "Account Engagement (Pardot)",
+  "description": "Work with the leads, emails and forms of your campaigns in Salesforce Account Engagement.",
+  "publisher": "Salesforce",
+  "website": "https://pardot.com/",
+  "url": "https://mcp.pardot.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

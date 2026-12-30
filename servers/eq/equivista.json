@@ -1,0 +1,23 @@
+{
+  "name": "Equivista",
+  "description": "Read-only Belgian company search, KBO data, financials, employees and company relationships.",
+  "publisher": "peterloomans",
+  "website": "https://equivista.be/api/docs",
+  "repository": "https://github.com/peterloomans/equivista-mcp",
+  "url": "https://equivista.be/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Create a key in your confirmed Equivista account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

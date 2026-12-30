@@ -1,0 +1,23 @@
+{
+  "name": "NPIPulse NPI and OIG Exclusion Lookup",
+  "description": "NPI lookup from CMS NPPES with the OIG LEIE exclusion check and new clinics by state.",
+  "publisher": "blureshot",
+  "website": "https://npipulse.com/npi-registry-api/",
+  "repository": "https://github.com/blureshot/npipulse-mcp",
+  "url": "https://npipulse.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it the free tools work with a daily limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

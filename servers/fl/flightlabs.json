@@ -1,0 +1,11 @@
+{
+  "name": "FlightLabs",
+  "description": "Look up flights, timetables and airports with live data in FlightLabs.",
+  "publisher": "FlightLabs",
+  "website": "https://goflightlabs.com/",
+  "url": "https://mcp.goflightlabs.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

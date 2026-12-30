@@ -1,0 +1,11 @@
+{
+  "name": "Otterkeys",
+  "description": "Research UK properties, compare sold prices, check local evidence and manage a home shortlist.",
+  "publisher": "xyzArchie",
+  "website": "https://otterkeys.com/",
+  "repository": "https://github.com/xyzArchie/otterkeys-connectors",
+  "url": "https://otterkeys.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

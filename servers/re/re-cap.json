@@ -1,0 +1,11 @@
+{
+  "name": "re:cap",
+  "description": "Find out how much money your company could borrow and look into its finances with re:cap.",
+  "publisher": "re:cap",
+  "website": "https://re-cap.com/",
+  "url": "https://mcp.re-cap.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

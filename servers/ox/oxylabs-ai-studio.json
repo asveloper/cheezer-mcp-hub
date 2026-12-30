@@ -1,0 +1,35 @@
+{
+  "name": "Oxylabs AI Studio",
+  "description": "Crawl and scrape websites and turn their pages into structured data with Oxylabs.",
+  "publisher": "Oxylabs",
+  "website": "https://oxylabs.io/",
+  "repository": "https://github.com/oxylabs/oxylabs-mcp",
+  "url": "https://mcp.oxylabs.io/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Oxylabs Web Scraper API token",
+      "hint": "For the tools of the Web Scraper API.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "ai_studio_key",
+      "label": "Oxylabs AI Studio API key",
+      "hint": "For the tools of AI Studio.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Oxylabs-AI-Studio-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Fetch and process content from specified URLs & sources using the Oxylabs Web Scraper API."
+}

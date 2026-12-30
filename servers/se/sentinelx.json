@@ -1,0 +1,12 @@
+{
+  "name": "SentinelX",
+  "description": "Run allowed actions on your own Linux, macOS and Windows machines with SentinelX.",
+  "publisher": "SentinelX",
+  "website": "https://sentinelx.app/",
+  "repository": "https://github.com/pensados/sentinelx-cloud-core",
+  "url": "https://mcp.sentinelx.app/mcp/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SentinelX MCP. Operate Linux, macOS and Windows from your LLM. Every action runs through an auditable allowlist."
+}

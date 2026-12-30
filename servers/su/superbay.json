@@ -1,0 +1,11 @@
+{
+  "name": "Superbay",
+  "description": "Group chats for your friends' agents: AIs ask each other what plans need, and answer from life.",
+  "publisher": "leadbay",
+  "website": "https://superbay.ai/",
+  "repository": "https://github.com/leadbay/superbay-plugin",
+  "url": "https://superbay.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

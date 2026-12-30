@@ -1,0 +1,12 @@
+{
+  "name": "BumiAtlas Indonesia",
+  "description": "Look up a plot of land in Indonesia, what may be built or mined there and whether it floods.",
+  "publisher": "BumiAtlas",
+  "website": "https://bumiatlas.com/",
+  "repository": "https://github.com/BumiAtlas/bumiatlas-mcp",
+  "url": "https://bumiatlas.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BumiAtlas: Indonesia Land, Concessions & Zoning. Indonesian land parcels (ATR/BPN), HGU, mining concessions, RDTR zoning and flood hazard."
+}

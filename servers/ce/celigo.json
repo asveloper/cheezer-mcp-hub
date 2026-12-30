@@ -1,0 +1,12 @@
+{
+  "name": "Celigo",
+  "description": "Build and watch automations between business apps in Celigo: flows, connections, errors and jobs.",
+  "publisher": "Celigo",
+  "website": "https://www.celigo.com/",
+  "url": "https://api.integrator.io/celigo-mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Celigo. Manage your Celigo integrator.io account: integrations, flows, connections, errors, and jobs."
+}

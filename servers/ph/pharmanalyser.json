@@ -1,0 +1,10 @@
+{
+  "name": "PharmAnalyser",
+  "description": "Look up figures of every NHS pharmacy, such as the medicines it gave out, with PharmAnalyser.",
+  "publisher": "PharmAnalyser",
+  "website": "https://pharmanalyser.co.uk/",
+  "url": "https://mcp.pharmanalyser.co.uk/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

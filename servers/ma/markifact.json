@@ -1,0 +1,11 @@
+{
+  "name": "Markifact",
+  "description": "AI marketing agent for Google Ads, Meta, GA4, TikTok, LinkedIn, Shopify, HubSpot and more.",
+  "publisher": "Markifact",
+  "website": "https://markifact.com/",
+  "repository": "https://github.com/markifact/markifact-mcp",
+  "url": "https://api.markifact.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 65
+}

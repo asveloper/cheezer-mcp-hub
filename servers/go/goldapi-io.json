@@ -1,0 +1,10 @@
+{
+  "name": "GoldAPI.io",
+  "description": "Look up prices of gold, silver and other metals, now and in the past, with GoldAPI.io.",
+  "publisher": "GoldAPI.io",
+  "website": "https://goldapi.io/",
+  "url": "https://mcp.goldapi.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

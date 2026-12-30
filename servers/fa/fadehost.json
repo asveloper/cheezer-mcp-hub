@@ -1,0 +1,23 @@
+{
+  "name": "FadeHost",
+  "description": "Start, stop and update game servers, bots and apps hosted at FadeHost and see their console.",
+  "publisher": "FadeHost",
+  "website": "https://fadehost.com/docs/ai-access/",
+  "url": "https://api.fadehost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FadeHost API key",
+      "hint": "Leave it out to sign in to FadeHost from your client. Or send a token from laplace.fadehost.com/profile/ai-access.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "FadeHost. Manage FadeHost game servers, apps, bots and VPS: console, deploys, files, backups, power."
+}

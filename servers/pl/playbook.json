@@ -1,0 +1,12 @@
+{
+  "name": "Playbook",
+  "description": "Search, sort, upload and share creative files in Playbook.",
+  "publisher": "Playbook",
+  "website": "https://dev.playbook.com/",
+  "url": "https://mcp.playbook.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Playbook. Media backend: search, organize, upload, and share creative files and folders"
+}

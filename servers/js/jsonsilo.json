@@ -1,0 +1,21 @@
+{
+  "name": "JSONsilo",
+  "description": "Read, query and change the JSON files you keep at JSONsilo.",
+  "publisher": "JSONsilo",
+  "website": "https://jsonsilo.com/",
+  "url": "https://mcp.jsonsilo.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "JSONsilo MCP key",
+      "hint": "Create an MCP key in the JSONsilo console. A key that only reads is possible too.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Kitfold",
+  "description": "Find website templates with their design rules and get the code from Kitfold.",
+  "publisher": "Kitfold",
+  "website": "https://kitfold.dev/",
+  "url": "https://mcp.kitfold.dev/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Kitfold API key",
+      "hint": "Without it you can search the templates and get the design rules of a web page.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Kitfold. Public web page to DESIGN.md, and website templates for agents. Catalog and a starter without a key."
+}

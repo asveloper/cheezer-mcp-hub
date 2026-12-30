@@ -1,0 +1,11 @@
+{
+  "name": "FlightClaw",
+  "description": "Search, price-track and book flights from about 300 airlines, paid on a hosted checkout link.",
+  "publisher": "FlightClaw",
+  "website": "https://flightclaw.com/",
+  "repository": "https://github.com/flightclaw/agents",
+  "url": "https://mcp.flightclaw.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 100
+}

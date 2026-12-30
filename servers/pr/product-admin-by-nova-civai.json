@@ -1,0 +1,11 @@
+{
+  "name": "Product Admin by Nova (CIVAI)",
+  "description": "Manage Nova products: create and update products, payment and logistics settings, icons and webhook secrets, and reconcile deposits and bank credits.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/product-admin",
+  "repository": "https://github.com/civai-technologies/product-admin-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/product-admin",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

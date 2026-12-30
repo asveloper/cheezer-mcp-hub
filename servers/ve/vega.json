@@ -1,0 +1,11 @@
+{
+  "name": "Vega",
+  "description": "Look for attacks in the log data of your company, wherever it is stored, with Vega.",
+  "publisher": "Vega",
+  "website": "https://vega.io/",
+  "url": "https://mcp.vega.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

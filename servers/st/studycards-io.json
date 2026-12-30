@@ -1,0 +1,11 @@
+{
+  "name": "studycards.io",
+  "description": "Create flashcards, change them and study your decks on studycards.io.",
+  "publisher": "studycards.io",
+  "website": "https://studycards.io/",
+  "url": "https://studycards.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Flashcards for Claude: create, edit and study studycards.io decks with FSRS spaced repetition."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Reletter",
+  "description": "Search over 7 million newsletters with their issues, contacts and chart ranks on Reletter.",
+  "publisher": "Reletter",
+  "website": "https://reletter.com/",
+  "repository": "https://github.com/getreletter/reletter-mcp",
+  "url": "https://mcp.reletter.com",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Reletter. Search and analyze 7M+ newsletters, issues, contacts, and chart rankings from Reletter."
+}

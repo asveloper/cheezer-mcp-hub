@@ -1,0 +1,11 @@
+{
+  "name": "Observable",
+  "description": "Find, read and edit the data notebooks of your Observable workspace.",
+  "publisher": "Observable",
+  "website": "https://observablehq.com/",
+  "url": "https://observablehq.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

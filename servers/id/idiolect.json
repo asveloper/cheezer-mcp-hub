@@ -1,0 +1,11 @@
+{
+  "name": "Idiolect",
+  "description": "Write and rewrite text in your own style from a profile of how you write.",
+  "publisher": "Moshpit",
+  "website": "https://idiolect.app/",
+  "url": "https://idiolect.app/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Idiolect AI. Write, rewrite, and refine in your own style. Build and manage your Writing Profile."
+}

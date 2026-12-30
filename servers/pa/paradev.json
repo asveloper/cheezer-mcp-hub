@@ -1,0 +1,13 @@
+{
+  "name": "Paradev",
+  "description": "Run several coding sessions side by side, each in its own workspace, with Paradev.",
+  "publisher": "Paradev",
+  "website": "https://paradev.com/",
+  "repository": "https://github.com/paradevai/paradev",
+  "url": "https://api.paradev.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Paradev. Run parallel coding agents: Git-worktree workspaces, agent sessions, automations, tasks."
+}

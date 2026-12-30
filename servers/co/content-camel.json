@@ -1,0 +1,13 @@
+{
+  "name": "Content Camel",
+  "description": "Find the right sales material in Content Camel, send it to a customer and see who opened it.",
+  "publisher": "Content Camel",
+  "website": "https://www.contentcamel.io/help/ai-assistants/",
+  "repository": "https://github.com/Content-Camel/content-camel-for-claude",
+  "url": "https://mcp.contentcamel.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Content Camel. Find, share and track sales content from Claude or ChatGPT: search, prospect pages, who opened."
+}

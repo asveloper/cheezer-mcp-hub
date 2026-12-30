@@ -1,0 +1,11 @@
+{
+  "name": "Nhost",
+  "description": "Look after your Nhost projects, their databases and their settings.",
+  "publisher": "Nhost",
+  "website": "https://nhost.io/",
+  "url": "https://mcp.nhost.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

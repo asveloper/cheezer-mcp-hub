@@ -1,0 +1,23 @@
+{
+  "name": "Thisispaper",
+  "description": "Search 2,500+ curated architecture, design, photography and art projects. Free tier, no signup.",
+  "publisher": "zaxarovcom",
+  "website": "https://www.thisispaper.com/intelligence/api-docs",
+  "repository": "https://github.com/zaxarovcom/thisispaper-mcp",
+  "url": "https://www.thisispaper.com/intelligence/api/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "API key. Anonymous preview is capped at 5 results; get a free key via the get_api_key tool or the docs page.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "BlitzAPI",
+  "description": "Find companies and their people with checked work emails, U.S. phone numbers and open jobs.",
+  "publisher": "BlitzAPI",
+  "website": "https://www.blitz-api.ai/",
+  "repository": "https://github.com/api-blitz/skills",
+  "url": "https://api.blitz-api.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BlitzAPI. Search and enrich B2B companies and people: verified work emails, US phone numbers, job postings."
+}

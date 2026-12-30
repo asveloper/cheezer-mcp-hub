@@ -1,0 +1,10 @@
+{
+  "name": "QoreAI",
+  "description": "Ask about the sales, service, stock, ads and pay of your car dealership in QoreAI.",
+  "publisher": "QoreAI",
+  "website": "https://qoreai.com/",
+  "url": "https://mcp.qoreai.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

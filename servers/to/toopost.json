@@ -1,0 +1,10 @@
+{
+  "name": "Toopost",
+  "description": "Follow websites, Telegram, YouTube and Reddit in one news feed in Toopost and search it.",
+  "publisher": "Toopost",
+  "website": "https://toopost.us/",
+  "url": "https://mcp.toopost.us/",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Webfuse",
+  "description": "Set up web sessions that several people share in Webfuse by Surfly and look up its docs.",
+  "publisher": "Surfly",
+  "website": "https://www.webfuse.com/",
+  "url": "https://mcp.surfly.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Webfuse company key",
+      "hint": "In Webfuse under Company, Developers, API. It starts with ck_. Without it you can only read the docs.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

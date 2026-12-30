@@ -1,0 +1,115 @@
+{
+  "name": "n8n by AutomateLab",
+  "description": "Write n8n workflows from a description, check them, explain failed runs and, with a key, manage those on your n8n.",
+  "publisher": "AutomateLab",
+  "website": "https://automatelab.tech/n8n-mcp-server/",
+  "repository": "https://github.com/AutomateLab-tech/n8n-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "n8n_api_url",
+      "label": "Address of your n8n",
+      "hint": "Such as https://acme.app.n8n.cloud. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "N8N_API_URL"
+    },
+    {
+      "id": "n8n_api_key",
+      "label": "n8n API key",
+      "hint": "In n8n, under Settings, n8n API.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "N8N_API_KEY"
+    }
+  ],
+  "stars": 15,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@automatelab/n8n-mcp",
+      "version": "1.1.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "n8n-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 45133824
+  },
+  "tools": [
+    {
+      "name": "node_scaffold",
+      "title": "Scaffold an n8n custom node",
+      "description": "Scaffold a TypeScript skeleton for an n8n custom node from a plain-English description. Returns a single TypeScript file implementing INodeType with description, credentials reference, and an execute…",
+      "readOnly": true
+    },
+    {
+      "name": "workflow_generate",
+      "title": "Generate an n8n workflow from a description",
+      "description": "Generate a valid n8n workflow JSON from a plain-English description. Handles webhook/schedule/RSS triggers, common action nodes (Slack, Google Sheets, Discord, Gmail, Notion, HTTP), and AI Agent…",
+      "readOnly": true
+    },
+    {
+      "name": "workflow_lint",
+      "title": "Lint an n8n workflow JSON",
+      "description": "Lint an n8n workflow JSON. Returns concrete errors and warnings: missing credentials, deprecated node types (Function -> Code, spreadsheetFile -> convertToFile/extractFromFile), broken connections…",
+      "readOnly": true
+    },
+    {
+      "name": "workflow_diff",
+      "title": "Semantic diff between two n8n workflows",
+      "description": "Semantic diff between two workflows. Reports nodes added / removed / modified (with field-level deltas: type, typeVersion, parameters, credentials, disabled, position), connection topology changes…",
+      "readOnly": true
+    },
+    {
+      "name": "execution_explain",
+      "title": "Explain a failed n8n execution",
+      "description": "Diagnose a failed or surprising n8n execution. Paste the execution JSON (from the n8n UI 'Show details' or GET /executions/:id?includeData=true); returns a per-node summary highlighting nodes that…",
+      "readOnly": true
+    },
+    {
+      "name": "execution_replay",
+      "title": "Build a replay workflow for one node",
+      "description": "Build a self-contained replay workflow that exercises a single node from a larger workflow. The replay workflow is Manual Trigger -> Replay Seed (Code node with pinned items) -> target node. Optional…",
+      "readOnly": true
+    },
+    {
+      "name": "execution_timeline",
+      "title": "Render an execution as a per-node timeline",
+      "description": "Render an n8n execution as a per-node timeline: start offset, duration, items in/out, error flag. Complements execution_explain — that one surfaces *why*, this surfaces *when*. Output is a markdown…",
+      "readOnly": true
+    },
+    {
+      "name": "workflow_list",
+      "title": "List workflows on a live n8n instance",
+      "description": "List workflows from a live n8n instance (requires N8N_API_URL + N8N_API_KEY env vars). Returns id, name, active, nodeCount, updatedAt, tags. Filter by active, tags, name. Use this when the user asks…",
+      "readOnly": true
+    },
+    {
+      "name": "workflow_get",
+      "title": "Fetch a single workflow by ID",
+      "description": "Fetch a single workflow JSON by id from a live n8n instance (requires N8N_API_URL + N8N_API_KEY). Returns the full nodes/connections payload — pair with workflow_lint to audit a deployed workflow.",
+      "readOnly": true
+    },
+    {
+      "name": "workflow_create",
+      "title": "Create a workflow on a live n8n instance",
+      "description": "Create a workflow on a live n8n instance (requires N8N_API_URL + N8N_API_KEY). Strips read-only fields (id, active, createdAt, ...) before posting. Workflows are created inactive — call…"
+    },
+    {
+      "name": "workflow_activate",
+      "title": "Activate or deactivate a workflow",
+      "description": "Activate or deactivate a workflow on a live n8n instance (requires N8N_API_URL + N8N_API_KEY). Pass active: false to deactivate. Idempotent — re-activating an already-active workflow is a no-op on…"
+    },
+    {
+      "name": "execution_list",
+      "title": "List recent n8n executions",
+      "description": "List recent executions from a live n8n instance (requires N8N_API_URL + N8N_API_KEY). Filter by workflowId, status (success|error|waiting), limit. Pass includeData: true to get the full execution…",
+      "readOnly": true
+    }
+  ]
+}

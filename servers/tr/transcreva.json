@@ -1,0 +1,10 @@
+{
+  "name": "Transcreva",
+  "description": "Transcribe audio and video into Brazilian Portuguese (and 12+ languages) with speaker diarization and SRT/VTT/DOCX export.",
+  "publisher": "arkyu2077",
+  "repository": "https://github.com/arkyu2077/transcreva-mcp",
+  "url": "https://transcreva.net/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

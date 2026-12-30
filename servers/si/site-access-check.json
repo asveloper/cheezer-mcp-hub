@@ -1,0 +1,11 @@
+{
+  "name": "Site Access Check",
+  "description": "Check whether people with disabilities can use a website, by the WCAG 2.2 rules.",
+  "publisher": "Site Access Check",
+  "website": "https://siteaccesscheck.com/en",
+  "url": "https://siteaccesscheck.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Site Access Check: WCAG 2.2 accessibility checker. Free WCAG 2.2 accessibility check of any URL with axe-core in real Chrome. EAA, BFSG, ADA."
+}

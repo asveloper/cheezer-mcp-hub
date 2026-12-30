@@ -1,0 +1,11 @@
+{
+  "name": "InvoiceXpress",
+  "description": "Write invoices for your company in Portugal with InvoiceXpress and look up earlier ones.",
+  "publisher": "InvoiceXpress",
+  "website": "https://invoicexpress.com/",
+  "url": "https://mcp.invoicexpress.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Ankr Agent RPC",
+  "description": "Read balances, transactions, logs and contracts on over 200 blockchains through Ankr.",
+  "publisher": "Ankr",
+  "website": "https://www.ankr.com/web3-api/agent-rpc/",
+  "repository": "https://github.com/w3tech/agent-rpc-mcp-public",
+  "url": "https://mcp.ankr.com/rpc",
+  "category": "crypto",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Ankr API key",
+      "hint": "At ankr.com/rpc. Without it each call has to be paid in crypto.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Ankr Agent RPC. Read chain data on 200+ networks and Sui: transactions, logs, balances, objects, ABI-decoded."
+}

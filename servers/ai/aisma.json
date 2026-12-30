@@ -1,0 +1,12 @@
+{
+  "name": "Aisma",
+  "description": "Change a video you shot by describing it: take people out or swap clothes, backgrounds and products.",
+  "publisher": "Aisma",
+  "website": "https://aisma.ai/developers",
+  "repository": "https://github.com/lex2029/aisma-mcp",
+  "url": "https://api.aisma.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Aisma. Edit videos you already shot with plain words and reference photos. Framing and audio stay."
+}

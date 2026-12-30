@@ -1,0 +1,11 @@
+{
+  "name": "alphaXiv",
+  "description": "Search arXiv papers, read their full text and ask questions about them.",
+  "publisher": "alphaXiv",
+  "website": "https://www.alphaxiv.org/",
+  "url": "https://api.alphaxiv.org/mcp/v1",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,24 @@
+{
+  "name": "College Sports API",
+  "description": "Look up games, plays and ratings of U.S. college football, basketball and baseball.",
+  "publisher": "College Sports API",
+  "website": "https://collegesportsapi.com/",
+  "repository": "https://github.com/sports-data-hq/college-sports-mcp",
+  "url": "https://mcp.collegesportsapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "College Sports API API key",
+      "hint": "Your College Sports API key. Get a free key (500 credits every month) at app.collegesportsapi.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "College Sports API. College sports data API: Division I football, basketball and baseball. REST and MCP, free plan."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "HopToDesk",
+  "description": "Reach the computers you manage with HopToDesk: list them, run fixes, take screenshots.",
+  "publisher": "HopToDesk",
+  "website": "https://www.hoptodesk.com/connect",
+  "url": "https://dashboard.hoptodesk.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HopToDesk. Reach the computers you manage: list devices, run fixes, take screenshots, add devices."
+}

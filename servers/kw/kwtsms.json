@@ -1,0 +1,12 @@
+{
+  "name": "kwtSMS",
+  "description": "Send text messages from your company to phones in Kuwait with kwtSMS and see your balance.",
+  "publisher": "kwtSMS",
+  "website": "https://kwtsms.com/",
+  "repository": "https://github.com/kwtsms/kwtsms-mcp",
+  "url": "https://mcp.kwtsms.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Send SMS through kwtSMS (Kuwait): balance, Sender IDs, coverage. Preview and test mode by default."
+}

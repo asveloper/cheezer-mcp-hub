@@ -1,0 +1,11 @@
+{
+  "name": "Leadership Connect",
+  "description": "Look up people, offices and contracts of the U.S. government in Leadership Connect. It only reads.",
+  "publisher": "Leadership Connect",
+  "website": "https://leadershipconnect.io/",
+  "url": "https://mcp.leadershipconnect.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

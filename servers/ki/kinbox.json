@@ -1,0 +1,10 @@
+{
+  "name": "Kinbox",
+  "description": "Work with customer chats from WhatsApp and Instagram and your sales in Kinbox, from Brazil.",
+  "publisher": "Kinbox",
+  "website": "https://kinbox.com.br/",
+  "url": "https://mcp.kinbox.com.br/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Flomni",
+  "description": "Look up the chats between your support team and your customers in Flomni.",
+  "publisher": "Flomni",
+  "website": "https://flomni.com/",
+  "url": "https://mcp.flomni.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

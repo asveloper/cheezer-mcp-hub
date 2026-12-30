@@ -1,0 +1,12 @@
+{
+  "name": "Angelcam",
+  "description": "See snapshots, recordings and the state of your Angelcam security cameras. It only reads.",
+  "publisher": "Angelcam",
+  "website": "https://mcp.angelcam.com/",
+  "url": "https://mcp.angelcam.com/readonly",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Angelcam (read-only). Read-only access to your Angelcam security cameras: live snapshots, recordings and camera health."
+}

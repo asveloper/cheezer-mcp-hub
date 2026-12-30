@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Companies",
+  "description": "Swiss company files from Zefix and SHAB, plus 1.4M companies in the US, Germany, France and beyond.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/companies/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Scrape Land",
+  "description": "Read any web page, past blocks, as markdown or JSON; search the web; find local businesses. Powered by scrape.land.",
+  "publisher": "Scrape Land",
+  "repository": "https://github.com/scrape-land/mcp",
+  "url": "https://scrape.land/mcp",
+  "category": "search",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "scrapeland_api_key",
+      "label": "scrape.land API key",
+      "hint": "Create one in your scrape.land dashboard under API keys (starts with pb_live_).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

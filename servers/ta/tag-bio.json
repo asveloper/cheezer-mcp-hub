@@ -1,0 +1,10 @@
+{
+  "name": "Tag.bio",
+  "description": "Ask questions about your genetic, clinical and lab data in Tag.bio.",
+  "publisher": "Tag.bio",
+  "website": "https://tag.bio/",
+  "url": "https://mcp-prod.tag.bio/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

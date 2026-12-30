@@ -1,0 +1,11 @@
+{
+  "name": "Himalayas Remote Jobs",
+  "description": "Remote jobs: job search, salary data and application tracking, or post a job and hire candidates.",
+  "publisher": "Himalayas-App",
+  "website": "https://himalayas.app/",
+  "repository": "https://github.com/Himalayas-App/himalayas-plugin",
+  "url": "https://mcp.himalayas.app/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

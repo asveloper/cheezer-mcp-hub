@@ -1,0 +1,12 @@
+{
+  "name": "ccpedia",
+  "description": "Look up proposals, votes, docs, forum posts and network figures of the Canton Network.",
+  "publisher": "UnityNodes",
+  "website": "https://ccpedia.xyz/",
+  "repository": "https://github.com/UnityNodes/ccpedia",
+  "url": "https://ccpedia.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Canton Network: CIPs and their on-chain vote outcomes, docs, forum, validator upgrade deadlines."
+}

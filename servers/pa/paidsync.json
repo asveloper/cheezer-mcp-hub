@@ -1,0 +1,12 @@
+{
+  "name": "PaidSync",
+  "description": "Start, check and change ads on 14 networks with PaidSync, such as TikTok, LinkedIn and Meta.",
+  "publisher": "PaidSync",
+  "website": "https://paidsync.ai/",
+  "repository": "https://github.com/PaidSync/paidsync-mcp",
+  "url": "https://mcp.paidsync.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PaidSync.ai. Run ads on Google, Meta, LinkedIn, TikTok and more from AI. 770+ tools across 14 platforms."
+}

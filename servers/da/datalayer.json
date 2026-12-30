@@ -1,0 +1,10 @@
+{
+  "name": "Datalayer",
+  "description": "Run code in Jupyter notebooks in the cloud with Datalayer.",
+  "publisher": "Datalayer",
+  "website": "https://datalayer.run/",
+  "url": "https://mcp.datalayer.run/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Institution",
+  "description": "See the books, tax and statements of your company in Institution.",
+  "publisher": "Institution",
+  "website": "https://institutionhq.com/",
+  "url": "https://mcp.institutionhq.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

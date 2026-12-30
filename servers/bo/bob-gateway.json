@@ -1,0 +1,24 @@
+{
+  "name": "BOB Gateway",
+  "description": "Swap Bitcoin to and from tokens on other blockchains with BOB Gateway.",
+  "publisher": "BOB",
+  "website": "https://docs.gobob.xyz/gateway/agents",
+  "url": "https://mcp.gobob.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BOB Gateway API key",
+      "hint": "Optional, makes the gateway apply that integrator's pricing and fees.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "BOB Gateway. Swap native BTC to and from tokens on EVM chains and Tron through BOB Gateway"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Xata",
+  "description": "Work with your Postgres databases and their branches in Xata.",
+  "publisher": "Xata",
+  "website": "https://xata.tech/",
+  "url": "https://api.xata.tech/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Xata. Xata MCP server lets AI agents interact with your Xata projects, and Postgres database branches."
+}

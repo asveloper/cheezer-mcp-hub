@@ -1,0 +1,24 @@
+{
+  "name": "PERM Tracker",
+  "description": "Track your U.S. green card or visa case with waiting times and alerts.",
+  "publisher": "PERM Tracker",
+  "website": "https://permtracker.app/developers",
+  "repository": "https://github.com/adam-j-ali/permtracker",
+  "url": "https://permtracker.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PERM Tracker API key",
+      "hint": "From permtracker.app/settings gives your own limits; it works without one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PERM Tracker. Track your US green card or visa case in one place: PERM, USCIS, NVC, consulates. Wait times, alerts"
+}

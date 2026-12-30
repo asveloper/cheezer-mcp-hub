@@ -1,0 +1,10 @@
+{
+  "name": "ParkingApp",
+  "description": "Look after your car parks and what drivers pay in ParkingApp, from Chile.",
+  "publisher": "Redcomercio",
+  "website": "https://parkingapp.cl/",
+  "url": "https://mcp.parkingapp.cl/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

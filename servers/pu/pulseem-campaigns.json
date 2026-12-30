@@ -1,0 +1,21 @@
+{
+  "name": "Pulseem Campaigns",
+  "description": "Manage contacts and groups and create campaigns in Pulseem.",
+  "publisher": "Pulseem",
+  "website": "https://www.pulseem.com/",
+  "url": "https://mcp.ui-api.pulseem.com/mcp_{token}/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "token",
+      "label": "Pulseem token",
+      "hint": "In the Pulseem console, for the connector Pulseem API: the part after mcp_ in its address.",
+      "secret": true,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PulsyAI. Send SMS, WhatsApp & email, manage contacts and campaigns, and pull reports via Pulseem."
+}

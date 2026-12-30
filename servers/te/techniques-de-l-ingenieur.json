@@ -1,0 +1,11 @@
+{
+  "name": "Techniques de l'Ingénieur",
+  "description": "Search 10,000 French articles on engineering and science by Techniques de l'Ingénieur.",
+  "publisher": "Techniques de l'Ingénieur",
+  "website": "https://techniques-ingenieur.fr/",
+  "url": "https://mcp.techniques-ingenieur.fr/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

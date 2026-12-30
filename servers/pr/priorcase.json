@@ -1,0 +1,22 @@
+{
+  "name": "Priorcase",
+  "description": "Find past moments in the markets that look like today's and see what came after.",
+  "publisher": "Priorcase",
+  "website": "https://priorcase.com/",
+  "url": "https://priorcase.com/mcp/",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Priorcase API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Priorcase. Past moments that look like now with what followed each, and every CPI and FOMC with its outcome."
+}

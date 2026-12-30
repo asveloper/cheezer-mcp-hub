@@ -1,0 +1,11 @@
+{
+  "name": "Gong",
+  "description": "Search recorded sales calls and ask about accounts, deals and coaching in Gong.",
+  "publisher": "Gong",
+  "website": "https://www.gong.io/",
+  "url": "https://mcp.gong.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

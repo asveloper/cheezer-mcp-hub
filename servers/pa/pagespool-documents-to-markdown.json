@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Documents to Markdown",
+  "description": "Turn PDF, Word, PowerPoint and Excel files into Markdown with their tables kept.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/docling/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

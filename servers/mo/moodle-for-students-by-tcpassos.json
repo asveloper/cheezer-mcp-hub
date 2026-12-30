@@ -1,0 +1,116 @@
+{
+  "name": "Moodle for Students by tcpassos",
+  "description": "Read your Moodle as a student: courses, deadlines, grades, announcements and which files a course has.",
+  "publisher": "tcpassos",
+  "repository": "https://github.com/tcpassos/moodle-student-mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "moodle_url",
+      "label": "Address of your Moodle",
+      "hint": "Such as https://moodle.example.edu.",
+      "secret": false,
+      "in": "env",
+      "variable": "MOODLE_URL"
+    },
+    {
+      "id": "moodle_username",
+      "label": "Moodle user name",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "MOODLE_USERNAME"
+    },
+    {
+      "id": "moodle_password",
+      "label": "Moodle password",
+      "hint": "Works where Moodle itself asks for the password, not where another service signs you in.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "MOODLE_PASSWORD"
+    },
+    {
+      "id": "moodle_token",
+      "label": "Moodle token",
+      "hint": "In place of name and password, also for a sign-in with Microsoft or Google. The program's page on GitHub says how to get it.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "MOODLE_TOKEN"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["login", "logout", "download_files"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@tcpassos/moodle-student-mcp",
+      "version": "0.2.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "moodle-student-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25305088
+  },
+  "tools": [
+    {
+      "name": "auth_status",
+      "description": "Show whether the user is signed in to Moodle, as whom, on which site and where the credential comes from (environment or saved sign-in). Never reveals the token.",
+      "readOnly": true
+    },
+    {
+      "name": "whoami",
+      "description": "Confirm who the user is on Moodle: name, user_id, site, Moodle version, the number of web service functions available and the time zone used for dates.",
+      "readOnly": true
+    },
+    {
+      "name": "list_courses",
+      "description": "List the courses the user is enrolled in: id (used by the other tools), name, short name, progress (%) and last access.",
+      "readOnly": true
+    },
+    {
+      "name": "get_course_contents",
+      "description": "List the sections/topics of a course and their activities (name, type, url, description and completion state when Moodle exposes it). Use the id from list_courses.",
+      "readOnly": true
+    },
+    {
+      "name": "list_assignments",
+      "description": "List assignments with due date, cutoff date, opening date and max grade. Omit course_ids to search all courses. Returns assign_id for get_submission_status.",
+      "readOnly": true
+    },
+    {
+      "name": "get_submission_status",
+      "description": "Show the user's own submission for an assignment: status, submission time, whether it can still be edited, grade and teacher feedback. Any status other than \"submitted\" means it was not turned in.",
+      "readOnly": true
+    },
+    {
+      "name": "get_upcoming_deadlines",
+      "description": "List upcoming deadlines from Moodle's Timeline (assignment due dates, quiz closings, ...) sorted by date. The best single source for what is due and when. Items without a due date do not appear here.",
+      "readOnly": true
+    },
+    {
+      "name": "get_grades",
+      "description": "Show the user's grades in a course: each grade item with grade, max, percentage, weight and feedback.",
+      "readOnly": true
+    },
+    {
+      "name": "list_forums",
+      "description": "List the forums in the user's courses, including the announcements forum (type \"news\"). Omit course_ids to scan all courses. Returns forum_id for get_forum_discussions.",
+      "readOnly": true
+    },
+    {
+      "name": "get_forum_discussions",
+      "description": "List the most recent discussions of a forum (title, author, date, opening message). Good for teacher announcements.",
+      "readOnly": true
+    },
+    {
+      "name": "list_files",
+      "description": "List the downloadable files of a course (PDFs, slides, notebooks, ...): filename, mimetype, size, section, activity and the fileurl to pass to download_files.",
+      "readOnly": true
+    }
+  ]
+}

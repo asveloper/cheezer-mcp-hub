@@ -1,0 +1,24 @@
+{
+  "name": "SpriteCook",
+  "description": "Make characters, tiles and animations for 2D games with SpriteCook.",
+  "publisher": "SpriteCook",
+  "website": "https://spritecook.ai/",
+  "repository": "https://github.com/spritecook/spritecook-mcp",
+  "url": "https://api.spritecook.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SpriteCook API key",
+      "hint": "Your SpriteCook API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SpriteCook. Generate game assets with AI for 2D games, including sprites, tilesets, and animations."
+}

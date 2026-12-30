@@ -1,0 +1,10 @@
+{
+  "name": "Europaius",
+  "description": "Search Czech laws, court decisions and EU law on Europaius.",
+  "publisher": "Europaius",
+  "website": "https://europaius.com/",
+  "url": "https://mcp.europaius.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

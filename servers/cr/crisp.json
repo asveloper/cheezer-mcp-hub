@@ -1,0 +1,11 @@
+{
+  "name": "Crisp",
+  "description": "Read and answer customer chats and manage contacts in Crisp.",
+  "publisher": "Crisp",
+  "website": "https://crisp.chat/",
+  "url": "https://api.crisp.chat/mcp/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

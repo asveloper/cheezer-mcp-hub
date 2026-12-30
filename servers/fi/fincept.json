@@ -1,0 +1,12 @@
+{
+  "name": "Fincept",
+  "description": "Look up figures on markets and economies and research companies with Fincept.",
+  "publisher": "Fincept",
+  "website": "https://fincept.in/",
+  "repository": "https://github.com/Fincept-Corporation/fincept-mcp-docs",
+  "url": "https://enterprise.fincept.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Fincept. Fincept financial data and analytics: markets, economics, research and terminal tools."
+}

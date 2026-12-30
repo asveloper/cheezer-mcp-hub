@@ -1,0 +1,41 @@
+{
+  "name": "The Eye Citation",
+  "description": "Check by their DOIs that the papers a text cites exist, that their details are right and that none was retracted.",
+  "publisher": "Lewis Muguna",
+  "repository": "https://github.com/lewis-hue/the-eye-citation-mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "aliases": ["the-eye-citation"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "lewis-hue/the-eye-citation-mcp",
+      "commit": "c3504082c32e858978f7e13ac9114af4b5f965f5",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "the-eye-citation-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 335872
+  },
+  "tools": [
+    {
+      "name": "verify_doi",
+      "description": "Verify a single DOI live against Crossref and OpenAlex, check retraction status, and optionally detect claimed author or publication year mismatches."
+    },
+    {
+      "name": "audit_citations_text",
+      "description": "Extract all DOIs from a Markdown, BibTeX, LaTeX, or plain-text draft and batch-verify them against Crossref and OpenAlex, flagging fabricated, missing, retracted, or mismatched citations."
+    },
+    {
+      "name": "format_citation_from_doi",
+      "description": "Resolve a DOI live via Crossref and OpenAlex and return clean APA 7th, IEEE, and BibTeX formatted citations along with retraction status."
+    }
+  ]
+}

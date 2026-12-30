@@ -1,0 +1,23 @@
+{
+  "name": "OpenShorts.io",
+  "description": "Get short upright clips with captions out of a long video from YouTube or TikTok.",
+  "publisher": "OpenShorts.io",
+  "website": "https://openshorts.io/api",
+  "url": "https://openshorts.io/api/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OpenShorts.io API key",
+      "hint": "Token from openshorts.io/settings/apikeys. Calls use that account's minutes.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "OpenShorts.io. Turn long YouTube, TikTok, Instagram or Facebook videos into captioned vertical Shorts."
+}

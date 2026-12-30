@@ -1,0 +1,12 @@
+{
+  "name": "TokensWatch",
+  "description": "Compare the prices of language models and work out what your texts would cost with TokensWatch.",
+  "publisher": "TokensWatch",
+  "website": "https://tokenswatch.net/",
+  "repository": "https://github.com/CoryMink/tokenswatch-mcp",
+  "url": "https://mcp.tokenswatch.net/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TokensWatch LLM API pricing. Current LLM API prices with cache, batch and long-context rates, cost estimates and change history."
+}

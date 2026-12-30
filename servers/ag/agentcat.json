@@ -1,0 +1,12 @@
+{
+  "name": "AgentCat",
+  "description": "See how people use the connector you built for chat assistants and why calls to it fail.",
+  "publisher": "AgentCat",
+  "website": "https://agentcat.com/",
+  "url": "https://mcp.agentcat.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AgentCat. Analytics and debugging for your MCP server — explore usage and sessions, then root-cause errors."
+}

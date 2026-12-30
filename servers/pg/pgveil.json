@@ -1,0 +1,55 @@
+{
+  "name": "PgVeil",
+  "description": "Find personal data in SQL, CSV and JSON text and mask it.",
+  "publisher": "irstefan-ai",
+  "repository": "https://github.com/irstefan-ai/pgveil-mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "irstefan-ai/pgveil-mcp",
+      "commit": "d0e5949d59d97774d3670df2f43c473301d30287",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["dist/cli.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 409600
+  },
+  "tools": [
+    {
+      "name": "pgveil_scan_sql_pii",
+      "description": "Scans PostgreSQL 12-17+, SQL Server 2019/2022+ / Azure SQL, or MySQL 8 / MariaDB CREATE TABLE DDL (or schema-export.json) locally for GDPR & DORA PII columns, returning per-table risk scores and…"
+    },
+    {
+      "name": "pgveil_generate_masking_yaml",
+      "description": "Generates a complete pgveil masking.yaml policy (with IDE JSON Schema autocomplete header and StrictPIIGuard enabled) from PostgreSQL, SQL Server, or MySQL/MariaDB DDL / schema metadata."
+    },
+    {
+      "name": "pgveil_validate_masking_yaml",
+      "description": "Validates a pgveil masking.yaml policy against StrictPIIGuard rules (safe SQL 'when' clauses, date_shift windows, numeric_jitter bounds, json_mask paths, and optional schema column types)."
+    },
+    {
+      "name": "pgveil_check_schema_drift",
+      "description": "Compares an existing masking.yaml policy against a new SQL migration / schema export, detecting unmapped PII columns that would trigger StrictPIIGuard exit code 10 in CI/CD and returning the exact…"
+    },
+    {
+      "name": "pgveil_import_tonic_workspace",
+      "description": "Converts a Tonic.ai Structural workspace JSON export directly into a deterministic pgveil masking.yaml policy with fail-closed StrictPIIGuard (exit code 10) enabled."
+    },
+    {
+      "name": "pgveil_redact_text_pii",
+      "description": "Detects and deterministically pseudonymizes or redacts PII & secrets (email, Mod-97 IBAN, Luhn PAN, Romanian CNP, EU VAT, phone, IPv4, API keys/JWTs) from unstructured text, logs, stack traces, LLM…"
+    },
+    {
+      "name": "pgveil_mask_flat_file",
+      "description": "Deterministically masks CSV or JSONL/NDJSON data lake files using a shared HMAC seed (matching SQL staging) and returns both masked content and a Privacy & Utility Quality Report."
+    }
+  ]
+}

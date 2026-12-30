@@ -1,0 +1,11 @@
+{
+  "name": "RunPulse",
+  "description": "Turn papers such as PDF files into clean text and tables with Pulse.",
+  "publisher": "Pulse",
+  "website": "https://runpulse.com/",
+  "url": "https://mcp.runpulse.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

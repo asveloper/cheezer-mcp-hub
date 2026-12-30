@@ -1,0 +1,11 @@
+{
+  "name": "WikiVectors",
+  "description": "Search English Wikipedia by meaning, get cited answers, facts, tables and edits. Updated hourly.",
+  "publisher": "WikiVectors",
+  "website": "https://wikivectors.com/",
+  "repository": "https://github.com/wikivectors/wikivectors-gemini-extension",
+  "url": "https://wikivectors.com/mcp/connect",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

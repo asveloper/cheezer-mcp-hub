@@ -1,0 +1,12 @@
+{
+  "name": "ApplyAll",
+  "description": "Search jobs and apply to them with ApplyAll.",
+  "publisher": "ApplyAll",
+  "website": "https://applyall.com/",
+  "repository": "https://github.com/applyallinc/applyall",
+  "url": "https://applyall.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "ApplyAll. Search for jobs and apply to jobs."
+}

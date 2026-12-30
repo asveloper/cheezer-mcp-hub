@@ -1,0 +1,140 @@
+{
+  "name": "MemOS by Markgatcha",
+  "description": "Local memory with search, a history of changes and links between notes.",
+  "publisher": "Markgatcha",
+  "repository": "https://github.com/Markgatcha/memos",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 13,
+  "excludeTools": ["memos_image_add", "memos_image_recall", "memos_image_search"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@mem-os/sdk",
+      "version": "1.6.27",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "memos",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 125911040
+  },
+  "tools": [
+    {
+      "name": "memos_store",
+      "title": "Store Memory",
+      "description": "Store a durable local memory in MemOS."
+    },
+    {
+      "name": "memos_search",
+      "title": "Search Memories",
+      "description": "Search local memories by full-text query. Pass compact: true for token-lean output. Results carry provenance trust flags: provenance (tier), citation ([mem:hex] token tracing the memory to its source…",
+      "readOnly": true
+    },
+    {
+      "name": "memos_retrieve",
+      "title": "Retrieve Memory",
+      "description": "Retrieve one memory by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "memos_forget",
+      "title": "Forget Memory",
+      "description": "Delete one memory by ID."
+    },
+    {
+      "name": "memos_link",
+      "title": "Link Two Memories",
+      "description": "Create a typed edge between two memories (e.g. relates_to, supports, contradicts). Used by the MCP Apps explorer's UI→tool consent bridge; callable directly too."
+    },
+    {
+      "name": "memos_quarantine_release",
+      "title": "Release Memory From Quarantine",
+      "description": "Release a quarantined memory back into recall. Idempotent; the quarantine audit trail (quarantinedAt/reason) is preserved. Used by the MCP Apps explorer's UI→tool consent bridge."
+    },
+    {
+      "name": "memos_graph",
+      "title": "Memory Graph",
+      "description": "Return the current memory graph.",
+      "readOnly": true
+    },
+    {
+      "name": "memos_context",
+      "title": "Memory Context",
+      "description": "Build graph-neighbour context around a memory.",
+      "readOnly": true
+    },
+    {
+      "name": "memos_context_pack",
+      "title": "Build Context Pack",
+      "description": "Build a token-budgeted, relevance-ranked slice of memories for injection into a prompt. This is the tool to use when you want everything the agent should remember about a topic in one call.",
+      "readOnly": true
+    },
+    {
+      "name": "memos_search_temporal",
+      "title": "Search Memories Valid At a Time",
+      "description": "Search memories that were valid at a specific point in time (unix ms). Superseded/historical memories stay queryable here.",
+      "readOnly": true
+    },
+    {
+      "name": "memos_set_validity",
+      "title": "Set Memory Validity Window",
+      "description": "Mark a memory's temporal validity window (unix ms). A validTo in the past makes the memory historical: excluded from default search, still queryable via memos_search_temporal."
+    },
+    {
+      "name": "memos_supersede",
+      "title": "Supersede Memory",
+      "description": "Mark a memory as superseded (historical) and optionally link its replacement with a temporal_precedes edge."
+    },
+    {
+      "name": "memos_set_trust",
+      "title": "Set Memory Trust",
+      "description": "Set the trust score [0,1] of a memory. High-trust memories rank higher in hybrid search."
+    },
+    {
+      "name": "memos_extract_facts",
+      "title": "Extract Facts From Conversation",
+      "description": "Rule-based local extraction of preferences, entities and facts from conversation messages, optionally storing them as memories."
+    },
+    {
+      "name": "memos_diagnostics",
+      "title": "Memory Diagnostics",
+      "description": "Health report: counts, embedding coverage, temporal stats, storage capabilities and database size.",
+      "readOnly": true
+    },
+    {
+      "name": "memos_reindex",
+      "title": "Re-embed All Memories",
+      "description": "Re-embed every memory with the currently configured embedding model. Required after switching models. Can be slow on large stores; purgeStale also deletes vectors from other models."
+    },
+    {
+      "name": "memos_consolidate",
+      "title": "Consolidate Memories",
+      "description": "Offline maintenance pass ('dreaming'): merge near-duplicates, archive stale low-importance memories, supersede decayed ones (marked historical — never deleted), and distill cluster summary notes into…"
+    },
+    {
+      "name": "memos_usage",
+      "title": "Token Savings Telemetry",
+      "description": "Lifetime context-pack token telemetry for this server process: packs built, tokens actually injected, the naive raw-JSON baseline for the same candidates, and the savings percentage.",
+      "readOnly": true
+    },
+    {
+      "name": "memos_history",
+      "title": "Memory Version Timeline",
+      "description": "Audit timeline for one memory: the versions it superseded, the versions that superseded it, and consolidated notes derived from it. Use when recalling something that may be outdated and you need the…",
+      "readOnly": true
+    },
+    {
+      "name": "memos_revert",
+      "title": "Revert Memory to Previous Version",
+      "description": "Command-driven belief revision: revert a memory to the version it superseded (\"revert that\", \"undo what I just told you\", \"that last thing was wrong\"). Closes the target's validity interval and…"
+    },
+    {
+      "name": "memos_reminders",
+      "title": "List Event Reminders",
+      "description": "List scheduled event reminders from memory (deterministic temporal event memory — no LLM involved). Events are extracted at store() time from utterances like \"I have a meeting tomorrow\", and…",
+      "readOnly": true
+    }
+  ]
+}

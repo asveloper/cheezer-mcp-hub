@@ -1,0 +1,11 @@
+{
+  "name": "LogNorm",
+  "description": "Work through your website's SEO tasks in LogNorm: checks, repairs, content and AI answers.",
+  "publisher": "LogNorm",
+  "website": "https://lognorm.com/",
+  "url": "https://lognorm.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["lognorm"],
+  "reviewed": true
+}

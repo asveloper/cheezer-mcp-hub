@@ -1,0 +1,11 @@
+{
+  "name": "Standup Mr",
+  "description": "Standup notes from merge request state, with the failed job's error lines.",
+  "publisher": "Jubstaaa",
+  "website": "https://standup.ilkerbalcilar.com/",
+  "repository": "https://github.com/Jubstaaa/standup-mr",
+  "url": "https://standup.ilkerbalcilar.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

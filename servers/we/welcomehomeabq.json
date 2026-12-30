@@ -1,0 +1,12 @@
+{
+  "name": "WelcomeHomeABQ",
+  "description": "Build and refine Albuquerque home search links and open question or tour forms for buyer review.",
+  "publisher": "ttventuri",
+  "website": "https://welcomehomeabq.com/",
+  "repository": "https://github.com/ttventuri/welcomehomeabq",
+  "url": "https://homes.real505.com/homes/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["website_guide", "home_search", "broker_action"]
+}

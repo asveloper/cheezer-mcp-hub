@@ -1,0 +1,11 @@
+{
+  "name": "Mango Inventory",
+  "description": "See which gear your organization has, who has it and what is broken, in Mango Inventory.",
+  "publisher": "Mango Inventory",
+  "website": "https://mangoinventory.com/en/ai-agents",
+  "url": "https://mcp.mangoinventory.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Mango Inventory. Inventory for organisations with a lot of equipment: set up, import, check out, report, by chat."
+}

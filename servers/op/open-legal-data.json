@@ -1,0 +1,13 @@
+{
+  "name": "Open Legal Data",
+  "description": "Search German court decisions and laws and check citations.",
+  "publisher": "Open Legal Data",
+  "website": "https://de.openlegaldata.io/",
+  "repository": "https://github.com/openlegaldata/oldp",
+  "url": "https://de.openlegaldata.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Open Legal Data (Germany). German court decisions (Rechtsprechung) and laws (Gesetze) with citation graph and citation checks."
+}

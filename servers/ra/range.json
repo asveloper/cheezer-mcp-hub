@@ -1,0 +1,11 @@
+{
+  "name": "Range",
+  "description": "See your accounts, payments and financial plan at the wealth adviser Range.",
+  "publisher": "Range",
+  "website": "https://range.com/",
+  "url": "https://mcp.range.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

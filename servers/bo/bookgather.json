@@ -1,0 +1,11 @@
+{
+  "name": "BookGather",
+  "description": "Find book signings, library talks and authors to invite on BookGather. It only reads.",
+  "publisher": "BookGather",
+  "website": "https://mcp.bookgather.com/",
+  "url": "https://mcp.bookgather.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "BookGather. Find author events (signings, library talks, festivals) and authors available for bookings."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Verisk Underwriting Intelligence",
+  "description": "Ask about risks for insurance underwriting with Verisk's data.",
+  "publisher": "Verisk Analytics",
+  "website": "https://verisk.com/",
+  "url": "https://gatewaymcp.verisk.com/underwriting/intelligencemcp/v1",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 4
+}

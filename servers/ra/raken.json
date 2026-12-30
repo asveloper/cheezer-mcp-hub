@@ -1,0 +1,11 @@
+{
+  "name": "Raken",
+  "description": "Read the daily reports, hours and safety checks of your building sites in Raken.",
+  "publisher": "Raken",
+  "website": "https://rakenapp.com/",
+  "url": "https://mcp.rakenapp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

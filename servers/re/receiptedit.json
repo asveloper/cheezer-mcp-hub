@@ -1,0 +1,23 @@
+{
+  "name": "ReceiptEdit",
+  "description": "Invoice, receipt and EU e-invoice PDFs in 11 languages, US sales tax by ZIP, world VAT/GST. Free.",
+  "publisher": "ReceiptEdit",
+  "website": "https://receiptedit.com/",
+  "repository": "https://github.com/receiptedit/receiptedit-gemini-extension",
+  "url": "https://receiptedit.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "receiptedit_bearer",
+      "label": "Receipt Edit API key (optional)",
+      "hint": "Free key (re_live_...) from receiptedit.com/account/developer. It raises the limit from 5 documents a day to 300 a month.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

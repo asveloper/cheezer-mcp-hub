@@ -1,0 +1,23 @@
+{
+  "name": "OpenLMNP",
+  "description": "Keep the books for furnished homes you rent out in France and prepare the tax return.",
+  "publisher": "OpenLMNP",
+  "website": "https://openlmnp.fr/",
+  "repository": "https://github.com/manganate006/openlmnp",
+  "url": "https://app.openlmnp.fr/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OpenLMNP API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "OpenLMNP. Accounting MCP for French LMNP furnished rentals: income, expenses, depreciation, tax return & FEC"
+}

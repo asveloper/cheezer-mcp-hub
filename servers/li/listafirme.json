@@ -1,0 +1,12 @@
+{
+  "name": "ListaFirme",
+  "description": "Search Romanian companies, read their financial statements and keep lists of them.",
+  "publisher": "ListaFirme",
+  "website": "https://listafirme.ro/",
+  "url": "https://mcp.listafirme.ro/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "ListaFirme. Romanian company search by CUI or name, financial statements, saved selections and work lists."
+}

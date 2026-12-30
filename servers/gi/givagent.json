@@ -1,0 +1,12 @@
+{
+  "name": "GivAgent",
+  "description": "Distill web docs & OpenAPI YAML, check live package CVEs, official errors & verified fixes in 5s.",
+  "publisher": "seankwon816",
+  "website": "https://givagent.io/",
+  "repository": "https://github.com/seankwon816/givagent-mcp",
+  "url": "https://givagent.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "aliases": ["givagent"],
+  "stars": 0
+}

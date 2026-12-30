@@ -1,0 +1,11 @@
+{
+  "name": "podstow",
+  "description": "Turn web articles into podcast episodes for later with podstow.",
+  "publisher": "podstow",
+  "website": "https://podstow.app/",
+  "url": "https://mcp.podstow.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Podstow. Text to speech MCP server: send articles or AI-written text to a private podcast RSS feed."
+}

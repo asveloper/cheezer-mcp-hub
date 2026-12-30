@@ -1,0 +1,11 @@
+{
+  "name": "Kuradashi",
+  "description": "Find cheaper food that would otherwise be thrown away, at the Japanese shop Kuradashi.",
+  "publisher": "Kuradashi",
+  "website": "https://kuradashi.jp/",
+  "url": "https://mcp.kuradashi.jp/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Paddock Cards",
+  "description": "Send birthday cards, Christmas cards and postcards, printed and mailed for you.",
+  "publisher": "paddockteam",
+  "repository": "https://github.com/paddockteam/paddock-cards-gemini-extension",
+  "url": "https://api.paddock.so/agent-commerce/mcp/connected",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

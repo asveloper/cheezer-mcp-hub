@@ -1,0 +1,11 @@
+{
+  "name": "LaraPlugins.io",
+  "description": "Find packages for Laravel and see how healthy and up to date they are.",
+  "publisher": "LaraPlugins.io",
+  "website": "https://laraplugins.io/",
+  "url": "https://laraplugins.io/mcp/plugins",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Validated Laravel plugin data - health scores, compatibility and vendor trust"
+}

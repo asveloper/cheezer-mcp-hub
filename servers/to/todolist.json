@@ -1,0 +1,10 @@
+{
+  "name": "Todolist",
+  "description": "AI-forward lists and notes and the humans they look after. Connect to the hosted ToDo List at todolistmcp.com (OAuth sign-in, no API keys).",
+  "publisher": "clordo",
+  "repository": "https://github.com/clordo/todolistmcp-plugin",
+  "url": "https://todolistmcp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

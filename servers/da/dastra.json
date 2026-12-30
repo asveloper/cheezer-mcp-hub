@@ -1,0 +1,12 @@
+{
+  "name": "Dastra",
+  "description": "Manage data protection under the GDPR in Dastra: records, breaches, requests and audits.",
+  "publisher": "Dastra",
+  "website": "https://www.dastra.eu/",
+  "url": "https://api.dastra.eu/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Dastra. GDPR & privacy compliance: records of processing, data breaches, DSRs, risks, audits, AI systems."
+}

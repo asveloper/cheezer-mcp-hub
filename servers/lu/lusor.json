@@ -1,0 +1,12 @@
+{
+  "name": "Lusor",
+  "description": "AI agents on your iPhone or Android: run tasks, scrape, map, crawl, interact, tap and type.",
+  "publisher": "Lusor",
+  "website": "https://docs.lusor.ai/connect",
+  "repository": "https://github.com/lusor-ai/lusor",
+  "url": "https://mcp.lusor.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["lusor"],
+  "stars": 3040
+}

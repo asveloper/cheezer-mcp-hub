@@ -1,0 +1,12 @@
+{
+  "name": "Transita",
+  "description": "Find visas for moving abroad that fit you in 14 countries and compare them.",
+  "publisher": "Transita",
+  "website": "https://transita.app/",
+  "repository": "https://github.com/snenenenenenene/transita-mcp-server",
+  "url": "https://transita.app/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Transita. Find the visa routes that match your profile in 14 countries, then track one on transita.app."
+}

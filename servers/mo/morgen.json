@@ -1,0 +1,11 @@
+{
+  "name": "Morgen",
+  "description": "Plan your day in Morgen with the events, tasks and booking links of all your calendars.",
+  "publisher": "Morgen",
+  "website": "https://morgen.so/",
+  "url": "https://mcp.morgen.so/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

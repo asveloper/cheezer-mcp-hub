@@ -1,0 +1,11 @@
+{
+  "name": "Nango",
+  "description": "Look after the connections between your app and other services in Nango.",
+  "publisher": "Nango",
+  "website": "https://nango.dev/",
+  "url": "https://mcp.nango.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

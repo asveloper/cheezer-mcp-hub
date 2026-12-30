@@ -1,0 +1,10 @@
+{
+  "name": "Compalyze",
+  "description": "Look up figures, directors, patents and public orders of millions of companies in Japan.",
+  "publisher": "Compalyze",
+  "website": "https://compalyze.co.jp/",
+  "url": "https://mcp.compalyze.co.jp/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

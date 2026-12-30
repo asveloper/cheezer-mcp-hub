@@ -1,0 +1,12 @@
+{
+  "name": "Churn Buster",
+  "description": "See which subscribers of your shop fail to pay or want to leave, in Churn Buster. It only reads.",
+  "publisher": "Churn Buster",
+  "website": "https://churnbuster.io/",
+  "url": "https://mcp.churnbuster.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e-commerce, ecommerce, online store"
+}

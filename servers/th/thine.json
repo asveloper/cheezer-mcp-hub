@@ -1,0 +1,12 @@
+{
+  "name": "Thine",
+  "description": "Search the talks that Thine recorded on your iPhone and find what was decided.",
+  "publisher": "Thine",
+  "website": "https://www.thine.com/",
+  "repository": "https://github.com/foyer-work/thine-skills",
+  "url": "https://mcp.thine.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Thine. Search in-person conversations recorded on iPhone with Thine. Find decisions and transcript quotes."
+}

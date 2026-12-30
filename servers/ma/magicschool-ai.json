@@ -1,0 +1,11 @@
+{
+  "name": "MagicSchool AI",
+  "description": "Save lesson plans and other teaching material to your MagicSchool library.",
+  "publisher": "MagicSchool",
+  "website": "https://magicschool.ai/",
+  "url": "https://app.magicschool.ai/api/mcp",
+  "category": "knowledge",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 3
+}

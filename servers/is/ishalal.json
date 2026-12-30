@@ -1,0 +1,11 @@
+{
+  "name": "IsHalal",
+  "description": "Halal checks for food products, ingredients, E-numbers and UK restaurants, by school of thought.",
+  "publisher": "thecyberspark",
+  "website": "https://is-halal.com/",
+  "repository": "https://github.com/thecyberspark/ishalal-mcp",
+  "url": "https://api.is-halal.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

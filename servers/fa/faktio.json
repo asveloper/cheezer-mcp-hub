@@ -1,0 +1,11 @@
+{
+  "name": "Faktio",
+  "description": "Czech invoicing: find documents, draft invoices, record payments received.",
+  "publisher": "jancermak3",
+  "website": "https://faktio.app/",
+  "repository": "https://github.com/jancermak3/faktio-plugin",
+  "url": "https://faktio.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

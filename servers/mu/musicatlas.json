@@ -1,0 +1,11 @@
+{
+  "name": "MusicAtlas",
+  "description": "Find songs and artists that sound alike on MusicAtlas. It only reads.",
+  "publisher": "MusicAtlas",
+  "website": "https://musicatlas.ai/",
+  "url": "https://mcp.musicatlas.ai/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MusicAtlas. Search, analyze, and discover commercially released music using sonic intelligence."
+}

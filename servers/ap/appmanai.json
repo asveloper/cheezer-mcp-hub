@@ -1,0 +1,11 @@
+{
+  "name": "AppmanAI",
+  "description": "App Store & Google Play data, 200+ countries: keywords, ranks, charts, reviews, installs, revenue.",
+  "publisher": "AppmanAI",
+  "website": "https://appmanai.com/",
+  "repository": "https://github.com/AppmanAI-com/AppmanAi-MCP",
+  "url": "https://appmanai.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 3
+}

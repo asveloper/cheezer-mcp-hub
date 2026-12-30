@@ -1,0 +1,12 @@
+{
+  "name": "bizmoon",
+  "description": "Follow changes of U.S. federal and state rules and grant programs.",
+  "publisher": "bizmoon",
+  "website": "https://bizmoon.ai/",
+  "repository": "https://github.com/uofuonye/bizmoon-plugins",
+  "url": "https://bizmoon.ai/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Live US federal and state regulatory changes and grant programs, every result cited."
+}

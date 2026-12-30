@@ -1,0 +1,24 @@
+{
+  "name": "TradeFlags",
+  "description": "Look up how broad and how nervous the stock markets of Hong Kong and the U.S. are.",
+  "publisher": "TradeFlags",
+  "website": "https://tradeflags.com/",
+  "repository": "https://github.com/a3igner/tradeflags-mcp-docs",
+  "url": "https://api.tradeflags.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TradeFlags API key",
+      "hint": "TradeFlags API key. Get one from your account dashboard at tradeflags.com.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TradeFlags — HK stocks & US stocks: Breadth, Volatility & Accumulator Pricing. Independent OTC accumulator pricing vs brokers/IBs + agent-ready HK/US market data."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Close.city",
+  "description": "See what you can reach on foot, by bike or by bus from any place in the US.",
+  "publisher": "Henry Spatial Analysis",
+  "website": "https://docs.close.city/ai/",
+  "repository": "https://github.com/henryspatialanalysis/wtm.api",
+  "url": "https://mcp.close.city/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Close.city API key",
+      "hint": "API key from account.close.city.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Close API. Walk, bike, and transit travel times from every US census block to nearby amenities."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "StepSecurity",
+  "description": "See the risks StepSecurity found in your GitHub Actions, packages and developer computers.",
+  "publisher": "StepSecurity",
+  "website": "https://stepsecurity.io/",
+  "url": "https://agent.api.stepsecurity.io/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

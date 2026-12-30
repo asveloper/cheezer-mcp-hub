@@ -1,0 +1,11 @@
+{
+  "name": "EenvoudigFactureren",
+  "description": "See your invoices, offers and customers in EenvoudigFactureren, from Belgium. It only reads.",
+  "publisher": "EenvoudigFactureren",
+  "website": "https://eenvoudigfactureren.be/",
+  "url": "https://mcp.eenvoudigfactureren.be/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

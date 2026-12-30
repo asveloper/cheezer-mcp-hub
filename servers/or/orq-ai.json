@@ -1,0 +1,12 @@
+{
+  "name": "Orq.ai",
+  "description": "Build, test and watch apps with language models in Orq.ai: prompts, checks and traces.",
+  "publisher": "Orq.ai",
+  "website": "https://orq.ai/",
+  "url": "https://my.orq.ai/v2/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Orq.ai. Build and monitor LLM apps on Orq.ai: AI gateway, agents, prompts, evals, traces.. monitoring, observability"
+}

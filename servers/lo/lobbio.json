@@ -1,0 +1,10 @@
+{
+  "name": "Lobbio",
+  "description": "Lobbio hotel PMS: bookings, check-in/out, guests, bills and payments, reports and data checks, and front-desk tasks, signed in as you.",
+  "publisher": "aramu3112",
+  "repository": "https://github.com/aramu3112/lobbio-gemini-extension",
+  "url": "https://lobbio.in/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Sticker Maker",
+  "description": "Design custom die-cut vinyl, kawaii, holographic, 3D clay, and retro stickers via Monipix.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/",
+  "repository": "https://github.com/monipix/ai-sticker-maker-skill",
+  "url": "https://sticker-maker.plugins.monipix.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

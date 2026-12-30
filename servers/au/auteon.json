@@ -1,0 +1,10 @@
+{
+  "name": "auteon",
+  "description": "Compare and order car parts from all your suppliers in auteon, for garages in Germany.",
+  "publisher": "auteon",
+  "website": "https://auteon.com/",
+  "url": "https://mcp.auteon.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

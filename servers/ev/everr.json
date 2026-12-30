@@ -1,0 +1,12 @@
+{
+  "name": "Everr",
+  "description": "Ask what went wrong in your app, from the logs, traces and tests Everr keeps. It only reads.",
+  "publisher": "Everr",
+  "website": "https://everr.dev/",
+  "repository": "https://github.com/everr-labs/everr",
+  "url": "https://app.everr.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Everr. Query your traces, logs, metrics and GitHub Actions CI runs in Everr with read-only SQL.. monitoring, observability"
+}

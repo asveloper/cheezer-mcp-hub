@@ -1,0 +1,11 @@
+{
+  "name": "Wavelength tools by mitchkj25",
+  "description": "Turn calls and notes into process flow diagrams.",
+  "publisher": "mitchkj25",
+  "website": "https://wavelengthflow.com/",
+  "repository": "https://github.com/mitchkj25/wavelength-gemini-extension",
+  "url": "https://wavelengthflow.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 1
+}

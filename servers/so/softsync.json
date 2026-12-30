@@ -1,0 +1,10 @@
+{
+  "name": "SoftSync",
+  "description": "Work with your SoftSync CRM: find and update companies, contacts and deals, read emails and meeting summaries, check your calendar and book meetings, write notes, set reminders, manage forms and email templates, and run your automations.",
+  "publisher": "SoftSync",
+  "repository": "https://github.com/Softsync-Lab/softsync-skills-hub",
+  "url": "https://api.softsync.ai/mcp/softsync",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 73
+}

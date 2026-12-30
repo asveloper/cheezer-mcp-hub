@@ -1,0 +1,11 @@
+{
+  "name": "Podimo",
+  "description": "Find podcasts and audiobooks on Podimo and look after your own library.",
+  "publisher": "Podimo",
+  "website": "https://podimo.com/",
+  "url": "https://mcp.podimo.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

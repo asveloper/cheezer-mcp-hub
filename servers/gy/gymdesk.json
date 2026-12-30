@@ -1,0 +1,11 @@
+{
+  "name": "Gymdesk",
+  "description": "See the attendance, members and income of your gym in Gymdesk. It only reads.",
+  "publisher": "Gymdesk",
+  "website": "https://gymdesk.com/",
+  "url": "https://mcp.gymdesk.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

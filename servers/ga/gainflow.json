@@ -1,0 +1,11 @@
+{
+  "name": "Gainflow",
+  "description": "Web data API: scrape pages, monitor changes, search, get logos and DESIGN.md.",
+  "publisher": "Gainflow",
+  "website": "https://gainflow.ai/",
+  "repository": "https://github.com/gainflow-ai/gainflow-plugin",
+  "url": "https://mcp.gainflow.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Salvy",
+  "description": "Look up and manage a company's mobile lines, bills and staff at Salvy in Brazil.",
+  "publisher": "SalvyLTD",
+  "website": "https://docs.salvy.com.br/",
+  "repository": "https://github.com/SalvyLTD/salvy-mcp",
+  "url": "https://mcp.salvy.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

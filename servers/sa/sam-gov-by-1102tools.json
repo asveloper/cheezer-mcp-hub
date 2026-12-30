@@ -1,0 +1,12 @@
+{
+  "name": "SAM.gov by 1102tools",
+  "description": "Find contracts the U.S. government wants to give out and look up firms that are barred from them.",
+  "publisher": "1102tools",
+  "website": "https://1102tools.com/",
+  "repository": "https://github.com/1102tools-dev/federal-contracting-mcps",
+  "url": "https://sam.1102tools.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SAM.gov. SAM.gov readiness, entities, exclusions, opportunities, awards, hierarchy, and subawards. 20 tools."
+}

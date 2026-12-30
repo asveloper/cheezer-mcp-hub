@@ -1,0 +1,10 @@
+{
+  "name": "dosya.dev",
+  "description": "Look up and read the files you keep in the cloud storage dosya.dev. It only reads.",
+  "publisher": "dosya.dev",
+  "website": "https://dosya.dev/",
+  "url": "https://mcp.dosya.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

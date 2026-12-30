@@ -1,0 +1,12 @@
+{
+  "name": "Agility CMS",
+  "description": "Model content, write pages, publish changes and manage media in Agility CMS.",
+  "publisher": "Agility CMS",
+  "website": "https://agilitycms.com/",
+  "url": "https://mcp.agilitycms.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "An MCP server that provides access to Agility CMS. See https://mcp.agilitycms.com for more details."
+}

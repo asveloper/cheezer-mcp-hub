@@ -1,0 +1,12 @@
+{
+  "name": "daily.dev",
+  "description": "Read developer news, search posts and manage your bookmarks and tags on daily.dev.",
+  "publisher": "daily.dev",
+  "website": "https://docs.daily.dev/public-api/",
+  "url": "https://api.daily.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "daily.dev. Developer news feeds, posts, bookmarks, tags and search from daily.dev"
+}

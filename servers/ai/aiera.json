@@ -1,0 +1,11 @@
+{
+  "name": "Aiera",
+  "description": "Search earnings calls, filings and company publications for investment research in Aiera.",
+  "publisher": "Aiera",
+  "website": "https://www.aiera.com/",
+  "url": "https://mcp-pub.aiera.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

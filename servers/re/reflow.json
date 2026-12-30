@@ -1,0 +1,10 @@
+{
+  "name": "Reflow",
+  "description": "Test every change to your app the way a customer would use it with Reflow.",
+  "publisher": "Reflow",
+  "website": "https://reflow.io/",
+  "url": "https://mcp.reflow.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

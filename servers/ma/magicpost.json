@@ -1,0 +1,13 @@
+{
+  "name": "MagicPost",
+  "description": "Write and schedule LinkedIn posts, answer comments and read figures with MagicPost.",
+  "publisher": "MagicPost",
+  "website": "https://magicpost.in/",
+  "repository": "https://github.com/MagicPost/linkedin-mcp-server",
+  "url": "https://mcp.magicpost.in/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MagicPost LinkedIn MCP Server. Write, schedule and publish LinkedIn posts, reply to comments, find leads and read analytics."
+}

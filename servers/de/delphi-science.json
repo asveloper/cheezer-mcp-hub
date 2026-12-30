@@ -1,0 +1,11 @@
+{
+  "name": "Delphi.science",
+  "description": "Search research papers, formal proofs and reviews. Follow technical discussions.",
+  "publisher": "LionSR",
+  "website": "https://delphi.science/",
+  "repository": "https://github.com/LionSR/delphi-plugins",
+  "url": "https://delphi.science/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

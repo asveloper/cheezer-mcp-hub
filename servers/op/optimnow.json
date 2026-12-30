@@ -1,0 +1,12 @@
+{
+  "name": "OptimNow",
+  "description": "Look up ways to spend less on AWS, Azure and Google Cloud, from a guide by cost experts.",
+  "publisher": "OptimNow",
+  "website": "https://optimnow.io/",
+  "repository": "https://github.com/OptimNow/cloud-finops-skills",
+  "url": "https://mcp.optimnow.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Cloud FinOps Skill & MCP. Cloud cost + FinOps knowledge for AI agents: AWS/Azure/GCP optimisation, AI spend, waste playbooks."
+}

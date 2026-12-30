@@ -1,0 +1,11 @@
+{
+  "name": "Singapore Proxy",
+  "description": "Browse and search the web through real Singapore mobile carrier IPs (Singtel, M1).",
+  "publisher": "Xavierfok",
+  "website": "https://singaporemobileproxy.com/",
+  "repository": "https://github.com/Xavierfok/singapore-proxy-mcp",
+  "url": "https://mcp.singaporemobileproxy.com/connector",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

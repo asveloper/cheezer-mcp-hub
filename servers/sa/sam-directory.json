@@ -1,0 +1,10 @@
+{
+  "name": "SAM Directory",
+  "description": "Search open contracts of the U.S. government and the companies that win them on SAM Directory.",
+  "publisher": "SAM Directory",
+  "website": "https://sam.directory/",
+  "url": "https://mcp.sam.directory/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

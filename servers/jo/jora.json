@@ -1,0 +1,11 @@
+{
+  "name": "Jora",
+  "description": "Search jobs in Australia on Jora, which gathers them from many websites.",
+  "publisher": "Jora",
+  "website": "https://jora.com/",
+  "url": "https://api.jora.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

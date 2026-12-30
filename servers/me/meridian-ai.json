@@ -1,0 +1,10 @@
+{
+  "name": "Meridian AI",
+  "description": "Query deals, companies and documents of a private equity or venture firm in Meridian.",
+  "publisher": "Meridian AI",
+  "website": "https://www.meridian-ai.com/",
+  "url": "https://mcp.meridian-ai.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

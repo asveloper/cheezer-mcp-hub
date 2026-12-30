@@ -1,0 +1,12 @@
+{
+  "name": "Linyal",
+  "description": "Look up the logo, colors, fonts and rules of your brand in Linyal, so that new pages fit it.",
+  "publisher": "Linyal",
+  "website": "https://linyal.com/",
+  "repository": "https://github.com/kadlab-se/linyal-mcp",
+  "url": "https://app.linyal.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Linyal. A company's brand for AI tools: measured logo, colours, type, design tokens and usage rules."
+}

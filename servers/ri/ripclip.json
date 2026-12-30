@@ -1,0 +1,11 @@
+{
+  "name": "RipClip",
+  "description": "Clip Kick, Twitch, YouTube, TikTok and X videos into shorts; edit, draft posts, track views.",
+  "publisher": "RipClip",
+  "website": "https://ripclip.org/",
+  "repository": "https://github.com/RipClipDev/ripclip-gemini",
+  "url": "https://ripclip.org/mcp/",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

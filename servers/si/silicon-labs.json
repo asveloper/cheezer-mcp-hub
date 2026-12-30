@@ -1,0 +1,11 @@
+{
+  "name": "Silicon Labs",
+  "description": "Get help with building Bluetooth, Matter and Thread devices on Silicon Labs chips.",
+  "publisher": "Silicon Labs",
+  "website": "https://silabs.com/",
+  "url": "https://mcp.silabs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

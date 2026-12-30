@@ -1,0 +1,11 @@
+{
+  "name": "DataRespublica",
+  "description": "Look up public data on French towns and departments, such as home sales and rents.",
+  "publisher": "DataRespublica",
+  "website": "https://www.datarespublica.com/",
+  "url": "https://www.datarespublica.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "DataRespublica. Independent platform exposing French official public territorial data through read-only MCP tools."
+}

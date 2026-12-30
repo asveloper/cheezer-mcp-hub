@@ -1,0 +1,11 @@
+{
+  "name": "LogMeIn Resolve",
+  "description": "Manage computers, tickets and alerts and start remote support in LogMeIn Resolve.",
+  "publisher": "GoTo",
+  "website": "https://www.logmein.com/products/resolve",
+  "url": "https://mcp.console.gotoresolve.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Anrok",
+  "description": "Read and update sales tax and VAT data in Anrok: transactions, registrations and filings.",
+  "publisher": "Anrok",
+  "website": "https://anrok.com/",
+  "url": "https://mcp.anrok.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

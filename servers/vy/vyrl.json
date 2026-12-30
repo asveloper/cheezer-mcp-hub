@@ -1,0 +1,23 @@
+{
+  "name": "Vyrl",
+  "description": "Inspect and edit media canvases, run existing Flows, and retrieve results. Vyrl token required.",
+  "publisher": "solarx56",
+  "website": "https://vyrl.pro/",
+  "repository": "https://github.com/solarx56/vyrl-gemini",
+  "url": "https://vyrl.pro/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "vyrl_mcp_token",
+      "label": "Vyrl MCP token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["delete_canvas"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Lexius",
+  "description": "See which goods leave your shop without being paid for, in Lexius. It only reads.",
+  "publisher": "Lexius",
+  "website": "https://lexius.ai/",
+  "url": "https://mcp.lexius.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

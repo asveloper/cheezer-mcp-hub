@@ -1,0 +1,11 @@
+{
+  "name": "Savee",
+  "description": "Read your Savee saves, boards, feed, comments and site, search the library, and save to boards.",
+  "publisher": "saveeit",
+  "website": "https://savee.com/",
+  "repository": "https://github.com/saveeit/savee-mcp-server",
+  "url": "https://mcp.savee.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 1
+}

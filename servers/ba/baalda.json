@@ -1,0 +1,12 @@
+{
+  "name": "Baalda",
+  "description": "Write and read the notes of your team together in Baalda, kept as plain text files.",
+  "publisher": "Baalda",
+  "website": "https://baalda.com/",
+  "repository": "https://github.com/naveedharri/baalda",
+  "url": "https://api.baalda.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Baalda. The team second brain: Markdown notes your team and your AI read and write together."
+}

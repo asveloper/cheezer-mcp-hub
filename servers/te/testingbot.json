@@ -1,0 +1,14 @@
+{
+  "name": "TestingBot",
+  "description": "Run browser, mobile and app tests in the cloud of TestingBot.",
+  "publisher": "TestingBot",
+  "website": "https://testingbot.com/",
+  "repository": "https://github.com/testingbot/mcp-server",
+  "url": "https://mcp.testingbot.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 2,
+  "searchText": "TestingBot. Run browser, mobile and app tests on TestingBot's cloud, including localhost via tunnels"
+}

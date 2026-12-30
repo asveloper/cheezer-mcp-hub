@@ -1,0 +1,11 @@
+{
+  "name": "Typeza",
+  "description": "Take a personality test and see how well two types of people get along.",
+  "publisher": "Typeza",
+  "website": "https://typeza.ai/ai-assistants",
+  "url": "https://api.typeza.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Typeza. Take the Typeza personality test in the chat and see how two socionics types get along."
+}

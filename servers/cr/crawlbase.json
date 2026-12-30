@@ -1,0 +1,22 @@
+{
+  "name": "Crawlbase",
+  "description": "Fetch web pages as text or as a picture of the screen through Crawlbase.",
+  "publisher": "Crawlbase",
+  "website": "https://crawlbase.com/",
+  "url": "https://mcp.crawlbase.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Crawlbase token",
+      "hint": "In your account at crawlbase.com.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

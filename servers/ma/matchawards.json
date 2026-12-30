@@ -1,0 +1,12 @@
+{
+  "name": "MatchAwards",
+  "description": "Search U.S. government contracts, grants and jobs. It only reads.",
+  "publisher": "MatchAwards",
+  "website": "https://matchawards.com/",
+  "repository": "https://github.com/matchawards/matchawards-mcp",
+  "url": "https://matchawards.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MatchAwards. Search US government contracts, grants and jobs from matchawards.com. Read-only, no key."
+}

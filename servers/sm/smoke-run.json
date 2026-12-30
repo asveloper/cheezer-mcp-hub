@@ -1,0 +1,11 @@
+{
+  "name": "Smoke Run",
+  "description": "Read-only check of a site's signup and checkout path for coding agents, with dollars at risk.",
+  "publisher": "turleydesigns",
+  "website": "https://getsmokerun.com/",
+  "repository": "https://github.com/turleydesigns/smoke-run",
+  "url": "https://getsmokerun.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

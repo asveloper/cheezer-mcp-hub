@@ -1,0 +1,11 @@
+{
+  "name": "EU Bess Grid",
+  "description": "Read-only EU C&I BESS (30 kW-5 MWh) grid rules (VDE 4105/4110), CN 2026/ADR & OEM specs.",
+  "publisher": "Linker-Technology-GmbH",
+  "website": "https://de-linker.com/eu-grid-compliance/",
+  "repository": "https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp",
+  "url": "https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

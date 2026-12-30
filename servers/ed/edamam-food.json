@@ -1,0 +1,24 @@
+{
+  "name": "Edamam Food",
+  "description": "Look up the nutrition of over a million foods by name, barcode or picture.",
+  "publisher": "Edamam",
+  "website": "https://edamam.com/",
+  "url": "https://mcp.edamam.com/mcp/food",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Edamam Food API key",
+      "hint": "Your Edamam API credentials.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Edamam Food MCP. Food nutrition lookup via natural language, barcode, and image. Database of 1,000,000+ foods."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DeepSieve",
+  "description": "Deep research that returns a sourced, structured dataset and re-verifies it on your schedule.",
+  "publisher": "honeynudger",
+  "website": "https://deepsieve.ai/",
+  "repository": "https://github.com/honeynudger/deepsieve-plugin",
+  "url": "https://deepsieve.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

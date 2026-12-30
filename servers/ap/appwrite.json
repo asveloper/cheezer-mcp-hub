@@ -1,0 +1,13 @@
+{
+  "name": "Appwrite",
+  "description": "Build and run app backends on Appwrite: sign-in, databases, storage, functions and hosting.",
+  "publisher": "Appwrite",
+  "website": "https://appwrite.io/",
+  "repository": "https://github.com/appwrite/mcp",
+  "url": "https://mcp.appwrite.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Build and deploy backends: auth, Postgres/MySQL/vector databases, storage, functions, hosting, CDN"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Property How Much",
+  "description": "Singapore condo and EC sale prices from URA records: sales, sets, resale profit, comparisons.",
+  "publisher": "how-much-issit",
+  "website": "https://www.propertyhowmuch.sg/",
+  "repository": "https://github.com/how-much-issit/property-how-much-mcp",
+  "url": "https://mcp.propertyhowmuch.sg/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

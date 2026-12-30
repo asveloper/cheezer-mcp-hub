@@ -1,0 +1,10 @@
+{
+  "name": "SMS8",
+  "description": "Send SMS from your own number through your Android phone or iPhone with SMS8.",
+  "publisher": "SMS8",
+  "website": "https://sms8.io/",
+  "url": "https://mcp.sms8.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

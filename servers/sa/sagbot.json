@@ -1,0 +1,11 @@
+{
+  "name": "SagBot",
+  "description": "Scan a site for AI readiness, get the fixes, build client reports and find AI citations.",
+  "publisher": "Sagbot-Apps",
+  "website": "https://sagbot.app/",
+  "repository": "https://github.com/Sagbot-Apps/sagbot-plugin",
+  "url": "https://mcp.sagbot.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

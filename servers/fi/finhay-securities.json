@@ -1,0 +1,10 @@
+{
+  "name": "Finhay Securities",
+  "description": "Trade shares in Vietnam and see your account and the market at Finhay Securities.",
+  "publisher": "Finhay",
+  "website": "https://fhsc.com.vn/",
+  "url": "https://mcp-trading.fhsc.com.vn/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

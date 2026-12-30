@@ -1,0 +1,12 @@
+{
+  "name": "Gainium",
+  "description": "Manage your crypto trading bots, deals and balances in Gainium.",
+  "publisher": "Gainium",
+  "website": "https://gainium.io/",
+  "repository": "https://github.com/Gainium/gainium-mcp",
+  "url": "https://mcp.gainium.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MCP server for Gainium — manage trading bots, deals, and balances via AI assistants"
+}

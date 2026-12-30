@@ -1,0 +1,11 @@
+{
+  "name": "TradeAlmanac",
+  "description": "Look up dividends, stock screens and market mood, mostly for the Russian market.",
+  "publisher": "TradeAlmanac",
+  "website": "https://tradealmanac.com/",
+  "url": "https://tradealmanac.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TradeAlmanac. TradeAlmanac market data: dividends, screener, sentiment indicators, calendar effects, stock lists."
+}

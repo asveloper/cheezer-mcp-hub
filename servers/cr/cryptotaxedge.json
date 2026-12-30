@@ -1,0 +1,11 @@
+{
+  "name": "CryptoTaxEdge",
+  "description": "Find out how a crypto transaction is taxed in the U.S., with the reason and how sure that is.",
+  "publisher": "CryptoTaxEdge",
+  "website": "https://mcp.cryptotaxedge.com/",
+  "url": "https://mcp.cryptotaxedge.com/",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "US tax classification for on-chain transactions: category, treatment, confidence, review flags."
+}

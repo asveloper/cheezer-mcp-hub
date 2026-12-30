@@ -1,0 +1,10 @@
+{
+  "name": "Polytweaks",
+  "description": "Save, version, review and share 3D models with your Polytweaks account.",
+  "publisher": "nextlatam",
+  "repository": "https://github.com/nextlatam/polytweaks-gemini-cli",
+  "url": "https://api.polytweaks.com/gemini/mcp",
+  "category": "design",
+  "signIn": ["own_app"],
+  "stars": 0
+}

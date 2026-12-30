@@ -1,0 +1,13 @@
+{
+  "name": "extension.dev",
+  "description": "Make a browser extension for Chrome, Firefox, Edge or Safari, test it and publish it.",
+  "publisher": "extension.dev",
+  "website": "https://docs.extension.dev/",
+  "repository": "https://github.com/extensiondev/mcp",
+  "url": "https://mcp.extension.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "extension.dev. Build, run, debug, test and ship Chrome, Firefox, Edge and Safari extensions from your AI agent."
+}

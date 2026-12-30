@@ -1,0 +1,12 @@
+{
+  "name": "Prisma",
+  "description": "Manage Prisma Postgres databases and Prisma Compute apps.",
+  "publisher": "Prisma",
+  "website": "https://www.prisma.io/",
+  "url": "https://mcp.prisma.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Prisma Postgres and Prisma Compute. Manage Prisma Postgres and existing Prisma Compute apps. Requires sign-in; does not upload code."
+}

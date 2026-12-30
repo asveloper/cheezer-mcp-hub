@@ -1,0 +1,11 @@
+{
+  "name": "Builder.io",
+  "description": "Publish and manage content of websites and apps in Builder.io.",
+  "publisher": "Builder.io",
+  "website": "https://builder.io/",
+  "url": "https://mcp.builder.io/mcp/publish",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

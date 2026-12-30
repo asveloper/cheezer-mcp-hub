@@ -1,0 +1,11 @@
+{
+  "name": "bitdrift",
+  "description": "Look into logs and sessions of your mobile app in bitdrift and find out what goes wrong.",
+  "publisher": "bitdrift",
+  "website": "https://bitdrift.io/",
+  "url": "https://mcp.bitdrift.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

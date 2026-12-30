@@ -1,0 +1,10 @@
+{
+  "name": "Facturapi",
+  "description": "Write electronic invoices (CFDI) for Mexico and look after them in Facturapi.",
+  "publisher": "Facturapi",
+  "website": "https://facturapi.io/",
+  "url": "https://mcp.facturapi.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

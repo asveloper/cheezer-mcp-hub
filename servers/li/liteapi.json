@@ -1,0 +1,11 @@
+{
+  "name": "LiteAPI",
+  "description": "Look up the docs of LiteAPI for hotel bookings in your app and see your sales there.",
+  "publisher": "Nuitée",
+  "website": "https://liteapi.travel/",
+  "url": "https://mcp.liteapi.travel/api/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

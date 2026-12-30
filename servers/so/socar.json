@@ -1,0 +1,11 @@
+{
+  "name": "SOCAR",
+  "description": "Find a shared car you can rent and pick up nearby in South Korea with SOCAR.",
+  "publisher": "SOCAR",
+  "website": "https://socar.kr/",
+  "url": "https://carsharing-channeling-mcp.socar.kr/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

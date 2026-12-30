@@ -1,0 +1,23 @@
+{
+  "name": "PriceBell",
+  "description": "Follow prices on Google Shopping in 33 countries, see their history and get alerts.",
+  "publisher": "PriceBell",
+  "website": "https://www.pricebell.dev/",
+  "repository": "https://github.com/pricebelldev/pricebell-mcp",
+  "url": "https://www.pricebell.dev/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PriceBell API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PriceBell. Track Google Shopping prices in 33 countries with a scheduled watchlist, price history, sellers, cr…"
+}

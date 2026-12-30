@@ -1,0 +1,10 @@
+{
+  "name": "IBEE Cloud",
+  "description": "Look after your servers, storage and networks in IBEE Cloud.",
+  "publisher": "IBEE",
+  "website": "https://ibee.ai/",
+  "url": "https://mcp.ibee.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

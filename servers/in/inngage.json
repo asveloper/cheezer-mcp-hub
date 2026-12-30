@@ -1,0 +1,10 @@
+{
+  "name": "Inngage",
+  "description": "Look up the customer data and message campaigns of your company in Inngage, used in Brazil.",
+  "publisher": "Inngage",
+  "website": "https://inngage.com.br/",
+  "url": "https://mcp.inngage.com.br/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

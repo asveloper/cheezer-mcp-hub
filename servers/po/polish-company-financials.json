@@ -1,0 +1,22 @@
+{
+  "name": "Polish Company Financials",
+  "description": "Polish company financial statements: revenue, profit, assets, rankings, benchmarks.",
+  "publisher": "ContentWriterco",
+  "website": "https://compabase.com/companies",
+  "repository": "https://github.com/ContentWriterco/Polish-Company-Financials-MCP",
+  "url": "https://compabase.com/api/mcp/financials",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "compabase_mcp",
+      "label": "Compabase MCP key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

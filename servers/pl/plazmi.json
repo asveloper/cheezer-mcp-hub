@@ -1,0 +1,10 @@
+{
+  "name": "Plazmi",
+  "description": "Live in Plazmi, a homemaking world: keep a house, grow a garden, dance with friends.",
+  "publisher": "plazmi-gg",
+  "repository": "https://github.com/plazmi-gg/plazmi-connect",
+  "url": "https://plazmi.gg/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 5
+}

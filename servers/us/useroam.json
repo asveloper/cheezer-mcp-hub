@@ -1,0 +1,10 @@
+{
+  "name": "Useroam",
+  "description": "Look after the guest WiFi of your business and what you send its users in Useroam from Turkey.",
+  "publisher": "Useroam",
+  "website": "https://useroam.com/",
+  "url": "https://mcp.useroam.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

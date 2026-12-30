@@ -1,0 +1,11 @@
+{
+  "name": "Voicefinder",
+  "description": "Realistic text to speech: 800+ voices, 55+ languages, emotion tags and SFX.",
+  "publisher": "Voicefinder",
+  "website": "https://voicefinder.io/",
+  "repository": "https://github.com/voicefinder-io/voicefinder-mcp",
+  "url": "https://api.voicefinder.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

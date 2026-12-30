@@ -1,0 +1,13 @@
+{
+  "name": "Medplum",
+  "description": "Read and manage the patient records of an app for clinics that is built on Medplum.",
+  "publisher": "Medplum",
+  "website": "https://www.medplum.com/",
+  "repository": "https://github.com/medplum/medplum",
+  "url": "https://api.medplum.com/mcp/stream",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Medplum. Securely access and manage FHIR healthcare data stored in Medplum.. medicine, healthcare"
+}

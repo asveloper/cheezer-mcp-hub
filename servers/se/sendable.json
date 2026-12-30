@@ -1,0 +1,11 @@
+{
+  "name": "Sendable",
+  "description": "Find people on LinkedIn who look ready to buy and run your messages to them in Sendable.",
+  "publisher": "Sendable",
+  "website": "https://getsendable.io/",
+  "url": "https://app.getsendable.io/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Sendable. Find LinkedIn prospects with buying intent and run Sendable campaigns, leads and inbox from AI."
+}

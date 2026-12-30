@@ -1,0 +1,11 @@
+{
+  "name": "Inkeep",
+  "description": "Build and change helpers that answer the questions of your customers, in Inkeep.",
+  "publisher": "Inkeep",
+  "website": "https://inkeep.com/",
+  "url": "https://api.agents.inkeep.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

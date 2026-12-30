@@ -1,0 +1,10 @@
+{
+  "name": "Lantern Shopping",
+  "description": "Find discount codes and sale prices while you shop.",
+  "publisher": "lanterninc",
+  "repository": "https://github.com/lanterninc/lantern-promos-plugin",
+  "url": "https://mcp.lanternshopping.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

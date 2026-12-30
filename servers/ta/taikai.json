@@ -1,0 +1,11 @@
+{
+  "name": "TAIKAI",
+  "description": "Find hackathons and look after the projects you enter in them on TAIKAI.",
+  "publisher": "TAIKAI",
+  "website": "https://taikai.network/",
+  "url": "https://mcp.taikai.network/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

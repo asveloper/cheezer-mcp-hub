@@ -1,0 +1,12 @@
+{
+  "name": "Beamery",
+  "description": "Look up the candidates, skills and jobs of your company in Beamery.",
+  "publisher": "Beamery",
+  "website": "https://beamery.com/",
+  "url": "https://mcp.beamery.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "recruiting, hiring, careers"
+}

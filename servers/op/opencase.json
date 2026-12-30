@@ -1,0 +1,11 @@
+{
+  "name": "OpenCase",
+  "description": "Check legal citations and quotes and research U.S. law with OpenCase.",
+  "publisher": "OpenCase",
+  "website": "https://www.opencase.com/",
+  "url": "https://www.opencase.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenCase. Verify legal citations, check case validity and quotes, and research US law with cited answers."
+}

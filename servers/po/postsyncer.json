@@ -1,0 +1,11 @@
+{
+  "name": "PostSyncer",
+  "description": "Schedule posts in your brand voice across 14 platforms, with reviews, webhooks and analytics.",
+  "publisher": "PostSyncer",
+  "website": "https://postsyncer.com/",
+  "repository": "https://github.com/PostSyncer/claude-plugin",
+  "url": "https://postsyncer.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

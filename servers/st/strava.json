@@ -1,0 +1,11 @@
+{
+  "name": "Strava",
+  "description": "Analyze your runs, rides, hikes and other activities on Strava.",
+  "publisher": "Strava",
+  "website": "https://strava.com/",
+  "url": "https://mcp.strava.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

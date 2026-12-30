@@ -1,0 +1,24 @@
+{
+  "name": "Repit",
+  "description": "Look up U.S. home values, rents, landlord laws and markets by ZIP code or city.",
+  "publisher": "Repit",
+  "website": "https://repit.org/",
+  "repository": "https://github.com/zerackam/repit-mcp",
+  "url": "https://repit.org/wp-json/repit/v1/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Repit API key",
+      "hint": "Key. Free key (50 calls/day) with a free account at repit.org/mcp. Without a key, 5 calls/day: ZIP and area profiles, HUD rents, rental calculator, schools, landlord laws and more.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Repit U.S. Real Estate Market Data. U.S. real estate data by ZIP, city, metro: values, rents, HUD rents, rental calculator, laws"
+}

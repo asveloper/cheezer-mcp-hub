@@ -1,0 +1,11 @@
+{
+  "name": "Tapp",
+  "description": "Run your game studio's messages to players, social posts and widgets in Tapp.",
+  "publisher": "Tapp",
+  "website": "https://app.tappgo.com/",
+  "url": "https://app.tappgo.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tapp. Run your game studio's player messaging, social posts, widgets and Live Activities from Claude."
+}

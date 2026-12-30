@@ -1,0 +1,10 @@
+{
+  "name": "charting.com",
+  "description": "Write indicators, test trading strategies and manage alerts on charting.com, once called TakeProfit.",
+  "publisher": "charting.com",
+  "website": "https://charting.com/",
+  "url": "https://mcp.charting.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mews",
+  "description": "Look up the reservations, guests and rooms of your hotel in Mews.",
+  "publisher": "Mews",
+  "website": "https://mews.com/",
+  "url": "https://mcp.mews.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "travel, booking, trips"
+}

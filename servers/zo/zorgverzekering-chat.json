@@ -1,0 +1,12 @@
+{
+  "name": "Zorgverzekering.chat",
+  "description": "Compare Dutch health insurance: what it costs, what it pays for and which doctors take it.",
+  "publisher": "Zorgverzekering.chat",
+  "website": "https://www.zorgverzekering.chat/",
+  "repository": "https://github.com/jbobbink/zorgverzekering-mcp",
+  "url": "https://mcp.zorgverzekering.chat/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Zorgverzekering.chat: Dutch health insurance. Dutch health insurance (zorgverzekering): premiums, coverage, providers, yearly cost. Not advice."
+}

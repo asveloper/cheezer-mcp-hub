@@ -1,0 +1,12 @@
+{
+  "name": "Bonsai.io",
+  "description": "Look after your Elasticsearch and OpenSearch clusters at Bonsai and find what is in them.",
+  "publisher": "Bonsai",
+  "website": "https://bonsai.io/",
+  "url": "https://mcp.bonsai.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Bonsai. Manage Bonsai Elasticsearch and OpenSearch clusters, and search their data."
+}

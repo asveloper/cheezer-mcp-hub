@@ -1,0 +1,11 @@
+{
+  "name": "Trint EU",
+  "description": "Search and read the transcripts of your recordings in Trint, for accounts in the EU.",
+  "publisher": "Trint",
+  "website": "https://trint.com/",
+  "url": "https://mcp.eu.trint.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

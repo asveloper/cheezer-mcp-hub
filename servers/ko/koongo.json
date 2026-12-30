@@ -1,0 +1,11 @@
+{
+  "name": "Koongo",
+  "description": "Koongo product-feed & marketplace tools: manage feeds, listings & orders.",
+  "publisher": "Koongo",
+  "website": "https://www.koongo.com/",
+  "repository": "https://github.com/koongo-com/gemini-cli-extension",
+  "url": "https://mcp.koongo.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

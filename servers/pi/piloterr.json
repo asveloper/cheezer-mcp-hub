@@ -1,0 +1,25 @@
+{
+  "name": "Piloterr",
+  "description": "Get data from Amazon, LinkedIn, Zillow, Google and hundreds of other sites.",
+  "publisher": "Piloterr",
+  "website": "https://www.piloterr.com/",
+  "url": "https://mcp.piloterr.com/",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Piloterr API key",
+      "hint": "Piloterr API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["piloterr"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Piloterr. Scrape 300+ websites (Amazon, LinkedIn, Google, Zillow, Crunchbase…) as structured JSON with one AP…"
+}

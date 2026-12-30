@@ -1,0 +1,12 @@
+{
+  "name": "Norma",
+  "description": "Check code against the rules of your company with Norma and see which faults are still open.",
+  "publisher": "Quality Clouds",
+  "website": "https://qualityclouds.ai/norma",
+  "repository": "https://github.com/qualityclouds/norma-mcp",
+  "url": "https://api.qualityclouds.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Norma: AI Code Governance by Quality Clouds. AI code governance and code review for Claude Code, Copilot and Cursor. Checks rules and security."
+}

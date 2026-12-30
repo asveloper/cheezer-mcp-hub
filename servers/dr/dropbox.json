@@ -1,0 +1,12 @@
+{
+  "name": "Dropbox",
+  "description": "Search, organize and share the files and folders in your Dropbox.",
+  "publisher": "Dropbox",
+  "website": "https://www.dropbox.com/",
+  "url": "https://mcp.dropbox.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "cloud storage, file sharing"
+}

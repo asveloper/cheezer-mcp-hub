@@ -1,0 +1,12 @@
+{
+  "name": "LatchScribe",
+  "description": "Simulate agent permissions, retries and human approvals using read-only example traces.",
+  "publisher": "lestercrafton",
+  "website": "https://latchscribe.com/",
+  "repository": "https://github.com/lestercrafton/latchscribe",
+  "url": "https://latchscribe.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["get_started", "inspect_trace", "simulate_decision"]
+}

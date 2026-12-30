@@ -1,0 +1,12 @@
+{
+  "name": "Tradera",
+  "description": "Search, bid, buy and prepare your own listings on the Swedish marketplace Tradera.",
+  "publisher": "Tradera",
+  "website": "https://www.tradera.com/",
+  "url": "https://mcp.tradera.com/",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Tradera. Search, bid, buy, keep a wishlist and draft listings on Tradera, Sweden's online marketplace."
+}

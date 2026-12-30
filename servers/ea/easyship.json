@@ -1,0 +1,14 @@
+{
+  "name": "Easyship",
+  "description": "Compare shipping rates, buy labels and track parcels worldwide in Easyship.",
+  "publisher": "Easyship",
+  "website": "https://easyship.com/",
+  "repository": "https://github.com/easyship/easyship-mcp-plugin",
+  "url": "https://mcp.easyship.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 0,
+  "searchText": "Easyship. Connect Easyship to compare rates, create shipments, buy labels, and track packages globally."
+}

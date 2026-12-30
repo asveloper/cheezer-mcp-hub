@@ -1,0 +1,11 @@
+{
+  "name": "Modal",
+  "description": "Run code on GPUs, deploy apps and manage sandboxes and storage on Modal.",
+  "publisher": "Modal Labs",
+  "website": "https://modal.com/",
+  "url": "https://mcp.modal.com/mcp",
+  "category": "development",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 4
+}

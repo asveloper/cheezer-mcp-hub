@@ -1,0 +1,22 @@
+{
+  "name": "DaData",
+  "description": "Check Russian addresses and look up companies by name, website or email with DaData.",
+  "publisher": "DaData",
+  "website": "https://dadata.ru/",
+  "url": "https://mcp.dadata.ru/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "DaData API key and secret key",
+      "hint": "Register at dadata.ru to get both keys. Write them with a colon between: API key:secret key.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "BackNine Agent Platform",
+  "description": "Quote life insurance, send applications and follow cases as a U.S. insurance agent.",
+  "publisher": "BackNine",
+  "website": "https://back9ins.com/",
+  "url": "https://app.back9ins.com/api/v1/mcp/tools",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BackNine Agent Platform. Authenticated life insurance agent tools for quoting, electronic applications, and case management."
+}

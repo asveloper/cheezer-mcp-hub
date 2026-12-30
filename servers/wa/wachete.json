@@ -1,0 +1,12 @@
+{
+  "name": "Wachete",
+  "description": "Have Wachete watch web pages for you and tell you when something on them changes.",
+  "publisher": "Wachete",
+  "website": "https://www.wachete.com/",
+  "url": "https://api.wachete.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Create, read and monitor Wachete website-change wachets for a signed-in user."
+}

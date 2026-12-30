@@ -1,0 +1,12 @@
+{
+  "name": "Microsoft Entra",
+  "description": "Ask about users, groups, apps and devices of your organization. Needs an app in Microsoft Entra.",
+  "publisher": "Microsoft",
+  "website": "https://www.microsoft.com/security/business/microsoft-entra",
+  "url": "https://mcp.svc.cloud.microsoft/enterprise",
+  "category": "security",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Microsoft MCP Server for Enterprise. Official Microsoft MCP Server to query Microsoft Entra data using natural language"
+}

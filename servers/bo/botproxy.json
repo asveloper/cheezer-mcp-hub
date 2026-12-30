@@ -1,0 +1,22 @@
+{
+  "name": "BotProxy",
+  "description": "Fetch web pages as they look from other countries, also with a full browser, through BotProxy.",
+  "publisher": "BotProxy",
+  "website": "https://botproxy.com/",
+  "repository": "https://github.com/botproxy/botproxy-mcp",
+  "url": "https://api.botproxy.net/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BotProxy API key",
+      "secret": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "BotProxy. Web access for AI agents: fetch pages from other countries, run Chrome, find out why a page fails."
+}

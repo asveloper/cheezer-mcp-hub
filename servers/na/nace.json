@@ -1,0 +1,13 @@
+{
+  "name": "Nace",
+  "description": "Sort texts into classes with probabilities and turn scanned PDFs into text with Nace.",
+  "publisher": "Nace.AI",
+  "website": "https://console.nace.ai/",
+  "repository": "https://github.com/nace-ai/nace-mcp-npm",
+  "url": "https://console.nace.ai/mcp?via=mcp-registry",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nace. Classify text with calibrated probabilities; after sign-in, scanned PDFs to Markdown with OCR."
+}

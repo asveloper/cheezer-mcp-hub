@@ -1,0 +1,12 @@
+{
+  "name": "Clarifo",
+  "description": "Research filings of U.S. and Nordic companies with sources through Clarifo.",
+  "publisher": "Clarifo",
+  "website": "https://www.clarifo.com/",
+  "repository": "https://github.com/clarifo-com/clarifo-mcp",
+  "url": "https://mcp.clarifo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Clarifo. Source-cited financial research on US and Nordic company filings."
+}

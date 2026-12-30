@@ -1,0 +1,24 @@
+{
+  "name": "Roop's Law Assist",
+  "description": "Search court decisions and laws of India with Roop's Law Assist. It only reads.",
+  "publisher": "Roop's Law Assist",
+  "website": "https://www.roopslawassist.com/bots",
+  "repository": "https://github.com/Roop-World/LegalSearch",
+  "url": "https://mcp.roopslaw.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Roop's Law Assist API key",
+      "hint": "Token for authenticated LegalSearch access.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LegalSearch. Public Indian legal search MCP for Roop judgments, statutes, and corpus grounding."
+}

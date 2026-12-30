@@ -1,0 +1,10 @@
+{
+  "name": "ContractorHUB",
+  "description": "Look after the jobs and customers of a home service company in ContractorHUB.",
+  "publisher": "ContractorHUB",
+  "website": "https://contractorhub.app/",
+  "url": "https://mcp.contractorhub.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

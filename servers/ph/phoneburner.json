@@ -1,0 +1,12 @@
+{
+  "name": "PhoneBurner",
+  "description": "Search contacts, start calling sessions and review calls in PhoneBurner.",
+  "publisher": "PhoneBurner",
+  "website": "https://support.phoneburner.com/hc/en-us/articles/56255917444116",
+  "url": "https://app.phoneburner.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "PhoneBurner. Power dialer: search contacts, start dial sessions, review calls and reports, set up your account"
+}

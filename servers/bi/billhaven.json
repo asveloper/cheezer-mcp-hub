@@ -1,0 +1,46 @@
+{
+  "name": "Billhaven",
+  "description": "Make payment QR codes for euro transfers, check payment details and make payment references.",
+  "publisher": "Billhaven",
+  "repository": "https://github.com/mikebillnova-create/billhaven-mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["match_payments", "make_payment_file", "check_bank_file", "read_bank_statement"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "mikebillnova-create/billhaven-mcp",
+      "commit": "00b828a16fb56613409ae0b5a3d967600e9b5bb5",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["plugin/server/mcp.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 454656
+  },
+  "tools": [
+    {
+      "name": "create_payment_qr",
+      "title": "Create a payment QR code",
+      "description": "Makes a SEPA payment QR code (EPC069-12, in Germany and Austria known as GiroCode) for an invoice, bill or donation in euro. Returns the image, the text inside the code and, when there is an amount…",
+      "readOnly": true
+    },
+    {
+      "name": "check_payment",
+      "title": "Check an IBAN, reference or QR text",
+      "description": "Checks payment details before someone pays: IBAN length and check digits, RF reference check digits, or the full text of a scanned payment QR code. It cannot see who owns an account.",
+      "readOnly": true
+    },
+    {
+      "name": "create_reference",
+      "title": "Create a payment reference",
+      "description": "Makes an RF creditor reference (ISO 11649) with check digits, from an invoice number or at random. A payer who mistypes it is noticed at once, so payments can be matched safely.",
+      "readOnly": true
+    }
+  ]
+}

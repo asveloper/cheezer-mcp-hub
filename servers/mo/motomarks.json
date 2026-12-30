@@ -1,0 +1,12 @@
+{
+  "name": "Motomarks",
+  "description": "Find logos of car brands and get links to the pictures for your website or app.",
+  "publisher": "Motomarks",
+  "website": "https://motomarks.io/",
+  "repository": "https://github.com/motomarks/motomarks-mcp",
+  "url": "https://motomarks.io/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Motomarks MCP Server. Car logo API and image CDN: search automotive brands, fetch brand data, and build logo CDN URLs."
+}

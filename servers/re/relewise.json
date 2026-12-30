@@ -1,0 +1,10 @@
+{
+  "name": "Relewise",
+  "description": "Work with search, recommendations and analytics of your shop in Relewise.",
+  "publisher": "Relewise",
+  "repository": "https://github.com/Relewise/relewise-agent-plugins",
+  "url": "https://my.relewise.com/agents/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 9
+}

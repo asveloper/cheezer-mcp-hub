@@ -1,0 +1,12 @@
+{
+  "name": "GASP Standard",
+  "description": "Look up how the key figures of a software company are worked out in the GASP Standard.",
+  "publisher": "GASP Standard",
+  "website": "https://gaspwiki.com/v1/tools/",
+  "repository": "https://github.com/GASP-Standard/standard",
+  "url": "https://mcp.gaspwiki.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GASP Standard. The definitive standard for SaaS metrics: authoritative definitions, formulas, benchmarks and SQL"
+}

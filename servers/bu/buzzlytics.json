@@ -1,0 +1,11 @@
+{
+  "name": "Buzzlytics",
+  "description": "Public TikTok, Instagram, YouTube and X creator analytics, audits and client reports.",
+  "publisher": "cvn0va",
+  "website": "https://buzzlytics.io/ai",
+  "repository": "https://github.com/cvn0va/buzzlytics-claude-plugin",
+  "url": "https://api.buzzlytics.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

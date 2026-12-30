@@ -1,0 +1,11 @@
+{
+  "name": "OfficeGen AI",
+  "description": "CRM, billing, HR and marketing in OfficeGen AI; outward actions are approved in OfficeGen.",
+  "publisher": "icodeship",
+  "website": "https://officegen.in/ai-assistants",
+  "repository": "https://github.com/icodeship/officegen-gemini-extension",
+  "url": "https://mcp.officegen.in/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

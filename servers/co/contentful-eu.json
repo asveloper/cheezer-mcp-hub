@@ -1,0 +1,11 @@
+{
+  "name": "Contentful EU",
+  "description": "Edit and publish entries and assets in Contentful, for accounts with their data in the EU.",
+  "publisher": "Contentful",
+  "website": "https://contentful.com/",
+  "url": "https://mcp.eu.contentful.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

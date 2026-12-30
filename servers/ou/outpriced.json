@@ -1,0 +1,23 @@
+{
+  "name": "Outpriced",
+  "description": "Watch the price pages of your competitors and see when a price, plan or feature changes.",
+  "publisher": "Outpriced",
+  "website": "https://www.outpriced.app/agents/",
+  "url": "https://app.outpriced.app/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Outpriced API key",
+      "hint": "Create one in your Outpriced dashboard, on a trial or a paid plan.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Outpriced. Competitor prices and confirmed pricing-page changes for the pages your Outpriced account watches."
+}

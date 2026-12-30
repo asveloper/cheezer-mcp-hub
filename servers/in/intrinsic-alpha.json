@@ -1,0 +1,12 @@
+{
+  "name": "Intrinsic Alpha",
+  "description": "Work out the fair value of U.S. stocks and read their statements and estimates.",
+  "publisher": "Intrinsic Alpha",
+  "website": "https://intrinsicalpha.com/",
+  "repository": "https://github.com/IntrinsicAlpha/skills",
+  "url": "https://intrinsicalpha.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Intrinsic Alpha. DCF intrinsic values, financial statements, estimates, and charts for U.S.-listed stocks."
+}

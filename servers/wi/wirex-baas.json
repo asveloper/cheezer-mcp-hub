@@ -1,0 +1,10 @@
+{
+  "name": "Wirex BaaS",
+  "description": "Agent skills for Wirex BaaS — blockchain financial services platform providing AA wallets, KYC, cards, crypto, and banking via REST APIs.",
+  "publisher": "wirexapp",
+  "repository": "https://github.com/wirexapp/wirex-baas-agent-skills",
+  "url": "https://docs.wirexapp.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 3
+}

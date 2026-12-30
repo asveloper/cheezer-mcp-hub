@@ -1,0 +1,12 @@
+{
+  "name": "FinBridge",
+  "description": "Read filings and figures of Korean companies in English in FinBridge.",
+  "publisher": "GRONOX",
+  "website": "https://finbridge.gronox.kr/",
+  "repository": "https://github.com/Jakechj/finbridge-mcp",
+  "url": "https://mcp.gronox.kr/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FinBridge. Korean company disclosures in English: DART filings, financial statements, segments, 13F."
+}

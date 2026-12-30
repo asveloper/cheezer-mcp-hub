@@ -1,0 +1,23 @@
+{
+  "name": "HOSTKEY Russia",
+  "description": "Order and manage servers, power, DNS, storage and bills at hostkey.ru.",
+  "publisher": "HOSTKEY",
+  "website": "https://hostkey.ru/",
+  "repository": "https://github.com/hostkey-cloud-ru/mcp-server-ru",
+  "url": "https://mcp.hostkey.ru/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HOSTKEY Russia API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MCP server for Hostkey .ru (InvAPI): servers, power, order, DNS, S3, billing"
+}

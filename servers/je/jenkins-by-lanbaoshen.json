@@ -1,0 +1,215 @@
+{
+  "name": "Jenkins by lanbaoshen",
+  "description": "See the jobs and builds of a Jenkins server, read their logs and test results, and start builds.",
+  "publisher": "lanbaoshen",
+  "repository": "https://github.com/lanbaoshen/mcp-jenkins",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "jenkins_url",
+      "label": "Address of your Jenkins",
+      "hint": "Such as https://jenkins.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "JENKINS_URL"
+    },
+    {
+      "id": "jenkins_username",
+      "label": "User name",
+      "secret": false,
+      "in": "env",
+      "variable": "JENKINS_USERNAME"
+    },
+    {
+      "id": "jenkins_password",
+      "label": "API token",
+      "hint": "In Jenkins under your name, Security, API Token.",
+      "secret": true,
+      "in": "env",
+      "variable": "JENKINS_PASSWORD"
+    }
+  ],
+  "stars": 169,
+  "excludeTools": ["run_groovy_script", "set_item_config", "set_node_config"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-jenkins",
+      "version": "3.6.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-jenkins",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 71442432
+  },
+  "tools": [
+    {
+      "name": "get_running_builds",
+      "title": "Get Running Builds",
+      "description": "Get all running builds from Jenkins"
+    },
+    {
+      "name": "get_build",
+      "title": "Get Build",
+      "description": "Get specific build info from Jenkins"
+    },
+    {
+      "name": "get_build_scripts",
+      "title": "Get Build Scripts",
+      "description": "Get the scripts used in a specific build in Jenkins"
+    },
+    {
+      "name": "get_build_console_output",
+      "title": "Get Build Console Output",
+      "description": "Get the console output of a specific build in Jenkins"
+    },
+    {
+      "name": "get_build_test_report",
+      "title": "Get Build Test Report",
+      "description": "Get the test report of a specific build in Jenkins The report lists every test case, passing ones included, so it can be very large; use get_build_test_failures to see what failed."
+    },
+    {
+      "name": "get_build_test_failures",
+      "title": "Get Build Test Failures",
+      "description": "Get the failing tests of a specific build in Jenkins, with their error details For a matrix build, the failures of all configurations are returned, each with the URL of its configuration build."
+    },
+    {
+      "name": "get_build_parameters",
+      "title": "Get Build Parameters",
+      "description": "Get the parameters of a specific build in Jenkins"
+    },
+    {
+      "name": "stop_build",
+      "title": "Stop Build",
+      "description": "Stop a specific build in Jenkins"
+    },
+    {
+      "name": "get_pending_inputs",
+      "title": "Get Pending Inputs",
+      "description": "Get the pending input steps of a specific build in Jenkins A pipeline showing \"Paused for Input\" is waiting on an input step. Call this before submit_input to discover the input id and the parameter…"
+    },
+    {
+      "name": "submit_input",
+      "title": "Submit Input",
+      "description": "Respond to a pipeline input step of a build that is paused for input in Jenkins"
+    },
+    {
+      "name": "get_all_build_artifacts",
+      "title": "Get All Build Artifacts",
+      "description": "List the artifacts of a specific build in Jenkins"
+    },
+    {
+      "name": "get_build_artifact",
+      "title": "Get Build Artifact",
+      "description": "Download an artifact from a specific build in Jenkins Binary files are returned as base64-encoded content; text files are returned as plain text."
+    },
+    {
+      "name": "get_build_artifact_url",
+      "title": "Get Build Artifact Url",
+      "description": "Get the direct URL of an artifact from a specific build in Jenkins"
+    },
+    {
+      "name": "get_all_items",
+      "title": "Get All Items",
+      "description": "Get all items from Jenkins"
+    },
+    {
+      "name": "get_item",
+      "title": "Get Item",
+      "description": "Get specific item from Jenkins"
+    },
+    {
+      "name": "get_item_config",
+      "title": "Get Item Config",
+      "description": "Get specific item config from Jenkins"
+    },
+    {
+      "name": "query_items",
+      "title": "Query Items",
+      "description": "Query items from Jenkins"
+    },
+    {
+      "name": "build_item",
+      "title": "Build Item",
+      "description": "Build an item in Jenkins"
+    },
+    {
+      "name": "get_item_parameters",
+      "title": "Get Item Parameters",
+      "description": "Get the parameter definitions of a Jenkins job"
+    },
+    {
+      "name": "get_all_nodes",
+      "title": "Get All Nodes",
+      "description": "Get all nodes from Jenkins"
+    },
+    {
+      "name": "get_node",
+      "title": "Get Node",
+      "description": "Get a specific node from Jenkins Contains executor about the node."
+    },
+    {
+      "name": "get_node_config",
+      "title": "Get Node Config",
+      "description": "Get node config from Jenkins"
+    },
+    {
+      "name": "get_all_plugins",
+      "title": "Get All Plugins",
+      "description": "Get all installed plugins from Jenkins"
+    },
+    {
+      "name": "get_plugin",
+      "title": "Get Plugin",
+      "description": "Get a specific plugin from Jenkins Contains detailed information about the plugin, including dependencies when depth >= 2."
+    },
+    {
+      "name": "get_plugins_with_problems",
+      "title": "Get Plugins With Problems",
+      "description": "Get all plugins with problems from Jenkins These are plugins that have issues such as missing dependencies, incompatible versions, core version mismatch, or other configuration problems."
+    },
+    {
+      "name": "get_plugins_with_backup",
+      "title": "Get Plugins With Backup",
+      "description": "Get plugins that can be downgraded Returns plugins that have a backupVersion and can be rolled back."
+    },
+    {
+      "name": "get_plugins_with_updates",
+      "title": "Get Plugins With Updates",
+      "description": "Get plugins that have available updates"
+    },
+    {
+      "name": "get_plugin_dependency_graph",
+      "title": "Get Plugin Dependency Graph",
+      "description": "Get dependency graph for a specific plugin in Graphviz format Recursively analyzes dependencies down to leaf nodes. Returns nodes and edges that can be used to generate a dependency graph."
+    },
+    {
+      "name": "get_all_queue_items",
+      "title": "Get All Queue Items",
+      "description": "Get all items in Jenkins queue"
+    },
+    {
+      "name": "get_queue_item",
+      "title": "Get Queue Item",
+      "description": "Get a specific item in Jenkins queue by id"
+    },
+    {
+      "name": "cancel_queue_item",
+      "title": "Cancel Queue Item",
+      "description": "Cancel a specific item in Jenkins queue by id"
+    },
+    {
+      "name": "get_all_views",
+      "title": "Get All Views",
+      "description": "Get all top-level views from Jenkins."
+    },
+    {
+      "name": "get_view",
+      "title": "Get View",
+      "description": "Get a Jenkins view by path, returning its jobs and/or nested sub-views. Views can be nested up to multiple levels deep. Use \"/\" to separate levels in the path. If the view contains sub-views instead…"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Unfragile",
+  "description": "Find the AI infrastructure or agent tool for a task, labelled by our checks, with signed receipts.",
+  "publisher": "Savirinc",
+  "repository": "https://github.com/Savirinc/unfragile-mcp-server",
+  "url": "https://unfragile.ai/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 2
+}

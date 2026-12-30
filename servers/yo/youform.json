@@ -1,0 +1,13 @@
+{
+  "name": "Youform",
+  "description": "Create and publish forms, surveys and quizzes and analyze the answers in Youform.",
+  "publisher": "Youform",
+  "website": "https://youform.com/",
+  "repository": "https://github.com/mkmaker/youform-agent-plugin",
+  "url": "https://app.youform.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Youform. Create, edit and publish forms, surveys and quizzes, and analyze submissions via OAuth."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "GitGuardian",
+  "description": "See which passwords and keys leaked in your company's code, found by GitGuardian.",
+  "publisher": "GitGuardian",
+  "website": "https://gitguardian.com/",
+  "url": "https://mcp.gitguardian.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

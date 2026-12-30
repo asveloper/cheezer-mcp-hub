@@ -1,0 +1,11 @@
+{
+  "name": "HouseCanary",
+  "description": "Look up values, forecasts and market data for homes in the US in HouseCanary.",
+  "publisher": "HouseCanary",
+  "website": "https://housecanary.com/",
+  "url": "https://mcp.housecanary.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

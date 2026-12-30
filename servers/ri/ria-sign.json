@@ -1,0 +1,11 @@
+{
+  "name": "RIA Sign",
+  "description": "Send documents for signature over WhatsApp and follow who has signed.",
+  "publisher": "RIA Sistemas",
+  "website": "https://riasistemas.com.br/",
+  "url": "https://sign.riasistemas.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "e-signature, electronic signature"
+}

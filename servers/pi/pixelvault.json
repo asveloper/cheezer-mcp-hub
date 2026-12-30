@@ -1,0 +1,11 @@
+{
+  "name": "Pixelvault",
+  "description": "Host images, video & audio, or generate AI images, game SFX packs and seamless loops.",
+  "publisher": "Pixelvault",
+  "website": "https://pixelvault.dev/",
+  "repository": "https://github.com/pixelvault-dev/skill",
+  "url": "https://mcp.pixelvault.dev/mcp/oauth",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

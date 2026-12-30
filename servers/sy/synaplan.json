@@ -1,0 +1,24 @@
+{
+  "name": "Synaplan",
+  "description": "Search your own files and chats in Synaplan, a workspace that you can also run yourself.",
+  "publisher": "Synaplan",
+  "website": "https://synaplan.com/",
+  "repository": "https://github.com/metadist/synaplan",
+  "url": "https://web.synaplan.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Synaplan API key",
+      "hint": "Synaplan API key. Create one under Settings → API Keys at web.synaplan.com.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Synaplan. Self-hosted AI workspace: semantic RAG document search, long-term memory, and AI chat via MCP."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ServiceBox",
+  "description": "Look up open pharmacies, fuel prices, exchange rates and prayer times in Turkey with ServiceBox.",
+  "publisher": "ServiceBox",
+  "website": "https://servicebox.io/agents",
+  "url": "https://mcp.servicebox.io/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "ServiceBox APIs. Turkish data APIs as MCP tools: pharmacies, fuel, FX, gold, crypto, weather, prayer times, news."
+}

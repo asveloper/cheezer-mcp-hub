@@ -1,0 +1,13 @@
+{
+  "name": "Thunder Compute",
+  "description": "Create and manage GPU machines, snapshots and SSH keys on Thunder Compute.",
+  "publisher": "Thunder Compute",
+  "website": "https://thundercompute.com/",
+  "repository": "https://github.com/Thunder-Compute/thunder-cli",
+  "url": "https://api.thundercompute.com:8443/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Thunder Compute. GPU cloud platform — create, manage, and monitor instances, snapshots, SSH keys, and billing."
+}

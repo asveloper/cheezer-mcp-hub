@@ -1,0 +1,11 @@
+{
+  "name": "Chariot",
+  "description": "Follow donations from donor-advised funds and their deposits for your nonprofit in Chariot.",
+  "publisher": "Chariot",
+  "website": "https://givechariot.com/",
+  "url": "https://api.givechariot.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "VietCodex",
+  "description": "Pay-as-you-go AI media & OCR: video hardsub SRT, speech-to-text, audio stems, PDF tables, QR art.",
+  "publisher": "VietCodex",
+  "website": "https://api.vietcodex.com/",
+  "repository": "https://github.com/vietcodexcom/vietcodex-api-mcp",
+  "url": "https://api.vietcodex.com/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "vietcodex_api_key",
+      "label": "Viet Codex API Key",
+      "hint": "API key (vc_live_...) for paid media and OCR tools. Free estimate_job_cost works without a key. Get credits at api.vietcodex.com/docs.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

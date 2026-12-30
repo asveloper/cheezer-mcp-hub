@@ -1,0 +1,126 @@
+{
+  "name": "Codacy",
+  "description": "See what Codacy found in your repositories and pull requests: issues, security findings, coverage and duplicates.",
+  "publisher": "Codacy",
+  "website": "https://www.codacy.com/",
+  "repository": "https://github.com/codacy/codacy-mcp-server",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "codacy_account_token",
+      "label": "Codacy API token",
+      "hint": "At app.codacy.com under My account, Access management.",
+      "secret": true,
+      "in": "env",
+      "variable": "CODACY_ACCOUNT_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 58,
+  "excludeTools": ["codacy_cli_analyze", "codacy_cli_install"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@codacy/codacy-mcp",
+      "version": "0.7.7",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "codacy-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 55685120
+  },
+  "tools": [
+    {
+      "name": "codacy_list_organization_repositories",
+      "description": "List repositories in an organization with pagination. Common mistakes: - Using this tool without the provider - Using this tool for a organization other than the current one - Using this tool with…"
+    },
+    {
+      "name": "codacy_search_organization_srm_items",
+      "description": "Primary tool to list security items/issues/vulnerabilities/findings, results are related to the organization's security and risk management (SRM) dashboard on Codacy. This tool contains pagination…"
+    },
+    {
+      "name": "codacy_search_repository_srm_items",
+      "description": "Tool to list security items/issues/vulnerabilities/findings, results are related to a repository's security and risk management (SRM) dashboard on Codacy. This tool contains pagination. Returns…"
+    },
+    {
+      "name": "codacy_list_repository_issues",
+      "description": "Lists and filters code quality issues in a repository. This is the primary tool for investigating general code quality concerns (e.g. best practices, performance, complexity, style) but NOT security…"
+    },
+    {
+      "name": "codacy_list_repository_pull_requests",
+      "description": "List pull requests from a repository that the user has access to. You can search this endpoint for either last-updated (default), impact or merged"
+    },
+    {
+      "name": "codacy_list_files",
+      "description": "List files in a repository with pagination. Supports sorting by various metrics (coverage, grade, issues, etc.) and filtering. Use sort='coverage' and direction='desc' to efficiently find files with…"
+    },
+    {
+      "name": "codacy_get_file_issues",
+      "description": "Get the issue list for a file in a repository. Use this tool to list the issues for specific files in a repository. Common use cases: - When the user asks for the issues for a specific file - When…"
+    },
+    {
+      "name": "codacy_get_file_coverage",
+      "description": "Get coverage information for a file in the head commit of a repository branch."
+    },
+    {
+      "name": "codacy_get_pull_request_files_coverage",
+      "description": "Use this tool to get the diff coverage information for all files in a pull request. Common use cases: - When the user asks for the coverage of the files in a specific pull request Common mistakes…"
+    },
+    {
+      "name": "codacy_get_pull_request_git_diff",
+      "description": "Returns the human-readable Git diff of a pull request"
+    },
+    {
+      "name": "codacy_list_pull_request_issues",
+      "description": "Returns a list of issues found in a pull request. We can request either new or fixed issues. Use this tool to list the issues for specific pull requests. Common use cases: - When the user asks for…"
+    },
+    {
+      "name": "codacy_get_repository_with_analysis",
+      "description": "Get repository with analysis information. Here you will find results for five metrics: Grade, Issues, Duplication, Complexity and Coverage. LoC stands for Lines of Code, and Codacy prefers to show…"
+    },
+    {
+      "name": "codacy_get_file_with_analysis",
+      "description": "Use this tool to get information for a file and it's analysis information and coverage metrics. If a file is ignored, it is not analyzed by Codacy. Using this tool you'll get results for five…"
+    },
+    {
+      "name": "codacy_get_file_clones",
+      "description": "Get the list of duplication clones for a file in a repository. Use this tool to list the duplication clones for specific file in a repository. Duplication clones are code segments that are identical…"
+    },
+    {
+      "name": "codacy_get_repository_pull_request",
+      "description": "Get the pull request information for a repository. The response contains the analysis of the pull request."
+    },
+    {
+      "name": "codacy_get_issue",
+      "description": "Returns information about an open issue that Codacy found in a repository."
+    },
+    {
+      "name": "codacy_get_pattern",
+      "description": "Get the definition of a specific pattern. Common use cases: - When the user asks for the definition of a specific pattern - When the user asks for more information about an issue found by Codacy…"
+    },
+    {
+      "name": "codacy_list_repository_tool_patterns",
+      "description": "List the patterns of a tool available for a repository in Codacy."
+    },
+    {
+      "name": "codacy_list_tools",
+      "description": "List all code analysis tools available in Codacy."
+    },
+    {
+      "name": "codacy_list_repository_tools",
+      "description": "Get analysis tools settings of a repository. This endpoint returns the analysis tools available in Codacy for a repository."
+    },
+    {
+      "name": "codacy_list_organizations",
+      "description": "List organizations with pagination. Common mistakes: - Using this tool without the provider"
+    },
+    {
+      "name": "codacy_setup_repository",
+      "description": "Use this tool to setup a repository. If the organization the repository belongs to is not added, this tool will add the organization and then add the repository to the organization. If the repository…"
+    }
+  ]
+}

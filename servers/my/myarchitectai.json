@@ -1,0 +1,13 @@
+{
+  "name": "MyArchitectAI",
+  "description": "Make photorealistic renders and animations of buildings with MyArchitectAI.",
+  "publisher": "MyArchitectAI",
+  "website": "https://www.myarchitectai.com/",
+  "repository": "https://github.com/MyArchitectAI/myarchitectai-api-mcp",
+  "url": "https://mcp.myarchitectai.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MyArchitectAI. Photorealistic architectural renders, edits, style transfer, animation and 4K/8K upscaling."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Nominis",
+  "description": "Check whether a crypto wallet is on the blocklist of Nominis. It only reads.",
+  "publisher": "Nominis",
+  "website": "https://nominis.io/",
+  "url": "https://mcp.nominis.io/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

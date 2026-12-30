@@ -1,0 +1,11 @@
+{
+  "name": "Amie",
+  "description": "Look up notes from your meetings and work with your tasks, calendar and email in Amie.",
+  "publisher": "Amie",
+  "website": "https://amie.so/",
+  "url": "https://mcp.amie.so/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

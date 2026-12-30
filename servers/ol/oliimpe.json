@@ -1,0 +1,10 @@
+{
+  "name": "Oliimpe",
+  "description": "Search French laws, court decisions and tax rules, each with its date and source, in Oliimpe.",
+  "publisher": "Oliimpe",
+  "website": "https://oliimpe.com/",
+  "url": "https://mcp.oliimpe.com/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Social0",
+  "description": "Post to X, LinkedIn, Instagram, TikTok and YouTube now or later, and answer comments.",
+  "publisher": "Social0",
+  "website": "https://social0.app/",
+  "repository": "https://github.com/indiefleet/social0-mcp",
+  "url": "https://mcp.social0.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Social0. Post and schedule to X, LinkedIn, Instagram, TikTok, YouTube and more from Claude, ChatGPT, Cursor."
+}

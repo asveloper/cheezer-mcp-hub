@@ -1,0 +1,11 @@
+{
+  "name": "Chromatic",
+  "description": "See how each code change alters the look of your app's components, and manage builds in Chromatic.",
+  "publisher": "Chromatic",
+  "website": "https://chromatic.com/",
+  "url": "https://mcp.chromatic.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

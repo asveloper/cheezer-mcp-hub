@@ -1,0 +1,10 @@
+{
+  "name": "Hologram Docs",
+  "description": "Look up how to connect devices to mobile networks worldwide with Hologram.",
+  "publisher": "Hologram",
+  "website": "https://hologram.io/",
+  "url": "https://docs.hologram.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

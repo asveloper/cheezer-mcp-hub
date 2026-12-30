@@ -1,0 +1,11 @@
+{
+  "name": "LaunchYay",
+  "description": "Launch your own product on a launch platform: fill in its page, get a launch day, follow the votes.",
+  "publisher": "LaunchYay",
+  "website": "https://launchyay.com/",
+  "repository": "https://github.com/LaunchYay/launchyay-mcp",
+  "url": "https://launchyay.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

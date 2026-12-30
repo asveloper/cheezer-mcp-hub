@@ -1,0 +1,10 @@
+{
+  "name": "Takt",
+  "description": "See how the work in your warehouse is going, by people and by machines, in Takt.",
+  "publisher": "Takt",
+  "website": "https://takt.io/",
+  "url": "https://mcp.takt.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

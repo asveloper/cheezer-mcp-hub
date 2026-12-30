@@ -1,0 +1,22 @@
+{
+  "name": "Clicky",
+  "description": "See who visits your website and what they do there, in Clicky. It only reads.",
+  "publisher": "Clicky",
+  "website": "https://clicky.com/",
+  "url": "https://mcp.clicky.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Clicky userkey",
+      "hint": "At clicky.com/user/edit. You make it there once, then copy it.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

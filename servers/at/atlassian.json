@@ -1,0 +1,16 @@
+{
+  "name": "Atlassian",
+  "description": "Search and update Jira issues, Confluence pages, Bitbucket and other Atlassian apps with your own rights.",
+  "publisher": "Atlassian",
+  "website": "https://atlassian.com/",
+  "repository": "https://github.com/atlassian/atlassian-mcp-server",
+  "url": "https://mcp.atlassian.com/v2/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "access": "company_admin",
+  "aliases": ["atlassian"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 1230,
+  "searchText": "Atlassian Rovo MCP Server. Connect to Atlassian Jira, Confluence, Loom, and more to search, create, and manage your work."
+}

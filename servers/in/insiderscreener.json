@@ -1,0 +1,10 @@
+{
+  "name": "InsiderScreener",
+  "description": "See what company insiders buy and sell around the world and set alerts at InsiderScreener.",
+  "publisher": "InsiderScreener",
+  "website": "https://insiderscreener.com/",
+  "url": "https://mcp.insiderscreener.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

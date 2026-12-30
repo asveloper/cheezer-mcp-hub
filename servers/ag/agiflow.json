@@ -1,0 +1,11 @@
+{
+  "name": "Agiflow",
+  "description": "Manage tasks, files and progress on a shared project board in Agiflow.",
+  "publisher": "Agiflow",
+  "website": "https://agiflow.io/",
+  "url": "https://agiflow.io/api/v1/mcp-app",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "project management, to-do lists, todo"
+}

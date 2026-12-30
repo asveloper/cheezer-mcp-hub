@@ -1,0 +1,10 @@
+{
+  "name": "Mesajecomenzi Whatsapp",
+  "description": "WhatsApp Business order, 1-tap COD & AWB tracking for mesajeComenzi.ro.",
+  "publisher": "irstefan-ai",
+  "repository": "https://github.com/irstefan-ai/mesajecomenzi-sdk",
+  "url": "https://mesajecomenzi.ro/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

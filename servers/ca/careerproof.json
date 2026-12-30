@@ -1,0 +1,10 @@
+{
+  "name": "CareerProof",
+  "description": "Plan the next steps of your career with data on jobs and skills in CareerProof.",
+  "publisher": "CareerProof",
+  "website": "https://careerproof.ai/",
+  "url": "https://mcp.careerproof.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

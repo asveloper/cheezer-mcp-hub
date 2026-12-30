@@ -1,0 +1,10 @@
+{
+  "name": "Starlify",
+  "description": "See which systems of your company are linked and how in Starlify.",
+  "publisher": "Entiros",
+  "website": "https://starlify.com/",
+  "url": "https://mcp.starlify.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

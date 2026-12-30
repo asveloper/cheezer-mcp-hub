@@ -1,0 +1,10 @@
+{
+  "name": "Kater",
+  "description": "Ask questions about the data of your company and build reports in Kater.",
+  "publisher": "Kater.ai",
+  "website": "https://kater.ai/",
+  "url": "https://mcp.kater.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

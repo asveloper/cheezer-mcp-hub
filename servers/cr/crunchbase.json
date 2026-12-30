@@ -1,0 +1,11 @@
+{
+  "name": "Crunchbase",
+  "description": "Research companies, funding rounds, investors and acquisitions in Crunchbase.",
+  "publisher": "Crunchbase",
+  "website": "https://www.crunchbase.com/",
+  "url": "https://mcp.crunchbase.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

@@ -1,0 +1,286 @@
+{
+  "name": "Metabase by Cognition",
+  "description": "Find the questions, dashboards and tables of a Metabase, run queries and make new charts.",
+  "publisher": "Cognition",
+  "repository": "https://github.com/CognitionAI/metabase-mcp-server",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "metabase_url",
+      "label": "Address of your Metabase",
+      "hint": "Such as https://example.metabaseapp.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "METABASE_URL"
+    },
+    {
+      "id": "metabase_api_key",
+      "label": "Metabase API key",
+      "hint": "In Metabase under Admin settings, Authentication, API keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "METABASE_API_KEY"
+    }
+  ],
+  "stars": 65,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@cognitionai/metabase-mcp-server",
+      "version": "2.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "metabase-mcp-server",
+    "args": ["--write"],
+    "env": {},
+    "lives": false,
+    "bytes": 41046016
+  },
+  "tools": [
+    {
+      "name": "list_dashboards",
+      "description": "Retrieve all Metabase dashboards - use this to discover available dashboards, get an overview of analytical content, or find specific dashboards"
+    },
+    {
+      "name": "get_dashboard",
+      "description": "Retrieve detailed information about a specific Metabase dashboard including cards, layout, and settings - use this to examine dashboard structure or get configuration details"
+    },
+    {
+      "name": "get_dashboard_cards",
+      "description": "Retrieve all cards within a specific Metabase dashboard - use this to analyze dashboard content, understand data sources, or examine card configurations"
+    },
+    {
+      "name": "get_dashboard_related",
+      "description": "Retrieve entities related to a Metabase dashboard - use this to discover related content, find similar analytical views, or understand dashboard relationships"
+    },
+    {
+      "name": "get_dashboard_revisions",
+      "description": "Retrieve revision history for a Metabase dashboard - use this to track dashboard evolution, review past changes, or restore previous versions"
+    },
+    {
+      "name": "list_embeddable_dashboards",
+      "description": "Retrieve all Metabase dashboards configured for embedding (requires superuser) - use this to audit embedded content or manage external integrations"
+    },
+    {
+      "name": "list_public_dashboards",
+      "description": "Retrieve all Metabase dashboards with public URLs enabled (requires superuser) - use this to audit publicly accessible content or review security settings"
+    },
+    {
+      "name": "create_dashboard",
+      "description": "Create a new Metabase dashboard - use this to build new analytical views, organize related cards, or establish monitoring interfaces"
+    },
+    {
+      "name": "create_public_link",
+      "description": "Generate publicly accessible URL for a dashboard (requires superuser) - use this for external reporting, client dashboards, or public data sharing"
+    },
+    {
+      "name": "copy_dashboard",
+      "description": "Create a copy of an existing dashboard with all cards and layout - use this to create templates, backups, or variations of analytical views"
+    },
+    {
+      "name": "add_card_to_dashboard",
+      "description": "Add an existing card to a dashboard with optional parameter mappings - use this to build comprehensive dashboards by combining multiple visualizations"
+    },
+    {
+      "name": "add_text_block",
+      "description": "Add a text block or heading to a dashboard - use this for explanatory text, titles, or instructions"
+    },
+    {
+      "name": "revert_dashboard",
+      "description": "Restore a dashboard to a specific previous revision - use this to undo changes, restore deleted content, or return to known good configuration"
+    },
+    {
+      "name": "save_dashboard",
+      "description": "Save a complete dashboard object with nested data - use this for bulk operations or complex dashboard structures"
+    },
+    {
+      "name": "save_dashboard_to_collection",
+      "description": "Save a dashboard object directly into a specific collection - use this for organized dashboard creation or bulk imports"
+    },
+    {
+      "name": "update_dashboard",
+      "description": "Update dashboard properties including name, description, parameters, and settings - use this to maintain metadata, reorganize content, or configure sharing"
+    },
+    {
+      "name": "update_dashboard_cards",
+      "description": "DANGER: REPLACES ALL dashboard cards - any cards not in the array will be DELETED. To update a single card, first get_dashboard to fetch ALL cards, then include ALL of them with your modifications…"
+    },
+    {
+      "name": "delete_dashboard",
+      "description": "Delete or archive a dashboard (soft or hard delete) - use with caution as permanent deletion cannot be undone"
+    },
+    {
+      "name": "delete_public_link",
+      "description": "Remove public URL access for a dashboard (requires superuser) - use this to revoke external access for security or privacy reasons"
+    },
+    {
+      "name": "remove_cards_from_dashboard",
+      "description": "Remove specific dashcards from a dashboard by their dashcard IDs (not card_id) - use this to clean up dashboards or reorganize content"
+    },
+    {
+      "name": "execute_dashboard_card",
+      "description": "Execute a specific card from a dashboard and retrieve fresh data - use this to get current results from dashboard components or test card functionality"
+    },
+    {
+      "name": "search_dashboards",
+      "description": "Search dashboards by name or description text - use this to find specific dashboards or discover related analytical content"
+    },
+    {
+      "name": "update_dashcard",
+      "description": "Update a specific dashcard's properties without affecting other cards - use for parameter_mappings, visualization_settings, position, or size changes. Much safer than update_dashboard_cards."
+    },
+    {
+      "name": "get_dashboard_queries",
+      "description": "Extract all queries from a dashboard with IDs resolved to actual table/column names - use this to understand dashboard data sources, audit queries, or plan migrations"
+    },
+    {
+      "name": "audit_dashboard_filters",
+      "description": "Analyze dashboard filter connections to find unconnected or misconfigured cards - use this to diagnose filter issues and ensure all cards are properly connected"
+    },
+    {
+      "name": "list_databases",
+      "description": "Retrieve all database connections in Metabase - use this to discover available data sources, check connection status, or get an overview of connected databases"
+    },
+    {
+      "name": "get_database",
+      "description": "Retrieve detailed information about a specific Metabase database including connection details and schema - use this to examine database properties or troubleshoot connections"
+    },
+    {
+      "name": "create_database",
+      "description": "Add a new database connection to Metabase - use this to connect new data sources, establish analytical pipelines, or expand data access"
+    },
+    {
+      "name": "update_database",
+      "description": "Update database configuration including name, connection details, and sync settings - use this to maintain connections, update credentials, or modify sync behavior"
+    },
+    {
+      "name": "delete_database",
+      "description": "Permanently remove a database from Metabase - use with caution as this will break dependent content and cannot be undone"
+    },
+    {
+      "name": "validate_database",
+      "description": "Test database connection parameters before creating - use this to verify credentials, connectivity, and accessibility"
+    },
+    {
+      "name": "sync_database_schema",
+      "description": "Initiate schema sync to update Metabase metadata cache - use this after database changes to recognize new tables, columns, or relationships"
+    },
+    {
+      "name": "list_cards",
+      "description": "Retrieve all Metabase cards with optional filtering by source type (e.g., 'models') or model relationships - use this to discover available cards, find specific cards by type, or get an overview of…"
+    },
+    {
+      "name": "get_card",
+      "description": "Get complete metadata and configuration for a specific Metabase card including query definition, visualization settings, collection location, and permissions - use this when you need to examine or…"
+    },
+    {
+      "name": "create_card",
+      "description": "Create a new Metabase card with custom query, visualization type, and settings - use this to programmatically build new analytical cards, dashboards charts, or data exploration queries"
+    },
+    {
+      "name": "update_card",
+      "description": "Modify an existing Metabase card's name, description, query definition, visualization type, or settings - use this to fix broken cards, change chart types, update queries, or move cards between…"
+    },
+    {
+      "name": "delete_card",
+      "description": "Remove a Metabase card either by archiving (soft delete, preserves history) or permanent deletion - use this to clean up unused cards, remove broken cards, or organize analytical content"
+    },
+    {
+      "name": "export_card_result",
+      "description": "Execute a Metabase card and export the results in a specific format (CSV, Excel, JSON, etc.) - use this to download data for external analysis, create reports for stakeholders, or integrate query…"
+    },
+    {
+      "name": "copy_card",
+      "description": "Create a duplicate copy of an existing Metabase card with identical query and settings - use this to create variations of existing cards, build templates for similar analyses, or backup important…"
+    },
+    {
+      "name": "get_card_dashboards",
+      "description": "Find all dashboards that include a specific Metabase card - use this to understand where a card is being used, track dependencies before making changes, or find related analytical content"
+    },
+    {
+      "name": "list_embeddable_cards",
+      "description": "Retrieve all Metabase cards configured for embedding in external applications (requires admin privileges) - use this to audit embedded content, manage external integrations, or review public-facing…"
+    },
+    {
+      "name": "list_public_cards",
+      "description": "Retrieve all Metabase cards that have public URLs enabled (requires admin privileges) - use this to audit publicly accessible content, review security settings, or manage external data sharing"
+    },
+    {
+      "name": "move_cards",
+      "description": "Relocate multiple Metabase cards to a different collection or dashboard for better organization - use this to reorganize analytical content, group related cards, or clean up workspace structure"
+    },
+    {
+      "name": "move_cards_to_collection",
+      "description": "Bulk transfer multiple Metabase cards to a specific collection for organizational purposes - use this to categorize cards by team, project, or topic, or to implement content governance policies"
+    },
+    {
+      "name": "get_card_param_values",
+      "description": "Retrieve all available values for a specific parameter in a Metabase card - use this to populate dropdown filters, validate parameter inputs, or understand what data options are available for…"
+    },
+    {
+      "name": "search_card_param_values",
+      "description": "Search and filter available parameter values for a Metabase card using a text query - use this to find specific parameter options in large datasets, help users locate filter values, or implement…"
+    },
+    {
+      "name": "list_tables",
+      "description": "Retrieve all Metabase tables with optional ID filtering - use this to discover available tables, explore database schema, or get metadata about specific tables"
+    },
+    {
+      "name": "update_tables",
+      "description": "Bulk update multiple Metabase tables with same configuration - use this to apply consistent settings, update metadata, or modify table properties efficiently"
+    },
+    {
+      "name": "get_table",
+      "description": "Retrieve comprehensive table information including schema, fields, and metadata - use this to understand structure, explore fields, or get configuration details"
+    },
+    {
+      "name": "update_table",
+      "description": "Update table configuration including display name, description, and field settings - use this to customize presentation, update metadata, or configure data model"
+    },
+    {
+      "name": "reorder_table_fields",
+      "description": "Change display order of table fields for better organization - use this to arrange fields logically, group columns, or improve presentation"
+    },
+    {
+      "name": "get_table_data",
+      "description": "Retrieve sample data from table for preview and analysis - use this to examine content, verify quality, or understand data patterns"
+    },
+    {
+      "name": "get_field_id",
+      "description": "Look up a field's ID and metadata by table and column name - essential for building parameter mappings. Returns field_id, base_type, and other metadata needed for filter connections."
+    },
+    {
+      "name": "get_collection_items",
+      "description": "Retrieve all items (cards, dashboards) within a Metabase collection - use this to explore collection contents, organize analytical assets, or understand content structure"
+    },
+    {
+      "name": "move_to_collection",
+      "description": "Move a Metabase card or dashboard to a different collection - use this to reorganize content, implement governance policies, or clean up analytical assets"
+    },
+    {
+      "name": "search_content",
+      "description": "Search across all Metabase content including cards, dashboards, collections, and models - use this to find specific content, discover assets, or explore analytical resources"
+    },
+    {
+      "name": "list_collections",
+      "description": "Retrieve all Metabase collections for organizing analytical content - use this to understand content structure, find collections, or explore organizational hierarchy"
+    },
+    {
+      "name": "create_collection",
+      "description": "Create a new Metabase collection for organizing analytical content - use this to establish organizational containers for cards, dashboards, and reports"
+    },
+    {
+      "name": "update_collection",
+      "description": "Update collection properties including name, description, and organization - use this to maintain metadata, reorganize hierarchies, or update structure"
+    },
+    {
+      "name": "delete_collection",
+      "description": "Permanently delete a Metabase collection - use with caution as this affects contained content and cannot be undone"
+    },
+    {
+      "name": "list_users",
+      "description": "Retrieve all Metabase users with their roles and permissions - use this to understand user access, manage permissions, or audit accounts"
+    }
+  ]
+}

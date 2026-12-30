@@ -1,0 +1,10 @@
+{
+  "name": "Gondola",
+  "description": "Travel infrastructure built: search and book flights, hotels, and rental cars, with cash and award rates side by side, cents-per-point valuations, loyalty tracking, and rate alerts.",
+  "publisher": "Gondola",
+  "repository": "https://github.com/gondola-ai/gondola-mcp",
+  "url": "https://mcp.gondola.ai/mcp/auth",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 13
+}

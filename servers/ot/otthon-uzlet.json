@@ -1,0 +1,11 @@
+{
+  "name": "otthon & üzlet",
+  "description": "Search homes and shops for sale or rent in Hungary and draft your own ad on otthon & üzlet.",
+  "publisher": "otthon & üzlet",
+  "website": "https://otthonesuzlet.hu/",
+  "url": "https://mcp.otthonesuzlet.hu/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "otthon & üzlet. Hungarian home and shop listings with sealed-offer auctions: search, details, seller drafts."
+}

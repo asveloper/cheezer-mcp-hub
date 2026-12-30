@@ -1,0 +1,23 @@
+{
+  "name": "ReferralCandy",
+  "description": "See which customers recommend your shop to friends and what it earns you, in ReferralCandy.",
+  "publisher": "ReferralCandy",
+  "website": "https://www.referralcandy.com/",
+  "url": "https://mcp.referralcandy.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "ReferralCandy MCP access ID and secret",
+      "hint": "In ReferralCandy under Account, AI agents. Write both with a colon between: access ID:secret.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "e-commerce, ecommerce, online store"
+}

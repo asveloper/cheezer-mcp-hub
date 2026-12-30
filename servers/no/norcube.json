@@ -1,0 +1,10 @@
+{
+  "name": "Norcube",
+  "description": "Check your database backups, websites and domains in Norcube, with the data kept in the EU.",
+  "publisher": "Norcube",
+  "website": "https://norcube.com/",
+  "url": "https://mcp.norcube.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

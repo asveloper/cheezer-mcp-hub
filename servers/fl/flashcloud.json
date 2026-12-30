@@ -1,0 +1,10 @@
+{
+  "name": "Flashcloud",
+  "description": "Look after your hosting, domains, bills and email at Flashcloud and change DNS entries.",
+  "publisher": "Flashcloud",
+  "website": "https://flashcloud.com/",
+  "url": "https://mcp.flashcloud.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Infracost",
+  "description": "See what your cloud setup costs before you change it, in Infracost.",
+  "publisher": "Infracost",
+  "website": "https://infracost.io/",
+  "url": "https://mcp.infracost.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

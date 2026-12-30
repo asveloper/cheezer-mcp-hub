@@ -1,0 +1,11 @@
+{
+  "name": "MemoryRaven",
+  "description": "Read-only context from your desktop activity, so your AI assistant knows what you worked on.",
+  "publisher": "nordictender",
+  "website": "https://memoryraven.com/",
+  "repository": "https://github.com/nordictender/memoryraven-mcp",
+  "url": "https://memoryraven.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

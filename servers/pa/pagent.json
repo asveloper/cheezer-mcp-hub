@@ -1,0 +1,12 @@
+{
+  "name": "pagent",
+  "description": "Create, run and review A/B tests on your website with pagent.",
+  "publisher": "pagent",
+  "website": "https://www.pagent.ai/",
+  "repository": "https://github.com/aihumin/pagent-mcp",
+  "url": "https://app.pagent.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "pagent. A/B testing MCP server for pagent: create, run and review A/B tests on your live website."
+}

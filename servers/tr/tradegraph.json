@@ -1,0 +1,11 @@
+{
+  "name": "TradeGraph",
+  "description": "An export sales team for consumer brands, inside your AI: markets, buyers, emails and pricing.",
+  "publisher": "FINGU-GRINDA",
+  "website": "https://tradegraph.rinda.ai/",
+  "repository": "https://github.com/FINGU-GRINDA/tradegraph",
+  "url": "https://tradegraph.rinda.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

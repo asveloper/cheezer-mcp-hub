@@ -1,0 +1,11 @@
+{
+  "name": "Nimble Fox",
+  "description": "Host and share web games: one-command deploy, multiplayer, saves, leaderboards, in-app purchases.",
+  "publisher": "Nimble Fox",
+  "website": "https://nimblefox.ai/docs/agents",
+  "repository": "https://github.com/nimble-fox-ai/nimble-fox-plugin",
+  "url": "https://nimblefox.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

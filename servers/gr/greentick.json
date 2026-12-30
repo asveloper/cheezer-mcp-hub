@@ -1,0 +1,10 @@
+{
+  "name": "GreenTick",
+  "description": "Send WhatsApp messages to your customers and answer them as a team in GreenTick.",
+  "publisher": "GreenTick",
+  "website": "https://greentick.ai/",
+  "url": "https://api.greentick.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

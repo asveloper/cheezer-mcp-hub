@@ -1,0 +1,11 @@
+{
+  "name": "Writ Cloud",
+  "description": "Writ turns a website into something you can call: read a page, collect a site, build a real API from it, or run a task on a site the user is signed in to.",
+  "publisher": "usewrit",
+  "website": "https://usewrit.app/",
+  "repository": "https://github.com/usewrit/writ-plugins",
+  "url": "https://api.usewrit.app/mcp?payments=off",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

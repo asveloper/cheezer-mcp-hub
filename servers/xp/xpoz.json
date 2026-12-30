@@ -1,0 +1,13 @@
+{
+  "name": "Xpoz",
+  "description": "Search posts and accounts on X, Instagram, Reddit and TikTok through Xpoz.",
+  "publisher": "Xpoz",
+  "website": "https://www.xpoz.ai/",
+  "repository": "https://github.com/xpozpublic/xpoz-mcp",
+  "url": "https://mcp.xpoz.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Social Media Search API — Twitter, Instagram, Reddit, TikTok (XPOZ). Twitter/X, Instagram, Reddit & TikTok data for AI agents. Billions of posts. No API keys."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "AppDeploy",
+  "description": "Turn an app idea from the chat into a live web app with AppDeploy.",
+  "publisher": "AppDeploy",
+  "website": "https://appdeploy.ai/",
+  "url": "https://api-v2.appdeploy.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AppDeploy. AppDeploy turns app ideas described in AI chat into live full-stack web applications"
+}

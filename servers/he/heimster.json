@@ -1,0 +1,11 @@
+{
+  "name": "Heimster",
+  "description": "Swiss homes to rent or buy, with walking distances, noise, sun and commute times for any address.",
+  "publisher": "heimster-ch",
+  "website": "https://heimster.ch/",
+  "repository": "https://github.com/heimster-ch/heimster-gemini",
+  "url": "https://heimster.ch/mcp/public",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

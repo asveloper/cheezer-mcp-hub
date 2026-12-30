@@ -1,0 +1,10 @@
+{
+  "name": "Guilds of WoW",
+  "description": "Look up your World of Warcraft characters and guild on Guilds of WoW.",
+  "publisher": "Guilds of WoW",
+  "website": "https://guildsofwow.com/",
+  "url": "https://mcp.guildsofwow.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MongoDB Atlas",
+  "description": "Manage MongoDB Atlas clusters and read and write their data.",
+  "publisher": "MongoDB",
+  "website": "https://mongodb.com/",
+  "url": "https://mcp.mongodb.com",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Turkish Airlines",
+  "description": "Search Turkish Airlines flights, plan trips and manage your bookings.",
+  "publisher": "Turkish Airlines",
+  "website": "https://www.turkishairlines.com/",
+  "url": "https://mcp-app.turkishtechlab.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "travel, booking, trips"
+}

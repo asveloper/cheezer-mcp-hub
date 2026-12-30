@@ -1,0 +1,22 @@
+{
+  "name": "SI5 Global",
+  "description": "Look up over 25 million products by barcode with name, brand and Brazilian tax codes.",
+  "publisher": "SI5",
+  "website": "https://global.si5.com.br/",
+  "url": "https://global.si5.com.br/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SI5 Global API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SI5 Global. 25M+ products by GS1 barcode (GTIN/EAN): name, brand, photo, Brazilian NCM and CEST tax codes."
+}

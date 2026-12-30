@@ -1,0 +1,23 @@
+{
+  "name": "Runearc",
+  "description": "Send and read email on your own domain and run mailings in Runearc.",
+  "publisher": "Runearc",
+  "website": "https://runearc.com/",
+  "repository": "https://github.com/runearc-labs/runearc-mcp",
+  "url": "https://mcp.runearc.com/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Runearc API key",
+      "hint": "At app.runearc.com/app/keys. There is a plan without costs.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Runearc. Email inboxes for AI agents: create an inbox, wait for the verification code, send and reply."
+}

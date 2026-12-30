@@ -1,0 +1,10 @@
+{
+  "name": "Opsis",
+  "description": "Look up what you work on and what comes next, as seen by the desktop app Opsis. It only reads.",
+  "publisher": "Opsis",
+  "website": "https://opsis.app/",
+  "url": "https://mcp.opsis.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

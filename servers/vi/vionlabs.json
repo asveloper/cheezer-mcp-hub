@@ -1,0 +1,10 @@
+{
+  "name": "Vionlabs",
+  "description": "Look up the moods, topics and scenes of films and shows in the data of Vionlabs.",
+  "publisher": "Vionlabs",
+  "website": "https://vionlabs.com/",
+  "url": "https://mcp.vionlabs.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

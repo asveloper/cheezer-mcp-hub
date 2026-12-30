@@ -1,0 +1,10 @@
+{
+  "name": "Dark Radar",
+  "description": "See which accounts and data of your company were leaked on the dark web. It only reads.",
+  "publisher": "Dark Radar",
+  "website": "https://darkradar.com/",
+  "url": "https://mcp.darkradar.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

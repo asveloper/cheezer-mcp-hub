@@ -1,0 +1,12 @@
+{
+  "name": "Captureze",
+  "description": "Save web pages as evidence with a time stamp and see what changed on them, in Captureze.",
+  "publisher": "Captureze",
+  "website": "https://captureze.com/",
+  "repository": "https://github.com/Captureze/mcp",
+  "url": "https://mcp.captureze.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Captureze. Scheduled screenshots, visual diffs and Certificates of Capture for AI agents."
+}

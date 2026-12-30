@@ -1,0 +1,11 @@
+{
+  "name": "Ink",
+  "description": "Rewrite drafts in your own words and a natural voice while preserving meaning. Ink OAuth required.",
+  "publisher": "Egoist-Machines",
+  "website": "https://ink.ego.ist/agents",
+  "repository": "https://github.com/Egoist-Machines/ink-claude-plugin",
+  "url": "https://ink.ego.ist/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

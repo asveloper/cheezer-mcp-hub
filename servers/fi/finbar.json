@@ -1,0 +1,10 @@
+{
+  "name": "Finbar",
+  "description": "Research companies and watch your portfolio in Finbar, made for investment teams.",
+  "publisher": "Finbar",
+  "website": "https://finbar.com/",
+  "url": "https://mcp.finbar.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

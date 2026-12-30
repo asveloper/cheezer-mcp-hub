@@ -1,0 +1,10 @@
+{
+  "name": "PocketHost",
+  "description": "Look after your PocketBase backends hosted at PocketHost.",
+  "publisher": "PocketHost",
+  "website": "https://pockethost.io/",
+  "url": "https://mcp.pockethost.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aries",
+  "description": "Look into shares and options and trade them through your account at the broker Aries.",
+  "publisher": "Aries",
+  "website": "https://finance.dev/",
+  "url": "https://mcp.aries.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Aries MCP. Research and trade stocks, options, and prediction markets in your Aries brokerage account."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "BigValue Korea Real Estate",
+  "description": "Look up home prices, estimates and building details in South Korea.",
+  "publisher": "BigValue",
+  "website": "https://datamarket.bigvalue.ai/ai",
+  "repository": "https://github.com/BigValue-Agent/data-marketplace-agent-skills",
+  "url": "https://datamarket-mcp.bigvalue.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BigValue Korea Real Estate Data. Korean housing data: transaction prices, estimated and official prices, complex and unit details"
+}

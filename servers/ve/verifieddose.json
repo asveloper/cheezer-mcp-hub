@@ -1,0 +1,12 @@
+{
+  "name": "VerifiedDose",
+  "description": "Compare what U.S. online clinics charge for GLP-1 medicines, each price with its date.",
+  "publisher": "VerifiedDose",
+  "website": "https://verifieddose.com/",
+  "repository": "https://github.com/verifieddose/verifieddose-mcp",
+  "url": "https://verifieddose.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "US GLP-1 telehealth prices read on each provider's own page, every figure dated."
+}

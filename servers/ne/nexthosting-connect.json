@@ -1,0 +1,11 @@
+{
+  "name": "Nexthosting Connect",
+  "description": "Manage Nexthosting game servers, VPS, domains and hosting: status, logs, files, backups, fixes.",
+  "publisher": "nexthostingdotnet",
+  "website": "https://nexthosting.net/en/manage-server-with-ai",
+  "repository": "https://github.com/nexthostingdotnet/nexthosting-connect",
+  "url": "https://mcp.nexthosting.net/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

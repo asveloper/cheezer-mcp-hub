@@ -1,0 +1,11 @@
+{
+  "name": "Recorded Future",
+  "description": "Look up threats, weaknesses and risk scores in Recorded Future.",
+  "publisher": "Recorded Future",
+  "website": "https://recordedfuture.com/",
+  "url": "https://mcp.recordedfuture.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

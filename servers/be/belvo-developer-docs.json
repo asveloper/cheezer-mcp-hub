@@ -1,0 +1,10 @@
+{
+  "name": "Belvo Developer Docs",
+  "description": "Look up how to get bank data and payments in Latin America with Belvo.",
+  "publisher": "Belvo",
+  "website": "https://belvo.com/",
+  "url": "https://developers.belvo.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Levocred",
+  "description": "Work with the credit checks, loans and reports of your lending company in Levocred.",
+  "publisher": "Levocred",
+  "website": "https://levocred.com/",
+  "url": "https://mcp.levocred.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

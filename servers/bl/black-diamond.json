@@ -1,0 +1,11 @@
+{
+  "name": "Black Diamond",
+  "description": "Look up clients, portfolios and performance in Black Diamond for wealth advisors.",
+  "publisher": "SS&C Black Diamond",
+  "website": "https://www.sscblackdiamond.com/",
+  "url": "https://bd3.bdreporting.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

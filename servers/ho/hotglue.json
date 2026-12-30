@@ -1,0 +1,21 @@
+{
+  "name": "hotglue",
+  "description": "Look after the links between your software and your customers' other programs in hotglue.",
+  "publisher": "hotglue",
+  "website": "https://hotglue.com/",
+  "url": "https://mcp.hotglue.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "hotglue API key",
+      "hint": "In your hotglue account.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

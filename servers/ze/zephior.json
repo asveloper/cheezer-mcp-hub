@@ -1,0 +1,11 @@
+{
+  "name": "Zephior",
+  "description": "Search public tenders with their sources on Zephior.",
+  "publisher": "Zephior",
+  "website": "https://zephior.com/developers",
+  "url": "https://mcp.zephior.com/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Zephior Discovery. Search public tender notices with sources, plus Zephior resources. Read-only, no authentication."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Haloo Trademark Clearance",
+  "description": "Check whether a name can be registered as a trademark with a full clearance search.",
+  "publisher": "Haloo",
+  "website": "https://haloo.ai/",
+  "url": "https://connect.haloo.ai/trademark-search/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

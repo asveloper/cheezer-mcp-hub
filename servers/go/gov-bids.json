@@ -1,0 +1,11 @@
+{
+  "name": "Gov Bids",
+  "description": "Find open US government bids and RFPs. Search SAM.gov notices and state, county and city bids for free with no account.",
+  "publisher": "musama000",
+  "website": "https://talcoe.com/",
+  "repository": "https://github.com/musama000/us-government-bids-plugin",
+  "url": "https://talcoe.com/api/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "stars": 1
+}

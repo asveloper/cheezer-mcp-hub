@@ -1,0 +1,455 @@
+{
+  "name": "Home Assistant by homeassistant-ai",
+  "description": "Switch the devices of a smart home, ask for their state and history, and write automations, scripts and dashboards in Home Assistant.",
+  "publisher": "homeassistant-ai",
+  "repository": "https://github.com/homeassistant-ai/ha-mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "homeassistant_url",
+      "label": "Address of your Home Assistant",
+      "hint": "Such as https://example.ui.nabu.casa, version 2026.12.1 or newer. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "HOMEASSISTANT_URL"
+    },
+    {
+      "id": "homeassistant_token",
+      "label": "Access token",
+      "hint": "In Home Assistant, on your profile's page under Security, Long-lived access tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "HOMEASSISTANT_TOKEN"
+    }
+  ],
+  "stars": 8654,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "ha-mcp",
+      "version": "10.0.1",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.14"
+    },
+    "command": "ha-mcp",
+    "args": [],
+    "env": {
+      "HA_MCP_DISABLE_SETTINGS_UI": "true"
+    },
+    "lives": false,
+    "bytes": 210649088
+  },
+  "tools": [
+    {
+      "name": "ha_get_app",
+      "title": "Get Apps (add-ons)",
+      "description": "Get installed or available Home Assistant apps (add-ons), or details for one. Do not use this tool to change app state or configuration; use ha_manage_app. Use slug for details, source=\"installed\"…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_manage_app",
+      "title": "Manage App (add-on)",
+      "description": "Manage Home Assistant apps (add-ons) or proxy an app API. For app inventory, status, and Supervisor metadata, call ha_get_app first; use proxy mode here for documented app-specific APIs and forms…"
+    },
+    {
+      "name": "ha_list_floors_areas",
+      "title": "List Floors and Areas",
+      "description": "List floors in the order Home Assistant keeps them, each with their assigned areas nested, plus areas without a floor. Use for location-based reasoning where floor-to-area relationships matter, such…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_remove_area_or_floor",
+      "title": "Remove Area or Floor",
+      "description": "Remove a Home Assistant area or floor. Removing an area unassigns its entities and devices (the entities and devices themselves are not removed). Removing a floor unassigns its areas. May break…"
+    },
+    {
+      "name": "ha_set_area_or_floor",
+      "title": "Create, Update or Reorder Areas or Floors",
+      "description": "Create, update or reorder Home Assistant areas or floors. Pass kind='area' (with optional floor_id, picture, labels, temperature_entity_id, humidity_entity_id) or kind='floor' (with optional level)…"
+    },
+    {
+      "name": "ha_manage_pipeline",
+      "title": "Manage Assist",
+      "description": "Manage Assist through its integrations' own WebSocket commands and services, and call the tools of the LLM APIs registered in Home Assistant: pipelines, conversation agents, speech engines…"
+    },
+    {
+      "name": "ha_manage_blueprints",
+      "title": "Manage Blueprints",
+      "description": "Manage Home Assistant blueprints — list, read, import, save, delete, or render a standalone config. One interface for the whole blueprint lifecycle. DO NOT use this to create an automation or script…"
+    },
+    {
+      "name": "ha_report_issue",
+      "title": "Report Issue or Feedback",
+      "description": "Get diagnostics and a finished GitHub issue for a bug, agent feedback or a feature request. Use it before filing any GitHub issue about ha-mcp: a bug report without this report is closed after 24…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_get_calendar_events",
+      "title": "Get Calendar Events",
+      "description": "Get calendar events from a calendar entity within a time range. Returns each event's summary, start, end, description and location, plus the uid, recurrence_id and rrule when the calendar provides…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_remove_calendar_event",
+      "title": "Remove Calendar Event",
+      "description": "Delete an event from a calendar. Get the event UID from ha_config_get_calendar_events(). EXAMPLES: - Delete a single event: ha_config_remove_calendar_event(\"calendar.family\", uid=\"event-12345\")…"
+    },
+    {
+      "name": "ha_config_set_calendar_event",
+      "title": "Create or Update Calendar Event",
+      "description": "Create a new event in a calendar, or update an existing one. Passing uid switches to update mode. When NOT to use: - To retrieve calendar events, use ha_config_get_calendar_events. - To delete an…"
+    },
+    {
+      "name": "ha_call_assist",
+      "title": "Control Devices",
+      "description": "Call one of Home Assistant's own Assist tools to control devices: turn on or off, open or close, lock or unlock, press a button, set a position or stop, and set lights, climate, fans, humidifiers…"
+    },
+    {
+      "name": "ha_get_camera_image",
+      "title": "Get Camera Image",
+      "description": "Get a snapshot image from a Home Assistant camera or image entity. Returns the image in its served format, with its available dimensions and retrieval time in Home Assistant local time. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_get_category",
+      "title": "Get Category",
+      "description": "Get category info - list all categories for a scope or get a specific one by ID. Without a category_id: Lists all Home Assistant categories for the given scope. With a category_id: Returns…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_remove_category",
+      "title": "Remove Category",
+      "description": "Delete a Home Assistant category. Removes the category from the category registry for the given scope, and from every entity in that scope that had it. The auto-backup of this call restores the…"
+    },
+    {
+      "name": "ha_config_set_category",
+      "title": "Create or Update Category",
+      "description": "Create or update a Home Assistant category. Creates a new category if category_id is not provided, or updates an existing category if category_id is provided. Categories are domain-scoped…"
+    },
+    {
+      "name": "ha_config_get_automation",
+      "title": "Get Automation Config",
+      "description": "Get a Home Assistant automation's configuration. config is the body Home Assistant stores, as it stores it; its config_hash stays the same across reads of an unchanged automation. source.kind is…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_remove_automation",
+      "title": "Remove Automation",
+      "description": "Delete a Home Assistant automation permanently. A disabled automation is removed too. The returned automation_id is the resolved entity_id, falling back to the input. EXAMPLES: - Delete automation…"
+    },
+    {
+      "name": "ha_config_set_automation",
+      "title": "Create or Update Automation",
+      "description": "Create or update a Home Assistant automation. MUST call ha_get_skill_guide OR refer to your locally installed skills first. Prefer native triggers/conditions/actions over templates in logic…"
+    },
+    {
+      "name": "ha_config_delete_dashboard",
+      "title": "Delete Dashboard",
+      "description": "Delete a storage-mode dashboard completely. WARNING: This deletes the dashboard and all its configuration; with auto-backup on, ha_manage_backup(scope='edits', action='restore') re-creates it. Home…"
+    },
+    {
+      "name": "ha_config_get_dashboard",
+      "title": "Get Dashboard",
+      "description": "Get Lovelace dashboards: list them, read one config, or search their cards. Not for a render alone: ha_get_dashboard_screenshot (screenshot beta feature) returns images without the config. Not for…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_set_dashboard",
+      "title": "Create or Update Dashboard",
+      "description": "Create or update a Home Assistant dashboard. MUST call ha_get_skill_guide OR refer to your locally installed skills first. dashboard-guide.md ships under skill_content by default. A card's fields…"
+    },
+    {
+      "name": "ha_config_list_helpers",
+      "title": "List Helpers",
+      "description": "List Home Assistant helpers of a specific type with their configurations. Returns one page of helpers; total_count and has_more report the full set. A storage helper is the item Home Assistant's…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_set_helper",
+      "title": "Create or Update Helper",
+      "description": "Create or update Home Assistant helpers: storage types, every helper flow HA lists, and config subentries. MUST call ha_get_skill_guide OR refer to your locally installed skills first…"
+    },
+    {
+      "name": "ha_config_get_scene",
+      "title": "Get or Find Scenes",
+      "description": "Get a scene's complete configuration, or list and search scenes without scene_id. Use ha_search for cross-domain discovery and dependency searches. For ordinary scene discovery, use this tool and…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_remove_scene",
+      "title": "Remove Scene",
+      "description": "Delete a Home Assistant scene. EXAMPLE: ha_config_remove_scene(\"old_scene\") Deletes a scene from Home Assistant's editable scene storage (scenes.yaml entries with an id, as the UI and…"
+    },
+    {
+      "name": "ha_config_set_scene",
+      "title": "Create or Update Scene",
+      "description": "Create or update a Home Assistant scene. MUST call ha_get_skill_guide OR refer to your locally installed skills first. Supports two modes: full config replacement (config) or Python transformation of…"
+    },
+    {
+      "name": "ha_config_get_script",
+      "title": "Get Script Config",
+      "description": "Get Home Assistant script configuration. Returns the complete configuration for a script, including sequence, mode, fields, and other settings. source.kind is storage for a script Home Assistant's UI…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_remove_script",
+      "title": "Remove Script",
+      "description": "Delete a Home Assistant script. EXAMPLE: ha_config_remove_script(\"old_script\") Deletes a script from Home Assistant's editable script storage (scripts.yaml, as the UI and ha_config_set_script write…"
+    },
+    {
+      "name": "ha_config_set_script",
+      "title": "Create or Update Script",
+      "description": "Create or update a Home Assistant script. MUST call ha_get_skill_guide OR refer to your locally installed skills first. Prefer native actions (choose / if, wait_for_trigger, repeat, for:) over…"
+    },
+    {
+      "name": "ha_manage_energy_prefs",
+      "title": "Manage Energy Dashboard Preferences",
+      "description": "Manage the Home Assistant Energy dashboard preferences. The preferences are the dashboard's energy sources (grid, solar, battery, gas, water, home) and its device consumption lists. WHEN NOT TO USE…"
+    },
+    {
+      "name": "ha_get_entity",
+      "title": "Get Entity",
+      "description": "Get entity registry entries, or without an entity the registry settings and exposed entities. Returns each entry as Home Assistant's config/entity_registry/get / get_entries sends it, plus the…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_remove_entity",
+      "title": "Remove Entity",
+      "description": "Remove one or more entities from the Home Assistant entity registry. Permanently removes the entity registration; the entity will no longer appear in the UI or be available to automations. Use only…"
+    },
+    {
+      "name": "ha_set_entity",
+      "title": "Set Entity",
+      "description": "Update entity registry entries, or without entity_id the registry-wide settings. Allows modifying entity metadata such as area assignment, display name, icon, \"Show As\" device class override…"
+    },
+    {
+      "name": "ha_config_list_groups",
+      "title": "List Groups",
+      "description": "List Home Assistant entity groups with their member entities. Returns one page of old-style groups created via the group.set service or YAML configuration (platform-specific groups such as light or…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_remove_group",
+      "title": "Remove Group",
+      "description": "Remove a service-based Home Assistant entity group via the group.remove service. When NOT to use: for groups created through ha_config_set_helper(helper_type=\"group\", ...), use…"
+    },
+    {
+      "name": "ha_config_set_group",
+      "title": "Create or Update Group",
+      "description": "Create or update a service-based Home Assistant entity group via the group.set service. When NOT to use: for typical \"combine these entities into one controllable group\" requests, prefer…"
+    },
+    {
+      "name": "ha_get_hacs_info",
+      "title": "Get Marketplace Info",
+      "description": "Get data from Home Assistant's Marketplace, what HACS became in 2026.11. This tool only reads; to install, update, add or forget repositories use ha_manage_hacs. Use search to browse, filter or list…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_manage_hacs",
+      "title": "Manage Marketplace",
+      "description": "Manage Home Assistant's Marketplace (what HACS became in 2026.11): install, update, remove and add repositories. This tool writes; to search the store or read a repository use ha_get_hacs_info. Use…"
+    },
+    {
+      "name": "ha_get_history",
+      "title": "Get Entity History or Statistics",
+      "description": "Get historical data from Home Assistant's recorder. WHEN NOT TO USE: For current values, use ha_get_state. To inspect Energy Dashboard preferences and configured statistics, use…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_get_integration",
+      "title": "Get Integration",
+      "description": "Get integration (config entry) information with pagination. Without an entry_id: Lists all configured integrations with optional filters. With an entry_id: Returns that entry and the integration's…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_remove_helpers_integrations",
+      "title": "Remove Helper or Integration",
+      "description": "Remove a Home Assistant helper or integration config entry. Unifies three backend removal mechanisms — simple-helper websocket delete, config-entry delete, and config-subentry delete — behind one…"
+    },
+    {
+      "name": "ha_set_integration",
+      "title": "Set Integration",
+      "description": "Manage an integration (config entry): enable/disable, add, update options, reconfigure, or send its own commands. Modes (pick one): - Enable/disable: entry_id + enabled. - Add integration: domain (+…"
+    },
+    {
+      "name": "ha_config_get_label",
+      "title": "Get Label",
+      "description": "Get label info - list all labels or get a specific one by ID. Without a label_id: Lists all Home Assistant labels with their configurations. With a label_id: Returns that label and, as related, Home…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_remove_label",
+      "title": "Remove Label",
+      "description": "Delete a Home Assistant label. Removes the label from the label registry. Home Assistant also takes it off every entity, device and area that carries it. Automations and scripts that target the label…"
+    },
+    {
+      "name": "ha_config_set_label",
+      "title": "Create or Update Label",
+      "description": "Create or update a Home Assistant label. Creates a new label if label_id is not provided, or updates an existing label if label_id is provided. Labels are a cross-domain tagging system for entities…"
+    },
+    {
+      "name": "ha_get_logs",
+      "title": "Get Logs",
+      "description": "Get Home Assistant logs from various sources. Prefer source='system' for triage: it returns HA's own deduplicated system_log entries with counts, first_occurred and the full exception traceback, and…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_manage_logs",
+      "title": "Manage Recorder, Statistics and Logs",
+      "description": "Manage Home Assistant's recorder, its long-term statistics and its logs. WHEN NOT TO USE: For reading recorded states or statistics values use ha_get_history, for reading log entries ha_get_logs, and…"
+    },
+    {
+      "name": "ha_manage_radio",
+      "title": "Manage Radios (Z-Wave / Zigbee / Matter / Thread)",
+      "description": "Manage Z-Wave, Zigbee (ZHA), Matter and Thread through their integrations' own WebSocket commands and services. Not for firmware from update entities (ha_manage_updates) or from a file: the Z-Wave…"
+    },
+    {
+      "name": "ha_get_device",
+      "title": "Get Device (incl. Zigbee/ZHA/Z2M, Z-Wave and Matter)",
+      "description": "Get device information with pagination, including Zigbee (ZHA/Z2M) and Z-Wave JS devices. Without device_id/entity_id: Lists devices with optional filters and pagination. With device_id or entity_id…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_remove_device",
+      "title": "Remove Device",
+      "description": "Remove an orphaned device from the Home Assistant device registry. WARNING: This removes the device entry from the registry. - Use only for orphaned devices that are no longer connected - Active…"
+    },
+    {
+      "name": "ha_set_device",
+      "title": "Set Device",
+      "description": "Update device properties such as name, area, disabled state, or labels. A rename keeps the entity IDs of the device's entities; change one with ha_set_entity(new_entity_id=...). EXAMPLES: - Rename…"
+    },
+    {
+      "name": "ha_config_delete_dashboard_resource",
+      "title": "Delete Dashboard Resource",
+      "description": "Delete a dashboard resource. Removes a resource from Home Assistant. The resource will no longer be loaded on dashboards. WARNING: Deleting a resource used by custom cards in your dashboards will…"
+    },
+    {
+      "name": "ha_config_list_dashboard_resources",
+      "title": "List Dashboard Resources",
+      "description": "List Lovelace dashboard resources (custom cards, themes, CSS/JS). Returns one page of registered resources; total_count and has_more report the full set, and inline_count and by_type summarise every…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_config_set_dashboard_resource",
+      "title": "Set Dashboard Resource",
+      "description": "Create or update a dashboard resource (inline code or external URL). Provide exactly one of: - edits: Search/replace edits on an existing inline resource. Any failing edit (or a config_hash mismatch)…"
+    },
+    {
+      "name": "ha_get_overview",
+      "title": "Get System Overview",
+      "description": "Get AI-friendly system overview with intelligent categorization. Returns comprehensive system information at the requested detail level, including Home Assistant base_url, version, location…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_get_state",
+      "title": "Get Entity State",
+      "description": "Get current status, state, and attributes of one or more entities (lights, switches, sensors, climate, covers, locks, fans, etc.). Pass a string entity_id for one entity, or a list (max 100…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_search",
+      "title": "Search",
+      "description": "Search for entities (lights, sensors, switches, climate, etc.) by name, domain, or area — AND inside automation/script/scene/helper/dashboard configurations — in one call. Two surfaces run in…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_call_event",
+      "title": "Call Event",
+      "description": "Execute a custom event on the Home Assistant event bus. When NOT to use: for controlling entities (lights, switches, climate) — use ha_call_service instead. To run an automation now, use…"
+    },
+    {
+      "name": "ha_call_service",
+      "title": "Call Service",
+      "description": "Call any Home Assistant service or WebSocket command: the catch-all escape hatch. When NOT to use: a dedicated tool that covers the job. It validates the request, reports the outcome in its own…"
+    },
+    {
+      "name": "ha_list_services",
+      "title": "List Services, Commands and LLM Tools",
+      "description": "List available Home Assistant services, WebSocket commands or LLM API tools. For the own commands of an integration with a config entry, prefer ha_get_integration(entry_id=…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_get_system_health",
+      "title": "Get System Health (incl. ZHA/Z-Wave/Thread/Matter networks)",
+      "description": "Get Home Assistant system health, including Zigbee (ZHA), Z-Wave JS, Thread and Matter networks. Returns health check results from integrations, system resources, and connectivity; available…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_reload_core",
+      "title": "Reload Core Components",
+      "description": "Execute a Home Assistant configuration reload without a full restart. WHEN NOT TO USE: an integration that is not loaded yet has nothing to reload; a YAML block added for one needs ha_restart. Use it…"
+    },
+    {
+      "name": "ha_restart",
+      "title": "Restart Home Assistant",
+      "description": "Execute a Home Assistant restart. WARNING: restarts the entire Home Assistant instance; all automations are unavailable until Home Assistant is back. Config is validated automatically before the…"
+    },
+    {
+      "name": "ha_manage_theme",
+      "title": "Manage Frontend Themes",
+      "description": "Manage Home Assistant frontend themes. When NOT to use: themes are YAML files - Home Assistant has no API to create or edit them. Installing community themes goes through the Marketplace…"
+    },
+    {
+      "name": "ha_get_todo",
+      "title": "Get Todo",
+      "description": "Get todo lists or items - list all todo lists or get items from a specific list. Without an entity_id: lists every entity in the 'todo' domain (shopping lists and other todo-type integrations) with…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_remove_todo_item",
+      "title": "Remove Todo Item",
+      "description": "Remove items from a Home Assistant todo list. Give item or remove_completed=True, not both. Removal is permanent; to mark an item done instead, use ha_set_todo_item() with status=\"completed\". removed…"
+    },
+    {
+      "name": "ha_set_todo_item",
+      "title": "Set Todo Item",
+      "description": "Create, update or reorder a todo item in Home Assistant. Without item (create mode): creates a new item from summary. With item (update mode): changes the fields given, and moves the item when…"
+    },
+    {
+      "name": "ha_get_automation_traces",
+      "title": "Get Automation Traces",
+      "description": "Get execution traces for automations and scripts to debug issues. Traces show what triggered a run, which conditions passed or failed, which actions executed, any errors, and variable values during…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_manage_updates",
+      "title": "Manage Updates",
+      "description": "Manage Home Assistant updates (list, get, refresh, install, skip, clear_skipped, set_channel) and Repairs issues (ignore, unignore, fix). Covers Core, OS, Supervisor, apps (add-ons), device firmware…"
+    },
+    {
+      "name": "ha_eval_template",
+      "title": "Evaluate Template",
+      "description": "Execute a Jinja2 template render, an automation condition check, or a trigger wait, in Home Assistant. Renders templates with Home Assistant's template engine (all states, functions and filters…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_get_zone",
+      "title": "Get Zone",
+      "description": "Get zone information - list all zones or get details for a specific one. Without a zone_id: Lists all Home Assistant zones with their coordinates and radius. With a zone_id: Returns detailed…",
+      "readOnly": true
+    },
+    {
+      "name": "ha_remove_zone",
+      "title": "Remove Zone",
+      "description": "Remove a Home Assistant zone. WHEN NOT TO USE: - Changing or renaming a zone: ha_set_zone. - Removing only a zone's registry entry: ha_remove_entity. EXAMPLES: - Remove zone: ha_remove_zone(\"office\")…"
+    },
+    {
+      "name": "ha_set_zone",
+      "title": "Set Zone",
+      "description": "Create or update a Home Assistant zone. Omit zone_id to create a new zone (name, latitude, longitude required). Provide zone_id to update an existing zone (only specified fields change). The home…"
+    },
+    {
+      "name": "ha_manage_backup",
+      "title": "Manage Backups",
+      "description": "Manage Home Assistant backups — both full HA snapshots AND per-edit auto-backups. Pick the scope first, then the action. Wrong scope routes through the wrong code path: | scope | action | What it…"
+    },
+    {
+      "name": "ha_get_skill_guide",
+      "title": "Get Home Assistant Best Practices Skill Guide",
+      "description": "Get the bundled Home Assistant best-practices skill. CALL THIS FIRST before performing matching actions. Call with no arguments to read SKILL.md: the workflow, the common mistakes, and a table that…",
+      "readOnly": true
+    }
+  ]
+}

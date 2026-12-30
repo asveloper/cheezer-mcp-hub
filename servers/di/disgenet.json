@@ -1,0 +1,11 @@
+{
+  "name": "DISGENET",
+  "description": "Look up which genes and gene variants are linked to which diseases in DISGENET.",
+  "publisher": "DISGENET",
+  "website": "https://disgenet.com/",
+  "url": "https://mcp.disgenet.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

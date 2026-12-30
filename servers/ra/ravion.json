@@ -1,0 +1,11 @@
+{
+  "name": "Ravion",
+  "description": "Run the pipelines that build, check and publish your software in Ravion.",
+  "publisher": "Ravion",
+  "website": "https://ravion.com/",
+  "url": "https://mcp.ravion.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

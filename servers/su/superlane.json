@@ -1,0 +1,11 @@
+{
+  "name": "Superlane",
+  "description": "Work with your Superlane CRM: contacts, deals, tasks, meetings and messages.",
+  "publisher": "Growth-Escalators",
+  "website": "https://superlane.io/",
+  "repository": "https://github.com/Growth-Escalators/superlane-plugin",
+  "url": "https://app.superlane.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

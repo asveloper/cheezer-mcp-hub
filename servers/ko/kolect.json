@@ -1,0 +1,23 @@
+{
+  "name": "Kolect",
+  "description": "Find creators on TikTok, Instagram and YouTube, check them for fake followers and get their emails.",
+  "publisher": "Kolect",
+  "website": "https://www.kolect.ai/ai-assistant",
+  "url": "https://app.kolect.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Kolect API key",
+      "hint": "Your Kolect API key as a token. Create one free at app.kolect.ai/agent (90 free credits on sign-up).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Kolect Creator Search. Search 300M+ TikTok, Instagram and YouTube creators by brief; check fake followers; get emails."
+}

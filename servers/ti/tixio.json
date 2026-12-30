@@ -1,0 +1,11 @@
+{
+  "name": "Tixio",
+  "description": "Look after the tasks, chats, customers and wiki pages of your team in Tixio.",
+  "publisher": "Tixio",
+  "website": "https://mcp.tixio.io/docs",
+  "url": "https://mcp.tixio.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tixio. Find, create and update tasks, chat, CRM records and wiki pages in your Tixio workspace."
+}

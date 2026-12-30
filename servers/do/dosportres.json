@@ -1,0 +1,10 @@
+{
+  "name": "Dosportres",
+  "description": "Look up data and draft or correct records in the dosportres business system.",
+  "publisher": "SpeedyInternetDevs",
+  "repository": "https://github.com/SpeedyInternetDevs/dosportres-mcp-plugin",
+  "url": "https://dosportres.com.ec/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

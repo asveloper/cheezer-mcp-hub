@@ -1,0 +1,10 @@
+{
+  "name": "Scan.now",
+  "description": "Check your website for weak points and a link for phishing with Scan.now.",
+  "publisher": "Scan.now",
+  "website": "https://scan.now/",
+  "url": "https://mcp.scan.now/",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true
+}

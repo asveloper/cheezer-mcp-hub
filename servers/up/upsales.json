@@ -1,0 +1,12 @@
+{
+  "name": "Upsales",
+  "description": "Look up the companies, contacts and deals of your sales team in Upsales.",
+  "publisher": "Upsales",
+  "website": "https://upsales.com/",
+  "url": "https://mcp.upsales.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "CRM"
+}

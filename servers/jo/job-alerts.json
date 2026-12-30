@@ -1,0 +1,23 @@
+{
+  "name": "Job Alerts",
+  "description": "Open US internship and new-grad roles from company career sites, with eligibility filters. Keyless.",
+  "publisher": "Heracraft",
+  "website": "https://recruiting.herakraft.co/",
+  "repository": "https://github.com/Heracraft/job-alerts-mcp",
+  "url": "https://recruiting.herakraft.co/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "From recruiting.herakraft.co/developers/dashboard raises the rate limit and page size; a Realtime key removes the freshness delay.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SaaS RFP",
+  "description": "Post software RFPs, read vendor feature lists, and bid on public SaaS replacement requests.",
+  "publisher": "DanielAndrews43",
+  "website": "https://saasrfp.com/agents",
+  "repository": "https://github.com/DanielAndrews43/saas-rfp-agent",
+  "url": "https://saasrfp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

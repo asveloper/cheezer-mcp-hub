@@ -1,0 +1,10 @@
+{
+  "name": "OnStage",
+  "description": "Plan church events with OnStage: see who serves where, search songs, run reports and add events and songs.",
+  "publisher": "OnStage",
+  "repository": "https://github.com/OnStageApp/onstage-gemini-extension",
+  "url": "https://api.on-stage.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

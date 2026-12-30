@@ -1,0 +1,11 @@
+{
+  "name": "VOYGR",
+  "description": "Local business leads for lead generation: 16M+ US places with owners, emails, phones and hours.",
+  "publisher": "voygr-tech",
+  "website": "https://voygr.tech/prospecting/",
+  "repository": "https://github.com/voygr-tech/local-business-data",
+  "url": "https://api.voygr.tech/places/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

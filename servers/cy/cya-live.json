@@ -1,0 +1,10 @@
+{
+  "name": "Cya Live",
+  "description": "Find live shows and classes to watch with others and host your own at Cya Live.",
+  "publisher": "Cya Live",
+  "website": "https://cya.live/",
+  "url": "https://mcp.cya.live/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "iWonder",
+  "description": "Search 100,000 documentary films and see where to watch them.",
+  "publisher": "iWonder",
+  "website": "https://iwonder.com/",
+  "url": "https://iwonder.com/api/mcp/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "iWonder. Rights-aware documentary search, film details, and where-to-watch for AI assistants. 100,000+ films."
+}

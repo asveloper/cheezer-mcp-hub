@@ -1,0 +1,10 @@
+{
+  "name": "Measurem",
+  "description": "Look up data on games and players for your team or league in Measurem from Australia.",
+  "publisher": "Measurem",
+  "website": "https://measurem.ai/",
+  "url": "https://mcp.measurem.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

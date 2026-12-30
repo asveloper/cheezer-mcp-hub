@@ -1,0 +1,11 @@
+{
+  "name": "ProHandel",
+  "description": "Look up and change the goods and sales data of your shops in ProHandel, a store system from Germany.",
+  "publisher": "ProHandel",
+  "website": "https://prohandel.cloud/",
+  "url": "https://mcp.prohandel.cloud/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

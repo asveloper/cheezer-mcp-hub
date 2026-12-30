@@ -1,0 +1,10 @@
+{
+  "name": "Rulestamp",
+  "description": "Rule-based compliance and deadline checkers (EU CRA, GDPR, EU accessibility / EAA, PCI DSS, e-invoicing, payroll and tax rules, GitHub Actions and platform deprecations) that Gemini can run on a file or pasted text.",
+  "publisher": "jmshinhwa",
+  "repository": "https://github.com/jmshinhwa/rulestamp-mcp",
+  "url": "https://mcp.getreadystack.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

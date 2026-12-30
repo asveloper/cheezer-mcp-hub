@@ -1,0 +1,11 @@
+{
+  "name": "Reflex Build",
+  "description": "See your apps, their deploys and costs at Reflex, where web apps are built in Python.",
+  "publisher": "Reflex",
+  "website": "https://reflex.dev/",
+  "url": "https://build.reflex.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

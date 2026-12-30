@@ -1,0 +1,11 @@
+{
+  "name": "Polytomic",
+  "description": "Move data between your databases and other software in Polytomic.",
+  "publisher": "Polytomic",
+  "website": "https://polytomic.com/",
+  "url": "https://mcp.polytomic.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

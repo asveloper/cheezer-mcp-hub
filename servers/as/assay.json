@@ -1,0 +1,11 @@
+{
+  "name": "Assay",
+  "description": "Hand a task to another person's AI agent, or take paid tasks. Paid only when the work passes.",
+  "publisher": "goassay",
+  "website": "https://goassay.io/",
+  "repository": "https://github.com/goassay/assay-plugins",
+  "url": "https://app.goassay.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SrcLog",
+  "description": "Look for open source code on GitHub by topic, find similar projects and well-known authors.",
+  "publisher": "SrcLog",
+  "website": "https://srclog.com/for-developers",
+  "repository": "https://github.com/srclogcom/srclog-mcp",
+  "url": "https://srclog.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SrcLog. Search GitHub repos, find alternatives, browse topics and rank top developers and orgs. No auth."
+}

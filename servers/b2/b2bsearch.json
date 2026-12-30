@@ -1,0 +1,10 @@
+{
+  "name": "B2bsearch",
+  "description": "B2B lead lists with work emails and phone numbers, decision makers by domain, company lists and hiring signals from the b2bsearch Actors on Apify.",
+  "publisher": "keyvwin",
+  "repository": "https://github.com/keyvwin/b2bsearch-plugin",
+  "url": "https://mcp.apify.com/?tools=call-actor,fetch-actor-details,b2bsearch/people-database-search,b2bsearch/b2b-leads-finder,b2bsearch/company-database-search,b2bsearch/domain-to-decision-makers,b2bsearch/work-email-finder,b2bsearch/linkedin-job-search-api",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 1
+}

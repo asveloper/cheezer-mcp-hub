@@ -1,0 +1,11 @@
+{
+  "name": "Swipefast",
+  "description": "The checkout your AI builds: checkouts, order bumps and upsells, with money changes you approve.",
+  "publisher": "mostmojo",
+  "website": "https://swipefast.io/agents",
+  "repository": "https://github.com/mostmojo/swipefast-cli",
+  "url": "https://swipefast.io/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 3
+}

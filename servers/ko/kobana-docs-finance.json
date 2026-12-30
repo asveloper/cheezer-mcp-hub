@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Docs Finance",
+  "description": "Public, read-only search of the Kobana Smart Finance documentation. No sign-in.",
+  "publisher": "universokobana",
+  "website": "https://docs.finance.kobana.com.br/en",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://docs.finance.kobana.com.br/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

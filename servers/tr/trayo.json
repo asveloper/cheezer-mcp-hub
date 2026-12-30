@@ -1,0 +1,10 @@
+{
+  "name": "Trayo",
+  "description": "Find companies and people, build account lists from built-in lists, lookalikes or an ideal customer profile, research accounts, look up emails and phones, read LinkedIn posts, and run discoveries for buying signals with Trayo.",
+  "publisher": "Trayo",
+  "repository": "https://github.com/trayoai/trayo-plugin",
+  "url": "https://api.trayo.ai/v2/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

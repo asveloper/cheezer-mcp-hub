@@ -1,0 +1,132 @@
+{
+  "name": "GuardVibe",
+  "description": "Check code of web projects (Next.js, Supabase, Stripe and others) for security mistakes and packages for known holes.",
+  "publisher": "GokLab",
+  "repository": "https://github.com/goklab/guardvibe",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 8,
+  "excludeTools": [
+    "scan_directory",
+    "scan_dependencies",
+    "scan_hallucinated_packages",
+    "scan_secrets",
+    "scan_staged",
+    "scan_file",
+    "scan_changed_files",
+    "scan_secrets_history",
+    "scan_host_config",
+    "compliance_report",
+    "export_sarif",
+    "audit_config",
+    "audit_mcp_config",
+    "generate_policy",
+    "review_pr",
+    "policy_check",
+    "repo_security_posture",
+    "security_stats",
+    "guardvibe_doctor",
+    "full_audit",
+    "remediation_plan",
+    "verify_remediation"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "guardvibe",
+      "version": "3.105.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "guardvibe",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 55508992
+  },
+  "tools": [
+    {
+      "name": "check_code",
+      "description": "Scan an inline code snippet. Prefer scan_file for files on disk.",
+      "readOnly": true
+    },
+    {
+      "name": "check_project",
+      "description": "Scan an in-memory file list and return a project score. Prefer scan_directory for a folder on disk.",
+      "readOnly": true
+    },
+    {
+      "name": "get_security_docs",
+      "description": "Return secure-coding guidance for a topic or framework.",
+      "readOnly": true
+    },
+    {
+      "name": "check_dependencies",
+      "description": "Look up CVEs for named packages via OSV.",
+      "readOnly": true
+    },
+    {
+      "name": "check_package_health",
+      "description": "Check package typosquat risk, maintenance, and adoption.",
+      "readOnly": true
+    },
+    {
+      "name": "fix_code",
+      "description": "Suggest patches for vulnerable code. Follow with verify_fix.",
+      "readOnly": true
+    },
+    {
+      "name": "secure_this",
+      "description": "Apply only fixes that re-scan clean, then return the verified code."
+    },
+    {
+      "name": "analyze_dataflow",
+      "description": "Trace user input to dangerous sinks in one file.",
+      "readOnly": true
+    },
+    {
+      "name": "analyze_cross_file_dataflow",
+      "description": "Trace user input across module boundaries.",
+      "readOnly": true
+    },
+    {
+      "name": "check_command",
+      "description": "Assess a shell command and return allow, ask, or deny.",
+      "readOnly": true
+    },
+    {
+      "name": "scan_config_change",
+      "description": "Compare two config versions for security downgrades.",
+      "readOnly": true
+    },
+    {
+      "name": "explain_remediation",
+      "description": "Explain a rule ID with risk, fix, and a test strategy.",
+      "readOnly": true
+    },
+    {
+      "name": "verify_fix",
+      "description": "Re-scan code and report whether a rule ID is fixed.",
+      "readOnly": true
+    },
+    {
+      "name": "security_workflow",
+      "description": "Return the recommended tool sequence for a task.",
+      "readOnly": true
+    },
+    {
+      "name": "auth_coverage",
+      "description": "Map Next.js route auth coverage. Public pages are not treated as unprotected.",
+      "readOnly": true
+    },
+    {
+      "name": "deep_scan",
+      "description": "Optional LLM review for IDOR and business-logic issues. Needs ANTHROPIC_API_KEY or OPENAI_API_KEY.",
+      "readOnly": true
+    },
+    {
+      "name": "secure_prompt",
+      "description": "Analyze a coding prompt and return security requirements, including IDOR ownership checks.",
+      "readOnly": true
+    }
+  ]
+}

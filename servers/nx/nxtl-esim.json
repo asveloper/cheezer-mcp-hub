@@ -1,0 +1,12 @@
+{
+  "name": "NXTL eSIM",
+  "description": "Look up data prices of an eSIM for more than 180 countries and see your NXTL balance and usage.",
+  "publisher": "NXTL",
+  "website": "https://nxtlsim.com/",
+  "repository": "https://github.com/nxtlsim/nxtl-esim-mcp",
+  "url": "https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "NXTL eSIM. Travel eSIM data rates for 180+ countries, trip data estimates, and your NXTL balance and usage."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Merge Docs",
+  "description": "Look up how to connect your app to many business tools at once with Merge.",
+  "publisher": "Merge",
+  "website": "https://merge.dev/",
+  "url": "https://docs.merge.dev/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

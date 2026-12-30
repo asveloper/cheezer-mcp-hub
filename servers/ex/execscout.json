@@ -1,0 +1,12 @@
+{
+  "name": "ExecScout",
+  "description": "See who leads the big U.S. companies, what they are paid and how shareholders voted.",
+  "publisher": "ExecScout",
+  "website": "https://execscout.org/",
+  "repository": "https://github.com/Bortlesboat/execscout-data",
+  "url": "https://execscout.org/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ExecScout. SEC-sourced S&P 500 executives, boards, CEO pay, shareholder votes, interlocks & filings."
+}

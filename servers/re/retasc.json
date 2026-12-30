@@ -1,0 +1,23 @@
+{
+  "name": "Retasc",
+  "description": "Retasc is a work queue for AI coding agents. The next agent picks up where the last one stopped.",
+  "publisher": "Retasc",
+  "website": "https://retasc.com/",
+  "repository": "https://github.com/Retasc/skills",
+  "url": "https://mcp.retasc.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "retasc_api_key",
+      "label": "Retasc API key",
+      "hint": "Mint one with npx @retasc/cli@latest key mint --hosted --org-id --project-id.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

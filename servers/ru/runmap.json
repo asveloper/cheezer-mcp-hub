@@ -1,0 +1,11 @@
+{
+  "name": "Runmap",
+  "description": "Plan running routes from your door by distance or time, with climbs and water, and export them.",
+  "publisher": "Runmap",
+  "website": "https://runmap.app/",
+  "url": "https://runmap.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Runmap: running route planner. Plan runs on a live map in the chat: loops by distance or time, splits, water on the way, GPX/FIT."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Outtake Flash",
+  "description": "Tells your agent if a link is safe before it clicks, signs in or pays.",
+  "publisher": "outtake-ai",
+  "website": "https://flash.outtake.ai/connect",
+  "repository": "https://github.com/outtake-ai/skills",
+  "url": "https://armor.outtake.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

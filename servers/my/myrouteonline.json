@@ -1,0 +1,13 @@
+{
+  "name": "MyRouteOnline",
+  "description": "Put up to 1,000 addresses in the quickest order for a delivery round and follow the drivers.",
+  "publisher": "MyRouteOnline",
+  "website": "https://www.myrouteonline.com/",
+  "repository": "https://github.com/myrouteonline/mcp",
+  "url": "https://planner.myrouteonline.com/ws_api_ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MyRouteOnline. Multi-stop route optimizer, navigation, delivery tracking. Pay per unique address, unlimited drivers"
+}

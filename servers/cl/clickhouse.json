@@ -1,0 +1,11 @@
+{
+  "name": "ClickHouse",
+  "description": "Explore databases and tables and run SQL queries in ClickHouse Cloud.",
+  "publisher": "ClickHouse",
+  "website": "https://clickhouse.com/",
+  "url": "https://mcp.clickhouse.cloud/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

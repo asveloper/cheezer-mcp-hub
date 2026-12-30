@@ -1,0 +1,29 @@
+{
+  "name": "QuickChart by GongRzhe",
+  "description": "Draw bar, line, pie and other charts from your numbers and get a picture's address back. It needs no key.",
+  "publisher": "GongRzhe",
+  "repository": "https://github.com/GongRzhe/Quickchart-MCP-Server",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 159,
+  "excludeTools": ["download_chart"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@gongrzhe/quickchart-mcp-server",
+      "version": "1.0.6",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "quickchart-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 15876096
+  },
+  "tools": [
+    {
+      "name": "generate_chart",
+      "description": "Generate a chart using QuickChart"
+    }
+  ]
+}

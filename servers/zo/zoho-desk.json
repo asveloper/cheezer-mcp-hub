@@ -1,0 +1,12 @@
+{
+  "name": "Zoho Desk",
+  "description": "Search, answer, assign and update customer support tickets in Zoho Desk.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://desk.zohomcp.com/mcp/message",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "helpdesk, help desk, customer support"
+}

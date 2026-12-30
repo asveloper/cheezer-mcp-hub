@@ -1,0 +1,20 @@
+{
+  "name": "ElevenLabs (data residency)",
+  "description": "Create speech and voices in ElevenLabs, for workspaces with their data in the EU, India or Singapore.",
+  "publisher": "ElevenLabs",
+  "website": "https://elevenlabs.io/",
+  "url": "https://api.{region}.residency.elevenlabs.io/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "ElevenLabs region",
+      "hint": "eu, in or sg: where your workspace keeps its data.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

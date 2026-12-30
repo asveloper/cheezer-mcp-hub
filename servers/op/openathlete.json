@@ -1,0 +1,12 @@
+{
+  "name": "OpenAthlete",
+  "description": "Plan endurance training, see your load and send workouts to a Garmin, COROS or Suunto watch.",
+  "publisher": "OpenAthlete",
+  "website": "https://docs.openathlete.org/docs/guides/ai-agents",
+  "repository": "https://github.com/openathleteorg/openathlete",
+  "url": "https://api.openathlete.org/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenAthlete. Endurance training: activities, load, zones, and workouts sent to Garmin, COROS and Suunto watches"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "facilioo",
+  "description": "Look up the tasks, contacts and documents of your property management firm in facilioo, in Germany.",
+  "publisher": "facilioo",
+  "website": "https://facilioo.de/",
+  "url": "https://mcp.facilioo.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

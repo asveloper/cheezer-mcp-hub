@@ -1,0 +1,11 @@
+{
+  "name": "Arca",
+  "description": "Search FDA guidance, warning letters, drug labels, device approvals and medical papers with sources.",
+  "publisher": "Arca",
+  "website": "https://www.arca.inc/",
+  "url": "https://app.arca.inc/api/public/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Arca Life Sciences. Free, no-key search of PubMed, FDA drug and device records and ClinicalTrials.gov, with citations.. medicine, healthcare"
+}

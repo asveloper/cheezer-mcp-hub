@@ -1,0 +1,11 @@
+{
+  "name": "Seeking Alpha",
+  "description": "Read stock ratings, news and analyses from Seeking Alpha.",
+  "publisher": "Seeking Alpha",
+  "website": "https://seekingalpha.com/",
+  "url": "https://seekingalpha.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

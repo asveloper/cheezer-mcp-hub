@@ -1,0 +1,12 @@
+{
+  "name": "BridgeApp",
+  "description": "Work with the tasks, chats, pages and projects of your team in BridgeApp.",
+  "publisher": "BridgeApp",
+  "website": "https://bridgeapp.ai/",
+  "repository": "https://github.com/MathAndMagic/bridgeapp-plugin",
+  "url": "https://mcp.bridgeapp.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BridgeApp workspace over MCP: tasks, chats, threads, pages, and projects.. project management, to-do lists, todo"
+}

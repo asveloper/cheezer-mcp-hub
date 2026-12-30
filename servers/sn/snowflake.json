@@ -1,0 +1,50 @@
+{
+  "name": "Snowflake",
+  "description": "Ask your data in Snowflake questions with the tools your company put into its MCP server there.",
+  "publisher": "Snowflake",
+  "website": "https://www.snowflake.com/",
+  "url": "https://{account}.snowflakecomputing.com/api/v2/databases/{database}/schemas/{schema}/mcp-servers/{server}",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "account",
+      "label": "Snowflake account",
+      "hint": "The first part of your account's address: myorg-myaccount in myorg-myaccount.snowflakecomputing.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "database",
+      "label": "Database",
+      "hint": "The database that holds the MCP server.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "schema",
+      "label": "Schema",
+      "hint": "The schema that holds it.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "server",
+      "label": "MCP server",
+      "hint": "Its name, as in CREATE MCP SERVER.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "Snowflake access token",
+      "hint": "A programmatic access token: in Snowsight, in your profile's settings under Authentication.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mind the Product",
+  "description": "Search articles, talks and podcasts on product management, and events and jobs.",
+  "publisher": "Mind the Product",
+  "website": "https://www.mindtheproduct.com/",
+  "repository": "https://github.com/mindtheproduct/mcp",
+  "url": "https://www.mindtheproduct.com/api/mcp/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Mind the Product. Search 15 years of Mind the Product writing, talks and podcasts, plus live events and PM jobs."
+}

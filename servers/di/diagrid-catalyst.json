@@ -1,0 +1,13 @@
+{
+  "name": "Diagrid Catalyst",
+  "description": "Build and run Dapr workflows and long-running tasks on Diagrid Catalyst.",
+  "publisher": "Diagrid",
+  "website": "https://www.diagrid.io/catalyst",
+  "repository": "https://github.com/diagridio/catalyst-ai",
+  "url": "https://mcp.cloud.r1.diagrid.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Diagrid Catalyst. Build and operate Dapr Workflows and Durable Agents on Diagrid Catalyst. Sign-in required."
+}

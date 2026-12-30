@@ -1,0 +1,12 @@
+{
+  "name": "Saber",
+  "description": "Research companies, find contacts and see whom to call when, with Saber.",
+  "publisher": "Saber",
+  "website": "https://saber.app/",
+  "repository": "https://github.com/saberapp/platform",
+  "url": "https://mcp.saber.app/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Saber. Sales intelligence — research companies, qualify prospects, and find contacts."
+}

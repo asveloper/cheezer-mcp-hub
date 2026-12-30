@@ -1,0 +1,22 @@
+{
+  "name": "SuperAnnotate",
+  "description": "Look through your labeling projects in SuperAnnotate and change labels and their status.",
+  "publisher": "SuperAnnotate",
+  "website": "https://superannotate.com/",
+  "url": "https://mcp.superannotate.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "SuperAnnotate API key",
+      "hint": "In SuperAnnotate, a team or personal API key.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

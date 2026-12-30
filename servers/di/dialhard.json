@@ -1,0 +1,12 @@
+{
+  "name": "Dialhard",
+  "description": "See what a call abroad costs, send texts and read voicemails in Dialhard.",
+  "publisher": "Dialhard",
+  "website": "https://dialhard.com/",
+  "repository": "https://github.com/dialhard/integrations",
+  "url": "https://mcp.dialhard.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dialhard. Place calls, send SMS, read voicemails and transcripts, and run AI receptionists on real numbers."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RapidSSLonline",
+  "description": "See your domains, their certificates and whether they are up at RapidSSLonline. It only reads.",
+  "publisher": "RapidSSLonline",
+  "website": "https://rapidsslonline.com/",
+  "url": "https://mcp.rapidsslonline.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

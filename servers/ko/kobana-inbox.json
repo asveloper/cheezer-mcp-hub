@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Inbox",
+  "description": "Inboxes, e-mails, AI agents, agent runs and webhooks of Kobana Autonomous Inbox.",
+  "publisher": "universokobana",
+  "website": "https://docs.inbox.kobana.com.br/",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://mcp.inbox.kobana.com.br",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

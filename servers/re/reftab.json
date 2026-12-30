@@ -1,0 +1,11 @@
+{
+  "name": "Reftab",
+  "description": "Look up the devices, tools and licenses of your company and who has them, in Reftab. It only reads.",
+  "publisher": "Reftab",
+  "website": "https://reftab.com/",
+  "url": "https://mcp.reftab.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Research",
+  "description": "Ask an Antevo research desk a question and get its written answer, every fact dated.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/research/",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/research/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "HostedScan",
+  "description": "Scan your websites, servers and networks for security holes and see which are still open.",
+  "publisher": "HostedScan",
+  "website": "https://hostedscan.com/",
+  "repository": "https://github.com/hostedscan/mcp",
+  "url": "https://api.hostedscan.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "HostedScan. Scan websites, servers, and networks for vulnerabilities and review open risks in HostedScan."
+}

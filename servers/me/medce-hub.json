@@ -1,0 +1,12 @@
+{
+  "name": "MedCE Hub",
+  "description": "Find medical conferences in the U.S. and the training each state asks of doctors. It only reads.",
+  "publisher": "MedCE Hub",
+  "website": "https://medcehub.com/",
+  "repository": "https://github.com/MedCE-hub/cme-conferences-api",
+  "url": "https://mcp.medcehub.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MedCE Hub: CME conferences. Search US CME conferences and look up CE / CME license renewal requirements by state.. medicine, healthcare"
+}

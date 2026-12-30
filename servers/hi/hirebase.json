@@ -1,0 +1,11 @@
+{
+  "name": "Hirebase",
+  "description": "Search job postings from employer career pages, match companies, and get pay and hiring insights.",
+  "publisher": "HireBase-1",
+  "website": "https://www.hirebase.org/",
+  "repository": "https://github.com/HireBase-1/hirebase-agent-plugin",
+  "url": "https://mcp.hirebase.org/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

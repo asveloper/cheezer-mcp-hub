@@ -1,0 +1,11 @@
+{
+  "name": "HookKeep",
+  "description": "Private webhook inbox: permanent endpoints that capture, search and replay requests for 60 days.",
+  "publisher": "HookKeep",
+  "website": "https://hookkeep.com/",
+  "repository": "https://github.com/hookkeep/webhook-mcp-server",
+  "url": "https://mcp.hookkeep.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

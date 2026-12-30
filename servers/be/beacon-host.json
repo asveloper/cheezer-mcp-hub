@@ -1,0 +1,11 @@
+{
+  "name": "Beacon Host",
+  "description": "Free web hosting. Publish HTML, files and sites, get a live link. No account needed.",
+  "publisher": "beacon-host",
+  "website": "https://beacon.host/",
+  "repository": "https://github.com/beacon-host/skill",
+  "url": "https://beacon.host/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

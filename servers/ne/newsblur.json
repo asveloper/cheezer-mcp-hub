@@ -1,0 +1,11 @@
+{
+  "name": "NewsBlur",
+  "description": "Read the news feeds, blogs and newsletters you follow in NewsBlur.",
+  "publisher": "NewsBlur",
+  "website": "https://newsblur.com/",
+  "url": "https://newsblur.com/mcp/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

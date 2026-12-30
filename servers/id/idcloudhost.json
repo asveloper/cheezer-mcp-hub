@@ -1,0 +1,22 @@
+{
+  "name": "IDCloudHost",
+  "description": "Create and delete cloud servers at the Indonesian host IDCloudHost and check your bills.",
+  "publisher": "IDCloudHost",
+  "website": "https://idcloudhost.com/",
+  "url": "https://mcp.idcloudhost.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "IDCloudHost API token",
+      "hint": "At console.idcloudhost.com under Access, New, API Token. Restricted opens one billing account, Global all.",
+      "secret": true,
+      "in": "header",
+      "header": "X-IDCloudHost-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

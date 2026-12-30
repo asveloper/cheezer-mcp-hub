@@ -1,0 +1,13 @@
+{
+  "name": "Sentry",
+  "description": "Search errors, traces and releases in Sentry and find out why something broke.",
+  "publisher": "Sentry",
+  "website": "https://sentry.io/",
+  "url": "https://mcp.sentry.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["sentry"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Sentry. MCP server for Sentry - error monitoring, issue tracking, and debugging for AI assistants. monitoring, observability"
+}

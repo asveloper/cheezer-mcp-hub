@@ -1,0 +1,23 @@
+{
+  "name": "Influship",
+  "description": "Find influencers who fit your brand and look into their posts with Influship.",
+  "publisher": "Influship",
+  "website": "https://docs.influship.com/",
+  "repository": "https://github.com/Influship/influship-mcp",
+  "url": "https://mcp.influship.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Influship API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Influship. Find and analyze influencers with creator search, lookalikes, profiles, posts, and transcripts."
+}

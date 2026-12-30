@@ -1,0 +1,11 @@
+{
+  "name": "Prolific API Docs",
+  "description": "Read how to set up studies and find people for them with Prolific's API.",
+  "publisher": "Prolific",
+  "website": "https://prolific.com/",
+  "url": "https://docs.prolific.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

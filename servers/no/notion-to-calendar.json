@@ -1,0 +1,11 @@
+{
+  "name": "Notion to Calendar",
+  "description": "Sync dates from Notion to iCal, Google Calendar or Outlook. Needs a paid plan.",
+  "publisher": "Notion to Calendar",
+  "website": "https://notiontocalendar.com/",
+  "url": "https://notiontocalendar.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Notion to Calendar. Sync Notion dates to iCal, Google Calendar or Outlook. Requires Notion to Calendar Premium."
+}

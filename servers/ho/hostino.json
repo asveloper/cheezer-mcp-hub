@@ -1,0 +1,11 @@
+{
+  "name": "Hostino",
+  "description": "Manage Hostino hosting, domains, DNS, SSL, WordPress, Node.js deploys, GPU, invoices and tickets.",
+  "publisher": "Hostino",
+  "website": "https://www.hostino.ai/",
+  "repository": "https://github.com/Hostino-ai/hostino-plugin",
+  "url": "https://mcp.hostino.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

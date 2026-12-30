@@ -1,0 +1,11 @@
+{
+  "name": "Sellfy",
+  "description": "Run your Sellfy store: products, discounts, orders, sales and email drafts.",
+  "publisher": "Sellfy",
+  "website": "https://sellfy.com/",
+  "repository": "https://github.com/Sellfy/sellfy-mcp",
+  "url": "https://api.sellfy.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Noise",
+  "description": "Search podcast transcripts, topics and trends; read shows, episodes and guests. Read-only, no key.",
+  "publisher": "0xan000n",
+  "website": "https://bringnoise.com/docs",
+  "repository": "https://github.com/0xan000n/noise-plugin",
+  "url": "https://api.bringnoise.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Descript",
+  "description": "Transcribe, edit, clean up and clip videos and podcasts in Descript.",
+  "publisher": "Descript",
+  "website": "https://descript.com/",
+  "url": "https://api.descript.com/v2/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Descript. Transcribe, edit, clean up, and clip videos and podcasts."
+}

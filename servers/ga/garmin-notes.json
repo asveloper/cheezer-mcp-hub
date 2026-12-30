@@ -1,0 +1,22 @@
+{
+  "name": "Garmin Notes",
+  "description": "Read the voice notes, tasks and daily reports you recorded on your Garmin watch.",
+  "publisher": "Garmin Notes",
+  "website": "https://garmin-notes.com/",
+  "url": "https://garmin-notes.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Garmin Notes API key",
+      "hint": "You can revoke access there at any time.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Garmin Notes. Read your notes and daily reports for a chosen time window with a personal read-only Bearer token."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Replyless",
+  "description": "Gmail, Outlook, Zoho Mail and IMAP. Search, read, draft and send.",
+  "publisher": "srivatsam",
+  "website": "https://www.replyless.ai/",
+  "repository": "https://github.com/srivatsam/replyless-mcp",
+  "url": "https://mcp.replyless.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

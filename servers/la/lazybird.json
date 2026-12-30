@@ -1,0 +1,13 @@
+{
+  "name": "Lazybird",
+  "description": "Turn a text into speech with a voice you describe, choose or copy from your own.",
+  "publisher": "Lazybird",
+  "website": "https://www.lazybird.app/",
+  "repository": "https://github.com/lazybirdai/lazybird-mcp",
+  "url": "https://api.lazybird.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Lazybird. Realistic AI voiceovers: generate speech, design a voice from a sentence, clone your own."
+}

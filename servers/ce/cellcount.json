@@ -1,0 +1,10 @@
+{
+  "name": "CellCount",
+  "description": "Count living and dead cells in photos from a microscope with CellCount.",
+  "publisher": "CellCount",
+  "website": "https://cellcount.ai/",
+  "url": "https://mcp.cellcount.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

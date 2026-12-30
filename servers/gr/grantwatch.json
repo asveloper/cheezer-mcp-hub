@@ -1,0 +1,11 @@
+{
+  "name": "GrantWatch",
+  "description": "Search grants and the funders behind them on GrantWatch. It only reads.",
+  "publisher": "GrantWatch",
+  "website": "https://grantwatch.com/",
+  "url": "https://mcp.grantwatch.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

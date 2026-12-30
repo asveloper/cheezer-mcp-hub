@@ -1,0 +1,11 @@
+{
+  "name": "Orkosi",
+  "description": "Build, host and run web apps and sites from your assistant. Also search, social, blog, ads, e-mail.",
+  "publisher": "Orkosi",
+  "website": "https://orkosi.com/docs/ai-agents",
+  "repository": "https://github.com/Orkosi/orkosi-gemini-extension",
+  "url": "https://orkosi.com/api/v1/public/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

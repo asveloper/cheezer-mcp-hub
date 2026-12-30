@@ -1,0 +1,12 @@
+{
+  "name": "Xurrent",
+  "description": "Keep track of the IT requests, incidents and equipment of your company in Xurrent.",
+  "publisher": "Xurrent",
+  "website": "https://xurrent.com/",
+  "url": "https://mcp.xurrent.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "monitoring, observability"
+}

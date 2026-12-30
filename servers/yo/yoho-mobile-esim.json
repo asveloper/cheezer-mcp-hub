@@ -1,0 +1,11 @@
+{
+  "name": "Yoho Mobile eSIM",
+  "description": "Travel eSIM plans with live prices from yohomobile.com: compare plans and local networks, plan multi-country trips, check if a phone supports eSIM.",
+  "publisher": "Yoho",
+  "website": "https://yohomobile.com/",
+  "repository": "https://github.com/yohomobile/yoho-mobile-mcp",
+  "url": "https://mcp.yohomobile.com/public",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

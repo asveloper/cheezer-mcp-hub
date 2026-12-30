@@ -1,0 +1,11 @@
+{
+  "name": "Saidot",
+  "description": "Keep track of the language models and assistants in your company and their risks in Saidot.",
+  "publisher": "Saidot",
+  "website": "https://saidot.ai/",
+  "url": "https://mcp.saidot.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

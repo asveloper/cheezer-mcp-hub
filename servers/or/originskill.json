@@ -1,0 +1,11 @@
+{
+  "name": "OriginSkill",
+  "description": "Look up the rules for running a company in France and work out taxes, pay and deadlines.",
+  "publisher": "OriginSkill",
+  "website": "https://originskill.ai/documentation",
+  "url": "https://api.originskill.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OriginSkill. OriginSkill : règles et calculs pour diriger une entreprise en France, avec sources officielles."
+}

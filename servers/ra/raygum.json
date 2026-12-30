@@ -1,0 +1,10 @@
+{
+  "name": "Raygum",
+  "description": "Look up music and collectible cards at Raygum, make playlists and keep your own lists.",
+  "publisher": "Raygum",
+  "website": "https://raygum.com/",
+  "url": "https://mcp.raygum.com/",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

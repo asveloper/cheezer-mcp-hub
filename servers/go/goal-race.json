@@ -1,0 +1,11 @@
+{
+  "name": "Goal Race",
+  "description": "Find trail, obstacle and HYROX-style races with no account. Sign in to save them and plan training.",
+  "publisher": "Goal Race",
+  "website": "https://www.goalrace.com/",
+  "repository": "https://github.com/goalrace/goalrace-mcp",
+  "url": "https://mcp.goalrace.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

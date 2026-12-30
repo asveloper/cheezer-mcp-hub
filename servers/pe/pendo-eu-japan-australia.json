@@ -1,0 +1,20 @@
+{
+  "name": "Pendo (EU, Japan, Australia)",
+  "description": "Look up visitors, features, guides and feedback in Pendo, for accounts in the EU, Japan or Australia.",
+  "publisher": "Pendo",
+  "website": "https://www.pendo.io/",
+  "url": "https://app.{region}.pendo.io/mcp/v0/shttp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "Pendo region",
+      "hint": "eu, jpn or au: the part after app in the address of your Pendo.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

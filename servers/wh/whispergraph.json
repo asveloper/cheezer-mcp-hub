@@ -1,0 +1,12 @@
+{
+  "name": "WhisperGraph",
+  "description": "Look up DNS, networks, owners and threats on the internet as one connected graph.",
+  "publisher": "Whisper Security",
+  "website": "https://www.whisper.security/",
+  "url": "https://mcp.whisper.security",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "WhisperGraph. Query DNS, BGP, WHOIS, GeoIP and threat intel as one internet graph. Sign in with OAuth or API key."
+}

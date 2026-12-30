@@ -1,0 +1,12 @@
+{
+  "name": "Letter AI",
+  "description": "Search sales documents, deals and call recordings in Letter AI.",
+  "publisher": "Letter AI",
+  "website": "https://letter.ai/",
+  "url": "https://api.letter.ai/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Letter AI. Search and act on Letter AI sales enablement content, deals, and call recordings."
+}

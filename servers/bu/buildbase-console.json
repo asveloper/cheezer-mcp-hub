@@ -1,0 +1,11 @@
+{
+  "name": "BuildBase Console",
+  "description": "Manage BuildBase organizations, members, content, email, workflows and settings as yourself.",
+  "publisher": "buildbase-app",
+  "website": "https://docs.buildbase.app/console/ai-agents",
+  "repository": "https://github.com/buildbase-app/mcp",
+  "url": "https://api.console.buildbase.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Corpus Law",
+  "description": "Search US law. Prepare LLC and nonprofit filings with itemized fees and founder-approved checkout.",
+  "publisher": "teakesdev",
+  "website": "https://corpuslaw.us/",
+  "repository": "https://github.com/teakesdev/corpus-agent-kit",
+  "url": "https://corpuslaw.us/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 2
+}

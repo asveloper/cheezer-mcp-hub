@@ -1,0 +1,11 @@
+{
+  "name": "Taskthread",
+  "description": "One task board for you and your AI assistants: boards, tasks, inbox, meeting notes. Claim, hand off.",
+  "publisher": "denegra-ai",
+  "website": "https://taskthread.denegra.ai/",
+  "repository": "https://github.com/denegra-ai/taskthread-mcp",
+  "url": "https://taskthread.denegra.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

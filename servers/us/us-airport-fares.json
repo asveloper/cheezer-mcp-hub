@@ -1,0 +1,43 @@
+{
+  "name": "US Airport Fares",
+  "description": "Compare fares between US airports over time and see when a drive to another airport pays off.",
+  "publisher": "gusgordon",
+  "repository": "https://github.com/gusgordon/airport-pair-history-mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "gusgordon/airport-pair-history-mcp",
+      "commit": "0b50e1be3e77fbce95c3f69103c4dfd02830263f",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "python",
+    "args": ["src/airport_pair_history_mcp/server.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 35921920
+  },
+  "tools": [
+    {
+      "name": "find_airport_markets",
+      "description": "Find DOT markets by airport code or part of a city name in this extract. Up to 12 results.",
+      "readOnly": true
+    },
+    {
+      "name": "airport_pair_history",
+      "description": "Get three historical quarters for a specific airport pair, without a passenger cutoff.",
+      "readOnly": true
+    },
+    {
+      "name": "compare_airport_pairs",
+      "description": "Rank airport pairs in both DOT markets. Compare keeping either airport with changing both. Provide a starting pair. Include each pair with at least daily_minimum passengers per day. Use zero to see…",
+      "readOnly": true
+    }
+  ]
+}

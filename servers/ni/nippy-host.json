@@ -1,0 +1,11 @@
+{
+  "name": "nippy.host",
+  "description": "Put HTML, photos or documents online as a website and see how many people visit it.",
+  "publisher": "nippy.host",
+  "website": "https://nippy.host/",
+  "url": "https://api.nippy.host/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Let Claude and ChatGPT publish real websites — iterate in previews, keep the good one."
+}

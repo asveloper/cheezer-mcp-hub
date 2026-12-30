@@ -1,0 +1,11 @@
+{
+  "name": "Nextmail",
+  "description": "AI-native email for businesses, developers, and AI agents.",
+  "publisher": "Nextmail",
+  "website": "https://nextmail.sh/agents",
+  "repository": "https://github.com/nextmailhq/mcp",
+  "url": "https://api.nextmail.sh/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

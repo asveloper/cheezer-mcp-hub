@@ -1,0 +1,23 @@
+{
+  "name": "FoxAPIs",
+  "description": "Layoff notices, Form D raises, vendor, nonprofit and contractor checks, and data tools. API key.",
+  "publisher": "OsakaSaul",
+  "website": "https://foxapis.com/",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "url": "https://foxapis.com/mcp/data",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "foxapis_api_key",
+      "label": "Fox APIs API key",
+      "hint": "Only for the data server. The free server needs no key. Get a free key (no card): foxapis.com/trial.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

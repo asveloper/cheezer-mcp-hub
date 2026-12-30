@@ -1,0 +1,11 @@
+{
+  "name": "Ramp Data",
+  "description": "Compare what more than 50,000 businesses spend on which vendors, from Ramp's data.",
+  "publisher": "Ramp",
+  "website": "https://ramp.com/",
+  "url": "https://mcp.ramp.com/ramp-data/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6
+}

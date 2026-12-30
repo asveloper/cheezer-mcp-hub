@@ -1,0 +1,11 @@
+{
+  "name": "Dishcraft",
+  "description": "Search and read community recipes, and save or post recipes to your Dishcraft account.",
+  "publisher": "lukiyh12",
+  "website": "https://trydishcraft.com/",
+  "repository": "https://github.com/lukiyh12/dishcraft-gemini-extension",
+  "url": "https://trydishcraft.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

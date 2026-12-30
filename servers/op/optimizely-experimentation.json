@@ -1,0 +1,11 @@
+{
+  "name": "Optimizely Experimentation",
+  "description": "Look into the A/B tests and feature flags of your team in Optimizely.",
+  "publisher": "Optimizely",
+  "website": "https://optimizely.com/",
+  "url": "https://exp.mcp.opal.optimizely.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

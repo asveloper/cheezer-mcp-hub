@@ -1,0 +1,12 @@
+{
+  "name": "Axonaut",
+  "description": "Look up the quotes, invoices and expenses of your small company in France in Axonaut.",
+  "publisher": "Axonaut",
+  "website": "https://axonaut.com/",
+  "url": "https://mcp.axonaut.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "accounting, bookkeeping"
+}

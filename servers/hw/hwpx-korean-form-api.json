@@ -1,0 +1,22 @@
+{
+  "name": "HWPX Korean Form API",
+  "description": "Read and fill in Korean HWP and HWPX forms and find public support programs and bids in Korea.",
+  "publisher": "Peopleasso",
+  "website": "https://hwpx.peopleasso.com/",
+  "url": "https://hwpx.peopleasso.com/mcp",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HWPX Korean Form API API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "HWPX Korean Form API. Find and fill cells in Korean HWP/HWPX forms from JSON, tick checkboxes, extract Markdown."
+}

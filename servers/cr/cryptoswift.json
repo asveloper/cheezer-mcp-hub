@@ -1,0 +1,10 @@
+{
+  "name": "CryptoSwift",
+  "description": "Send the data that EU rules ask for with crypto transfers and see your transfers in CryptoSwift.",
+  "publisher": "CryptoSwift",
+  "website": "https://cryptoswift.eu/",
+  "url": "https://mcp.cryptoswift.eu/",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

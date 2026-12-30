@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Docs",
+  "description": "Public, read-only search of the Kobana CLI documentation. No sign-in.",
+  "publisher": "universokobana",
+  "website": "https://cli.kobana.com.br/en",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://cli.kobana.com.br/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

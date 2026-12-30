@@ -1,0 +1,125 @@
+{
+  "name": "Cooklang",
+  "description": "Keep recipes in Cooklang: import them from web pages, scale them, plan meals and write shopping lists.",
+  "publisher": "Cooklang",
+  "website": "https://cooklang.org/",
+  "repository": "https://github.com/cooklang/cooklang-skills",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 21,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@cookmd/mcp",
+      "version": "0.2.5",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "cook-mcp",
+    "args": [],
+    "env": {
+      "COOK_RECIPES_DIR": "{home}"
+    },
+    "lives": true,
+    "bytes": 11870208
+  },
+  "tools": [
+    {
+      "name": "aggregate_nutrition",
+      "description": "Sum nutrition across many ingredient lines (a whole recipe). Per-item failures come back in failures[] with the item index and suggestions — fix those items and retry. Needs a cook.md login with Cook…"
+    },
+    {
+      "name": "auth_status",
+      "description": "Report login status, Cook plan and import allowance."
+    },
+    {
+      "name": "branded_lookup",
+      "description": "Look up a branded/packaged product by UPC barcode or text search. Provide exactly one of upc or q. Needs a cook.md login with Cook Basic or Pro."
+    },
+    {
+      "name": "check_category",
+      "description": "Check whether an ingredient belongs to a category slug. Needs a cook.md login with Cook Basic or Pro."
+    },
+    {
+      "name": "convert_units",
+      "description": "Convert an amount between units. Volume mass needs ingredient (density lookup). Use to debug density_unavailable failures. Needs a cook.md login with Cook Basic or Pro."
+    },
+    {
+      "name": "get_nutrition",
+      "description": "Nutrition facts for one ingredient amount (macros, micros, allergens, %DV). Errors include suggestions with close catalog names — retry with one of those on ingredient_not_found. Needs a cook.md…"
+    },
+    {
+      "name": "import_recipe",
+      "description": "Convert a recipe web page, photos, or pasted text to Cooklang with cook.md. Returns the Cooklang text; it does NOT save it. Next: check it with validate, then write_recipe to a path the user agrees…"
+    },
+    {
+      "name": "list_recipes",
+      "description": "List the .cook recipes and .menu meal plans in the recipe collection. Set kind to \"recipe\", \"menu\", \"template\" (report templates) or \"all\". Returns paths relative to the recipe root; pass them…"
+    },
+    {
+      "name": "login",
+      "description": "Log in to cook.md. Needed for nutrition tools (Cook Basic or Pro) and photo/social imports; recipe tools work without it. Returns a user_code and verification_uri — show BOTH to the user and tell…"
+    },
+    {
+      "name": "lookup_ingredient",
+      "description": "Fuzzy-search the ingredient catalog. Use to debug why get_nutrition or render_report couldn't resolve an ingredient name. Needs a cook.md login with Cook Basic or Pro."
+    },
+    {
+      "name": "pantry_depleted",
+      "description": "Pantry items at or below their low-stock threshold."
+    },
+    {
+      "name": "pantry_expiring",
+      "description": "Pantry items expiring within days (default 7). Use it to plan meals that use them up."
+    },
+    {
+      "name": "pantry_list",
+      "description": "List what's in the pantry (config/pantry.conf), by section."
+    },
+    {
+      "name": "pantry_recipes",
+      "description": "What can I cook with what's in the pantry: recipes fully covered, and partial matches with the missing ingredients."
+    },
+    {
+      "name": "pantry_update",
+      "description": "Add, update or remove pantry items in config/pantry.conf. Applied in order add → update → remove; stops at the first failure and reports what was applied."
+    },
+    {
+      "name": "read_recipe",
+      "description": "Read one recipe or meal plan: its Cooklang source plus the parsed ingredients, cookware, steps and metadata, optionally scaled."
+    },
+    {
+      "name": "reference_intakes",
+      "description": "Daily reference-intake tables (RDA/DV) for a standard: fda, eu, or uk. Needs a cook.md login with Cook Basic or Pro."
+    },
+    {
+      "name": "render_report",
+      "description": "Render a jinja report template against a .cook recipe or .menu plan. Returns {rendered, checks, resolve_failures}. Plain templates work with no login and can use aisled(ingredients)…"
+    },
+    {
+      "name": "search_recipes",
+      "description": "Search the recipe collection by words (matches names and contents) and/or a frontmatter tag. Prefer this over reading files one by one."
+    },
+    {
+      "name": "shopping_list",
+      "description": "Build a shopping list from recipes and/or .menu plans: merges duplicate ingredients, follows recipe references, groups by config/aisle.conf and subtracts config/pantry.conf."
+    },
+    {
+      "name": "validate",
+      "description": "Check Cooklang for errors: a file, a folder, unsaved content, or (no arguments) the whole collection. Reports parse errors/warnings and recipe references that don't resolve; when validating a folder…"
+    },
+    {
+      "name": "write_config",
+      "description": "Save config/aisle.conf (store aisles for shopping lists), config/pantry.conf (pantry stock; creates it if missing) or a jinja report template under reports/ or config/reports/ (path ending .jinja…"
+    },
+    {
+      "name": "write_menu",
+      "description": "Save a .menu meal plan. Reference only recipes that exist, as @./path/to/Recipe{N%servings} (path from list_recipes, no extension); every reference is checked and the plan is NOT saved if one doesn't…"
+    },
+    {
+      "name": "write_recipe",
+      "description": "Save a .cook recipe in the recipe collection. The content is validated first and NOT saved if it has errors (pass force: true to override). Metadata must be YAML frontmatter; lines are always…"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Pubble",
+  "description": "Run live questions, polls, live blogs and chats for your audience in Pubble.",
+  "publisher": "Pubble",
+  "website": "https://www.pubble.io/",
+  "url": "https://www.pubble.io/api/v2/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pubble. Real-time audience engagement for newsrooms and events: live Q&A, polls, liveblogs, chat."
+}

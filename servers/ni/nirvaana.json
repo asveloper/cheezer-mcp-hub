@@ -1,0 +1,10 @@
+{
+  "name": "Nirvaana",
+  "description": "Build a world with facts and promises that every agent in it follows.",
+  "publisher": "Nirvaana-AI-INC",
+  "repository": "https://github.com/Nirvaana-AI-INC/nirvaana-claude-plugin",
+  "url": "https://nirvaana.ai/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

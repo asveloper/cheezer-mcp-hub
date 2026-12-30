@@ -1,0 +1,11 @@
+{
+  "name": "Bitsight",
+  "description": "Ask about security ratings, vendor risk, findings and threats in Bitsight.",
+  "publisher": "Bitsight",
+  "website": "https://www.bitsight.com/",
+  "url": "https://mcp.bitsighttech.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Pi Security",
+  "description": "Find weaknesses that recur in your code and fix them with Pi.",
+  "publisher": "Pi Security",
+  "website": "https://pi.security/",
+  "url": "https://mcp.pi.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

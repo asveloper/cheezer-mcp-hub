@@ -1,0 +1,11 @@
+{
+  "name": "GetItDone",
+  "description": "Task management: list, create, update and archive tasks, with rich context.",
+  "publisher": "DevinoSolutions",
+  "website": "https://nowgetitdone.com/docs/connecting-ai-assistants",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.nowgetitdone.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

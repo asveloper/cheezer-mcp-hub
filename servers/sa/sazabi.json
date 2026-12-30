@@ -1,0 +1,13 @@
+{
+  "name": "Sazabi",
+  "description": "Search production logs and find the cause of reliability and security problems.",
+  "publisher": "Sazabi",
+  "website": "https://sazabi.com/",
+  "repository": "https://github.com/sazabi/plugin",
+  "url": "https://mcp.sazabi.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0
+}

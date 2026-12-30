@@ -1,0 +1,10 @@
+{
+  "name": "Connfig",
+  "description": "Find companies in Turkey with their contact data and write to them by email with Connfig.",
+  "publisher": "Connfig",
+  "website": "https://connfig.com/",
+  "url": "https://mcp.connfig.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

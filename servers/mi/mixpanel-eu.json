@@ -1,0 +1,11 @@
+{
+  "name": "Mixpanel EU",
+  "description": "Analyze events, funnels, retention and experiments in Mixpanel, for projects in the EU.",
+  "publisher": "Mixpanel",
+  "website": "https://mixpanel.com/",
+  "url": "https://mcp-eu.mixpanel.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

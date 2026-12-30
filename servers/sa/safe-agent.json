@@ -1,0 +1,39 @@
+{
+  "name": "Safe Agent",
+  "description": "Rates the rights of an API key from a list you write (never the key itself) and checks code for safe repeats.",
+  "publisher": "naoanao",
+  "repository": "https://github.com/naoanao/safe-agent-mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "safe-agent-mcp",
+      "version": "0.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "safe-agent-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 68677632
+  },
+  "tools": [
+    {
+      "name": "audit_api_keys",
+      "title": "Audit Api Keys",
+      "description": "Audit API keys for over-privilege using permission *descriptions* only. Pass entries like {\"name\": \"stripe-main\", \"service\": \"Stripe\", \"scopes\": [\"charges:write\", \"refunds:write\"]}. NEVER pass actual…"
+    },
+    {
+      "name": "check_idempotency_pattern",
+      "title": "Check Idempotency Pattern",
+      "description": "Check a code snippet for the signals that stop duplicate execution. Paste the function that performs the side effect (sending, charging, writing). Returns which guard signals are present, which are…"
+    },
+    {
+      "name": "explain_guard_pattern",
+      "title": "Explain Guard Pattern",
+      "description": "Explain one production guard pattern: what failure it prevents and its minimal shape. Known patterns: idempotency_key, approval_gate, outbox, key_inventory, circuit_breaker, signed_approval_link."
+    }
+  ]
+}

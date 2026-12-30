@@ -1,0 +1,12 @@
+{
+  "name": "Lukka Market Data",
+  "description": "Get prices, trades, volumes and order books of digital assets from Lukka.",
+  "publisher": "Lukka",
+  "website": "https://lukka.tech/",
+  "url": "https://pricing.mcp.lukka.tech",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Lukka Pricing & Market Data MCP. Institutional digital asset prices, OHLCV, VWAP, market cap, order books and spot/derivative trades."
+}

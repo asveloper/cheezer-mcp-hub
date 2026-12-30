@@ -1,0 +1,12 @@
+{
+  "name": "CRYPTYX",
+  "description": "Analyze moves of crypto prices and test your own trading ideas on past data with CRYPTYX.",
+  "publisher": "CRYPTYX",
+  "website": "https://cryptyx.ai/",
+  "url": "https://mcp.cryptyx.ai/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["cryptyx"],
+  "reviewed": true,
+  "searchText": "CRYPTYX — Digital Asset Intelligence. Institutional-grade quant intelligence for digital assets."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Brouky",
+  "description": "Look up investors, startups and funding rounds and check pitch decks.",
+  "publisher": "Brouky",
+  "website": "https://brouky.tech/developers",
+  "repository": "https://github.com/matyasbroukal/brouky-claude-plugin",
+  "url": "https://api.brouky.tech/functions/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Brouky. VC and startup database: investors, startups, funding rounds, AI VC Finder and pitch deck analysis."
+}

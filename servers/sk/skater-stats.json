@@ -1,0 +1,11 @@
+{
+  "name": "Skater Stats",
+  "description": "Look up figure skating results, skaters and full score sheets.",
+  "publisher": "Skater Stats",
+  "website": "https://skater-stats.com/",
+  "url": "https://skater-stats.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Skater Stats. Figure skating results: skaters, competitions, placements and full score breakdowns."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Sendify",
+  "description": "Work with the parcels and freight your company sends through Sendify, made for Sweden.",
+  "publisher": "Sendify",
+  "website": "https://sendify.com/",
+  "url": "https://mcp.sendify.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

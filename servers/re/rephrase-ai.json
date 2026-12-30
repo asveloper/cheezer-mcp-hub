@@ -1,0 +1,11 @@
+{
+  "name": "Rephrase AI",
+  "description": "Rewrite text in the tone you want, with the meaning kept, using your Rephrase AI account.",
+  "publisher": "Rephrase AI",
+  "website": "https://www.rephraseai.com/",
+  "repository": "https://github.com/rephraseai/gemini-cli-extension",
+  "url": "https://www.rephraseai.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

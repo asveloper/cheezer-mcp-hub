@@ -1,0 +1,12 @@
+{
+  "name": "Cinevva Game Creator",
+  "description": "Edit a game in Cinevva: change its files, add free models and see the result.",
+  "publisher": "Cinevva",
+  "website": "https://cinevva.com/create",
+  "repository": "https://github.com/cinevva-engine/mcp",
+  "url": "https://api.cinevva.com/create/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cinevva Game Creator. Drive a live Cinevva game session: edit game files, import CC0 assets, preview changes."
+}

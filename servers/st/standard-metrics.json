@@ -1,0 +1,11 @@
+{
+  "name": "Standard Metrics",
+  "description": "See the figures of the startups in your fund in Standard Metrics.",
+  "publisher": "Standard Metrics",
+  "website": "https://standardmetrics.io/",
+  "url": "https://mcp.standardmetrics.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

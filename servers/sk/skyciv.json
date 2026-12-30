@@ -1,0 +1,11 @@
+{
+  "name": "SkyCiv",
+  "description": "Work out the loads and strength of beams, frames and other building parts in SkyCiv.",
+  "publisher": "SkyCiv",
+  "website": "https://skyciv.com/",
+  "url": "https://mcp.skyciv.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

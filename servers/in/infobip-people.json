@@ -1,0 +1,25 @@
+{
+  "name": "Infobip People",
+  "description": "Manage the contacts your company writes to from its Infobip account.",
+  "publisher": "Infobip",
+  "website": "https://infobip.com/",
+  "repository": "https://github.com/infobip/mcp",
+  "url": "https://mcp.infobip.com/people",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Infobip People API key",
+      "hint": "Infobip API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "App {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Infobip MCP server for omnichannel communication and messaging. SMS, RCS, WhatsApp, Viber and more."
+}

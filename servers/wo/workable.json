@@ -1,0 +1,12 @@
+{
+  "name": "Workable",
+  "description": "Look up and manage jobs, candidates, employees and time off in Workable.",
+  "publisher": "Workable",
+  "website": "https://www.workable.com/",
+  "url": "https://mcp.workable.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "HR, human resources. recruiting, hiring, careers"
+}

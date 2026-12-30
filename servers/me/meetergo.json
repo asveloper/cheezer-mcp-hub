@@ -1,0 +1,13 @@
+{
+  "name": "meetergo",
+  "description": "Book and move meetings and manage contacts in meetergo.",
+  "publisher": "meetergo",
+  "website": "https://developer.meetergo.com/",
+  "repository": "https://github.com/meetergo/meetergo-mcp-server",
+  "url": "https://mcp.meetergo.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "meetergo. Book and reschedule meetings, manage contacts, and set up meetergo's website assistant."
+}

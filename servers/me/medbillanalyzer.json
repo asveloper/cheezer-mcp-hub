@@ -1,0 +1,10 @@
+{
+  "name": "MedBillAnalyzer",
+  "description": "Check a medical bill against your insurer's Explanation of Benefits (EOB) and see where they disagree. Free scan; $10 per bill unlocks every finding, a dispute letter and a phone script.",
+  "publisher": "RMKCapital",
+  "repository": "https://github.com/RMKCapital/medbillanalyzer-plugin",
+  "url": "https://app.medbillanalyzer.com/mcp/apps",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

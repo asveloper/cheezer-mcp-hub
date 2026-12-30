@@ -1,0 +1,12 @@
+{
+  "name": "SoSoValue",
+  "description": "Research US stocks, Bitcoin fund flows, crypto prices and market news with SoSoValue.",
+  "publisher": "SoSoValue",
+  "website": "https://sosovalue.com/developer",
+  "url": "https://mcp.sosovalue.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "SoSoValue. Research US stocks, spot Bitcoin ETF flows, crypto prices and market news with SoSoValue."
+}

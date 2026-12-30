@@ -1,0 +1,10 @@
+{
+  "name": "CxPlanner",
+  "description": "Plan tests and checklists for a new building and see what is left to do in CxPlanner.",
+  "publisher": "CxPlanner",
+  "website": "https://cxplanner.com/",
+  "url": "https://mcp.cxplanner.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

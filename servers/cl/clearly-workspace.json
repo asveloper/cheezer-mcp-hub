@@ -1,0 +1,11 @@
+{
+  "name": "Clearly Workspace",
+  "description": "Remember decisions, track tasks and pick up the last handoff, across all your AI agents.",
+  "publisher": "clearly-sh",
+  "website": "https://www.clearly.sh/",
+  "repository": "https://github.com/clearly-sh/clearly-plugin",
+  "url": "https://relay.clearly.sh/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

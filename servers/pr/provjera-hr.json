@@ -1,0 +1,24 @@
+{
+  "name": "provjera.hr",
+  "description": "Look up companies in Croatia: register entry, figures, court notices and public money they got.",
+  "publisher": "provjera.hr",
+  "website": "https://provjera.hr/api-i-podaci",
+  "repository": "https://github.com/provjeraHR/provjera-hr-mcp",
+  "url": "https://provjera.hr/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "provjera.hr API key",
+      "hint": "Free key: provjera.hr/api-i-podaci/kljuc.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "provjera.hr. Croatian company data: registry, financials, licences, concessions, court notices, subsidies."
+}

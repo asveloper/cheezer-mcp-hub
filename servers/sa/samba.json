@@ -1,0 +1,11 @@
+{
+  "name": "Samba",
+  "description": "Ask about your tour bookings, payments, balances due and departures.",
+  "publisher": "Samba",
+  "website": "https://www.sambahq.com/",
+  "repository": "https://github.com/sambahq/samba-mcp",
+  "url": "https://mcp.sambahq.com",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 1
+}

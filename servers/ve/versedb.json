@@ -1,0 +1,11 @@
+{
+  "name": "VerseDB",
+  "description": "Search comics, creators and characters and manage your collection in VerseDB.",
+  "publisher": "VerseDB",
+  "website": "https://versedb.com/",
+  "url": "https://versedb.com/mcp/api",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Comic book database — search comics, creators, characters, and manage your collection."
+}

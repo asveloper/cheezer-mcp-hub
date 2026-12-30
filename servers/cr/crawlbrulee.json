@@ -1,0 +1,10 @@
+{
+  "name": "Crawlbrulee",
+  "description": "EU-native web scraping. one call turns any url into clean markdown, screenshots, metadata and links, or just the values you name by CSS selector, processed fully in the EU.",
+  "publisher": "Crawlbrulee",
+  "repository": "https://github.com/crawlbrulee/crawlbrulee-skills",
+  "url": "https://api.crawlbrulee.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

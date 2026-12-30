@@ -1,0 +1,23 @@
+{
+  "name": "Asin.dev",
+  "description": "Look up Amazon products, their offers and price history and watch prices.",
+  "publisher": "Asin.dev",
+  "website": "https://www.asin.dev/",
+  "url": "https://www.asin.dev/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Asin.dev API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["asin"],
+  "reviewed": true,
+  "searchText": "Asin. Track Amazon prices and products with a scheduled watchlist, price history, offers and alerts."
+}

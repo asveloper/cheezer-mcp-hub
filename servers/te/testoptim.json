@@ -1,0 +1,12 @@
+{
+  "name": "TestOptim",
+  "description": "Have TestOptim try out your web app and read the bugs it found, with the steps to repeat them.",
+  "publisher": "TestOptim",
+  "website": "https://www.testoptim.com/",
+  "repository": "https://github.com/TestOptim-AI/testoptim-mcp",
+  "url": "https://api.testoptim.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TestOptim. Run AI QA test runs on your web app and read the bugs they find, with steps to reproduce."
+}

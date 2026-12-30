@@ -1,0 +1,11 @@
+{
+  "name": "Tripsora",
+  "description": "Get travel data for your business from Tripsora: flights, hotels, tours and transfers.",
+  "publisher": "Tripsora",
+  "website": "https://agent.tripsora.com/",
+  "url": "https://agent.tripsora.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tripsora Travel. Travel data for businesses: flights, hotels, tours, walks, dining, transfers and an AI trip planner.. travel, booking, trips"
+}

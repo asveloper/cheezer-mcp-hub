@@ -1,0 +1,11 @@
+{
+  "name": "Vidyard",
+  "description": "Look after the videos, players and campaigns of your team in Vidyard.",
+  "publisher": "Vidyard",
+  "website": "https://vidyard.com/",
+  "url": "https://vidyard-mcp.gw.prod1.vidyard.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

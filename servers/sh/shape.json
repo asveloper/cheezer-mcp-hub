@@ -1,0 +1,11 @@
+{
+  "name": "Shape",
+  "description": "Plan your training for running, cycling or triathlon in Shape and look at your workouts and load.",
+  "publisher": "Shape",
+  "website": "https://shapecalendar.com/",
+  "url": "https://shapecalendar.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Shape. Training calendar, workouts and health data from Garmin, Wahoo, Polar, Apple Health and more"
+}

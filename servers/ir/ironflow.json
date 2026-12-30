@@ -1,0 +1,12 @@
+{
+  "name": "Ironflow",
+  "description": "Look up trades, liquidations and what traders earned on the crypto exchange Hyperliquid.",
+  "publisher": "Ironflow",
+  "website": "https://ironflow.sh/",
+  "repository": "https://github.com/ironflowsh/mcp",
+  "url": "https://mcp.ironflow.sh/data",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Ironflow: Hyperliquid data. Hyperliquid liquidations, wallets, funding and SQL from Ironflow's own nodes. No key to start."
+}

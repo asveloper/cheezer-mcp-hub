@@ -1,0 +1,11 @@
+{
+  "name": "Nodary",
+  "description": "Read, write and link the docs, tables, diagrams and boards of your team in Nodary.",
+  "publisher": "Nodary",
+  "website": "https://nodary.ai/",
+  "url": "https://nodary.ai/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nodary. Linked team workspace: AI agents read and write docs, wikis, sheets, diagrams, boards and reviews."
+}

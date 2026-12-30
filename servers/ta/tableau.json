@@ -1,0 +1,11 @@
+{
+  "name": "Tableau",
+  "description": "Ask about the data, views and workbooks on your Tableau Cloud site.",
+  "publisher": "Salesforce",
+  "website": "https://www.tableau.com/",
+  "url": "https://mcp.tableau.com",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

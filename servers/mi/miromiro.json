@@ -1,0 +1,13 @@
+{
+  "name": "MiroMiro",
+  "description": "Get the colors, fonts, icons and code of any website you like with MiroMiro.",
+  "publisher": "MiroMiro",
+  "website": "https://miromiro.app/",
+  "repository": "https://github.com/SoraiaBarroso/miromiro-mcp",
+  "url": "https://miromiro.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MiroMiro. Turn any live website into brand colors, fonts, design tokens, SVGs, Lottie and paste-ready code."
+}

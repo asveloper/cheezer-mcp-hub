@@ -1,0 +1,11 @@
+{
+  "name": "Mogi",
+  "description": "Let Mogi find jobs for you and apply to them.",
+  "publisher": "MobiusEngine",
+  "website": "https://jobagent.mobiusengine.ai/docs",
+  "url": "https://jobagent-api.mobiusengine.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Mogi by MobiusEngine. Mogi is an AI auto-apply tool that applies to jobs for you."
+}

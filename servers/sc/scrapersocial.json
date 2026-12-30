@@ -1,0 +1,21 @@
+{
+  "name": "ScraperSocial",
+  "description": "Profiles, posts, comments, search and transcripts from 32 platforms including TikTok, Instagram, LinkedIn, YouTube, X and Reddit (231 endpoints). Set SCRAPERSOCIAL_KEY (25 free credits at.",
+  "publisher": "nikhonit",
+  "repository": "https://github.com/nikhonit/social-media-api-skills",
+  "url": "https://mcp.scrapersocial.com",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "scrapersocial_key",
+      "label": "Scrapersocial key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 4
+}

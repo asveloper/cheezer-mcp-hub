@@ -1,0 +1,11 @@
+{
+  "name": "Magic Hands",
+  "description": "Let your AI see your screen, click, type and run commands on your own Windows, Mac or Linux PC.",
+  "publisher": "Getmagichands",
+  "website": "https://getmagichands.github.io/",
+  "repository": "https://github.com/Getmagichands/magic-hands",
+  "url": "https://magic-hands-public-mcp.vercel.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

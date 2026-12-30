@@ -1,0 +1,12 @@
+{
+  "name": "Datakoot Federal Register",
+  "description": "Search the rules, notices and executive orders in the U.S. Federal Register.",
+  "publisher": "Datakoot",
+  "website": "https://datakoot.com/regulatory-intel",
+  "repository": "https://github.com/datakoot/regulatory-intel-mcp",
+  "url": "https://regulatory.datakoot.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Regulatory Intel MCP. US Federal Register for AI agents: rules, notices, executive orders, agency lookup. No keys."
+}

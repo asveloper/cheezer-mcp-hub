@@ -1,0 +1,11 @@
+{
+  "name": "Stridee",
+  "description": "See the health and training data of your watch or ring, such as Garmin, Apple Watch or Oura.",
+  "publisher": "Stridee",
+  "website": "https://stridee.com/ai",
+  "url": "https://api.stridee.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Stridee. Connect your smartwatch or ring (Garmin, Apple Watch, Oura, WHOOP…) to Claude or ChatGPT."
+}

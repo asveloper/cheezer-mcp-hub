@@ -1,0 +1,13 @@
+{
+  "name": "Bynn",
+  "description": "Check whether a PDF or a photo of a document was changed or made up.",
+  "publisher": "Bynn",
+  "website": "https://docs.bynn.com/",
+  "repository": "https://github.com/Bynn-Intelligence/skills",
+  "url": "https://mcp.bynn.com",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Bynn. Document fraud detection for manipulated, fake and AI-generated PDF and image documents."
+}

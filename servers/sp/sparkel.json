@@ -1,0 +1,11 @@
+{
+  "name": "Sparkel",
+  "description": "Read building plans and 3D models and count what they hold with Sparkel.",
+  "publisher": "Sparkel",
+  "website": "https://sparkel.ai/",
+  "url": "https://mcp.sparkel.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Sparkel. Quantity takeoff from PDF drawings and BIM/IFC: room areas, symbol counts, roof zones."
+}

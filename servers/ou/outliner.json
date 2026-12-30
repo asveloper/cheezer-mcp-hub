@@ -1,0 +1,10 @@
+{
+  "name": "Outliner",
+  "description": "Read and change your Apple notes, mail, calendar and reminders through the Mac app Outliner.",
+  "publisher": "Outliner",
+  "website": "https://outliner.app/",
+  "url": "https://mcp.outliner.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

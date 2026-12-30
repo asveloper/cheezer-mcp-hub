@@ -1,0 +1,12 @@
+{
+  "name": "Meelion",
+  "description": "Look up Brazilian interest rates and compare fixed income investments.",
+  "publisher": "Meelion",
+  "website": "https://meelion.com/",
+  "repository": "https://github.com/Meelion-com/meelion-mcp",
+  "url": "https://mcp.meelion.com/",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Meelion MCP. Brazilian fixed income & financial data for AI. Selic, CDI, IPCA, CDB/LCI/LCA rankings, FX rates."
+}

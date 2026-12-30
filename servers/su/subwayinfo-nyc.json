@@ -1,0 +1,10 @@
+{
+  "name": "SubwayInfo.nyc",
+  "description": "See when the next subway, bus or ferry comes in New York, what is disturbed and how to go.",
+  "publisher": "SubwayInfo.nyc",
+  "website": "https://subwayinfo.nyc/",
+  "url": "https://subwayinfo.nyc/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true
+}

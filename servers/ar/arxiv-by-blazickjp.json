@@ -1,0 +1,104 @@
+{
+  "name": "arXiv by blazickjp",
+  "description": "Search the papers on arXiv, read them in full and see what cites them.",
+  "publisher": "blazickjp",
+  "repository": "https://github.com/blazickjp/arxiv-mcp-server",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 3367,
+  "excludeTools": ["semantic_search", "reindex"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "arxiv-mcp-server",
+      "version": "0.8.4",
+      "before": "2026-12-30T00:00:00.000Z",
+      "extras": ["pdf"]
+    },
+    "command": "arxiv-mcp-server",
+    "args": ["--storage-path", "{home}/papers"],
+    "env": {},
+    "lives": false,
+    "bytes": 325144576
+  },
+  "tools": [
+    {
+      "name": "search_papers",
+      "description": "Search arXiv by query with optional categories, date range, sort, and pagination. Query: prefer quoted phrases; ti:/au:/abs:/cat:; AND/OR/ANDNOT. Unprefixed terms match title+abstract (not authors)…",
+      "readOnly": true
+    },
+    {
+      "name": "download_paper",
+      "description": "Download a paper from arXiv and return its text content. Tries the HTML version first for clean extraction; falls back to PDF conversion if HTML is unavailable. Stores the paper locally. Returned…"
+    },
+    {
+      "name": "list_papers",
+      "description": "List all papers that have been downloaded and stored locally via download_paper. Returns id, title, authors, published, and arxiv_version/versioned_id from local metadata — no live re-fetch. Set…",
+      "readOnly": true
+    },
+    {
+      "name": "read_paper",
+      "description": "Read the text content of a paper that was previously downloaded via download_paper. Returns the paper in markdown format, bounded to roughly 12,000 characters by default so one call cannot return an…",
+      "readOnly": true
+    },
+    {
+      "name": "get_abstract",
+      "description": "Fetch abstract and metadata by arXiv ID without downloading the paper. Use before download_paper to assess relevance. Returns title, authors, abstract, categories, published date, and PDF URL. After…",
+      "readOnly": true
+    },
+    {
+      "name": "citation_graph",
+      "description": "Return papers citing an arXiv paper and papers that it references using Semantic Scholar's citation graph. Results are bounded (default 50) to stay within the unauthenticated quota. Graphs are cached…",
+      "readOnly": true
+    },
+    {
+      "name": "export_citations",
+      "description": "Export BibTeX citations for one or more arXiv papers using authoritative arXiv metadata (title, authors, year, primary category), never model-generated fields. Version suffixes (e.g. '2401.12345v2')…",
+      "readOnly": true
+    },
+    {
+      "name": "watch_topic",
+      "description": "Save or update a persistent research topic watch. When checked via check_alerts, returns only papers published since the last check — acting as a standing alert for new work on a topic. New watches…"
+    },
+    {
+      "name": "check_alerts",
+      "description": "Check all saved topic watches for newly published papers since the last check. Omitting the topic parameter runs ALL saved watches and returns new papers for each. Passing a topic string checks only…"
+    },
+    {
+      "name": "list_watches",
+      "description": "List all saved topic watches without checking for new papers. Returns each watch's topic, categories, last_checked timestamp, and other stored fields. Does not update last_checked — use this to…",
+      "readOnly": true
+    },
+    {
+      "name": "unwatch_topic",
+      "description": "Delete a saved topic watch by exact topic string. The topic must match the stored watch_topic value exactly. Returns a clear not-found error if no matching watch exists. Use list_watches to inspect…"
+    },
+    {
+      "name": "get_paper_latex",
+      "description": "Download, safely process, cache, and return bounded original LaTeX source. Use section tools for targeted reading."
+    },
+    {
+      "name": "list_paper_latex_sections",
+      "description": "Return a compact outline of headings from original LaTeX source."
+    },
+    {
+      "name": "get_paper_latex_section",
+      "description": "Return one bounded LaTeX section by outline ID or title (whitespace/case normalized; macros expanded)."
+    },
+    {
+      "name": "get_paper_outline",
+      "description": "Return a paginated heading outline for a downloaded paper (markdown). Stable hierarchical section IDs; use read_paper_section to fetch one.",
+      "readOnly": true
+    },
+    {
+      "name": "read_paper_section",
+      "description": "Return one bounded markdown section by outline ID (or unique title). Does not include sibling or parent sections.",
+      "readOnly": true
+    },
+    {
+      "name": "search_paper_text",
+      "description": "Search a downloaded paper for bounded matching passages with section/source offsets. Suppresses high-overlap near-duplicates and prefers section-diverse hits. Lightweight substring search; no Torch.",
+      "readOnly": true
+    }
+  ]
+}

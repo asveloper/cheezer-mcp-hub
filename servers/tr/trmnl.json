@@ -1,0 +1,11 @@
+{
+  "name": "TRMNL",
+  "description": "Run your TRMNL ePaper (e-ink) displays: devices, playlists and new screens.",
+  "publisher": "usetrmnl",
+  "website": "https://trmnl.com/",
+  "repository": "https://github.com/usetrmnl/trmnl-agent-skills",
+  "url": "https://trmnl.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 30
+}

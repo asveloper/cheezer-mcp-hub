@@ -1,0 +1,12 @@
+{
+  "name": "Tavern Finder",
+  "description": "Find board game and role-playing events and places to play near you on Tavern Finder.",
+  "publisher": "Tavern Finder",
+  "website": "https://tavernfinder.com/",
+  "repository": "https://github.com/bmachado86/tavernfinder",
+  "url": "https://mcp.tavernfinder.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Tavern Finder. Find tabletop events, venues, and games. RSVP, register, create events via personal token."
+}

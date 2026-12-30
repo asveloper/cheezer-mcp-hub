@@ -1,0 +1,12 @@
+{
+  "name": "Shipday",
+  "description": "Manage local delivery orders, drivers and reports in Shipday.",
+  "publisher": "Shipday",
+  "website": "https://www.shipday.com/",
+  "url": "https://api.shipday.com/v2/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Shipday. Manage Shipday orders, drivers, driver earnings, reports from your AI assistants."
+}

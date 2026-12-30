@@ -1,0 +1,12 @@
+{
+  "name": "Winnr",
+  "description": "Buy domains, set up mailboxes and warm them up for your sales emails with Winnr.",
+  "publisher": "Winnr",
+  "website": "https://winnr.app/",
+  "repository": "https://github.com/winnr-app/winnr-mcp",
+  "url": "https://mcp.winnr.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Winnr. Cold email infrastructure: buy domains, create SMTP mailboxes, set DNS, run warming, read mail."
+}

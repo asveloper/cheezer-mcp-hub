@@ -1,0 +1,11 @@
+{
+  "name": "SonarQube Cloud",
+  "description": "Read the bugs and security holes that SonarQube Cloud found in your code and check new code.",
+  "publisher": "Sonar",
+  "website": "https://www.sonarsource.com/products/sonarqube/cloud/",
+  "url": "https://api.sonarcloud.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

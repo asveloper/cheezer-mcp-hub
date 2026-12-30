@@ -1,0 +1,11 @@
+{
+  "name": "Mintlify EU",
+  "description": "Search, edit and publish the pages of your Mintlify documentation, for accounts in the EU.",
+  "publisher": "Mintlify",
+  "website": "https://mintlify.com/",
+  "url": "https://mcp.eu.mintlify.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

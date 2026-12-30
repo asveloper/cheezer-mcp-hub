@@ -1,0 +1,10 @@
+{
+  "name": "Juice",
+  "description": "Turn a brief into the design of a website, web app or phone screen with the model Juice-1.",
+  "publisher": "Juice",
+  "website": "https://tryjuice.ai/",
+  "url": "https://api.tryjuice.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

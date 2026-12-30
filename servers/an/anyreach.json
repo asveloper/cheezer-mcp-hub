@@ -1,0 +1,12 @@
+{
+  "name": "Anyreach",
+  "description": "Build assistants that answer calls, web chats and email in Anyreach.",
+  "publisher": "Anyreach",
+  "website": "https://anyreach.ai/",
+  "url": "https://api.anyreach.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Anyreach. Build AI agents that handle calls, web chats, and email — and automate everything around them."
+}

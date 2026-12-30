@@ -1,0 +1,11 @@
+{
+  "name": "TrueInterview",
+  "description": "Interview prep by company and round, plus job search and application prep, in your own agent.",
+  "publisher": "kevin-2023-code",
+  "website": "https://trueinterview.io/agent",
+  "repository": "https://github.com/kevin-2023-code/job-agent",
+  "url": "https://trueinterview.io/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 214
+}

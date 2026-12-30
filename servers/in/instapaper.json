@@ -1,0 +1,11 @@
+{
+  "name": "Instapaper",
+  "description": "Save articles for later and find what you saved in Instapaper.",
+  "publisher": "Instapaper",
+  "website": "https://instapaper.com/",
+  "url": "https://mcp.instapaper.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,12 @@
+{
+  "name": "RouteAnyDay",
+  "description": "Search flights, hotels, tours and the cheapest days to travel worldwide, with links to book.",
+  "publisher": "RouteAnyDay",
+  "website": "https://routeanyday.com/",
+  "repository": "https://github.com/routeanyday/travel",
+  "url": "https://routeanyday.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RouteAnyDay Travel Search. Free real-time flights, hotels, tours & travel eSIM search with booking links. No API key.. travel, booking, trips"
+}

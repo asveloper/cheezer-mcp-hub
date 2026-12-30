@@ -1,0 +1,10 @@
+{
+  "name": "LUXY",
+  "description": "Get the price of a ride with a driver in U.S. cities from LUXY. It only reads.",
+  "publisher": "LUXY",
+  "website": "https://luxyride.com/",
+  "url": "https://mcp.luxyride.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true
+}

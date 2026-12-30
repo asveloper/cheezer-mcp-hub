@@ -1,0 +1,11 @@
+{
+  "name": "Dashboard Icons",
+  "description": "Find icons of apps and services for the start page of your home server.",
+  "publisher": "Dashboard Icons",
+  "website": "https://dashboardicons.com/",
+  "url": "https://dashboardicons.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

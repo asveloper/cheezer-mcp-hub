@@ -1,0 +1,12 @@
+{
+  "name": "USAspending by 1102tools",
+  "description": "See what the U.S. government spends, on which contracts and grants, and who gets the money.",
+  "publisher": "1102tools",
+  "website": "https://1102tools.com/",
+  "repository": "https://github.com/1102tools-dev/federal-contracting-mcps",
+  "url": "https://usaspending.1102tools.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "USASpending.gov. USAspending.gov contracts, grants, loans, subawards, recipients, agencies, and federal accounts."
+}

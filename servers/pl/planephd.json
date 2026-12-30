@@ -1,0 +1,10 @@
+{
+  "name": "PlanePHD",
+  "description": "Compare models of private planes and look one up by its number on PlanePHD.",
+  "publisher": "PlanePHD",
+  "website": "https://planephd.com/",
+  "url": "https://mcp.planephd.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

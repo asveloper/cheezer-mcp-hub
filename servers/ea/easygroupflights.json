@@ -1,0 +1,12 @@
+{
+  "name": "EasyGroupFlights",
+  "description": "Ask for the price of flights for groups of 10 or more people at EasyGroupFlights.",
+  "publisher": "EasyGroupFlights",
+  "website": "https://easygroupflights.com/",
+  "repository": "https://github.com/codeblockssk/easygroupflights-mcp",
+  "url": "https://mcp.easygroupflights.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "easygroupflights. Group flight quotes for parties of 10 or more passengers.. travel, booking, trips"
+}

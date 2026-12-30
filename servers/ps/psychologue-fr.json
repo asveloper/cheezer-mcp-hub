@@ -1,0 +1,11 @@
+{
+  "name": "Psychologue.fr",
+  "description": "Find a psychologist in France, near you or online, and write to yours on Psychologue.fr.",
+  "publisher": "Psychologue.fr",
+  "website": "https://psychologue.fr/",
+  "url": "https://mcp.psychologue.fr/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

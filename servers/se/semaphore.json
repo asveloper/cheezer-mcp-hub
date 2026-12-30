@@ -1,0 +1,11 @@
+{
+  "name": "Semaphore",
+  "description": "See how the builds and tests of your code run in Semaphore.",
+  "publisher": "Semaphore",
+  "website": "https://semaphoreci.com/",
+  "url": "https://mcp.semaphoreci.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

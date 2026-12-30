@@ -1,0 +1,11 @@
+{
+  "name": "DiscoLike",
+  "description": "Find the companies and people that fit your ICP, with verified emails, across 87M+ companies.",
+  "publisher": "DiscoLike",
+  "website": "https://discolike.com/agents/",
+  "repository": "https://github.com/discolike/discolike-skills",
+  "url": "https://api.discolike.com/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 6
+}

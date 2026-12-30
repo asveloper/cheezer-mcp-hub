@@ -1,0 +1,10 @@
+{
+  "name": "Adm Cloud",
+  "description": "Ask about the data of your company in Adm Cloud, an ERP in Spanish.",
+  "publisher": "Adm Cloud",
+  "website": "https://admcloud.net/",
+  "url": "https://mcp.admcloud.net/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

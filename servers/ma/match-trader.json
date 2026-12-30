@@ -1,0 +1,11 @@
+{
+  "name": "Match-Trader",
+  "description": "Work with Match-Trader, the trading platform that brokers offer to their customers.",
+  "publisher": "Match-Trader",
+  "website": "https://match-trader.com/",
+  "url": "https://mcp.match-trader.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

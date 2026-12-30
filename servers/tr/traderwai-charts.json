@@ -1,0 +1,11 @@
+{
+  "name": "TraderWAI Charts",
+  "description": "Read-only market charts, OHLC, backtests and a view of your connected broker accounts.",
+  "publisher": "leonardo-mazzitelli",
+  "website": "https://traderwai.com/",
+  "repository": "https://github.com/leonardo-mazzitelli/traderwai-charts",
+  "url": "https://mcp.traderwai.com/charts/v2",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

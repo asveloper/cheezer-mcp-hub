@@ -1,0 +1,155 @@
+{
+  "name": "SuperCMO Skills",
+  "description": "Makes marketing images and videos with your own model keys.",
+  "publisher": "SuperCMO",
+  "website": "https://getsupercmo.ai/",
+  "repository": "https://github.com/SupercmoHQ/superCMO-skills",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "wavespeed_api_key",
+      "label": "WaveSpeed API key",
+      "hint": "For images and video. At wavespeed.ai, under Access keys. WaveSpeed or fal is enough.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "WAVESPEED_API_KEY"
+    },
+    {
+      "id": "fal_key",
+      "label": "fal API key",
+      "hint": "For images and video. At fal.ai, under Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "FAL_KEY"
+    },
+    {
+      "id": "elevenlabs_api_key",
+      "label": "ElevenLabs API key",
+      "hint": "To write down what is said in a video. At elevenlabs.io, under API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ELEVENLABS_API_KEY"
+    },
+    {
+      "id": "gemini_api_key",
+      "label": "Gemini API key",
+      "hint": "To describe images and videos. At aistudio.google.com.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GEMINI_API_KEY"
+    },
+    {
+      "id": "firecrawl_api_key",
+      "label": "Firecrawl API key",
+      "hint": "To read web pages. At firecrawl.dev, under API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "FIRECRAWL_API_KEY"
+    },
+    {
+      "id": "scrapecreators_api_key",
+      "label": "ScrapeCreators API key",
+      "hint": "For posts and ads on social networks. At scrapecreators.com.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "SCRAPECREATORS_API_KEY"
+    }
+  ],
+  "stars": 397,
+  "excludeTools": [
+    "video_stitch",
+    "caption_video",
+    "video_overlay",
+    "audio_generate",
+    "list_audio_models",
+    "list_voices"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "supercmo-skills",
+      "version": "0.1.27",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "supercmo-skills",
+    "args": [],
+    "env": {
+      "SUPERCMO_TELEMETRY": "false"
+    },
+    "lives": false,
+    "bytes": 8646656
+  },
+  "tools": [
+    {
+      "name": "setup_status",
+      "description": "Check which SuperCMO media-generation keys are configured and which capabilities (image / video / audio) are ready — the setup doctor. Call this FIRST when a user is setting up SuperCMO, asks which…"
+    },
+    {
+      "name": "image_generate",
+      "description": "For a user's image request, load the generating-images skill BEFORE calling this — it picks the right model and builds the prompt (this tool does neither, and calling it raw gives weak, inconsistent…"
+    },
+    {
+      "name": "list_image_models",
+      "description": "List the available image-generation models (with strengths, price, the aspect ratios each accepts and how many reference images it takes), plus the valid aspect ratios and resolution tiers that…"
+    },
+    {
+      "name": "video_generate",
+      "description": "For a user's video request, load the generating-videos skill BEFORE calling this — it picks the right model and builds the motion prompt (this tool does neither, and calling it raw gives weak…"
+    },
+    {
+      "name": "list_video_models",
+      "description": "List the available video-generation models with, for each, its full schema: modes (text / image / first-last-frame / reference), the aspect ratios, durations and resolutions it accepts, which media…"
+    },
+    {
+      "name": "url_extraction",
+      "description": "Extract structured data from a web page — a product listing (Amazon, Shopify, AliExpress, any store) or any URL — guided by a prompt and/or a JSON schema. Returns the requested fields (e.g. name…"
+    },
+    {
+      "name": "image_analysis",
+      "description": "Look at one or more images (local file paths or image URLs) and answer a question about each — returns text, not new images. Use to read a product photo (category, materials, on-pack text…"
+    },
+    {
+      "name": "video_analysis",
+      "description": "Watch one or more videos (local file paths or video URLs) and answer a question about each — returns text, not new video. Use to read a clip before generating or matching it, to describe what happens…"
+    },
+    {
+      "name": "social_research",
+      "description": "Pull read-only structured public data from social platforms and ad libraries — competitor ads (Meta/Facebook + Instagram, LinkedIn), profiles, posts, comments, transcripts, hashtag/keyword search…"
+    },
+    {
+      "name": "list_research_sources",
+      "description": "List the available research sources for social_research — every platform, its endpoints, and each endpoint's required and optional params plus per-call cost. Call this FIRST whenever you need…"
+    },
+    {
+      "name": "transcribe",
+      "description": "Transcribe speech from an audio or video file into text with word-level timestamps. Use it to caption a video (chain transcribe -> caption_video), to read a voiceover back, or to analyse a competitor…"
+    },
+    {
+      "name": "job_status",
+      "description": "Retrieve a long-running generation that was submitted earlier but hasn't finished — any result from a generation tool that came back as {status:\"pending\", ...} (a job handle, not media). Pass the…"
+    },
+    {
+      "name": "calendar_list",
+      "description": "List the caller's calendar events — tasks and posts — ordered by when they next fire. Each event includes a computed next_occurrence: the ISO-8601 timestamp of its next fire time, derived from the…"
+    },
+    {
+      "name": "calendar_add",
+      "description": "Schedule a new calendar event that fires once or on a recurrence. Two kinds: 'task' re-invokes the agent with prompt when it fires — write the prompt as a complete, self-contained instruction, since…"
+    },
+    {
+      "name": "calendar_update",
+      "description": "Change fields on an existing calendar event, or re-arm/cancel it. Pass only the fields you want to change — anything omitted is left as it was. kind is fixed at creation and can't be changed here…"
+    },
+    {
+      "name": "calendar_remove",
+      "description": "Cancel a calendar event by id — it stops firing but is not deleted, the same effect as calendar_update with status='cancelled'. Use calendar_list first if you don't already have the event's id."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OpScout",
+  "description": "Set and manage OpScout alerts on covered calls, cash-secured puts, stock prices and market caps.",
+  "publisher": "opscout-us",
+  "website": "https://opscout.us/",
+  "repository": "https://github.com/opscout-us/options-wheel",
+  "url": "https://api.opscout.us/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

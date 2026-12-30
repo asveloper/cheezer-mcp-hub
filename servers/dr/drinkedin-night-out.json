@@ -1,0 +1,11 @@
+{
+  "name": "DrinkedIn Night Out",
+  "description": "Plans walkable 2-4 stop nights out between officially validated venues. No sign-in.",
+  "publisher": "haim-barad",
+  "website": "https://drinkedin.net/docs/night-out",
+  "repository": "https://github.com/haim-barad/drinkedin-night-out",
+  "url": "https://ai.drinkedin.net/mcp/night-out",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 1
+}

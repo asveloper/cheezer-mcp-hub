@@ -1,0 +1,12 @@
+{
+  "name": "GMAT México",
+  "description": "Look up GMAT scores, fees and exam rules for Latin America and try practice questions.",
+  "publisher": "GMAT.mx",
+  "website": "https://gmat.mx/api/",
+  "repository": "https://github.com/elvispaul7/gmat-mx-api",
+  "url": "https://api.gmat.mx/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GMAT MX. Official GMAT Focus percentiles, GMAC fees for Latin America, exam rules and practice questions"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Applyra",
+  "description": "App Store Optimization data: keyword ranks, scores, competitors, charts.",
+  "publisher": "Applyra",
+  "website": "https://www.applyra.io/",
+  "repository": "https://github.com/applyra-io/mcp-server",
+  "url": "https://www.applyra.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

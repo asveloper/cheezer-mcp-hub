@@ -1,0 +1,12 @@
+{
+  "name": "Eventify",
+  "description": "Manage events, attendees, sessions, speakers and sponsors in Eventify.",
+  "publisher": "Eventify",
+  "website": "https://eventify.io/",
+  "url": "https://amcp.eventify.io/api/v2/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Eventify MCP server — manage events, attendees, sessions, speakers, sponsors, and analytics."
+}

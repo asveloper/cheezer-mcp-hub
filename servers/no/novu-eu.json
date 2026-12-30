@@ -1,0 +1,11 @@
+{
+  "name": "Novu EU",
+  "description": "Build and manage notification workflows in Novu, for accounts in the EU.",
+  "publisher": "Novu",
+  "website": "https://novu.co/",
+  "url": "https://eu.mcp.novu.co/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Upstash",
+  "description": "Redis, QStash, Workflow, Vector, Search, Box and Blob, with OAuth.",
+  "publisher": "Upstash",
+  "website": "https://upstash.com/",
+  "repository": "https://github.com/upstash/skills",
+  "url": "https://mcp.upstash.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 39
+}

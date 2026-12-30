@@ -1,0 +1,21 @@
+{
+  "name": "Cardwish",
+  "description": "Graded trading-card market data: search cards, read live listings, sold-price history and market stats, and manage price alerts across eBay, Catawiki, MySlabs, Goldin, Fanatics and Alt.",
+  "publisher": "tiberiu-sevio",
+  "repository": "https://github.com/tiberiu-sevio/cardwish-gemini-extension",
+  "url": "https://mcp.cardwish.cc/",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "cardwish_api_key",
+      "label": "Cardwish API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

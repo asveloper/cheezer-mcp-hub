@@ -1,0 +1,13 @@
+{
+  "name": "Cello",
+  "description": "Start and manage a referral or partner program with Cello.",
+  "publisher": "Cello",
+  "website": "https://cello.so/",
+  "repository": "https://github.com/getcello/cello-mcp",
+  "url": "https://mcp.cello.so/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Cello. Cello MCP server to launch and manage your Referral and Partner program"
+}

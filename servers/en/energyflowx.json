@@ -1,0 +1,10 @@
+{
+  "name": "EnergyFlowX",
+  "description": "Engineering calculations for fluids, air and pipework from the EnergyFlowX engines: thermophysical properties for 29 fluids checked against published reference data, HVAC process chains.",
+  "publisher": "pjazdzyk",
+  "repository": "https://github.com/pjazdzyk/energy-flow-x-mcp",
+  "url": "https://energyflowx.com/energy-flow-x/mcp/members",
+  "category": "science",
+  "signIn": ["oauth"],
+  "stars": 1
+}

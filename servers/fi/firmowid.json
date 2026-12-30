@@ -1,0 +1,12 @@
+{
+  "name": "Firmowid",
+  "description": "Write KSeF invoices in Poland, match payments to them and see what a project earns.",
+  "publisher": "Firmowid",
+  "website": "https://firmowid.pl/",
+  "repository": "https://github.com/Alergeek-Ventures/firmowid",
+  "url": "https://firmowid.pl/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Firmowid. Polish KSeF e-invoicing, bank payment matching, time tracking and project profit for companies."
+}

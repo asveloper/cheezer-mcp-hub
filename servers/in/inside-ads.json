@@ -1,0 +1,11 @@
+{
+  "name": "Inside Ads",
+  "description": "Estimate reach and cost of ads in Telegram channels and run campaigns with Inside Ads.",
+  "publisher": "Inside Ads",
+  "website": "https://inside.ad/",
+  "url": "https://app.inside.ad/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Inside Ads. Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns."
+}

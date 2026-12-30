@@ -1,0 +1,13 @@
+{
+  "name": "Coupler.io",
+  "description": "Analyze business data gathered from hundreds of sources through your Coupler.io data flows.",
+  "publisher": "Coupler.io",
+  "website": "https://coupler.io/",
+  "url": "https://mcp.coupler.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "aliases": ["coupler-io"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Coupler.io remote MCP server"
+}

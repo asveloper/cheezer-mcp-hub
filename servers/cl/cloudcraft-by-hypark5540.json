@@ -1,0 +1,83 @@
+{
+  "name": "Cloudcraft by hypark5540",
+  "description": "Read, make and change the cloud diagrams in your Cloudcraft account.",
+  "publisher": "hypark5540",
+  "repository": "https://github.com/hypark5540/cloudcraft-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "cloudcraft_api_key",
+      "label": "Cloudcraft API key",
+      "hint": "In Cloudcraft, under User settings, API keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "CLOUDCRAFT_API_KEY"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["delete_blueprint", "export_blueprint_image", "export_blueprint_budget"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "cloudcraft-mcp",
+      "version": "0.1.8",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "cloudcraft-mcp",
+    "args": [],
+    "env": {
+      "CLOUDCRAFT_ENABLE_WRITES": "true"
+    },
+    "lives": false,
+    "bytes": 32669696
+  },
+  "tools": [
+    {
+      "name": "whoami",
+      "description": "Return the Cloudcraft user profile for the current API key. Useful as a sanity check after configuring a new key.",
+      "readOnly": true
+    },
+    {
+      "name": "list_blueprints",
+      "description": "List every Cloudcraft blueprint (diagram) in the authenticated account. Returns a compact summary per blueprint (id, name, tags, updatedAt). Use :func:get_blueprint afterwards to pull the full node /…",
+      "readOnly": true
+    },
+    {
+      "name": "get_blueprint",
+      "description": "Fetch the full blueprint payload (nodes, edges, groups, layout). Args: blueprint_id: Blueprint UUID from :func:list_blueprints.",
+      "readOnly": true
+    },
+    {
+      "name": "create_blueprint",
+      "description": "Create a new Cloudcraft blueprint. Args: name: Display name for the new blueprint. data: Full blueprint payload (nodes, edges, groups, surfaces, text, icons, connectors, theme, projection, etc.). See…"
+    },
+    {
+      "name": "update_blueprint",
+      "description": "Replace the full data payload of an existing blueprint. Args: blueprint_id: Blueprint UUID. data: Full blueprint payload (same shape as :func:create_blueprint)."
+    },
+    {
+      "name": "list_teams",
+      "description": "List the teams linked to the Cloudcraft account (id, name, members).",
+      "readOnly": true
+    },
+    {
+      "name": "list_aws_accounts",
+      "description": "List AWS accounts registered with Cloudcraft for live-scan snapshots.",
+      "readOnly": true
+    },
+    {
+      "name": "snapshot_aws",
+      "description": "Scan one AWS region into a blueprint JSON via Cloudcraft live-scan."
+    },
+    {
+      "name": "list_azure_accounts",
+      "description": "List Azure accounts registered with Cloudcraft for live-scan snapshots.",
+      "readOnly": true
+    },
+    {
+      "name": "snapshot_azure",
+      "description": "Scan one Azure region into a blueprint JSON via Cloudcraft live-scan."
+    }
+  ]
+}

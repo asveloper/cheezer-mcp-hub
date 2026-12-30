@@ -1,0 +1,11 @@
+{
+  "name": "Peloton",
+  "description": "Find workouts on Peloton, get a training plan and put classes into your schedule.",
+  "publisher": "Peloton",
+  "website": "https://onepeloton.com/",
+  "url": "https://mcp.onepeloton.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

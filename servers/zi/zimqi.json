@@ -1,0 +1,23 @@
+{
+  "name": "ZimQi",
+  "description": "Manage multi-site crews, rosters, check-ins and timesheets in ZimQi.",
+  "publisher": "ZimQi",
+  "website": "https://zimqi.com.au/integrations",
+  "repository": "https://github.com/zimqi/zimqi-gemini-extension",
+  "url": "https://zimqi.com.au/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "zimqi_api_key",
+      "label": "Zim Qi API key",
+      "hint": "Your ZimQi API key, from ZimQi Integrations & API (zimqi.com.au/integrations).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

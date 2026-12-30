@@ -1,0 +1,12 @@
+{
+  "name": "xrpldashboard",
+  "description": "See what happens on the XRP Ledger: large transfers, pools, tokens and votes. It only reads.",
+  "publisher": "xrpldashboard",
+  "website": "https://xrpldashboard.com/connect#connect-in-60-seconds",
+  "repository": "https://github.com/Enkryptedx/xrpldashboard",
+  "url": "https://mcp.xrpldashboard.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

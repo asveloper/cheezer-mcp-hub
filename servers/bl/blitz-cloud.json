@@ -1,0 +1,12 @@
+{
+  "name": "blitz.cloud",
+  "description": "Host apps and databases in the EU on blitz.cloud.",
+  "publisher": "blitz.cloud",
+  "website": "https://blitz.cloud/docs/ai-assistants/",
+  "repository": "https://github.com/blitzworks-io/blitz-cloud-mcp",
+  "url": "https://mcp.blitz.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "blitz.cloud. Host apps in the EU from your assistant: App Store, Docker, GitHub, code without GitHub, databases."
+}

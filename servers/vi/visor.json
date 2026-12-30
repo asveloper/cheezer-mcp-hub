@@ -1,0 +1,11 @@
+{
+  "name": "Visor",
+  "description": "Search cars for sale at U.S. dealers with price statistics and VIN lookup.",
+  "publisher": "Visor",
+  "website": "https://api.visor.vin/",
+  "url": "https://mcp.visor.vin/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Visor. Search US vehicle listings from dealer sites, with price stats, VIN lookup, and dealer profiles."
+}

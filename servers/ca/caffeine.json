@@ -1,0 +1,11 @@
+{
+  "name": "Caffeine",
+  "description": "Describe an app or website and have Caffeine build, publish and host it.",
+  "publisher": "Caffeine Labs",
+  "website": "https://caffeine.ai/",
+  "url": "https://mcp.caffeine.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

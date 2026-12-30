@@ -1,0 +1,11 @@
+{
+  "name": "Interviewer Agent by Nova (CIVAI)",
+  "description": "Hold structured interviews and collect the answers.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/interviewer-agent",
+  "repository": "https://github.com/civai-technologies/interviewer-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/interviewer-agent",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

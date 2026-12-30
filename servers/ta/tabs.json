@@ -1,0 +1,11 @@
+{
+  "name": "Tabs",
+  "description": "Manage customer contracts, invoices, payments and revenue in Tabs.",
+  "publisher": "Tabs",
+  "website": "https://tabs.com/",
+  "url": "https://integrators.prod.api.tabsplatform.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

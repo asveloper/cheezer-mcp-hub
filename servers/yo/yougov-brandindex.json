@@ -1,0 +1,11 @@
+{
+  "name": "YouGov BrandIndex",
+  "description": "See what people in 56 markets think of your brand and its rivals, in YouGov BrandIndex.",
+  "publisher": "YouGov",
+  "website": "https://brandindex.com/",
+  "url": "https://mcp.brandindex.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

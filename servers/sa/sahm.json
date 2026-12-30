@@ -1,0 +1,11 @@
+{
+  "name": "Sahm",
+  "description": "See your Saudi and U.S. shares at the broker Sahm in Saudi Arabia and look up prices.",
+  "publisher": "Sahm Capital",
+  "website": "https://sahmcapital.com/",
+  "url": "https://mcp.sahmcapital.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

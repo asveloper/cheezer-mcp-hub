@@ -1,0 +1,10 @@
+{
+  "name": "Wlan",
+  "description": "Wlan Studio connects your assistant to authorized writing styles, drafts, and bounded rewrite requests in Wlan, your collaborative writing studio.",
+  "publisher": "bolablg",
+  "repository": "https://github.com/bolablg/skills",
+  "url": "https://wlan.iyanju.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

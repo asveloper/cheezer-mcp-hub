@@ -1,0 +1,11 @@
+{
+  "name": "Day AI",
+  "description": "Look up everything known about your prospects and customers in the Day AI CRM.",
+  "publisher": "Day AI",
+  "website": "https://day.ai/",
+  "url": "https://day.ai/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Flagram",
+  "description": "Find Telegram, VK and Max channels for your ads by topic, place and price in Flagram.",
+  "publisher": "Flagram",
+  "website": "https://flagram.com/",
+  "url": "https://mcp.flagram.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Flagram API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Flagram. Ad marketplace: search Telegram/VK/Max channels by topic, geo, price; reach, ER, CPV stats."
+}

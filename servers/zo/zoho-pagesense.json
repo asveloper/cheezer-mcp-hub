@@ -1,0 +1,11 @@
+{
+  "name": "Zoho PageSense",
+  "description": "Analyze website visits, heatmaps and experiments in Zoho PageSense.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://pagesense.zohomcp.com/mcp/message",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

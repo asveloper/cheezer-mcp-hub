@@ -1,0 +1,11 @@
+{
+  "name": "QRSteward",
+  "description": "Manage many printed QR codes: bulk creation, editable destinations and scan reports by campaign.",
+  "publisher": "QRSteward",
+  "website": "https://qrsteward.com/",
+  "repository": "https://github.com/qrsteward/qr-code-mcp-server",
+  "url": "https://mcp.qrsteward.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

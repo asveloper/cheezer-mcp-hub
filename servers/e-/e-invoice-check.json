@@ -1,0 +1,65 @@
+{
+  "name": "E-Invoice Check",
+  "description": "Check German, Polish and Slovak e-invoices: totals, tax groups, IBAN and the required fields.",
+  "publisher": "GodParticle72774",
+  "repository": "https://github.com/GodParticle72774/compliance-agent-skills",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["einvoice_batch_audit"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "gp-einvoice-mcp",
+      "version": "1.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "gp-einvoice-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 2420736
+  },
+  "tools": [
+    {
+      "name": "einvoice_extract_pdf",
+      "description": "Read one hybrid PDF. Optional xml_base64 contains sensitive invoice data. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "einvoice_validate",
+      "description": "Preflight a local path, XML string or base64 PDF against selected invoice rules. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "einvoice_check_totals",
+      "description": "Reconcile monetary totals and VAT groups. Deltas are declared minus expected cents. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "einvoice_check_identifiers",
+      "description": "Check IBAN and Leitweg checksums and VAT and BIC formats locally. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "einvoice_de_mandate_check",
+      "description": "Evaluate German invoice duties by supply date. Use decimal strings for EUR and group turnover for an Organschaft. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "einvoice_pl_ksef_fa3_validate",
+      "description": "Validate inline Poland KSeF FA(3) XML or JSON payload, NIP mod-11 checksums, and totals. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "einvoice_sk_peppol_2027_validate",
+      "description": "Validate inline Slovakia Peppol BIS Billing 3.0 XML or JSON payload and line tie-outs. (Free)",
+      "readOnly": true
+    },
+    {
+      "name": "einvoice_eu_2027_dispatch",
+      "description": "Dispatch inline EU 2027 e-invoice checks for DE, PL, SK, and deferred ES VeriFactu. (Free)",
+      "readOnly": true
+    }
+  ]
+}

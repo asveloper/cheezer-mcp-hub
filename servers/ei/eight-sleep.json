@@ -1,0 +1,11 @@
+{
+  "name": "Eight Sleep",
+  "description": "See your sleep scores, sleep stages and heart rate and check your Pod.",
+  "publisher": "Eight Sleep",
+  "website": "https://www.eightsleep.com/",
+  "url": "https://public-api.8slp.net/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

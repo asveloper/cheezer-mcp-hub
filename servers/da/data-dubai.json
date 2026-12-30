@@ -1,0 +1,12 @@
+{
+  "name": "Data Dubai",
+  "description": "Look up prices, sales, rents and yields of homes in Dubai from official records in Data Dubai.",
+  "publisher": "Data Dubai",
+  "website": "https://datadubai.ae/",
+  "repository": "https://github.com/datadubai/dubai-real-estate-dld",
+  "url": "https://mcp.datadubai.ae/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Data Dubai — Dubai real estate statistics. Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions."
+}

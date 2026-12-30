@@ -1,0 +1,11 @@
+{
+  "name": "InvoiceXML",
+  "description": "Create, validate, convert & extract compliant e-invoices (UBL, Factur-X, ZUGFeRD, XRechnung)",
+  "publisher": "InvoiceXML",
+  "website": "https://www.invoicexml.com/",
+  "repository": "https://github.com/InvoiceXML/invoicexml-mcp",
+  "url": "https://mcp.invoicexml.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 5
+}

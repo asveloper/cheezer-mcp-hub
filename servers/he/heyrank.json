@@ -1,0 +1,11 @@
+{
+  "name": "HeyRank",
+  "description": "SEO agent for your site: Search Console queries and pages, fix lists and content calendar.",
+  "publisher": "audiencon-labs",
+  "website": "https://www.heyrank.app/",
+  "repository": "https://github.com/audiencon-labs/heyrank-mcp",
+  "url": "https://www.heyrank.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

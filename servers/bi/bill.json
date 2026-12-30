@@ -1,0 +1,12 @@
+{
+  "name": "BILL",
+  "description": "Work with bills, invoices, payments and expenses in your BILL account.",
+  "publisher": "BILL",
+  "website": "https://www.bill.com/",
+  "url": "https://gateway.prod.bill.com/ai-mcp-server/v1",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "accounting, bookkeeping"
+}

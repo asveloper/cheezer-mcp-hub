@@ -1,0 +1,13 @@
+{
+  "name": "Microsoft Learn",
+  "description": "Search Microsoft's official docs and code samples for Azure, .NET, Windows, Microsoft 365 and more.",
+  "publisher": "Microsoft",
+  "website": "https://learn.microsoft.com/en-us/",
+  "url": "https://learn.microsoft.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "aliases": ["microsoft-learn"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Microsoft Learn MCP. Official Microsoft Learn MCP Server – real-time, trusted docs & code samples for AI and LLMs."
+}

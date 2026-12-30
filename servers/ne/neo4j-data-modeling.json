@@ -1,0 +1,107 @@
+{
+  "name": "Neo4j Data Modeling",
+  "description": "Design a graph data model, check it, draw it and get the Cypher that loads your data into Neo4j.",
+  "publisher": "Neo4j",
+  "website": "https://neo4j.com/",
+  "repository": "https://github.com/neo4j-contrib/mcp-neo4j",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "stars": 1000,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-neo4j-data-modeling",
+      "version": "0.8.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-neo4j-data-modeling",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 72142848
+  },
+  "tools": [
+    {
+      "name": "validate_node",
+      "title": "Validate Node",
+      "description": "Validate a single node. Returns True if the node is valid, otherwise raises a ValueError. If return_validated is True, returns the validated node. Accepts either a Node object or a JSON string of the…"
+    },
+    {
+      "name": "validate_relationship",
+      "title": "Validate Relationship",
+      "description": "Validate a single relationship. Returns True if the relationship is valid, otherwise raises a ValueError. If return_validated is True, returns the validated relationship. Accepts either a…"
+    },
+    {
+      "name": "validate_data_model",
+      "title": "Validate Data Model",
+      "description": "Validate the entire data model. Returns True if the data model is valid, otherwise raises a ValueError. If return_validated is True, returns the validated data model. Accepts either a DataModel…"
+    },
+    {
+      "name": "load_from_arrows_json",
+      "title": "Load From Arrows Json",
+      "description": "Load a data model from the Arrows web application format. Returns a data model as a JSON string."
+    },
+    {
+      "name": "export_to_arrows_json",
+      "title": "Export To Arrows Json",
+      "description": "Export the data model to the Arrows web application format. Returns a JSON string. This should be presented to the user as an artifact if possible. Accepts either a DataModel object or a JSON string…"
+    },
+    {
+      "name": "get_mermaid_config_str",
+      "title": "Get Mermaid Config Str",
+      "description": "Get the Mermaid configuration string for the data model. This may be visualized in Claude Desktop and other applications with Mermaid support. Accepts either a DataModel object or a JSON string of…"
+    },
+    {
+      "name": "get_node_cypher_ingest_query",
+      "title": "Get Node Cypher Ingest Query",
+      "description": "Get the Cypher query to ingest a list of Node records into a Neo4j database. This should be used to ingest data into a Neo4j database. This is a parameterized Cypher query that takes a list of…"
+    },
+    {
+      "name": "get_relationship_cypher_ingest_query",
+      "title": "Get Relationship Cypher Ingest Query",
+      "description": "Get the Cypher query to ingest a list of Relationship records into a Neo4j database. This should be used to ingest data into a Neo4j database. This is a parameterized Cypher query that takes a list…"
+    },
+    {
+      "name": "get_constraints_cypher_queries",
+      "title": "Get Constraints Cypher Queries",
+      "description": "Get the Cypher queries to create constraints on the data model. This creates range indexes on the key properties of the nodes and relationships and enforces uniqueness and existence of the key…"
+    },
+    {
+      "name": "get_example_data_model",
+      "title": "Get Example Data Model",
+      "description": "Get an example graph data model from the available templates. Returns a DataModel object and the Mermaid visualization configuration for the example graph data model."
+    },
+    {
+      "name": "list_example_data_models",
+      "title": "List Example Data Models",
+      "description": "List all available example data models with descriptions. Returns a dictionary with example names and their descriptions."
+    },
+    {
+      "name": "load_from_owl_turtle",
+      "title": "Load From Owl Turtle",
+      "description": "Load a data model from an OWL Turtle string. This process is lossy and some components of the ontology may be lost in the data model schema. Returns a DataModel object."
+    },
+    {
+      "name": "export_to_owl_turtle",
+      "title": "Export To Owl Turtle",
+      "description": "Export a data model to an OWL Turtle string. This process is lossy since OWL does not support properties on relationships. Returns a string representation of the data model in OWL Turtle format…"
+    },
+    {
+      "name": "export_to_pydantic_models",
+      "title": "Export To Pydantic Models",
+      "description": "Export a data model to Pydantic models. Returns a string representation of the Pydantic models for the data model as a Python file. Accepts either a DataModel object or a JSON string of the DataModel…"
+    },
+    {
+      "name": "export_to_neo4j_graphrag_pkg_schema",
+      "title": "Export To Neo4J Graphrag Pkg Schema",
+      "description": "Export a data model to a Neo4j Graphrag Python Package schema. Returns a dictionary containing the Neo4j Graphrag Python Package schema. Accepts either a DataModel object or a JSON string of the…"
+    },
+    {
+      "name": "load_from_neo4j_graphrag_pkg_schema",
+      "title": "Load From Neo4J Graphrag Pkg Schema",
+      "description": "Load a data model from a Neo4j Graphrag Python Package schema. Returns a DataModel object. Accepts a Neo4j Graphrag Python Package schema dictionary."
+    }
+  ]
+}

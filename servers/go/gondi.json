@@ -1,0 +1,12 @@
+{
+  "name": "GONDI",
+  "description": "Look up prices, bids, sales and loans of NFTs on the marketplace GONDI.",
+  "publisher": "GONDI",
+  "website": "https://www.gondi.xyz/",
+  "repository": "https://github.com/gondixyz/mcp",
+  "url": "https://api.gondi.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GONDI. GONDI NFT marketplace: live prices, bids, listings, sales, lending and borrowing data for AI agents."
+}

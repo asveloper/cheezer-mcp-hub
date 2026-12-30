@@ -1,0 +1,22 @@
+{
+  "name": "Klisten ActionCheck",
+  "description": "Check proposed actions against existing policies. Never executes actions. Customer key required.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-actioncheck-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/actioncheck",
+  "category": "security",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_actioncheck_api_key",
+      "label": "Action Check API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["actioncheck_check"]
+}

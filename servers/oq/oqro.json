@@ -1,0 +1,12 @@
+{
+  "name": "Oqro",
+  "description": "Follow insider, Congress, 13F and federal contract filings for U.S. stocks.",
+  "publisher": "Oqro",
+  "website": "https://oqro.io/",
+  "repository": "https://github.com/LdwS123/oqro-mcp",
+  "url": "https://oqro.io/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Free insider, Congress, 13F and federal contract filings for US stocks, each linked to its source."
+}

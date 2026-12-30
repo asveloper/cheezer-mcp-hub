@@ -1,0 +1,12 @@
+{
+  "name": "Birch",
+  "description": "Manage the rules that run your ads on Meta, Google and TikTok in Birch.",
+  "publisher": "Birch",
+  "website": "https://bir.ch/",
+  "url": "https://mcp.bir.ch/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Manage Birch ad automation rules across Meta, Google, TikTok and more"
+}

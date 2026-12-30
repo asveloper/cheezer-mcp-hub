@@ -1,0 +1,10 @@
+{
+  "name": "TimeTick",
+  "description": "Test your CSMS with TimeTick simulators, or your real charger against TimeTick's CSMS, over OCPP 1.6, 2.0.1 and 2.1.",
+  "publisher": "TimeTick",
+  "repository": "https://github.com/TimeTickIO/timetick-plugin",
+  "url": "https://mcp.timetick.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

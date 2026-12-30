@@ -1,0 +1,11 @@
+{
+  "name": "EasyWeek Business",
+  "description": "Manage an EasyWeek business from AI: bookings, availability, customers, services, orders, messaging.",
+  "publisher": "EasyWeek",
+  "website": "https://easyweek.io/",
+  "repository": "https://github.com/easyweek/easyweek-mcp",
+  "url": "https://mcp.easyweek.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

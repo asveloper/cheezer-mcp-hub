@@ -1,0 +1,10 @@
+{
+  "name": "Short Video Analytics",
+  "description": "Analyze Reels retention, video hooks, outliers and creator benchmarks via Apify. Paid runs.",
+  "publisher": "batumcakar-code",
+  "repository": "https://github.com/batumcakar-code/short-video-analytics-mcp",
+  "url": "https://mcp.apify.com?tools=batumcakar/youtube-video-dna-analyzer,batumcakar/video-competitor-intelligence,batumcakar/viral-video-outlier-finder,batumcakar/video-hook-checker,batumcakar/reels-retention-analyzer",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

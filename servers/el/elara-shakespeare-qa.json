@@ -1,0 +1,11 @@
+{
+  "name": "Elara Shakespeare QA",
+  "description": "Writing review that checks a rewrite against its source for changed dates, numbers and claims.",
+  "publisher": "kgomotsok177-max",
+  "website": "https://write.elara-cortex.com/",
+  "repository": "https://github.com/kgomotsok177-max/elara-writer-qa",
+  "url": "https://write.elara-cortex.com/_api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

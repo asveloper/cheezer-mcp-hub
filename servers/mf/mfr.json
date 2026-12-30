@@ -1,0 +1,10 @@
+{
+  "name": "mfr",
+  "description": "Plan the jobs of your mobile technicians in mfr, software for field service.",
+  "publisher": "mfr",
+  "website": "https://mobilefieldreport.com/",
+  "url": "https://mcp.mobilefieldreport.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

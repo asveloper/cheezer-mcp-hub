@@ -1,0 +1,24 @@
+{
+  "name": "FraudLabs Pro",
+  "description": "Screen orders and users for fraud with FraudLabs Pro.",
+  "publisher": "FraudLabs Pro",
+  "website": "https://fraudlabspro.com/",
+  "repository": "https://github.com/fraudlabspro/mcp-fraudlabspro",
+  "url": "https://mcp.fraudlabspro.com/",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FraudLabs Pro API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Fraud Prevention MCP server using FraudLabs Pro API."
+}

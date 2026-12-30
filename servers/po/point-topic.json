@@ -1,0 +1,13 @@
+{
+  "name": "Point Topic",
+  "description": "Look up who provides broadband in the UK and over which networks, in Point Topic's open tables.",
+  "publisher": "Point Topic",
+  "website": "https://point-topic.com/",
+  "repository": "https://github.com/Point-Topic/point-topic-mcp",
+  "url": "https://mcp.point-topic.com/public",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Point Topic — UK Broadband Market Reference. Point Topic public MCP: UK broadband market reference data — ISPs, networks, links and standards."
+}

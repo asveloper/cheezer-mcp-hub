@@ -1,0 +1,11 @@
+{
+  "name": "Showrunner",
+  "description": "Search and read your Showrunner chats, notes, tasks, files and transcripts, and act on your behalf.",
+  "publisher": "Bylines",
+  "website": "https://www.showrunner.nyc/",
+  "repository": "https://github.com/Bylines/showrunner-mcp",
+  "url": "https://api.typo.inc/mcp/me",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

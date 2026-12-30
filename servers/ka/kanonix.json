@@ -1,0 +1,11 @@
+{
+  "name": "Kanonix",
+  "description": "Algeria's Official Journal since 1962, Arabic and French: texts, articles, versions, amendments.",
+  "publisher": "Ta9in",
+  "website": "https://kanonix.app/agents",
+  "repository": "https://github.com/Ta9in/kanonix-agents",
+  "url": "https://kanonix.app/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Better Analyst",
+  "description": "Turn bank statements, invoices and receipts from PDF into Excel files.",
+  "publisher": "Better Analyst",
+  "website": "https://betteranalyst.com/pdf-to-excel-ai",
+  "url": "https://app.betteranalyst.com/api/mcp/connector",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Better Analyst PDF to Excel. Turn bank statements, invoices, receipts and other PDFs into Excel workbooks."
+}

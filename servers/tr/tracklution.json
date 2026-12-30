@@ -1,0 +1,12 @@
+{
+  "name": "Tracklution",
+  "description": "Set up and check server-side tracking of your ads' sales with Tracklution.",
+  "publisher": "Tracklution",
+  "website": "https://tracklution.com/",
+  "repository": "https://github.com/tracklution/tracklution-cli",
+  "url": "https://mcp.tracklution.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Server-side conversion tracking, installed and configured by your AI coding agent."
+}

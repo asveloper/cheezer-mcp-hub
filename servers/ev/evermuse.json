@@ -1,0 +1,12 @@
+{
+  "name": "Evermuse",
+  "description": "Search what customers said in interviews, calls and feedback, next to your own plans.",
+  "publisher": "Evermuse",
+  "website": "https://www.evermuse.com/",
+  "repository": "https://github.com/Usermuse/em-plugin",
+  "url": "https://api.evermuse.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Evermuse. Search your customer interviews, calls, feedback, competitor intel and roadmap from any AI agent."
+}

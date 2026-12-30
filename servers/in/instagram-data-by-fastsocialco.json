@@ -1,0 +1,11 @@
+{
+  "name": "Instagram Data by FastSocialCo",
+  "description": "Read-only public Instagram data: profiles, posts, reels, stories, comments, top-accounts ranking.",
+  "publisher": "FastSocialCo",
+  "website": "https://fastsocial.co/instagram-api",
+  "repository": "https://github.com/FastSocialCo/instagram-data-mcp",
+  "url": "https://data.fastsocial.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

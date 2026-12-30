@@ -1,0 +1,11 @@
+{
+  "name": "Travelenie",
+  "description": "Keep your flights, hotels and other bookings together as trips in Travelenie.",
+  "publisher": "Travelenie",
+  "website": "https://travelenie.com/",
+  "url": "https://mcp.travelenie.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

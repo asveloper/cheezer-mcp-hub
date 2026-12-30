@@ -1,0 +1,11 @@
+{
+  "name": "Traxure",
+  "description": "Check your music is live on every store, see alerts, draft distributor letters, edit smart links.",
+  "publisher": "Traxure",
+  "website": "https://traxure.com/connect/help",
+  "repository": "https://github.com/traxure/traxure-gemini-extension",
+  "url": "https://traxure.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

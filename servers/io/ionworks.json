@@ -1,0 +1,10 @@
+{
+  "name": "Ionworks",
+  "description": "Plan battery tests, look at their data and fit models to it in Ionworks.",
+  "publisher": "Ionworks",
+  "website": "https://ionworks.com/",
+  "url": "https://mcp.ionworks.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

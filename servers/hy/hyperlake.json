@@ -1,0 +1,11 @@
+{
+  "name": "HyperLake",
+  "description": "Manage your HyperLake data lake: clusters, catalogs, access policy, apps and agents.",
+  "publisher": "cerebrixos-org",
+  "website": "https://hyperlake.cloud/",
+  "repository": "https://github.com/cerebrixos-org/brand-mcp-servers",
+  "url": "https://mcp.hyperlake.cloud/hyperlake-mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

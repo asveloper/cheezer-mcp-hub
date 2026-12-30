@@ -1,0 +1,23 @@
+{
+  "name": "Scriptivox",
+  "description": "Turn recordings into text with speaker names, then into minutes, notes or subtitles.",
+  "publisher": "Scriptivox",
+  "website": "https://www.scriptivox.com/",
+  "url": "https://platform.scriptivox.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Scriptivox API key",
+      "hint": "On platform.scriptivox.com. It starts with sk_live_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Scriptivox. Transcribe audio and video and work with your transcript library from any AI app. 119 languages."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "GraphKit",
+  "description": "Run outreach on LinkedIn and by email, with the replies from five networks in one inbox.",
+  "publisher": "GraphKit",
+  "website": "https://graphkit.com/",
+  "url": "https://api.graphkit.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

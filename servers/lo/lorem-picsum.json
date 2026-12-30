@@ -1,0 +1,11 @@
+{
+  "name": "Lorem Picsum",
+  "description": "Search CC0 photos and build placeholder image URLs at exact sizes with Lorem Picsum.",
+  "publisher": "picsumorg",
+  "website": "https://picsum.org/connect",
+  "repository": "https://github.com/picsumorg/picsum-mcp",
+  "url": "https://picsum.org/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

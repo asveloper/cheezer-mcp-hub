@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Certificates",
+  "description": "Certificate maker: awards and thank-you certificates to print, one page for each name on a list.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/cairosvg/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SendForMe",
+  "description": "Your agent mails real letters: First-Class, Certified or international, printed and tracked.",
+  "publisher": "sendforme-co",
+  "website": "https://sendforme.co/",
+  "repository": "https://github.com/sendforme-co/sendforme",
+  "url": "https://sendforme.co/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

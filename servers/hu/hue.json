@@ -1,0 +1,10 @@
+{
+  "name": "Hue",
+  "description": "Test the helper you build in a made-up world with apps and data, in Hue.",
+  "publisher": "Hue",
+  "website": "https://hue.run/",
+  "url": "https://mcp.hue.run/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

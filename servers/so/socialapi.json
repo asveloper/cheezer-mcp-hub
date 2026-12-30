@@ -1,0 +1,11 @@
+{
+  "name": "SocialAPI",
+  "description": "Schedule posts and answer comments, DMs, reviews and mentions.",
+  "publisher": "SocialAPI",
+  "website": "https://social-api.ai/",
+  "repository": "https://github.com/SocialAPI-AI/socialapi-agent",
+  "url": "https://api.social-api.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "OSIR",
+  "description": "Register domains and manage DNS, servers and email at the registrar OSIR.",
+  "publisher": "OSIR",
+  "website": "https://osir.com/",
+  "repository": "https://github.com/Osir-Inc/mcp-a2a",
+  "url": "https://be.osir.com/mcp/http",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OSIR Domain Registrar. Register and manage domains, DNS, VPS, email, and self-hosted AI agents with 113 tools. By OSIR."
+}

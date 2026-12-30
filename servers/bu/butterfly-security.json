@@ -1,0 +1,10 @@
+{
+  "name": "Butterfly Security",
+  "description": "Back up your sign-in system and see what has changed in it with Butterfly Security.",
+  "publisher": "Butterfly Security",
+  "website": "https://butterflysecurity.org/",
+  "url": "https://mcp.butterflysecurity.org/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

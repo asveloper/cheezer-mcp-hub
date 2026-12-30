@@ -1,0 +1,13 @@
+{
+  "name": "SetSmart",
+  "description": "Answer direct messages on Instagram, WhatsApp and Messenger through SetSmart.",
+  "publisher": "SetSmart",
+  "website": "https://setsmart.io/",
+  "repository": "https://github.com/setsmart-git/instagram-mcp",
+  "url": "https://setsmart.io/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SetSmart. Instagram, WhatsApp and Messenger DMs through official Meta Business APIs."
+}

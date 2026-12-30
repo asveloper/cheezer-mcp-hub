@@ -1,0 +1,11 @@
+{
+  "name": "D&B Digital Audiences",
+  "description": "Find business audiences for advertising in Dun & Bradstreet's data.",
+  "publisher": "Dun & Bradstreet",
+  "website": "https://www.dnb.com/",
+  "url": "https://mcp.atportal.dnb.com/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

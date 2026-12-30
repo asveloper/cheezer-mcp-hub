@@ -1,0 +1,69 @@
+{
+  "name": "FinMind",
+  "description": "Get prices, monthly revenue, financial reports and trades by institutions and brokers on Taiwan's stock market.",
+  "publisher": "FinMind",
+  "website": "https://finmindtrade.com/",
+  "repository": "https://github.com/FinMind/FinMind-MCP",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "finmind_token",
+      "label": "FinMind token",
+      "hint": "After signing in at finmindtrade.com, on your user page.",
+      "secret": true,
+      "in": "env",
+      "variable": "FINMIND_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "stars": 6,
+  "excludeTools": ["download_storage_object"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "finmind-mcp",
+      "version": "0.1.6",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "finmind-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 37462016
+  },
+  "tools": [
+    {
+      "name": "query_dataset",
+      "description": "通用 FinMind 資料查詢（呼叫 /api/v4/data）。輸入 dataset 名稱（如 TaiwanStockPrice、TaiwanStockMonthRevenue）、股票代號 data_id 與 start_date（YYYY-MM-DD），回傳 markdown 表格。超過 500 列會截斷並標註總列數。分…"
+    },
+    {
+      "name": "list_datasets",
+      "description": "列出 FinMind 支援的所有 dataset（讀取內建知識庫，不需連線）。依分類回傳 dataset 名稱、會員層級與說明的 markdown 條列。"
+    },
+    {
+      "name": "get_stock_info",
+      "description": "查詢台股代號 / 中文名 / 產業別總覽（呼叫 TaiwanStockInfo）。可選 stock_id 指定單一標的；未提供時回傳全市場清單（會截斷）。"
+    },
+    {
+      "name": "query_trading_daily_report",
+      "description": "查詢券商分點進出（呼叫 /api/v4/taiwan_stock_trading_daily_report）。必填單一日期 date（非區間），並帶股票代號 data_id 或券商分點代號 securities_trader_id（擇一或都帶）。需要 Sponsor 等級。"
+    },
+    {
+      "name": "get_pricing",
+      "description": "查詢 FinMind 會員方案價格（讀取內建知識庫，不需連線、不需 token）。回傳 Free / Backer / Sponsor / Sponsor Pro 的月繳／年繳價格（新台幣）、API 每小時上限、各方案新增資料集、商業授權規則與購買連結。使用者問價格、費用、方案差異、升級或商業用途時使用。"
+    },
+    {
+      "name": "query_endpoint",
+      "description": "呼叫 FinMind 專屬 endpoint（不走 /api/v4/data 的資料）。endpoint 只能是下列其一，各自的參數規則： - taiwan_stock_trading_daily_report（Sponsor）：分點進出（單日）：data_id=股票代號 或 securities_trader_id=券商分點代號（擇一或都帶），date=單日…"
+    },
+    {
+      "name": "download_financial_report",
+      "description": "下載台股上市櫃公司的財報或股東會年報原始 PDF（TaiwanStockFinancialReportFile，需 Sponsor Pro）到本機，並回傳 PDF 文字：不帶 pages／keyword 時回封面與目錄，可據此再用 pages 讀指定頁，或用 keyword…"
+    },
+    {
+      "name": "get_data_quality",
+      "description": "查詢 FinMind 公開的資料品質報告（讀取每月更新的 summary.json，不需 token）。帶 dataset 回傳該資料集的檢測日期、驗證結果、與官方來源一致率、9 項檢測結果與報告頁連結；不帶則回傳總覽（各資料集結果與官方一致率）。使用者問資料可不可靠、怎麼驗證、某個 dataset 的品質或與官方資料是否一致時使用。"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DANA",
+  "description": "Prepare and send a gift of money with DANA, an e-wallet in Indonesia.",
+  "publisher": "DANA",
+  "website": "https://dana.id/",
+  "url": "https://mcp.dana.id/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

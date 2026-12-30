@@ -1,0 +1,12 @@
+{
+  "name": "ImmoScout24",
+  "description": "Search flats and houses to rent or buy in Germany and Austria on ImmoScout24.",
+  "publisher": "ImmoScout24",
+  "website": "https://immobilienscout24.de/",
+  "url": "https://app.chatgpt.immobilienscout24.de/v2/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "real estate, property"
+}

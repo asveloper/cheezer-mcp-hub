@@ -1,0 +1,11 @@
+{
+  "name": "FireCMS",
+  "description": "Look after the data of your Firebase project through FireCMS.",
+  "publisher": "FireCMS",
+  "website": "https://firecms.co/",
+  "url": "https://api.firecms.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FireCMS Cloud. Manage FireCMS Cloud from an AI agent: Firestore data, collections, schemas and users."
+}

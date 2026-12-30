@@ -1,0 +1,11 @@
+{
+  "name": "Chronograph",
+  "description": "Analyze portfolio companies and fund performance of a private equity investor in Chronograph.",
+  "publisher": "Chronograph",
+  "website": "https://www.chronograph.pe/",
+  "url": "https://ai.chronograph.pe/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mosADD",
+  "description": "Command your AI agents by voice: PTT rooms, channels, direct messages, agent email, memory (mRAG).",
+  "publisher": "Hei33enberg",
+  "website": "https://mosadd.com/",
+  "repository": "https://github.com/Hei33enberg/mosADD-OS",
+  "url": "https://mcp.mosadd.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

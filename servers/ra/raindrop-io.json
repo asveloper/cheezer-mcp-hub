@@ -1,0 +1,11 @@
+{
+  "name": "Raindrop.io",
+  "description": "Search, save, and organize your bookmarks in Raindrop.io.",
+  "publisher": "Raindrop.io",
+  "website": "https://help.raindrop.io/",
+  "repository": "https://github.com/raindropio/skills",
+  "url": "https://api.raindrop.io/rest/v2/ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

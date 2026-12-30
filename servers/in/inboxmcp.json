@@ -1,0 +1,11 @@
+{
+  "name": "InboxMCP",
+  "description": "Read and answer LinkedIn, WhatsApp, Telegram and Instagram messages in one inbox.",
+  "publisher": "breakcold",
+  "website": "https://inbox-mcp.com/",
+  "repository": "https://github.com/breakcold/inboxmcp",
+  "url": "https://inbox-mcp.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

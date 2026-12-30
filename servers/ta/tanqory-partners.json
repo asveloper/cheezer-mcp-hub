@@ -1,0 +1,11 @@
+{
+  "name": "Tanqory Partners",
+  "description": "Manage development stores, check theme versions and prepare theme reviews with Tanqory Partners.",
+  "publisher": "Tanqory",
+  "website": "https://docs.tanqory.com/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "url": "https://mcp.tanqory.com/partners",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

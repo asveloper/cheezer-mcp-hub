@@ -1,0 +1,25 @@
+{
+  "name": "Startup Jobs",
+  "description": "Search jobs at startups, look at the companies and at hiring trends on Startup Jobs.",
+  "publisher": "Startup Jobs",
+  "website": "https://startup.jobs/",
+  "repository": "https://github.com/killbridge/startupjobs-mcp",
+  "url": "https://api.startup.jobs/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Startup Jobs API key",
+      "hint": "API key from startup.jobs/account/api_keys for usage attribution and full access. Free tier works without a key. Docs: startup.jobs/mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Startup Jobs. Search live startup jobs from Claude, Cursor, or ChatGPT via MCP. Free, no account needed."
+}

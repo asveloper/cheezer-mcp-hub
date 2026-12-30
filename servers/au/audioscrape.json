@@ -1,0 +1,12 @@
+{
+  "name": "Audioscrape",
+  "description": "Search what was said in podcasts, government meetings and your own recordings.",
+  "publisher": "Audioscrape",
+  "website": "https://www.audioscrape.com/",
+  "url": "https://mcp.audioscrape.com",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Audioscrape Audio Intelligence. Search speech in podcasts, government meetings, and your own audio: speakers, entities, timestamps."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Merchkit",
+  "description": "Fill in product details, write listings and publish your catalog to shops and marketplaces.",
+  "publisher": "Merchkit",
+  "website": "https://merchkit.com/",
+  "url": "https://www.merchkit.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

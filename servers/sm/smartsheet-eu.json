@@ -1,0 +1,23 @@
+{
+  "name": "Smartsheet EU",
+  "description": "Read and update sheets, rows, reports and projects in Smartsheet, for accounts in the EU.",
+  "publisher": "Smartsheet",
+  "website": "https://www.smartsheet.com/",
+  "url": "https://mcp.smartsheet.eu",
+  "category": "productivity",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Smartsheet API token",
+      "hint": "In Smartsheet under Account, Apps & Integrations, API Access, of the same region.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

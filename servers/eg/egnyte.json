@@ -1,0 +1,12 @@
+{
+  "name": "Egnyte",
+  "description": "Search, read, upload and manage files in your Egnyte account.",
+  "publisher": "Egnyte",
+  "website": "https://www.egnyte.com/",
+  "url": "https://mcp-server.egnyte.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Egnyte Remote MCP Server. Egnyte's remote MCP server for secure AI access, search, upload and file management in your account."
+}

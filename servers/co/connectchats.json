@@ -1,0 +1,11 @@
+{
+  "name": "ConnectChats",
+  "description": "Read, search and sum up your WhatsApp, Telegram, Signal and Slack chats and approve the replies.",
+  "publisher": "ConnectChats",
+  "website": "https://connectchats.com/",
+  "url": "https://api.connectchats.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ConnectChats. Read, search and summarize WhatsApp, Telegram, Signal, Slack and 10 more chat apps. You OK replies."
+}

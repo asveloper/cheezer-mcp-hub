@@ -1,0 +1,11 @@
+{
+  "name": "Metal",
+  "description": "Search the deals, documents and past decisions of an investment firm in Metal.",
+  "publisher": "Metal",
+  "website": "https://www.metal.ai/",
+  "url": "https://mcp.metal.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

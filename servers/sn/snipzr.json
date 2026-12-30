@@ -1,0 +1,12 @@
+{
+  "name": "Snipzr",
+  "description": "Make short links and QR codes and see how often people use them, in Snipzr.",
+  "publisher": "Snipzr",
+  "website": "https://www.snipzr.com/",
+  "repository": "https://github.com/SnipzrHQ/snipzr-mcp",
+  "url": "https://mcp.snipzr.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Snipzr. Short links with branded domains, cookie-less analytics and QR codes. Sign in with OAuth or a token"
+}

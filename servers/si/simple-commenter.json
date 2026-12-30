@@ -1,0 +1,12 @@
+{
+  "name": "Simple Commenter",
+  "description": "Search, sort and export feedback that people leave on your website in Simple Commenter.",
+  "publisher": "Simple Commenter",
+  "website": "https://www.simplecommenter.com/docs/integrations/ai-agent",
+  "repository": "https://github.com/simple-commenter/mcp-server",
+  "url": "https://www.simplecommenter.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Simple Commenter. Search, export, triage, and manage authorized website and asset feedback in Simple Commenter."
+}

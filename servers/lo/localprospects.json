@@ -1,0 +1,11 @@
+{
+  "name": "LocalProspects",
+  "description": "Find local businesses by trade and place, with the owner's name, email and phone number.",
+  "publisher": "LocalProspects",
+  "website": "https://localprospects.ai/docs",
+  "url": "https://localprospects.ai/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LocalProspects. Find local businesses on Google Maps with owner names, emails, phone line types and socials."
+}

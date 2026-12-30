@@ -1,0 +1,11 @@
+{
+  "name": "CentralNic Reseller",
+  "description": "Look after the domains, certificates and DNS you resell through CentralNic Reseller.",
+  "publisher": "CentralNic Reseller",
+  "website": "https://centralnicreseller.com/",
+  "url": "https://mcp.centralnicreseller.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

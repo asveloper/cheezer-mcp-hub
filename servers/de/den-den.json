@@ -1,0 +1,12 @@
+{
+  "name": "Den",
+  "description": "Look up building codes and laws of South Korea, with their sources, in Den.",
+  "publisher": "Den",
+  "website": "https://den.archi/",
+  "repository": "https://github.com/odd-Innocent/den_archi_mcp",
+  "url": "https://mcp.den.archi/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Den | AEC Expert Knowledge Curation System. AEC Expert Knowledge Curation System. Korean building codes, statutes and practice, with sources."
+}

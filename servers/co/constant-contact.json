@@ -1,0 +1,11 @@
+{
+  "name": "Constant Contact",
+  "description": "Create, preview and schedule marketing emails in Constant Contact.",
+  "publisher": "Constant Contact",
+  "website": "https://www.constantcontact.com/",
+  "url": "https://mcp.apps.constantcontact.com/public_api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7
+}

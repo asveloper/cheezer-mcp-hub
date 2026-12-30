@@ -1,0 +1,11 @@
+{
+  "name": "Filecoin",
+  "description": "Look up storage providers, stored data and payments on the Filecoin network. It only reads.",
+  "publisher": "Filecoin",
+  "website": "https://filecoin.io/",
+  "url": "https://mcp.filecoin.io/",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4
+}

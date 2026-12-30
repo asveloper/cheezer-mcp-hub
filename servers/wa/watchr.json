@@ -1,0 +1,12 @@
+{
+  "name": "Watchr",
+  "description": "Follow what your competitors do and what is said about a brand, summed up by Watchr.",
+  "publisher": "Watchr",
+  "website": "https://www.watchr.ai/",
+  "repository": "https://github.com/getwatchr/watchr-mcp",
+  "url": "https://mcp.watchr.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Watchr. Competitive intelligence and brand monitoring for AI assistants via Watchr."
+}

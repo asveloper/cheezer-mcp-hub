@@ -1,0 +1,11 @@
+{
+  "name": "Silent Push",
+  "description": "Look up the domains and IP addresses that online attackers use, in Silent Push.",
+  "publisher": "Silent Push",
+  "website": "https://silentpush.com/",
+  "url": "https://mcp.silentpush.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RepRisk",
+  "description": "Look up environmental, social and other reputation risks of companies worldwide in RepRisk.",
+  "publisher": "RepRisk",
+  "website": "https://reprisk.com/",
+  "url": "https://mcp.reprisk.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

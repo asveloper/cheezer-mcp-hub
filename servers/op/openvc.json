@@ -1,0 +1,11 @@
+{
+  "name": "OpenVC",
+  "description": "Find investors for your startup among more than 20,000 on OpenVC.",
+  "publisher": "OpenVC",
+  "website": "https://openvc.app/",
+  "url": "https://mcp.openvc.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Readygpu",
+  "description": "Live UK, Germany, Canada and US prices for GPUs and Macs that run open AI models. No sign-up.",
+  "publisher": "scoritz",
+  "website": "https://readygpu.com/",
+  "repository": "https://github.com/scoritz/readygpu-mcp",
+  "url": "https://readygpu.com/api/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

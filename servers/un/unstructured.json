@@ -1,0 +1,14 @@
+{
+  "name": "Unstructured",
+  "description": "Turn documents into structured data that is ready for search and AI.",
+  "publisher": "Unstructured",
+  "website": "https://unstructured.io/",
+  "repository": "https://github.com/Unstructured-IO/transform-gemini-extension",
+  "url": "https://mcp.transform.unstructured.io",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 0,
+  "searchText": "Unstructured Transform. Turn documents into structured, AI-ready data by parsing, enriching, chunking, and embedding."
+}

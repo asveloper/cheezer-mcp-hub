@@ -1,0 +1,10 @@
+{
+  "name": "Shopper",
+  "description": "Fill your basket at the Brazilian online supermarket Shopper and look up your orders there.",
+  "publisher": "Shopper",
+  "website": "https://shopper.com.br/",
+  "url": "https://mcp.shopper.com.br/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

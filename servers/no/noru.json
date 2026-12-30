@@ -1,0 +1,11 @@
+{
+  "name": "Noru",
+  "description": "Noru compliance workspace: frameworks, controls, policies, evidence, risks, vendors and assets.",
+  "publisher": "noru-tech",
+  "website": "https://noru.tech/",
+  "repository": "https://github.com/noru-tech/compliance-assistant",
+  "url": "https://api.noru.tech/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 1
+}

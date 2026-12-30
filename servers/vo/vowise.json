@@ -1,0 +1,11 @@
+{
+  "name": "Vowise",
+  "description": "Personal voice journals, notes, Matters & decision principles via OAuth 2.1; 116 tools on demand.",
+  "publisher": "Vowise",
+  "website": "https://www.vowise.com/",
+  "repository": "https://github.com/vowise/vowise-agent",
+  "url": "https://www.vowise.com/api/v1/agent/mcp?profile=brain",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

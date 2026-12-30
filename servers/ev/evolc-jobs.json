@@ -1,0 +1,11 @@
+{
+  "name": "Evolc Jobs",
+  "description": "Search jobs across Europe and the Americas and rank them by your resume.",
+  "publisher": "Evolc",
+  "website": "https://jobs.evolc.com/",
+  "url": "https://jobs.evolc.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Evolc Jobs. Open jobs across Europe and the Americas, ranked for your CV. recruiting, hiring, careers"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Stytch",
+  "description": "Manage projects, sign-in settings, redirect addresses and email templates in Stytch.",
+  "publisher": "Stytch",
+  "website": "https://stytch.com/",
+  "url": "https://mcp.stytch.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

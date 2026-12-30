@@ -1,0 +1,11 @@
+{
+  "name": "Pneucons",
+  "description": "Search industrial equipment with prices in India, follow orders and ask for quotes on Pneucons.",
+  "publisher": "Pneucons",
+  "website": "https://pneucons.com/help/ai-assistants",
+  "url": "https://pneucons.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Pneucons. Search India's industrial equipment catalog with live prices; track orders and request quotations."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Qawolf",
+  "description": "Ask QA Wolf for test coverage, run flows, read results, and drive a cloud browser.",
+  "publisher": "Qawolf",
+  "repository": "https://github.com/qawolf/agent-plugins",
+  "url": "https://app.qawolf.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

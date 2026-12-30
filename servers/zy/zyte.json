@@ -1,0 +1,12 @@
+{
+  "name": "Zyte",
+  "description": "Fetch web pages as structured data, search the web and manage Scrapy Cloud jobs with Zyte.",
+  "publisher": "Zyte",
+  "website": "https://docs.zyte.com/",
+  "url": "https://mcp.zyte.com/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Zyte MCP. Fetch web pages, extract structured data, search the web and manage Scrapy Cloud jobs with Zyte."
+}

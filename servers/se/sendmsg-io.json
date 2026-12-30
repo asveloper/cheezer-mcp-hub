@@ -1,0 +1,10 @@
+{
+  "name": "sendmsg.io",
+  "description": "Send emails from your app and look after contacts, templates and campaigns in sendmsg.io.",
+  "publisher": "sendmsg.io",
+  "website": "https://sendmsg.io/",
+  "url": "https://mcp.sendmsg.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

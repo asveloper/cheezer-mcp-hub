@@ -1,0 +1,11 @@
+{
+  "name": "Arbituro",
+  "description": "Work Arbituro jobs from a coding agent: read the done-when, link the PR, claim what you checked.",
+  "publisher": "writan-labs",
+  "website": "https://arbituro.com/",
+  "repository": "https://github.com/writan-labs/arbituro-mcp",
+  "url": "https://app.arbituro.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

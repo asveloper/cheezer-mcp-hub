@@ -1,0 +1,11 @@
+{
+  "name": "Jampa",
+  "description": "Review your own saved conversations, personal goals and shared meeting summaries in Jampa.",
+  "publisher": "eyal-hk",
+  "website": "https://admin.jampa.ai/ai-connections/help",
+  "repository": "https://github.com/eyal-hk/jampa-mcp",
+  "url": "https://jampa-api.jampa.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

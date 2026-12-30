@@ -1,0 +1,12 @@
+{
+  "name": "ProofAge",
+  "description": "Add age and identity checks to your app with ProofAge and look up their results.",
+  "publisher": "ProofAge",
+  "website": "https://proofage.net/",
+  "repository": "https://github.com/ProofAge/mcp",
+  "url": "https://app.proofage.net/mcp/admin",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ProofAge. Add age and identity (KYC) verification to your app, look up verifications and replay webhooks."
+}

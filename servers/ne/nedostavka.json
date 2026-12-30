@@ -1,0 +1,11 @@
+{
+  "name": "NedosTavka",
+  "description": "Compare supermarket prices and nutrition facts by barcode in 94 countries.",
+  "publisher": "NedosTavka",
+  "website": "https://nedostavka.net/",
+  "url": "https://api.nedostavka.net/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NedosTavka Global Grocery Prices & Nutrition. Barcode-matched supermarket prices, history, categories & nutrition facts across 94 countries."
+}

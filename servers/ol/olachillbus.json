@@ -1,0 +1,11 @@
+{
+  "name": "OlaChillBus",
+  "description": "Read-only Schengen coach vehicle information and quote guidance. No bookings or payments.",
+  "publisher": "dang13021993",
+  "website": "https://olachillbus.com/",
+  "repository": "https://github.com/dang13021993/olachillbus-plugin",
+  "url": "https://olachillbus.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0
+}

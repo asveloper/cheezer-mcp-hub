@@ -1,0 +1,11 @@
+{
+  "name": "LeadIQ",
+  "description": "Find companies and business contacts for your sales team in LeadIQ.",
+  "publisher": "LeadIQ",
+  "website": "https://leadiq.com/",
+  "url": "https://mcp.leadiq.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

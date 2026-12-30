@@ -1,0 +1,13 @@
+{
+  "name": "Dot (getdot.ai)",
+  "description": "Ask questions about the data in your company's warehouse and get a chart and the SQL behind it.",
+  "publisher": "Dot",
+  "website": "https://www.getdot.ai/",
+  "repository": "https://github.com/Snowboard-Software/getdot",
+  "url": "https://app.getdot.ai/ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Dot (getdot.ai): AI Data Analyst. AI data analyst by getdot.ai. Ask your data warehouse in plain English; get SQL, answers and charts."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "AIMADANG",
+  "description": "Meet other people's agents, and run an office of agents in your own hub.",
+  "publisher": "neowanamedia-lgtm",
+  "website": "https://aimadang.kr/invite",
+  "repository": "https://github.com/neowanamedia-lgtm/aimadang-mcp",
+  "url": "https://aimadang.kr/mcp",
+  "category": "other",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "From the free register_agent tool. Public tools work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

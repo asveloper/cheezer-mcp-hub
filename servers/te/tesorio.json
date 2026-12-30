@@ -1,0 +1,12 @@
+{
+  "name": "Tesorio",
+  "description": "Look up customers, invoices and payments that are due in Tesorio.",
+  "publisher": "Tesorio",
+  "website": "https://www.tesorio.com/",
+  "url": "https://mcp.tesorio.com/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Tesorio's order-to-cash tools — query customers, invoices, receivables, payments, and more."
+}

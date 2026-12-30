@@ -1,0 +1,10 @@
+{
+  "name": "Shapes",
+  "description": "Analyze employee data, absences and reviews in the Shapes HR system.",
+  "publisher": "Shapes",
+  "website": "https://shapes.co/",
+  "url": "https://mcp.shapes.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

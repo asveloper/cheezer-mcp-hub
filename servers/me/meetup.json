@@ -1,0 +1,11 @@
+{
+  "name": "Meetup",
+  "description": "Find groups and events near you on Meetup, by topic and place.",
+  "publisher": "Meetup",
+  "website": "https://meetup.com/",
+  "url": "https://mcp.meetup.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

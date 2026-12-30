@@ -1,0 +1,10 @@
+{
+  "name": "Open-Finance.ai",
+  "description": "Look up the bank data and payments your company handles through Open-Finance.ai in Israel.",
+  "publisher": "Open-Finance.ai",
+  "website": "https://open-finance.ai/",
+  "url": "https://mcp.open-finance.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

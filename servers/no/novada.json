@@ -1,0 +1,22 @@
+{
+  "name": "Novada",
+  "description": "For all web data. Scrape, search, crawl, and AI research in one install.",
+  "publisher": "Novada",
+  "website": "https://www.novada.com/",
+  "repository": "https://github.com/NovadaLabs/Novada-mcp",
+  "url": "https://mcp.novada.com/mcp",
+  "category": "search",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 6
+}

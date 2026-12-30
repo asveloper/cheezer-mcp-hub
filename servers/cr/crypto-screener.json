@@ -1,0 +1,10 @@
+{
+  "name": "Crypto Screener",
+  "description": "Filter and study crypto markets as they move in Crypto Screener.",
+  "publisher": "Crypto Screener",
+  "website": "https://cryptoscreener.app/",
+  "url": "https://mcp.cryptoscreener.app/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

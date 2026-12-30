@@ -1,0 +1,11 @@
+{
+  "name": "SendRegistered",
+  "description": "Send registered letters with proof, nationally and internationally.",
+  "publisher": "SendRegistered",
+  "website": "https://sendregistered.com/",
+  "repository": "https://github.com/sendregistered/sendregistered-mcp",
+  "url": "https://sendregistered.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

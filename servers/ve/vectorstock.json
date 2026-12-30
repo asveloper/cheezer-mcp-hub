@@ -1,0 +1,11 @@
+{
+  "name": "VectorStock",
+  "description": "Find vector pictures on VectorStock, see what a license costs and download what you licensed.",
+  "publisher": "VectorStock",
+  "website": "https://vectorstock.com/",
+  "url": "https://mcp.vectorstock.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

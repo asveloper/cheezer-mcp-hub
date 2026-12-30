@@ -1,0 +1,11 @@
+{
+  "name": "Oyster",
+  "description": "Look up the people you employ in other countries and their contracts in Oyster.",
+  "publisher": "Oyster",
+  "website": "https://oysterhr.com/",
+  "url": "https://mcp.oysterhr.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

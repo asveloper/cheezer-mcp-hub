@@ -1,0 +1,27 @@
+{
+  "name": "Context7",
+  "description": "Get the current documentation and code examples of a library while you write code.",
+  "publisher": "Upstash",
+  "website": "https://context7.com/",
+  "repository": "https://github.com/upstash/context7",
+  "url": "https://mcp.context7.com/mcp",
+  "category": "development",
+  "signIn": ["none", "oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Context7 API key",
+      "hint": "Optional, for higher limits: on context7.com, in your dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["context7"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 67124,
+  "searchText": "Context7. Up-to-date docs for AI agents"
+}

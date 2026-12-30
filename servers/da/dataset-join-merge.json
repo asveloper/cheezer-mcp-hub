@@ -1,0 +1,10 @@
+{
+  "name": "Dataset Join & Merge",
+  "description": "Join two lists of JSON rows on a key, like SQL or VLOOKUP: left, inner, full, anti joins, union.",
+  "publisher": "Nero-Engine",
+  "repository": "https://github.com/Nero-Engine/dataset-join-merge-mcp",
+  "url": "https://dataset-join-merge.nerolabs.workers.dev/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

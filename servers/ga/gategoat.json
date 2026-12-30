@@ -1,0 +1,12 @@
+{
+  "name": "GateGoat",
+  "description": "Have a person try out your app: write the test in GateGoat and read what they found.",
+  "publisher": "GateGoat",
+  "website": "https://gategoat.com/",
+  "repository": "https://github.com/CapmeDigital/gategoat-mcp",
+  "url": "https://gategoat.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GateGoat. Human acceptance tests from your coding agent. A person checks your preview, results come back."
+}

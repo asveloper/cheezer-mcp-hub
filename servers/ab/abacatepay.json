@@ -1,0 +1,10 @@
+{
+  "name": "AbacatePay",
+  "description": "Work with your payments by Pix, card and boleto in AbacatePay, a payment service in Brazil.",
+  "publisher": "AbacatePay",
+  "website": "https://abacatepay.com/",
+  "url": "https://mcp.abacatepay.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

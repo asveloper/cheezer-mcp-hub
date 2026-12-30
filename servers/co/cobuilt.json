@@ -1,0 +1,22 @@
+{
+  "name": "Cobuilt",
+  "description": "Publish honest build receipts to cobuilt.dev: your agent drafts, you approve every field.",
+  "publisher": "Cobuilt",
+  "website": "https://cobuilt.dev/",
+  "repository": "https://github.com/cobuilt-dev/agent-plugins",
+  "url": "https://cobuilt.dev/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "cobuilt_token",
+      "label": "cobuilt agent token",
+      "hint": "Create one at cobuilt.dev → Settings → Agent tokens (starts with cbt_).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Torii",
+  "description": "See which software your company uses, its licenses, contracts and costs, in Torii.",
+  "publisher": "Torii",
+  "website": "https://toriihq.com/",
+  "url": "https://api.toriihq.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

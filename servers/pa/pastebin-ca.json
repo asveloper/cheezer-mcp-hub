@@ -1,0 +1,12 @@
+{
+  "name": "Pastebin.ca",
+  "description": "Create, read and manage text and code pastes on Pastebin.ca.",
+  "publisher": "Pastebin.ca",
+  "website": "https://pastebin.ca/",
+  "url": "https://pastebin.ca/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Pastebin.ca. Create, read, and manage text and code pastes."
+}

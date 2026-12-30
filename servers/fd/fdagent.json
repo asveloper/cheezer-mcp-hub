@@ -1,0 +1,23 @@
+{
+  "name": "FDAgent",
+  "description": "Search U.S. FDA records on medicines and devices: approvals, trials, recalls and inspections.",
+  "publisher": "FDAgent",
+  "website": "https://www.fdagent.app/docs/api",
+  "url": "https://www.fdagent.app/api/mcp",
+  "category": "science",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FDAgent API key",
+      "hint": "Only for apps that can't sign in with FDAgent. A free account creates one at fdagent.app/settings/api-keys and can ask 3 questions; Pro and Team add the other tools.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "FDAgent. FDA records on drugs, biologics and devices, cited. Free account needed; first 3 questions free."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TownIndex",
+  "description": "Find local businesses in all 50 U.S. states that are open now.",
+  "publisher": "TownIndex",
+  "website": "https://townindex.org/developers/",
+  "url": "https://townindex.org/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TownIndex. Find US local businesses in all 50 states: open now, emergency calls, licenses, appointment requests"
+}

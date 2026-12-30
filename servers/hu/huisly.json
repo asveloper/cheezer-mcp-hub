@@ -1,0 +1,11 @@
+{
+  "name": "Huisly",
+  "description": "Look up Dutch neighborhoods and find homes with their place and price.",
+  "publisher": "Huisly",
+  "website": "https://www.huisly.nl/",
+  "url": "https://mcp.huisly.nl/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Huisly. Dutch neighbourhood figures, guides and up to five homes with place, price and a link."
+}

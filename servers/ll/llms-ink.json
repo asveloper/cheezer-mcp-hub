@@ -1,0 +1,11 @@
+{
+  "name": "llms.ink",
+  "description": "Compare docs, PDFs and videos and set alerts for changes.",
+  "publisher": "lukax",
+  "website": "https://llms.ink/docs/#code-mode",
+  "repository": "https://github.com/lukax/llms-ink-skills",
+  "url": "https://llms.ink/mcp/code",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

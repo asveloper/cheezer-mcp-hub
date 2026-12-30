@@ -1,0 +1,12 @@
+{
+  "name": "Taskade",
+  "description": "Taskade projects, tasks, AI agents, automations and apps. Hosted OAuth server or local npm package.",
+  "publisher": "Taskade",
+  "website": "https://www.taskade.com/",
+  "repository": "https://github.com/taskade/mcp",
+  "url": "https://www.taskade.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "aliases": ["taskade"],
+  "stars": 177
+}

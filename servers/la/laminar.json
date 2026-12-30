@@ -1,0 +1,11 @@
+{
+  "name": "Laminar",
+  "description": "See step by step what your AI app did and why it failed, in Laminar.",
+  "publisher": "Laminar",
+  "website": "https://lmnr.ai/",
+  "url": "https://api.lmnr.ai/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

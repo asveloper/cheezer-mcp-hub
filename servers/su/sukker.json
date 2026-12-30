@@ -1,0 +1,10 @@
+{
+  "name": "Sukker",
+  "description": "Use your account on Sukker, a dating site in Norway for people who want a serious relationship.",
+  "publisher": "Sukker",
+  "website": "https://sukker.no/",
+  "url": "https://mcp.sukker.no/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

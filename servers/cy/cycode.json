@@ -1,0 +1,11 @@
+{
+  "name": "Cycode",
+  "description": "See the security risks in your code, packages and build steps in Cycode.",
+  "publisher": "Cycode",
+  "website": "https://cycode.com/",
+  "url": "https://mcp.cycode.com/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DataDam by DBeaver",
+  "description": "Connect to DBeaver database connections, explore schemas and execute SQL securely.",
+  "publisher": "dbeaver",
+  "website": "https://datadam.com/",
+  "repository": "https://github.com/dbeaver/datadam-mcp",
+  "url": "https://mcp.datadam.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 29
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TestDriver",
+  "description": "Test whether your app or plugin works inside the chat programs your customers use.",
+  "publisher": "TestDriver",
+  "website": "https://testdriver.ai/",
+  "url": "https://mcp.testdriver.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

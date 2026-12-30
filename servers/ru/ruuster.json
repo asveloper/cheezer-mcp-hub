@@ -1,0 +1,10 @@
+{
+  "name": "Ruuster",
+  "description": "See the homes, contacts and websites of your real estate office in Ruuster. It only reads.",
+  "publisher": "Ruuster",
+  "website": "https://ruuster.com/",
+  "url": "https://mcp.ruuster.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Entergram",
+  "description": "Search chats, answer them and manage tickets and customers across messaging accounts.",
+  "publisher": "EntergramCRM",
+  "website": "https://www.entergram.com/",
+  "repository": "https://github.com/EntergramCRM/Telegram-MCP",
+  "url": "https://mcp.entergram.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 7
+}

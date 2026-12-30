@@ -1,0 +1,14 @@
+{
+  "name": "Graphify",
+  "description": "Explore how a codebase fits together, trace dependencies and see what a change would affect.",
+  "publisher": "Graphify Labs",
+  "website": "https://graphify.com/",
+  "repository": "https://github.com/Graphify-Labs/Graphify-gemini-extension",
+  "url": "https://api.graphify.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 5,
+  "searchText": "Graphify. Shared context for your codebase: a hosted code knowledge graph over MCP. Free plan, OAuth sign-up.. monitoring, observability"
+}

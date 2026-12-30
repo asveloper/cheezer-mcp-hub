@@ -1,0 +1,11 @@
+{
+  "name": "Caisey",
+  "description": "Troubleshoot enrolled client PCs, with human approval and an audit trail.",
+  "publisher": "ZelekTech",
+  "website": "https://helpforsupport.com/",
+  "repository": "https://github.com/ZelekTech/caisey-mcp",
+  "url": "https://helpforsupport.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

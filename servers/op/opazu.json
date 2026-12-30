@@ -1,0 +1,11 @@
+{
+  "name": "Opazu",
+  "description": "Check whether AI assistants recommend your brand.",
+  "publisher": "borys-ctrl",
+  "website": "https://www.opazu.com/agents",
+  "repository": "https://github.com/borys-ctrl/opazu-check",
+  "url": "https://www.opazu.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "urlscan.io",
+  "description": "Scan a suspicious link and see what the page behind it does, without opening it.",
+  "publisher": "urlscan.io",
+  "website": "https://urlscan.io/",
+  "url": "https://mcp.urlscan.io/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

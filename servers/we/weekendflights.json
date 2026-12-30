@@ -1,0 +1,11 @@
+{
+  "name": "weekendflights",
+  "description": "See the cheapest round trip between two airports for each weekend of the coming year.",
+  "publisher": "weekendflights",
+  "website": "https://weekendflights.app/",
+  "url": "https://weekendflights.app/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "weekendflights. Weekend flight price calendar: the cheapest round trip for every weekend of the next 12 months."
+}

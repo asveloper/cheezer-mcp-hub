@@ -1,0 +1,11 @@
+{
+  "name": "E-Labus",
+  "description": "Follow your lab results, medicines, conditions and symptoms over time in E-Labus.",
+  "publisher": "E-Labus",
+  "website": "https://www.e-labus.com/",
+  "url": "https://www.e-labus.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "E-Labus. Your lab results and health record in Claude: trends, retests, meds, conditions and symptoms."
+}

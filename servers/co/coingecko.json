@@ -1,0 +1,12 @@
+{
+  "name": "CoinGecko",
+  "description": "Look up live crypto prices, charts, trends and sector rankings from CoinGecko.",
+  "publisher": "CoinGecko",
+  "website": "https://www.coingecko.com/",
+  "url": "https://mcp.coingecko.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["coingecko"],
+  "reviewed": true,
+  "known": 6
+}

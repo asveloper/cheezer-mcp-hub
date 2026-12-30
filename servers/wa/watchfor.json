@@ -1,0 +1,12 @@
+{
+  "name": "WatchFor",
+  "description": "Watch whether your websites and servers are up, get told when not and keep a status page.",
+  "publisher": "WatchFor",
+  "website": "https://watchfor.io/",
+  "repository": "https://github.com/watchfor-io/agent-toolkit",
+  "url": "https://watchfor.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "WatchFor. Uptime & infrastructure monitoring: monitors, incidents, status pages, live diagnostics.. monitoring, observability"
+}

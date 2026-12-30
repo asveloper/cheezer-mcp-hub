@@ -1,0 +1,12 @@
+{
+  "name": "LotsMail",
+  "description": "Read, sort and draft the email of your own domain in LotsMail.",
+  "publisher": "LotsMail",
+  "website": "https://lotsmail.to/",
+  "repository": "https://github.com/lotstech/plugins",
+  "url": "https://api.lotsmail.to/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LotsMail. Business email on your own domain that your AI agent can read, search and draft in."
+}

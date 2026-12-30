@@ -1,0 +1,10 @@
+{
+  "name": "WAVS",
+  "description": "Search WAVS for music samples, loops and sample packs. It only reads and downloads nothing.",
+  "publisher": "WAVS",
+  "website": "https://wavs.com/",
+  "url": "https://mcp.wavs.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tilebox",
+  "description": "Search satellite and map data and run your own jobs on it in Tilebox.",
+  "publisher": "Tilebox",
+  "website": "https://tilebox.com/",
+  "url": "https://mcp.tilebox.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tilebox. Query geospatial datasets, manage workflow jobs, deploy published releases, and search Tilebox docs."
+}

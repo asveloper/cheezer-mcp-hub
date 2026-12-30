@@ -1,0 +1,76 @@
+{
+  "name": "Decision Models",
+  "description": "Pick the right model for yes-or-no, choice and score decisions and try it on your own case.",
+  "publisher": "huytieu",
+  "repository": "https://github.com/huytieu/decision-model-leaderboard",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "openrouter_api_key",
+      "label": "OpenRouter API key",
+      "hint": "To run the models. At openrouter.ai/keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "subq_api_key",
+      "label": "SubQ API key",
+      "hint": "Only for the model snap.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "SUBQ_API_KEY"
+    }
+  ],
+  "stars": 1,
+  "excludeTools": ["request_service"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "huytieu/decision-model-leaderboard",
+      "commit": "7f5c0691f0c7a5dc3b8d93cc6fd5c7bdc87ec907",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["bin/mcp.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 33288192
+  },
+  "tools": [
+    {
+      "name": "pick_model",
+      "description": "Choose the decision model for a job described in plain words (for example \"refund emails\", \"which alerts should page on-call\"). Returns the top 3 matches with match_confidence. Each has: model id and…"
+    },
+    {
+      "name": "find_use_cases",
+      "description": "Find worked examples by team or free text. Each result has the decision, the model to use, and a ready request (state and typed questions). Free-text queries also return use_case_patterns: the…"
+    },
+    {
+      "name": "search_catalog",
+      "description": "Search the catalog of decision models, reward models, judges, guard classifiers, routers, libraries, datasets and benchmarks. Returns the top matches with link, license and pricing."
+    },
+    {
+      "name": "benchmark",
+      "description": "Return the live benchmark: accuracy, Brier score, calibration error, latency, measured input tokens and cost per model and task on the same public items. cost_usd is what the vendor billed (null when…"
+    },
+    {
+      "name": "build_request",
+      "description": "Build a ready request body and endpoint for a decision model. No network call. Give state and questions, or a use_case_id from find_use_cases. Questions are an object: noul {type,instructions}…"
+    },
+    {
+      "name": "ask",
+      "description": "Live call to a decision model. Works only when OPENROUTER_API_KEY or SUBQ_API_KEY is set in the server environment. Uses only the OpenRouter decisions endpoint and the SubQ API."
+    },
+    {
+      "name": "replay_check",
+      "description": "Return the steps and a ready Python script that replays N of the user's own inputs through their current LLM and the picked decision model, then reports agreement, the share that would fall back, and…"
+    }
+  ]
+}

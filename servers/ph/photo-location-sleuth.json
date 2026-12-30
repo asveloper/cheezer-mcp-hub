@@ -1,0 +1,10 @@
+{
+  "name": "Photo Location Sleuth",
+  "description": "Where was this photo taken? Metadata, visible clues and sun angle, with an evidence-capped radius, a reasoning ledger and privacy limits.",
+  "publisher": "FindAgent",
+  "repository": "https://github.com/FindAgent/gemini-photo-location-sleuth",
+  "url": "https://mcp.findagent.cloud/agents/photo-location-sleuth",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

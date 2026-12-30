@@ -1,0 +1,11 @@
+{
+  "name": "Code Interpreter Agent by Nova (CIVAI)",
+  "description": "Have code written and run for calculations and other small jobs.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/code-interpreter-agent",
+  "repository": "https://github.com/civai-technologies/code-interpreter-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/code-interpreter-agent",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

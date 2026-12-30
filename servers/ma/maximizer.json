@@ -1,0 +1,11 @@
+{
+  "name": "Maximizer",
+  "description": "Look up clients, meetings and notes in Maximizer, a CRM for financial advisers.",
+  "publisher": "Maximizer",
+  "website": "https://maximizer.com/",
+  "url": "https://mcp.maximizer.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

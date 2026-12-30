@@ -1,0 +1,11 @@
+{
+  "name": "Cyber Library",
+  "description": "Search and read Cyber Library, a free collection of articles on computer security.",
+  "publisher": "Cyber Library",
+  "website": "https://www.cyberlibrary.com/",
+  "url": "https://www.cyberlibrary.com/api/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Cyber Library. Search and read Cyber Library, a free structured cybersecurity knowledge base. Read-only, no auth."
+}

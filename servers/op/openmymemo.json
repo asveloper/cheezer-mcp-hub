@@ -1,0 +1,57 @@
+{
+  "name": "OpenMyMemo",
+  "description": "Keeps memory as a folder of text files with a history of every change.",
+  "publisher": "MyMemo",
+  "repository": "https://github.com/MyMemoAI/openmymemo",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 37,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "MyMemoAI/openmymemo",
+      "commit": "ba82be39c4dda60faf3d2ee95f17b1474776c3fd",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "openmymemo",
+    "args": ["mcp", "--connector", "cheezer", "--init"],
+    "env": {},
+    "lives": false,
+    "bytes": 55377920
+  },
+  "tools": [
+    {
+      "name": "memory_context",
+      "title": "Read memory",
+      "description": "Get the user's memory as Markdown: who they are, how they want you to work, what they're doing. Call this once at the start of a conversation. topics limits it to some topic slugs; max_chars caps its…",
+      "readOnly": true
+    },
+    {
+      "name": "memory_search",
+      "title": "Search memory",
+      "description": "Search the user's memory by keywords (any language). Returns matching memories with their ids.",
+      "readOnly": true
+    },
+    {
+      "name": "memory_get",
+      "title": "Get memories",
+      "description": "Fetch specific memories by id, with their topic, kind, source and timestamps.",
+      "readOnly": true
+    },
+    {
+      "name": "memory_propose",
+      "title": "Propose a memory change",
+      "description": "Add, correct or retire a memory of the user's. Returns at once; it never waits for the user. - op=\"add\": content is one self-contained statement about the user, written in the third person or as the…"
+    },
+    {
+      "name": "memory_proposals",
+      "title": "Check proposed changes",
+      "description": "List the proposals this app made and what happened to them, so you don't repeat rejected or undone ones. Statuses: applied (saved; the user may still undo it), pending (waiting for the user; hold…",
+      "readOnly": true
+    }
+  ]
+}

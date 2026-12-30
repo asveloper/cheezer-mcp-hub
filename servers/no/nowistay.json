@@ -1,0 +1,11 @@
+{
+  "name": "Nowistay",
+  "description": "Vacation rental PMS: bookings, prices, guest messages and cleaning missions for Airbnb hosts.",
+  "publisher": "Nowistay",
+  "website": "https://www.nowistay.com/",
+  "repository": "https://github.com/Nowistay/gemini",
+  "url": "https://api.nowistay.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "FlashPass",
+  "description": "Work with tickets, tables and drinks for clubs and events in Argentina on FlashPass.",
+  "publisher": "FlashPass",
+  "website": "https://flashpass.com.ar/",
+  "url": "https://mcp.flashpass.com.ar/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

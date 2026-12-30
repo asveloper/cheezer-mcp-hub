@@ -1,0 +1,13 @@
+{
+  "name": "Hyperping",
+  "description": "Watch uptime, look into outages and manage status pages in Hyperping.",
+  "publisher": "Hyperping",
+  "website": "https://hyperping.com/",
+  "repository": "https://github.com/hyperping/mcp-server",
+  "url": "https://api.hyperping.io/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Monitor uptime, investigate outages and manage status pages with OAuth or a project API key.. monitoring, observability"
+}

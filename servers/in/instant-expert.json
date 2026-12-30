@@ -1,0 +1,11 @@
+{
+  "name": "Instant Expert",
+  "description": "Invite specific execs and experts to a paid call or written answer. Pay only if they book or answer.",
+  "publisher": "Instant Expert",
+  "website": "https://instant.expert/",
+  "repository": "https://github.com/Instant-Expert/instant-expert-plugins",
+  "url": "https://instant.expert/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

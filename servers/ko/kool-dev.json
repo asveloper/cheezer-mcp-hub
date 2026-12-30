@@ -1,0 +1,10 @@
+{
+  "name": "Kool.dev",
+  "description": "Put your Docker app online, on your own server or in the Kool.dev cloud.",
+  "publisher": "Kool.dev",
+  "website": "https://kool.dev/",
+  "url": "https://kool.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Big Red Cloud",
+  "description": "Read your Big Red Cloud accounts and search its help and training pages.",
+  "publisher": "Big Red Cloud",
+  "website": "https://bigredcloud.com/",
+  "repository": "https://github.com/BigRedCloud/red-mcp-server",
+  "url": "https://red.bigredcloud.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Red by Big Red Cloud. Secure MCP access to Big Red Cloud accounting data, workflows, help and training."
+}

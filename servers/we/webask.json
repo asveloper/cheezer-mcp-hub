@@ -1,0 +1,25 @@
+{
+  "name": "WebAsk",
+  "description": "Build surveys, read the answers and make reports in WebAsk.",
+  "publisher": "WebAsk",
+  "website": "https://webask.io/skills",
+  "repository": "https://github.com/WebAskio/webask-mcp",
+  "url": "https://mcp.webask.io/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "WebAsk API key",
+      "hint": "WebAsk API key: Settings → API / MCP.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "WebAsk. Build surveys, read answers and make reports in WebAsk from an AI assistant."
+}

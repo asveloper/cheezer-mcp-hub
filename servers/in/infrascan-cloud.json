@@ -1,0 +1,23 @@
+{
+  "name": "InfraScan Cloud",
+  "description": "Find AWS costs and security problems with a fix for each. It only reads.",
+  "publisher": "SolDevelo",
+  "website": "https://infrascan.soldevelo.com/",
+  "url": "https://infrascan.soldevelo.com/cloud/api/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "InfraScan Cloud token",
+      "hint": "In InfraScan Cloud under Settings, AI agents.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "InfraScan Cloud. Read-only AWS cost and security findings, priced in $/month, with a fix for each"
+}

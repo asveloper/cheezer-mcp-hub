@@ -1,0 +1,11 @@
+{
+  "name": "Occavia Wedding Planner",
+  "description": "Plan a wedding: the seating, the budget, a checklist and the dates for the invitations.",
+  "publisher": "Occavia",
+  "website": "https://www.occavia.com/",
+  "url": "https://www.occavia.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Occavia Wedding Planner. Wedding seating plans you can edit, budget split, checklist, invitation dates, countdown, QR code"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Jettax 360",
+  "description": "Look up the invoices and tax checks of an accounting firm's clients in Brazil in Jettax. It only reads.",
+  "publisher": "Jettax",
+  "website": "https://jettax360.com.br/",
+  "url": "https://mcp.jettax360.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

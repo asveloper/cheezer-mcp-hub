@@ -1,0 +1,12 @@
+{
+  "name": "A/B Simulate",
+  "description": "Let a model predict which of your marketing texts would win a test.",
+  "publisher": "Jacquard",
+  "website": "https://absimulate.jacquard.com/",
+  "url": "https://absimulate.jacquard.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "A/B Simulate by Jacquard. Simulates an A/B test between 2 to 20 drafts of marketing copy and predicts the winner."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "iCount",
+  "description": "Write invoices and do the bookkeeping of your company in Israel with iCount.",
+  "publisher": "iCount",
+  "website": "https://icount.co.il/",
+  "url": "https://mcp.icount.co.il/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "accounting, bookkeeping"
+}

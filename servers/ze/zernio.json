@@ -1,0 +1,11 @@
+{
+  "name": "Zernio",
+  "description": "Schedule social posts, manage inboxes, run ads and read analytics. Find recipes in the docs.",
+  "publisher": "Zernio",
+  "website": "https://docs.zernio.com/",
+  "repository": "https://github.com/zernio-dev/gemini-cli-extension",
+  "url": "https://mcp.zernio.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

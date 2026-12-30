@@ -1,0 +1,10 @@
+{
+  "name": "aico",
+  "description": "Run the shop, the till and the stock of your company on the Swiss platform aico.",
+  "publisher": "aico",
+  "website": "https://aico.swiss/",
+  "url": "https://mcp.aico.swiss/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

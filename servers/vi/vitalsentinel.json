@@ -1,0 +1,11 @@
+{
+  "name": "VitalSentinel",
+  "description": "SEO and website monitoring for Google and AI search: indexing, crawlers, Core Web Vitals and GSC.",
+  "publisher": "VitalSentinel",
+  "website": "https://docs.vitalsentinel.com/",
+  "repository": "https://github.com/VitalSentinel/mcp-plugin",
+  "url": "https://mcp.vitalsentinel.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CloudYa",
+  "description": "Work with the invoices and books of your small firm in CloudYa, for the Dominican Republic.",
+  "publisher": "CloudYa",
+  "website": "https://cloudya.do/",
+  "url": "https://mcp.cloudya.do/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

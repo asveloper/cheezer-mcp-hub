@@ -1,0 +1,22 @@
+{
+  "name": "Recruiter Roles",
+  "description": "Search Recruiter Roles: live recruiter jobs, companies, sectors, locations, and market stats.",
+  "publisher": "pcmarts",
+  "website": "https://recruiterroles.com/",
+  "repository": "https://github.com/pcmarts/recruiter-roles-mcp",
+  "url": "https://recruiterroles.com/api/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "recruiter_roles_api_key",
+      "label": "Recruiter Roles API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

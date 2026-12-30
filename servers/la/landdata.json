@@ -1,0 +1,11 @@
+{
+  "name": "LandData",
+  "description": "Look up homes and land in Korea: court auctions, public sales and what was really paid.",
+  "publisher": "LandData",
+  "website": "https://mcp.landata.co.kr/guide",
+  "url": "https://mcp.landata.co.kr/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LandData Korean Auctions & Real Estate. Search Korean court auctions, Onbid public sales, real transactions and land records (read-only)."
+}

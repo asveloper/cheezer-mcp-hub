@@ -1,0 +1,22 @@
+{
+  "name": "Airlok",
+  "description": "Deploy sites, Telegram bots and backends to Airlok or your own server.",
+  "publisher": "Airlok",
+  "website": "https://www.airlok.ru/docs/ai-agent/",
+  "url": "https://app.airlok.ru/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Airlok API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Airlok. Deploy sites, Telegram bots and backends to Airlok hosting or your VPS: logs, env vars, domains."
+}

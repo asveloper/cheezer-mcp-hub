@@ -1,0 +1,10 @@
+{
+  "name": "AGRI",
+  "description": "Manage farm work in AGRI: labor, harvest, irrigation, stock, purchases and costs.",
+  "publisher": "AGRI SpA",
+  "website": "https://www.agri.so/",
+  "url": "https://agri-mcp.tcit.cl/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

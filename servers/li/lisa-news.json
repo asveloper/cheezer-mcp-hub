@@ -1,0 +1,10 @@
+{
+  "name": "Lisa News",
+  "description": "Read and hear the news of Argentina, put together from many papers, in Lisa News.",
+  "publisher": "Lisa News",
+  "website": "https://lisaaiapp.com/",
+  "url": "https://mcp.lisaaiapp.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

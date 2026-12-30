@@ -1,0 +1,10 @@
+{
+  "name": "MAIA",
+  "description": "Ask questions about places and get answers as maps and tables.",
+  "publisher": "MAIA Analytics",
+  "website": "https://www.maia-analytics.com/",
+  "url": "https://api.maia-analytics.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

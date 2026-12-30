@@ -1,0 +1,10 @@
+{
+  "name": "GIBIRNet",
+  "description": "Check which internet plans your address in Turkey can get from GIBIRNet.",
+  "publisher": "GIBIRNet",
+  "website": "https://gibir.net.tr/",
+  "url": "https://mcp-app.gibir.net.tr/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "LifeMaster",
+  "description": "Manage tasks, projects, reminders, calendar and permitted native-agent actions in LifeMaster.",
+  "publisher": "mmsk2007",
+  "repository": "https://github.com/mmsk2007/lifemaster-mcp",
+  "url": "https://app.lifemaster.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

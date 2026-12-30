@@ -1,0 +1,12 @@
+{
+  "name": "PitchGhost",
+  "description": "Find posts on LinkedIn, Reddit, Facebook and X that matter to your team with PitchGhost.",
+  "publisher": "PitchGhost",
+  "website": "https://pitchghost.com/",
+  "repository": "https://github.com/PitchGhost/mcp",
+  "url": "https://mcp.pitchghost.com/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PitchGhost. AI-powered social listening across Twitter, LinkedIn, Reddit, Facebook, and more."
+}

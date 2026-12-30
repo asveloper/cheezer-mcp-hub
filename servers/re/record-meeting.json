@@ -1,0 +1,11 @@
+{
+  "name": "Record Meeting",
+  "description": "Search your recorded meetings and read their speaker-labelled transcripts and AI notes.",
+  "publisher": "Qualtir",
+  "website": "https://recordmeeting.com/agent-setup",
+  "repository": "https://github.com/Qualtir/RecordMeetingMCP",
+  "url": "https://api.recordmeeting.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 108
+}

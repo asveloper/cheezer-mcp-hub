@@ -1,0 +1,11 @@
+{
+  "name": "Netcraft",
+  "description": "Follow the fake websites and other fraud against your brand that Netcraft finds.",
+  "publisher": "Netcraft",
+  "website": "https://netcraft.com/",
+  "url": "https://mcp.netcraft.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

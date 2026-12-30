@@ -1,0 +1,80 @@
+{
+  "name": "NetBox",
+  "description": "Ask NetBox about your network: devices, racks, sites, IP addresses, cables and what changed. It only reads.",
+  "publisher": "NetBox Labs",
+  "website": "https://netboxlabs.com/",
+  "repository": "https://github.com/netboxlabs/netbox-mcp-server",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "netbox_url",
+      "label": "Address of your NetBox",
+      "hint": "Such as https://netbox.example.com/. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "NETBOX_URL"
+    },
+    {
+      "id": "netbox_token",
+      "label": "NetBox API token",
+      "hint": "In NetBox under your profile, API Tokens. Reading is enough.",
+      "secret": true,
+      "in": "env",
+      "variable": "NETBOX_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 270,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "netboxlabs/netbox-mcp-server",
+      "commit": "515a8e5f7be81db5a439d43cafdccdff2970495a",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "python": "3.13"
+      }
+    },
+    "command": "netbox-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 173797376
+  },
+  "tools": [
+    {
+      "name": "netbox_get_objects",
+      "title": "Netbox Get Objects",
+      "description": "Get objects from NetBox based on their type and filters Args: object_type: String representing the NetBox object type (e.g. \"dcim.device\", \"ipam.ipaddress\") filters: dict of filters to apply to the…",
+      "readOnly": true
+    },
+    {
+      "name": "netbox_get_object_by_id",
+      "title": "Netbox Get Object By Id",
+      "description": "Get detailed information about a specific NetBox object by its ID.",
+      "readOnly": true
+    },
+    {
+      "name": "netbox_get_changelogs",
+      "title": "Netbox Get Changelogs",
+      "description": "Get object change records (changelogs) from NetBox based on filters. Filtering options include: - user_id: Filter by user ID who made the change - user: Filter by username who made the change…",
+      "readOnly": true
+    },
+    {
+      "name": "netbox_search_objects",
+      "title": "Netbox Search Objects",
+      "description": "Perform global search across NetBox infrastructure. Searches names, descriptions, IP addresses, serial numbers, asset tags, and other key fields across multiple object types. Args: query: Search term…",
+      "readOnly": true
+    },
+    {
+      "name": "netbox_get_available_prefixes",
+      "title": "Netbox Get Available Prefixes",
+      "description": "Find space inside a prefix that is not covered by a child prefix. Read-only. Only child prefixes are considered. IP addresses and IP ranges assigned directly under the parent are not subtracted, so…",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Unbound",
+  "description": "See how your engineers use coding assistants and what it costs, in Unbound.",
+  "publisher": "Unbound",
+  "website": "https://getunbound.ai/",
+  "url": "https://mcp.getunbound.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

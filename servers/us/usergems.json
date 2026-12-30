@@ -1,0 +1,11 @@
+{
+  "name": "UserGems",
+  "description": "See which companies and people are likely to buy from you now, in UserGems.",
+  "publisher": "UserGems",
+  "website": "https://usergems.com/",
+  "url": "https://mcp.usergems.com/",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

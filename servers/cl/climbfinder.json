@@ -1,0 +1,11 @@
+{
+  "name": "climbfinder",
+  "description": "Find climbs for cyclists and see how long and steep they are on climbfinder.",
+  "publisher": "climbfinder",
+  "website": "https://climbfinder.com/",
+  "url": "https://mcp.climbfinder.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

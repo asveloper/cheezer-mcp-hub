@@ -1,0 +1,10 @@
+{
+  "name": "Rev AI Docs",
+  "description": "Look up how to turn speech into text with the API of Rev AI.",
+  "publisher": "Rev",
+  "website": "https://rev.ai/",
+  "url": "https://docs.rev.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

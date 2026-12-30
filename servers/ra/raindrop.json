@@ -1,0 +1,13 @@
+{
+  "name": "Raindrop.ai",
+  "description": "See what the assistants you built do in live use, spot problems and test fixes in Raindrop.",
+  "publisher": "Raindrop",
+  "website": "https://raindrop.ai/",
+  "repository": "https://github.com/raindrop-ai/ai-plugin",
+  "url": "https://mcp.raindrop.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0
+}

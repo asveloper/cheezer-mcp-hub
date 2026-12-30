@@ -1,0 +1,11 @@
+{
+  "name": "SPAC Research",
+  "description": "Look up data and news on SPACs, shell companies that take others public, in SPAC Research.",
+  "publisher": "SPAC Research",
+  "website": "https://spacresearch.com/",
+  "url": "https://mcp.spacresearch.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

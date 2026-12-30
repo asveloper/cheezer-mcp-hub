@@ -1,0 +1,11 @@
+{
+  "name": "Concord",
+  "description": "Work with consent, privacy requests, data maps and vendors in Concord.",
+  "publisher": "Concord",
+  "website": "https://www.concord.tech/",
+  "url": "https://api.concord.tech/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Concord. Work with your Concord privacy and trust data: consent, privacy requests, data map, risks, vendors."
+}

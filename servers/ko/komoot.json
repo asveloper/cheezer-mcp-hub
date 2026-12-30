@@ -1,0 +1,11 @@
+{
+  "name": "komoot",
+  "description": "Plan hiking and cycling routes and find highlights along the way with komoot.",
+  "publisher": "komoot",
+  "website": "https://www.komoot.com/",
+  "url": "https://mcp.main.komoot.net/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6
+}

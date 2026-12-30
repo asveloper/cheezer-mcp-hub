@@ -1,0 +1,11 @@
+{
+  "name": "Dolbila",
+  "description": "AI that makes phone calls for you. It waits on hold and rings you if needed.",
+  "publisher": "bandura-git",
+  "website": "https://www.dolbila.com/setup",
+  "repository": "https://github.com/bandura-git/dolbila-mcp",
+  "url": "https://www.dolbila.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

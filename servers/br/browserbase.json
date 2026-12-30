@@ -1,0 +1,23 @@
+{
+  "name": "Browserbase",
+  "description": "Open web pages in a browser in the cloud, click, fill in forms and read data.",
+  "publisher": "Browserbase",
+  "website": "https://www.browserbase.com/",
+  "repository": "https://github.com/browserbase/mcp-server-browserbase",
+  "url": "https://mcp.browserbase.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Browserbase API key",
+      "hint": "In Browserbase under Settings, API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

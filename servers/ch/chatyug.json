@@ -1,0 +1,10 @@
+{
+  "name": "ChatYug",
+  "description": "Send WhatsApp messages and templates of your business with ChatYug, from India.",
+  "publisher": "ChatYug",
+  "website": "https://chatyug.com/",
+  "url": "https://mcp.chatyug.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

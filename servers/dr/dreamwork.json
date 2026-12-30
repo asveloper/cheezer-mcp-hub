@@ -1,0 +1,13 @@
+{
+  "name": "Dreamwork",
+  "description": "Find jobs, write application papers and track applications in Dreamwork.",
+  "publisher": "Dreamwork",
+  "website": "https://www.dreamworkhq.com/agents",
+  "repository": "https://github.com/dreamworkhq/mcp",
+  "url": "https://mcp.dreamworkhq.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Dreamwork. Job search, application materials, and application tracking for AI assistants."
+}

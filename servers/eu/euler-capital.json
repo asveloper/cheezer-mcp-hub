@@ -1,0 +1,11 @@
+{
+  "name": "Euler.capital",
+  "description": "Compare listed software companies by growth, value and key figures from their reports.",
+  "publisher": "Euler.capital",
+  "website": "https://euler.capital/",
+  "url": "https://api.euler.capital/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Euler. Financials, KPIs, peer benchmarks, growth outlook and valuation for public SaaS companies."
+}

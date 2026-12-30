@@ -1,0 +1,11 @@
+{
+  "name": "Zapit",
+  "description": "Ukrainian IT job market: vacancies, salaries, skills in demand. Ask in plain English or Ukrainian.",
+  "publisher": "eugene-kyrychenko",
+  "website": "https://zapit.work/en/agents",
+  "repository": "https://github.com/eugene-kyrychenko/zapit-mcp",
+  "url": "https://zapit.work/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

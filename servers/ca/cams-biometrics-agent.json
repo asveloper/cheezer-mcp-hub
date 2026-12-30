@@ -1,0 +1,10 @@
+{
+  "name": "Cams Biometrics Agent",
+  "description": "View and manage Cams Biometrics devices, device users and attendance.",
+  "publisher": "Cams",
+  "repository": "https://github.com/camsbiometrics/cams-biometrics-agent",
+  "url": "https://agent.camsbiometrics.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

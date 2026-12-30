@@ -1,0 +1,12 @@
+{
+  "name": "Worktable",
+  "description": "A workspace where you and your agents create and revise Docs, HTML tools, drawings, and Records.",
+  "publisher": "Worktable",
+  "website": "https://www.worktable.cloud/",
+  "repository": "https://github.com/worktable/worktable-plugin",
+  "url": "https://app.worktable.cloud/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "aliases": ["worktable"],
+  "stars": 0
+}

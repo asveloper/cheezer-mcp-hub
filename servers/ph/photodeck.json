@@ -1,0 +1,12 @@
+{
+  "name": "PhotoDeck",
+  "description": "Manage the files, galleries and orders of your photo website on PhotoDeck.",
+  "publisher": "PhotoDeck",
+  "website": "https://www.photodeck.com/",
+  "url": "https://api.photodeck.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "PhotoDeck. Work with files, galleries, AI assistants, orders, timeline and more on PhotoDeck accounts."
+}

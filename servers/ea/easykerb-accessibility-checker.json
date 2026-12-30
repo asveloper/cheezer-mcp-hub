@@ -1,0 +1,11 @@
+{
+  "name": "Easykerb Accessibility Checker",
+  "description": "Check a website for WCAG 2.2 problems in a real browser and get the fixes. Free, no account.",
+  "publisher": "shakirovulugbk",
+  "website": "https://easykerb.com/",
+  "repository": "https://github.com/shakirovulugbk/easykerb-agent-plugin",
+  "url": "https://easykerb.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

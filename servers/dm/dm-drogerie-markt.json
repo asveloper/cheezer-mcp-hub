@@ -1,0 +1,12 @@
+{
+  "name": "dm-drogerie markt",
+  "description": "Search the products of the drugstore dm with details and stock in stores near you.",
+  "publisher": "dm",
+  "website": "https://dm.de/",
+  "url": "https://mcp.dm.de/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Real-time product data, semantic search and more from dm-drogerie markt, Europe's leading drugstore."
+}

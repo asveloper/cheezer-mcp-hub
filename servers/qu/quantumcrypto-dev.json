@@ -1,0 +1,12 @@
+{
+  "name": "QuantumCrypto.dev",
+  "description": "See which coins, wallets and websites are ready for attacks by quantum computers.",
+  "publisher": "QuantumCrypto.dev",
+  "website": "https://www.quantumcrypto.dev/",
+  "repository": "https://github.com/quantumcrypto-dev/pqc-tracker-mcp",
+  "url": "https://www.quantumcrypto.dev/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "QuantumCrypto.dev Post-Quantum Crypto Tracker. Primary-sourced PQC readiness: 128 coins, 71 wallets, 26 proofs, 22 deadlines & 150 TLS scans"
+}

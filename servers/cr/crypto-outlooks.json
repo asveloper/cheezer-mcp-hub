@@ -1,0 +1,11 @@
+{
+  "name": "Crypto Outlooks",
+  "description": "Crypto market data: derivatives, funding, ETF flows, news, plus openly scored calls.",
+  "publisher": "Crypto Outlooks",
+  "website": "https://cryptooutlooks.com/agents/features",
+  "repository": "https://github.com/CryptoOutlooks/mcp",
+  "url": "https://mcp.cryptooutlooks.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

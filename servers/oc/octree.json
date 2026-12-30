@@ -1,0 +1,23 @@
+{
+  "name": "Octree",
+  "description": "Turn LaTeX into a PDF and find out what is wrong with it, through the editor Octree.",
+  "publisher": "Octree",
+  "website": "https://www.useoctree.com/developers",
+  "url": "https://app.useoctree.com/api/mcp",
+  "category": "science",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Octree API key",
+      "hint": "Octree API key (create one in Settings → API keys at app.useoctree.com)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Octree LaTeX. Compile and check LaTeX to PDF from any AI agent: errors, fixes and quota via Octree."
+}

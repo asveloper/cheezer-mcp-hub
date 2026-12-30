@@ -1,0 +1,34 @@
+{
+  "name": "PredictLeads",
+  "description": "See what a company is up to: whom it hires, which software it uses, who its customers are.",
+  "publisher": "PredictLeads",
+  "website": "https://predictleads.com/",
+  "url": "https://mcp.predictleads.com/",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-Api-Key",
+      "hint": "API key for authentication.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    },
+    {
+      "id": "key1",
+      "label": "X-Api-Token",
+      "hint": "API token for authentication.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PredictLeads. Company Insights: job postings, tech stack, news events, key customers, similar companies..."
+}

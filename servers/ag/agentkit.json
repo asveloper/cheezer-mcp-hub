@@ -1,0 +1,10 @@
+{
+  "name": "Agentkit",
+  "description": "Look into the agents, knowledge sources and support conversations of your Agentkit workspace.",
+  "publisher": "agikits",
+  "repository": "https://github.com/agikits/agentkit-cli",
+  "url": "https://agentkit.ai/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

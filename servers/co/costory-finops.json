@@ -1,0 +1,11 @@
+{
+  "name": "Costory FinOps",
+  "description": "Cloud and LLM cost context for platform teams. Read-only on your cloud.",
+  "publisher": "costory-io",
+  "website": "https://www.costory.io/",
+  "repository": "https://github.com/costory-io/finops-skills",
+  "url": "https://app-api.costory.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 5
+}

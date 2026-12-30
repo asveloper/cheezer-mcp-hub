@@ -1,0 +1,11 @@
+{
+  "name": "FundingTracker",
+  "description": "MCA calculators, funder directory and guides, plus sign-in access to your own deals and payments.",
+  "publisher": "Mikelb32",
+  "website": "https://fundingtracker.app/",
+  "repository": "https://github.com/Mikelb32/fundingtracker-mcp",
+  "url": "https://fundingtracker.app/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

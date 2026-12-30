@@ -1,0 +1,11 @@
+{
+  "name": "GetKonnektED",
+  "description": "Find and book South African businesses: barbers, salons, trades, property viewings, law firms.",
+  "publisher": "GetKonnektED",
+  "website": "https://getkonnekted.com/",
+  "repository": "https://github.com/Getkonnekted-AI/getkonnekted-find-book-mcp",
+  "url": "https://getkonnekted.com/api/mcp/business",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

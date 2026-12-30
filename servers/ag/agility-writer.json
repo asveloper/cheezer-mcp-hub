@@ -1,0 +1,22 @@
+{
+  "name": "Agility Writer",
+  "description": "Write and improve articles for your website and see if they get found, with Agility Writer.",
+  "publisher": "Agility Writer",
+  "website": "https://agilitywriter.ai/",
+  "url": "https://mcp.agilitywriter.ai/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Agility Writer API key",
+      "hint": "In your Agility Writer account. It needs a paid plan.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

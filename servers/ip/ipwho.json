@@ -1,0 +1,24 @@
+{
+  "name": "IPWho",
+  "description": "Look up the place, network, currency and time zone of up to 100 IP addresses at once.",
+  "publisher": "IPWho",
+  "website": "https://www.ipwho.org/",
+  "repository": "https://github.com/lavrox/ipwho-mcp",
+  "url": "https://mcp.ipwho.org/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "IPWho API key",
+      "hint": "Your IPWho.org API key. Authorization: is also accepted. No key, no service.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "IPWho.org IP Geolocation API MCP Server. MCP server for the IPWho.org IP geolocation API: one IP or up to 100 per call, hosted or local."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Yay.com",
+  "description": "Look after the phone numbers, calls and users of your company at Yay.com.",
+  "publisher": "Yay.com",
+  "website": "https://yay.com/",
+  "url": "https://mcp.yay.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

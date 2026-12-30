@@ -1,0 +1,12 @@
+{
+  "name": "RockFlow",
+  "description": "See your shares, options and orders at the broker RockFlow and how its top traders do.",
+  "publisher": "RockFlow",
+  "website": "https://rockflow.ai/",
+  "url": "https://mcp.rockflow.ai/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "RockFlow. Market data, options, positions, orders and RockStar leaderboards for RockFlow brokerage."
+}

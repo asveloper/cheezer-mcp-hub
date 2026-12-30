@@ -1,0 +1,23 @@
+{
+  "name": "AudioPod AI",
+  "description": "Separate speakers and stems, transcribe, remove noise, make speech, voices, music and MIDI.",
+  "publisher": "AudioPod AI",
+  "website": "https://docs.audiopod.ai/agents",
+  "repository": "https://github.com/AudiopodAI/audiopod-plugins",
+  "url": "https://mcp.audiopod.ai",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "audiopod_api_key",
+      "label": "Audio Pod API key",
+      "hint": "Your AudioPod API key (ap_...) from audiopod.ai/dashboard/account/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

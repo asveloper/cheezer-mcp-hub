@@ -1,0 +1,40 @@
+{
+  "name": "AdTest.AI",
+  "description": "Score an image, video or text ad before you pay for it and get concrete fixes.",
+  "publisher": "AdTest.AI",
+  "website": "https://adtest.ai/",
+  "repository": "https://github.com/menaker/adtest-gemini-cli-extension",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "adtest_api_key",
+      "label": "AdTest.AI API key",
+      "hint": "At app.adtest.ai, under Developer. It starts with adk_. Each analysis costs $1 from your wallet there.",
+      "secret": true,
+      "in": "env",
+      "variable": "ADTEST_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "adtest-mcp",
+      "version": "1.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "adtest-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28475392
+  },
+  "tools": [
+    {
+      "name": "analyze_advert",
+      "description": "Run an AI-only analysis of an advert and get a detailed scoring report. Provide exactly ONE of: url (a public image or video URL), file_path (a local image/video file to upload), or text (ad copy)…"
+    }
+  ]
+}

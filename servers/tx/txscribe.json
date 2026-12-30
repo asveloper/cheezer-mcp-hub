@@ -1,0 +1,12 @@
+{
+  "name": "txscribe",
+  "description": "Send txscribe a link to a recording, get what is said as text and read a short version.",
+  "publisher": "txscribe",
+  "website": "https://txscribe.ai/",
+  "repository": "https://github.com/txscribe-ai/txscribe-mcp",
+  "url": "https://txscribe.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "txscribe. Transcribe a link, then read the transcript and summary from your txscribe account."
+}

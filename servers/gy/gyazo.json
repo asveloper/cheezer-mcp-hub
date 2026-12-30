@@ -1,0 +1,53 @@
+{
+  "name": "Gyazo",
+  "description": "Search the screenshots you keep in Gyazo, look at them and the text in them, and upload new ones.",
+  "publisher": "Helpfeel",
+  "website": "https://gyazo.com/",
+  "repository": "https://github.com/nota/gyazo-mcp-server",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "gyazo_access_token",
+      "label": "Gyazo access token",
+      "hint": "At gyazo.com/oauth/applications, on an app of yours. Searching needs Gyazo Pro.",
+      "secret": true,
+      "in": "env",
+      "variable": "GYAZO_ACCESS_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "stars": 28,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@notainc/gyazo-mcp-server",
+      "version": "0.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "gyazo-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 42049536
+  },
+  "tools": [
+    {
+      "name": "gyazo_search",
+      "description": "Full-text search for captures uploaded by users on Gyazo"
+    },
+    {
+      "name": "gyazo_image",
+      "description": "Fetch image content and metadata from Gyazo"
+    },
+    {
+      "name": "gyazo_latest_image",
+      "description": "Fetch latest uploaded image content and metadata from Gyazo"
+    },
+    {
+      "name": "gyazo_upload",
+      "description": "Upload an image to Gyazo"
+    }
+  ]
+}

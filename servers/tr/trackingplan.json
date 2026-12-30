@@ -1,0 +1,11 @@
+{
+  "name": "Trackingplan",
+  "description": "Ask the Trackingplan agent about your tracking data. Every answer shows the queries behind it.",
+  "publisher": "Trackingplan",
+  "website": "https://www.trackingplan.com/",
+  "repository": "https://github.com/trackingplan/trackingplan-mcp",
+  "url": "https://mcp.trackingplan.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

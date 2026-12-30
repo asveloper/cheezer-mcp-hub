@@ -1,0 +1,13 @@
+{
+  "name": "APIs.io",
+  "description": "Find and compare APIs and their providers in the APIs.io catalog.",
+  "publisher": "APIs.io",
+  "website": "https://apis.io/",
+  "repository": "https://github.com/api-search/apis-io-aws",
+  "url": "https://apis.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Discover, rate and compare APIs and providers in the APIs.io catalog; manage a listing you own."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SchoolScope",
+  "description": "Compare schools in California by official test scores and find out how to apply with SchoolScope.",
+  "publisher": "SchoolScope",
+  "website": "https://schoolscope.co/",
+  "url": "https://mcp.schoolscope.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SchoolScope. California school data for AI agents — scores, comparisons, feeder paths, TK ages, applications."
+}

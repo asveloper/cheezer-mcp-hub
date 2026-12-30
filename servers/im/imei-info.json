@@ -1,0 +1,11 @@
+{
+  "name": "IMEI.info",
+  "description": "Check a phone by its IMEI number: model, warranty, carrier lock and blacklist.",
+  "publisher": "IMEI.info",
+  "website": "https://imei.info/",
+  "url": "https://mcp.imei.info/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

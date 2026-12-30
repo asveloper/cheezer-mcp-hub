@@ -1,0 +1,12 @@
+{
+  "name": "Clerk",
+  "description": "Manage sign-in, users, organizations and domains of your apps in Clerk and get code for them.",
+  "publisher": "Clerk",
+  "website": "https://clerk.com/",
+  "url": "https://mcp.clerk.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Clerk. Manage Clerk applications, users, and production domains, and get Clerk SDK code snippets."
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Crypto Fear & Greed by kukapay",
+  "description": "The Crypto Fear & Greed Index of today and of past days, and where it is heading.",
+  "publisher": "kukapay",
+  "repository": "https://github.com/kukapay/crypto-feargreed-mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["cryptofeargreed"],
+  "stars": 53,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "kukapay/crypto-feargreed-mcp",
+      "commit": "b1f22947d81be0e34a502dfed0b866024db46e6a",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "python": "3.13",
+        "with": ["mcp<2"]
+      }
+    },
+    "command": "python",
+    "args": ["main.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 146329600
+  },
+  "tools": [
+    {
+      "name": "get_current_fng_tool",
+      "description": "Get the current Crypto Fear & Greed Index as a tool."
+    },
+    {
+      "name": "get_historical_fng_tool",
+      "description": "Get historical Fear & Greed Index for specified number of days as a tool. Parameters: days (int): Number of days to retrieve (must be a positive integer). Returns: str: Historical Fear & Greed Index…"
+    },
+    {
+      "name": "analyze_fng_trend",
+      "description": "Analyze trends in Crypto Fear & Greed Index over specified days. Parameters: days (int): Number of days to analyze (must be a positive integer). Returns: str: A string containing the analysis…"
+    }
+  ]
+}

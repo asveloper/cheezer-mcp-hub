@@ -1,0 +1,11 @@
+{
+  "name": "Lawstronaut",
+  "description": "Search laws and court cases of many countries, taken from official sources.",
+  "publisher": "Lawstronaut",
+  "website": "https://lawstronaut.com/",
+  "url": "https://mcp.lawstronaut.com",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Lawstronaut. Connect AI to millions of laws and court cases with the Lawstronaut MCP."
+}

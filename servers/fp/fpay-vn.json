@@ -1,0 +1,33 @@
+{
+  "name": "Fpay.vn",
+  "description": "Vietnam 78-bank NAPAS 247 & USDT QR, payment webhooks & Cloud Cron (11, OAuth 2.1).",
+  "publisher": "phamdoanduc",
+  "website": "https://pay.netz.vn/",
+  "repository": "https://github.com/phamdoanduc/fpay-plugin-repo",
+  "url": "https://fpay.vn/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Scoped AI Token (fp_mcp_... from pay.netz.vn/mcp/permissions) for account & transaction tools; 7 public tools work without auth.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "key1",
+      "label": "X-Fpay-Token",
+      "hint": "Merchant bank/crypto gateway token for get_transactions and verify_payment.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Fpay-Token",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

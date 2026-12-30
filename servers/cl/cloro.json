@@ -1,0 +1,14 @@
+{
+  "name": "cloro",
+  "description": "Collect what AI assistants, Google and Bing answer, by country.",
+  "publisher": "cloro",
+  "website": "https://cloro.com/",
+  "repository": "https://github.com/cloro-dev/mcp-server",
+  "url": "https://mcp.cloro.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "aliases": ["cloro"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "cloro. Scrape AI answer engines, Google Search/News and Bing Search with country and state geo-targeting."
+}

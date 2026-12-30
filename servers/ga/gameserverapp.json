@@ -1,0 +1,11 @@
+{
+  "name": "GameServerApp",
+  "description": "Manage your game servers, their settings and players in GameServerApp.",
+  "publisher": "GameServerApp",
+  "website": "https://gameserverapp.com/",
+  "url": "https://mcp.gameserverapp.com/mcp/system",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GameServerApp. Manage game servers, configurations, players, and groups through the GameServerApp MCP server."
+}

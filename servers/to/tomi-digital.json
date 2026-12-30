@@ -1,0 +1,10 @@
+{
+  "name": "TOMi.digital",
+  "description": "Find and prepare lessons for your school classes in TOMi.digital, a tool in Spanish.",
+  "publisher": "TOMi.digital",
+  "website": "https://tomi.digital/",
+  "url": "https://mcp.tomi.digital/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

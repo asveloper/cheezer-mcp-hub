@@ -1,0 +1,10 @@
+{
+  "name": "RailCore",
+  "description": "Check Indian trains: live status, stations, seats, fares and booking status.",
+  "publisher": "RailCore",
+  "website": "https://railcore.tech/",
+  "url": "https://mcp.railcore.tech/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

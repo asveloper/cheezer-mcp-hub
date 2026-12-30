@@ -1,0 +1,12 @@
+{
+  "name": "Production List",
+  "description": "Look up film and TV productions in the works with companies and people.",
+  "publisher": "Production List",
+  "website": "https://www.productionlist.com/",
+  "url": "https://api.productionlist.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Production List. Live film and TV productions in development and production, with companies and people attached."
+}

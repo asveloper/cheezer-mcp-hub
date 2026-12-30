@@ -1,0 +1,11 @@
+{
+  "name": "Restream",
+  "description": "Create and manage live streams to more than 30 platforms with Restream.",
+  "publisher": "Restream",
+  "website": "https://restream.io/",
+  "url": "https://mcp.restream.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

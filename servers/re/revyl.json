@@ -1,0 +1,12 @@
+{
+  "name": "Revyl",
+  "description": "Run your mobile app on real iOS and Android devices in the cloud and check how it behaves.",
+  "publisher": "Revyl",
+  "website": "https://revyl.com/",
+  "url": "https://backend.revyl.ai/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Revyl. iOS simulators, Android emulators, web browsers and macOS computers for agents to verify their work"
+}

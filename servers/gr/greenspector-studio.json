@@ -1,0 +1,11 @@
+{
+  "name": "Greenspector Studio",
+  "description": "Measure how much battery your app or website uses on real phones in Greenspector Studio.",
+  "publisher": "Greenspector",
+  "website": "https://greenspector.com/",
+  "url": "https://mcp.greenspector.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

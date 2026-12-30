@@ -1,0 +1,10 @@
+{
+  "name": "Calidad Cloud",
+  "description": "See and export quality checks from your building sites in Calidad Cloud.",
+  "publisher": "Calidad Cloud",
+  "website": "https://calidadcloud.com/",
+  "url": "https://mcp.calidadcloud.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

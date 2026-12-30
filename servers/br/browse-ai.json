@@ -1,0 +1,11 @@
+{
+  "name": "Browse AI",
+  "description": "Extract and monitor structured data from any website with Browse AI robots.",
+  "publisher": "Browse AI",
+  "website": "https://www.browse.ai/",
+  "repository": "https://github.com/BrowseAI-Official/BrowseAI-Plugin",
+  "url": "https://mcp.browse.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

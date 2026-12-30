@@ -1,0 +1,12 @@
+{
+  "name": "PayPal",
+  "description": "Create invoices, manage payments and subscriptions and read reports in PayPal.",
+  "publisher": "PayPal",
+  "website": "https://paypal.com/",
+  "url": "https://mcp.paypal.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "PayPal MCP server provides access to PayPal services and operations for AI assistants"
+}

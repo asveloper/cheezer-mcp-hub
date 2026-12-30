@@ -1,0 +1,11 @@
+{
+  "name": "QPLIX",
+  "description": "Work with the investments and reports of wealthy clients or a family office in QPLIX.",
+  "publisher": "QPLIX",
+  "website": "https://qplix.com/",
+  "url": "https://mcp.qplix.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

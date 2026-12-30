@@ -1,0 +1,11 @@
+{
+  "name": "AddEvent",
+  "description": "Look after your events, calendars and the replies of your guests in AddEvent.",
+  "publisher": "AddEvent",
+  "website": "https://addevent.com/",
+  "url": "https://mcp.addevent.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

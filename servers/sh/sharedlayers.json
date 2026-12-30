@@ -1,0 +1,12 @@
+{
+  "name": "SharedLayers",
+  "description": "Read the comments people pinned to your website, answer them and tick them off.",
+  "publisher": "SharedLayers",
+  "website": "https://sharedlayers.com/docs/ai-apps",
+  "repository": "https://github.com/SharedLayers/mcp",
+  "url": "https://sharedlayers.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SharedLayers. Read the comments people pin on your live websites, then reply to them and resolve them."
+}

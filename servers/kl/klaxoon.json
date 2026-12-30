@@ -1,0 +1,10 @@
+{
+  "name": "Klaxoon",
+  "description": "Use your Klaxoon by Wrike whiteboards. Read, summarize, organize, and update Klaxoon whiteboards, helping teams prepare workshops, turn notes into structured sticky notes, and draw diagrams, all by talking.",
+  "publisher": "wrike",
+  "repository": "https://github.com/wrike/klaxoon-gemini",
+  "url": "https://api.klaxoon.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

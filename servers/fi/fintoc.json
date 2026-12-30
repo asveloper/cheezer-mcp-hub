@@ -1,0 +1,11 @@
+{
+  "name": "Fintoc",
+  "description": "Look up the online payments and subscriptions your company gets through Fintoc in Chile.",
+  "publisher": "Fintoc",
+  "website": "https://fintoc.com/",
+  "url": "https://mcp.fintoc.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

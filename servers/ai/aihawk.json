@@ -1,0 +1,10 @@
+{
+  "name": "AIHawk",
+  "description": "Find open jobs that fit your CV and have the form filled in, ready for you to send.",
+  "publisher": "AIHawk",
+  "website": "https://aihawk.app/",
+  "url": "https://aihawk.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

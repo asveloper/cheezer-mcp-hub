@@ -1,0 +1,11 @@
+{
+  "name": "Portravo",
+  "description": "Turn building plans into quantities and a priced bid, for small contractors in the U.S.",
+  "publisher": "Portravo",
+  "website": "https://portravo.com/",
+  "url": "https://portravo.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Portravo Construction Takeoff. Preflight approved takeoffs with existing credits; review source gaps and export reviewed estimates."
+}

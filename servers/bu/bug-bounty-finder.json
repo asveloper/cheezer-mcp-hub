@@ -1,0 +1,23 @@
+{
+  "name": "Bug Bounty Finder",
+  "description": "Look up bug bounty programs on HackerOne and Bugcrowd.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/bug-bounty-finder",
+  "repository": "https://github.com/AnshumanAtrey/bug-bounty-finder",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/bug-bounty-finder",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

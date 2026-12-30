@@ -1,0 +1,11 @@
+{
+  "name": "NeoSmartpen",
+  "description": "Find and read what you wrote by hand in your notebooks with a NeoSmartpen.",
+  "publisher": "NeoLAB",
+  "website": "https://neolab.net/",
+  "url": "https://mcp.neolab.net/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

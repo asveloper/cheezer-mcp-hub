@@ -1,0 +1,11 @@
+{
+  "name": "OpenStax",
+  "description": "Read and search the free textbooks of OpenStax for college and high school.",
+  "publisher": "Rice University",
+  "website": "https://openstax.org/",
+  "url": "https://mcp.openstax.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

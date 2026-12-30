@@ -1,0 +1,12 @@
+{
+  "name": "Omniscope",
+  "description": "Build the steps that clean and combine your data, and charts on it, in Omniscope.",
+  "publisher": "Visokio",
+  "website": "https://visokio.com/",
+  "url": "https://omniscope.visokio.com/_api_/v1/cloudmcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Omniscope. Build and run data workflows, analyses, reports and dashboards. Inspect and verify every step."
+}

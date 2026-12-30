@@ -1,0 +1,11 @@
+{
+  "name": "JobPostings API",
+  "description": "Search 19 million open jobs from the career pages of companies with JobPostings API.",
+  "publisher": "JobPostings API",
+  "website": "https://jobpostingsapi.com/",
+  "url": "https://mcp.jobpostingsapi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "JobPostingsAPI — Real-Time ATS Jobs, Greenhouse, Lever & Workday MCP. Real-time 19.8M ATS job postings across Greenhouse, Lever, Ashby & Workday MCP ($0.20/1K)."
+}

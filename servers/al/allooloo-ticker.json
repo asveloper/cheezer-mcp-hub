@@ -1,0 +1,13 @@
+{
+  "name": "Allooloo Ticker",
+  "description": "Find the listed company behind a ticker, ISIN or LEI, with its source, from Allooloo.",
+  "publisher": "Allooloo",
+  "website": "https://getticker.ai/",
+  "repository": "https://github.com/allooloo/cm-kg",
+  "url": "https://mcp.getticker.ai/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Allooloo Ticker. The issuer behind a ticker: ISIN, LEI, listing and status, from the record: signed and receipted."
+}

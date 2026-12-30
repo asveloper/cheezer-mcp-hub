@@ -1,0 +1,11 @@
+{
+  "name": "Rimo",
+  "description": "Read the transcripts and summaries of your meetings in Rimo, used in Japan.",
+  "publisher": "Rimo",
+  "website": "https://rimo.app/",
+  "url": "https://mcp.rimo.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

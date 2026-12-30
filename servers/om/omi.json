@@ -1,0 +1,11 @@
+{
+  "name": "Omi",
+  "description": "Search the conversations, notes and tasks that your Omi pendant recorded.",
+  "publisher": "Omi",
+  "website": "https://omi.me/",
+  "url": "https://api.omi.me/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

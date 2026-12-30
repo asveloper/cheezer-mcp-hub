@@ -1,0 +1,10 @@
+{
+  "name": "Plan4Better",
+  "description": "Work with maps for city and traffic planning, such as how well places can be reached, in Plan4Better.",
+  "publisher": "Plan4Better",
+  "website": "https://plan4better.de/",
+  "url": "https://mcp.plan4better.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

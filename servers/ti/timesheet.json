@@ -1,0 +1,12 @@
+{
+  "name": "Timesheet",
+  "description": "Start and stop the clock for your work in Timesheet and see the hours of each project.",
+  "publisher": "timesheet.io",
+  "website": "https://mcp.timesheet.io/",
+  "repository": "https://github.com/timesheetIO/timesheet-mcp",
+  "url": "https://mcp.timesheet.io",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Timesheet. timesheet.io MCP server - manage timers, projects, tasks and reports"
+}

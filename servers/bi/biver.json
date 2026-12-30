@@ -1,0 +1,11 @@
+{
+  "name": "Biver",
+  "description": "Build, edit, and publish Biver landing pages, products, orders, and leads.",
+  "publisher": "biver-colony",
+  "website": "https://biver.id/",
+  "repository": "https://github.com/biver-colony/biver-mcp",
+  "url": "https://mcp.biver.id/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 1
+}

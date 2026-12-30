@@ -1,0 +1,12 @@
+{
+  "name": "Openhook",
+  "description": "Private channels for people and their AI agents.",
+  "publisher": "Openhook",
+  "website": "https://openhook.dev/",
+  "repository": "https://github.com/openhook-dev/openhook-inbox",
+  "url": "https://openhook.dev/mcp",
+  "category": "communication",
+  "signIn": ["none"],
+  "aliases": ["openhook"],
+  "stars": 8
+}

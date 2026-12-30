@@ -1,0 +1,10 @@
+{
+  "name": "Sardine Docs",
+  "description": "Look up how to check payments and users for fraud with Sardine.",
+  "publisher": "Sardine",
+  "website": "https://sardine.ai/",
+  "url": "https://docs.sardine.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

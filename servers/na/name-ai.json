@@ -1,0 +1,13 @@
+{
+  "name": "Name.ai",
+  "description": "Check whether a domain is free, who holds it and what endings cost. It only reads.",
+  "publisher": "Name.ai",
+  "website": "https://name.ai/developers",
+  "repository": "https://github.com/namekart/nameai_mcp",
+  "url": "https://mcp.name.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Name.ai MCP Server. Domain availability search, WHOIS lookup, TLD pricing and registry rules from name.ai. Read-only."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Okara AI CMO",
+  "description": "Run your AI CMO from chat: SEO audits, articles, X/LinkedIn posts, Reddit leads.",
+  "publisher": "askOkara",
+  "website": "https://okara.ai/",
+  "repository": "https://github.com/askOkara/mcp",
+  "url": "https://okara.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

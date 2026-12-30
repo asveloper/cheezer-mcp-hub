@@ -1,0 +1,11 @@
+{
+  "name": "honestdog",
+  "description": "Find checked dog breeders, breed health facts and shelter dogs in Germany.",
+  "publisher": "honestdog",
+  "website": "https://www.honestdog.de/en/ai-assistants",
+  "url": "https://server.honestdog.de/api/v1/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Vetted German dog-breeder directory, S-E breed health grades and tests, adoptable shelter dogs"
+}

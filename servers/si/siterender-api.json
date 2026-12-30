@@ -1,0 +1,23 @@
+{
+  "name": "SiteRender API",
+  "description": "Fetch public web pages live and get clean Markdown, text or HTML.",
+  "publisher": "siterender-cc",
+  "website": "https://siterender.cc/",
+  "repository": "https://github.com/siterender-cc/cli",
+  "url": "https://siterender.cc/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "siterender_api_key",
+      "label": "API key",
+      "hint": "Your SiteRender API key, from siterender.cc.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

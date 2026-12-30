@@ -1,0 +1,12 @@
+{
+  "name": "SearchSpot",
+  "description": "Plan trips, search flights and hotels and watch prices with SearchSpot.",
+  "publisher": "SearchSpot",
+  "website": "https://www.searchspot.ai/developers",
+  "repository": "https://github.com/searchspot/searchspot-plugins",
+  "url": "https://api.searchspot.ai/api/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SearchSpot. Plan and book trips: live hotel and flight search, saved trips, price watches and checkout links.. travel, booking, trips"
+}

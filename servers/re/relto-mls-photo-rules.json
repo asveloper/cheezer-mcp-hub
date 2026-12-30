@@ -1,0 +1,12 @@
+{
+  "name": "RELTO MLS Photo Rules",
+  "description": "Look up any MLS board's published rule for virtually staged listing photos. No key needed.",
+  "publisher": "HawkStackAI",
+  "website": "https://relto.app/",
+  "repository": "https://github.com/HawkStackAI/mls-imagery-policy-schema",
+  "url": "https://relto.app/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["check_board_rule"]
+}

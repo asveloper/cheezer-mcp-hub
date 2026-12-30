@@ -1,0 +1,11 @@
+{
+  "name": "Cliprise",
+  "description": "Browse private results and use eligible Cliprise credits for images, video and speech.",
+  "publisher": "Cliprise",
+  "website": "https://www.cliprise.app/",
+  "repository": "https://github.com/cliprise/cliprise-mcp",
+  "url": "https://mcp.cliprise.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Adal Cloud",
+  "description": "Receive webhooks, send HTTP requests and check each delivery in Adal Cloud.",
+  "publisher": "Adal Cloud",
+  "website": "https://adal.cloud/",
+  "url": "https://mcp.adal.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Adal Cloud. Receive webhooks, send HTTP requests, inspect delivery attempts and check traffic balance."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "AllFlyghts",
+  "description": "Find flights between any two places on earth by where they lie on the map, with AllFlyghts.",
+  "publisher": "AllFlyghts",
+  "website": "https://www.allflyghts.com/",
+  "repository": "https://github.com/dev-allflyghts/mcp-server",
+  "url": "https://mcp.allflyghts.com/mcp/",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AllFlyghts API key",
+      "hint": "Token issued through the ALLFLYGHTS developer dashboard.. Get yours at allflyghts.com/developers.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ALLFLYGHTS. Geo-based flight search MCP server. Find more flights between any two places on earth. travel, booking, trips"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Gradients Studio",
+  "description": "Gradient backgrounds with real grain, pixel and dither finishes. Free previews, no key needed.",
+  "publisher": "anusandhan",
+  "website": "https://www.gradients.studio/",
+  "repository": "https://github.com/anusandhan/gradients-studio-mcp",
+  "url": "https://www.gradients.studio/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Only for sized exports (download URLs); previews, palettes and suggestions work without it. from gradients.studio (studio → account menu → API keys).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

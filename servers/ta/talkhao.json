@@ -1,0 +1,11 @@
+{
+  "name": "Talkhao",
+  "description": "Look up Chinese words with pinyin, meanings, HSK level, strokes and sound; see your HSK progress.",
+  "publisher": "yojowa",
+  "website": "https://talkhao.ai/",
+  "repository": "https://github.com/yojowa/talkhao-plugin",
+  "url": "https://talkhao.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

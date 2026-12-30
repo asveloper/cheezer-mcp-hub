@@ -1,0 +1,12 @@
+{
+  "name": "Apricot",
+  "description": "Work on models of technical systems in SysML v2: check them, draw them and write them up.",
+  "publisher": "Apricot",
+  "website": "https://apricot.tools/",
+  "repository": "https://github.com/metadevpro/apricot-mcp",
+  "url": "https://mcp.apricot.tools/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Apricot. Manage SysML2 projects; check, evaluate, verify, query, document and diagram models."
+}

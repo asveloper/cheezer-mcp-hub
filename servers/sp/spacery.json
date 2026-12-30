@@ -1,0 +1,13 @@
+{
+  "name": "Spacery",
+  "description": "Put 3D scans and 360 degree tours of a place online and share them with a link.",
+  "publisher": "Spacery",
+  "website": "https://spacery.dev/agents",
+  "repository": "https://github.com/lukehollis/spacery",
+  "url": "https://app.spacery.dev/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 2,
+  "searchText": "Spacery: Matterport and 3D scan hosting. Paste a Matterport link and host the tour. Also E57 laser scans, Gaussian splats and 360 tours."
+}

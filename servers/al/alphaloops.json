@@ -1,0 +1,10 @@
+{
+  "name": "AlphaLoops",
+  "description": "Look up trucking companies in the US and their trucks with AlphaLoops.",
+  "publisher": "AlphaLoops",
+  "website": "https://runalphaloops.com/",
+  "url": "https://mcp-freight.runalphaloops.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

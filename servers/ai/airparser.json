@@ -1,0 +1,12 @@
+{
+  "name": "Airparser",
+  "description": "Get the facts out of invoices, receipts, scans and emails as a tidy table with Airparser.",
+  "publisher": "Airparser",
+  "website": "https://airparser.com/",
+  "url": "https://mcp.airparser.com",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Airparser. Extract structured data from invoices, receipts, PDFs, scans and emails into clean JSON."
+}

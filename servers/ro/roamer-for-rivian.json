@@ -1,0 +1,11 @@
+{
+  "name": "Roamer for Rivian",
+  "description": "Connect your Rivian car through the Roamer app. Needs Roamer Plus.",
+  "publisher": "Roamer",
+  "website": "https://evroamer.com/",
+  "url": "https://api.evroamer.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Roamer for Rivian. Requires Roamer Plus. Works with Rivian vehicles. Not affiliated with Rivian Automotive."
+}

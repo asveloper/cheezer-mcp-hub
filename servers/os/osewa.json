@@ -1,0 +1,22 @@
+{
+  "name": "Osewa",
+  "description": "Keep notes on babies, pets and people in care together with your family in Osewa, from Japan.",
+  "publisher": "Osewa",
+  "website": "https://osewa.site/",
+  "url": "https://mcp.osewa.site/mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Osewa API key",
+      "hint": "Personal Access Token issued by a signed-in human at app.osewa.site/settings/api-tokens.. AI agents cannot self-register; ask your operator for a token.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Osewa. Track and share care records for babies and plants: feedings, diapers, sleep, and watering."
+}

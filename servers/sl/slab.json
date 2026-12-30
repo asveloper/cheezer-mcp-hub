@@ -1,0 +1,11 @@
+{
+  "name": "Slab",
+  "description": "Search and read the posts and topics of your team's wiki in Slab.",
+  "publisher": "Slab",
+  "website": "https://slab.com/",
+  "url": "https://mcp.slab.com/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

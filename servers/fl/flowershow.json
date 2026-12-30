@@ -1,0 +1,12 @@
+{
+  "name": "Flowershow",
+  "description": "Put notes in Markdown or HTML online as a website, even without an account.",
+  "publisher": "Flowershow",
+  "website": "https://flowershow.app/",
+  "repository": "https://github.com/flowershow/flowershow",
+  "url": "https://flowershow.app/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Flowershow. Publish Markdown and HTML from your AI session as a live website. No account needed."
+}

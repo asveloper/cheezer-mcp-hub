@@ -1,0 +1,10 @@
+{
+  "name": "BusinessView",
+  "description": "Look up 2.3 million Danish companies in BusinessView: their accounts, owners, boards and value.",
+  "publisher": "BusinessView",
+  "website": "https://businessview.dk/",
+  "url": "https://mcp.businessview.dk/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

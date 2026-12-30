@@ -1,0 +1,11 @@
+{
+  "name": "StartupSeeker",
+  "description": "Search startups, investors, funding rounds and takeovers.",
+  "publisher": "StartupSeeker",
+  "website": "https://startup-seeker.com/",
+  "url": "https://startup-seeker.com/mcp/v4",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "StartupSeeker. Search startups, investors, funding rounds and acquisitions. Free startup database for AI agents."
+}

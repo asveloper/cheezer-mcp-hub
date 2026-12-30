@@ -1,0 +1,11 @@
+{
+  "name": "Patlytics",
+  "description": "Find earlier inventions, compare what patents protect and study a set of patents with Patlytics.",
+  "publisher": "Patlytics",
+  "website": "https://www.patlytics.ai/",
+  "url": "https://mcp.patlytics.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Supabase",
+  "description": "Manage Supabase projects: databases, tables, users, storage and functions.",
+  "publisher": "Supabase",
+  "website": "https://supabase.com/",
+  "repository": "https://github.com/supabase-community/supabase-plugin",
+  "url": "https://mcp.supabase.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "token",
+      "label": "Supabase access token",
+      "hint": "In the Supabase dashboard under Account, Access Tokens.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "stars": 78,
+  "searchText": "Supabase. MCP server for interacting with the Supabase platform"
+}

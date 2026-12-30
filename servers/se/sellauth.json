@@ -1,0 +1,11 @@
+{
+  "name": "SellAuth",
+  "description": "Run your shop for digital goods in SellAuth: products, coupons, invoices and customers.",
+  "publisher": "SellAuth",
+  "website": "https://sellauth.com/",
+  "url": "https://mcp.sellauth.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

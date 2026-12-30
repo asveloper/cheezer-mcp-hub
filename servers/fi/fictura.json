@@ -1,0 +1,11 @@
+{
+  "name": "Fictura",
+  "description": "Paywalls, onboarding, subscription analytics, A/B tests, attribution and errors for mobile apps.",
+  "publisher": "Fictura",
+  "website": "https://docs.fictura.co/",
+  "repository": "https://github.com/fictura/fictura-mcp",
+  "url": "https://mcp.fictura.co/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

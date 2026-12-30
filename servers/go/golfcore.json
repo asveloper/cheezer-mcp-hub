@@ -1,0 +1,12 @@
+{
+  "name": "GolfCore",
+  "description": "See how far the flag is, keep your scorecard and find golf courses with GolfCore.",
+  "publisher": "GolfCore",
+  "website": "https://www.golfcore.org/",
+  "repository": "https://github.com/peterwangsc/golfcore-site",
+  "url": "https://mcp.golfcore.org/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "GolfCore. AI caddie and flag distances for Premium golfers, plus course maps and tee-specific scorecards."
+}

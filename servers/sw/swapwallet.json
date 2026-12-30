@@ -1,0 +1,11 @@
+{
+  "name": "SwapWallet",
+  "description": "Crypto wallet: balances, P&L, history. Swaps, transfers and withdrawals need Telegram approval.",
+  "publisher": "SwapWallet",
+  "website": "https://swapwallet.app/",
+  "repository": "https://github.com/SwapWallet/swapwallet-mcp",
+  "url": "https://swapwallet.app/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 4
+}

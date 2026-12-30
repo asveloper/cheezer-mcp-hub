@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Mandates",
+  "description": "Your firm's client book: reviews due, meeting briefs, goals, documents and succession.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/mandate",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/mandates/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

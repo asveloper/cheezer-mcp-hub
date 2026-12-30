@@ -1,0 +1,10 @@
+{
+  "name": "SitePlenty",
+  "description": "Build complete websites by chat: write every page, add photos and a blog, preview drafts, and publish when you approve. Every page is set up for Google and AI search.",
+  "publisher": "SitePlenty",
+  "repository": "https://github.com/siteplenty/siteplenty-plugin",
+  "url": "https://app.siteplenty.com/api/v0/mcp/tools",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

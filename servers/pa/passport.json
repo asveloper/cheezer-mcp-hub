@@ -1,0 +1,10 @@
+{
+  "name": "Passport",
+  "description": "Use your work apps through one sign-in, with rules that decide what agents may do.",
+  "publisher": "rsyed94",
+  "repository": "https://github.com/rsyed94/passport-plugins",
+  "url": "https://passportmcp.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

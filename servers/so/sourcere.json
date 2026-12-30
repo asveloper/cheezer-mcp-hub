@@ -1,0 +1,10 @@
+{
+  "name": "SourceRE",
+  "description": "Work with the home listings of your US listing service (MLS) in SourceRE.",
+  "publisher": "SourceRE",
+  "website": "https://sourceredb.com/",
+  "url": "https://mcp.sourceredb.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

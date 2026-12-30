@@ -1,0 +1,11 @@
+{
+  "name": "GitRanks Contribute",
+  "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com.",
+  "publisher": "GitRanks",
+  "website": "https://gitranks.com/",
+  "repository": "https://github.com/gitranks/contribute",
+  "url": "https://mcp.gitranks.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

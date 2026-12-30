@@ -1,0 +1,23 @@
+{
+  "name": "Butterbase",
+  "description": "Run the backend of your app in Butterbase: database, sign-in, functions and files.",
+  "publisher": "Butterbase",
+  "website": "https://butterbase.ai/",
+  "repository": "https://github.com/butterbase-ai/butterbase-oss",
+  "url": "https://api.butterbase.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Butterbase API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Butterbase MCP server — manage your backend: schemas, auth, functions, storage, RAG, deploys."
+}

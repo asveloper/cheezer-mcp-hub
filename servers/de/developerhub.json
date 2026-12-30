@@ -1,0 +1,12 @@
+{
+  "name": "DeveloperHub",
+  "description": "Write, check and publish pages of your DeveloperHub docs.",
+  "publisher": "DeveloperHub",
+  "website": "https://docs.developerhub.io/",
+  "url": "https://ai.developerhub.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DeveloperHub Editor. Find, write, publish and check pages and API references in your DeveloperHub docs from an AI client"
+}

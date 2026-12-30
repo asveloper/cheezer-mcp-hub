@@ -1,0 +1,10 @@
+{
+  "name": "Ark",
+  "description": "Work with the accounts, investors and reports of your private funds in Ark.",
+  "publisher": "Ark",
+  "website": "https://arkpes.com/",
+  "url": "https://mcp.arkpes.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

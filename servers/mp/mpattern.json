@@ -1,0 +1,10 @@
+{
+  "name": "MPattern",
+  "description": "Draw sewing patterns that fit your own measurements with MPattern.",
+  "publisher": "MPattern",
+  "website": "https://mpattern.app/",
+  "url": "https://mcp.mpattern.app/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

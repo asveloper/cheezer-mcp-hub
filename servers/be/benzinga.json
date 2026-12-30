@@ -1,0 +1,11 @@
+{
+  "name": "Benzinga",
+  "description": "Look up stock market news and company figures from Benzinga. It only reads.",
+  "publisher": "Benzinga",
+  "website": "https://benzinga.com/",
+  "url": "https://mcp.benzinga.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

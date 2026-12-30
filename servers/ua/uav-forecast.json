@@ -1,0 +1,12 @@
+{
+  "name": "UAV Forecast",
+  "description": "Check whether wind and weather are good enough to fly your drone now or in the next hours.",
+  "publisher": "UAV Forecast",
+  "website": "https://www.uavforecast.com/ai-assistants",
+  "url": "https://mcp.uavforecast.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "UAV Forecast. Drone flying conditions checked against your own UAV Forecast settings: verdicts, wind, Kp."
+}

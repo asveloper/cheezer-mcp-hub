@@ -1,0 +1,11 @@
+{
+  "name": "RunningCompass",
+  "description": "Find running and endurance events and retrieve their public race and registration details.",
+  "publisher": "blogmojo",
+  "website": "https://www.runningcompass.com/",
+  "repository": "https://github.com/blogmojo/runningcompass-connectors",
+  "url": "https://mcp.runningcompass.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

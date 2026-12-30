@@ -1,0 +1,10 @@
+{
+  "name": "FinLens",
+  "description": "Look up shares, company reports and economic figures of Vietnam with FinLens.",
+  "publisher": "FinLens",
+  "website": "https://finlens.vn/",
+  "url": "https://mcp.finlens.vn/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Bitculator",
+  "description": "Look up live prices, charts and the mood on the crypto market and at its exchanges.",
+  "publisher": "Bitculator",
+  "website": "https://bitculator.com/",
+  "repository": "https://github.com/Bitculator/bitculator-mcp",
+  "url": "https://bitculator.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Bitculator API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Bitculator. Crypto market data for AI agents: live prices, OHLCV, sentiment, indicators and exchanges."
+}

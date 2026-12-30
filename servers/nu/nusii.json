@@ -1,0 +1,12 @@
+{
+  "name": "Nusii",
+  "description": "Write offers for your clients in Nusii, set the prices and see what became of them.",
+  "publisher": "Nusii",
+  "website": "https://nusii.com/docs/integrations/ai-assistants/",
+  "url": "https://app.nusii.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nusii MCP Server. Nusii MCP server for drafting, pricing, and tracking business proposals."
+}

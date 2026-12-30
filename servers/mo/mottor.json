@@ -1,0 +1,23 @@
+{
+  "name": "Mottor",
+  "description": "Build and run websites, shops and leads in the Russian site builder Mottor.",
+  "publisher": "Mottor",
+  "website": "https://lpmotor.ru/",
+  "url": "https://api.lpmotor.ru/v3/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Mottor API key",
+      "hint": "Mottor API key from the account settings, sent as a token.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Mottor. Build and run Mottor websites: pages, SEO, shop, CRM leads, data tables and publishing."
+}

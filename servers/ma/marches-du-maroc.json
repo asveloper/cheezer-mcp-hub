@@ -1,0 +1,12 @@
+{
+  "name": "Marchés du Maroc",
+  "description": "Moroccan public procurement: tenders, purchase orders, buyers, winners and prices. Free, read only.",
+  "publisher": "walidboulanouar",
+  "website": "https://marchesdumaroc.com/",
+  "repository": "https://github.com/walidboulanouar/marches-du-maroc-mcp",
+  "url": "https://marchesdumaroc.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "aliases": ["marches-du-maroc"],
+  "stars": 4
+}

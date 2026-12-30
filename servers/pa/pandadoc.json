@@ -1,0 +1,14 @@
+{
+  "name": "PandaDoc",
+  "description": "Create documents from templates, send them for signature and track them in PandaDoc.",
+  "publisher": "PandaDoc",
+  "website": "https://www.pandadoc.com/",
+  "repository": "https://github.com/PandaDoc/mcp-server-guide",
+  "url": "https://mcp.pandadoc.com/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 3,
+  "searchText": "PandaDoc MCP Server. PandaDoc MCP server for creating, sending, signing, and tracking PandaDoc documents.. e-signature, electronic signature"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "QuickFile",
+  "description": "Look up invoices, bank entries and reports of your UK business in QuickFile. It only reads.",
+  "publisher": "QuickFile",
+  "website": "https://quickfile.co.uk/",
+  "url": "https://mcp.quickfile.co.uk/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

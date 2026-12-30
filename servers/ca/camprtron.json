@@ -1,0 +1,10 @@
+{
+  "name": "Camprtron",
+  "description": "Find campsites in all 50 U.S. states, also ones without a fee, near the trails you like on Camprtron.",
+  "publisher": "Camprtron",
+  "website": "https://camprtron.com/",
+  "url": "https://mcp.camprtron.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Helmet Security",
+  "description": "Keep an eye on the assistants, plugins and tools your company uses, in Helmet Security.",
+  "publisher": "Helmet Security",
+  "website": "https://helmet.sh/",
+  "url": "https://mcp.helmet.sh/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

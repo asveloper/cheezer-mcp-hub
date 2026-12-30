@@ -1,0 +1,11 @@
+{
+  "name": "JustEmails",
+  "description": "Read and send mail and look after mailboxes on your own domains at JustEmails.",
+  "publisher": "JustEmails",
+  "website": "https://justemails.app/",
+  "url": "https://mcp.justemails.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "JustEmails. Email hosting from your AI: read and send mail, add domains, check DNS and manage mailboxes."
+}

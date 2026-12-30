@@ -1,0 +1,11 @@
+{
+  "name": "ilert Docs",
+  "description": "Look up alerts, on-call plans and status pages in the docs of ilert, from Germany.",
+  "publisher": "ilert",
+  "website": "https://ilert.com/",
+  "url": "https://docs.ilert.com/~gitbook/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

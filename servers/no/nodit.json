@@ -1,0 +1,10 @@
+{
+  "name": "Nodit",
+  "description": "Look up balances, transactions and tokens on many blockchains with Nodit.",
+  "publisher": "Lambda256",
+  "website": "https://nodit.io/",
+  "url": "https://mcp.nodit.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

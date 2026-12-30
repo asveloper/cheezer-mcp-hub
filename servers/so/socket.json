@@ -1,0 +1,11 @@
+{
+  "name": "Socket",
+  "description": "Check how safe an open source package is before your project uses it.",
+  "publisher": "Socket",
+  "website": "https://socket.dev/",
+  "url": "https://mcp.socket.dev/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

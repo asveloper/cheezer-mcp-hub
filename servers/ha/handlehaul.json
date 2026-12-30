@@ -1,0 +1,24 @@
+{
+  "name": "HandleHaul",
+  "description": "Look up public profiles, posts and comments on Instagram, TikTok, YouTube, Reddit and X.",
+  "publisher": "HandleHaul",
+  "website": "https://api.handlehaul.com/",
+  "repository": "https://github.com/handlehaul/handlehaul-mcp",
+  "url": "https://api.handlehaul.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HandleHaul API key",
+      "hint": "Your HandleHaul API key. Test keys (hh_test_) return sample data. Authorization: also works. Get one at api.handlehaul.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "HandleHaul. Read-only tools for public data from Instagram, TikTok, YouTube, Reddit, X and 9 more platforms."
+}

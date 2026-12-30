@@ -1,0 +1,10 @@
+{
+  "name": "ComputeSphere",
+  "description": "Put web services, jobs and databases online and look after them at ComputeSphere.",
+  "publisher": "ComputeSphere",
+  "website": "https://computesphere.com/",
+  "url": "https://mcp.computesphere.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

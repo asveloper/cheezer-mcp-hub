@@ -1,0 +1,11 @@
+{
+  "name": "DoubleCrawl",
+  "description": "Fetch the web pages your agent's built-in fetch can't open. Pay only for pages that arrive.",
+  "publisher": "DoubleData",
+  "website": "https://doublecrawl.com/",
+  "repository": "https://github.com/DoubleData/doublecrawl",
+  "url": "https://mcp.doublecrawl.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

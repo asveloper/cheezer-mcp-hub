@@ -1,0 +1,11 @@
+{
+  "name": "Register.Domains",
+  "description": "Check whether a domain is free, get ideas for names and see what a country's ending asks for.",
+  "publisher": "Register.Domains",
+  "website": "https://register.domains/",
+  "url": "https://public-mcp.register.domains/v1/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Register.Domains. Domain availability, name ideas, USD prices and ccTLD rules (local presence, Trustee, documents)."
+}

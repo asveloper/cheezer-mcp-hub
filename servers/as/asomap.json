@@ -1,0 +1,11 @@
+{
+  "name": "ASOMap",
+  "description": "Follow the ranks and reviews of your app in the App Store, Google Play and RuStore.",
+  "publisher": "ASOMap",
+  "website": "https://asomap.com/",
+  "url": "https://asomap.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ASOMap. ASO for App Store, Google Play and RuStore: keyword ranks, competitors, reviews, listings."
+}

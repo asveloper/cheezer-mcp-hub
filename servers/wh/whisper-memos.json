@@ -1,0 +1,13 @@
+{
+  "name": "Whisper Memos",
+  "description": "Find what you said in your Whisper Memos recordings and get it summed up.",
+  "publisher": "Whisper Memos",
+  "website": "https://whispermemos.com/",
+  "repository": "https://github.com/whispermemos/whisper-memos-plugin",
+  "url": "https://whispermemos.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Whisper Memos. Read, summarize and act on the voice memos you record with Whisper Memos."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "AI Lawyer",
+  "description": "Get answers to legal questions and drafts of contracts from AI Lawyer. Needs the Pro plan.",
+  "publisher": "AI Lawyer",
+  "website": "https://ailawyer.pro/",
+  "url": "https://mcp.ailawyer.pro/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "AI Lawyer. Ask legal questions, search your documents and draft agreements in AI Lawyer. Pro plan required."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LeadReef",
+  "description": "Find local businesses with no website or a weak one, plus their contacts, for web designers.",
+  "publisher": "LeadReef",
+  "website": "https://leadreef.ai/",
+  "repository": "https://github.com/LeadReef/leadreef-mcp",
+  "url": "https://api.leadreef.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 1
+}

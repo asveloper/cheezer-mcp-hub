@@ -1,0 +1,10 @@
+{
+  "name": "primaTime",
+  "description": "See how much time you spent on each project and which ones pay off, in primaTime.",
+  "publisher": "primaTime",
+  "website": "https://primatime.com/",
+  "url": "https://mcp.primatime.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

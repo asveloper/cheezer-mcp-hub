@@ -1,0 +1,12 @@
+{
+  "name": "AssessorSearch",
+  "description": "Enter a U.S. address and see its taxes, deeds, mortgages, permits and similar sales.",
+  "publisher": "AssessorSearch",
+  "website": "https://assessorsearch.com/",
+  "repository": "https://github.com/assessor-search/assessorsearch-mcp",
+  "url": "https://mcp.assessorsearch.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AssessorSearch. U.S. property records by address or APN: owners, taxes, deeds, mortgages, permits and comps."
+}

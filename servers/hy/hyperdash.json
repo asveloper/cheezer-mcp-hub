@@ -1,0 +1,12 @@
+{
+  "name": "Hyperdash",
+  "description": "Look up live and past markets, wallets and liquidations on Hyperliquid with Hyperdash.",
+  "publisher": "Hyperdash",
+  "website": "https://docs.hyperdash.com/",
+  "url": "https://data.hyperdash.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Hyperliquid MCP Server by Hyperdash. Hyperliquid MCP server with live and historical market, wallet and liquidation data for AI agents."
+}

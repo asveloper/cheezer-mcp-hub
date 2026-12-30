@@ -1,0 +1,11 @@
+{
+  "name": "Ryanair",
+  "description": "Look up the airports Ryanair flies to and the routes between them. It only reads.",
+  "publisher": "Ryanair",
+  "website": "https://ryanair.com/",
+  "url": "https://mcp.ryanair.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6
+}

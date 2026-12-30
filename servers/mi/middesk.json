@@ -1,0 +1,11 @@
+{
+  "name": "Middesk",
+  "description": "Check that a US company exists, is registered and who is behind it, with Middesk.",
+  "publisher": "Middesk",
+  "website": "https://middesk.com/",
+  "url": "https://mcp.middesk.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

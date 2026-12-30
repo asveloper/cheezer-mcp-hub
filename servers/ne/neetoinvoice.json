@@ -1,0 +1,12 @@
+{
+  "name": "NeetoInvoice",
+  "description": "Track working time, bill clients and run payroll reports in NeetoInvoice.",
+  "publisher": "Neeto",
+  "website": "https://neetoinvoice.com/",
+  "repository": "https://github.com/neetozone/neeto-mcp-registry",
+  "url": "https://connect.neetoinvoice.com/mcp/messages",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NeetoInvoice. Track time, bill clients, and run PTO, timesheet and payroll reports in your NeetoInvoice workspace.. HR, human resources"
+}

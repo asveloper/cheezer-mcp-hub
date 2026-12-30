@@ -1,0 +1,11 @@
+{
+  "name": "Bunbird",
+  "description": "Build, preview and publish small web apps for a group of people.",
+  "publisher": "Bunbird",
+  "website": "https://bunbird.com/",
+  "repository": "https://github.com/bunbird/plugins",
+  "url": "https://mcp.bunbird.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 12
+}

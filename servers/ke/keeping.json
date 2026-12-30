@@ -1,0 +1,11 @@
+{
+  "name": "Keeping",
+  "description": "Work through your team's shared inbox in Keeping, where each email has an owner and a status.",
+  "publisher": "Keeping",
+  "website": "https://keeping.com/",
+  "url": "https://mcp.keeping.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

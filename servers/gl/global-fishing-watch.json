@@ -1,0 +1,22 @@
+{
+  "name": "Global Fishing Watch",
+  "description": "See where ships fish around the world, from the maps and data of Global Fishing Watch.",
+  "publisher": "Global Fishing Watch",
+  "website": "https://globalfishingwatch.org/",
+  "url": "https://mcp.globalfishingwatch.org/mcp",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Global Fishing Watch API access token",
+      "hint": "At globalfishingwatch.org/our-apis/tokens, after you sign in.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

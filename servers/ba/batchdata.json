@@ -1,0 +1,11 @@
+{
+  "name": "BatchData",
+  "description": "Real estate data: property lookup, comps, search, skip tracing, phone/address checks.",
+  "publisher": "batchdataco",
+  "website": "https://batchdata.io/",
+  "repository": "https://github.com/batchdataco/batchdata-mcp-server",
+  "url": "https://mcp.batchdata.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

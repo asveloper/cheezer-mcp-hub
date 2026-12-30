@@ -1,0 +1,12 @@
+{
+  "name": "ThousandEyes Internet Outages",
+  "description": "See current outages of networks and apps on the internet, as measured by ThousandEyes.",
+  "publisher": "Cisco",
+  "website": "https://www.thousandeyes.com/",
+  "url": "https://api.thousandeyes.com/mcp-public",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "ThousandEyes MCP. ThousandEyes MCP Server for network intelligence: outages, anomalies, alerts, events, and tests."
+}

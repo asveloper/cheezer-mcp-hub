@@ -1,0 +1,12 @@
+{
+  "name": "HutchDB",
+  "description": "Keep your own data in tables in HutchDB and build a small app on it, such as a customer list.",
+  "publisher": "HutchDB",
+  "website": "https://hutchdb.com/",
+  "repository": "https://github.com/ExpeditedProjects/hutchdb",
+  "url": "https://app.hutchdb.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "HutchDB. Store, query, and update structured data from any AI agent"
+}

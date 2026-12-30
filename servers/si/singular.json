@@ -1,0 +1,12 @@
+{
+  "name": "Singular",
+  "description": "Query the costs, installs and return of your app campaigns in Singular.",
+  "publisher": "Singular",
+  "website": "https://singular.net/",
+  "url": "https://mcp.singular.net/mcp-server/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Marketing intelligence MCP server providing campaign performance data and analytics tools."
+}

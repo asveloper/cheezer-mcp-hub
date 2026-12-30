@@ -1,0 +1,11 @@
+{
+  "name": "Mydomainer",
+  "description": "Watch when domains expire and whether DNS, certificates and email of your sites are in order.",
+  "publisher": "Mydomainer",
+  "website": "https://mydomainer.com/",
+  "url": "https://api.mydomainer.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Mydomainer. Domain monitoring for web agencies: expiry, DNS, website, SSL and email security. Read only."
+}

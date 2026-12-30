@@ -1,0 +1,12 @@
+{
+  "name": "Callingly",
+  "description": "Get new leads on the phone fast, send them SMS and plan callbacks with Callingly.",
+  "publisher": "Callingly",
+  "website": "https://callingly.com/",
+  "url": "https://api.callingly.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Lets AI agents get leads on the phone: call, send SMS, and schedule callbacks for sales teams."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Supergreen",
+  "description": "Read and search your WhatsApp chats and send messages, photos and polls through Supergreen.",
+  "publisher": "Supergreen",
+  "website": "https://supergreen.cc/",
+  "url": "https://api.supergreen.cc/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Supergreen API key",
+      "hint": "Token for your Supergreen WhatsApp line (7-day free trial at supergreen.cc/mcp)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Supergreen WhatsApp. Hosted WhatsApp MCP server for AI agents — read, search, send messages, media, polls, and groups."
+}

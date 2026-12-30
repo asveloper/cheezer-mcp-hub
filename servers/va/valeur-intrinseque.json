@@ -1,0 +1,24 @@
+{
+  "name": "Valeur Intrinsèque",
+  "description": "Work out what a US or European share is worth and compare it with its price.",
+  "publisher": "Valeur Intrinsèque",
+  "website": "https://valeur-intrinseque.fr/",
+  "repository": "https://github.com/louisvld/valeur-intrinseque-mcp",
+  "url": "https://mcp.valeur-intrinseque.fr/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Valeur Intrinsèque API key",
+      "hint": "So the free monthly Score VI quota is tied to your key instead of your IP. The endpoint works without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Valeur Intrinsèque. DCF intrinsic value and fundamentals for US & European stocks. Free HTTP MCP, no key."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sunsy",
+  "description": "Buy a travel eSIM for 200+ destinations: find a plan, order, pay with Stripe, top up, get help.",
+  "publisher": "Sunsy",
+  "website": "https://mcp.sunsy.app/buy",
+  "repository": "https://github.com/sunsyapp/travel-esim-agent-kit",
+  "url": "https://mcp.sunsy.app/buy/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0
+}

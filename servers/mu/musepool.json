@@ -1,0 +1,11 @@
+{
+  "name": "Musepool",
+  "description": "Search the pictures, videos and web pages you saved as ideas in your Musepool library.",
+  "publisher": "Musepool",
+  "website": "https://musepool.art/",
+  "url": "https://app.musepool.art/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Musepool. Search your Musepool references and read their visual fingerprints and prompts. Needs cloud sync."
+}

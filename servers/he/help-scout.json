@@ -1,0 +1,12 @@
+{
+  "name": "Help Scout",
+  "description": "Read customer conversations, inboxes and reports in Help Scout.",
+  "publisher": "Help Scout",
+  "website": "https://helpscout.net/",
+  "url": "https://mcp.helpscout.net/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "helpdesk, help desk, customer support"
+}

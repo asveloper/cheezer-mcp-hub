@@ -1,0 +1,12 @@
+{
+  "name": "Microsoft Sentinel Data",
+  "description": "Search the security data in your Microsoft Sentinel data lake. Needs an app in Microsoft Entra.",
+  "publisher": "Microsoft",
+  "website": "https://www.microsoft.com/security/business/siem-and-xdr/microsoft-sentinel",
+  "url": "https://sentinel.microsoft.com/mcp/data-exploration",
+  "category": "security",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Microsoft Sentinel Data Exploration. Find relevant security data from Sentinel data lake for building effective agents. More:aka.ms/s/de"
+}

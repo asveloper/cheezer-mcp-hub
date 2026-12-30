@@ -1,0 +1,12 @@
+{
+  "name": "IrisAgent",
+  "description": "Ask what customers write about in support tickets and chats, with the tickets as proof.",
+  "publisher": "IrisAgent",
+  "website": "https://docs.irisagent.com/",
+  "url": "https://mcp.irisagent.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "IrisAgent Support Analyst. Ask questions about your support tickets, chats, agents and AI answer quality, with cited tickets.. helpdesk, help desk, customer support"
+}

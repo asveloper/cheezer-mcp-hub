@@ -1,0 +1,21 @@
+{
+  "name": "ComplexQA",
+  "description": "Look after test cases, test runs and bugs of your software in ComplexQA.",
+  "publisher": "ComplexQA",
+  "website": "https://complexqa.com/",
+  "url": "https://mcp.complexqa.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ComplexQA API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ComplexQA. ComplexQA projects, cases, bugs, and autotest runs for an external agent."
+}

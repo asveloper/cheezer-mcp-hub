@@ -1,0 +1,21 @@
+{
+  "name": "CantoneseTTS.com",
+  "description": "Hong Kong Cantonese & Konglish AI voiceover + frame-synced SRT/VTT subtitle.",
+  "publisher": "CantoneseTTS.com",
+  "website": "https://cantonesetts.com/zh-HK/developer",
+  "repository": "https://github.com/cantonesetts/cantonesetts-mcp",
+  "url": "https://cantonesetts.com/api/mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

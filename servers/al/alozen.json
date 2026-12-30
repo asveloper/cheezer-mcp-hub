@@ -1,0 +1,11 @@
+{
+  "name": "AloZen",
+  "description": "Connect your AloZen digital office employee (OAuth 2.1) to delegate & track tasks.",
+  "publisher": "alozen1",
+  "website": "https://alozen.de/",
+  "repository": "https://github.com/alozen1/alozen-gemini-extension",
+  "url": "https://dashboard.alozen.de/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

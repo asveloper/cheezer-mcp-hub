@@ -1,0 +1,24 @@
+{
+  "name": "ARCAT",
+  "description": "Search building products and their makers with CAD, BIM and specifications on ARCAT.",
+  "publisher": "ARCAT",
+  "website": "https://arcat.com/",
+  "url": "https://mcp.arcat.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ARCAT API key",
+      "hint": "Ask ARCAT for one. Without it you see the tools, but they do not run.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Search building products & manufacturers for AI agents: CAD, BIM, specs by CSI from arcat.com"
+}

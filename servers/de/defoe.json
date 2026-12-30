@@ -1,0 +1,10 @@
+{
+  "name": "Defoe",
+  "description": "Save notes and hand-offs to your own Defoe memory, and look them up with their dates in the other assistants you connect.",
+  "publisher": "Defoe",
+  "repository": "https://github.com/defoe-ai/defoe",
+  "url": "https://memory.defoe.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

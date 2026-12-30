@@ -1,0 +1,12 @@
+{
+  "name": "Debriefing",
+  "description": "Follow your competitors and read short reports on what they do, with sources, in Debriefing.",
+  "publisher": "Debriefing",
+  "website": "https://debriefing.io/developers?tab=mcp",
+  "repository": "https://github.com/0xrome/debriefing-mcp",
+  "url": "https://debriefing.io/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Debriefing. Competitive intelligence: tracked competitors, evidence-backed signals, digests and battlecards."
+}

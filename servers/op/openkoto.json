@@ -1,0 +1,10 @@
+{
+  "name": "OpenKoto",
+  "description": "Learn languages in OpenKoto: review words, read novels with translations and keep your vocabulary.",
+  "publisher": "OpenKoto",
+  "website": "https://openkoto.com/",
+  "url": "https://openkoto.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

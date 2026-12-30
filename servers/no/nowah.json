@@ -1,0 +1,12 @@
+{
+  "name": "Nowah",
+  "description": "Plan trips with Nowah: flights, hotels, sights, visa rules and weather.",
+  "publisher": "Nowah",
+  "website": "https://nowah.xyz/",
+  "repository": "https://github.com/Nowah-xyz/nowah-mcp-server",
+  "url": "https://claw.nowah.xyz/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nowah Travel. Your personal AI travel concierge — flights, hotels, 116M+ POIs, visas, weather & more. travel, booking, trips"
+}

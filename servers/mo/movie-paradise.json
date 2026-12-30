@@ -1,0 +1,10 @@
+{
+  "name": "Movie Paradise",
+  "description": "Keep a list of films and shows you have seen or want to see in Movie Paradise.",
+  "publisher": "Movie Paradise",
+  "website": "https://movieparadise.app/",
+  "url": "https://mcp.movieparadise.app/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Indy",
+  "description": "Look up the books, invoices and bank account of your small business in France in Indy.",
+  "publisher": "Indy",
+  "website": "https://indy.fr/",
+  "url": "https://mcp.indy.fr/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

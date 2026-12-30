@@ -1,0 +1,378 @@
+{
+  "name": "Mailgun",
+  "description": "Send mail through Mailgun, see what happened to each message and manage domains, lists and templates.",
+  "publisher": "Mailgun",
+  "website": "https://www.mailgun.com/",
+  "repository": "https://github.com/mailgun/mailgun-mcp-server",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "mailgun_api_key",
+      "label": "Mailgun API key",
+      "hint": "At app.mailgun.com, under API Keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "MAILGUN_API_KEY"
+    },
+    {
+      "id": "mailgun_api_region",
+      "label": "Region",
+      "hint": "us or eu. us when empty.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "MAILGUN_API_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "stars": 66,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@mailgun/mcp-server",
+      "version": "2.5.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mailgun-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 30908416
+  },
+  "tools": [
+    {
+      "name": "post-v3-domain-messages",
+      "description": "Send an email"
+    },
+    {
+      "name": "get-v3-domains-domain-messages-storage_key",
+      "description": "Retrieve a stored email",
+      "readOnly": true
+    },
+    {
+      "name": "post-v3-domains-domain-messages-storage_key",
+      "description": "Resend an email"
+    },
+    {
+      "name": "get-v4-domains",
+      "description": "Get domains",
+      "readOnly": true
+    },
+    {
+      "name": "get-v4-domains-name",
+      "description": "Get domain details",
+      "readOnly": true
+    },
+    {
+      "name": "put-v4-domains-name-verify",
+      "description": "Verify Domain"
+    },
+    {
+      "name": "get-v3-domains-name-sending_queues",
+      "description": "Get messages queue status",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domains-name-tracking",
+      "description": "Get tracking settings",
+      "readOnly": true
+    },
+    {
+      "name": "put-v3-domains-name-tracking-click",
+      "description": "Update click tracking settings"
+    },
+    {
+      "name": "put-v3-domains-name-tracking-open",
+      "description": "Update open tracking settings"
+    },
+    {
+      "name": "put-v3-domains-name-tracking-unsubscribe",
+      "description": "Update unsubscribe tracking settings"
+    },
+    {
+      "name": "get-v3-domains-domain-webhooks",
+      "description": "Get domain webhooks",
+      "readOnly": true
+    },
+    {
+      "name": "post-v3-domains-domain-webhooks",
+      "description": "Create a domain webhook"
+    },
+    {
+      "name": "get-v3-domains-domain-webhooks-webhook",
+      "description": "Get domain webhooks by type",
+      "readOnly": true
+    },
+    {
+      "name": "put-v3-domains-domain-webhooks-webhook",
+      "description": "Update domain webhook"
+    },
+    {
+      "name": "get-v5-accounts-subaccounts-ip_pools-all",
+      "description": "List DIPPs delegated to subaccounts",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-ips",
+      "description": "List account IPs",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-ips-ip",
+      "description": "Get details about account IP",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-ips-ip-domains",
+      "description": "Get all domains of an account where a specific IP is assigned",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-ip_pools",
+      "description": "List dedicated IP pools of the account",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-ip_pools-pool_id",
+      "description": "Get DIPP details",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-ip_pools-pool_id-domains",
+      "description": "Get domains linked to DIPP",
+      "readOnly": true
+    },
+    {
+      "name": "get-v5-accounts-limit-custom-monthly",
+      "description": "Get current custom sending limit",
+      "readOnly": true
+    },
+    {
+      "name": "post-v1-analytics-tags",
+      "description": "Post query to list account tags or search for single tag",
+      "readOnly": true
+    },
+    {
+      "name": "get-v1-analytics-tags-limits",
+      "description": "Get account tag limit information",
+      "readOnly": true
+    },
+    {
+      "name": "post-v1-analytics-metrics",
+      "description": "Query account metrics",
+      "readOnly": true
+    },
+    {
+      "name": "post-v1-analytics-usage-metrics",
+      "description": "Query account usage metrics",
+      "readOnly": true
+    },
+    {
+      "name": "post-v1-analytics-logs",
+      "description": "List logs",
+      "readOnly": true
+    },
+    {
+      "name": "post-v2-bounce-classification-metrics",
+      "description": "List statistic v2",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-bounces-address",
+      "description": "Lookup bounce record",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-bounces",
+      "description": "List all bounces",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-unsubscribes-address",
+      "description": "Lookup unsubscribe record",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-unsubscribes",
+      "description": "List all unsubscribes",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-complaints-address",
+      "description": "Lookup complaint record",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-complaints",
+      "description": "List all complaints",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-whitelists-value",
+      "description": "Lookup allowlist record",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-domain-whitelists",
+      "description": "List allowlist records for domain",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-routes",
+      "description": "Get all routes",
+      "readOnly": true
+    },
+    {
+      "name": "get-v3-routes-id",
+      "description": "Get a route",
+      "readOnly": true
+    },
+    {
+      "name": "put-v3-routes-id",
+      "description": "Update a route"
+    },
+    {
+      "name": "get-v3-lists",
+      "description": "Get mailing lists",
+      "readOnly": true
+    },
+    {
+      "name": "post-v3-lists",
+      "description": "Create a mailing list"
+    },
+    {
+      "name": "get-v3-lists-list_address",
+      "description": "Get a mailing list by address",
+      "readOnly": true
+    },
+    {
+      "name": "put-v3-lists-list_address",
+      "description": "Update a mailing list"
+    },
+    {
+      "name": "get-v3-lists-list_address-members",
+      "description": "Get mailing lists members",
+      "readOnly": true
+    },
+    {
+      "name": "post-v3-lists-list_address-members",
+      "description": "Create a mailing list member"
+    },
+    {
+      "name": "get-v3-lists-list_address-members-member_address",
+      "description": "Get a member",
+      "readOnly": true
+    },
+    {
+      "name": "put-v3-lists-list_address-members-member_address",
+      "description": "Update a mailing list member"
+    },
+    {
+      "name": "get-v3-domain-templates",
+      "description": "Get templates",
+      "readOnly": true
+    },
+    {
+      "name": "post-v3-domain-templates",
+      "description": "Create a template"
+    },
+    {
+      "name": "get-v3-domain-templates-template",
+      "description": "Get template",
+      "readOnly": true
+    },
+    {
+      "name": "put-v3-domain-templates-template",
+      "description": "Update template"
+    },
+    {
+      "name": "get-v3-domain-templates-template-versions",
+      "description": "Get all template versions",
+      "readOnly": true
+    },
+    {
+      "name": "post-v3-domain-templates-template-versions",
+      "description": "Create a template version"
+    },
+    {
+      "name": "get-v3-domain-templates-template-versions-version",
+      "description": "Get a version",
+      "readOnly": true
+    },
+    {
+      "name": "put-v3-domain-templates-template-versions-version",
+      "description": "Update a version"
+    },
+    {
+      "name": "validate_email",
+      "description": "Validate Address V4",
+      "readOnly": true
+    },
+    {
+      "name": "get_inbox_placement_result",
+      "description": "Get Result Details",
+      "readOnly": true
+    },
+    {
+      "name": "get_preview_result",
+      "description": "Get Test Results",
+      "readOnly": true
+    },
+    {
+      "name": "list_preview_tests",
+      "description": "List/Search Tests V2",
+      "readOnly": true
+    },
+    {
+      "name": "get_preview_test_status",
+      "description": "Get Emailpreview Test Information V2",
+      "readOnly": true
+    },
+    {
+      "name": "get_preview_client_result",
+      "description": "Get Test Results by client ID V2",
+      "readOnly": true
+    },
+    {
+      "name": "list_preview_clients",
+      "description": "List Clients",
+      "readOnly": true
+    },
+    {
+      "name": "get_link_validation_result",
+      "description": "Get Link Validation Results",
+      "readOnly": true
+    },
+    {
+      "name": "get_image_validation_result",
+      "description": "Get Image Validation Results",
+      "readOnly": true
+    },
+    {
+      "name": "get_accessibility_result",
+      "description": "Get Accessibility Test",
+      "readOnly": true
+    },
+    {
+      "name": "get_code_analysis_result",
+      "description": "Get Code Analysis Results",
+      "readOnly": true
+    },
+    {
+      "name": "get_metrics_summary",
+      "description": "Retrieve a structured summary of key sending metrics (counts and computed rates) for a domain and time window. Returns raw counts, decimal rates, and data-gap reporting. Use as a data primitive for…",
+      "readOnly": true
+    },
+    {
+      "name": "get_email_preview_qa",
+      "description": "Resume and summarize an existing email preview QA test. Polls the render status of a test id until it settles (or the timeout is reached), retrieves the requested structured-check results (links…",
+      "readOnly": true
+    },
+    {
+      "name": "run_email_preview_qa",
+      "description": "Create and summarize an email preview QA test from HTML. This CREATES one remote Mailgun Inspect preview test and CONSUMES preview quota; it does NOT send email. It issues exactly one create request…"
+    }
+  ]
+}

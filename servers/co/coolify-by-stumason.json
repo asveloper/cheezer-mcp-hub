@@ -1,0 +1,295 @@
+{
+  "name": "Coolify by StuMason",
+  "description": "Manage what runs on your Coolify: servers, applications, databases, deployments and their logs.",
+  "publisher": "Stuart Mason",
+  "repository": "https://github.com/StuMason/coolify-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "coolify_base_url",
+      "label": "Address of your Coolify",
+      "hint": "Such as https://app.coolify.io.",
+      "secret": false,
+      "in": "env",
+      "variable": "COOLIFY_BASE_URL"
+    },
+    {
+      "id": "coolify_access_token",
+      "label": "Coolify API token",
+      "hint": "In Coolify under Keys & Tokens, API tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "COOLIFY_ACCESS_TOKEN"
+    }
+  ],
+  "stars": 630,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@masonator/coolify-mcp",
+      "version": "3.10.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "coolify-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25038848
+  },
+  "tools": [
+    {
+      "name": "get_version",
+      "title": "Coolify version",
+      "description": "Coolify API version",
+      "readOnly": true
+    },
+    {
+      "name": "get_mcp_version",
+      "title": "MCP server version",
+      "description": "MCP server version",
+      "readOnly": true
+    },
+    {
+      "name": "get_infrastructure_overview",
+      "title": "Infrastructure overview",
+      "description": "Overview of all resources with counts",
+      "readOnly": true
+    },
+    {
+      "name": "diagnose_app",
+      "title": "Diagnose application",
+      "description": "App diagnostics by UUID/name/domain",
+      "readOnly": true
+    },
+    {
+      "name": "diagnose_server",
+      "title": "Diagnose server",
+      "description": "Server diagnostics by UUID/name/IP",
+      "readOnly": true
+    },
+    {
+      "name": "find_issues",
+      "title": "Find estate issues",
+      "description": "Scan infrastructure for problems",
+      "readOnly": true
+    },
+    {
+      "name": "list_servers",
+      "title": "List servers",
+      "description": "List servers (summary)",
+      "readOnly": true
+    },
+    {
+      "name": "get_server",
+      "title": "Server details",
+      "description": "Server details. Sentinel and log-drain credentials are always masked.",
+      "readOnly": true
+    },
+    {
+      "name": "coolify_url",
+      "title": "Coolify dashboard link",
+      "description": "Dashboard URL for a resource. Never write a Coolify URL by hand.",
+      "readOnly": true
+    },
+    {
+      "name": "server_resources",
+      "title": "Server resources",
+      "description": "Resources on server",
+      "readOnly": true
+    },
+    {
+      "name": "server_domains",
+      "title": "Server domains",
+      "description": "Domains on server",
+      "readOnly": true
+    },
+    {
+      "name": "list_destinations",
+      "title": "List destinations",
+      "description": "List Docker network destinations (Coolify v4.2+). A server with more than one destination requires destination_uuid on application/database/service create; this is where to find it.",
+      "readOnly": true
+    },
+    {
+      "name": "validate_server",
+      "title": "Validate server",
+      "description": "Validate server connection"
+    },
+    {
+      "name": "projects",
+      "title": "Manage projects",
+      "description": "Manage projects: list/get/create/update/delete"
+    },
+    {
+      "name": "environments",
+      "title": "Manage environments",
+      "description": "Manage environments: list/get/create/delete/verify_app (get includes dragonfly/keydb/clickhouse DBs missing from API; when the project has exactly one environment, get may omit name; verify_app…"
+    },
+    {
+      "name": "list_applications",
+      "title": "List applications",
+      "description": "List apps (summary)",
+      "readOnly": true
+    },
+    {
+      "name": "get_application",
+      "title": "Application details",
+      "description": "App details. Credentials (webhook secrets, basic-auth password, compose bodies, labels) are masked by default; pass reveal: true when you explicitly need them.",
+      "readOnly": true
+    },
+    {
+      "name": "application",
+      "title": "Manage application",
+      "description": "Manage app: create/update/move/delete/delete_preview"
+    },
+    {
+      "name": "logs",
+      "title": "Container logs",
+      "description": "Get container logs for an application, database, or service. A service is a multi-container stack, so resource='service' requires container — the sub-service name, which you can list with the service…",
+      "readOnly": true
+    },
+    {
+      "name": "application_logs",
+      "title": "Application logs",
+      "description": "Get app logs. Superseded by logs (resource=application), which also covers databases and services — prefer that. Kept for compatibility and scheduled for removal in v3.",
+      "readOnly": true
+    },
+    {
+      "name": "list_databases",
+      "title": "List databases",
+      "description": "List databases (summary)",
+      "readOnly": true
+    },
+    {
+      "name": "get_database",
+      "title": "Database details",
+      "description": "Database details. Credentials (passwords, connection URLs) are masked by default; pass reveal: true when you explicitly need them, e.g. to wire an app to the database.",
+      "readOnly": true
+    },
+    {
+      "name": "database",
+      "title": "Manage database",
+      "description": "Manage database: create/update/move/delete. update is how you expose an existing database on a public port (is_public + public_port) or change limits/credentials. Credential fields must match the…"
+    },
+    {
+      "name": "list_services",
+      "title": "List services",
+      "description": "List services (summary)",
+      "readOnly": true
+    },
+    {
+      "name": "get_service",
+      "title": "Service details",
+      "description": "Service details. Credentials (compose bodies with resolved passwords, webhook secrets) are masked by default; pass reveal: true when you explicitly need them.",
+      "readOnly": true
+    },
+    {
+      "name": "service",
+      "title": "Manage service",
+      "description": "Manage service: create/update/move/delete/list_containers/update_application/start_application/stop_application/restart_application. A service is a multi-container stack; list_containers returns the…"
+    },
+    {
+      "name": "control",
+      "title": "Start, stop or restart",
+      "description": "Start/stop/restart app, database, or service"
+    },
+    {
+      "name": "env_vars",
+      "title": "Environment variables",
+      "description": "Manage env vars for app, service, or database. Values are masked by default (returned as '*') to avoid leaking secrets to MCP clients; pass reveal=true on the list action when the caller explicitly…"
+    },
+    {
+      "name": "list_deployments",
+      "title": "List deployments",
+      "description": "List deployments (summary)",
+      "readOnly": true
+    },
+    {
+      "name": "deploy",
+      "title": "Deploy",
+      "description": "Deploy by tag/UUID"
+    },
+    {
+      "name": "deployment",
+      "title": "Manage deployment",
+      "description": "Manage deployment: get/cancel/list_for_app/rollback_images. Logs excluded by default on all actions — for get use lines (paginated tail), for list_for_app use include_logs: true to include raw…"
+    },
+    {
+      "name": "private_keys",
+      "title": "SSH private keys",
+      "description": "Manage SSH keys: list/get/create/update/delete. Key material is never returned; identify keys by name, fingerprint and public key."
+    },
+    {
+      "name": "github_apps",
+      "title": "GitHub Apps",
+      "description": "Manage GitHub Apps: list/get/create/update/delete/list_repos/list_branches"
+    },
+    {
+      "name": "database_backups",
+      "title": "Database backups",
+      "description": "Manage backups: list_schedules/get_schedule/list_executions/get_execution/create/update/delete/delete_execution"
+    },
+    {
+      "name": "teams",
+      "title": "Teams",
+      "description": "Manage teams: list/get/get_members/get_current/get_current_members",
+      "readOnly": true
+    },
+    {
+      "name": "cloud_tokens",
+      "title": "Cloud provider tokens",
+      "description": "Manage cloud provider tokens (Hetzner/DigitalOcean): list/get/create/update/delete/validate"
+    },
+    {
+      "name": "storages",
+      "title": "Manage storages",
+      "description": "Manage persistent/file storages for app, database, or service: list/create/update/delete, plus volume backups (v4.2+): backup_set/backup_delete/backup_run. backup_set REPLACES the schedule — omitted…"
+    },
+    {
+      "name": "scheduled_tasks",
+      "title": "Scheduled tasks",
+      "description": "Manage scheduled tasks for app or service: list/create/update/delete/list_executions/run_once. list_executions: the command's stdout comes back in the execution's message field. run_once: composite…"
+    },
+    {
+      "name": "hetzner",
+      "title": "Hetzner cloud",
+      "description": "Hetzner cloud: list_locations/list_server_types/list_images/list_ssh_keys/create_server"
+    },
+    {
+      "name": "system",
+      "title": "System and API access",
+      "description": "System operations: health/list_resources/enable_api/disable_api. enable_api needs Coolify v4.4 or older (v4.5 removed it). list_resources defaults to an essential projection (uuid/name/type/status)…"
+    },
+    {
+      "name": "tags",
+      "title": "Manage tags",
+      "description": "Manage tags on applications, databases and services. Tags group resources across projects, and deploy accepts a tag name — so tag several resources, then deploy them together with one deploy call…"
+    },
+    {
+      "name": "search_docs",
+      "title": "Search Coolify docs",
+      "description": "Search the official Coolify docs index. Returns matching pages (title, url, one-line description) ranked by relevance — fetch the url for full detail.",
+      "readOnly": true
+    },
+    {
+      "name": "restart_project_apps",
+      "title": "Restart project apps",
+      "description": "Restart all apps in project"
+    },
+    {
+      "name": "bulk_env_update",
+      "title": "Bulk update env var",
+      "description": "Update env var across multiple apps"
+    },
+    {
+      "name": "stop_all_apps",
+      "title": "Emergency stop all apps",
+      "description": "EMERGENCY: Stop all running apps"
+    },
+    {
+      "name": "redeploy_project",
+      "title": "Redeploy project",
+      "description": "Redeploy all apps in project"
+    }
+  ]
+}

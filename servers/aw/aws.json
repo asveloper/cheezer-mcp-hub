@@ -1,0 +1,11 @@
+{
+  "name": "AWS",
+  "description": "Call AWS APIs, run scripts and read current AWS documentation with your own permissions.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/products/developer-tools/agent-toolkit-for-aws",
+  "url": "https://aws-mcp.us-east-1.api.aws/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7
+}

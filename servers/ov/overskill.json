@@ -1,0 +1,12 @@
+{
+  "name": "Overskill",
+  "description": "Build and publish apps by describing them on Overskill.",
+  "publisher": "Overskill",
+  "website": "https://www.overskill.com/connect",
+  "repository": "https://github.com/OverskillDev/overskill",
+  "url": "https://mcp.overskill.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Overskill. Build and publish Overskill apps from Cursor, Claude, ChatGPT, or any MCP client."
+}

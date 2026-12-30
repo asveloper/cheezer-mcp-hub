@@ -1,0 +1,11 @@
+{
+  "name": "Follow the Money",
+  "description": "Search the archive of the Dutch investigative news site Follow the Money.",
+  "publisher": "Follow the Money",
+  "website": "https://ftm.nl/",
+  "url": "https://mcp.ftm.nl/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

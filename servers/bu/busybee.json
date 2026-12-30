@@ -1,0 +1,21 @@
+{
+  "name": "BusyBee",
+  "description": "Social media data: creators, posts, comments, insights, trending across 6 platforms.",
+  "publisher": "danfeistar",
+  "website": "https://lucydomi.com/",
+  "repository": "https://github.com/danfeistar/busybee-mcp",
+  "url": "https://lucydomi.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "busybee_api_key",
+      "label": "Busybee API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

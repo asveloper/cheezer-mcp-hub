@@ -1,0 +1,11 @@
+{
+  "name": "RedHunt Labs",
+  "description": "See open ports, leaks and weak points of your company found by RedHunt Labs. It only reads.",
+  "publisher": "RedHunt Labs",
+  "website": "https://redhuntlabs.com/",
+  "url": "https://mcp.redhuntlabs.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

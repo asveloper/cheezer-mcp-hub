@@ -1,0 +1,12 @@
+{
+  "name": "Veryfront",
+  "description": "Build an app or an AI assistant on Veryfront, put it online and manage its releases.",
+  "publisher": "Veryfront",
+  "website": "https://veryfront.com/docs/agent-setup",
+  "repository": "https://github.com/veryfront/skills",
+  "url": "https://api.veryfront.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Veryfront. Build, run and deploy AI agents and apps on Veryfront: projects, files, agents, releases."
+}

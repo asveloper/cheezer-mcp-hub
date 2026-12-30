@@ -1,0 +1,10 @@
+{
+  "name": "Motto",
+  "description": "Look after the video streaming service of your sports league or club in Motto.",
+  "publisher": "Motto",
+  "website": "https://mottostreaming.com/",
+  "url": "https://mcp.mottostreaming.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

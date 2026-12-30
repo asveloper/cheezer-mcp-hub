@@ -1,0 +1,12 @@
+{
+  "name": "AirysChat",
+  "description": "Look after chats with customers from WhatsApp, Telegram and other apps in AirysChat.",
+  "publisher": "AirysChat",
+  "website": "https://airys.chat/",
+  "repository": "https://github.com/AirysChat/mcp",
+  "url": "https://mcp.airys.chat/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AirysChat MCP Server. Operate AirysChat — conversations, CRM, AI Agents, Meta Business Agent, and WhatsApp campaigns."
+}

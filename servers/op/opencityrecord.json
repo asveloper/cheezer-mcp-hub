@@ -1,0 +1,11 @@
+{
+  "name": "OpenCityRecord",
+  "description": "City council meetings, transcripts, votes, and documents for U.S. cities, with citations.",
+  "publisher": "OpenCityUSA",
+  "website": "https://opencityrecord.org/",
+  "repository": "https://github.com/OpenCityUSA/opencityrecord-mcp",
+  "url": "https://mcp.opencityrecord.org/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

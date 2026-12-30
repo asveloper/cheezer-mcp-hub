@@ -1,0 +1,10 @@
+{
+  "name": "Dots",
+  "description": "Pay out money to people and companies in many countries through Dots and follow the payments.",
+  "publisher": "Dots",
+  "website": "https://dots.dev/",
+  "url": "https://mcp.dots.dev/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

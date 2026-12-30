@@ -1,0 +1,12 @@
+{
+  "name": "Nodle IoT Dashboard",
+  "description": "Follow devices and their detections on the Nodle Bluetooth network.",
+  "publisher": "Nodle",
+  "website": "https://dashboard.nodle.com/",
+  "url": "https://dashboard.nodle.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nodle IoT Dashboard. Fleets, devices, detections and webhooks on the Nodle Bluetooth Low Energy network."
+}

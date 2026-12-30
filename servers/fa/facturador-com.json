@@ -1,0 +1,10 @@
+{
+  "name": "Facturador.com",
+  "description": "Work with the electronic invoices of your company in Mexico in Facturador.com.",
+  "publisher": "Facturador.com",
+  "website": "https://facturador.com/",
+  "url": "https://mcp.facturador.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

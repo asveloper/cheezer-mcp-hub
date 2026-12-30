@@ -1,0 +1,10 @@
+{
+  "name": "Static.run",
+  "description": "Put a website, PDF or ZIP project online for free and get a link to it.",
+  "publisher": "Static.run",
+  "website": "https://static.run/",
+  "url": "https://mcp.static.run/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

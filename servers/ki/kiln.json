@@ -1,0 +1,12 @@
+{
+  "name": "Kiln",
+  "description": "Describe an object, get it as a 3D model and print it on your Bambu Lab, Prusa or Creality.",
+  "publisher": "Kiln",
+  "website": "https://kiln3d.com/",
+  "repository": "https://github.com/codeofaxel/Kiln",
+  "url": "https://api.kiln3d.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kiln. Spawn real objects: text to CAD to 3D printing on Bambu Lab, Creality, Prusa or Klipper 3D printers"
+}

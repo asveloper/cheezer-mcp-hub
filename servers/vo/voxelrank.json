@@ -1,0 +1,23 @@
+{
+  "name": "VoxelRank",
+  "description": "Find game servers for Minecraft, Rust and FiveM with votes and figures.",
+  "publisher": "VoxelRank",
+  "website": "https://voxelrank.com/api",
+  "url": "https://voxelrank.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "VoxelRank API key",
+      "hint": "For owner tools (votes, stats, update_server). Search works without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "VoxelRank. Search game servers (Minecraft, Rust, FiveM and more), see votes and stats, edit your own listing."
+}

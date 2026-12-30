@@ -1,0 +1,11 @@
+{
+  "name": "MyCloud Fulfillment",
+  "description": "See the orders of your online shop that MyCloud Fulfillment in Thailand ships. It only reads.",
+  "publisher": "MyCloud Fulfillment",
+  "website": "https://mycloudfulfillment.com/",
+  "url": "https://mcp.mycloudfulfillment.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

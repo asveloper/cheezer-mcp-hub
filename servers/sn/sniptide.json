@@ -1,0 +1,21 @@
+{
+  "name": "Sniptide",
+  "description": "Search and manage your Sniptide snippets.",
+  "publisher": "Dino-Kupinic",
+  "repository": "https://github.com/Dino-Kupinic/sniptide",
+  "url": "https://app.sniptide.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 14
+}

@@ -1,0 +1,23 @@
+{
+  "name": "API Ninjas",
+  "description": "Get data from 140 small APIs: weather, places, finance, texts and more.",
+  "publisher": "API Ninjas",
+  "website": "https://api-ninjas.com/",
+  "url": "https://mcp.api-ninjas.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API Ninjas API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "API Ninjas. 140+ data APIs for agents: finance, banking validation, geo, weather, text. One API key."
+}

@@ -1,0 +1,58 @@
+{
+  "name": "DesignPin",
+  "description": "Share an HTML draft for review, read the comments on it and send the next version.",
+  "publisher": "DesignPin",
+  "website": "https://designpin.pro/",
+  "repository": "https://github.com/opjhabuilds/designpin-gemini",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "designpin_api_key",
+      "label": "DesignPin API key",
+      "hint": "To read comments and send new versions. At designpin.pro in your project, under API & Integrations. It starts with dp_live_.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "DESIGNPIN_API_KEY"
+    },
+    {
+      "id": "designpin_project_id",
+      "label": "DesignPin project ID",
+      "hint": "The project the key is for. Needed with a key.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "DESIGNPIN_PROJECT_ID"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@designpin/mcp-server",
+      "version": "0.1.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "designpin-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28483584
+  },
+  "tools": [
+    {
+      "name": "createShareLink",
+      "description": "Create a public review link for an HTML prototype. No project setup required — creates a brand-new throwaway project. Rate-limited to 10 requests/hour per IP. Use this for one-shot sharing of…"
+    },
+    {
+      "name": "uploadVersion",
+      "description": "Upload a new HTML version to an existing DesignPin module. Auto-increments versionNumber. Requires API key + projectId + moduleId. Use this to push design iterations into an existing project for…"
+    },
+    {
+      "name": "listComments",
+      "description": "Fetch comments visible on a specific version of a DesignPin module. Returns comments using chronological cutoff semantics matching the web UI: a comment is visible on version V if its origin version…"
+    }
+  ]
+}

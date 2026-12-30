@@ -1,0 +1,12 @@
+{
+  "name": "Zoho Books",
+  "description": "Manage invoices, bills, expenses, contacts and reports in Zoho Books.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://books.zohomcp.com/mcp/message",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "accounting, bookkeeping"
+}

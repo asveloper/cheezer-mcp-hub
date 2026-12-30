@@ -1,0 +1,10 @@
+{
+  "name": "Mycroft",
+  "description": "Look after the rules, vendors and proofs your company needs for security audits, in Mycroft.",
+  "publisher": "Mycroft",
+  "website": "https://mycroft.io/",
+  "url": "https://mcp.mycroft.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

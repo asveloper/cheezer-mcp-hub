@@ -1,0 +1,11 @@
+{
+  "name": "Hercules property data",
+  "description": "NYC and US property records: owners, LLC officers, mortgages, pre-foreclosures and investors.",
+  "publisher": "herculeanteam",
+  "website": "https://hercules.properties/",
+  "repository": "https://github.com/herculeanteam/hercules-mcp",
+  "url": "https://app.hercules.properties/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "VideoDB",
+  "description": "Search inside videos by what is said or shown and cut the moments into clips.",
+  "publisher": "VideoDB",
+  "website": "https://videodb.io/",
+  "url": "https://mcp.videodb.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "VideoDB. VideoDB lets an AI agent watch, search and clip video."
+}

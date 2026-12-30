@@ -1,0 +1,23 @@
+{
+  "name": "GetLawED",
+  "description": "South African legal research: official judgments, Acts, by-laws; quote sections, check citations.",
+  "publisher": "Getkonnekted-AI",
+  "website": "https://getlawed.co.za/law/developers/",
+  "repository": "https://github.com/Getkonnekted-AI/getlawed-mcp",
+  "url": "https://getlawed.co.za/api/mcp/law",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Key from getlawed.co.za/law/access.html (free tier works without it)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

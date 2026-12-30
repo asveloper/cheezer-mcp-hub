@@ -1,0 +1,12 @@
+{
+  "name": "Nutrient",
+  "description": "Read, convert, sign, black out and classify documents with Nutrient.",
+  "publisher": "Nutrient",
+  "website": "https://www.nutrient.io/",
+  "url": "https://mcp.nutrient.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Nutrient MCP. Hosted document tools for agents: extract, parse, classify, convert, OCR, sign, and redact."
+}

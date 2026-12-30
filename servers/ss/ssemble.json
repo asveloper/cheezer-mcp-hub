@@ -1,0 +1,13 @@
+{
+  "name": "Ssemble",
+  "description": "Cut long videos into short clips with Ssemble.",
+  "publisher": "Ssemble",
+  "website": "https://www.ssemble.com/",
+  "repository": "https://github.com/ssembleinc/ssemble-mcp-server",
+  "url": "https://mcp.ssemble.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Ssemble AI Clipping. Create AI-powered short-form video clips from YouTube videos. Supports webhook callbacks."
+}

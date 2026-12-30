@@ -1,0 +1,23 @@
+{
+  "name": "Chrome Extension Downloader",
+  "description": "Look up Chrome extensions: rank, reviews, permissions and safety.",
+  "publisher": "Chrome Extension Downloader",
+  "website": "https://extensiondownloader.com/",
+  "url": "https://extensiondownloader.com/api/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Chrome Extension Downloader API key",
+      "hint": "Empty, invalid or revoked keys are rejected, not treated as anonymous.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Chrome Extension Downloader. Chrome extension data: free previews; API key for full reviews, comparisons and permissions."
+}

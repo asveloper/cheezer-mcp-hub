@@ -1,0 +1,11 @@
+{
+  "name": "Lemma Telepath",
+  "description": "Search, read and reply to your Telegram Business chats, transcribed voice included.",
+  "publisher": "Lemma-Company",
+  "website": "https://telepath.lemma.company/",
+  "repository": "https://github.com/Lemma-Company/telepath-plugin",
+  "url": "https://telepath.lemma.company/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

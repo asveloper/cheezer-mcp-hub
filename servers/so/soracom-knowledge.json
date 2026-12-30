@@ -1,0 +1,13 @@
+{
+  "name": "Soracom Knowledge",
+  "description": "Look up how to connect devices with Soracom's SIM cards and services in its documentation.",
+  "publisher": "Soracom",
+  "website": "https://docs.soracom.io/",
+  "repository": "https://github.com/soracom/mcp",
+  "url": "https://knowledge-mcp.soracom.com",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Soracom Knowledge. Search SORACOM documentation: service guides, FAQ, API references, IoT recipes, etc."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Veezee",
+  "description": "LinkedIn data: search, profiles, companies, posts. Free key, self-minted, no signup.",
+  "publisher": "Veezee",
+  "website": "https://veezee.io/",
+  "repository": "https://github.com/veezeehq/veezee-gemini",
+  "url": "https://mcp.veezee.io/linkedin",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "veezee_api_key",
+      "label": "Veezee API Key",
+      "hint": "Required for calls.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

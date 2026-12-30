@@ -1,0 +1,10 @@
+{
+  "name": "Prends",
+  "description": "Find podcasts that take guests, or guests for your own podcast, by topic and language.",
+  "publisher": "Prends",
+  "website": "https://prends.app/",
+  "url": "https://prends.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

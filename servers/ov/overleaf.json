@@ -1,0 +1,11 @@
+{
+  "name": "Overleaf",
+  "description": "Work on your LaTeX documents in Overleaf, such as papers and theses.",
+  "publisher": "Overleaf",
+  "website": "https://overleaf.com/",
+  "url": "https://mcp.overleaf.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

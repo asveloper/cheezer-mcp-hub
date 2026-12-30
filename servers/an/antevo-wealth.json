@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Wealth",
+  "description": "The family estate in full — what you hold, what you owe, and what it is exposed to.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/wealth/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

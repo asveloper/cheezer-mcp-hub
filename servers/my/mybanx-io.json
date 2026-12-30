@@ -1,0 +1,10 @@
+{
+  "name": "mybanx.io",
+  "description": "See your accounts and payments at over 2,000 European banks with mybanx.io.",
+  "publisher": "mybanx.io",
+  "website": "https://mybanx.io/",
+  "url": "https://mcp.mybanx.io/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

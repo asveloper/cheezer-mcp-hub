@@ -1,0 +1,12 @@
+{
+  "name": "SellerForge",
+  "description": "See how your Amazon shop does: account health, stock, search words and money Amazon owes you.",
+  "publisher": "SellerForge",
+  "website": "https://www.sellerforge.ai/",
+  "repository": "https://github.com/SellerForgeAI/sellerforge-mcp",
+  "url": "https://www.sellerforge.ai/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SellerForge for Amazon Sellers. Amazon Seller Central and Ads data for AI: account health, FBA inventory, reimbursements, keywords.. e-commerce, ecommerce, online store"
+}

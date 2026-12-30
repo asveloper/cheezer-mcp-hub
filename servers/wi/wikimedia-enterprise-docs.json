@@ -1,0 +1,11 @@
+{
+  "name": "Wikimedia Enterprise Docs",
+  "description": "Search the guides and endpoints of the Wikimedia Enterprise API.",
+  "publisher": "Wikimedia Enterprise",
+  "website": "https://enterprise.wikimedia.com/docs/agents/",
+  "url": "https://enterprise.wikimedia.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Wikimedia Enterprise docs. Wikimedia Enterprise API docs: search the guides, read every endpoint. Read-only, no account needed."
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Sikka",
+  "description": "Ask about your dental or animal practice through Sikka: free dates, patients and key figures.",
+  "publisher": "Sikka",
+  "website": "https://sikkasoft.com/",
+  "url": "https://mcp.sikkasoft.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "app_id",
+      "label": "App ID",
+      "hint": "Sikka gives it to the developers and partners it works with.",
+      "secret": false,
+      "in": "header",
+      "header": "App-Id",
+      "template": "{value}"
+    },
+    {
+      "id": "app_key",
+      "label": "App key",
+      "hint": "Beside the app ID.",
+      "secret": true,
+      "in": "header",
+      "header": "App-Key",
+      "template": "{value}"
+    },
+    {
+      "id": "office_id",
+      "label": "Office ID",
+      "hint": "Optional: the practice to work with.",
+      "secret": false,
+      "optional": true,
+      "in": "header",
+      "header": "Office-Id",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

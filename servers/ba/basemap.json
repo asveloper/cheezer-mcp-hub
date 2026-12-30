@@ -1,0 +1,10 @@
+{
+  "name": "BaseMap",
+  "description": "Look up maps with who owns which land, made for hunting and trips outdoors, in BaseMap.",
+  "publisher": "BaseMap",
+  "website": "https://basemap.com/",
+  "url": "https://mcp.basemap.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

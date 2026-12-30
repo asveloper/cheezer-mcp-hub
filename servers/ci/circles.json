@@ -1,0 +1,11 @@
+{
+  "name": "Circles",
+  "description": "Read and answer the WhatsApp chats you choose, with voice notes as text, through Circles.",
+  "publisher": "Circles",
+  "website": "https://usecircles.app/",
+  "url": "https://app.usecircles.app/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Circles: WhatsApp for your AI agents. WhatsApp MCP for chats you choose: read/write by default, no daily send quota, voice notes as text."
+}

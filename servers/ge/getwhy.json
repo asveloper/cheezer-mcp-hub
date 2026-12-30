@@ -1,0 +1,10 @@
+{
+  "name": "GetWhy",
+  "description": "Look up what buyers said in the interviews your company had done with GetWhy.",
+  "publisher": "GetWhy",
+  "website": "https://getwhy.io/",
+  "url": "https://mcp.getwhy.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

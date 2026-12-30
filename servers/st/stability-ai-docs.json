@@ -1,0 +1,11 @@
+{
+  "name": "Stability AI Docs",
+  "description": "Look up how to make and edit sound and pictures with the API of Stability AI.",
+  "publisher": "Stability AI",
+  "website": "https://stability.ai/",
+  "url": "https://docs.stability.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

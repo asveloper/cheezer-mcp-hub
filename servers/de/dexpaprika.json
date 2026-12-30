@@ -1,0 +1,15 @@
+{
+  "name": "DexPaprika",
+  "description": "Look up what tokens cost on decentralized exchanges, with their pools and trades.",
+  "publisher": "CoinPaprika",
+  "website": "https://docs.dexpaprika.com/",
+  "repository": "https://github.com/coinpaprika/dexpaprika-mcp",
+  "url": "https://mcp.dexpaprika.com/streamable-http",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["dexpaprika"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 123,
+  "searchText": "DexPaprika. DEX and on-chain data: liquidity pools, token prices, swaps, and trading volume."
+}

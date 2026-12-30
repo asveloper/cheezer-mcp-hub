@@ -1,0 +1,13 @@
+{
+  "name": "Stacktree",
+  "description": "Put an HTML page online at a secret address and replace it there later.",
+  "publisher": "Stacktree",
+  "website": "https://stacktr.ee/",
+  "repository": "https://github.com/stevysmith/stacktree-mcp",
+  "url": "https://api.stacktr.ee/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Stacktree. Publish HTML to private, unguessable, replace-in-place URLs from any MCP-compatible AI agent."
+}

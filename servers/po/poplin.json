@@ -1,0 +1,12 @@
+{
+  "name": "Poplin",
+  "description": "See the balance of your Poplin account and which payments came in and went out.",
+  "publisher": "Poplin",
+  "website": "https://poplinmoney.com/ai-assistants/",
+  "repository": "https://github.com/poplinmoney/agents",
+  "url": "https://agents.poplinmoney.com/account",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Poplin account. Read your own account: balance, payments received and sent with their references, verification"
+}

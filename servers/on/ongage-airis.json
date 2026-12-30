@@ -1,0 +1,12 @@
+{
+  "name": "Ongage Airis",
+  "description": "Run your email and SMS campaigns in Ongage, look after contacts and see what they bring.",
+  "publisher": "Ongage",
+  "website": "https://airis.ongage.com/connect",
+  "url": "https://api.os.ongage.com/functions/v1/airisMcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Ongage Airis. Email and SMS marketing on your Ongage account: contacts, campaigns, automations and results."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Figma for Government",
+  "description": "Read designs and components from the files that your U.S. office keeps in Figma for Government.",
+  "publisher": "Figma",
+  "website": "https://figma-gov.com/",
+  "url": "https://mcp.figma-gov.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

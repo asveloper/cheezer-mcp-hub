@@ -1,0 +1,11 @@
+{
+  "name": "Security ID Systems",
+  "description": "Decode the number of an access card and find which card or key fob fits your door reader.",
+  "publisher": "Security ID Systems",
+  "website": "https://securityidsystems.com/apps/",
+  "url": "https://securityidsystems.com/api/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Security ID Systems. Decode Wiegand access card values, check card number ranges and find card and key fob formats."
+}

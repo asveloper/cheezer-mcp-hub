@@ -1,0 +1,24 @@
+{
+  "name": "Bitcompare",
+  "description": "Compare rates for lending, saving, staking and borrowing crypto on Bitcompare.",
+  "publisher": "Bitcompare",
+  "website": "https://bitcompare.net/",
+  "repository": "https://github.com/bitcompare/mcp-server",
+  "url": "https://api.bitcompare.net/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Bitcompare API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Crypto yield data for AI agents: lending, savings, staking, borrowing & stablecoin rates. 21 tools."
+}

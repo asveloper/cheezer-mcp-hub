@@ -1,0 +1,11 @@
+{
+  "name": "Shipstar",
+  "description": "Turn changes in your code into release notes, emails, help pages and posts with Shipstar.",
+  "publisher": "Shipstar",
+  "website": "https://docs.shipstar.ai/",
+  "url": "https://mcp.shipstar.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Shipstar. Generate changelogs, release emails, help-center articles, banners, and social posts from commits."
+}

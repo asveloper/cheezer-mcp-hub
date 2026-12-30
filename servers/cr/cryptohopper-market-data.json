@@ -1,0 +1,12 @@
+{
+  "name": "Cryptohopper Market Data",
+  "description": "Get live prices, candles and order books from over 13 crypto exchanges.",
+  "publisher": "Cryptohopper",
+  "website": "https://www.cryptohopper.com/",
+  "url": "https://mcp-data.cryptohopper.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Cryptohopper Market Data. Real-time crypto market data: candles, tickers, orderbooks across 13+ exchanges via MCP."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Polybot",
+  "description": "Create, configure, test, and monitor Polybot AI chatbots.",
+  "publisher": "polybot-platform",
+  "website": "https://polybotplatform.com/",
+  "repository": "https://github.com/polybot-platform/polybot-plugin",
+  "url": "https://polybotplatform.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "PropETL",
+  "description": "Turn messy property data into files that Yardi Voyager takes with PropETL.",
+  "publisher": "PropETL",
+  "website": "https://propetl.com/",
+  "url": "https://mcp.propetl.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

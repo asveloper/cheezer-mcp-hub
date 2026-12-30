@@ -1,0 +1,22 @@
+{
+  "name": "Atatus",
+  "description": "Look into errors, slow requests, logs and servers of your apps in Atatus.",
+  "publisher": "Atatus",
+  "website": "https://atatus.com/",
+  "url": "https://mcp.atatus.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Atatus application key",
+      "hint": "In Atatus, under Settings, Account Settings, API Keys. A license key does not work.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "TED EU Tenders",
+  "description": "Search public tenders from all EU countries in the EU journal TED, with buyers and deadlines.",
+  "publisher": "ted-mcp.eu",
+  "website": "https://ted-mcp.eu/",
+  "url": "https://ted-mcp.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

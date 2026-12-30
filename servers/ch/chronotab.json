@@ -1,0 +1,23 @@
+{
+  "name": "ChronoTab",
+  "description": "Note the hours you spend on GitHub issues and pull requests and see which days are missing.",
+  "publisher": "ChronoTab",
+  "website": "https://chronotab.com/docs/your-account/use-chronotab-from-your-ai-assistant/",
+  "repository": "https://github.com/nfnlabs/chronotab-cursor-plugin",
+  "url": "https://api.chronotab.com/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ChronoTab API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ChronoTab. Log time on GitHub issues and pull requests: timers, entries, missing days, client hours."
+}

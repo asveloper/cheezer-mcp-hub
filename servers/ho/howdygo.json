@@ -1,0 +1,13 @@
+{
+  "name": "HowdyGo",
+  "description": "Record a demo of your product that people can click through, and set it up in HowdyGo.",
+  "publisher": "HowdyGo",
+  "website": "https://www.howdygo.com/",
+  "repository": "https://github.com/howdygo/mcp",
+  "url": "https://app.howdygo.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "HowdyGo. Record and set up interactive product demos for customer onboarding, training and enablement."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SuperMacaw",
+  "description": "Help brands and partners grow together. Trace referrals, sales, commissions and recorded payouts.",
+  "publisher": "heyalizaid",
+  "website": "https://supermacaw.com/agents",
+  "repository": "https://github.com/heyalizaid/supermacaw-plugin",
+  "url": "https://api.supermacaw.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

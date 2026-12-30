@@ -1,0 +1,13 @@
+{
+  "name": "LeadMagic",
+  "description": "Research companies, find contact data of people there and clean your tables in LeadMagic.",
+  "publisher": "LeadMagic",
+  "website": "https://leadmagic.io/",
+  "repository": "https://github.com/LeadMagic/leadmagic-openai",
+  "url": "https://mcp.leadmagic.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LeadMagic. Research B2B accounts, enrich contacts, and clean and enrich your LeadMagic sheets through OAuth."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Morning",
+  "description": "See the invoices, clients and expenses of your business in Morning, from Israel.",
+  "publisher": "Morning",
+  "website": "https://morning.co/",
+  "url": "https://mcp.morning.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "accounting, bookkeeping"
+}

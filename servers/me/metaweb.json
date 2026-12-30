@@ -1,0 +1,10 @@
+{
+  "name": "Metaweb",
+  "description": "Read the mail in your mailbox at the web host Metaweb in Brazil.",
+  "publisher": "Metaweb",
+  "website": "https://metaweb.com.br/",
+  "url": "https://mcp.metaweb.com.br/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

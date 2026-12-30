@@ -1,0 +1,24 @@
+{
+  "name": "SportAPI Football",
+  "description": "Follow football in 117 leagues and cups: who plays, live scores, lineups and tables.",
+  "publisher": "SportAPI",
+  "website": "https://sportapi.ai/",
+  "url": "https://sportapi.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SportAPI Football API key",
+      "hint": "SportAPI key from sportapi.ai/dashboard (free plan: 2,000 requests a day)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SportAPI Football Data. Football fixtures, live scores, standings, lineups, teams and players for 117 leagues and cups"
+}

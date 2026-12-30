@@ -1,0 +1,12 @@
+{
+  "name": "ServiceAgent Directory",
+  "description": "Find a firm for repairs in your U.S. home, with its rating, and see what the work usually costs.",
+  "publisher": "ServiceAgent",
+  "website": "https://serviceagent.ai/directory/agents/",
+  "url": "https://serviceagent.ai/directory/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ServiceAgent Directory. Find U.S. home service companies by trade, place and rating, and get typical job costs."
+}

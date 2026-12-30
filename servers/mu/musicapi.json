@@ -1,0 +1,11 @@
+{
+  "name": "MusicAPI",
+  "description": "Set up your MusicAPI account: integrations, API keys, webhooks and usage.",
+  "publisher": "MusicAPI",
+  "website": "https://musicapi.com/",
+  "url": "https://api.musicapi.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MusicAPI. Set up and run your MusicAPI partner account: integrations, API keys, webhooks, alerts and usage."
+}

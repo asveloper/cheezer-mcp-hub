@@ -1,0 +1,12 @@
+{
+  "name": "BugHerd",
+  "description": "Read, sort and answer website feedback and bug reports in BugHerd.",
+  "publisher": "BugHerd",
+  "website": "https://bugherd.com/",
+  "url": "https://mcp.bugherd.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "BugHerd. Official BugHerd MCP server. Sign in with OAuth, no API key needed."
+}

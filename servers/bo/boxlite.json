@@ -1,0 +1,10 @@
+{
+  "name": "BoxLite",
+  "description": "Run code in closed-off boxes at BoxLite, keep files between runs and deploy small apps.",
+  "publisher": "BoxLite",
+  "website": "https://boxlite.ai/",
+  "url": "https://api.boxlite.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

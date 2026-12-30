@@ -1,0 +1,11 @@
+{
+  "name": "Redbooth",
+  "description": "Manage Redbooth tasks, task lists, comments, tags and files.",
+  "publisher": "Redbooth",
+  "website": "https://redbooth.com/",
+  "repository": "https://github.com/redbooth/redbooth-gemini-extension",
+  "url": "https://redbooth.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

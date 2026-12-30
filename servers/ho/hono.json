@@ -1,0 +1,11 @@
+{
+  "name": "HONO",
+  "description": "Look up the employees, leave and pay of your company in HONO.",
+  "publisher": "HONO",
+  "website": "https://hono.ai/",
+  "url": "https://mcp.hono.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "HR, human resources"
+}

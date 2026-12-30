@@ -1,0 +1,11 @@
+{
+  "name": "CoProxy",
+  "description": "Buy, manage and watch proxies on your CoProxy account.",
+  "publisher": "CoProxy",
+  "website": "https://coproxy.io/",
+  "url": "https://mcp.coproxy.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CoProxy. Buy, manage and monitor residential, mobile and datacenter proxies on your CoProxy account."
+}

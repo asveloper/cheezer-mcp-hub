@@ -1,0 +1,13 @@
+{
+  "name": "Snoooz EU",
+  "description": "Have Snoooz write your replies and reminders by email, for accounts kept in the EU.",
+  "publisher": "Snoooz",
+  "website": "https://snoooz.ai/",
+  "repository": "https://github.com/snoooz-ai/snoooz-mcp",
+  "url": "https://app-eu.snoooz.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AI email automation, follow-ups, training, previews, and mailbox troubleshooting."
+}

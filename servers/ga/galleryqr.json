@@ -1,0 +1,11 @@
+{
+  "name": "GalleryQR",
+  "description": "Collect the photos and videos of the guests at your party or work event with one QR code.",
+  "publisher": "GalleryQR",
+  "website": "https://galleryqr.com/",
+  "url": "https://galleryqr.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "GalleryQR. Create event QR photo galleries, customize signs, run photo walls, and search guest photos."
+}

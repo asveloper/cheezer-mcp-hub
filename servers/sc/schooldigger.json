@@ -1,0 +1,13 @@
+{
+  "name": "SchoolDigger",
+  "description": "Look up rankings, test scores and facts of U.S. schools and districts on SchoolDigger.",
+  "publisher": "SchoolDigger",
+  "website": "https://developer.schooldigger.com/",
+  "repository": "https://github.com/SchoolDigger/schooldigger-mcp-server",
+  "url": "https://mcp.schooldigger.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "SchoolDigger. U.S. K-12 school and district data: rankings, test scores, demographics, finance and outcomes."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Transcription",
+  "description": "Audio transcription: speech to text with timestamps, speaker labels and SRT or VTT subtitles.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/audiotranscription/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 2
+}

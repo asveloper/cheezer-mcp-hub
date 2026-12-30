@@ -1,0 +1,10 @@
+{
+  "name": "Recorrido",
+  "description": "Search bus trips in Chile and its neighbours on Recorrido. It only reads.",
+  "publisher": "Recorrido",
+  "website": "https://recorrido.com/",
+  "url": "https://mcp-gpt.recorrido.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true
+}

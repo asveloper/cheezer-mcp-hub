@@ -1,0 +1,19 @@
+{
+  "name": "UTM Simple",
+  "description": "See which ads and links bring people to your website and what they do there, in UTM Simple.",
+  "publisher": "UTM Simple",
+  "website": "https://utmsimple.com/",
+  "url": "https://mcp.utmsimple.com/mcp?mcp_secret_key={mcp_secret_key}",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "mcp_secret_key",
+      "label": "UTM Simple secret key for MCP",
+      "hint": "In your UTM Simple account, with the plan Plus or higher.",
+      "secret": true,
+      "in": "url"
+    }
+  ],
+  "reviewed": true
+}

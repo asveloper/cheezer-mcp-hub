@@ -1,0 +1,10 @@
+{
+  "name": "NeoDemos",
+  "description": "Search the papers and decisions of town councils in the Netherlands in NeoDemos.",
+  "publisher": "NeoDemos",
+  "website": "https://neodemos.nl/",
+  "url": "https://mcp.neodemos.nl/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Raylu",
+  "description": "Find companies to invest in, follow news about them and write to their founders with Raylu.",
+  "publisher": "Raylu",
+  "website": "https://raylu.ai/",
+  "url": "https://mcp.raylu.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Vayne",
+  "description": "Export lead lists from LinkedIn Sales Navigator and find their emails with Vayne.",
+  "publisher": "Vayne",
+  "website": "https://vayne.io/",
+  "url": "https://mcp.vayne.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Vapi Docs",
+  "description": "Search the docs of Vapi, which builds AI voices that answer and make phone calls, or ask a question.",
+  "publisher": "Vapi",
+  "website": "https://vapi.ai/",
+  "url": "https://docs.vapi.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

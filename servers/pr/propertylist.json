@@ -1,0 +1,11 @@
+{
+  "name": "PropertyList",
+  "description": "Search homes for sale and for rent in Spain and Portugal on PropertyList.",
+  "publisher": "PropertyList",
+  "website": "https://propertylist.es/",
+  "url": "https://mcp.propertylist.es/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "PropertyList: Spanish Property MLS. First-party Spanish and Portuguese property listings with notary-verified prices.. real estate, property"
+}

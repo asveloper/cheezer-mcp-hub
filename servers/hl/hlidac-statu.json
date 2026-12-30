@@ -1,0 +1,11 @@
+{
+  "name": "Hlídač státu",
+  "description": "Look up contracts and offices of the Czech state on the watchdog site Hlídač státu.",
+  "publisher": "Hlídač státu",
+  "website": "https://hlidacstatu.cz/",
+  "url": "https://mcp.api.hlidacstatu.cz/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

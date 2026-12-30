@@ -1,0 +1,470 @@
+{
+  "name": "OpenProject by jtauschl",
+  "description": "Read the projects, work packages, versions, boards and hours in an OpenProject.",
+  "publisher": "Jürgen Tauschl",
+  "repository": "https://github.com/jtauschl/openproject-ce-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "openproject_base_url",
+      "label": "Address of your OpenProject",
+      "hint": "Such as https://example.openproject.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "OPENPROJECT_BASE_URL"
+    },
+    {
+      "id": "openproject_api_token",
+      "label": "OpenProject API token",
+      "hint": "In OpenProject under My account, Access tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "OPENPROJECT_API_TOKEN"
+    }
+  ],
+  "stars": 48,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "openproject-ce-mcp",
+      "version": "0.4.5",
+      "before": "2026-12-30T00:00:00.000Z",
+      "with": ["mcp==2.3.0"]
+    },
+    "command": "openproject-ce-mcp",
+    "args": [],
+    "env": {
+      "OPENPROJECT_READ_PROJECTS": "*"
+    },
+    "lives": false,
+    "bytes": 37527552
+  },
+  "tools": [
+    {
+      "name": "list_projects",
+      "description": "List visible projects with optional name or identifier search. Under a restrictive OPENPROJECT_READ_PROJECTS, total reflects only the allowed projects already scanned to fill this page, not a full…",
+      "readOnly": true
+    },
+    {
+      "name": "get_project",
+      "description": "Get a project by id, identifier or name, including its ancestor chain. description/status_explanation are returned in full by default (single projects are not truncated). Pass text_limit to cap them…",
+      "readOnly": true
+    },
+    {
+      "name": "get_project_admin_context",
+      "description": "Return project admin metadata such as lifecycle statuses, parent options, and writable fields.",
+      "readOnly": true
+    },
+    {
+      "name": "get_project_configuration",
+      "description": "Return a project's configuration: get_instance_configuration's fields plus enabled_internal_comments.",
+      "readOnly": true
+    },
+    {
+      "name": "list_sprints",
+      "description": "List Backlogs sprints, optionally filtered by name search. Omit project to list every sprint visible to the current token across all projects; pass it to list only sprints for that project. Requires…",
+      "readOnly": true
+    },
+    {
+      "name": "get_sprint",
+      "description": "Get a Backlogs sprint by id. Requires OpenProject 17.3 or newer.",
+      "readOnly": true
+    },
+    {
+      "name": "list_backlog_buckets",
+      "description": "List Backlogs backlog buckets, optionally filtered by name search. Omit project to list every backlog bucket visible to the current token across all projects; pass it to list only backlog buckets for…",
+      "readOnly": true
+    },
+    {
+      "name": "get_backlog_bucket",
+      "description": "Get a Backlogs backlog bucket by id. Requires OpenProject 17.6 or newer.",
+      "readOnly": true
+    },
+    {
+      "name": "list_documents",
+      "description": "List documents, optionally filtered to a single project or by title search. total is only the count of allowed documents returned on THIS page, not a full count of all matches; the search stops as…",
+      "readOnly": true
+    },
+    {
+      "name": "get_document",
+      "description": "Get a single document by id. The description is returned in full by default (single documents are not truncated). Pass text_limit to cap it at that many characters; when the text is cut…",
+      "readOnly": true
+    },
+    {
+      "name": "list_project_storages",
+      "description": "List a project's links to configured external file storages, optionally filtered to one project. Read-only in OpenProject's API -- no create/update/delete endpoint exists for this resource; manage…",
+      "readOnly": true
+    },
+    {
+      "name": "get_project_storage",
+      "description": "Get a single project's link to a configured external file storage by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_news",
+      "description": "List news entries, optionally filtered by project or title/summary search. total is only the count of allowed news entries returned on THIS page, not a full count of all matches; the search stops as…",
+      "readOnly": true
+    },
+    {
+      "name": "get_news",
+      "description": "Get a single news entry by id. The description is returned in full by default (single news entries are not truncated). Pass text_limit to cap it at that many characters; when the text is cut…",
+      "readOnly": true
+    },
+    {
+      "name": "get_wiki_page",
+      "description": "Get a single wiki page's metadata (id, title, project) by id. OpenProject's REST API v3 does not expose a wiki page's body text at all -- GET /api/v3/wiki_pages/{id} returns only id/title/project…",
+      "readOnly": true
+    },
+    {
+      "name": "get_post",
+      "description": "Get a single forum post by id. OpenProject's API exposes exactly one route for posts: GET /api/v3/posts/{id}. There is no collection/list endpoint for posts or forums at all in OpenProject's REST API…",
+      "readOnly": true
+    },
+    {
+      "name": "list_views",
+      "description": "List saved OpenProject views, optionally filtered by project, view subtype, or name search. total is only the count of allowed views returned on THIS page, not a full count of all matches; the search…",
+      "readOnly": true
+    },
+    {
+      "name": "get_view",
+      "description": "Get a single OpenProject view by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_grids",
+      "description": "List dashboard grids, optionally filtered by scope (page path). total is only the count of allowed grids returned on THIS page, not a full count of all matches; the search stops as soon as it has…",
+      "readOnly": true
+    },
+    {
+      "name": "get_grid",
+      "description": "Get a single dashboard grid by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_categories",
+      "description": "List work-package categories configured for a project.",
+      "readOnly": true
+    },
+    {
+      "name": "get_category",
+      "description": "Get a single category by id. project is optional: when given, it's cross-checked against the category's real project and a mismatch raises a not-found error, rather than being the sole source of…",
+      "readOnly": true
+    },
+    {
+      "name": "list_project_phase_definitions",
+      "description": "List available project lifecycle phase definitions exposed by OpenProject.",
+      "readOnly": true
+    },
+    {
+      "name": "get_project_phase_definition",
+      "description": "Get a single project lifecycle phase definition by id.",
+      "readOnly": true
+    },
+    {
+      "name": "get_project_phase",
+      "description": "Get a single project lifecycle phase by id. start_date and finish_date stay null: the API does not provide them.",
+      "readOnly": true
+    },
+    {
+      "name": "get_my_project_access",
+      "description": "Return the current user's membership and inferred access hints for a project.",
+      "readOnly": true
+    },
+    {
+      "name": "get_project_work_package_context",
+      "description": "Return project metadata and, optionally, the writable work-package schema for a given type.",
+      "readOnly": true
+    },
+    {
+      "name": "get_instance_configuration",
+      "description": "Return instance-level OpenProject configuration and active feature flags.",
+      "readOnly": true
+    },
+    {
+      "name": "get_job_status",
+      "description": "Get the current status of a background job such as project copy.",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_packages",
+      "description": "List work packages with structured filters and no free-text query requirement. project accepts a numeric ID, exact identifier/slug, or project name; the parameter is named project, not project_id…",
+      "readOnly": true
+    },
+    {
+      "name": "search_work_packages",
+      "description": "Search work packages by free text, optionally scoped to a project. search matches only the work package subject and numeric ID (OpenProject's native subject_or_id full-text filter); it does NOT match…",
+      "readOnly": true
+    },
+    {
+      "name": "get_work_package",
+      "description": "Get a work package by id, including its full description. The description is returned in full by default (single work packages are not truncated). Pass text_limit to cap it at that many characters…",
+      "readOnly": true
+    },
+    {
+      "name": "get_work_packages",
+      "description": "Get several work packages by id in one batch call. Fetches work packages in parallel and returns per-item results. Failed fetches are reported individually without stopping the batch. Maximum 100 IDs…",
+      "readOnly": true
+    },
+    {
+      "name": "list_my_open_work_packages",
+      "description": "List the current user's open assigned work packages. This query has no project scope of its own, so total is the real matching count only when OPENPROJECT_READ_PROJECTS is unrestricted (\"*\"); under a…",
+      "readOnly": true
+    },
+    {
+      "name": "get_work_package_activities",
+      "description": "Get the activity log for a work package, most recent first. Comments are returned in full by default (this is one work package's own history, not an open-ended multi-row list; same rationale as…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_reactions",
+      "description": "List emoji reactions across a work package's comment activities. One row per comment and reaction, without the activity id, so a reaction can repeat.",
+      "readOnly": true
+    },
+    {
+      "name": "list_reminders",
+      "description": "List the current user's active reminders across all work packages. Requires OpenProject 16.1+.",
+      "readOnly": true
+    },
+    {
+      "name": "get_work_package_relations",
+      "description": "Get the relations of one work package (blocks, relates to, duplicates, etc.). type/from_id/to_id reflect how OpenProject actually stored the relation, which does not depend on which work package's…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_attachments",
+      "description": "List attachments on a work package. include_total_size=true sums file_size_bytes across every attachment (independent of limit/offset); OpenProject's attachments endpoint always returns the full list…",
+      "readOnly": true
+    },
+    {
+      "name": "get_attachment",
+      "description": "Get a single attachment by id.",
+      "readOnly": true
+    },
+    {
+      "name": "get_attachment_content",
+      "description": "Read an attachment's actual content, not just its metadata. Returns a JSON block describing the outcome, followed by the content itself as a native block when it can be inlined: - PNG/JPEG/GIF/WebP…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_file_links",
+      "description": "List Nextcloud file links attached to a work package (Community Edition). For files uploaded to OpenProject itself, use list_work_package_attachments.",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_watchers",
+      "description": "List watchers of a work package.",
+      "readOnly": true
+    },
+    {
+      "name": "list_statuses",
+      "description": "List all available work package statuses. Read-only: statuses cannot be created or modified via the OpenProject API (Community Edition); configure them in the web admin UI.",
+      "readOnly": true
+    },
+    {
+      "name": "get_status",
+      "description": "Get a single work package status by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_priorities",
+      "description": "List all available work package priorities.",
+      "readOnly": true
+    },
+    {
+      "name": "get_priority",
+      "description": "Get a single work package priority by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_types",
+      "description": "List all available work package types, optionally filtered by project. Read-only: types cannot be created or modified via the OpenProject API (Community Edition); configure them in the web admin UI.",
+      "readOnly": true
+    },
+    {
+      "name": "get_type",
+      "description": "Get a single work package type by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_time_entry_activities",
+      "description": "List available time entry activities.",
+      "readOnly": true
+    },
+    {
+      "name": "list_time_entries",
+      "description": "List time entries with optional project, work package, user, and date filters. total is only the count of allowed time entries returned on THIS page, not a full count of all matches; the search stops…",
+      "readOnly": true
+    },
+    {
+      "name": "get_time_entry",
+      "description": "Get a single time entry by id, including its full comment. The comment is returned in full by default (single time entries are not truncated). Pass text_limit to cap it at that many characters; when…",
+      "readOnly": true
+    },
+    {
+      "name": "get_cost_entry",
+      "description": "Get a single cost entry by id. Cost entries are entirely read-only in OpenProject's API (Community Edition) -- there is no create/update/delete endpoint for this resource.",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_cost_entries",
+      "description": "List all cost entries recorded against a work package. Returns every cost entry for the work package in one call -- this endpoint is unpaginated on OpenProject's side (no offset/limit parameters…",
+      "readOnly": true
+    },
+    {
+      "name": "get_work_package_costs_by_type",
+      "description": "Get a work package's costs aggregated by cost type. count is the number of distinct cost types with recorded spend on this work package, not a monetary total. Each result's spent_units is a quantity…",
+      "readOnly": true
+    },
+    {
+      "name": "get_cost_type",
+      "description": "Get a cost type by id. Cost types are entirely read-only in OpenProject's API (Community Edition) -- there is no create/update/delete endpoint, and no collection GET either (no list_cost_types tool…",
+      "readOnly": true
+    },
+    {
+      "name": "get_github_pull_request",
+      "description": "Get a single GitHub pull request by its own id. GitHub pull requests are read-only mirror rows synced by OpenProject's own GitHub App integration -- never creatable via this API. An empty or 404…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_github_pull_requests",
+      "description": "List all GitHub pull requests linked to a work package. Returns every linked pull request in one call -- this endpoint is unpaginated on OpenProject's side (no offset/limit parameters exist). An…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_gitlab_issues",
+      "description": "List all GitLab issues linked to a work package. Returns every linked issue in one call -- this endpoint is unpaginated on OpenProject's side (no offset/limit parameters exist). An empty result can…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_gitlab_merge_requests",
+      "description": "List all GitLab merge requests linked to a work package. Returns every linked merge request in one call -- this endpoint is unpaginated on OpenProject's side (no offset/limit parameters exist). An…",
+      "readOnly": true
+    },
+    {
+      "name": "list_relations",
+      "description": "List all relations across the instance, optionally filtered by type (e.g. 'blocks', 'follows'). type/from_id/to_id reflect how OpenProject actually stored the relation (it does not change depending…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_wiki_links",
+      "description": "List wiki pages linked to a work package. Requires OpenProject 17.5+; on an older server this returns a [not_found] naming the required version. Known OpenProject server bug (17.5 to at least…",
+      "readOnly": true
+    },
+    {
+      "name": "execute_query",
+      "description": "Execute a saved OpenProject query by id and return its resolved work packages. query_id: the query's own numeric id; obtain it from get_view/list_views's query_id field, or from list_boards/get_board…",
+      "readOnly": true
+    },
+    {
+      "name": "list_project_memberships",
+      "description": "List memberships for a project, including principal and role names.",
+      "readOnly": true
+    },
+    {
+      "name": "get_membership",
+      "description": "Get one project membership by id: the user or group, the project and the role names. To list a project's members use list_project_memberships.",
+      "readOnly": true
+    },
+    {
+      "name": "list_roles",
+      "description": "List OpenProject roles visible to the current user.",
+      "readOnly": true
+    },
+    {
+      "name": "get_current_user",
+      "description": "Return the currently authenticated user's profile.",
+      "readOnly": true
+    },
+    {
+      "name": "list_actions",
+      "description": "List the action ids OpenProject's API defines, e.g. \"work_packages/create\". This is the vocabulary only; which user or group may perform an action in which project comes from list_capabilities.",
+      "readOnly": true
+    },
+    {
+      "name": "list_capabilities",
+      "description": "List API capabilities exposed by OpenProject. At least one of project or capability_id is required; there is no unfiltered global listing, since one would bypass the project read allowlist.",
+      "readOnly": true
+    },
+    {
+      "name": "list_versions",
+      "description": "List versions globally or for a specific project, optionally filtered by a case-insensitive name substring. Without project, total is only the count of allowed versions returned on THIS page, not a…",
+      "readOnly": true
+    },
+    {
+      "name": "get_version",
+      "description": "Get a version by id, including its full description. The description is returned in full by default (single versions are not truncated). Pass text_limit to cap it at that many characters; when the…",
+      "readOnly": true
+    },
+    {
+      "name": "list_boards",
+      "description": "List saved OpenProject boards/queries, optionally scoped to a project. With project, search, or a restrictive OPENPROJECT_READ_PROJECTS, total is only the count of allowed boards returned on THIS…",
+      "readOnly": true
+    },
+    {
+      "name": "get_board",
+      "description": "Get a saved OpenProject board/query by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_meetings",
+      "description": "List OpenProject meetings, optionally scoped to a project. Requires OpenProject 17.4+; the meetings module's agenda/section/ participant shape used here does not exist on 16.6, which only exposes an…",
+      "readOnly": true
+    },
+    {
+      "name": "get_meeting",
+      "description": "Get a single OpenProject meeting by id: schedule, state, participants and its lock_version. Requires OpenProject 17.4+. Its agenda comes from list_meeting_sections and list_meeting_agenda_items.",
+      "readOnly": true
+    },
+    {
+      "name": "list_meeting_agenda_items",
+      "description": "List the agenda items of one meeting. Requires OpenProject 17.4+. This list is unpaginated server-side (OpenProject returns every agenda item of the meeting in one response); offset/limit are applied…",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_package_meeting_agenda_items",
+      "description": "List the agenda items, across all meetings, that link a work package. Requires OpenProject 17.7+. Items of meetings in projects outside OPENPROJECT_READ_PROJECTS are left out. This list is…",
+      "readOnly": true
+    },
+    {
+      "name": "get_meeting_agenda_item",
+      "description": "Get a single meeting agenda item by id. Requires OpenProject 17.6+.",
+      "readOnly": true
+    },
+    {
+      "name": "list_meeting_outcomes",
+      "description": "List outcomes of a meeting agenda item. Requires OpenProject 17.6+; the meeting_outcomes endpoint does not exist on 17.4/17.5. This list is unpaginated server-side; offset/limit are applied…",
+      "readOnly": true
+    },
+    {
+      "name": "get_meeting_outcome",
+      "description": "Get a single meeting outcome by id. Requires OpenProject 17.6+.",
+      "readOnly": true
+    },
+    {
+      "name": "list_meeting_sections",
+      "description": "List sections of an OpenProject meeting. Requires OpenProject 17.4+. This list is unpaginated server-side; offset/limit are applied client-side by this MCP.",
+      "readOnly": true
+    },
+    {
+      "name": "get_meeting_section",
+      "description": "Get a single meeting section by id: title, position and whether it is the backlog. Requires OpenProject 17.6+. Its agenda items come from list_meeting_agenda_items.",
+      "readOnly": true
+    },
+    {
+      "name": "list_recurring_meetings",
+      "description": "List OpenProject recurring meeting series, optionally scoped to a project. Requires OpenProject 17.4+. Omit project to list across all readable projects.",
+      "readOnly": true
+    },
+    {
+      "name": "get_recurring_meeting",
+      "description": "Get a single OpenProject recurring meeting series by id. Requires OpenProject 17.4+.",
+      "readOnly": true
+    },
+    {
+      "name": "list_recurring_meeting_occurrences",
+      "description": "List virtual occurrences of a recurring meeting. Requires OpenProject 17.4+. filter: one of \"upcoming\", \"past\", \"cancelled\", \"open\". Occurrences are virtual (synthesized from the recurrence rule)…",
+      "readOnly": true
+    }
+  ]
+}

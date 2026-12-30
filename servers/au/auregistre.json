@@ -1,0 +1,11 @@
+{
+  "name": "auregistre",
+  "description": "Look up French companies: notices, insolvencies, accounts and state aid.",
+  "publisher": "auregistre",
+  "website": "https://auregistre.fr/api",
+  "url": "https://auregistre.fr/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "auregistre. French companies: BODACC changes and insolvencies, INPI accounts, ADEME and EU state aid. No key."
+}

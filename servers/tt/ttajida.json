@@ -1,0 +1,11 @@
+{
+  "name": "Ttajida",
+  "description": "The estimated value of Korean land together with its buildings (factories, warehouses, small commercial buildings): range, representative value, land and building subtotals and a confidence grade, looked up by lot-number (jibun) address.",
+  "publisher": "auction-radar",
+  "website": "https://ttajida.kr/",
+  "repository": "https://github.com/auction-radar/ttajida-mcp",
+  "url": "https://ttajida.kr/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,22 @@
+{
+  "name": "China Snapshot",
+  "description": "China policy publications, indicators, and platform attention.",
+  "publisher": "tristan-mcinnis",
+  "website": "https://china-snapshot.com/",
+  "repository": "https://github.com/tristan-mcinnis/china-snapshot-mcp",
+  "url": "https://china-snapshot.com/api/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "china_snapshot_key",
+      "label": "China snapshot key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

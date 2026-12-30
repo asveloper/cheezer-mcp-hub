@@ -1,0 +1,10 @@
+{
+  "name": "Zime Skills",
+  "description": "Open-source GTM skills: call prep, follow-ups, deal and account reviews, competitive intel, sales assets and CS handovers, grounded in your real calls and CRM. Requires a Zime account.",
+  "publisher": "Zime Skills",
+  "repository": "https://github.com/zime-skills/zime-skills",
+  "url": "https://mcp.zime.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 8
+}

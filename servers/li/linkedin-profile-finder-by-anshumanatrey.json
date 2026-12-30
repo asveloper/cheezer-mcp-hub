@@ -1,0 +1,23 @@
+{
+  "name": "LinkedIn Profile Finder by AnshumanAtrey",
+  "description": "Find the LinkedIn profile that belongs to an email address.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/linkedin-harvester",
+  "repository": "https://github.com/AnshumanAtrey/linkedin-harvester",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/linkedin-harvester",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

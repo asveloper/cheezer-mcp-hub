@@ -1,0 +1,10 @@
+{
+  "name": "VoxoLib",
+  "description": "See how many calls the visitors of your website make through VoxoLib, from France.",
+  "publisher": "VoxoLib",
+  "website": "https://voxolib.com/",
+  "url": "https://mcp.agent.voxolib.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

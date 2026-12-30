@@ -1,0 +1,11 @@
+{
+  "name": "Bajaj Broking",
+  "description": "See your stocks, orders and funds at the Indian broker Bajaj Broking.",
+  "publisher": "Bajaj Broking",
+  "website": "https://bajajbroking.in/",
+  "url": "https://mcp.bajajbroking.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

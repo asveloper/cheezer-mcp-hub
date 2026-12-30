@@ -1,0 +1,11 @@
+{
+  "name": "Meltwater",
+  "description": "Search and analyze news articles and social media posts in Meltwater.",
+  "publisher": "Meltwater",
+  "website": "https://www.meltwater.com/",
+  "url": "https://api.meltwater.com/v2/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

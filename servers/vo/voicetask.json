@@ -1,0 +1,11 @@
+{
+  "name": "VoiceTask",
+  "description": "Look after the tasks you spoke into the app VoiceTask and read your voice notes.",
+  "publisher": "VoiceTask",
+  "website": "https://voicetask.app/ai-assistants/",
+  "url": "https://mcp.voicetask.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "VoiceTask. Tasks and voice notes from the VoiceTask app: read, plan, add, update and complete tasks."
+}

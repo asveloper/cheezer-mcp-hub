@@ -1,0 +1,10 @@
+{
+  "name": "SIGE Cloud",
+  "description": "Look up customers, products, sales and finances of your company in SIGE Cloud, an ERP from Brazil.",
+  "publisher": "SIGE",
+  "website": "https://sigecloud.com.br/",
+  "url": "https://mcp.sigecloud.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

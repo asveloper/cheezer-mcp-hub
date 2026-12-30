@@ -1,0 +1,10 @@
+{
+  "name": "Obstracts",
+  "description": "Search security blogs for threats and signs of attacks, in Obstracts.",
+  "publisher": "Obstracts",
+  "website": "https://obstracts.com/",
+  "url": "https://mcp.obstracts.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Capvant",
+  "description": "Explore business funding in nine countries and business card options in the UK and US.",
+  "publisher": "Capvant",
+  "website": "https://mcp.capvant.com/guide",
+  "repository": "https://github.com/capvant/capvant",
+  "url": "https://mcp.capvant.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

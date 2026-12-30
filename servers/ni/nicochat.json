@@ -1,0 +1,10 @@
+{
+  "name": "NicoChat",
+  "description": "Look after chats with your customers on WhatsApp and other channels in NicoChat, from Brazil.",
+  "publisher": "NicoChat",
+  "website": "https://nicochat.com/",
+  "url": "https://mcp.nicochat.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

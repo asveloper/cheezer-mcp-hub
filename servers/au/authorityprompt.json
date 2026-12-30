@@ -1,0 +1,10 @@
+{
+  "name": "AuthorityPrompt",
+  "description": "Manage your company's official AI identity: verified facts, sources, AIO audits and LLM visibility from AuthorityPrompt. Sign in to work with your own company data.",
+  "publisher": "AuthorityPrompt",
+  "repository": "https://github.com/authorityprompt/gemini-authorityprompt-mcp",
+  "url": "https://authorityprompt.com/api/v1/integrations/gemini/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

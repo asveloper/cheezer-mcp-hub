@@ -1,0 +1,11 @@
+{
+  "name": "Divr",
+  "description": "Follow your shares and dividends, with taxes in Spain, in Divr. It only reads.",
+  "publisher": "Divr",
+  "website": "https://divr.es/",
+  "url": "https://mcp.divr.es/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Divr — Dividendos de la bolsa española. Spanish dividends, profit and taxes by year, rankings: free, no account. Your portfolio via OAuth."
+}

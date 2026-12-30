@@ -1,0 +1,11 @@
+{
+  "name": "Nuzzle Baby Tracker",
+  "description": "OAuth 2.1 for Nuzzle Baby Tracker: read and log feeds, sleep, diapers, and milestones.",
+  "publisher": "nuzzlemom",
+  "website": "https://nuzzle.mom/",
+  "repository": "https://github.com/nuzzlemom/mcp",
+  "url": "https://mcp.nuzzle.mom/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

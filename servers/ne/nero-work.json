@@ -1,0 +1,11 @@
+{
+  "name": "Nero Work",
+  "description": "UK trades job exchange: book a checked local trade, Stripe holds the money.",
+  "publisher": "Nero-Engine",
+  "website": "https://nero-work-web.nerolabs.workers.dev/",
+  "repository": "https://github.com/Nero-Engine/nero-work-mcp",
+  "url": "https://nero-work.nerolabs.workers.dev/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

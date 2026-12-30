@@ -1,0 +1,12 @@
+{
+  "name": "Kamai",
+  "description": "Take the quantities for a building job from its PDF plans with Kamai.",
+  "publisher": "Kamai",
+  "website": "https://kamai.io/",
+  "repository": "https://github.com/KamaiEnterprises/kamai-mcp",
+  "url": "https://mcp.kamai.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kamai. AI takeoff for construction: turn PDF blueprints into structured, traceable quantities."
+}

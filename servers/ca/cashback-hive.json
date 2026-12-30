@@ -1,0 +1,10 @@
+{
+  "name": "Cashback Hive",
+  "description": "Find cashback and coupon codes for more than 200 shops before you pay.",
+  "publisher": "Cashback Hive",
+  "website": "https://cashbackhive.com/",
+  "url": "https://mcp.cashbackhive.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

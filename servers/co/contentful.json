@@ -1,0 +1,11 @@
+{
+  "name": "Contentful",
+  "description": "Create, edit and publish entries, assets and content types in Contentful.",
+  "publisher": "Contentful",
+  "website": "https://www.contentful.com/",
+  "url": "https://mcp.contentful.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

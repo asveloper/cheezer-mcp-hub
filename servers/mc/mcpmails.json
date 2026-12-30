@@ -1,0 +1,24 @@
+{
+  "name": "MCPMails",
+  "description": "Print and mail letters, postcards and checks in the U.S. and check addresses.",
+  "publisher": "MCPMails",
+  "website": "https://mcpmails.com/",
+  "url": "https://mcpmails.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MCPMails API key",
+      "hint": "Guests can get free quotes and proofs. Keep the key private.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["mcpmails"],
+  "reviewed": true,
+  "searchText": "MCPMails — Zero-Auth USPS Physical Mail, Handwritten Letters & Email MCP. Get free USPS quotes and proofs, pay to send mail, or manage email with an agent key."
+}

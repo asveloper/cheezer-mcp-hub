@@ -1,0 +1,12 @@
+{
+  "name": "AI SEO Tracker",
+  "description": "Track brand visibility, citations, prompts & missing sources across ChatGPT, Perplexity, Gemini.",
+  "publisher": "Illyism",
+  "website": "https://aiseotracker.com/",
+  "repository": "https://github.com/Illyism/aiseotracker-mcp",
+  "url": "https://aiseotracker.com/api/agent/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["ai-seo-tracker", "aiseotracker"],
+  "stars": 0
+}

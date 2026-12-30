@@ -1,0 +1,11 @@
+{
+  "name": "Monipix YouTube Thumbnail Maker",
+  "description": "Create 16:9 widescreen and 9:16 vertical thumbnails with creator presets and bold titles.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/text-to-image",
+  "repository": "https://github.com/monipix/ai-thumbnail-maker-skill",
+  "url": "https://thumbnail-maker.plugins.monipix.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

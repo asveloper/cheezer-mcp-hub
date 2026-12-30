@@ -1,0 +1,11 @@
+{
+  "name": "Limrun",
+  "description": "Cloud iOS simulators, Android emulators and Macs your agent can create, drive, and throw away.",
+  "publisher": "Limrun",
+  "website": "https://limrun.com/",
+  "repository": "https://github.com/limrun-inc/skills",
+  "url": "https://mcp.limrun.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 3
+}

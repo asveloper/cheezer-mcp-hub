@@ -1,0 +1,11 @@
+{
+  "name": "Tacive",
+  "description": "Let agents use databases and APIs under rules, without seeing the credentials.",
+  "publisher": "Tacive",
+  "website": "https://tacive.com/",
+  "repository": "https://github.com/tacive/tacive",
+  "url": "https://tacive.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

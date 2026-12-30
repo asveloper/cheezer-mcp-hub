@@ -1,0 +1,24 @@
+{
+  "name": "WeProxy",
+  "description": "Set up proxies by country and state and manage quota and allowed addresses in WeProxy.",
+  "publisher": "WeProxy",
+  "website": "https://mcp.weproxy.io/",
+  "repository": "https://github.com/weproxy-io/claude-plugin",
+  "url": "https://mcp.weproxy.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "WeProxy API key",
+      "hint": "Your WeProxy order API key (wpk_…), sent as a token. Create it in the WeProxy client area.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "WeProxy Premium Rotating Residential. Rotating/sticky residential proxies with country & state targeting, quota and whitelist."
+}

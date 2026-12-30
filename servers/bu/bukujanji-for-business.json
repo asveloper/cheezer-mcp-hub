@@ -1,0 +1,10 @@
+{
+  "name": "Bukujanji For Business",
+  "description": "Run your Bukujanji outlet: schedule, customers, packages, sales reports, catalog, promos and class seats. Every change is previewed and confirmed first.",
+  "publisher": "Bukujanji",
+  "repository": "https://github.com/bukujanji/bukujanji-ai-connector",
+  "url": "https://api.bukujanji.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

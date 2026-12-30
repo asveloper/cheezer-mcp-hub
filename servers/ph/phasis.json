@@ -1,0 +1,11 @@
+{
+  "name": "Phasis",
+  "description": "Keep a project's rules and checked work, with dates, across agents and sessions.",
+  "publisher": "Phasis",
+  "website": "https://phasis.ai/",
+  "repository": "https://github.com/phasis-ai/plugins",
+  "url": "https://mcp.phas.is/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

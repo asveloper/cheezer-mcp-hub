@@ -1,0 +1,11 @@
+{
+  "name": "Soundcharts",
+  "description": "See how artists and songs do in streaming, radio, charts and social media on Soundcharts.",
+  "publisher": "Soundcharts",
+  "website": "https://soundcharts.com/",
+  "url": "https://mcp.soundcharts.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Grafana Cloud",
+  "description": "Query metrics, logs and traces and manage dashboards and alerts in Grafana Cloud.",
+  "publisher": "Grafana Labs",
+  "website": "https://grafana.com/",
+  "url": "https://mcp.grafana.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Grafana. An MCP server giving access to Grafana dashboards, data and more.. monitoring, observability"
+}

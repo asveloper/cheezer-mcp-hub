@@ -1,0 +1,11 @@
+{
+  "name": "SendPike",
+  "description": "Send your app’s transactional email. Projects, workspaces and team are free; pay only for email.",
+  "publisher": "exevio",
+  "website": "https://sendpike.com/",
+  "repository": "https://github.com/exevio/sendpike-mcp",
+  "url": "https://mcp.sendpike.com",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

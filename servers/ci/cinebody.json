@@ -1,0 +1,11 @@
+{
+  "name": "Cinebody",
+  "description": "Run video shoots from afar: look at rated clips, read notes and put cuts together.",
+  "publisher": "Cinebody",
+  "website": "https://www.cinebody.com/",
+  "url": "https://app.cinebody.com/api/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cinebody. Run video shoots in chat: review rated clips, read Director notes, and assemble cuts."
+}

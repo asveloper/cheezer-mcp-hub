@@ -1,0 +1,309 @@
+{
+  "name": "Actual Budget by henfrydls",
+  "description": "Read and edit accounts, budgets and transactions on your own Actual Budget server.",
+  "publisher": "henfrydls",
+  "repository": "https://github.com/henfrydls/actual-budget-mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "actual_server_url",
+      "label": "Address of your Actual server",
+      "hint": "Such as https://budget.example.com. It must be reachable from the internet on port 443 or 80. Update your Actual to 26.12 first: an older one cannot open the budget afterwards.",
+      "secret": false,
+      "in": "env",
+      "variable": "ACTUAL_SERVER_URL"
+    },
+    {
+      "id": "actual_password",
+      "label": "Actual server password",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ACTUAL_PASSWORD"
+    },
+    {
+      "id": "actual_session_token",
+      "label": "Session token or API key",
+      "hint": "In place of the password, for a server with OpenID sign-in.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ACTUAL_SESSION_TOKEN"
+    },
+    {
+      "id": "actual_budget_id",
+      "label": "Sync ID of the budget",
+      "hint": "In Actual, under Settings, Show advanced settings.",
+      "secret": false,
+      "in": "env",
+      "variable": "ACTUAL_BUDGET_ID"
+    },
+    {
+      "id": "actual_encryption_password",
+      "label": "Encryption password",
+      "hint": "Only for a budget with end-to-end encryption.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ACTUAL_ENCRYPTION_PASSWORD"
+    }
+  ],
+  "stars": 27,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "actual-budget-mcp",
+      "version": "0.14.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "actual-budget-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 275337216
+  },
+  "tools": [
+    {
+      "name": "list_accounts",
+      "title": "List accounts",
+      "description": "List all open accounts with their current balances, grouped into on-budget and off-budget. An account linked to a bank also shows the last balance its sync provider reported, when it sent one. That…",
+      "readOnly": true
+    },
+    {
+      "name": "get_budget_month",
+      "title": "Budget for one month",
+      "description": "Get the budget for a specific month showing all category groups, their categories with budgeted amounts, actual spending, and remaining balance. Also shows the to-be-budgeted amount.",
+      "readOnly": true
+    },
+    {
+      "name": "get_transactions",
+      "title": "List transactions",
+      "description": "List transactions with optional filters. Returns transaction_id, date, payee, category, amount, account, notes, cleared status, the note on the split a part belongs to, and imported_payee: the payee…",
+      "readOnly": true
+    },
+    {
+      "name": "get_category_balance",
+      "title": "Category balance",
+      "description": "Get the balance and spending history for a specific category across a window of months, ending in the month you name or this month.",
+      "readOnly": true
+    },
+    {
+      "name": "get_budget_summary",
+      "title": "Budget summary",
+      "description": "Executive summary of the budget showing totals by category group, total income, total expenses, savings rate, and to-be-budgeted for a given month.",
+      "readOnly": true
+    },
+    {
+      "name": "get_categories",
+      "title": "List categories",
+      "description": "List all category groups with their categories and IDs. Useful for seeing the full budget structure.",
+      "readOnly": true
+    },
+    {
+      "name": "get_payees",
+      "title": "List payees",
+      "description": "List all payees in the budget. Useful for seeing available payees and their IDs.",
+      "readOnly": true
+    },
+    {
+      "name": "get_schedules",
+      "title": "List schedules",
+      "description": "List the budget's schedules: what is due next, how much, from which account, and whether the last one posted. Read-only; creating and changing schedules is not here.",
+      "readOnly": true
+    },
+    {
+      "name": "budget_vs_actual",
+      "title": "Budget vs actual spending",
+      "description": "Compare budgeted amounts versus actual spending for each category in a given month. Highlights over-budget and under-budget categories.",
+      "readOnly": true
+    },
+    {
+      "name": "spending_projection",
+      "title": "Spending projection",
+      "description": "Project end-of-month spending for each category based on the current daily spending rate. Warns about categories likely to exceed budget.",
+      "readOnly": true
+    },
+    {
+      "name": "category_trends",
+      "title": "Category spending trends",
+      "description": "Show spending trends for a category across a window of months, ending in the month you name or this month. Identifies increasing/decreasing patterns.",
+      "readOnly": true
+    },
+    {
+      "name": "spending_by_category",
+      "title": "Spending by category",
+      "description": "What was spent in each category between two dates, largest first, with its share of the total. Leaves out transactions with no category and off-budget accounts. To compare with the budget, use…",
+      "readOnly": true
+    },
+    {
+      "name": "monthly_summary",
+      "title": "Monthly summary",
+      "description": "Monthly financial summary showing income, expenses, savings, and savings rate across multiple months. Great for seeing trends in your overall financial health.",
+      "readOnly": true
+    },
+    {
+      "name": "balance_history",
+      "title": "Account balance history",
+      "description": "Track an account's balance changes over time by showing the running balance at key transaction dates.",
+      "readOnly": true
+    },
+    {
+      "name": "reconcile_account",
+      "title": "Reconcile an account against a bank figure",
+      "description": "Compare an account against the balance a bank reports, and list what might explain the difference. Reads only; books nothing.",
+      "readOnly": true
+    },
+    {
+      "name": "get_rules",
+      "title": "List automation rules",
+      "description": "List transaction rules with their conditions and actions. Returns the first 100 rules; pass offset for the next page, flagged_only for just the ones with a warning, or field to see only the rules…",
+      "readOnly": true
+    },
+    {
+      "name": "repair_sync",
+      "title": "Repair sync state",
+      "description": "Repair the budget's sync state when operations fail with an out-of-sync error. Rebuilds sync bookkeeping without modifying budget data. Use this when other tools report that the budget is out of sync."
+    },
+    {
+      "name": "create_transaction",
+      "title": "Add transaction",
+      "description": "Record one transaction in an account. A payee that does not exist is created; one that is the name of another of your accounts makes this a transfer. If a transaction with the same account, date and…"
+    },
+    {
+      "name": "create_transactions",
+      "title": "Create several transactions",
+      "description": "Create several transactions in one call. This is the way to record more than one: the rows are validated first and written together, so nothing is created unless every row is usable. Calling…"
+    },
+    {
+      "name": "create_split_transaction",
+      "title": "Add split transaction",
+      "description": "Add a split transaction: one bank-facing total spread across multiple categories. The split amounts must sum to the total."
+    },
+    {
+      "name": "reconcile_currency_residual",
+      "title": "Reconcile currency residual",
+      "description": "Book an adjustment transaction to bring a multi-currency account to the balance the bank reports, clearing accumulated FX-rate residual. It compares against every transaction up to today, and the…"
+    },
+    {
+      "name": "update_budget_amount",
+      "title": "Set budgeted amount",
+      "description": "Set the budgeted amount for a category in a specific month, or add to it with mode: \"delta\"."
+    },
+    {
+      "name": "transfer_between_categories",
+      "title": "Move money between categories",
+      "description": "Move budgeted money between categories, or between a category and the money that is not budgeted yet, for a month. Creates no transaction."
+    },
+    {
+      "name": "hold_for_next_month",
+      "title": "Hold money for next month",
+      "description": "Hold some of a month's unassigned money so it carries into the next month, instead of assigning it now. Adds to whatever is already held; pass 0 to release it all. To give money to a category, or to…"
+    },
+    {
+      "name": "set_category_carryover",
+      "title": "Set category carryover",
+      "description": "Turn a category's carryover on or off from a month onwards, so overspending rolls into that category next month instead of coming off the money to assign. Actual writes the flag into every month from…"
+    },
+    {
+      "name": "recategorize_transaction",
+      "title": "Recategorize transaction",
+      "description": "Set the category of one existing transaction, replacing any it has. To remove the category or change anything else, use update_transaction."
+    },
+    {
+      "name": "create_transfer",
+      "title": "Transfer between accounts",
+      "description": "Move money between two accounts: a transaction out of from_account and the linked one into to_account. Do not record either side with create_transaction as well. If the same transfer is already there…"
+    },
+    {
+      "name": "update_transaction",
+      "title": "Edit transaction",
+      "description": "Update fields of an existing transaction. Only the fields you provide will be changed. To make the same change to up to 100, pass transaction_ids instead: the first call shows what would change, and…"
+    },
+    {
+      "name": "delete_transaction",
+      "title": "Delete transaction",
+      "description": "Delete a transaction by its ID. Destructive and irreversible: the first call only previews what would be lost, and deleting requires confirm: true."
+    },
+    {
+      "name": "run_bank_sync",
+      "title": "Sync with bank",
+      "description": "Sync bank transactions from linked accounts (GoCardless/SimpleFIN). Syncs a specific account, or all linked accounts if none is specified; then it keeps going past an account that fails and reports…"
+    },
+    {
+      "name": "create_account",
+      "title": "Create account",
+      "description": "Create a new budget account (on-budget or off-budget). Returns the new account ID so transactions can target it right away."
+    },
+    {
+      "name": "delete_account",
+      "title": "Delete account",
+      "description": "Delete an account and its entire transaction history. Destructive and irreversible: the first call only previews what would be lost, and deleting requires both confirm: true and confirm_name set to…"
+    },
+    {
+      "name": "update_account",
+      "title": "Rename an account",
+      "description": "Rename an account. Transactions, balance and budget status are untouched."
+    },
+    {
+      "name": "create_category",
+      "title": "Create category",
+      "description": "Add a category to an existing group and return its id. A name already used in that group is refused. The same name in another group is allowed, and is then ambiguous without the id. For a new group…"
+    },
+    {
+      "name": "update_category",
+      "title": "Rename or hide category",
+      "description": "Rename or hide/unhide a budget category."
+    },
+    {
+      "name": "delete_category",
+      "title": "Delete category",
+      "description": "Delete a budget category. Destructive and irreversible: the first call only previews, and deleting requires confirm: true plus confirm_name set to the category's exact name. Deleting a category also…"
+    },
+    {
+      "name": "create_category_group",
+      "title": "Create category group",
+      "description": "Create a new category group for organizing budget categories."
+    },
+    {
+      "name": "update_category_group",
+      "title": "Rename or hide category group",
+      "description": "Rename or hide/unhide a category group."
+    },
+    {
+      "name": "delete_category_group",
+      "title": "Delete category group",
+      "description": "Delete a category group and every category in it. Destructive and irreversible: the first call only previews, and deleting requires confirm: true plus confirm_name set to the group's exact name. A…"
+    },
+    {
+      "name": "create_payee",
+      "title": "Create payee",
+      "description": "Add a payee and return its id. Not needed before create_transaction, which creates the payee it names. Repeats are not refused, and two payees with one name make it ambiguous, so look in get_payees…"
+    },
+    {
+      "name": "update_payee",
+      "title": "Rename payee",
+      "description": "Rename a payee, which also shows on the transactions it already has. This does not merge: with a name another payee has, both remain. The payee that stands for one of your accounts takes its name…"
+    },
+    {
+      "name": "delete_payee",
+      "title": "Delete payee",
+      "description": "Delete a payee. Destructive and irreversible: the first call only previews, and deleting requires confirm: true plus confirm_name set to the payee's exact name."
+    },
+    {
+      "name": "create_rule",
+      "title": "Create automation rule",
+      "description": "Create a rule with one condition and one action, and return it with its id. It applies to transactions added or imported from now on, not to those already there (update_transaction with apply_rules…"
+    },
+    {
+      "name": "update_rule",
+      "title": "Edit automation rule",
+      "description": "Change the condition, the action or the stage of a rule, keeping its id. Pass only what changes, with the same values create_rule takes. It works on rules with one condition and one action, and not…"
+    },
+    {
+      "name": "delete_rule",
+      "title": "Delete automation rule",
+      "description": "Delete a transaction rule by its ID. Destructive and irreversible: the first call only previews the rule, and deleting requires confirm: true."
+    }
+  ]
+}

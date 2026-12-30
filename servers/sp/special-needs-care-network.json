@@ -1,0 +1,11 @@
+{
+  "name": "Special Needs Care Network",
+  "description": "Find therapy, school and speech providers in the U.S. who take your child's insurance.",
+  "publisher": "SPCN-USA",
+  "website": "https://specialneedsusa.com/",
+  "repository": "https://github.com/SPCN-USA/specialneeds-cli",
+  "url": "https://specialneedsusa.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Spronta",
+  "description": "Build a website from the chat, look at a preview and then put it online with Spronta.",
+  "publisher": "Spronta",
+  "website": "https://www.spronta.com/",
+  "repository": "https://github.com/spronta/mcp",
+  "url": "https://app.spronta.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Spronta. Spronta is the site builder platform that works inside your coding agents. Preview, then publish."
+}

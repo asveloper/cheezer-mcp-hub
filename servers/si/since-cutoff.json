@@ -1,0 +1,37 @@
+{
+  "name": "Since Cutoff",
+  "description": "Lists which functions of a Python package changed after a model was trained.",
+  "publisher": "MohammadHijjawi97",
+  "repository": "https://github.com/MohammadHijjawi97/since-cutoff",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 9,
+  "excludeTools": ["project_changes"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "since-cutoff",
+      "version": "0.5.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "since-cutoff",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 272670720
+  },
+  "tools": [
+    {
+      "name": "model_cutoff",
+      "title": "Model training cutoff",
+      "description": "Look up a model's training cutoff: library releases after it may be missing from its training data. Use it to find or confirm your own cutoff. The other two tools do not need it first: they take…",
+      "readOnly": true
+    },
+    {
+      "name": "api_changes",
+      "title": "Library API changes since the cutoff",
+      "description": "List the public API changes of one PyPI package since a model's training cutoff. Use it before writing code against a library version that may have been released after your training cutoff (check the…",
+      "readOnly": true
+    }
+  ]
+}

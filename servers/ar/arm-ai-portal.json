@@ -1,0 +1,11 @@
+{
+  "name": "Arm AI Portal",
+  "description": "Find AI models that run well on devices with Arm chips, with their details and guides.",
+  "publisher": "Arm",
+  "website": "https://arm.com/",
+  "url": "https://mcp.api.devplatform.arm.com/ai-portal",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6
+}

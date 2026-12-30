@@ -1,0 +1,11 @@
+{
+  "name": "FUSE Health",
+  "description": "Commerce platform for health and wellness brands: offerings, pricing, promos, storefront and sales.",
+  "publisher": "FUSE-Health",
+  "website": "https://www.fusehealth.com/",
+  "repository": "https://github.com/FUSE-Health/fuse-ai-connector",
+  "url": "https://mcp.fusehealth.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Journeybay",
+  "description": "AI Travel Planner — plan trips, generate itineraries, discover places, and chat with a travel assistant.",
+  "publisher": "Journeybay",
+  "repository": "https://github.com/JourneyBay/gemini-ext-journeybay",
+  "url": "https://mcp.journeybay.co/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Devpost",
+  "description": "Find hackathons on Devpost, read their rules and prizes, sign up and see your own projects.",
+  "publisher": "Devpost",
+  "website": "https://devpost.com/",
+  "url": "https://devpost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

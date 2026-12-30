@@ -1,0 +1,10 @@
+{
+  "name": "Elefam",
+  "description": "Manage your Elefam shop: listings, quantities and orders, plus a Nifty sync.",
+  "publisher": "Elefam",
+  "repository": "https://github.com/elefam/elefam-plugins",
+  "url": "https://api.elefam.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

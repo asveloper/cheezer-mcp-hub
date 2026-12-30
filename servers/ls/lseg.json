@@ -1,0 +1,11 @@
+{
+  "name": "LSEG",
+  "description": "Query LSEG prices, bond and currency analytics and reference data across asset classes.",
+  "publisher": "London Stock Exchange Group",
+  "website": "https://www.lseg.com/",
+  "url": "https://api.analytics.lseg.com/lfa/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

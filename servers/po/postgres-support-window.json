@@ -1,0 +1,11 @@
+{
+  "name": "Postgres Support Window",
+  "description": "Check PostgreSQL major and minor support dates through a freeze across six service calendars.",
+  "publisher": "milesmatthias",
+  "website": "https://tools.softwarebymiles.com/postgres/",
+  "repository": "https://github.com/milesmatthias/postgres-support-window",
+  "url": "https://tools.softwarebymiles.com/postgres/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

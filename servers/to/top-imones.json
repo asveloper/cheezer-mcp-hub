@@ -1,0 +1,12 @@
+{
+  "name": "TOP Įmonės",
+  "description": "Look up Lithuanian companies: register, taxes, insolvency and public contracts.",
+  "publisher": "TOP Įmonės",
+  "website": "https://www.topimones.lt/",
+  "repository": "https://github.com/Rekvizitai-UAB/topimones-mcp",
+  "url": "https://www.topimones.lt/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TOP Įmonės - Lithuanian company registry (beta). Lithuanian company register data for AI agents: identity, tax, insolvency, procurement. No key."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PurrPlan",
+  "description": "Plan and publish posts on more than 12 networks, answer messages and see results in PurrPlan.",
+  "publisher": "PurrPlan",
+  "website": "https://purrplan.ai/",
+  "url": "https://app.purrplan.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Social media scheduler your AI agent can drive: plan, publish, inbox, analytics on 12+ networks."
+}

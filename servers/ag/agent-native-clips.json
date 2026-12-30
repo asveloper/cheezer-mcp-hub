@@ -1,0 +1,13 @@
+{
+  "name": "Agent-Native Clips",
+  "description": "Work with your screen recordings, meeting notes and dictations in Builder.io's Clips app.",
+  "publisher": "Builder.io",
+  "website": "https://www.agent-native.com/apps/clips",
+  "repository": "https://github.com/BuilderIO/agent-native",
+  "url": "https://clips.agent-native.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Agent-Native Clips. Screen recording, meeting notes, and voice dictation - all with AI. meeting notes, transcription"
+}

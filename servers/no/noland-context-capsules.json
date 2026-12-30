@@ -1,0 +1,11 @@
+{
+  "name": "Noland Context Capsules",
+  "description": "SDK/API trap checks (check_traps) and verified reference data packs. Free samples.",
+  "publisher": "brendancribbs",
+  "website": "https://capsules.nolandsoftwarellc.com/",
+  "repository": "https://github.com/brendancribbs/noland-context-capsules-skill",
+  "url": "https://capsules.nolandsoftwarellc.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

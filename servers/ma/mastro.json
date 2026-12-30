@@ -1,0 +1,10 @@
+{
+  "name": "Mastro",
+  "description": "Keep up with the deadlines, documents and messages of an Italian accountant's clients in Mastro.",
+  "publisher": "Mastro",
+  "website": "https://mastro.tax/",
+  "url": "https://mcp.mastro.tax/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

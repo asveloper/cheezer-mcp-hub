@@ -1,0 +1,10 @@
+{
+  "name": "Altur",
+  "description": "See the results of phone calls for debt collection and sales in Altur. It only reads.",
+  "publisher": "Altur",
+  "website": "https://altur.io/",
+  "url": "https://mcp.altur.io/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

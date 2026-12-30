@@ -1,0 +1,10 @@
+{
+  "name": "Konto",
+  "description": "Write invoices, note costs and see your figures in Konto, from Iceland.",
+  "publisher": "Konto",
+  "website": "https://konto.is/",
+  "url": "https://mcp.konto.is/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

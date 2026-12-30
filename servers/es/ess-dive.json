@@ -1,0 +1,132 @@
+{
+  "name": "ESS-DIVE",
+  "description": "Search the environmental science datasets of ESS-DIVE, explore the fields inside their files and cite them.",
+  "publisher": "ESS-DIVE",
+  "website": "https://ess-dive.lbl.gov/",
+  "repository": "https://github.com/ess-dive/essdive-mcp",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "essdive_api_token",
+      "label": "ESS-DIVE API token",
+      "hint": "Only for data that is not public. On your profile at data.ess-dive.lbl.gov. It lasts 24 hours.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ESSDIVE_API_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "ess-dive/essdive-mcp",
+      "commit": "cd749f31ad69aa4c98862cc8bde8c544903da7f3",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "essdive-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 42405888
+  },
+  "tools": [
+    {
+      "name": "search-datasets",
+      "description": "Search for datasets in ESS-DIVE. Start broad and report the \"Found N\" total to the user. For a place, use query (query=\"Alaska\") or a bounding box. Avoid keywords for places: it matches a curated…",
+      "readOnly": true
+    },
+    {
+      "name": "next-search-page",
+      "description": "Show the next page of a dataset search. Use this for user requests like more, next page, continue, or show more results after search-datasets; do not repeat the original search. Pass the handle from…",
+      "readOnly": true
+    },
+    {
+      "name": "previous-search-page",
+      "description": "Show the previous page of a dataset search. Use this when the user asks to go back, previous page, or show earlier results from a search. Pass the handle from the search result. It reuses that…",
+      "readOnly": true
+    },
+    {
+      "name": "get-dataset",
+      "description": "Get detailed information about a specific dataset. Examples: get-dataset with id=\"ess-dive-9ea5fe57db73c90-20241024T093714082510\" get-dataset with id=\"doi:10.15485/2529445\" and format=\"raw\" Returns…",
+      "readOnly": true
+    },
+    {
+      "name": "generate-data-citation",
+      "description": "Generate a consistent data citation with MCP/API access details. Choose one way to name the datasets. If several are given, the first that applies wins, in this order: 1. ids, for multiple…",
+      "readOnly": true
+    },
+    {
+      "name": "get-dataset-status",
+      "description": "Get publication/workflow status information for a specific dataset. Use this tool when the user explicitly asks for a dataset's status rather than its general metadata. For multiple datasets, call…",
+      "readOnly": true
+    },
+    {
+      "name": "get-dataset-versions",
+      "description": "List visible versions of a specific dataset from newest to oldest. Results with more pages end with a handle. When the user asks for more versions, the next page, the previous page, or to continue…",
+      "readOnly": true
+    },
+    {
+      "name": "next-dataset-versions-page",
+      "description": "Show the next page of a dataset's version history. Use this for more, next page, or continue requests after get-dataset-versions. Pass the handle from that result. It reuses the stored paging…",
+      "readOnly": true
+    },
+    {
+      "name": "previous-dataset-versions-page",
+      "description": "Show the previous page of a dataset's version history. Use this when the user asks to go back or show earlier version-history results. Pass the handle from the get-dataset-versions result. It reuses…",
+      "readOnly": true
+    },
+    {
+      "name": "parse-flmd-file",
+      "description": "Parse a File Level Metadata (FLMD) CSV file and extract file descriptions. FLMD files are CSV files that contain metadata about data files, with columns for filename and file description. This tool…",
+      "readOnly": true
+    },
+    {
+      "name": "get-dataset-permissions",
+      "description": "Get sharing permissions for a specific dataset. This returns who has access to a dataset and what permissions they have. This endpoint requires an ESS-DIVE API token, even for public datasets…",
+      "readOnly": true
+    },
+    {
+      "name": "lookup-project-portal",
+      "description": "Look up ESS-DIVE-related project names, acronyms, descriptions, and portal URLs. This is useful when users mention an acronym or project name, such as CHESS, and the agent needs a quick expansion…",
+      "readOnly": true
+    },
+    {
+      "name": "coords-to-map-links",
+      "description": "Convert points or a bounding box to map links. Links cover geojson.io, OpenStreetMap, Google Maps, and Google Earth KML. Examples: coords-to-map-links with points=[[38.9219, -106.9490]]…",
+      "readOnly": true
+    },
+    {
+      "name": "doi-to-essdive-id",
+      "description": "Convert a Digital Object Identifier (DOI) to an ESS-DIVE dataset ID. This queries the ESS-DIVE API for the dataset metadata for a DOI and returns the corresponding ESS-DIVE dataset identifier. Use it…",
+      "readOnly": true
+    },
+    {
+      "name": "essdive-id-to-doi",
+      "description": "Convert an ESS-DIVE dataset ID to a Digital Object Identifier (DOI). This queries the ESS-DIVE API for the dataset metadata for an ESS-DIVE ID and returns the corresponding DOI, normalized to…",
+      "readOnly": true
+    },
+    {
+      "name": "search-ess-deepdive",
+      "description": "Search the ESS-DeepDive fusion database for data fields and values. The ESS-DeepDive database contains raw data from many ESS-DIVE datasets. Search by field names, definitions, values, or record…",
+      "readOnly": true
+    },
+    {
+      "name": "get-ess-deepdive-dataset",
+      "description": "Get detailed field information for a specific dataset file in ESS-DeepDive. This retrieves all fields and their definitions for a specific file in the ESS-DeepDive fusion database. Examples…",
+      "readOnly": true
+    },
+    {
+      "name": "get-ess-deepdive-file",
+      "description": "Retrieve detailed information about a specific file from ESS-DeepDive. This returns comprehensive information about a data file, including: - All field names and their definitions - Data types and…",
+      "readOnly": true
+    }
+  ]
+}

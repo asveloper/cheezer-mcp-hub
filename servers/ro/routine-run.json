@@ -1,0 +1,12 @@
+{
+  "name": "Routine Run",
+  "description": "Start and follow the checklists on your iPhone in Routine Run and suggest changes to them.",
+  "publisher": "Routine Run",
+  "website": "https://routinerun.com/developers",
+  "repository": "https://github.com/routinerun/routinerun",
+  "url": "https://api.routinerun.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Routine Run. Read, start and move the routines on your iPhone; suggest changes you approve on the phone."
+}

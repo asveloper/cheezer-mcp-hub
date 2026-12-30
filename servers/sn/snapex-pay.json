@@ -1,0 +1,23 @@
+{
+  "name": "SnapEX Pay",
+  "description": "Crypto payments: self-serve account, invoices, receiving, payouts, exchange.",
+  "publisher": "SnapEX Pay",
+  "website": "https://pay.snapex.pro/",
+  "repository": "https://github.com/snapexpay/snapex-pay-mcp",
+  "url": "https://pay.snapex.pro/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Merchant API key. Without it the agent calls create_account and the session goes on with the new key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

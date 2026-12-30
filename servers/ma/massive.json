@@ -1,0 +1,11 @@
+{
+  "name": "Massive",
+  "description": "Look up prices of US stocks, options, currencies and crypto from Massive, once Polygon.io.",
+  "publisher": "Massive",
+  "website": "https://massive.com/",
+  "url": "https://mcp.massive.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

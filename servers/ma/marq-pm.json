@@ -1,0 +1,11 @@
+{
+  "name": "MarQ PM",
+  "description": "AI agent Kanban task manager with fencing-token leases, Gantt & marqd CLI (-95% tokens).",
+  "publisher": "AndreuVM",
+  "website": "https://www.marqpm.com/en/",
+  "repository": "https://github.com/AndreuVM/MarQit",
+  "url": "https://www.marqpm.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

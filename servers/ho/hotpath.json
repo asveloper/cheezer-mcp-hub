@@ -1,0 +1,12 @@
+{
+  "name": "hotpath",
+  "description": "Compare how fast your Rust programs run from change to change, from the reports of hotpath.",
+  "publisher": "hotpath-rs",
+  "website": "https://hotpath.rs/",
+  "repository": "https://github.com/hotpath-rs/hotpath",
+  "url": "https://hotpath.rs/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "hotpath-cloud. Read-only access to Rust profiling reports from CI: benchmark history, diffs and policies"
+}

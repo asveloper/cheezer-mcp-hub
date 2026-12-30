@@ -1,0 +1,13 @@
+{
+  "name": "Teamhood",
+  "description": "Manage tasks, dependencies, time and team capacity in Teamhood.",
+  "publisher": "Teamhood",
+  "website": "https://teamhood.com/",
+  "repository": "https://github.com/teamhooddev/teamhood-mcp",
+  "url": "https://api.teamhood.com/public/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Teamhood. Teamhood project management for matrix organizations: items, dependencies, time, capacity and teams."
+}

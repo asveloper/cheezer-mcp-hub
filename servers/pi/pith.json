@@ -1,0 +1,12 @@
+{
+  "name": "Pith",
+  "description": "Check claims of scientific papers and read reviews and proofs on Pith.",
+  "publisher": "Pith",
+  "website": "https://pith.science/agents",
+  "repository": "https://github.com/jonwashburn/pith-ni",
+  "url": "https://pith.science/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Pith. Reviews of arXiv papers for AI agents: verdicts, claims, flaws, compiled records, citation graphs."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Trak",
+  "description": "Job management for trades: jobs, schedules, quotes, invoices, timesheets via OAuth.",
+  "publisher": "Trade-Trak",
+  "website": "https://www.trak.co/",
+  "repository": "https://github.com/Trade-Trak/trak-gemini-extension",
+  "url": "https://mcp.trak.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

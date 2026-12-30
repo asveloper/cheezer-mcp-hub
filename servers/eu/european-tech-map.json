@@ -1,0 +1,12 @@
+{
+  "name": "European Tech Map",
+  "description": "Find software from Europe that can replace a U.S. product and see who controls its data.",
+  "publisher": "European Tech Map",
+  "website": "https://europeantechmap.eu/",
+  "url": "https://europeantechmap.eu/mcp/public",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "European Tech Map. Search European software vendors and find European alternatives to US tools, with sovereignty data."
+}

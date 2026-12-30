@@ -1,0 +1,10 @@
+{
+  "name": "Dili",
+  "description": "Search apartments, cars and second-hand goods in Israel on dili, with prices, deals and area data.",
+  "publisher": "yadidish",
+  "repository": "https://github.com/yadidish/dili-plugin",
+  "url": "https://mcp.dili.co.il/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

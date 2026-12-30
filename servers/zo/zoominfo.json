@@ -1,0 +1,12 @@
+{
+  "name": "ZoomInfo",
+  "description": "Find prospects, research companies and get verified contact details in ZoomInfo.",
+  "publisher": "ZoomInfo",
+  "website": "https://www.zoominfo.com/",
+  "url": "https://mcp.zoominfo.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "ZoomInfo. Official ZoomInfo MCP server. Search and enrich companies, contacts, and buyer intent signals."
+}

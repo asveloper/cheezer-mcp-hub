@@ -1,0 +1,12 @@
+{
+  "name": "MyRealTrip",
+  "description": "Search flights, hotels, tours and tickets on MyRealTrip, a travel shop from South Korea.",
+  "publisher": "MyRealTrip",
+  "website": "https://myrealtrip.com/",
+  "url": "https://mcp-servers.myrealtrip.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

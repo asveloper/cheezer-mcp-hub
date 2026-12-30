@@ -1,0 +1,11 @@
+{
+  "name": "Resy",
+  "description": "Find restaurants with a free table, compare them and book on Resy.",
+  "publisher": "American Express",
+  "website": "https://resy.com/",
+  "url": "https://apigw.americanexpress.com/dining/v1/mcp",
+  "category": "lifestyle",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 6
+}

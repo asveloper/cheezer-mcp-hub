@@ -1,0 +1,11 @@
+{
+  "name": "Anymail",
+  "description": "Cold email outreach: manage prospects, campaigns, replies and webhooks in Anymail.",
+  "publisher": "creathinkone",
+  "website": "https://developers.anymail.watch/",
+  "repository": "https://github.com/creathinkone/anymail-mcp-server",
+  "url": "https://app.anymail.watch/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

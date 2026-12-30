@@ -1,0 +1,23 @@
+{
+  "name": "Ship24 Tracking",
+  "description": "Track parcels across 2,500+ carriers and 3PLs: live delivery status, event history, carrier lookup.",
+  "publisher": "Ship24",
+  "website": "https://docs.ship24.com/",
+  "repository": "https://github.com/ship24/ship24-ai-plugin",
+  "url": "https://api.ship24.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "ship24_api_key",
+      "label": "Ship24 API key",
+      "hint": "Your Ship24 API key (apik_...). Create one at dashboard.ship24.com/integrations/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 8
+}

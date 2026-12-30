@@ -1,0 +1,11 @@
+{
+  "name": "VoiceMoat",
+  "description": "The personal brand OS for LinkedIn and Twitter: check, improve, schedule and publish posts.",
+  "publisher": "VoiceMoat",
+  "website": "https://voicemoat.com/",
+  "repository": "https://github.com/voicemoat/voicemoat-mcp",
+  "url": "https://app.voicemoat.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

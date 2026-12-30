@@ -1,0 +1,11 @@
+{
+  "name": "Taskip",
+  "description": "Look after the clients, projects and invoices of your agency in Taskip.",
+  "publisher": "Taskip",
+  "website": "https://taskip.net/",
+  "url": "https://mcp.taskip.net/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

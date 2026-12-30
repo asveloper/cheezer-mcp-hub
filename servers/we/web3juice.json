@@ -1,0 +1,23 @@
+{
+  "name": "Web3Juice",
+  "description": "Evidence-backed DeFi yield data for ~17,000 pools: rates, yield sources, 90-day history. Read-only.",
+  "publisher": "jimbob1414",
+  "website": "https://web3juice.com/",
+  "repository": "https://github.com/jimbob1414/web3juice-mcp",
+  "url": "https://web3juice.com/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["web3juice"],
+  "stars": 0
+}

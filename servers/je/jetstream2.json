@@ -1,0 +1,11 @@
+{
+  "name": "Jetstream2",
+  "description": "Work with cloud computers for research at Jetstream2 of Indiana University in the U.S.",
+  "publisher": "Indiana University",
+  "website": "https://jetstream-cloud.org/",
+  "url": "https://mcp.jetstream-cloud.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

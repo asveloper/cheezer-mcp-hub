@@ -1,0 +1,12 @@
+{
+  "name": "Nailted",
+  "description": "Ask for days off, note your hours and see reviews and hiring in your company's Nailted.",
+  "publisher": "Nailted",
+  "website": "https://nailted.com/",
+  "url": "https://hris.nailted.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nailted. Your Nailted HRIS in your AI agent: time off, time tracking, reviews and hiring, as yourself."
+}

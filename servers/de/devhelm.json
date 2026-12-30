@@ -1,0 +1,22 @@
+{
+  "name": "DevHelm",
+  "description": "Look after uptime checks, incidents, alerts and status pages in DevHelm.",
+  "publisher": "DevHelm",
+  "website": "https://devhelm.io/",
+  "url": "https://mcp.devhelm.io/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "DevHelm API key",
+      "hint": "At app.devhelm.io, under Settings, API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "VaultCord",
+  "description": "Manage VaultCord-protected Discord servers: members, verification, backups and security.",
+  "publisher": "VaultCord",
+  "website": "https://vaultcord.com/",
+  "repository": "https://github.com/VaultCord/vaultcord-gemini-extension",
+  "url": "https://ai.vaultcord.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

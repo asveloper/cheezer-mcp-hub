@@ -1,0 +1,12 @@
+{
+  "name": "CustomDomain",
+  "description": "Let customers use your app under their own domain and see whether it is connected.",
+  "publisher": "CustomDomain",
+  "website": "https://customdomain.ai/",
+  "repository": "https://github.com/CUSTOM-DOMAIN-APP/customdomain-mcp",
+  "url": "https://mcp.customdomain.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CustomDomain. Custom domains for SaaS and AI agents: apps, keys, widget, webhooks and connection status."
+}

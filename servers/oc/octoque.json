@@ -1,0 +1,11 @@
+{
+  "name": "Octoque",
+  "description": "Schedule posts to 11 social platforms, each at its golden hour; check failures and results.",
+  "publisher": "zenproductsai",
+  "website": "https://octoque.com/agents",
+  "repository": "https://github.com/zenproductsai/octoque-agent",
+  "url": "https://api.octoque.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

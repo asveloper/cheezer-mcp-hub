@@ -1,0 +1,10 @@
+{
+  "name": "Quiet Upsell",
+  "description": "Manage Quiet Upsell rotating email image links, AI-generated email banners, open analytics, and plan limits.",
+  "publisher": "brettsschmidt",
+  "repository": "https://github.com/brettsschmidt/quiet-upsell-plugins",
+  "url": "https://quietupsell.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

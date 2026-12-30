@@ -1,0 +1,87 @@
+{
+  "name": "VMware Debug by Wei Zhou",
+  "description": "Work out the cause of VMware trouble from its messages and events and where to look next.",
+  "publisher": "Wei Zhou",
+  "repository": "https://github.com/vmware-skills/VMware-Debug",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "vmware-debug",
+      "version": "2.4.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "vmware-debug-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 45006848
+  },
+  "tools": [
+    {
+      "name": "build_incident_timeline",
+      "description": "[READ] Correlate already-fetched VMware events into one incident view. WHEN: use this after you've pulled events for an incident from the data-source skills (vmware-monitor get_events/get_alarms…",
+      "readOnly": true
+    },
+    {
+      "name": "list_symptom_categories",
+      "description": "[READ] List the symptom categories vmware-debug recognises, each with example keywords and a suggested next check (which skill/tool to run). Takes no parameters. Use this when you don't yet know what…",
+      "readOnly": true
+    },
+    {
+      "name": "open_case",
+      "description": "[WRITE] Open an investigation case — step 01, define the event. WHEN: at the start of an incident you expect to reason about rather than glance at. For a one-off lookup use build_incident_timeline…"
+    },
+    {
+      "name": "list_cases",
+      "description": "[READ] List investigation cases, newest first. WHEN: to find the id of a case you or someone else opened earlier. Returns the family list envelope {items, returned, limit, total, truncated, hint}…",
+      "readOnly": true
+    },
+    {
+      "name": "get_case",
+      "description": "[READ] One case: its scope, its ledger sizes, and its grade history. WHEN: to pick up an investigation, or to see why a case sits at the grade it does. Returns counts and identifiers rather than the…",
+      "readOnly": true
+    },
+    {
+      "name": "submit_case_evidence",
+      "description": "[WRITE] Record one retrieved fact — steps 02/03 of the evidence loop. WHEN: after every read-tool call you intend to reason from. RETURNS: {case_id, evidence_id, payload_events, payload_note, grade…"
+    },
+    {
+      "name": "record_case_gap",
+      "description": "[WRITE] Record something the investigation could NOT obtain. WHEN: any time a fetch failed, was refused, returned nothing, or the data simply does not exist in this environment. This is the tool that…"
+    },
+    {
+      "name": "grade_case",
+      "description": "[WRITE] Compute and record the conclusion grade — steps 07/08. WHEN: when you think the investigation has reached a conclusion, or to record where it stands before handing it over. There is…"
+    },
+    {
+      "name": "get_case_readiness",
+      "description": "[READ] What strength of conclusion can this environment reach? WHEN: before starting an investigation, or when a case will not go higher and you want to know whether that is fixable. Answering this…",
+      "readOnly": true
+    },
+    {
+      "name": "plan_case",
+      "description": "[READ] What to fetch next for this case — step 02, recomputed each call. WHEN: right after open_case, and again after each round of evidence. It is not a checklist: submit something and the next plan…",
+      "readOnly": true
+    },
+    {
+      "name": "record_case_hypothesis",
+      "description": "[WRITE] Register a candidate explanation — step 06. Called without statement it writes nothing and only reads the hypothesis ledger. WHEN: as soon as you have a theory worth testing, and again to see…"
+    },
+    {
+      "name": "record_case_timeline",
+      "description": "[WRITE] Correlate everything this case has collected — steps 04/05. WHEN: once evidence is in. Unlike build_incident_timeline, this takes no events: it reads the payloads already submitted, so the…"
+    },
+    {
+      "name": "close_case",
+      "description": "[WRITE] Record the final grade and archive the case — step 08. WHEN: when the investigation is finished, or is being handed over. Closing turns a working folder into a record other people rely on, so…"
+    },
+    {
+      "name": "get_case_knowledge",
+      "description": "[READ] What the knowledge layer accepts, and what is mounted. WHEN: when someone asks what can be added to make conclusions stronger, or when a case will not reach Confirmed and you need to say why…",
+      "readOnly": true
+    }
+  ]
+}

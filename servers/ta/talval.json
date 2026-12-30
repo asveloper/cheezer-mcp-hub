@@ -1,0 +1,11 @@
+{
+  "name": "Talval",
+  "description": "Value-investing research: fair values, valuation verdicts, quality scores and 13F portfolios.",
+  "publisher": "talval-research",
+  "website": "https://talval.com/",
+  "repository": "https://github.com/talval-research/talval-mcp",
+  "url": "https://talval.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

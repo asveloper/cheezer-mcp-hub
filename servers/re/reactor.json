@@ -1,0 +1,11 @@
+{
+  "name": "Reactor",
+  "description": "Run video and world models live on the servers of Reactor, or put up your own model there.",
+  "publisher": "Reactor",
+  "website": "https://reactor.inc/",
+  "url": "https://mcp.reactor.inc/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

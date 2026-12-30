@@ -1,0 +1,12 @@
+{
+  "name": "Jobs Every Hour",
+  "description": "Search jobs of all kinds, mostly in the U.S., from employers' own career pages.",
+  "publisher": "Jobs Every Hour",
+  "website": "https://jobseveryhour.com/api/",
+  "repository": "https://github.com/Simba0315/jobseveryhour-mcp",
+  "url": "https://jobseveryhour.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Jobs Every Hour. Jobs in every field, mostly in the US, from employers' own career pages, rechecked around the clock"
+}

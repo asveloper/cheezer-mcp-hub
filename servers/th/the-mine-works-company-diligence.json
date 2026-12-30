@@ -1,0 +1,23 @@
+{
+  "name": "The Mine Works Company Diligence",
+  "description": "13 diligence tools: SEC, LEI, VAT, state+UK registries, courts, federal awards/contracts, FEC.",
+  "publisher": "themineworks",
+  "website": "https://apify.com/",
+  "repository": "https://github.com/themineworks/gemini-cli-extension",
+  "url": "https://themineworks--company-diligence-mcp.apify.actor/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your Apify API token, from console.apify.com/account/integrations. Tool calls are pay per call, billed to your own Apify account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

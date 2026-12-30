@@ -1,0 +1,68 @@
+{
+  "name": "X by EnesCinr",
+  "description": "Write posts on X and search what others wrote, with your own X API keys.",
+  "publisher": "EnesCinr",
+  "repository": "https://github.com/EnesCinr/twitter-mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "API key",
+      "hint": "Of an app of yours at developer.x.com.",
+      "secret": true,
+      "in": "env",
+      "variable": "API_KEY"
+    },
+    {
+      "id": "api_secret_key",
+      "label": "API key secret",
+      "secret": true,
+      "in": "env",
+      "variable": "API_SECRET_KEY"
+    },
+    {
+      "id": "access_token",
+      "label": "Access token",
+      "hint": "Of the same app, with the right to write.",
+      "secret": true,
+      "in": "env",
+      "variable": "ACCESS_TOKEN"
+    },
+    {
+      "id": "access_token_secret",
+      "label": "Access token secret",
+      "secret": true,
+      "in": "env",
+      "variable": "ACCESS_TOKEN_SECRET"
+    }
+  ],
+  "stars": 413,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@enescinar/twitter-mcp",
+      "version": "0.3.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "twitter-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 82362368
+  },
+  "tools": [
+    {
+      "name": "post_tweet",
+      "description": "Post a new tweet to Twitter, optionally with up to 4 images"
+    },
+    {
+      "name": "search_tweets",
+      "description": "Search for tweets on Twitter"
+    },
+    {
+      "name": "get_home_timeline",
+      "description": "Get recent tweets from accounts you follow (your home timeline), newest first. Requires a paid X API tier (Basic or higher)."
+    }
+  ]
+}

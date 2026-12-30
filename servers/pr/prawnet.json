@@ -1,0 +1,11 @@
+{
+  "name": "Prawnet",
+  "description": "Search Polish court decisions, laws and tax rulings and check whether a quote from them is right.",
+  "publisher": "Prawnet",
+  "website": "https://prawnet.pl/en/dane/api",
+  "url": "https://api.prawnet.pl/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Prawnet: Polish case law and legislation. Polish case law, statutes with version history, citation verifier, court statistics, tax rulings"
+}

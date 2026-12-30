@@ -1,0 +1,11 @@
+{
+  "name": "SchemaStore",
+  "description": "Find the JSON schema that checks a config file, such as package.json.",
+  "publisher": "SchemaStore",
+  "website": "https://schemastore.org/",
+  "url": "https://mcp.schemastore.org/",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

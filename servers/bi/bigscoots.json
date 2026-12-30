@@ -1,0 +1,11 @@
+{
+  "name": "BigScoots",
+  "description": "Look after the WordPress sites you host at BigScoots.",
+  "publisher": "BigScoots",
+  "website": "https://bigscoots.com/",
+  "url": "https://mcp.bigscoots.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

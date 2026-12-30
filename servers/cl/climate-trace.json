@@ -1,0 +1,12 @@
+{
+  "name": "Climate TRACE",
+  "description": "Look up who emits greenhouse gases around the world and how much, from Climate TRACE.",
+  "publisher": "Climate TRACE",
+  "website": "https://climatetrace.org/",
+  "url": "https://mcp.climatetrace.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

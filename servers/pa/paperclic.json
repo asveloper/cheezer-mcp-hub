@@ -1,0 +1,12 @@
+{
+  "name": "PaperClic",
+  "description": "Find scientific papers in Crossref and Europe PMC and verify references by DOI or PMID.",
+  "publisher": "MedBizu",
+  "website": "https://docs.paperclic.com/integrations/paperclic",
+  "repository": "https://github.com/MedBizu/paperclic-connectors",
+  "url": "https://mcp.paperclic.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["search", "fetch"]
+}

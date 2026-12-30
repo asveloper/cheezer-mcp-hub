@@ -1,0 +1,10 @@
+{
+  "name": "OBRATEC",
+  "description": "Write building site reports, change orders and plans in OBRATEC, a tool in Spanish.",
+  "publisher": "OBRATEC",
+  "website": "https://obratec.app/",
+  "url": "https://mcp.obratec.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Spiris",
+  "description": "See the bookkeeping, customers and invoices of your company in Spiris in Sweden.",
+  "publisher": "Visma",
+  "website": "https://spiris.se/",
+  "url": "https://mcp.spiris.se/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "accounting, bookkeeping"
+}

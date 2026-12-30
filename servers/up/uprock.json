@@ -1,0 +1,23 @@
+{
+  "name": "UpRock",
+  "description": "Fetch pages, search the web, verify sites, and search video from real devices in real locations.",
+  "publisher": "UpRock",
+  "website": "https://uprock.ai/",
+  "repository": "https://github.com/uprockcom/uprock-claude-plugin",
+  "url": "https://mcp.uprock.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "uprock_api_key",
+      "label": "Up Rock API key",
+      "hint": "Your UpRock API key. Create one at uprock.ai/app/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Benchmark Email",
+  "description": "Write and send newsletters and look after your contacts in Benchmark Email.",
+  "publisher": "Benchmark Email",
+  "website": "https://benchmarkemail.com/",
+  "url": "https://mcp.restapi.benchmarkemail.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

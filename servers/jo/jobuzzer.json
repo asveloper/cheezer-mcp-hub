@@ -1,0 +1,10 @@
+{
+  "name": "JoBuzzer",
+  "description": "Search new jobs taken straight from the career pages of companies on JoBuzzer.",
+  "publisher": "JoBuzzer",
+  "website": "https://jobuzzer.com/",
+  "url": "https://mcp.jobuzzer.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

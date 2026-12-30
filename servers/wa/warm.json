@@ -1,0 +1,11 @@
+{
+  "name": "Warm",
+  "description": "Read your own bank balances, spending, and transactions from Warm, and make changes you approve.",
+  "publisher": "jasonstockman",
+  "website": "https://warm.io/",
+  "repository": "https://github.com/jasonstockman/warm-agent-plugin",
+  "url": "https://app.warm.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

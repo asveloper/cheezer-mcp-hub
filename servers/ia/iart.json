@@ -1,0 +1,12 @@
+{
+  "name": "iArt",
+  "description": "Describe a short film with moving text or a logo and have iArt make it, with a voice.",
+  "publisher": "iArt",
+  "website": "https://www.iart.ai/",
+  "url": "https://app.iart.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "iArt. Make motion graphics videos from a prompt: kinetic type, explainers, logo reveals, AI voice-over."
+}

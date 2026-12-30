@@ -1,0 +1,11 @@
+{
+  "name": "RooQuiz",
+  "description": "Create quizzes that bring you leads and see who answered them, in RooQuiz.",
+  "publisher": "RooQuiz",
+  "website": "https://rooquiz.com/",
+  "url": "https://payload.rooquiz.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RooQuiz. Create and manage quizzes, leads, and respondents on RooQuiz, a lead-capture assessment platform."
+}

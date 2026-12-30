@@ -1,0 +1,11 @@
+{
+  "name": "SociaHive",
+  "description": "Run social media from AI: schedule posts on 22 networks, DM automations, analytics.",
+  "publisher": "SociaHive",
+  "website": "https://www.sociahive.com/",
+  "repository": "https://github.com/sociahive/sociahive-mcp",
+  "url": "https://www.sociahive.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

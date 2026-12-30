@@ -1,0 +1,12 @@
+{
+  "name": "TradeChain",
+  "description": "Find tradespeople in the UK with proven reviews and check their companies.",
+  "publisher": "TradeChain",
+  "website": "https://www.trade-chain.xyz/",
+  "repository": "https://github.com/lewisExternal/tradechain-mcp",
+  "url": "https://www.trade-chain.xyz/api/mcp/public",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TradeChain. Find UK tradespeople with payment-verified reviews and check companies on Companies House."
+}

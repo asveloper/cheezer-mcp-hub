@@ -1,0 +1,12 @@
+{
+  "name": "Bond for Discord",
+  "description": "Set up channels, roles and tickets of your Discord server with Bond.",
+  "publisher": "Bond",
+  "website": "https://www.bondbot.gg/",
+  "repository": "https://github.com/Nirlep5252/bond-discord-mcp",
+  "url": "https://mcp.bondbot.gg/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bond for Discord. Manage a Discord server from Claude, ChatGPT or any MCP client. Sign in with Discord, no bot token."
+}

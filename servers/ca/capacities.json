@@ -1,0 +1,12 @@
+{
+  "name": "Capacities",
+  "description": "Read, search and add notes and daily notes in your Capacities space.",
+  "publisher": "Capacities",
+  "website": "https://docs.capacities.io/developer/model-context-protocol",
+  "url": "https://api.capacities.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Capacities. Connect an AI assistant to a Capacities space (objects, daily notes, search)."
+}

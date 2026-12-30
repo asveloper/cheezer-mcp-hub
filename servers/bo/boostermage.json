@@ -1,0 +1,12 @@
+{
+  "name": "Boostermage",
+  "description": "Compare prices of sealed Magic: The Gathering products in UK shops on Boostermage.",
+  "publisher": "Boostermage",
+  "website": "https://boostermage.com/",
+  "repository": "https://github.com/fmacpro/boostermage",
+  "url": "https://mcp.boostermage.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Boostermage MTG Prices. Live MTG sealed product prices across UK retailers. Search, compare, track deals and price drops."
+}

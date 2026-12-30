@@ -1,0 +1,11 @@
+{
+  "name": "ReadShore",
+  "description": "Structured, cited reading data from the reader's own ReadShore library.",
+  "publisher": "flsteven87",
+  "website": "https://readshore.app/connect-ai-assistants/",
+  "repository": "https://github.com/flsteven87/readshore-mcp",
+  "url": "https://readshore.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "3Speak",
+  "description": "Search and watch 3Speak videos and read posts on Hive.",
+  "publisher": "3Speak",
+  "website": "https://mcp.3speak.tv/",
+  "url": "https://mcp.3speak.tv/mcp/directory",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "3Speak. Search and watch 3Speak videos and Shorts, read Hive posts, see creator and Hive stats."
+}

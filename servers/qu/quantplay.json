@@ -1,0 +1,10 @@
+{
+  "name": "Quantplay",
+  "description": "Read your Indian broker accounts in plain English: positions, holdings, orders, margins, P&L, option chains and live market data across 10+ brokers, including Zerodha, Upstox, Angel One and Kotak, from one sign-in.",
+  "publisher": "Quantplay",
+  "repository": "https://github.com/quantplay/skills",
+  "url": "https://mcp.quantplay.tech/mcp/readonly",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 1
+}

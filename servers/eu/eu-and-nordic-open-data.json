@@ -1,0 +1,263 @@
+{
+  "name": "EU and Nordic Open Data",
+  "description": "Look up EU tenders, sanctions, tax numbers, exchange rates and recalls, and companies in Finland and Norway.",
+  "publisher": "itulo",
+  "repository": "https://github.com/itulo/eu-nordic-open-data-mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "fingrid_api_key",
+      "label": "Fingrid API key",
+      "hint": "Only for Finland's power grid. Free at data.fingrid.fi.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "FINGRID_API_KEY"
+    }
+  ],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "eu-nordic-open-data-mcp",
+      "version": "0.2.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "eu-nordic-open-data-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28950528
+  },
+  "tools": [
+    {
+      "name": "ted_search_tenders",
+      "title": "Search EU public tenders (TED)",
+      "description": "Search EU public procurement notices on TED by CPV code, country and publication date. Returns deduplicated, structured, organisation-level records with attribution."
+    },
+    {
+      "name": "ted_new_tenders_alert",
+      "title": "New EU tenders since last check (alert)",
+      "description": "Returns only TED notices not returned by a previous call with the same alertName (state kept in a local file)."
+    },
+    {
+      "name": "ted_licence_info",
+      "title": "Licence and attribution for TED data",
+      "description": "Licence, attribution string, rate limits and restrictions for the TED data used by this server."
+    },
+    {
+      "name": "prh_company_events",
+      "title": "Finnish company events (PRH Trade Register)",
+      "description": "New companies, name changes, liquidations, bankruptcies, restructurings, dissolutions and industry changes registered in a date window. Event types: new_company, name_change, liquidation…"
+    },
+    {
+      "name": "prh_watch_companies",
+      "title": "Watch Finnish companies for changes",
+      "description": "Checks Business IDs against the last snapshot (kept locally per watchName) and reports name, industry, form, situation, location and status changes. Company-level data only. Person data…"
+    },
+    {
+      "name": "brreg_company_events",
+      "title": "Norwegian company events (Brreg Enhetsregisteret)",
+      "description": "Norway: new companies, name changes, liquidations, bankruptcies, compulsory dissolutions, removals, registered-office (municipality) changes and industry changes in a date window, from the…"
+    },
+    {
+      "name": "brreg_company_lookup",
+      "title": "Norwegian company lookup (Brreg)",
+      "description": "Company-level profile for a Norwegian organisation number (9 digits; 'NO 123 456 789 MVA' accepted): name, legal form, NACE code, municipality, status, bankruptcy/liquidation flags. Company-level…"
+    },
+    {
+      "name": "prh_licence_info",
+      "title": "Licence and attribution for PRH data",
+      "description": "Licence, attribution, restrictions (no PRH/YTJ logos, no look-alike UI, GDPR)."
+    },
+    {
+      "name": "fingrid_grid_snapshot",
+      "title": "Finnish power grid snapshot",
+      "description": "Latest real-time Finnish consumption, production, wind, nuclear, hydro, net import, frequency, system state, shortage status, CO2 emission factor and non-fossil share (Fingrid)."
+    },
+    {
+      "name": "fingrid_cheap_hours",
+      "title": "Cheap / low-carbon hours ahead (Finland)",
+      "description": "Ranks the coming hours by residual load (consumption forecast minus wind and solar forecasts, all Fingrid). Lower = more renewable coverage, typically cheaper/cleaner. Heuristic, NOT a price…"
+    },
+    {
+      "name": "fingrid_co2_intensity",
+      "title": "CO2 intensity of Finnish electricity",
+      "description": "Current emission factor of electricity consumed in Finland (gCO2/kWh, Fingrid dataset 396) vs the recent window, plus non-fossil share."
+    },
+    {
+      "name": "fingrid_series",
+      "title": "Fingrid time series by group",
+      "description": "Time series for a group: grid_snapshot, consumption_production, renewables, frequency, reserves, imbalance, co2 (reserves = FCR-N, FCR-D, aFRR, mFRR, FFR capacity prices; imbalance = imbalance price…"
+    },
+    {
+      "name": "fingrid_dataset",
+      "title": "Any Fingrid CC BY dataset",
+      "description": "Raw time series for given Fingrid dataset ids (Fingrid-produced CC BY datasets only). Curated ids: 51, 52, 74, 75, 106, 124, 165, 166, 177, 181, 188, 191, 192, 193, 194, 209, 244, 245, 247, 248, 277…"
+    },
+    {
+      "name": "fingrid_licence_info",
+      "title": "Licence and attribution for Fingrid data",
+      "description": "Licence, required attribution, rate limits."
+    },
+    {
+      "name": "fmi_fingrid_nowcast",
+      "title": "FMI Weather + Fingrid Wind/Solar/Consumption Nowcast Feed",
+      "description": "Hourly joined feature feed combining FMI meteorological forecasts (wind speed, gusts, global solar radiation, cloud cover, temperature, heating degree hours across Finnish wind/solar/demand hubs)…"
+    },
+    {
+      "name": "fmi_station_weather",
+      "title": "FMI Finnish Energy Hub Weather Forecast (WFS)",
+      "description": "Hourly FMI WFS weather forecast (temperature, wind speed, maximum wind gusts, wind direction, cloud cover, global radiation) for Finnish wind/solar/demand hubs (Oulu, Vaasa, Pori, Helsinki…"
+    },
+    {
+      "name": "fmi_fingrid_licence_info",
+      "title": "Licence and dual attribution for FMI + Fingrid nowcast feed",
+      "description": "Returns CC BY 4.0 licence details, required attributions, and rate limits for both FMI and Fingrid."
+    },
+    {
+      "name": "fmi_active_alerts",
+      "description": "Fetch active Finnish Meteorological Institute (FMI) CAP 1.2 severe weather, marine, wave, wind, and traffic warnings across Finland and the Baltic Sea (CC BY 4.0)."
+    },
+    {
+      "name": "fmi_weather_observations",
+      "description": "Fetch live synoptic weather station observations (temperature, wind speed, gusts, humidity, precipitation, snow depth, pressure) for Finnish cities (CC BY 4.0)."
+    },
+    {
+      "name": "fmi_sea_level_observations",
+      "description": "Fetch live Baltic Sea mareograph sea-level and water temperature observations along the Finnish coast (CC BY 4.0)."
+    },
+    {
+      "name": "fmi_alerts_licence_info",
+      "description": "Return FMI CC BY 4.0 open-data licence and attribution metadata."
+    },
+    {
+      "name": "vies_validate_vat_batch",
+      "description": "Validate one or more EU/XI VAT numbers against the official European Commission VIES REST API with B2B reverse-charge eligibility and automatic GDPR sole-trader personal data redaction."
+    },
+    {
+      "name": "vies_member_state_status",
+      "description": "Check real-time availability of all 28 EU + Northern Ireland (XI) national VAT databases connected to the European Commission VIES gateway."
+    },
+    {
+      "name": "vies_licence_info",
+      "description": "Return European Commission VIES reuse policy, GDPR company-level safeguard details, and attribution metadata."
+    },
+    {
+      "name": "ecb_fx_rates",
+      "description": "Fetch official European Central Bank (ECB) daily & historical EUR reference exchange rates via SDMX 2.1."
+    },
+    {
+      "name": "ecb_policy_rates_and_inflation",
+      "description": "Fetch official Eurosystem key policy interest rates (DFR, MRR_FR, MLFR) and Euro Area / EU country HICP annual inflation rates."
+    },
+    {
+      "name": "ecb_convert_invoices",
+      "description": "Convert B2B invoice amounts across currencies using official ECB EUR reference rates with prior-business-day fallback."
+    },
+    {
+      "name": "ecb_licence_info",
+      "description": "Return European Central Bank (ESCB) statistics reuse policy and attribution metadata."
+    },
+    {
+      "name": "digitraffic_port_calls",
+      "description": "Fetch live and scheduled Baltic & Finnish vessel port calls (ETA, ETD, ATA, ATD, berth, IMO, cargo status, shipping agents) from Fintraffic Digitraffic Marine API (CC BY 4.0)."
+    },
+    {
+      "name": "digitraffic_port_congestion_summary",
+      "description": "Aggregate port call traffic, cargo share, active berths, and average vessel turnaround time across Finnish ports (CC BY 4.0)."
+    },
+    {
+      "name": "digitraffic_licence_info",
+      "description": "Return Fintraffic Digitraffic CC BY 4.0 open-data licence and attribution metadata."
+    },
+    {
+      "name": "euvd_exploited_and_critical",
+      "description": "Fetch the latest actively exploited (KEV) and critical CVSS vulnerabilities from the EU ENISA European Vulnerability Database (EUVD)."
+    },
+    {
+      "name": "euvd_search_vulnerabilities",
+      "description": "Search the EU ENISA European Vulnerability Database (EUVD) by keyword, vendor, product, CVSS score range, EPSS score range, or exploited status."
+    },
+    {
+      "name": "euvd_lookup_by_id",
+      "description": "Look up a specific CVE ID (e.g. CVE-2024-3400) or EUVD ID (e.g. EUVD-2026-107265) in the ENISA European Vulnerability Database."
+    },
+    {
+      "name": "euvd_licence_info",
+      "description": "Return ENISA European Vulnerability Database (EUVD) reuse policy and attribution metadata."
+    },
+    {
+      "name": "gleif_lei_lookup",
+      "description": "Look up one or more Legal Entity Identifiers (LEI, ISO 17442) in the official GLEIF database (CC0): legal name, legal form, jurisdiction, registered and HQ address, national register id, entity and…"
+    },
+    {
+      "name": "gleif_search",
+      "description": "Search GLEIF LEI records by company name (legal or other names) and/or national business register number (e.g. Finnish Y-tunnus 0112038-9, UK company number, French SIREN). Filter by legal-address…"
+    },
+    {
+      "name": "gleif_ownership_chain",
+      "description": "Return the GLEIF Level 2 \"who owns whom\" data for an LEI: direct accounting-consolidation parent and ultimate parent (with names, relationship status, periods and corroboration), or the reporting…"
+    },
+    {
+      "name": "gleif_licence_info",
+      "description": "Return the GLEIF data licence (CC0 1.0), terms URL, attribution string and the personal-data policy applied by these tools."
+    },
+    {
+      "name": "eu_vat_standard_rates",
+      "description": "Official EU VAT rates per member state on a given date from the European Commission Taxes in Europe Database (TEDB): standard rate, reduced, super-reduced and parking rates, regional standard rates…"
+    },
+    {
+      "name": "eu_vat_rates_lookup",
+      "description": "Find the VAT rate that applies to specific goods or services in EU member states, by Combined Nomenclature (CN) code (e.g. 4901 books), CPA code, or TEDB category id (e.g. FOODSTUFFS…"
+    },
+    {
+      "name": "eu_vat_rates_licence_info",
+      "description": "Return the TEDB licence (CC BY 4.0), attribution string and the not-legally-binding disclaimer."
+    },
+    {
+      "name": "eu_safety_gate_alerts",
+      "description": "List EU Safety Gate (formerly RAPEX) alerts on dangerous non-food consumer products from the latest official weekly reports (published every Friday by the European Commission, CC0). Filter by…"
+    },
+    {
+      "name": "eu_safety_gate_match",
+      "description": "Check a product catalogue against EU Safety Gate alerts: exact GTIN/EAN barcode match, marketplace reference number match, and brand + model fuzzy match, over the last N weekly reports. Returns only…"
+    },
+    {
+      "name": "eu_safety_gate_reports",
+      "description": "List the latest Safety Gate weekly reports (reference, publication date, week, XML URL)."
+    },
+    {
+      "name": "eu_safety_gate_licence_info",
+      "description": "Return the Safety Gate weekly-report licence (CC0 1.0), attribution and disclaimer."
+    },
+    {
+      "name": "uk_procurement_search_notices",
+      "title": "Search UK public procurement notices (Contracts Finder + Find a Tender)",
+      "description": "Search UK government procurement notices (planning, tender, award) from Contracts Finder and the Find a Tender Service by CPV prefix, keyword, value and publication date. One deduplicated…"
+    },
+    {
+      "name": "uk_procurement_new_notices_alert",
+      "title": "New UK procurement notices since last check (alert)",
+      "description": "Returns only UK procurement notices not returned by a previous call with the same alertName (state is kept in a local file). Amendments published later come back as new notices. Call it daily with…"
+    },
+    {
+      "name": "uk_procurement_licence_info",
+      "title": "Licence and attribution for UK procurement data",
+      "description": "Licence (Open Government Licence v3.0), attribution statements, rate limits and restrictions for Contracts Finder and Find a Tender data used by this server."
+    },
+    {
+      "name": "eu_sanctions_screen",
+      "description": "Screen one or more person/company names, EU reference numbers, or identification numbers against the official EU Consolidated Financial Sanctions List (DG FISMA / FSF). Fuzzy matches are labeled…"
+    },
+    {
+      "name": "eu_sanctions_lookup",
+      "description": "Look up sanctioned entities in the official EU Consolidated Financial Sanctions List by EU reference number (e.g. EU.27.28), logical ID, programme (e.g. RUS, IRQ, IRN), subject type, or ISO-2 country…"
+    },
+    {
+      "name": "eu_sanctions_list_info",
+      "description": "Return publication metadata, entity counts (persons vs enterprises), and active sanctions programme codes for the currently loaded EU Consolidated Financial Sanctions List."
+    }
+  ]
+}

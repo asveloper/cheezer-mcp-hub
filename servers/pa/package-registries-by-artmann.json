@@ -1,0 +1,88 @@
+{
+  "name": "Package Registries by artmann",
+  "description": "Find packages and their newest versions on npm, PyPI, crates.io, NuGet and Go, and known weaknesses in them.",
+  "publisher": "artmann",
+  "repository": "https://github.com/artmann/package-registry-mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 39,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "package-registry-mcp",
+      "version": "2.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "package-registry-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 26226688
+  },
+  "tools": [
+    {
+      "name": "get-cargo-package-details",
+      "description": "Get detailed information about a specific Cargo package"
+    },
+    {
+      "name": "search-cargo-packages",
+      "description": "Search the Cargo registry for packages"
+    },
+    {
+      "name": "list-cargo-package-versions",
+      "description": "List all versions of a specific Cargo package"
+    },
+    {
+      "name": "get-github-advisory",
+      "description": "Get detailed information about a specific GitHub Security Advisory by its GHSA ID (e.g., GHSA-grv7-fg5c-xmjg)."
+    },
+    {
+      "name": "search-github-advisories",
+      "description": "Search the GitHub Security Advisory Database for vulnerabilities. Filter by ecosystem (npm, pip, maven, etc.), severity, type, or CVE ID."
+    },
+    {
+      "name": "get-package-advisories",
+      "description": "Get all security advisories affecting a specific package. Use this to check if a package like \"braces\" or \"lodash\" has known vulnerabilities."
+    },
+    {
+      "name": "get-golang-package-details",
+      "description": "Get detailed information about a specific Go module/package"
+    },
+    {
+      "name": "list-golang-package-versions",
+      "description": "List all versions of a specific Go module/package"
+    },
+    {
+      "name": "get-npm-package-details",
+      "description": "Get detailed information about a specific NPM package"
+    },
+    {
+      "name": "search-npm-packages",
+      "description": "Search the NPM registry for packages"
+    },
+    {
+      "name": "list-npm-package-versions",
+      "description": "List all versions of a specific NPM package"
+    },
+    {
+      "name": "get-nuget-package-details",
+      "description": "Get detailed information about a specific NuGet package"
+    },
+    {
+      "name": "search-nuget-packages",
+      "description": "Search the NuGet registry for packages"
+    },
+    {
+      "name": "list-nuget-package-versions",
+      "description": "List all versions of a specific NuGet package"
+    },
+    {
+      "name": "get-pypi-package-details",
+      "description": "Get detailed information about a specific PyPI package"
+    },
+    {
+      "name": "list-pypi-package-versions",
+      "description": "List all versions of a specific PyPI package"
+    }
+  ]
+}

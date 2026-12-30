@@ -1,0 +1,11 @@
+{
+  "name": "Kairo",
+  "description": "Keep track of your meals, calories and weight in the app Kairo.",
+  "publisher": "Kairo",
+  "website": "https://mcp.kairocalories.com/",
+  "url": "https://mcp.kairocalories.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kairo. Calorie tracker app for ChatGPT and Claude: read meals, macros, weight and log meals from chat."
+}

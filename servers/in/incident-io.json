@@ -1,0 +1,12 @@
+{
+  "name": "incident.io",
+  "description": "Follow incidents, on-call schedules, alerts and follow-ups in incident.io.",
+  "publisher": "incident.io",
+  "website": "https://incident.io/",
+  "url": "https://mcp.incident.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

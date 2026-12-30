@@ -1,0 +1,11 @@
+{
+  "name": "myDevices",
+  "description": "See what your wireless sensors measure and look after them in myDevices.",
+  "publisher": "myDevices",
+  "website": "https://mydevices.com/",
+  "url": "https://mcp.mydevices.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

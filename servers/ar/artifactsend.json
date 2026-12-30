@@ -1,0 +1,11 @@
+{
+  "name": "ArtifactSend",
+  "description": "Share documents, decks and web pages as tracked links and data rooms and see who read them.",
+  "publisher": "LLM-preneur",
+  "website": "https://artifactsend.com/",
+  "repository": "https://github.com/LLM-preneur/artifactsend-skills",
+  "url": "https://artifactsend.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 5
+}

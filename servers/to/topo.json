@@ -1,0 +1,11 @@
+{
+  "name": "Topo",
+  "description": "Find companies that may buy from you and write to them in Topo.",
+  "publisher": "Topo",
+  "website": "https://topo.io/",
+  "url": "https://mcp.topo.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

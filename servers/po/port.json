@@ -1,0 +1,13 @@
+{
+  "name": "Port",
+  "description": "Work with your company's software catalog in the developer portal Port.",
+  "publisher": "Port",
+  "website": "https://port.io/",
+  "repository": "https://github.com/port-labs/remote-mcp-server",
+  "url": "https://mcp.port.io/v1",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Port AI software factory: give any agent your org's context and let it act safely"
+}

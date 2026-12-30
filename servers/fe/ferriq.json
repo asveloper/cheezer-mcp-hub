@@ -1,0 +1,72 @@
+{
+  "name": "Ferriq",
+  "description": "Run, check and step through quantum circuits on the Ferriq simulator.",
+  "publisher": "glanzz",
+  "repository": "https://github.com/glanzz/ferriq-mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "ferriq-mcp",
+      "version": "0.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ferriq-mcp",
+    "args": ["--tools", "all"],
+    "env": {},
+    "lives": false,
+    "bytes": 98459648
+  },
+  "tools": [
+    {
+      "name": "check_equivalence",
+      "description": "Check whether two circuits implement the same unitary, up to global phase. Measurements are not part of the comparison; differences in them are reported in notes. Up to 10 qubits the full unitary is…"
+    },
+    {
+      "name": "check_state",
+      "description": "Check the state a circuit prepares from |0...0> against a target. Args: circuit: OpenQASM 2.0. target: Bit string to amplitude, for example {\"00\": 0.7071067811865476, \"11\": 0.7071067811865476}. An…"
+    },
+    {
+      "name": "run_circuit",
+      "description": "Simulate a circuit exactly from |0...0> and return its final state. Args: circuit: OpenQASM 2.0. Measurements are ignored; use sample for counts. include_amplitudes: Also return every non-zero…"
+    },
+    {
+      "name": "sample",
+      "description": "Run a circuit and sample measurement outcomes, without noise. If the program has measure statements, counts are over its classical bits; otherwise every qubit is measured. Qubit 0, and classical bit…"
+    },
+    {
+      "name": "expectation",
+      "description": "Expectation value of a sum of Pauli strings on the circuit's final state. Args: circuit: OpenQASM 2.0. observable: Terms like [{\"pauli\": \"ZZ\", \"coeff\": 1.0}, {\"pauli\": \"XI\", \"coeff\": 0.5}]. Each…"
+    },
+    {
+      "name": "inspect_circuit",
+      "description": "Read a circuit without simulating it: size, registers, measurements and a drawing."
+    },
+    {
+      "name": "list_devices",
+      "description": "Device noise presets that run_noisy accepts. The presets approximate each device's published error rates. They are for previews, not predictions of a specific calibration."
+    },
+    {
+      "name": "run_noisy",
+      "description": "Sample a circuit with and without a device noise model, and compare. Returns both sets of counts and the total variation distance between them (0 means noise changed nothing, 1 means the…"
+    },
+    {
+      "name": "step_through",
+      "description": "The state after each gate statement, for learning or debugging. Each step gives the statement and the non-zero amplitudes after it, as [real, imag], qubit 0 rightmost. Up to 8 qubits. Args: circuit…"
+    },
+    {
+      "name": "explain_gate",
+      "description": "What a gate does, in plain words, with its matrix where it is short. Args: name: Gate name as written in OpenQASM, such as \"h\", \"cx\" or \"rz\"."
+    },
+    {
+      "name": "check_expectations",
+      "description": "Check a circuit against a list of expected behaviours, like a unit test. Args: circuit: OpenQASM 2.0. expectations: See below. Each expectation is an object with a \"kind\": - {\"kind\": \"probabilities\"…"
+    },
+    {
+      "name": "write_test",
+      "description": "Write a pytest file that checks a circuit with Ferriq. The file needs only ferriq and numpy, so it can live in the user's own test suite. It is returned as text; nothing is written to disk. Args…"
+    }
+  ]
+}

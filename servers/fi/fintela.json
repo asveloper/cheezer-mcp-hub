@@ -1,0 +1,10 @@
+{
+  "name": "Fintela",
+  "description": "Build trading strategies and test them on old market data in Fintela.",
+  "publisher": "Fintela",
+  "website": "https://fintela.io/",
+  "url": "https://mcp.fintela.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

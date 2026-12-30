@@ -1,0 +1,10 @@
+{
+  "name": "FNO Trader",
+  "description": "Look into options and stocks of the Indian market and test trades in FNO Trader.",
+  "publisher": "FNO Trader",
+  "website": "https://fnotrader.com/",
+  "url": "https://mcp.fnotrader.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

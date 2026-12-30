@@ -1,0 +1,44 @@
+{
+  "name": "Holt",
+  "description": "Remembers facts for each project and gives them back when they fit the question.",
+  "publisher": "Holt OS",
+  "repository": "https://github.com/holt-os/holt",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 9,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@holt-os/holt",
+      "version": "0.20.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "holt",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 487424
+  },
+  "tools": [
+    {
+      "name": "recall",
+      "description": "Search Holt's memory for this folder and return the most relevant remembered moments and distilled facts."
+    },
+    {
+      "name": "remember",
+      "description": "Save a durable fact to Holt's memory for this folder."
+    },
+    {
+      "name": "list_skills",
+      "description": "List the skills installed for this folder (workspace and global)."
+    },
+    {
+      "name": "get_skill",
+      "description": "Get the full instructions (body) of a skill by name."
+    },
+    {
+      "name": "memory_stats",
+      "description": "Show statistics for Holt's memory in this folder."
+    }
+  ]
+}

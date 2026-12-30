@@ -1,0 +1,11 @@
+{
+  "name": "ConsentStack",
+  "description": "Set up cookie banners that follow GDPR and CCPA with ConsentStack.",
+  "publisher": "ConsentStack",
+  "website": "https://www.consentstack.io/",
+  "url": "https://app.consentstack.io/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ConsentStack. Set up GDPR and CCPA cookie consent: create a site, publish a banner, scan and categorize trackers."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Streamkap",
+  "description": "Manage CDC pipelines, sources, destinations, and transforms.",
+  "publisher": "Streamkap",
+  "website": "https://streamkap.com/",
+  "repository": "https://github.com/streamkap-com/streamkap-mcp",
+  "url": "https://mcp.streamkap.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Monity",
+  "description": "Watch web pages with Monity and learn what changed on them.",
+  "publisher": "Monity",
+  "website": "https://monity.ai/",
+  "url": "https://api.monity.ai/plugins/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "monity.ai: website monitoring. monity.ai lets Claude, ChatGPT and other AI agents monitor websites and tell you what changed."
+}

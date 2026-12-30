@@ -1,0 +1,10 @@
+{
+  "name": "Elyos",
+  "description": "Look after the assistants that take calls and bookings for your trade firm in Elyos.",
+  "publisher": "Elyos AI",
+  "website": "https://elyos.ai/",
+  "url": "https://mcp.elyos.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

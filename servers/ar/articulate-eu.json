@@ -1,0 +1,11 @@
+{
+  "name": "Articulate EU",
+  "description": "Write online courses for staff and change them in Articulate, for accounts in the EU.",
+  "publisher": "Articulate",
+  "website": "https://articulate.com/",
+  "url": "https://mcp.eu.articulate.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

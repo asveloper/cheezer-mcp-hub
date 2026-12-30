@@ -1,0 +1,11 @@
+{
+  "name": "Radar",
+  "description": "Look up addresses and places and manage the geofences of your app in Radar.",
+  "publisher": "Radar",
+  "website": "https://radar.com/",
+  "url": "https://mcp.radar.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

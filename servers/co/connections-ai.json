@@ -1,0 +1,10 @@
+{
+  "name": "Connections AI",
+  "description": "Search a catalog of connected services and make the right call to one.",
+  "publisher": "LunarWerxs",
+  "repository": "https://github.com/LunarWerxs/connections-ai",
+  "url": "https://studio.connectionsapi.com/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "NeoReader QR",
+  "description": "Make QR codes whose target you can change later and see how often they get scanned.",
+  "publisher": "NeoReader",
+  "website": "https://neoreader.com/developers",
+  "repository": "https://github.com/NeoReader/neoreader-docs",
+  "url": "https://neoreader.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "NeoReader QR. Create dynamic QR codes, change where they go and read scan stats from your AI assistant."
+}

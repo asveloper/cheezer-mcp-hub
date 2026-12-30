@@ -1,0 +1,11 @@
+{
+  "name": "Axi",
+  "description": "See your positions and place orders at the broker Axi, in a practice account or a real one.",
+  "publisher": "Axi",
+  "website": "https://axi.com/",
+  "url": "https://mcp.axi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

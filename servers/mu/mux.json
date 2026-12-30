@@ -1,0 +1,13 @@
+{
+  "name": "Mux",
+  "description": "Manage videos, live streams and playback data in Mux.",
+  "publisher": "Mux",
+  "website": "https://mux.com/",
+  "repository": "https://github.com/muxinc/mux-node-sdk",
+  "url": "https://mcp.mux.com",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "The official MCP Server for the Mux API"
+}

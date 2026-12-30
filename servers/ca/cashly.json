@@ -1,0 +1,12 @@
+{
+  "name": "Cashly",
+  "description": "Keep an eye on your money in Cashly: what you spend, owe, save and invest.",
+  "publisher": "Corenexis",
+  "website": "https://cashly.corenexis.com/",
+  "repository": "https://github.com/Core-Nexis/cashly",
+  "url": "https://cashly.corenexis.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cashly. Finance tracker: expenses, budgets, EMIs, debts, bills, savings, investments and insurance."
+}

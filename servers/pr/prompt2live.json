@@ -1,0 +1,11 @@
+{
+  "name": "Prompt2Live",
+  "description": "Publish React demos and static HTML sites over HTTPS for seven days. No account or card required.",
+  "publisher": "francescogruner",
+  "website": "https://prompt2live.mspincloud.com/",
+  "repository": "https://github.com/francescogruner/prompt2live",
+  "url": "https://prompt2live.mspincloud.com/mcp/free",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

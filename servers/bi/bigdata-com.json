@@ -1,0 +1,24 @@
+{
+  "name": "Bigdata.com",
+  "description": "Search financial news, filings, earnings calls, fundamentals and prices, with sources cited.",
+  "publisher": "RavenPack",
+  "website": "https://www.ravenpack.com/",
+  "url": "https://mcp.bigdata.com",
+  "category": "finance",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Bigdata.com API key",
+      "hint": "On platform.bigdata.com, under API Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Bigdata.com. Licensed, cited financial data for AI agents: news, filings, transcripts, research and tearsheets."
+}

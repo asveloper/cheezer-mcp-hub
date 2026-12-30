@@ -1,0 +1,11 @@
+{
+  "name": "Ringtrove",
+  "description": "Read missed calls, texts and voicemail of your own Twilio or Telnyx numbers and send texts.",
+  "publisher": "Ringtrove",
+  "website": "https://www.ringtrove.com/",
+  "url": "https://api.ringtrove.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ringtrove. Read missed calls, texts and voicemail, and send texts, from your own Twilio or Telnyx numbers."
+}

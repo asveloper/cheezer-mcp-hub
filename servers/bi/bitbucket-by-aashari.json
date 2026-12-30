@@ -1,0 +1,68 @@
+{
+  "name": "Bitbucket by aashari",
+  "description": "Read and change repositories, pull requests, comments and pipelines on Bitbucket Cloud.",
+  "publisher": "aashari",
+  "repository": "https://github.com/aashari/mcp-server-atlassian-bitbucket",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "atlassian_user_email",
+      "label": "Atlassian email",
+      "secret": false,
+      "in": "env",
+      "variable": "ATLASSIAN_USER_EMAIL"
+    },
+    {
+      "id": "atlassian_api_token",
+      "label": "Atlassian API token",
+      "hint": "One with scopes for Bitbucket, at id.atlassian.com under Security, API tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "ATLASSIAN_API_TOKEN"
+    }
+  ],
+  "stars": 163,
+  "excludeTools": ["bb_clone"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@aashari/mcp-server-atlassian-bitbucket",
+      "version": "3.1.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-atlassian-bitbucket",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 29757440
+  },
+  "tools": [
+    {
+      "name": "bb_get",
+      "title": "Bitbucket GET Request",
+      "description": "Read any Bitbucket data. Returns TOON format by default (30-60% fewer tokens than JSON). IMPORTANT - Cost Optimization: - ALWAYS use jq param to filter response fields. Unfiltered responses are very…",
+      "readOnly": true
+    },
+    {
+      "name": "bb_post",
+      "title": "Bitbucket POST Request",
+      "description": "Create Bitbucket resources. Returns TOON format by default (token-efficient). IMPORTANT - Cost Optimization: - Use jq param to extract only needed fields from response (e.g., jq: \"{id: id, title…"
+    },
+    {
+      "name": "bb_put",
+      "title": "Bitbucket PUT Request",
+      "description": "Replace Bitbucket resources (full update). Returns TOON format by default. IMPORTANT - Cost Optimization: - Use jq param to extract only needed fields from response - Example: jq: \"{uuid: uuid, name…"
+    },
+    {
+      "name": "bb_patch",
+      "title": "Bitbucket PATCH Request",
+      "description": "Partially update Bitbucket resources. Returns TOON format by default. IMPORTANT - Cost Optimization: Use jq param to filter response fields. Output format: TOON (default) or JSON (outputFormat…"
+    },
+    {
+      "name": "bb_delete",
+      "title": "Bitbucket DELETE Request",
+      "description": "Delete Bitbucket resources. Returns TOON format by default. Output format: TOON (default) or JSON (outputFormat: \"json\") Common operations: 1. Delete branch…"
+    }
+  ]
+}

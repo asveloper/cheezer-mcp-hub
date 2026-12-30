@@ -1,0 +1,11 @@
+{
+  "name": "Cashfree",
+  "description": "Manage payments, refunds, settlements and payment links in your Cashfree account.",
+  "publisher": "Cashfree Payments",
+  "website": "https://www.cashfree.com/",
+  "url": "https://mcp.cashfree.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

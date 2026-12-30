@@ -1,0 +1,12 @@
+{
+  "name": "GetAccept",
+  "description": "Follow your sales offers, contracts and signatures in GetAccept.",
+  "publisher": "GetAccept",
+  "website": "https://getaccept.com/",
+  "url": "https://mcp.getaccept.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "e-signature, electronic signature"
+}

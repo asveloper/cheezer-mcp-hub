@@ -1,0 +1,11 @@
+{
+  "name": "BusPlease",
+  "description": "Search buses between cities in India with fares, free seats and a link to book.",
+  "publisher": "BusPlease",
+  "website": "https://busplease.com/",
+  "url": "https://busplease.com/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BusPlease bus tickets (India). Intercity bus tickets across India: live buses, fares in rupees, seats left and a booking link."
+}

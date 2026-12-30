@@ -1,0 +1,10 @@
+{
+  "name": "NodeTool",
+  "description": "Make films and clips step by step in NodeTool, an open studio built from connected blocks.",
+  "publisher": "NodeTool",
+  "website": "https://nodetool.ai/",
+  "url": "https://api.nodetool.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

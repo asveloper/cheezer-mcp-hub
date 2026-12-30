@@ -1,0 +1,11 @@
+{
+  "name": "Fils Agent Planner",
+  "description": "Plan what a personal AI agent does for you each week: topics, recurring checks at exact times (UTC cron with day shifts), and reply-waits.",
+  "publisher": "fils-io",
+  "website": "https://fils.io/planner/",
+  "repository": "https://github.com/fils-io/fils-agent-planner",
+  "url": "https://fils.io/mcp",
+  "category": "productivity",
+  "signIn": ["none"],
+  "stars": 0
+}

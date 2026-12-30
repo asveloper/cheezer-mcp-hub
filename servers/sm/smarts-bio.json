@@ -1,0 +1,10 @@
+{
+  "name": "smarts.bio",
+  "description": "Ask questions about genes and proteins and analyze biological data with smarts.bio.",
+  "publisher": "smarts.bio",
+  "website": "https://smarts.bio/",
+  "url": "https://mcp.smarts.bio/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "JuzPost",
+  "description": "Draft, schedule and publish social posts to X, LinkedIn, Instagram, TikTok, YouTube and more.",
+  "publisher": "JuzPost",
+  "website": "https://www.juzpost.com/",
+  "repository": "https://github.com/juzpost/juzpost-agent",
+  "url": "https://www.juzpost.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

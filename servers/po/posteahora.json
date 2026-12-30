@@ -1,0 +1,11 @@
+{
+  "name": "PosteAhora",
+  "description": "Schedule and publish posts to 16 social networks.",
+  "publisher": "PosteAhora",
+  "website": "https://posteahora.com/",
+  "repository": "https://github.com/posteahora/plugin",
+  "url": "https://mcp.posteahora.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

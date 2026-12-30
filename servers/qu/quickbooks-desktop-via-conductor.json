@@ -1,0 +1,11 @@
+{
+  "name": "QuickBooks Desktop via Conductor",
+  "description": "Read and write records of QuickBooks Desktop through Conductor.",
+  "publisher": "Conductor",
+  "website": "https://conductor.is/",
+  "url": "https://mcp.conductor.is/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QuickBooks Desktop via Conductor. The best QuickBooks Desktop MCP server on the planet: every operation on every record type"
+}

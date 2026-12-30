@@ -1,0 +1,11 @@
+{
+  "name": "AudioStack",
+  "description": "Turn a text into an audio ad or show with voices and music in AudioStack.",
+  "publisher": "AudioStack",
+  "website": "https://audiostack.ai/",
+  "url": "https://mcp.audiostack.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

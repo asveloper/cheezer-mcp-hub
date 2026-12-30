@@ -1,0 +1,13 @@
+{
+  "name": "PDF.co",
+  "description": "Convert, merge, split, read and fill PDFs with PDF.co.",
+  "publisher": "PDF.co",
+  "website": "https://developer.pdf.co/",
+  "repository": "https://github.com/pdfdotco/pdfco-mcp",
+  "url": "https://mcp.pdf.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "PDF.co. Official PDF.co MCP server: convert, merge, split, OCR, search and fill PDFs through the PDF.co API"
+}

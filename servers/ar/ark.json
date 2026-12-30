@@ -1,0 +1,10 @@
+{
+  "name": "ARK tools by ark-tms",
+  "description": "Run a freight brokerage in ARK: loads, carriers and rates.",
+  "publisher": "ark-tms",
+  "repository": "https://github.com/ark-tms/ai",
+  "url": "https://arktms.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

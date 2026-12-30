@@ -1,0 +1,10 @@
+{
+  "name": "SuasVendas",
+  "description": "Look after the orders and customers of your sales team in SuasVendas, from Brazil.",
+  "publisher": "SuasVendas",
+  "website": "https://suasvendas.com/",
+  "url": "https://mcp.suasvendas.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

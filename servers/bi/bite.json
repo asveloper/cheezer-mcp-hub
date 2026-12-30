@@ -1,0 +1,10 @@
+{
+  "name": "Bite",
+  "description": "Save recipes, plan meals and make shopping lists in the app Bite.",
+  "publisher": "Bite",
+  "website": "https://biterecipes.co/",
+  "url": "https://mcp.biterecipes.co/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

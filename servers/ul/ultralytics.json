@@ -1,0 +1,11 @@
+{
+  "name": "Ultralytics",
+  "description": "Label pictures and train YOLO models that recognize things in them on Ultralytics.",
+  "publisher": "Ultralytics",
+  "website": "https://ultralytics.com/",
+  "url": "https://platform.ultralytics.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

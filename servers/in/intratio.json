@@ -1,0 +1,11 @@
+{
+  "name": "Intratio",
+  "description": "Get daily signals and company data for over 4,000 U.S. stocks and balance a portfolio.",
+  "publisher": "Intratio",
+  "website": "https://www.intratio.com/api/docs/",
+  "url": "https://mcp.intratio.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Intratio. Daily ML stock signals for 4,000+ US stocks, screening, company data and a portfolio optimizer."
+}

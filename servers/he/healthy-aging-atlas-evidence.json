@@ -1,0 +1,24 @@
+{
+  "name": "Healthy Aging Atlas Evidence",
+  "description": "Read-only Healthy Aging Atlas supplement evidence, verified citations, and Evidence Density Map tools.",
+  "publisher": "RustamIsmail",
+  "repository": "https://github.com/RustamIsmail/healthy-aging-atlas-gemini-extension",
+  "url": "https://healthyagingatlas.com/api/mcp/?profile=evidence",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "search_evidence",
+    "get_evidence_summary",
+    "get_citations",
+    "query_evidence_map",
+    "compare_evidence"
+  ],
+  "excludeTools": [
+    "search_supplements",
+    "get_product",
+    "compare_supplements",
+    "get_price_history",
+    "recommend_for_goal"
+  ]
+}

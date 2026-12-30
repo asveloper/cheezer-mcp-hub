@@ -1,0 +1,12 @@
+{
+  "name": "QuillShield",
+  "description": "Have a smart contract in Solidity checked for holes, with proof of how each could be used.",
+  "publisher": "QuillAudits",
+  "website": "https://www.quillaudits.com/quillshield/developers/connect-an-ai-app",
+  "url": "https://shield.quillaudits.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "QuillShield. Full AI audits of Solidity smart contracts with proof of concept exploits, from your AI app."
+}

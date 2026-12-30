@@ -1,0 +1,12 @@
+{
+  "name": "MailBluster",
+  "description": "Look up the subscribers and email campaigns of your business in MailBluster.",
+  "publisher": "MailBluster",
+  "website": "https://mailbluster.com/",
+  "url": "https://mcp.mailbluster.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "email marketing, newsletters, mailing"
+}

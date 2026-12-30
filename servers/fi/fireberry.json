@@ -1,0 +1,21 @@
+{
+  "name": "Fireberry",
+  "description": "Work with your customers, deals and tasks in the CRM Fireberry.",
+  "publisher": "Fireberry",
+  "website": "https://www.fireberry.com/",
+  "url": "https://mcp.fireberry.com/mcp",
+  "category": "sales",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Fireberry API access token",
+      "hint": "In Fireberry click your picture, then Profile, Account Security, API Access Token.",
+      "secret": true,
+      "in": "header",
+      "header": "api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

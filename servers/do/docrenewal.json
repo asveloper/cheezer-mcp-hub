@@ -1,0 +1,12 @@
+{
+  "name": "DocRenewal",
+  "description": "Keep track of when your contracts, licenses and certificates end, with reminders, in DocRenewal.",
+  "publisher": "DocRenewal",
+  "website": "https://docrenewal.com/",
+  "repository": "https://github.com/herci123/docrenewal-cursor-plugin",
+  "url": "https://docrenewal.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DocRenewal. Track document, contract, license, and certificate expirations and reminders via remote MCP."
+}

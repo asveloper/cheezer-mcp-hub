@@ -1,0 +1,11 @@
+{
+  "name": "Elicit",
+  "description": "Search scientific papers and summarize, compare and extract their findings with Elicit.",
+  "publisher": "Elicit",
+  "website": "https://elicit.com/",
+  "url": "https://elicit.com/api/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

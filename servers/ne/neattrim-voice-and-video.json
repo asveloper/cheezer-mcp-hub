@@ -1,0 +1,11 @@
+{
+  "name": "Neattrim Voice and Video",
+  "description": "Turn text into speech, dub videos into other languages and make videos from a script.",
+  "publisher": "Neattrim",
+  "website": "https://neattrim.com/",
+  "url": "https://api.neattrim.com/generate/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Neattrim Voice and Video. Text to speech, dubbing and text to video. Runs on Neattrim's servers."
+}

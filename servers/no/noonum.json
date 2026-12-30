@@ -1,0 +1,10 @@
+{
+  "name": "Noonum",
+  "description": "Find companies that fit an investment theme and build portfolios from them in Noonum.",
+  "publisher": "Noonum",
+  "website": "https://noonum.ai/",
+  "url": "https://mcp.noonum.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Findable",
+  "description": "Find and summarize building documents, projects, tasks, SharePoint sync state, and red flag data.",
+  "publisher": "findable-no",
+  "website": "https://mcp.findable.ai/docs",
+  "repository": "https://github.com/findable-no/findable-gemini-cli-extension",
+  "url": "https://mcp.findable.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

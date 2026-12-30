@@ -1,0 +1,12 @@
+{
+  "name": "Legal.ge",
+  "description": "Search the laws of the country of Georgia, their past versions and court decisions.",
+  "publisher": "Legal.ge",
+  "website": "https://legal.ge/",
+  "repository": "https://github.com/infolegalge/legal.ge-mcp",
+  "url": "https://legal.ge/api/mcp/account",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Legal.ge — Georgian Legal Research. Search Georgian law for free. Check past versions and court decisions with source links."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "GrowthRouter",
+  "description": "Find people online who ask for what you sell and get a draft of a reply that you send yourself.",
+  "publisher": "GrowthRouter",
+  "website": "https://growthrouter.dev/",
+  "url": "https://app.growthrouter.dev/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GrowthRouter API key",
+      "hint": "API key from app.growthrouter.dev.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "GrowthRouter. Find people asking for what you built on Reddit, X, HN and more; drafts replies you send yourself."
+}

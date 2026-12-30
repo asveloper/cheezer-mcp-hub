@@ -1,0 +1,11 @@
+{
+  "name": "Fastero",
+  "description": "Query your databases and build dashboards, Streamlit apps and reports your team logs in to.",
+  "publisher": "Fastero",
+  "website": "https://fastero.com/",
+  "repository": "https://github.com/fastero/fastero-mcp",
+  "url": "https://api.fastero.com/api/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

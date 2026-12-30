@@ -1,0 +1,12 @@
+{
+  "name": "Resolve",
+  "description": "Investigate alerts and find the root cause of incidents with Resolve.",
+  "publisher": "Resolve AI",
+  "website": "https://resolve.ai/",
+  "url": "https://agent.resolve.ai/mcp/v2",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Resolve. Investigate alerts, run root-cause analysis, and ask production questions with Resolve.. monitoring, observability"
+}

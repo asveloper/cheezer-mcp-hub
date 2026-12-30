@@ -1,0 +1,10 @@
+{
+  "name": "Orderli",
+  "description": "Look after the orders guests of your restaurant send by QR code or kiosk, in Orderli.",
+  "publisher": "Orderli",
+  "website": "https://orderli.com/",
+  "url": "https://mcp.orderli.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

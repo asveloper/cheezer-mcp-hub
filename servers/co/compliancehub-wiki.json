@@ -1,0 +1,11 @@
+{
+  "name": "ComplianceHub.Wiki",
+  "description": "Look up privacy laws and security rules of many countries on ComplianceHub.Wiki.",
+  "publisher": "ComplianceHub.Wiki",
+  "website": "https://compliancehub.wiki/",
+  "url": "https://mcp.compliancehub.wiki/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

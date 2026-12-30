@@ -1,0 +1,11 @@
+{
+  "name": "OneSignal",
+  "description": "Manage push, email and in-app messages, users and results in OneSignal.",
+  "publisher": "OneSignal",
+  "website": "https://onesignal.com/",
+  "url": "https://api.onesignal.com/mcp/oauth",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

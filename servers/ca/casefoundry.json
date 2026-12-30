@@ -1,0 +1,10 @@
+{
+  "name": "CaseFoundry",
+  "description": "Search and read decisions of U.S. federal and state appeal courts in CaseFoundry.",
+  "publisher": "CaseFoundry",
+  "website": "https://casefoundry.law/",
+  "url": "https://mcp.casefoundry.law/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

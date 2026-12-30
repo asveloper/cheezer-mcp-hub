@@ -1,0 +1,11 @@
+{
+  "name": "Fileverity",
+  "description": "Check text, images, documents and voice recordings for AI generation and tampering.",
+  "publisher": "Fileverity",
+  "website": "https://fileverity.com/",
+  "repository": "https://github.com/Fileverity/fileverity-mcp",
+  "url": "https://mcp.fileverity.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

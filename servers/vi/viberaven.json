@@ -1,0 +1,11 @@
+{
+  "name": "VibeRaven",
+  "description": "Git for running software. Fork an app with its Postgres data, replay requests and rewind code and rows together, locally. Also tests two users at once on real PostgreSQL and checks Supabase and Vercel repos before launch.",
+  "publisher": "ohad6k",
+  "website": "https://viberaven.dev/",
+  "repository": "https://github.com/ohad6k/VibeRaven",
+  "url": "https://viberaven.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 72
+}

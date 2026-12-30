@@ -1,0 +1,12 @@
+{
+  "name": "LayerGrab",
+  "description": "Split a flat picture into separate layers that you can edit in Photoshop or Figma.",
+  "publisher": "LayerGrab",
+  "website": "https://layergrab.com/ai-info",
+  "repository": "https://github.com/layergrab/layergrab-plugins",
+  "url": "https://layergrab.com/api/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "LayerGrab — Image to Layers. Split flat PNG/JPG images into up to 16 named transparent layers over an inpainted background."
+}

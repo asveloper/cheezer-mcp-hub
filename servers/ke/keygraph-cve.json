@@ -1,0 +1,12 @@
+{
+  "name": "Keygraph CVE",
+  "description": "Look up a package or CVE number: who is at risk, what is being attacked, which version is safe.",
+  "publisher": "Keygraph",
+  "website": "https://cve-mcp.keygraph.io/",
+  "url": "https://cve-mcp.keygraph.io/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Keygraph CVE MCP. Check packages, lockfiles and CVEs: what is vulnerable, what is exploited, which version fixes it."
+}

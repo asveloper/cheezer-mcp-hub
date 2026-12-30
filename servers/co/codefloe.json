@@ -1,0 +1,22 @@
+{
+  "name": "CodeFloe",
+  "description": "Work with your code, issues, pull requests and releases at the European Git host CodeFloe.",
+  "publisher": "CodeFloe",
+  "website": "https://codefloe.com/",
+  "url": "https://mcp.codefloe.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "CodeFloe access token",
+      "hint": "In CodeFloe under Settings, Applications, Generate new token. Choose only the rights it needs.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

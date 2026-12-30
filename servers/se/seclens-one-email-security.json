@@ -1,0 +1,11 @@
+{
+  "name": "SecLens.ONE Email Security",
+  "description": "Assess any domain's email security across SPF, DMARC, DKIM, MTA-STS, DNSSEC, DANE, and TLS-RPT.",
+  "publisher": "42Sec-Pte-Ltd",
+  "website": "https://seclens.one/",
+  "repository": "https://github.com/42Sec-Pte-Ltd/seclens",
+  "url": "https://seclens.one/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

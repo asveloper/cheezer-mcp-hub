@@ -1,0 +1,11 @@
+{
+  "name": "G2X",
+  "description": "Look up U.S. federal tenders, awards, agencies and companies in G2X.",
+  "publisher": "G2X",
+  "website": "https://g2x.com/",
+  "url": "https://mcp.g2x.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GovCon MCP by G2X. Federal opportunities, awards, agencies and companies from G2X, in any AI agent."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Corporary",
+  "description": "Look up French companies: legal profile, finances, changes and groups.",
+  "publisher": "Corporary",
+  "website": "https://corporary.com/en/api",
+  "url": "https://corporary.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Corporary API key",
+      "hint": "Corporary API key as a token. Free plan: 1,000 calls a month. Get a key at corporary.com/en/api.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Corporary. French company data: SIREN search, legal profile, financials, changes, groups, filings, scores."
+}

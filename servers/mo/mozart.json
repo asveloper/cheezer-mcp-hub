@@ -1,0 +1,12 @@
+{
+  "name": "Mozart",
+  "description": "Make songs with vocals and lyrics, split them into stems and master them.",
+  "publisher": "Mozart",
+  "website": "https://mozartai.com/",
+  "url": "https://api.mozartai.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Mozart. Make songs with vocals, lyrics and cover art, plus stems, MIDI and mastering."
+}

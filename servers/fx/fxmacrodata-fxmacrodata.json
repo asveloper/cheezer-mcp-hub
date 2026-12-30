@@ -1,0 +1,13 @@
+{
+  "name": "FXMacroData",
+  "description": "Get official figures on interest rates, inflation, growth and jobs, with exchange rates over time.",
+  "publisher": "FXMacroData",
+  "website": "https://fxmacrodata.com/",
+  "repository": "https://github.com/fxmacrodata/fxmacrodata",
+  "url": "https://fxmacrodata.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "FXMacroData. Macroeconomic and FX time-series data for AI agents: indicators, calendars, COT, forex, commodities."
+}

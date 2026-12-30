@@ -1,0 +1,12 @@
+{
+  "name": "CheapCarRent",
+  "description": "Compare offers of local car rental companies with the full price, deposit and insurance.",
+  "publisher": "CheapCarRent",
+  "website": "https://cheapcarent.com/",
+  "repository": "https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp",
+  "url": "https://cheapcarent.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "CheapCarRent search. Read-only CheapCarRent car rental search: list cities and airports, get up to 8 live offers."
+}

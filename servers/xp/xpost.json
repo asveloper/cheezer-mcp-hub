@@ -1,0 +1,11 @@
+{
+  "name": "Xpost",
+  "description": "Publish posts to nine social networks at once.",
+  "publisher": "xpost-to",
+  "website": "https://xpost.to/",
+  "repository": "https://github.com/xpost-to/xpost-agent",
+  "url": "https://xpost.to/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

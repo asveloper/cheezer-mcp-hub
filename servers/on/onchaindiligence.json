@@ -1,0 +1,11 @@
+{
+  "name": "OnChainDiligence",
+  "description": "Check an automated crypto payment before it runs and verify its receipt afterwards.",
+  "publisher": "OnChainDiligence",
+  "website": "https://onchaindiligence.com/",
+  "url": "https://mcp.onchaindiligence.com/public/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OnChainDiligence Payment Evidence. Inspect payment policy, retrieve and verify receipts, or create post-payment observation receipts."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Within.ai",
+  "description": "Explore how work gets done in your organization and what to improve with Within.",
+  "publisher": "Within",
+  "website": "https://www.within.ai/",
+  "repository": "https://github.com/Within-AI/within-mcp",
+  "url": "https://api.within.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 2
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Superscribe",
+  "description": "Search your phone call, meeting and dictation transcripts, and read or edit your work log.",
+  "publisher": "Siim",
+  "website": "https://superscribe.io/developers",
+  "repository": "https://github.com/Siim/superscribe-mcp",
+  "url": "https://superscribe.io/mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "superscribe_api_key",
+      "label": "API key",
+      "hint": "Your Superscribe API key, starting with ss_. Create one at superscribe.io/dashboard/api.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

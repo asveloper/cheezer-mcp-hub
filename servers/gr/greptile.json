@@ -1,0 +1,21 @@
+{
+  "name": "Greptile",
+  "description": "Search your code and read and answer Greptile's review comments.",
+  "publisher": "Greptile",
+  "repository": "https://github.com/777genius/universal-plugins-for-ai-agents",
+  "url": "https://api.greptile.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "greptile_api_key",
+      "label": "Greptile API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 6
+}

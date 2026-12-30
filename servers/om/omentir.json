@@ -1,0 +1,12 @@
+{
+  "name": "Omentir",
+  "description": "Find people on LinkedIn that fit your offer, write to them and follow your campaigns.",
+  "publisher": "Omentir",
+  "website": "https://omentir.com/",
+  "url": "https://omentir.com/api/agent/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "aliases": ["omentir"],
+  "reviewed": true,
+  "searchText": "Omentir. Find LinkedIn prospects, draft outreach, and run human-paced campaigns from your AI agent."
+}

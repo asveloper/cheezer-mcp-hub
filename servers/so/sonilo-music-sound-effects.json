@@ -1,0 +1,11 @@
+{
+  "name": "Sonilo Music & Sound Effects",
+  "description": "Licensed soundtracks and sound effects matched to your video. Commercial use OK.",
+  "publisher": "sonilo-ai",
+  "website": "https://platform.sonilo.com/",
+  "repository": "https://github.com/sonilo-ai/sonilo-gemini-extension",
+  "url": "https://api.sonilo.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

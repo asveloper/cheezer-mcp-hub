@@ -1,0 +1,10 @@
+{
+  "name": "BooksGPT",
+  "description": "Look up the income, costs and bills of your small U.S. company in BooksGPT. It only reads.",
+  "publisher": "BooksGPT",
+  "website": "https://booksgpt.ai/",
+  "url": "https://mcp.booksgpt.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

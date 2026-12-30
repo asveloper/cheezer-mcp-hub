@@ -1,0 +1,12 @@
+{
+  "name": "Vigi-Sky France",
+  "description": "Find out when the space station, satellites and northern lights can be seen from France and Europe.",
+  "publisher": "Vigi-Sky",
+  "website": "https://vigi-sky.fr/",
+  "repository": "https://github.com/drakkB/vigisky-fr-mcp",
+  "url": "https://vigi-sky.fr/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Vigi-Sky (France & Europe). Factual French & EU sky MCP (29 tools, no auth): ISS/Starlink SGP4, NOAA aurora, DE421 & GEIPAN."
+}

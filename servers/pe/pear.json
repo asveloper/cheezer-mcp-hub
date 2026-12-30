@@ -1,0 +1,23 @@
+{
+  "name": "Pear",
+  "description": "Connect AI to iCloud and Microsoft 365 mail, calendars and contacts, Microsoft To Do, and Gmail.",
+  "publisher": "AshtonAU",
+  "website": "https://pearmcp.com/",
+  "repository": "https://github.com/AshtonAU/pear-plugin",
+  "url": "https://pearmcp.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "pear_api_key",
+      "label": "Pear API key",
+      "hint": "Your private API key from Pear Settings.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 7
+}

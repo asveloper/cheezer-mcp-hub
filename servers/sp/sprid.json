@@ -1,0 +1,10 @@
+{
+  "name": "Sprid",
+  "description": "Marketing for your app, inside your coding agent: diagnose distribution, review analytics, prepare store assets, and manage content through Sprid.",
+  "publisher": "sprid-studio",
+  "repository": "https://github.com/sprid-studio/plugin",
+  "url": "https://api.sprid.studio/api/mcp?surface=core",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pug",
+  "description": "See what users do in your product, where they drop out and who comes back, in Pug.",
+  "publisher": "Pug",
+  "website": "https://docs.pug.sh/",
+  "repository": "https://github.com/pug-sh/pug",
+  "url": "https://api.pug.sh/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pug. Query events, funnels, retention and profiles in Pug product analytics, and build dashboards."
+}

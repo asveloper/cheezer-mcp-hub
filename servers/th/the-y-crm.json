@@ -1,0 +1,12 @@
+{
+  "name": "The-Y CRM",
+  "description": "Answer calls, WhatsApp and email of your firm from one place, with contacts and drafts.",
+  "publisher": "The-Y",
+  "website": "https://the-y.at/",
+  "repository": "https://github.com/The-Y-CRM/the-y-crm-mcp",
+  "url": "https://crm.the-y.at/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "The-Y CRM. Shared inbox for calls, WhatsApp and email: let AI set up phone, mailbox, contacts and reply drafts."
+}

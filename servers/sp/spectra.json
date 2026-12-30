@@ -1,0 +1,13 @@
+{
+  "name": "Spectra",
+  "description": "Find fixed and variable yields on Spectra and prepare trades for your wallet to sign.",
+  "publisher": "Spectra",
+  "website": "https://www.spectra.finance/",
+  "url": "https://mcp.spectra.finance/mcp/trade",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["spectra"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e-signature, electronic signature"
+}

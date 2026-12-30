@@ -1,0 +1,11 @@
+{
+  "name": "Datacircle",
+  "description": "Find the best GTM APIs. Ask the server for the price and rate limits of every GTM API plan.",
+  "publisher": "waynehamadi",
+  "website": "https://datacircle.dev/",
+  "repository": "https://github.com/waynehamadi/datacircle-plugin",
+  "url": "https://api.datacircle.dev/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "stars": 2
+}

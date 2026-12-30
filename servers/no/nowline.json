@@ -1,0 +1,114 @@
+{
+  "name": "Nowline",
+  "description": "Write roadmaps as plain text, check them and draw them as SVG, PDF or a table.",
+  "publisher": "Lolay",
+  "repository": "https://github.com/lolay/nowline",
+  "category": "productivity",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@nowline/mcp",
+      "version": "0.17.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "nowline-mcp",
+    "args": ["--no-local-files"],
+    "env": {},
+    "lives": false,
+    "bytes": 141639680
+  },
+  "tools": [
+    {
+      "name": "validate_roadmap",
+      "title": "Validate Roadmap",
+      "description": "Parse and validate a .nowline roadmap. Returns ok=true with optional layout insights when valid, or ok=false with structured diagnostics. Example: nowline v1 roadmap r \"Title\" start:2026-01-05…",
+      "readOnly": true
+    },
+    {
+      "name": "render_roadmap",
+      "title": "Render Roadmap",
+      "description": "Validate then render a .nowline roadmap to SVG or PNG (combined validate+render). Returns structured diagnostics on error-severity input instead of a raw kernel error. On MCP Apps hosts, the…",
+      "readOnly": true
+    },
+    {
+      "name": "export_roadmap",
+      "title": "Export Roadmap",
+      "description": "Export a .nowline roadmap to any of the eight canonical formats. Byte-identical to nowline -f for the same source and inputs. Every format is returned in the response: pdf, xlsx and pptx as embedded…",
+      "readOnly": true
+    },
+    {
+      "name": "export_roadmap_file",
+      "title": "Export Roadmap File",
+      "description": "Export a .nowline roadmap to a format and return it as one embedded file, for the in-chat preview to hand to the host's save dialog. Used by the preview's Download button and visible only to the…",
+      "readOnly": true
+    },
+    {
+      "name": "share_roadmap",
+      "title": "Share Roadmap",
+      "description": "Generate a shareable link for a roadmap. The roadmap source is encoded into the URL fragment (client-side; no upload, no account, no network call) and opens in the free Nowline web app (the…",
+      "readOnly": true
+    },
+    {
+      "name": "convert_roadmap",
+      "title": "Convert Roadmap",
+      "description": "Convert between .nowline source text and its JSON AST representation. to:json serializes a .nowline file to the JSON AST; to:nowline pretty-prints a JSON AST back to canonical .nowline source.",
+      "readOnly": true
+    },
+    {
+      "name": "get_capabilities",
+      "title": "View Roadmap Capabilities",
+      "description": "Return all supported themes, icons, locales, export formats, the formats from and until apply to, the formats split applies to, the formats pageBreak applies to, the background values and the formats…",
+      "readOnly": true
+    },
+    {
+      "name": "list_themes",
+      "title": "List Themes",
+      "description": "List supported color themes: light, dark, grayscale.",
+      "readOnly": true
+    },
+    {
+      "name": "list_icons",
+      "title": "List Icons",
+      "description": "List built-in capacity-icon names usable in the capacity-icon: style property.",
+      "readOnly": true
+    },
+    {
+      "name": "list_locales",
+      "title": "List Locales",
+      "description": "List supported BCP-47 locale tags.",
+      "readOnly": true
+    },
+    {
+      "name": "list_formats",
+      "title": "List Export Formats",
+      "description": "List all supported export formats (svg, png, pdf, html, mermaid, xlsx, pptx, msproj, json).",
+      "readOnly": true
+    },
+    {
+      "name": "list_templates",
+      "title": "List Templates",
+      "description": "List built-in template names usable with nowline --init --template.",
+      "readOnly": true
+    },
+    {
+      "name": "get_reference",
+      "title": "View Roadmap Reference",
+      "description": "Return the Nowline DSL reference (condensed cheatsheet or full man page). Callable alternative to the nowline://reference resource.",
+      "readOnly": true
+    },
+    {
+      "name": "get_examples",
+      "title": "View Roadmap Examples",
+      "description": "Return canonical .nowline example sources. Callable alternative to the nowline://examples resource.",
+      "readOnly": true
+    },
+    {
+      "name": "get_schema",
+      "title": "View Roadmap Schema",
+      "description": "Return the structured Nowline DSL key vocabulary (directive keys, entity types, item properties, break properties, config keywords, calendar declaration keys).",
+      "readOnly": true
+    }
+  ]
+}

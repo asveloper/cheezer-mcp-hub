@@ -1,0 +1,11 @@
+{
+  "name": "Comscore",
+  "description": "See how many people use websites, watch TV and follow brands, in your Comscore account.",
+  "publisher": "Comscore",
+  "website": "https://comscore.com/",
+  "url": "https://mcp.comscore.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

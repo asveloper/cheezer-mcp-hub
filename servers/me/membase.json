@@ -1,0 +1,11 @@
+{
+  "name": "Membase",
+  "description": "Long-term memory for you and your AIs: search memories, read the profile, add facts and documents.",
+  "publisher": "Membase",
+  "website": "https://app.membase.com/",
+  "repository": "https://github.com/membaseai/membase",
+  "url": "https://api.app.membase.com/mcp-http",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 223
+}

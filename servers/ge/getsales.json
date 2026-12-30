@@ -1,0 +1,13 @@
+{
+  "name": "GetSales",
+  "description": "Work with people, companies, messages and tasks of your outreach in GetSales.",
+  "publisher": "GetSales",
+  "website": "https://getsales.io/",
+  "repository": "https://github.com/getsales-io/outreach-mcp",
+  "url": "https://mcp2.getsales.io/mcp/public",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "GetSales: Outreach MCP Server. Drive a GetSales workspace: tables, people, companies, enrichment, workflows, inbox, tasks, signals."
+}

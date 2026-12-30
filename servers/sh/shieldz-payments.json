@@ -1,0 +1,11 @@
+{
+  "name": "Shieldz Payments",
+  "description": "Keyless non-custodial crypto payments: payment links and tip jars, no API key.",
+  "publisher": "ShieldZCash",
+  "website": "https://shieldz.cash/agents",
+  "repository": "https://github.com/ShieldZCash/shieldz-mcp",
+  "url": "https://shieldz.cash/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 1
+}

@@ -1,0 +1,13 @@
+{
+  "name": "cubic",
+  "description": "Read and sort cubic's code review findings and start reviews of pull requests.",
+  "publisher": "cubic",
+  "website": "https://docs.cubic.dev/",
+  "repository": "https://github.com/mrge-io/cubic-mcp",
+  "url": "https://www.cubic.dev/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "cubic. Triage cubic AI code review findings, start PR reviews, and read wikis, scans, and team learnings."
+}

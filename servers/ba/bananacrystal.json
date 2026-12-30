@@ -1,0 +1,22 @@
+{
+  "name": "BananaCrystal",
+  "description": "A wallet: live FX rates, swaps and payments in 140+ local currencies.",
+  "publisher": "BananaCrystal",
+  "website": "https://agents.bananacrystal.com/",
+  "repository": "https://github.com/BananaCrystal/mcp-server-bananacrystal",
+  "url": "https://agentic.bananacrystal.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "bananacrystal_api_key",
+      "label": "Bananacrystal API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 4
+}

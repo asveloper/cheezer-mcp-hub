@@ -1,0 +1,11 @@
+{
+  "name": "Morse Code Translator",
+  "description": "Translate text to Morse code and back, get the sound as audio, and get the alphabet.",
+  "publisher": "morse-translator",
+  "website": "https://morsecodetranslator.com/",
+  "repository": "https://github.com/morse-translator/mcp-server",
+  "url": "https://morsecodetranslator.com/mcp/",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

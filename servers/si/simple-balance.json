@@ -1,0 +1,11 @@
+{
+  "name": "Simple Balance",
+  "description": "Free budget app and spending tracker: ask about your money, and queue or record transactions.",
+  "publisher": "thtmnisamnstr",
+  "website": "https://smpl.money/",
+  "repository": "https://github.com/thtmnisamnstr/simple-balance-mcp-connectors",
+  "url": "https://app.smpl.money/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

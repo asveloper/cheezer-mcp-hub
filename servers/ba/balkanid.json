@@ -1,0 +1,10 @@
+{
+  "name": "BalkanID",
+  "description": "Search and review who has access to what in your company with BalkanID.",
+  "publisher": "BalkanID",
+  "repository": "https://github.com/balkanid/balkanid-mcp",
+  "url": "https://mcp.balkanid.app/server/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

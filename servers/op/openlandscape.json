@@ -1,0 +1,12 @@
+{
+  "name": "OpenLandscape",
+  "description": "See every drug in testing against a disease, with sources from trial registers and authorities.",
+  "publisher": "OpenLandscape",
+  "website": "https://openlandscape.app/connect",
+  "repository": "https://github.com/theopenlabs/openlandscape",
+  "url": "https://openlandscape.app/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenLandscape. Drug pipelines from public trial registries and regulators: every drug for a disease, with sources."
+}

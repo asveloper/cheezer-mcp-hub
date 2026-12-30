@@ -1,0 +1,11 @@
+{
+  "name": "Commodity Price API",
+  "description": "Look up today's and past prices of gold, oil, grain and over 500 other goods.",
+  "publisher": "Commodity Price API",
+  "website": "https://commoditypriceapi.com/",
+  "url": "https://mcp.commoditypriceapi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CommodityPriceAPI. Real-time and historical prices for gold, silver, oil, and 520+ other commodities."
+}

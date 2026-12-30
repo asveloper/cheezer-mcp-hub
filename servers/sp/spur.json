@@ -1,0 +1,11 @@
+{
+  "name": "Spur",
+  "description": "WhatsApp broadcasts, templates, segments, contacts and inbox for your Spur workspace.",
+  "publisher": "spurnow",
+  "website": "https://www.spurnow.com/",
+  "repository": "https://github.com/spurnow/spur-mcp",
+  "url": "https://api.spurnow.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

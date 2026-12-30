@@ -1,0 +1,11 @@
+{
+  "name": "DoDomain",
+  "description": "Connect custom domains: DNS pre-flight checks, hand-off connect sessions and checks.",
+  "publisher": "DevinoSolutions",
+  "website": "https://dodomain.io/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.dodomain.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

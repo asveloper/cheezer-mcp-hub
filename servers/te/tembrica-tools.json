@@ -1,0 +1,11 @@
+{
+  "name": "Tembrica Tools",
+  "description": "Audio, music, video, image, PDF, speech and text tools.",
+  "publisher": "Tembrica",
+  "website": "https://tembrica.com/docs/api",
+  "repository": "https://github.com/tembrica/tembrica-mcp",
+  "url": "https://tembrica.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

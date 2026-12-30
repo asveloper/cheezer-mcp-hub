@@ -1,0 +1,13 @@
+{
+  "name": "follow.it",
+  "description": "Read new stories of the sites and topics you follow on follow.it.",
+  "publisher": "follow.it",
+  "website": "https://follow.it/",
+  "repository": "https://github.com/ORGNAME/follow-it-mcp",
+  "url": "https://follow.it/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "follow.it. Let your AI read what you follow on follow.it: subscriptions, unread stories, reading history."
+}

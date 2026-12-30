@@ -1,0 +1,10 @@
+{
+  "name": "Hibira Live Chat",
+  "description": "Build realtime chat and push notifications on Hibira.",
+  "publisher": "hibira-io",
+  "repository": "https://github.com/hibira-io/agent-plugin",
+  "url": "https://api.hibira.io/live-chat/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

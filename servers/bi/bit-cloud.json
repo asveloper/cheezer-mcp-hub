@@ -1,0 +1,11 @@
+{
+  "name": "Bit Cloud",
+  "description": "Look after the shared code components of your team and their changes in Bit Cloud.",
+  "publisher": "Bit",
+  "website": "https://bit.cloud/",
+  "url": "https://mcp.bit.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

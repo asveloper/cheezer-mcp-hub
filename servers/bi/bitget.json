@@ -1,0 +1,12 @@
+{
+  "name": "Bitget",
+  "description": "Read markets and trade crypto and tokenized U.S. stocks from a separate Bitget account.",
+  "publisher": "Bitget",
+  "website": "https://www.bitget.com/",
+  "repository": "https://github.com/Bitget-AI/agent_hub",
+  "url": "https://agent.bitget.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

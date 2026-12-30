@@ -1,0 +1,11 @@
+{
+  "name": "Social Post Flow",
+  "description": "Schedule and publish social media posts to Facebook, X, LinkedIn, Instagram, Threads and more.",
+  "publisher": "Social Post Flow",
+  "website": "https://www.socialpostflow.com/",
+  "repository": "https://github.com/socialpostflow/socialpostflow-cli",
+  "url": "https://app.socialpostflow.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

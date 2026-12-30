@@ -1,0 +1,12 @@
+{
+  "name": "BigCommerce",
+  "description": "Run your BigCommerce stores: products, orders, customers and catalog.",
+  "publisher": "BigCommerce",
+  "website": "https://bigcommerce.com/",
+  "url": "https://api.bigcommerce.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "e-commerce, ecommerce, online store"
+}

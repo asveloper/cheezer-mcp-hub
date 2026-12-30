@@ -1,0 +1,11 @@
+{
+  "name": "Put It Online",
+  "description": "Publish AI-made web pages and share files as short links.",
+  "publisher": "kitsunde",
+  "website": "https://putit.online/connect",
+  "repository": "https://github.com/kitsunde/putit-mcp",
+  "url": "https://putit.online/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

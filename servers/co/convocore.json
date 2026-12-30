@@ -1,0 +1,10 @@
+{
+  "name": "Convocore",
+  "description": "Build, edit and run Convocore AI chat and voice agents: prompts, knowledge bases, conversations, leads, calls, WhatsApp and analytics. Sign in with your Convocore account.",
+  "publisher": "Moe03",
+  "repository": "https://github.com/Moe03/convocore-mcp",
+  "url": "https://mcp.convocore.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

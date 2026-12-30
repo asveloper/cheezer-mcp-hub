@@ -1,0 +1,23 @@
+{
+  "name": "LookupLab",
+  "description": "Phone carrier, email domain, IP network and DNS checks using your LookupLab account.",
+  "publisher": "PpiNeaPpLe",
+  "website": "https://lookuplab.io/",
+  "repository": "https://github.com/PpiNeaPpLe/lookuplab-integrations",
+  "url": "https://lookuplab.io/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "lookuplab_api_key",
+      "label": "Lookup Lab API key",
+      "hint": "Your existing LookupLab key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

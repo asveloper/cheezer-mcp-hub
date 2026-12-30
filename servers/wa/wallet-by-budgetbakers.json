@@ -1,0 +1,11 @@
+{
+  "name": "Wallet by BudgetBakers",
+  "description": "See your accounts, spending and budgets in the app Wallet by BudgetBakers.",
+  "publisher": "BudgetBakers",
+  "website": "https://budgetbakers.com/",
+  "url": "https://mcp.wallet.budgetbakers.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

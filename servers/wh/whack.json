@@ -1,0 +1,11 @@
+{
+  "name": "Whack",
+  "description": "Look up homes for sale in Ireland, prices in an area and what similar homes sold for.",
+  "publisher": "Whack",
+  "website": "https://whack.ie/",
+  "url": "https://api.whack.ie/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "DANAConnect",
+  "description": "Look after the messages that banks and insurers send to their customers in DANAConnect.",
+  "publisher": "DANAConnect",
+  "website": "https://danaconnect.com/",
+  "url": "https://mcp.danaconnect.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

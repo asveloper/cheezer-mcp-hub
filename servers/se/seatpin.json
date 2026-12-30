@@ -1,0 +1,10 @@
+{
+  "name": "Seatpin",
+  "description": "Find tickets for football, other sports and concerts on Seatpin.",
+  "publisher": "Seatpin",
+  "website": "https://seatpin.com/",
+  "url": "https://www.seatpin.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

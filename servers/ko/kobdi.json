@@ -1,0 +1,10 @@
+{
+  "name": "KOBDi",
+  "description": "Look up more than 5 million companies in South Korea, with finances and rank, in KOBDi.",
+  "publisher": "KOBDi",
+  "website": "https://kobdi.co.kr/",
+  "url": "https://mcp.kobdi.co.kr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Google Search through Serper by marcopesani",
+  "description": "Get Google's results through Serper, with what else Google shows, and read the pages found.",
+  "publisher": "marcopesani",
+  "repository": "https://github.com/marcopesani/mcp-server-serper",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "serper_api_key",
+      "label": "Serper API key",
+      "hint": "At serper.dev under API Key.",
+      "secret": true,
+      "in": "env",
+      "variable": "SERPER_API_KEY"
+    }
+  ],
+  "stars": 171,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "serper-search-scrape-mcp-server",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "serper-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25628672
+  },
+  "tools": [
+    {
+      "name": "google_search",
+      "title": "Google Search",
+      "description": "Web search: organic results, knowledge graph, people also ask and related searches. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_images",
+      "title": "Google Images",
+      "description": "Image search: image and thumbnail URLs, sizes and source pages. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_videos",
+      "title": "Google Videos",
+      "description": "Video search: title, link, channel, duration and date. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_news",
+      "title": "Google News",
+      "description": "News search: articles with source and date. Use tbs for recent news. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_places",
+      "title": "Google Places",
+      "description": "Local business search: address, coordinates, rating, phone, website and cid. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_maps",
+      "title": "Google Maps",
+      "description": "Google Maps search by query, or one place by placeId or cid. Returns opening hours, rating, fid, cid and placeId (use them with google_maps_reviews). Optional ll sets position and zoom. Costs 3…",
+      "readOnly": true
+    },
+    {
+      "name": "google_maps_reviews",
+      "title": "Google Maps Reviews",
+      "description": "Reviews of one Google Maps place, identified by fid, cid or placeId (from google_maps). For the next page, pass nextPageToken from the previous response. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_shopping",
+      "title": "Google Shopping",
+      "description": "Product search: price, source, rating and delivery. Costs 2 Serper credits per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_lens",
+      "title": "Google Lens",
+      "description": "Visual search: pages that show the image at the given URL. Costs 3 Serper credits per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_scholar",
+      "title": "Google Scholar",
+      "description": "Academic search: publication info, year, citation count and PDF links. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_patents",
+      "title": "Google Patents",
+      "description": "Patent search: inventor, assignee, dates, publication number and PDF. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "google_autocomplete",
+      "title": "Google Autocomplete",
+      "description": "Google query suggestions for a partial query. Costs 1 Serper credit per call.",
+      "readOnly": true
+    },
+    {
+      "name": "scrape",
+      "title": "Scrape Web Page",
+      "description": "Scrape a webpage and retrieve the text and, optionally, the markdown content. Also returns the JSON-LD metadata and the head metadata. Costs 2 Serper credits per call.",
+      "readOnly": true
+    }
+  ]
+}

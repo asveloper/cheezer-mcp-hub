@@ -1,0 +1,11 @@
+{
+  "name": "RunLater",
+  "description": "Schedule HTTP requests from an agent: once at an exact time or on cron, with retries and run logs.",
+  "publisher": "RunLater",
+  "website": "https://runlater.app/",
+  "repository": "https://github.com/runlater-app/runlater-plugin",
+  "url": "https://runlater.app/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

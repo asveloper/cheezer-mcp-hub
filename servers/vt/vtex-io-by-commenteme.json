@@ -1,0 +1,60 @@
+{
+  "name": "VTEX IO by CommenteMe",
+  "description": "Look up the blocks, APIs and concepts of VTEX IO and get the first files of an app or service.",
+  "publisher": "CommenteMe",
+  "repository": "https://github.com/commentemeapp/vtex-io-agents",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@commenteme/vtex-io-mcp",
+      "version": "0.2.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "vtex-io-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 31227904
+  },
+  "tools": [
+    {
+      "name": "lookup-block-props",
+      "description": "Look up the props, description, and usage examples for any VTEX IO Store Framework block (e.g. rich-text, flex-layout.row, shelf, image, info-card)"
+    },
+    {
+      "name": "add-block",
+      "description": "Generate a JSONC snippet for a VTEX IO block ready to paste into blocks.jsonc. Validates props against the block schema."
+    },
+    {
+      "name": "scaffold-vtex-app",
+      "description": "Generate a complete VTEX IO app scaffold with manifest.json and all folder structures for the selected builders (store, react, node, graphql, styles, messages, admin, pixel)"
+    },
+    {
+      "name": "scaffold-node-service",
+      "description": "Generate a complete Node.js service scaffold for VTEX IO including index.ts, service.json, clients, and middleware handlers for specified routes and events"
+    },
+    {
+      "name": "scaffold-graphql",
+      "description": "Generate a GraphQL schema and resolver files for a VTEX IO app, including schema.graphql and TypeScript resolver stubs for queries and mutations"
+    },
+    {
+      "name": "search-courses",
+      "description": "Search for a term across all VTEX IO official courses (basic-blocks, layout-blocks, styles-course, store-block, service-course, admin, calling-commerce-apis, content-workflow, store-performance)…"
+    },
+    {
+      "name": "explain-concept",
+      "description": "Get full documentation for a VTEX concept by exact ID (e.g. \"vtex-io-builders\", \"vtex-io-css-handles\", \"vtex-io-service-json\"). Use search-concepts to find the right ID first."
+    },
+    {
+      "name": "search-concepts",
+      "description": "Search across 391 VTEX documentation files by keywords. Returns ranked results with excerpts. Use this to find concepts before calling explain-concept."
+    },
+    {
+      "name": "lookup-vtex-api",
+      "description": "Look up VTEX REST API reference (endpoints, auth, request/response models) for any VTEX API: catalog, orders, checkout, master-data, logistics, pricing, intelligent-search, session, headless-cms…"
+    }
+  ]
+}

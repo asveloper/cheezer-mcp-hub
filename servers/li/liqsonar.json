@@ -1,0 +1,11 @@
+{
+  "name": "LiqSonar",
+  "description": "Crypto futures order-flow signals, pumps, liquidation levels, order book walls and verdicts.",
+  "publisher": "LiqSonar",
+  "website": "https://liqsonar.com/",
+  "repository": "https://github.com/liqsonar/liqsonar-mcp",
+  "url": "https://liqsonar.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

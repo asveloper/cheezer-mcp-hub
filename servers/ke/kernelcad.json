@@ -1,0 +1,11 @@
+{
+  "name": "kernelCAD",
+  "description": "CAD: editable parts, STEP/STL/drawings, in-chat 3D, automatic checks.",
+  "publisher": "w1ne",
+  "website": "https://kernelcad.com/",
+  "repository": "https://github.com/w1ne/kernelCAD-web",
+  "url": "https://mcp.kernelcad.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 38
+}

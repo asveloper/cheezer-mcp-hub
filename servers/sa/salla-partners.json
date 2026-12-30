@@ -1,0 +1,10 @@
+{
+  "name": "Salla Partners",
+  "description": "Build apps and themes for Salla shops as a Salla partner.",
+  "publisher": "SallaApp",
+  "repository": "https://github.com/SallaApp/salla-partners-agent-kit",
+  "url": "https://partners.mcp.salla.dev",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 2
+}

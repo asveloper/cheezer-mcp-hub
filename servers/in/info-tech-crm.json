@@ -1,0 +1,11 @@
+{
+  "name": "Info-Tech CRM",
+  "description": "See the leads, customers, deals and tickets of your company in Info-Tech CRM. It only reads.",
+  "publisher": "Info-Tech",
+  "website": "https://www.info-tech.com.sg/crm-software",
+  "url": "https://mcp.infotech-crm.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "InfoTech-CRM. Read-only access to InfoTech-CRM leads, contacts, customers, deals, tickets and activities."
+}

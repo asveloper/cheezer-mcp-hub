@@ -1,0 +1,23 @@
+{
+  "name": "VeriBulk Email Verification",
+  "description": "Verify emails and lists: SMTP mailbox, catch-all, disposable, role. Agents can sign up by code.",
+  "publisher": "blureshot",
+  "website": "https://veribulk.com/",
+  "repository": "https://github.com/blureshot/veribulk-mcp",
+  "url": "https://veribulk.com/mcp",
+  "category": "communication",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it, use create_account and confirm_account to get a key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

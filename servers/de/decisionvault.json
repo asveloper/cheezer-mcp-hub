@@ -1,0 +1,10 @@
+{
+  "name": "DecisionVault",
+  "description": "Collect your clients' details for wills and estate plans as a law firm in DecisionVault.",
+  "publisher": "DecisionVault",
+  "website": "https://decisionvault.com/",
+  "url": "https://mcp.decisionvault.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

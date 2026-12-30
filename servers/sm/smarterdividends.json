@@ -1,0 +1,11 @@
+{
+  "name": "SmarterDividends",
+  "description": "Look up dividends of U.S. stocks and funds, how safe they are and when they are paid.",
+  "publisher": "SmarterDividends",
+  "website": "https://smarterdividends.com/",
+  "url": "https://smarterdividends.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SmarterDividends. U.S. dividends, safety grades, calendars, forensics, CEFs, preferreds, baby bonds & stress tests."
+}

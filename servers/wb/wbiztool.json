@@ -1,0 +1,23 @@
+{
+  "name": "WbizTool",
+  "description": "Send WhatsApp and Telegram messages, manage reminders and check numbers in your WbizTool workspace.",
+  "publisher": "WbizTool",
+  "website": "https://wbiztool.com/",
+  "repository": "https://github.com/Wbiztool/gemini-cli-wbiztool",
+  "url": "https://mcp.wbiztool.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Your WbizTool API v2 key from Settings → API keys. Use a read-only key unless the assistant should send.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

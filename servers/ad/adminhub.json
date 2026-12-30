@@ -1,0 +1,12 @@
+{
+  "name": "AdminHub",
+  "description": "Run your Telegram channel: write and plan posts through your own bot and see your readers.",
+  "publisher": "AdminHub",
+  "website": "https://adminhub.tools/",
+  "repository": "https://github.com/siteboss777-lgtm/telegram-admin-hub",
+  "url": "https://mcp.adminhub.tools/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AdminHub for Telegram. Run a Telegram channel from your AI agent. Posts go out through your own bot, not your account."
+}

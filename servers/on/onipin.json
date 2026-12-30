@@ -1,0 +1,11 @@
+{
+  "name": "OniPin",
+  "description": "Agentic commerce for any business: discover, chat, book and buy by public pin.",
+  "publisher": "deivys1224-ctrl",
+  "website": "https://onnivers.store/",
+  "repository": "https://github.com/deivys1224-ctrl/onipin",
+  "url": "https://onnivers.store/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

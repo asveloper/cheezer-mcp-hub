@@ -1,0 +1,11 @@
+{
+  "name": "Webcite",
+  "description": "Read documents to Markdown with page and cell positions, check claims and numbers, cite the source.",
+  "publisher": "strategyconnect",
+  "website": "https://webcite.co/",
+  "repository": "https://github.com/strategyconnect/webcite-agent-pack",
+  "url": "https://api.webcite.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

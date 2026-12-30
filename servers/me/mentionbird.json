@@ -1,0 +1,23 @@
+{
+  "name": "MentionBird",
+  "description": "Track AI-answer visibility for your brands. Read data; optionally add brands and prompts.",
+  "publisher": "AdNabu-Team",
+  "website": "https://www.mentionbird.ai/",
+  "repository": "https://github.com/AdNabu-Team/mentionbird-mcp",
+  "url": "https://mcp.mentionbird.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "mentionbird_api_key",
+      "label": "API key",
+      "hint": "MentionBird API key from the MentionBird app (API & integrations → Manage access). Sent as a token.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

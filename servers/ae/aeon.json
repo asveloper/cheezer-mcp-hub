@@ -1,0 +1,11 @@
+{
+  "name": "Aeon",
+  "description": "Run and manage your Aeon autonomous agent: skills, runs, memory, strategy, packs, settings.",
+  "publisher": "aeonfun",
+  "website": "https://www.aeon.fun/connect",
+  "repository": "https://github.com/aeonfun/diel-mcp",
+  "url": "https://www.aeon.fun/connect/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

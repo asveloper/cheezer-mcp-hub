@@ -1,0 +1,10 @@
+{
+  "name": "PassHub",
+  "description": "Find and book trips for the clients of your travel agency in Brazil in PassHub.",
+  "publisher": "PassHub",
+  "website": "https://passhub.com.br/",
+  "url": "https://mcp.passhub.com.br/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Formify",
+  "description": "Send contracts for signing, follow them and get the signed papers in Formify.",
+  "publisher": "Formify",
+  "website": "https://formify.eu/",
+  "url": "https://mcp.formify.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Formify. Send agreements for e-signing, use templates, track signatures, send reminders, get signed documents. e-signature, electronic signature"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Flyweel",
+  "description": "Ask how your campaigns on Google and Meta do, through Flyweel.",
+  "publisher": "Flyweel",
+  "website": "https://flyweel.co/",
+  "url": "https://api.flyweel.co/functions/v1/mcp-server/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Flyweel API key",
+      "hint": "API token from Flyweel. Sign up at signup.flyweel.co/mcp to get one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Access Google & Meta Ads data via AI. Analyse campaign performance in seconds."
+}

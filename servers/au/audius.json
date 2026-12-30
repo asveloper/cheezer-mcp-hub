@@ -1,0 +1,11 @@
+{
+  "name": "Audius",
+  "description": "Work with music on Audius, a streaming service where artists put up their own songs.",
+  "publisher": "Audius",
+  "website": "https://audius.co/",
+  "url": "https://api.audius.co/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

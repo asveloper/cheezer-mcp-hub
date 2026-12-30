@@ -1,0 +1,11 @@
+{
+  "name": "MailSenpai",
+  "description": "Manage email lists and campaigns and check DNS and spam problems.",
+  "publisher": "MailSenpai",
+  "website": "https://mcp.mailsenpai.com/",
+  "repository": "https://github.com/mailsenpai/mailsenpai-mcp",
+  "url": "https://mcp.mailsenpai.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

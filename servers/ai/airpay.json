@@ -1,0 +1,11 @@
+{
+  "name": "airpay",
+  "description": "Work with the payments of your shop at airpay, a payment service in India.",
+  "publisher": "airpay",
+  "website": "https://airpay.co.in/",
+  "url": "https://mcp.airpay.co.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

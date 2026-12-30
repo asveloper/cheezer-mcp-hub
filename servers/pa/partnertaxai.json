@@ -1,0 +1,11 @@
+{
+  "name": "PartnertaxAI",
+  "description": "Search the tax laws of the US and all its states, with sources, in PartnertaxAI.",
+  "publisher": "PartnertaxAI",
+  "website": "https://www.partnertax.ai/",
+  "url": "https://mcp.partnertax.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Partnertax Tax Research. Search US federal and state tax law: code, regs, forms, and citations, with recent changes."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Model Match",
+  "description": "Find real estate brokers and loan officers in the U.S. and what they closed, in Model Match.",
+  "publisher": "Model Match",
+  "website": "https://modelmatch.com/",
+  "url": "https://mcp.modelmatch.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

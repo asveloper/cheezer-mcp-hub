@@ -1,0 +1,26 @@
+{
+  "name": "GitHub",
+  "description": "Work with repositories, issues, pull requests, code search and Actions runs on GitHub.",
+  "publisher": "GitHub",
+  "repository": "https://github.com/github/github-mcp-server",
+  "url": "https://api.githubcopilot.com/mcp",
+  "category": "development",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "token",
+      "label": "GitHub personal access token",
+      "hint": "On GitHub under Settings, Developer settings, Personal access tokens. Choose what it may do.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["github"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 32620,
+  "searchText": "GitHub. Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "NiceScribe",
+  "description": "Search and read the transcripts of your recordings in NiceScribe and make new ones.",
+  "publisher": "NiceScribe",
+  "website": "https://nicescribe.com/",
+  "url": "https://nicescribe.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NiceScribe. Search, read, and transcribe audio and video recordings in your NiceScribe transcript library."
+}

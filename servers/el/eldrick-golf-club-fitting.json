@@ -1,0 +1,11 @@
+{
+  "name": "ELDRICK Golf Club Fitting",
+  "description": "Fits drivers, woods, hybrids, irons and wedges; scores real clubs.",
+  "publisher": "chadwittman",
+  "website": "https://api.eldrick.com/connect",
+  "repository": "https://github.com/chadwittman/eldrick-gemini-extension",
+  "url": "https://api.eldrick.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RightCapital",
+  "description": "Look up the financial plans of your clients in RightCapital, made for advisors in the US.",
+  "publisher": "RightCapital",
+  "website": "https://rightcapital.com/",
+  "url": "https://mcp.rightcapital.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

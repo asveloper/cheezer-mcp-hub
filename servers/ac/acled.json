@@ -1,0 +1,11 @@
+{
+  "name": "ACLED",
+  "description": "Look up armed conflicts, protests and political violence in all countries with ACLED.",
+  "publisher": "ACLED",
+  "website": "https://acleddata.com/",
+  "url": "https://mcp.acleddata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

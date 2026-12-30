@@ -1,0 +1,11 @@
+{
+  "name": "CompBasis",
+  "description": "Get a price range, the taxes after a sale and the risks for homes in 11 U.S. states with CompBasis.",
+  "publisher": "CompBasis",
+  "website": "https://housingcomps.com/developers",
+  "url": "https://mcp.housingcomps.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "CompBasis. Comp-supported value range, post-sale tax and risks for a US home (IL, MI, MO, NY, TX, NC, NJ, FL)."
+}

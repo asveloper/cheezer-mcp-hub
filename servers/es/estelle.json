@@ -1,0 +1,10 @@
+{
+  "name": "Estelle",
+  "description": "Give coding agents a memory that lasts between sessions.",
+  "publisher": "Fate-Labs-CA",
+  "repository": "https://github.com/Fate-Labs-CA/estelle-plugins",
+  "url": "https://api.fatelabs.ca/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

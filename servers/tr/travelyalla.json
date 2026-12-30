@@ -1,0 +1,11 @@
+{
+  "name": "TravelYalla",
+  "description": "Search flights, hotels and package tours to Egypt, Saudi Arabia and elsewhere on TravelYalla.",
+  "publisher": "TravelYalla",
+  "website": "https://travelyalla.com/",
+  "url": "https://mcp.travelyalla.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

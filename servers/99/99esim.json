@@ -1,0 +1,10 @@
+{
+  "name": "99esim",
+  "description": "Find prepaid eSIM plans for more than 190 countries and look after yours at 99esim.",
+  "publisher": "99esim",
+  "website": "https://99esim.com/",
+  "url": "https://mcp.99esim.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "BoldSign",
+  "description": "Send documents to sign from templates and see who has signed, in BoldSign.",
+  "publisher": "BoldSign",
+  "website": "https://boldsign.com/",
+  "url": "https://mcp.boldsign.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "e-signature, electronic signature"
+}

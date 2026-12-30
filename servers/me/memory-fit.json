@@ -1,0 +1,11 @@
+{
+  "name": "Memory.fit",
+  "description": "Your training, sleep, recovery and fuel for the AI you use: it reads your week and plans the next.",
+  "publisher": "Fun-Management-SRL",
+  "website": "https://memory.fit/",
+  "repository": "https://github.com/Fun-Management-SRL/memory-fit-mcp",
+  "url": "https://api.memory.fit/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

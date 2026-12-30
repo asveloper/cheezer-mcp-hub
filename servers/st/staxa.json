@@ -1,0 +1,10 @@
+{
+  "name": "Staxa",
+  "description": "Give each customer of your software an app, database and address of its own with Staxa.",
+  "publisher": "Staxa",
+  "website": "https://staxa.dev/",
+  "url": "https://mcp.staxa.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

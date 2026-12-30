@@ -1,0 +1,11 @@
+{
+  "name": "Entsoe",
+  "description": "European power-market data: day-ahead & balancing prices, load, generation, flows, outages. 47 zones.",
+  "publisher": "Zero-Commodities",
+  "website": "https://entsoemcp.com/",
+  "repository": "https://github.com/Zero-Commodities/entsoe-mcp",
+  "url": "https://entsoemcp.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

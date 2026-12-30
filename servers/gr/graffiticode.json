@@ -1,0 +1,10 @@
+{
+  "name": "Graffiticode",
+  "description": "Make quizzes, flashcards, spreadsheets and charts from a description with Graffiticode.",
+  "publisher": "Graffiticode",
+  "website": "https://graffiticode.org/",
+  "url": "https://mcp.graffiticode.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

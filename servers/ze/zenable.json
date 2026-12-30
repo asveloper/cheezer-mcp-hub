@@ -1,0 +1,11 @@
+{
+  "name": "Zenable",
+  "description": "Check new code against your company's rules and catch security holes before it goes in.",
+  "publisher": "Zenable",
+  "website": "https://zenable.app/",
+  "url": "https://mcp.zenable.app/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Zenable cleans up sloppy AI code and prevents vulnerabilities with deterministic guardrails"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kollus",
+  "description": "Ask about the videos and viewer figures on your Kollus video platform.",
+  "publisher": "Catenoid",
+  "website": "https://docs.kollus.com/",
+  "url": "https://mcp.kollus.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Kollus. Query your Kollus video platform in natural language — VOD content, analytics, and docs."
+}

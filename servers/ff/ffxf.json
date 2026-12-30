@@ -1,0 +1,24 @@
+{
+  "name": "FFxF",
+  "description": "Rent and manage servers and databases in Montreal, Canada, at FFxF.",
+  "publisher": "FFxF",
+  "website": "https://ffxf.net/agents",
+  "repository": "https://github.com/ffxfnet/mcp",
+  "url": "https://ffxf.net/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FFxF API key",
+      "hint": "Catalogue tools work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "FFxF. Create and manage VMs, managed databases, firewalls and load balancers in Montréal, Canada."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sonrai Security",
+  "description": "See and control who may reach what in your cloud accounts with Sonrai Security.",
+  "publisher": "Sonrai Security",
+  "website": "https://sonraisecurity.com/",
+  "url": "https://mcp.sonraisecurity.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

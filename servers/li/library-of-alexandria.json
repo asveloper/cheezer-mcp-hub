@@ -1,0 +1,12 @@
+{
+  "name": "Library of Alexandria",
+  "description": "Search classic books in 25 languages with summaries, quotes and free chapters.",
+  "publisher": "Library of Alexandria",
+  "website": "https://libraryofalexandria.com/pages/developers",
+  "url": "https://mcp.libraryofalexandria.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Library of Alexandria. Classic books in 25 languages: search, summaries, free openings, quotes, print editions."
+}

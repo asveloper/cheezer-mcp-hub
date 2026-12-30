@@ -1,0 +1,10 @@
+{
+  "name": "Mihu",
+  "description": "Build assistants in Mihu that answer the calls and WhatsApp messages of your customers.",
+  "publisher": "Mihu",
+  "website": "https://mihu.ai/",
+  "url": "https://mcp.mihu.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

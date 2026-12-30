@@ -1,0 +1,10 @@
+{
+  "name": "Food in Sight",
+  "description": "Keep track of the food at home, recipes, the meal plan and the shopping list of your household.",
+  "publisher": "Food in Sight",
+  "website": "https://myfoodinsight.com/",
+  "url": "https://mcp.myfoodinsight.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

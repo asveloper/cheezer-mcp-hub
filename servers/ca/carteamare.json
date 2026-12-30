@@ -1,0 +1,23 @@
+{
+  "name": "CarteaMare",
+  "description": "Free Romanian company data: registry, VAT, e-Factura, ANAF debts, financials 2008-2025, risk score.",
+  "publisher": "chddaniel",
+  "website": "https://carteamare.ro/en/api",
+  "repository": "https://github.com/chddaniel/carteamare-api",
+  "url": "https://carteamare.ro/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Free CarteaMare API key (10,000 calls a month). Without it: 50 calls a day per IP address. Get one at carteamare.ro/api/cheie.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 8
+}

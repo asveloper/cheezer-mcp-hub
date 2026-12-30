@@ -1,0 +1,11 @@
+{
+  "name": "eBillity",
+  "description": "Look up the work hours, clients and invoices of your team in eBillity.",
+  "publisher": "eBillity",
+  "website": "https://ebillity.com/",
+  "url": "https://mcp.ebillity.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

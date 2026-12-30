@@ -1,0 +1,13 @@
+{
+  "name": "Templated",
+  "description": "Fill templates with your texts and pictures to get images, videos and PDFs in Templated.",
+  "publisher": "Templated",
+  "website": "https://templated.io/",
+  "repository": "https://github.com/templated-io/mcp-server-templated",
+  "url": "https://mcp.templated.io/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Templated. Generate images, videos and PDFs from templates. Manage templates, folders, uploads and fonts."
+}

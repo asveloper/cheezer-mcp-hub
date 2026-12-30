@@ -1,0 +1,11 @@
+{
+  "name": "OmniDimension",
+  "description": "Build voice agents that pick up and place calls, run call campaigns, workflows and WhatsApp chats.",
+  "publisher": "OmniDimension",
+  "website": "https://omnidim.io/",
+  "repository": "https://github.com/Omnidim/skills",
+  "url": "https://mcp.omnidim.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

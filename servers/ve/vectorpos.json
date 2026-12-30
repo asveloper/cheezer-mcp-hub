@@ -1,0 +1,10 @@
+{
+  "name": "VectorPOS",
+  "description": "See the orders and sales of your restaurant in VectorPOS, made for Colombia. It only reads.",
+  "publisher": "VectorPOS",
+  "website": "https://vectorpos.com.co/",
+  "url": "https://mcp.vectorpos.com.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

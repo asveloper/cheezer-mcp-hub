@@ -1,0 +1,10 @@
+{
+  "name": "Interlynx",
+  "description": "Look up the leads, quotes and stock of manufacturers and their dealers in Interlynx.",
+  "publisher": "Interlynx Systems",
+  "website": "https://interlynxsystems.com/",
+  "url": "https://mcp.interlynxsystems.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

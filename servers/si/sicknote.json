@@ -1,0 +1,10 @@
+{
+  "name": "Sicknote",
+  "description": "Ask a doctor in Ireland or the UK online for a sick note or book a video talk at Sicknote.",
+  "publisher": "Sicknote",
+  "website": "https://sicknote.com/",
+  "url": "https://mcp.sicknote.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

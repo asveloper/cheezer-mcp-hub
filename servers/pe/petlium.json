@@ -1,0 +1,11 @@
+{
+  "name": "Petlium",
+  "description": "Look up animal species, breeds and coat colors in many languages in Petlium. It only reads.",
+  "publisher": "Petlium",
+  "website": "https://petlium.dev/",
+  "url": "https://mcp.petlium.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Petlium. Look up animal species, breeds, coat colors and scientific names across languages."
+}

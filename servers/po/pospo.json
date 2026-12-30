@@ -1,0 +1,10 @@
+{
+  "name": "Pospo",
+  "description": "Connect to Pospo to inspect channels, review analytics and top posts, draft text, media, and thread posts, and schedule campaigns with confirmation.",
+  "publisher": "shifuhuang",
+  "repository": "https://github.com/shifuhuang/pospo-gemini-cli",
+  "url": "https://pospo.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Delilah",
+  "description": "Follow what lawmakers in all U.S. states and Congress propose, how they vote, what became law.",
+  "publisher": "Delilah",
+  "website": "https://delilahusa.com/",
+  "url": "https://mcp.delilahusa.com/",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Delilah API key",
+      "hint": "For your own monthly cap; without it you use the shared free tier.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Delilah. Live U.S. bills, roll-call votes, legislators and statutes for all 50 states, D.C. and Congress."
+}

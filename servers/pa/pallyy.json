@@ -1,0 +1,11 @@
+{
+  "name": "Pallyy",
+  "description": "Schedule social media posts, review your content calendar, import media and save notes.",
+  "publisher": "pallyysocial",
+  "website": "https://pallyy.com/",
+  "repository": "https://github.com/pallyysocial/pallyy-agent",
+  "url": "https://app.pallyy.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

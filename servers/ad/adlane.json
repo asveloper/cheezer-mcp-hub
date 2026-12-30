@@ -1,0 +1,12 @@
+{
+  "name": "Adlane",
+  "description": "See reports on your Google and Meta ads and what you keep in Adlane.",
+  "publisher": "Adlane",
+  "website": "https://adlane.app/",
+  "repository": "https://github.com/adlane-app/mcp-server",
+  "url": "https://mcp.adlane.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Read-only MCP connector for Adlane workspaces, Google and Meta ad accounts and campaign reports."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "SignalSight",
+  "description": "Report sales made outside your website to your ad accounts through SignalSight.",
+  "publisher": "SignalSight",
+  "website": "https://ssevt.com/",
+  "url": "https://mcp.ssevt.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Signal API key",
+      "hint": "The api_key of your Signal in SignalSight.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

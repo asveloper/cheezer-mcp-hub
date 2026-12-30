@@ -1,0 +1,12 @@
+{
+  "name": "Weav",
+  "description": "Set up a chat helper that answers your customers and look after your help center in Weav.",
+  "publisher": "Weav",
+  "website": "https://docs.weav.com/",
+  "repository": "https://github.com/dubdubdubco/weav-mcp-server",
+  "url": "https://mcp.weav.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Weav. Sign up for Weav in chat, set up your AI agent, triage conversations, and manage your Help Center."
+}

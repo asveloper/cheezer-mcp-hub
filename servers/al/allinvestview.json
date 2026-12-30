@@ -1,0 +1,12 @@
+{
+  "name": "AllInvestView",
+  "description": "Keep your portfolio in AllInvestView up to date and ask about its gains, dividends and taxes.",
+  "publisher": "AllInvestView",
+  "website": "https://www.allinvestview.com/",
+  "url": "https://www.allinvestview.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AllInvestView. Your AI reads and updates your real portfolio: brokers synced, cost basis, dividends, tax by country"
+}

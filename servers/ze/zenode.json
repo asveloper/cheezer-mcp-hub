@@ -1,0 +1,10 @@
+{
+  "name": "Zenode",
+  "description": "Find electronic parts in Zenode and ask questions about their data sheets.",
+  "publisher": "Zenode",
+  "website": "https://zenode.ai/",
+  "url": "https://api.zenode.ai/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

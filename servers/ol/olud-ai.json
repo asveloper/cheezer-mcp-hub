@@ -1,0 +1,11 @@
+{
+  "name": "olud.ai",
+  "description": "The AI hub: AI models and prices, AI projects with health scores, MCP servers and trends.",
+  "publisher": "olud.ai",
+  "website": "https://olud.ai/",
+  "repository": "https://github.com/olud-ai/olud-mcp",
+  "url": "https://olud.ai/mcp.php",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

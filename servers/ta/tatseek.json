@@ -1,0 +1,12 @@
+{
+  "name": "TatSeek",
+  "description": "Find tattoo photos, artists and studios and check inks against EU rules.",
+  "publisher": "TatSeek",
+  "website": "https://tatseek.com/developers/",
+  "repository": "https://github.com/tatseek-tattoo/tatseek-api",
+  "url": "https://tatseek.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TatSeek. Real, credited tattoo photos with artists and studios; tattoo health topics and EU ink-label checks."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Nylon",
+  "description": "Nylon: publish, schedule and validate posts on Instagram, TikTok, LinkedIn, X, YouTube, Threads, Bluesky and every other major social network, retry what failed, connect accounts and answer the inbox, with one API key.",
+  "publisher": "Ocoya",
+  "repository": "https://github.com/Ocoya/nylon-agent",
+  "url": "https://mcp.nylon.dev",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "nylon_api_key",
+      "label": "Nylon API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Outscraper",
+  "description": "Find, enrich and export business data from the web with Outscraper.",
+  "publisher": "Outscraper",
+  "website": "https://mcp.outscraper.com/",
+  "repository": "https://github.com/outscraper/outscraper-mcp-server",
+  "url": "https://api.outscraper.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 4,
+  "searchText": "Outscraper MCP. Business data, scraping, enrichment and pricing via hosted MCP or an optional Node bridge."
+}

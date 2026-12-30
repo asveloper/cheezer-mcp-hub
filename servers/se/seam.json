@@ -1,0 +1,11 @@
+{
+  "name": "Seam",
+  "description": "Search the docs of Seam, which links apps to door locks, thermostats and cameras.",
+  "publisher": "Seam",
+  "website": "https://seam.co/",
+  "url": "https://mcp.seam.co/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

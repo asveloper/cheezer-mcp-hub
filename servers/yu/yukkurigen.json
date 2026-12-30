@@ -1,0 +1,22 @@
+{
+  "name": "Yukkurigen",
+  "description": "Turn a script into a Japanese explainer video with synthetic voices.",
+  "publisher": "Yukkurigen",
+  "website": "https://yukkurigen.com/",
+  "repository": "https://github.com/yukkurigen/yukkurigen-mcp",
+  "url": "https://app.yukkurigen.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "yukkurigen_api_key",
+      "label": "Yukkurigen API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

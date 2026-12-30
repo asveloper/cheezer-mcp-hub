@@ -1,0 +1,11 @@
+{
+  "name": "SaaS Ranking",
+  "description": "Look up what software vendors publish about how they handle data, with source and date.",
+  "publisher": "SaaS Ranking",
+  "website": "https://saas-ranking.com/developers",
+  "url": "https://saas-ranking.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SaaS Ranking. What SaaS vendors publish about data handling, each result with source and date. Read-only, no key."
+}

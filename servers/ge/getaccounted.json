@@ -1,0 +1,11 @@
+{
+  "name": "GetAccountED",
+  "description": "South African accounting and tax: SARS PAYE/VAT tools, plus your GetAccountED books after sign-in.",
+  "publisher": "Getkonnekted-AI",
+  "website": "https://getaccounted.co.za/ai.html",
+  "repository": "https://github.com/Getkonnekted-AI/getaccounted-mcp",
+  "url": "https://getaccounted.co.za/api/mcp/tax",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

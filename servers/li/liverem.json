@@ -1,0 +1,10 @@
+{
+  "name": "LiveRem",
+  "description": "Compare the salaries and pay gaps of your company with the market in LiveRem.",
+  "publisher": "LiveRem",
+  "website": "https://liverem.com/",
+  "url": "https://mcp.liverem.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

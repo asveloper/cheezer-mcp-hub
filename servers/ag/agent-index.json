@@ -1,0 +1,11 @@
+{
+  "name": "Agent Index",
+  "description": "GRC & compliance directory: audit firms and GRC/security AI agents. Read-only.",
+  "publisher": "theagentindex",
+  "website": "https://theagentindex.io/",
+  "repository": "https://github.com/theagentindex/agent-index-mcp",
+  "url": "https://theagentindex.io/api/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 1
+}

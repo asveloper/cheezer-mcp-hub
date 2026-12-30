@@ -1,0 +1,11 @@
+{
+  "name": "Hospedin",
+  "description": "Look after bookings, rooms and guests of your hotel or hostel in Hospedin, from Brazil.",
+  "publisher": "Hospedin",
+  "website": "https://hospedin.com/",
+  "url": "https://mcp.hospedin.com/mcp/",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

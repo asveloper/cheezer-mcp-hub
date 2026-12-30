@@ -1,0 +1,10 @@
+{
+  "name": "Instasent",
+  "description": "Look after the customer data and the SMS and RCS campaigns of your company in Instasent.",
+  "publisher": "Instasent",
+  "website": "https://instasent.com/",
+  "url": "https://mcp.instasent.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

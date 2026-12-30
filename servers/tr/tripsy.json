@@ -1,0 +1,11 @@
+{
+  "name": "Tripsy",
+  "description": "Plan trips and manage itineraries, stays, transport, activities, expenses, and documents in Tripsy.",
+  "publisher": "Tripsy",
+  "website": "https://tripsy.help/article/97-ai-tools",
+  "repository": "https://github.com/tripsyapp/cli",
+  "url": "https://mcp.tripsy.app",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 29
+}

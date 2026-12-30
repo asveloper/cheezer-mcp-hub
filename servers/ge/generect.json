@@ -1,0 +1,13 @@
+{
+  "name": "Generect",
+  "description": "Find companies and the work emails of people there, and check that they are real.",
+  "publisher": "Generect",
+  "website": "https://generect.com/",
+  "repository": "https://github.com/generect/generect_mcp",
+  "url": "https://mcp.generect.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Generect. Company search and enrichment, work emails from name and domain, email verification for AI agents."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Threat Unknown",
+  "description": "Check code and dependencies, review security findings, prepare fix PRs, and test sandboxed apps.",
+  "publisher": "Threat Unknown",
+  "website": "https://threatunknown.com/",
+  "repository": "https://github.com/ThreatUnknown/agent-plugin",
+  "url": "https://mcp.threatunknown.com/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 1
+}

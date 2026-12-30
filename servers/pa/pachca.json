@@ -1,0 +1,12 @@
+{
+  "name": "Pachca",
+  "description": "Read and write messages, chats, threads and reminders in the team messenger Pachca.",
+  "publisher": "Pachca",
+  "website": "https://dev.pachca.com/",
+  "url": "https://mcp.pachca.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Pachca. A tool for each Pachca API method: messages, chats, threads, reminders, users and more"
+}

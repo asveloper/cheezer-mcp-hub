@@ -1,0 +1,47 @@
+{
+  "name": "Ars Inveniendi",
+  "description": "A method for research: choose the experiments that decide a question, schedule them and compare the results.",
+  "publisher": "Eidolve",
+  "repository": "https://github.com/Eidolve/ars-inveniendi",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Eidolve/ars-inveniendi",
+      "commit": "b32e55dc384df0821407524fdc829e0ddb4a5c24",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["mcp.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 159744
+  },
+  "tools": [
+    {
+      "name": "design",
+      "description": "Choose an experiment by exact worst-case additive cost, and compare with a fixed panel. Map each model name to a decision in actions. For each probe, map every model to one outcome label or a list of…",
+      "readOnly": true
+    },
+    {
+      "name": "schedule",
+      "description": "Plan a feasible parallel batch with dependencies and finite resources. Use one time unit. Supply capacity by resource and job needs by the same names. Reports a lower bound and proposed schedule…",
+      "readOnly": true
+    },
+    {
+      "name": "compare",
+      "description": "Compare matched case results by family and metric, including optional external reference. Put matched repeats in arrays in the same order. Tolerance is absolute. Positive median gain favors the…",
+      "readOnly": true
+    },
+    {
+      "name": "read_method",
+      "description": "Read a chapter of Ars Inveniendi. Start with method or zh (Chinese). Use tools for input examples and sources for the research behind the method.",
+      "readOnly": true
+    }
+  ]
+}

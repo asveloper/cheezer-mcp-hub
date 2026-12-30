@@ -1,0 +1,13 @@
+{
+  "name": "Entscheidsuche",
+  "description": "Search Swiss court decisions of all levels in German, French and Italian.",
+  "publisher": "Entscheidsuche",
+  "website": "https://entscheidsuche.ch/",
+  "repository": "https://github.com/entscheidsuche/entscheidsuche-mcp",
+  "url": "https://mcp.entscheidsuche.ch/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Entscheidsuche — Schweizer Gerichtsentscheide. Suche in Schweizer Gerichtsentscheiden aller Instanzen (Bund, Kantone) in DE/FR/IT."
+}

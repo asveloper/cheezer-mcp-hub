@@ -1,0 +1,11 @@
+{
+  "name": "DecryptAds",
+  "description": "Trace who sells ad space for whom on the web, from public files such as ads.txt, with DecryptAds.",
+  "publisher": "DecryptAds",
+  "website": "https://decryptads.com/",
+  "url": "https://mcp.decryptads.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

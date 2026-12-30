@@ -1,0 +1,10 @@
+{
+  "name": "Stackpack",
+  "description": "Keep an eye on your company's suppliers, contracts and costs in Stackpack.",
+  "publisher": "Stackpack",
+  "website": "https://stackpack.ai/",
+  "url": "https://mcp.stackpack.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

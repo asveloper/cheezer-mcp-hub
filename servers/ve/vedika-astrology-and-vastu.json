@@ -1,0 +1,11 @@
+{
+  "name": "Vedika Astrology and Vastu",
+  "description": "Hosted Vedika server: astrology calculations, readings, reports and Vastu checks.",
+  "publisher": "vedika-io",
+  "website": "https://vedika.io/",
+  "repository": "https://github.com/vedika-io/vedika-plugins",
+  "url": "https://mcp.vedika.io/mcp/apps",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 1
+}

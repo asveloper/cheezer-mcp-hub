@@ -1,0 +1,12 @@
+{
+  "name": "SEAL GxP",
+  "description": "Search FDA warning letters, recalls and inspection findings and the rules for making medicines.",
+  "publisher": "SEAL",
+  "website": "https://seal.run/",
+  "url": "https://seal.run/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "aliases": ["seal-gxp"],
+  "reviewed": true,
+  "searchText": "Seal GxP AI, FDA & EU GMP MCP. Free zero-auth GxP AI MCP (38 FDA/EU/AI tools) by Seal (https://seal.run/gxp-ai)."
+}

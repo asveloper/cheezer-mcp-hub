@@ -1,0 +1,13 @@
+{
+  "name": "Sociality.io",
+  "description": "See how your social media posts and those of your rivals do, with figures from Sociality.io.",
+  "publisher": "Sociality.io",
+  "website": "https://sociality.io/",
+  "repository": "https://github.com/socialityio/sociality-mcp",
+  "url": "https://api.sociality.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Sociality.io Social Media MCP. Social media stats and posts for your accounts and competitors, for Claude, ChatGPT and AI agents."
+}

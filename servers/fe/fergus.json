@@ -1,0 +1,11 @@
+{
+  "name": "Fergus",
+  "description": "Look up the jobs, quotes and invoices of your trade business in Fergus.",
+  "publisher": "Fergus",
+  "website": "https://fergus.com/",
+  "url": "https://mcp.fergus.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

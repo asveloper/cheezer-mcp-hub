@@ -1,0 +1,11 @@
+{
+  "name": "OsmO AI Receptionist",
+  "description": "Let an AI answer your phone, keep spam calls away and call people back.",
+  "publisher": "getosmo",
+  "website": "https://getosmo.app/",
+  "url": "https://api.getosmo.app/mcp/receptionist",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AI Receptionist & Answering Service (OsmO). AI phone receptionist and answering service: answers your calls, screens spam, calls callers back."
+}

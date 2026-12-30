@@ -1,0 +1,11 @@
+{
+  "name": "Blockaid",
+  "description": "Check crypto tokens, websites and transactions for scams with Blockaid.",
+  "publisher": "Blockaid",
+  "website": "https://blockaid.io/",
+  "url": "https://mcp.blockaid.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

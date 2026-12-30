@@ -1,0 +1,11 @@
+{
+  "name": "DocStoX",
+  "description": "Indian stock research on real NSE and BSE data: fundamentals, screens, FII flows and F&O. Read-only.",
+  "publisher": "thedocstox",
+  "website": "https://docstox.com/",
+  "repository": "https://github.com/thedocstox/Indian-Stock-Market-NSE-BSE-Data-Financials-Fundamentals-and-a-lot-more",
+  "url": "https://mcp.docstox.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 3
+}

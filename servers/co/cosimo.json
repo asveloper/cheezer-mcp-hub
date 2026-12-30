@@ -1,0 +1,10 @@
+{
+  "name": "Cosimo",
+  "description": "Search and compare goods of more than 10,000 brands with Cosimo.",
+  "publisher": "Cosimo",
+  "website": "https://cosimo.shop/",
+  "url": "https://mcp.cosimo.shop/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

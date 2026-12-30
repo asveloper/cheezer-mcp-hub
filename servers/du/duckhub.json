@@ -1,0 +1,12 @@
+{
+  "name": "DuckHub",
+  "description": "Look after the QR code menu of your restaurant in DuckHub.",
+  "publisher": "DuckHub",
+  "website": "https://docs.duck-hub.com/",
+  "repository": "https://github.com/tykhokhod-dmytro/duckhub-mcp-server",
+  "url": "https://mcp.duck-hub.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DuckHub QR Menu. Hosted MCP server to manage a restaurant menu from AI agents - 39 tools over the DuckHub API."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "OpenStory",
+  "description": "Turn a script into a multi-scene AI video and mint a library style. Connects the hosted OpenStory.",
+  "publisher": "openstory-so",
+  "repository": "https://github.com/openstory-so/skills",
+  "url": "https://openstory.so/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 3
+}

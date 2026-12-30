@@ -1,0 +1,11 @@
+{
+  "name": "Auth0",
+  "description": "Manage your Auth0 account, which signs people in to your apps.",
+  "publisher": "Okta",
+  "website": "https://auth0.com/",
+  "url": "https://mcp.auth0.com/mcp/management",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

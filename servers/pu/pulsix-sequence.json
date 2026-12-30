@@ -1,0 +1,12 @@
+{
+  "name": "Pulsix Sequence",
+  "description": "Look up the equipment, repairs and energy use of a commercial building and draft work orders.",
+  "publisher": "Pulsix",
+  "website": "https://pulsixsequence.ai/",
+  "repository": "https://github.com/Zebrix-Group/pulsix-sequence-mcp",
+  "url": "https://mcp.pulsixsequence.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pulsix Sequence. Find building equipment history, energy use and cited records. Draft work proposals for review."
+}

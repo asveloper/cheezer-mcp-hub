@@ -1,0 +1,22 @@
+{
+  "name": "Recent Funding",
+  "description": "Look up startups that just raised money, with rounds, investors, founders and sources.",
+  "publisher": "Recent Funding",
+  "website": "https://recentfunding.com/docs/",
+  "url": "https://recentfunding.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Recent Funding API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Recent Funding. Recently funded startups, rounds with source links, investors, founders and stealth startups."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zoom Phone",
+  "description": "Manage sites, users, queues and numbers of Zoom Phone.",
+  "publisher": "Zoom",
+  "website": "https://www.zoom.com/",
+  "url": "https://mcp.zoom.us/mcp/phone/streamable",
+  "category": "communication",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Zoom Phone MCP Server. Zoom Phone server for administering sites, users, queues, numbers, plans, and capabilities."
+}

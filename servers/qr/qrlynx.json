@@ -1,0 +1,10 @@
+{
+  "name": "QRLynx",
+  "description": "Make QR codes, change where they lead and see how often they are scanned, in QRLynx.",
+  "publisher": "QRLynx",
+  "website": "https://qrlynx.com/",
+  "url": "https://mcp.qrlynx.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

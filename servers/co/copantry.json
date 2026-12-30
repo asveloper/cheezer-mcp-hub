@@ -1,0 +1,11 @@
+{
+  "name": "CoPantry",
+  "description": "Your household recipes, pantry, meal plan and shopping lists.",
+  "publisher": "CoPantry",
+  "website": "https://www.copantry.com/",
+  "repository": "https://github.com/copantry/copantry-mcp",
+  "url": "https://api.copantry.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

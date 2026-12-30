@@ -1,0 +1,13 @@
+{
+  "name": "360dialog",
+  "description": "Manage WhatsApp Business channels, templates and chats on 360dialog.",
+  "publisher": "360dialog",
+  "website": "https://www.360dialog.com/",
+  "repository": "https://github.com/360Dialog-berlin/360dialog-mcp-server",
+  "url": "https://mcp.360dialog.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "360dialog. Manage WhatsApp Business accounts on 360Dialog: channels, templates, sandbox, inbox, and more."
+}

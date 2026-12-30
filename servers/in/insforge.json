@@ -1,0 +1,13 @@
+{
+  "name": "InsForge",
+  "description": "Manage databases, file storage, functions and deployments on InsForge.",
+  "publisher": "InsForge",
+  "website": "https://insforge.dev/",
+  "repository": "https://github.com/InsForge/insforge-mcp",
+  "url": "https://mcp.insforge.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "InsForge. MCP server for InsForge BaaS — database, storage, edge functions, and deployments"
+}

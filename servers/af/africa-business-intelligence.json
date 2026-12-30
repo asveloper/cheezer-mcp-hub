@@ -1,0 +1,10 @@
+{
+  "name": "Africa Business Intelligence",
+  "description": "African business intelligence by Tyms: verified tenders, markets, news, fuel, trade & capital data.",
+  "publisher": "Intelligent-Tyms",
+  "repository": "https://github.com/Intelligent-Tyms/tyms-mcp",
+  "url": "https://mi-api.tyms.ai/mcp/mi",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

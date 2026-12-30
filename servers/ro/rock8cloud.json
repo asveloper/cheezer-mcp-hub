@@ -1,0 +1,11 @@
+{
+  "name": "Rock8Cloud",
+  "description": "Host your web apps and databases in Europe on Rock8Cloud and see how they run.",
+  "publisher": "Rock8Cloud",
+  "website": "https://docs.rock8.cloud/",
+  "url": "https://app.rock8.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rock8Cloud. Deploy services, add databases, run agents, read logs, check vulnerabilities and publish pages."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MarketCode",
+  "description": "Look up UK homes and land: sales, owners, planning, energy ratings and estimated values.",
+  "publisher": "MarketCode",
+  "website": "https://marketcode.ai/",
+  "url": "https://mcp.marketcode.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MarketCode. UK property intelligence with evidence behind the numbers."
+}

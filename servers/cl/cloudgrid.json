@@ -1,0 +1,11 @@
+{
+  "name": "CloudGrid",
+  "description": "Plug apps, sites and HTML pages into CloudGrid and get a live URL, with databases and AI built in.",
+  "publisher": "CloudGrid",
+  "website": "https://docs.cloudgrid.io/",
+  "repository": "https://github.com/cloudgrid-io/skills",
+  "url": "https://mcp.cloudgrid.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

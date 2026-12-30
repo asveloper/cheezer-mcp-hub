@@ -1,0 +1,12 @@
+{
+  "name": "Steep",
+  "description": "Ask about the numbers and goals of your company, as you defined them in Steep.",
+  "publisher": "Steep",
+  "website": "https://steep.app/",
+  "repository": "https://github.com/SteepHq/steep-mcp",
+  "url": "https://mcp.steep.app/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Steep. Query metrics, targets, entities, and team data in your Steep workspace via MCP."
+}

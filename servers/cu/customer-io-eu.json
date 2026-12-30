@@ -1,0 +1,11 @@
+{
+  "name": "Customer.io EU",
+  "description": "Create segments and emails and analyze campaigns in Customer.io, for accounts in the EU.",
+  "publisher": "Customer.io",
+  "website": "https://customer.io/",
+  "url": "https://mcp-eu.customer.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

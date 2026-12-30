@@ -1,0 +1,23 @@
+{
+  "name": "LCX Liberty DEX",
+  "description": "Get swap quotes and token prices on Ethereum and similar chains from LCX.",
+  "publisher": "LCX",
+  "website": "https://dex.lcx.com/",
+  "url": "https://swap-api.lcx.com/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LCX Liberty DEX API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "LCX Liberty DEX. Best-route swap quotes, token search and USD prices across EVM chains. Read-only, never trades."
+}

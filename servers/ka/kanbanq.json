@@ -1,0 +1,11 @@
+{
+  "name": "Kanbanq",
+  "description": "Plan, move and discuss the cards on your Kanbanq boards.",
+  "publisher": "Kanbanq",
+  "website": "https://www.kanbanq.app/docs/ai-connections",
+  "repository": "https://github.com/Kanbanq/kanbanq-cursor-plugin",
+  "url": "https://mcp.kanbanq.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

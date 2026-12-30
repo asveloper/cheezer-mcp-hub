@@ -1,0 +1,14 @@
+{
+  "name": "Last9",
+  "description": "Find the cause of a fault in your apps with the logs, metrics and alerts in Last9.",
+  "publisher": "Last9",
+  "website": "https://last9.io/",
+  "repository": "https://github.com/last9/last9-mcp-server",
+  "url": "https://app.last9.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 64,
+  "searchText": "Last9 Observability. Investigate production issues with Last9 logs, metrics, traces, profiles, alerts, and dashboards."
+}

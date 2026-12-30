@@ -1,0 +1,10 @@
+{
+  "name": "Blacksmith",
+  "description": "Connect to Blacksmith. Run Proof on PRs, debug CI jobs and logs, and check caches and usage.",
+  "publisher": "useblacksmith",
+  "repository": "https://github.com/useblacksmith/blacksmith-mcp",
+  "url": "https://mcp.blacksmith.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

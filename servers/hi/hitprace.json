@@ -1,0 +1,11 @@
+{
+  "name": "HitPrace",
+  "description": "Search jobs in Czechia and look at the job market on HitPrace.",
+  "publisher": "HitPrace",
+  "website": "https://www.hitprace.cz/llms.txt",
+  "url": "https://www.hitprace.cz/api/v1/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "HitPrace. Read-only Czech job search and market snapshots."
+}

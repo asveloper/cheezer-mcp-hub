@@ -1,0 +1,10 @@
+{
+  "name": "YOLOZ",
+  "description": "Find gift cards, discount codes and event tickets in Romania on YOLOZ.",
+  "publisher": "YOLOZ",
+  "website": "https://yoloz.ro/",
+  "url": "https://mcp.yoloz.ro/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

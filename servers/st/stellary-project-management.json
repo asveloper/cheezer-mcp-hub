@@ -1,0 +1,22 @@
+{
+  "name": "Stellary Project Management",
+  "description": "Connect to Stellary projects, boards, documents, and governed agent workflows.",
+  "publisher": "Anymfah",
+  "website": "https://stellary.co/",
+  "repository": "https://github.com/Anymfah/stellary-mcp",
+  "url": "https://api.stellary.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Atmo",
+  "description": "Look up the weather forecasts Atmo makes for countries and companies. It only reads.",
+  "publisher": "Atmo",
+  "website": "https://atmo.ai/",
+  "url": "https://mcp.atmo.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

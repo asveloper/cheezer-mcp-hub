@@ -1,0 +1,13 @@
+{
+  "name": "Evendo Places",
+  "description": "Find and compare restaurants, bars and sights worldwide with Evendo.",
+  "publisher": "Evendo",
+  "website": "https://evendo.com/developers",
+  "repository": "https://github.com/evendo-ai/evendo-mcp",
+  "url": "https://mcp.evendo.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Evendo Places. Place intelligence for AI agents: find, filter and rank places worldwide with Evendo Place Score."
+}

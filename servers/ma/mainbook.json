@@ -1,0 +1,12 @@
+{
+  "name": "MainBook",
+  "description": "Turn bank statements in PDF into Excel or CSV and check that the sums are right, with MainBook.",
+  "publisher": "MainBook",
+  "website": "https://mainbook.ai/",
+  "repository": "https://github.com/human-beyond/mainbook-mcp",
+  "url": "https://mcp.mainbook.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MainBook Bank Statement Converter. Convert PDF bank statements to checked Excel, CSV or JSON with balance validation."
+}

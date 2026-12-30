@@ -1,0 +1,22 @@
+{
+  "name": "Roistat",
+  "description": "See which ads and channels bring sales to your business, in Roistat.",
+  "publisher": "Roistat",
+  "website": "https://roistat.com/",
+  "url": "https://mcp.roistat.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Roistat API key",
+      "hint": "In your Roistat profile, at cloud.roistat.com/user/profile/api.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

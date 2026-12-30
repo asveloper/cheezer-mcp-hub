@@ -1,0 +1,11 @@
+{
+  "name": "KnowDrive",
+  "description": "Private, multimodal knowledge store: hybrid search with cited, provenance-backed results.",
+  "publisher": "Recourse-Software-Inc",
+  "website": "https://knowdrive.ai/",
+  "repository": "https://github.com/Recourse-Software-Inc/knowdrive-mcp",
+  "url": "https://knowdrive.ai/api/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

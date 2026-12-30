@@ -1,0 +1,13 @@
+{
+  "name": "Sleek",
+  "description": "Describe a mobile app and get its screens as a design you can change and build from.",
+  "publisher": "Sleek",
+  "website": "https://sleek.design/agents",
+  "repository": "https://github.com/sleekdotdesign/mcp",
+  "url": "https://sleek.design/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Sleek. Design your mobile app UI with AI, then have your coding agent build the real app from it."
+}

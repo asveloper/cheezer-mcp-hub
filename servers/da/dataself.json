@@ -1,0 +1,10 @@
+{
+  "name": "DataSelf",
+  "description": "Ask about the reports and figures of your company in DataSelf.",
+  "publisher": "DataSelf",
+  "website": "https://dataself.com/",
+  "url": "https://mcp.dataself.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Plori",
+  "description": "Search X and Reddit. Generate speech and images. Render HTML scenes as MP4 videos with Plori.",
+  "publisher": "Plori",
+  "website": "https://plori.ai/",
+  "repository": "https://github.com/plori-ai/gemini-extension",
+  "url": "https://api.plori.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

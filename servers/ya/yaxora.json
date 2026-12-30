@@ -1,0 +1,10 @@
+{
+  "name": "Yaxora",
+  "description": "Connect to Yaxora ERP (OAuth 2.1 + PKCE) to inspect and operate sales, cash shifts, inventory, customers, and repair workshop orders under your exact account permissions.",
+  "publisher": "ThreefacesGroup",
+  "repository": "https://github.com/ThreefacesGroup/yaxora-gemini-extension",
+  "url": "https://mcp.yaxora.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

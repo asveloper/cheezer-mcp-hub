@@ -1,0 +1,11 @@
+{
+  "name": "ContentStudio",
+  "description": "Plan, schedule and approve social posts and read analytics across your ContentStudio workspaces.",
+  "publisher": "ContentStudio",
+  "website": "https://contentstudio.io/",
+  "repository": "https://github.com/contentstudioio/contentstudio-agent",
+  "url": "https://mcp.contentstudio.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 8
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Google Flights Search (Real-Time Fares) by mtnrabi",
+  "description": "Real-time Google Flights: one-way and round-trip fares over date ranges, with price verdicts.",
+  "publisher": "mtnrabi",
+  "website": "https://flights.flightpowers.com/",
+  "repository": "https://github.com/mtnrabi/google-flights-mcp",
+  "url": "https://flights.flightpowers.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "rapidapi_key",
+      "label": "Rapidapi key",
+      "hint": "Subscribe to the Google Flights Live API at rapidapi.com/mtnrabi/api/google-flights-live-api and copy your x-rapidapi-key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-rapidapi-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

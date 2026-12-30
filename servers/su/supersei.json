@@ -1,0 +1,10 @@
+{
+  "name": "Supersei",
+  "description": "Manage leads, calls, WhatsApp chats, meetings and campaigns in the Supersei CRM.",
+  "publisher": "Supersei",
+  "website": "https://supersei.ai/",
+  "url": "https://api.supersei.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

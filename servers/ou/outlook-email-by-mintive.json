@@ -1,0 +1,13 @@
+{
+  "name": "Outlook Email by Mintive",
+  "description": "Find messages in your Outlook mailbox and prepare answers to them through Mintive.",
+  "publisher": "Mintive",
+  "website": "https://mintmcp.com/",
+  "repository": "https://github.com/mintmcp/servers",
+  "url": "https://outlook-email.mintmcp.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "A MCP server for Outlook email that lets you search, read, and draft emails and replies."
+}

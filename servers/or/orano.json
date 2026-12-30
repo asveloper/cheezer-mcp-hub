@@ -1,0 +1,22 @@
+{
+  "name": "ORANO",
+  "description": "Agents save, analyze and act on videos and links: transcripts, research, tasks, Ori.",
+  "publisher": "manuvamp",
+  "website": "https://oranoai.com/",
+  "repository": "https://github.com/manuvamp/orano-mcp-examples",
+  "url": "https://orano-ai-backend-1037939693300.asia-southeast1.run.app/mcp/",
+  "category": "media",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "orano_api_key",
+      "label": "ORANO API Key",
+      "hint": "Your personal ORANO MCP key (orano_sk_...). Create it at oranoai.com/mcp-access.html, or let your agent request one: oranoai.com/mcp/docs.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

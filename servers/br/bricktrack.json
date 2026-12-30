@@ -1,0 +1,23 @@
+{
+  "name": "BrickTrack",
+  "description": "Follow the prices of LEGO sets and get a message when one gets cheaper or is back in stock.",
+  "publisher": "BrickTrack",
+  "website": "https://www.bricktrack.dev/",
+  "repository": "https://github.com/bricktrackdev/bricktrack-mcp",
+  "url": "https://www.bricktrack.dev/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BrickTrack API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "BrickTrack. Track LEGO set prices with a scheduled watchlist, price history and alerts."
+}

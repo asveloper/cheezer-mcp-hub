@@ -1,0 +1,10 @@
+{
+  "name": "ToDiagram",
+  "description": "Turn JSON, YAML, CSV and Mermaid into diagrams you can edit and share in ToDiagram.",
+  "publisher": "ToDiagram",
+  "website": "https://todiagram.com/",
+  "url": "https://mcp.todiagram.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

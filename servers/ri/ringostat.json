@@ -1,0 +1,11 @@
+{
+  "name": "Ringostat",
+  "description": "Look into the calls of your company and which ads they come from in Ringostat.",
+  "publisher": "Ringostat",
+  "website": "https://ringostat.com/",
+  "url": "https://mcp.ringostat.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

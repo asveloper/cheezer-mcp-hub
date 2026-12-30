@@ -1,0 +1,11 @@
+{
+  "name": "Coefficient SuperAgent",
+  "description": "Ask about your company's data and get answers with the source behind each figure.",
+  "publisher": "Coefficient",
+  "website": "https://coefficient.io/",
+  "url": "https://superagent.app.coefficient.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

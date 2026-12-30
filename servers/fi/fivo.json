@@ -1,0 +1,10 @@
+{
+  "name": "Fivo",
+  "description": "Your work memory: meetings, reports, tasks and connected tools in one knowledge graph.",
+  "publisher": "Fintum",
+  "repository": "https://github.com/Fintum/fivo-plugin",
+  "url": "https://core.fivo.ai/mcp/v1",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

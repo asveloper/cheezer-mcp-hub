@@ -1,0 +1,11 @@
+{
+  "name": "SendHQ",
+  "description": "Send and receive email from your verified domains; manage domains, templates and deliverability.",
+  "publisher": "barotdhrumil21",
+  "website": "https://sendhq.cc/",
+  "repository": "https://github.com/barotdhrumil21/sendhq-gemini-extension",
+  "url": "https://mcp.sendhq.cc/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

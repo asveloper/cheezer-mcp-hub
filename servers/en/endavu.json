@@ -1,0 +1,10 @@
+{
+  "name": "Endavu",
+  "description": "See your shares and funds and set price alerts at Endavu, a place to invest in Denmark.",
+  "publisher": "Endavu",
+  "website": "https://endavu.com/",
+  "url": "https://mcp.endavu.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

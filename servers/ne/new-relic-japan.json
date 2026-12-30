@@ -1,0 +1,12 @@
+{
+  "name": "New Relic Japan",
+  "description": "Query metrics, logs and traces and look into alerts in New Relic, for accounts in Japan.",
+  "publisher": "New Relic",
+  "website": "https://newrelic.com/",
+  "url": "https://mcp.jp.newrelic.com/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "monitoring, observability"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Kaldrix",
+  "description": "Model buildings in 2D and 3D, price them from your own price lists, and run offers, contracts, schedules, site logs and invoices for your construction projects in Kaldrix.",
+  "publisher": "soft-yoo",
+  "repository": "https://github.com/soft-yoo/kaldrix-mcp-plugins",
+  "url": "https://api.kaldrix.pl/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

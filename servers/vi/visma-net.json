@@ -1,0 +1,11 @@
+{
+  "name": "Visma Net",
+  "description": "Work with the accounts, invoices and orders of your company in Visma Net, from Norway.",
+  "publisher": "Visma",
+  "website": "https://visma.net/",
+  "url": "https://mcp.finance.visma.net/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

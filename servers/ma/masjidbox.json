@@ -1,0 +1,13 @@
+{
+  "name": "Masjidbox",
+  "description": "Find mosques with their prayer times, Friday prayer and donation campaigns.",
+  "publisher": "Masjidbox",
+  "website": "https://masjidbox.com/",
+  "repository": "https://github.com/masjidbox/mcp",
+  "url": "https://mcp.masjidbox.com/public",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Masjidbox. Find mosques (masjids) by name, town or nearby: prayer times, Friday prayer, donation campaigns."
+}

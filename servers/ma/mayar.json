@@ -1,0 +1,22 @@
+{
+  "name": "Mayar",
+  "description": "Manage invoices, payment links, products and payments in the Indonesian service Mayar.",
+  "publisher": "Mayar",
+  "website": "https://mayar.id/",
+  "repository": "https://github.com/mayarid/mayar-agent-plugin",
+  "url": "https://mcp.mayar.id/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Mayar API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Mayar. Mayar payments (Indonesia): invoices, payment links, products, customers, transactions and QRIS."
+}

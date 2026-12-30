@@ -1,0 +1,22 @@
+{
+  "name": "RunComfy",
+  "description": "RunComfy: ComfyUI deployments, hosted models, LoRA training. 31 tools.",
+  "publisher": "RunComfy",
+  "website": "https://www.runcomfy.com/",
+  "repository": "https://github.com/runcomfy-com/runcomfy-gemini",
+  "url": "https://mcp.runcomfy.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

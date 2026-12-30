@@ -1,0 +1,11 @@
+{
+  "name": "Check Point",
+  "description": "Work with your company's security products in the Check Point Infinity Portal.",
+  "publisher": "Check Point",
+  "website": "https://www.checkpoint.com/",
+  "url": "https://cloudinfra-gw.portal.checkpoint.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

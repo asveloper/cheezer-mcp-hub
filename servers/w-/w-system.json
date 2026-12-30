@@ -1,0 +1,12 @@
+{
+  "name": "W System",
+  "description": "Check e-invoices, VAT numbers and companies in the EU and create XRechnung invoices.",
+  "publisher": "W System",
+  "website": "https://wsystem.dev/",
+  "repository": "https://github.com/wsystemdev/eu-business-data-mcp",
+  "url": "https://api.wsystem.dev/mcp/",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "EU e-invoicing and business checks (EN 16931, Peppol, VAT, sanctions). EN 16931/XRechnung e-invoice validate+create, Peppol routing, EU VAT/EORI, sanctions, KYB. Free tier"
+}

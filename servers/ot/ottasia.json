@@ -1,0 +1,12 @@
+{
+  "name": "OTTASIA",
+  "description": "See where to watch films and series in 30 streaming markets of Asia and the Middle East.",
+  "publisher": "OTTASIA",
+  "website": "https://ottasia.com/",
+  "repository": "https://github.com/AIweather-Anurag/ottasia-mcp-server",
+  "url": "https://ottasia.com/api/mcp/sse",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OTTASIA: Where to Watch Asia. Where to watch X in Y? 30 Asian and Middle Eastern streaming markets, for any AI assistant."
+}

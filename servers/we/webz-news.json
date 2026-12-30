@@ -1,0 +1,10 @@
+{
+  "name": "Webz News",
+  "description": "Search news articles in Webz.io's data by topic, country and date.",
+  "publisher": "Webhose",
+  "repository": "https://github.com/Webhose/webz-news-search",
+  "url": "https://news-mcp.webz.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 3
+}

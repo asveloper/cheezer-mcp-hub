@@ -1,0 +1,338 @@
+{
+  "name": "Coda by vish288",
+  "description": "Read and change docs, pages, tables and rows in Coda, and run its automations.",
+  "publisher": "vish288",
+  "repository": "https://github.com/vish288/mcp-coda",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "coda_api_token",
+      "label": "Coda API token",
+      "hint": "At coda.io/account, under API settings.",
+      "secret": true,
+      "in": "env",
+      "variable": "CODA_API_TOKEN"
+    }
+  ],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-coda",
+      "version": "0.17.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-coda",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 69677056
+  },
+  "tools": [
+    {
+      "name": "coda_whoami",
+      "title": "Coda Whoami",
+      "description": "Get information about the current API token owner. Returns the user's name, email, and token scopes. Use this to verify that the API token is valid and has the expected permissions. If this returns…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_resolve_browser_link",
+      "title": "Coda Resolve Browser Link",
+      "description": "Resolve a Coda browser URL to API resource IDs. Converts a browser URL (e.g. from the address bar or a shared link) into API-compatible IDs for the doc, page, table, row, or column it points to. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_mutation_status",
+      "title": "Coda Get Mutation Status",
+      "description": "Check the status of an asynchronous mutation (write operation). Coda write operations return 202 with a requestId. Use this tool to poll whether the mutation has completed, is still processing, or…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_doc_analytics",
+      "title": "Coda List Doc Analytics",
+      "description": "List analytics data for docs (views, copies, likes, sessions). Returns usage metrics for docs over the specified date range. Includes total views, unique views, copies, and other engagement metrics…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_doc_analytics_summary",
+      "title": "Coda Get Doc Analytics Summary",
+      "description": "Get aggregated analytics summary across all docs. Returns total views, unique viewers, copies, and other metrics summed across all accessible docs. Use this for a high-level overview — use…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_page_analytics",
+      "title": "Coda List Page Analytics",
+      "description": "List analytics data for pages within a doc. Returns per-page usage metrics (views, unique views) for the specified doc. Only available to doc owners. Useful for understanding which pages get the most…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_pack_analytics",
+      "title": "Coda List Pack Analytics",
+      "description": "List analytics data for Coda packs. Returns usage metrics for packs including install counts, doc usage, and formula invocations. Only available to pack makers for their own packs.",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_pack_analytics_summary",
+      "title": "Coda Get Pack Analytics Summary",
+      "description": "Get aggregated analytics summary for packs. Returns total installs, doc usage, and formula invocations summed across packs. Only available to pack makers.",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_pack_formula_analytics",
+      "title": "Coda List Pack Formula Analytics",
+      "description": "List analytics data for individual formulas within a pack. Returns per-formula invocation counts, error rates, and execution times. Only available to the pack maker.",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_analytics_updated",
+      "title": "Coda Get Analytics Updated",
+      "description": "Get the timestamp of when analytics data was last updated. Returns a timestamp indicating the freshness of analytics data. Analytics are not real-time — they are typically updated every few hours…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_docs",
+      "title": "Coda List Docs",
+      "description": "List Coda docs accessible to the current API token. Returns doc metadata including name, owner, folder, and timestamps. Does NOT return page content or table data — use coda_list_pages or…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_doc",
+      "title": "Coda Get Doc",
+      "description": "Get metadata for a single Coda doc by ID. Returns name, owner email, folder, created/updated timestamps, and doc size. Does NOT return page content or table data — use coda_list_pages or…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_create_doc",
+      "title": "Coda Create Doc",
+      "description": "Create a new Coda doc. Creates a blank doc or a copy of an existing doc. Returns the new doc's ID, name, and browser URL. The doc is created in the specified folder, or the user's root if no folder…"
+    },
+    {
+      "name": "coda_update_doc",
+      "title": "Coda Update Doc",
+      "description": "Update metadata for an existing Coda doc. Updates the doc's title and/or icon. Does NOT update page content — use coda_update_page for that. Returns the updated doc metadata. This is an idempotent…"
+    },
+    {
+      "name": "coda_delete_doc",
+      "title": "Coda Delete Doc",
+      "description": "Permanently delete a Coda doc. This is irreversible — the doc and all its pages, tables, and data will be permanently removed. Verify the doc name with coda_get_doc before calling this. Returns a…"
+    },
+    {
+      "name": "coda_list_folders",
+      "title": "Coda List Folders",
+      "description": "List folders accessible to the current API token, one page at a time. Returns folder metadata (name, ID, parent folder) with pagination — the API defaults to 25 per page, so pass cursor to fetch the…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_folder",
+      "title": "Coda Get Folder",
+      "description": "Get metadata for a single folder. Returns the folder's name, ID, parent folder, and child items. Use coda_list_folders to discover available folders first.",
+      "readOnly": true
+    },
+    {
+      "name": "coda_create_folder",
+      "title": "Coda Create Folder",
+      "description": "Create a new folder in a Coda workspace. Creates a folder in the specified workspace. Returns the new folder's ID and metadata. Use the folder ID when creating docs with coda_create_doc to organize…"
+    },
+    {
+      "name": "coda_update_folder",
+      "title": "Coda Update Folder",
+      "description": "Update a folder's name. Renames the specified folder. Returns the updated folder metadata. This is an idempotent operation."
+    },
+    {
+      "name": "coda_delete_folder",
+      "title": "Coda Delete Folder",
+      "description": "Delete a folder from the Coda workspace. Returns confirmation with folder_id. Permanently removes the folder. Docs inside the folder may be moved to the root level or deleted depending on Coda's…"
+    },
+    {
+      "name": "coda_trigger_automation",
+      "title": "Coda Trigger Automation",
+      "description": "Trigger a Coda automation rule. Fires the specified automation rule, optionally passing a JSON payload. The automation must have an API-triggerable event type. The payload schema depends on the…"
+    },
+    {
+      "name": "coda_list_formulas",
+      "title": "Coda List Formulas",
+      "description": "List all named formulas in a Coda doc. Returns formula metadata including name, ID, and value. Named formulas are doc-level computed values (not column formulas). Use coda_get_formula to get a…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_formula",
+      "title": "Coda Get Formula",
+      "description": "Get the current value of a named formula in a Coda doc. Returns the formula's name, ID, type, current value, and whether it has an error. The value is computed by Coda and reflects the latest state…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_controls",
+      "title": "Coda List Controls",
+      "description": "List all controls (sliders, select lists, date pickers, etc.) in a Coda doc. Returns control metadata including name, ID, type, and current value. Controls are interactive UI elements on pages. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_control",
+      "title": "Coda Get Control",
+      "description": "Get the current value of a control in a Coda doc. Returns the control's name, ID, type, and current value. Controls include sliders, select lists, date pickers, text inputs, and buttons. The value…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_categories",
+      "title": "Coda List Categories",
+      "description": "List all available publishing categories in Coda. Returns the categories that can be used when publishing a doc to the Coda gallery. Each category has a name and ID. Use these category IDs with…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_publish_doc",
+      "title": "Coda Publish Doc",
+      "description": "Publish a Coda doc to make it publicly accessible. Publishes the doc with optional gallery listing and URL slug. Publishing alone makes the doc public by link; setting discoverable=True is a…"
+    },
+    {
+      "name": "coda_unpublish_doc",
+      "title": "Coda Unpublish Doc",
+      "description": "Unpublish a Coda doc, removing public access. Returns confirmation with doc_id. Reverts a previously published doc to private. The public URL will stop working. This is reversible — you can publish…"
+    },
+    {
+      "name": "coda_list_pages",
+      "title": "Coda List Pages",
+      "description": "List all pages in a Coda doc. Returns page metadata including name, ID, parent page, and icon. Pages are returned in their tree order. Does NOT return page content — use coda_get_page_content for…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_page",
+      "title": "Coda Get Page",
+      "description": "Get metadata for a single page in a Coda doc. Returns the page's name, ID, parent, subtitle, icon, and image. Does NOT return the page's text content — use coda_get_page_content for that. Page names…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_create_page",
+      "title": "Coda Create Page",
+      "description": "Create a new page in a Coda doc. Creates a page with optional initial content. Returns the new page's ID and metadata. The page is created at the top level unless parent_page_id is specified. Content…"
+    },
+    {
+      "name": "coda_update_page",
+      "title": "Coda Update Page",
+      "description": "Update a page's name, subtitle, or content in a Coda doc. Updates page metadata and/or content. When updating content, 'replace' mode overwrites the entire page while 'append' adds to the end. There…"
+    },
+    {
+      "name": "coda_delete_page",
+      "title": "Coda Delete Page",
+      "description": "Permanently delete a page from a Coda doc. This is irreversible — the page and all its content will be removed. Child pages are reparented to the deleted page's parent. Verify the page name with…"
+    },
+    {
+      "name": "coda_get_page_content",
+      "title": "Coda Get Page Content",
+      "description": "Get the text content of a page in a Coda doc. Returns the page's content in the specified format (HTML or markdown). Markdown output may be lossy for complex Coda content (embedded objects, pack…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_delete_page_content",
+      "title": "Coda Delete Page Content",
+      "description": "Delete all content from a page, leaving it blank. Removes the page's text content but does NOT delete the page itself. The page remains in the doc with its name and metadata intact. This is…"
+    },
+    {
+      "name": "coda_export_page",
+      "title": "Coda Export Page",
+      "description": "Export a page's content, initiating an async export if needed. Starts an export job and returns the export status. For small pages, the content may be returned immediately. For large pages, call…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_export_status",
+      "title": "Coda Get Export Status",
+      "description": "Check a page export started by coda_export_page. Pass the id from coda_export_page as request_id. status is inProgress, failed or complete. When complete, downloadLink holds the exported file; the…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_sharing_metadata",
+      "title": "Coda Get Sharing Metadata",
+      "description": "Get sharing metadata for a Coda doc. Returns whether the doc can be shared, copied, or has sharing restrictions. This is metadata about the doc's sharing configuration, not the list of who has access…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_permissions",
+      "title": "Coda List Permissions",
+      "description": "List all permission entries (ACL) for a Coda doc. Returns who has access to the doc and their access level (read, write, etc.). Each entry includes the principal (user or group) and their permission…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_add_permission",
+      "title": "Coda Add Permission",
+      "description": "Add a permission entry to a Coda doc. Grants access to a user by email or to an entire domain. Specify either principal_email or principal_domain (not both). The access level controls what the…"
+    },
+    {
+      "name": "coda_delete_permission",
+      "title": "Coda Delete Permission",
+      "description": "Remove a permission entry from a Coda doc. Revokes the specified permission. The principal will lose access to the doc unless they have access through another permission (e.g. domain-level). Get the…"
+    },
+    {
+      "name": "coda_search_principals",
+      "title": "Coda Search Principals",
+      "description": "Search for users and groups that can be added to a doc's permissions. Returns matching principals (users and groups) based on the query string. Use this to look up a user's email or find groups…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_acl_settings",
+      "title": "Coda Get Acl Settings",
+      "description": "Get the ACL settings for a Coda doc. Returns doc-level access control settings such as whether the doc allows copying, whether editors can change permissions, and the default access mode. These are…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_rows",
+      "title": "Coda List Rows",
+      "description": "List rows in a Coda table with optional filtering and sorting. Returns row data with column values. By default uses column names (not IDs) for readability. Use the query parameter to filter rows by…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_row",
+      "title": "Coda Get Row",
+      "description": "Get a single row from a Coda table by ID or display column value. Returns all column values for the specified row. Use this when you have a specific row ID or know the display column value. For…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_insert_rows",
+      "title": "Coda Insert Rows",
+      "description": "Insert one or more rows into a Coda table, with optional upsert. Inserts up to 500 rows per call. Use column names (not IDs) in the cells. With key_columns, matching rows are updated (upsert) instead…"
+    },
+    {
+      "name": "coda_update_row",
+      "title": "Coda Update Row",
+      "description": "Update a single row in a Coda table. Updates specific column values for one row. Only the specified columns are changed — other columns are left unchanged. Use column names (not IDs). For bulk…"
+    },
+    {
+      "name": "coda_delete_row",
+      "title": "Coda Delete Row",
+      "description": "Delete a single row from a Coda table. Permanently removes the row. This is irreversible. Verify the row with coda_get_row before deleting. For bulk deletion, use coda_delete_rows with a list of row…"
+    },
+    {
+      "name": "coda_delete_rows",
+      "title": "Coda Delete Rows",
+      "description": "Delete multiple rows from a Coda table in a single call. Permanently removes all specified rows. This is irreversible. List the rows first with coda_list_rows to get their IDs. Returns a requestId…"
+    },
+    {
+      "name": "coda_push_button",
+      "title": "Coda Push Button",
+      "description": "Push a button in a Coda table row. Triggers the button's configured action (e.g. run automation, modify row). The button must be in a Button-type column. The effect depends on the button's…"
+    },
+    {
+      "name": "coda_list_tables",
+      "title": "Coda List Tables",
+      "description": "List all tables and views in a Coda doc. Returns table metadata including name, ID, type (table or view), row count, and parent page. Does NOT return row data — use coda_list_rows for that. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_table",
+      "title": "Coda Get Table",
+      "description": "Get metadata for a single table or view in a Coda doc. Returns the table's name, ID, type, row count, parent page, and sort/filter info. Does NOT return row data or column definitions — use…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_list_columns",
+      "title": "Coda List Columns",
+      "description": "List all columns in a Coda table. Returns column metadata including name, ID, type (text, number, date, etc.), and configuration. Column IDs are internal identifiers — use column names when working…",
+      "readOnly": true
+    },
+    {
+      "name": "coda_get_column",
+      "title": "Coda Get Column",
+      "description": "Get metadata for a single column in a Coda table. Returns the column's name, ID, type, format, and configuration details. Use this to check a specific column's type before writing data to it. For the…",
+      "readOnly": true
+    }
+  ]
+}

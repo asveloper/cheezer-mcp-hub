@@ -1,0 +1,12 @@
+{
+  "name": "Thmenu",
+  "description": "Look up menus of restaurants on Thmenu, order or book a table, or work on your own menu.",
+  "publisher": "Thmenu",
+  "website": "https://thmenu.com/",
+  "repository": "https://github.com/kerimsaglam/thmenu-mcp",
+  "url": "https://mcp.thmenu.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Thmenu. Restaurant menus, carts, reservations and owner drafts for AI agents (Thmenu MCP)."
+}

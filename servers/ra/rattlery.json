@@ -1,0 +1,11 @@
+{
+  "name": "Rattlery",
+  "description": "Search packages for the programming language Rattle and read their contracts and readmes.",
+  "publisher": "Rattlery",
+  "website": "https://rattlery.dev/",
+  "url": "https://api.rattlery.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Rattlery: Rattle Package Registry. Search packages for Rattle, Anthropic's proved programming language. Read contracts and readmes."
+}

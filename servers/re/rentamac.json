@@ -1,0 +1,11 @@
+{
+  "name": "Rentamac",
+  "description": "Rent and manage Macs in the cloud to build iOS apps with Rentamac.",
+  "publisher": "Rentamac",
+  "website": "https://portal.rentamac.io/dashboard/ai-agents",
+  "url": "https://api.rentamac.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rentamac. Rent and manage dedicated Apple Silicon Macs for iOS builds and CI/CD from your AI agent."
+}

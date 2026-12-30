@@ -1,0 +1,11 @@
+{
+  "name": "Souq",
+  "description": "Saudi marketplace: stores (Jarir, eXtra), classifieds, restaurant menus, hotels. Arabic-first.",
+  "publisher": "alkhadraa02",
+  "website": "https://mosaiden.com/ai-connect",
+  "repository": "https://github.com/alkhadraa02/mosaiden-souq-mcp",
+  "url": "https://mosaiden.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

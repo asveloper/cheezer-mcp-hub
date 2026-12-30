@@ -1,0 +1,10 @@
+{
+  "name": "Quotr",
+  "description": "See the material lists and cost estimates of your building projects in Quotr.",
+  "publisher": "Quotr",
+  "website": "https://quotr.ai/",
+  "url": "https://mcp.quotr.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

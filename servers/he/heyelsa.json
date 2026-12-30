@@ -1,0 +1,11 @@
+{
+  "name": "HeyElsa",
+  "description": "See your crypto coins, positions and latest trades in HeyElsa.",
+  "publisher": "HeyElsa",
+  "website": "https://heyelsa.ai/",
+  "url": "https://mcp.heyelsa.ai/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

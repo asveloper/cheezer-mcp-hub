@@ -1,0 +1,10 @@
+{
+  "name": "ExtendLM",
+  "description": "Read the notebooks, sources, notes and prompts you keep in NotebookLM through the extension ExtendLM.",
+  "publisher": "ExtendLM",
+  "website": "https://extendlm.com/",
+  "url": "https://mcp.extendlm.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

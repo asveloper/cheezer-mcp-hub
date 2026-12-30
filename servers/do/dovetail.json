@@ -1,0 +1,11 @@
+{
+  "name": "Dovetail",
+  "description": "Search customer interviews, feedback and research in Dovetail for evidence.",
+  "publisher": "Dovetail",
+  "website": "https://dovetail.com/",
+  "url": "https://dovetail.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

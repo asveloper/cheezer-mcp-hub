@@ -1,0 +1,12 @@
+{
+  "name": "PlanningLedger",
+  "description": "Search planning applications, decisions and appeals in the UK with PlanningLedger.",
+  "publisher": "PlanningLedger",
+  "website": "https://mcp.planningledger.com/",
+  "repository": "https://github.com/ifor/planningledger-mcp",
+  "url": "https://mcp.planningledger.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "PlanningLedger. Search UK planning applications, appeals, Local Plan policies, guidance and site constraints."
+}

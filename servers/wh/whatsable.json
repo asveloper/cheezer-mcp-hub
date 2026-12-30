@@ -1,0 +1,12 @@
+{
+  "name": "Whatsable",
+  "description": "Answer WhatsApp and Instagram messages and write to many customers at once with Whatsable.",
+  "publisher": "Whatsable",
+  "website": "https://whatsable.app/",
+  "repository": "https://github.com/Chat-Mago/whatsapp-mcp",
+  "url": "https://api.whatsable.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WhatsApp & Instagram by Whatsable. Reply to WhatsApp and Instagram DMs, send WhatsApp templates and broadcasts, manage AI agents."
+}

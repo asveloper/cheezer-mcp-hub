@@ -1,0 +1,22 @@
+{
+  "name": "Sematext EU",
+  "description": "Look through the logs, metrics and alerts of a Sematext account that is kept in the EU.",
+  "publisher": "Sematext",
+  "website": "https://sematext.com/",
+  "url": "https://mcp.eu.sematext.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Sematext Cloud API key",
+      "hint": "In Sematext Cloud under Settings, API.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "apiKey {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

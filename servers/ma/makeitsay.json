@@ -1,0 +1,22 @@
+{
+  "name": "MakeItSay",
+  "description": "Change the words in a screenshot or photo and keep the original font and layout.",
+  "publisher": "MakeItSay",
+  "website": "https://makeitsay.com/",
+  "repository": "https://github.com/makeitsay/makeitsay-mcp",
+  "url": "https://makeitsay.com/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "makeitsay_api_key",
+      "label": "Makeitsay API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

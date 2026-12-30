@@ -1,0 +1,11 @@
+{
+  "name": "AY Listicle",
+  "description": "Find listicles with open spots, request a spot, propose swaps and answer requests on AY Listicle.",
+  "publisher": "tahalatif-cmd",
+  "website": "https://www.aylistcle.com/",
+  "repository": "https://github.com/tahalatif-cmd/aylistcle-mcp",
+  "url": "https://www.aylistcle.com/api/mcp/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

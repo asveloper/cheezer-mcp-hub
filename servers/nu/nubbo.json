@@ -1,0 +1,11 @@
+{
+  "name": "Nubbo",
+  "description": "Manage files and buckets in your object storage.",
+  "publisher": "Nubbo",
+  "website": "https://nubbo.app/",
+  "repository": "https://github.com/nubbo-app/nubbo-mcp",
+  "url": "https://api.nubbo.app/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Philips Hue",
+  "description": "Control the Philips Hue lights in your home from the chat.",
+  "publisher": "Signify",
+  "website": "https://meethue.com/",
+  "url": "https://mcp.meethue.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

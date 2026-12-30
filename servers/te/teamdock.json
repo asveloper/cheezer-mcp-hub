@@ -1,0 +1,10 @@
+{
+  "name": "Teamdock",
+  "description": "Work with the orders, products, tickets and plans of your company in Teamdock, hosted in Germany.",
+  "publisher": "Teamdock",
+  "website": "https://teamdock.ai/",
+  "url": "https://teamdock.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

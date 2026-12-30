@@ -1,0 +1,12 @@
+{
+  "name": "Soundza",
+  "description": "Find free sound effects, music and samples that you may use in your own work.",
+  "publisher": "Soundza",
+  "website": "https://soundza.com/developers",
+  "repository": "https://github.com/soundza/soundza-mcp",
+  "url": "https://mcp.soundza.com/mcp/oauth",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Soundza. Free sound effects, music and samples, no attribution. AI SFX and music, vocal remover, mastering."
+}

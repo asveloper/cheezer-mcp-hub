@@ -1,0 +1,11 @@
+{
+  "name": "Okhantu",
+  "description": "Get supplier quotes, public tenders and business funding in South Africa.",
+  "publisher": "Okhantu",
+  "website": "https://www.okhantu.co.za/",
+  "url": "https://mcp.okhantu.co.za/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Okhantu. South African supplier quotes, public tenders, business funding and business calculators."
+}

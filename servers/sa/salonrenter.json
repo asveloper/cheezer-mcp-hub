@@ -1,0 +1,12 @@
+{
+  "name": "SalonRenter",
+  "description": "Find a chair, booth or suite to rent in a U.S. hair or beauty salon and book a tour.",
+  "publisher": "SalonRenter",
+  "website": "https://salonrenter.com/",
+  "url": "https://salonrenter.com/api/mcp/mcp/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SalonRenter for Muse. Search live salon suites and booths for rent near you, check tour times, and book a tour."
+}

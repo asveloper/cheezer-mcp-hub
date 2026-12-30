@@ -1,0 +1,41 @@
+{
+  "name": "ADK docs by derailed-dash",
+  "description": "Read the current documentation of Google's Agent Development Kit (ADK).",
+  "publisher": "derailed-dash",
+  "repository": "https://github.com/derailed-dash/adk-docs-ext",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 22,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcpdoc",
+      "version": "0.0.10",
+      "before": "2026-12-30T00:00:00.000Z",
+      "with": ["mcp<2"]
+    },
+    "command": "mcpdoc",
+    "args": [
+      "--urls",
+      "https://adk.dev/llms.txt",
+      "--allowed-domains",
+      "*",
+      "--follow-redirects",
+      "--transport",
+      "stdio"
+    ],
+    "env": {},
+    "lives": false,
+    "bytes": 44908544
+  },
+  "tools": [
+    {
+      "name": "list_doc_sources",
+      "description": "List all available documentation sources. This is the first tool you should call in the documentation workflow. It provides URLs to llms.txt files or local file paths that the user has made…"
+    },
+    {
+      "name": "fetch_docs",
+      "description": "Fetch and parse documentation from a given URL or local file. Use this tool after list_doc_sources to: 1. First fetch the llms.txt file from a documentation source 2. Analyze the URLs listed in the…"
+    }
+  ]
+}

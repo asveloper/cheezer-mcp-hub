@@ -1,0 +1,11 @@
+{
+  "name": "Adrenaline List",
+  "description": "Search adventures such as rafting or skydiving worldwide by place and season.",
+  "publisher": "Adrenaline List",
+  "website": "https://www.adrenalinelist.com/",
+  "url": "https://mcp.adrenalinelist.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Adrenaline List. Search published adrenaline adventures worldwide by destination, category, rating and season."
+}

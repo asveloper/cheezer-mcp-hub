@@ -1,0 +1,12 @@
+{
+  "name": "Helium Student Planner",
+  "description": "See what homework is due and your grades, and bring in a course plan, in Helium.",
+  "publisher": "Helium",
+  "website": "https://www.heliumedu.com/",
+  "repository": "https://github.com/inertlabs/connector",
+  "url": "https://mcp.heliumedu.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Helium - Student Planner. Import a term from syllabi into Helium, a free student planner, and ask about what's due and grades."
+}

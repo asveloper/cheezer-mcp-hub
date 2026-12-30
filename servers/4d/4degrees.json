@@ -1,0 +1,11 @@
+{
+  "name": "4Degrees",
+  "description": "Look up and update the people, companies and deals your team knows in the CRM 4Degrees.",
+  "publisher": "4Degrees",
+  "website": "https://4degrees.ai/",
+  "url": "https://mcp.4degrees.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

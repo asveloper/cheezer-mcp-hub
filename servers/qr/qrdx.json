@@ -1,0 +1,23 @@
+{
+  "name": "QRdx",
+  "description": "QR codes and barcodes that scan: styled designs with a scan check, plus Wi-Fi and payment codes.",
+  "publisher": "QRdx",
+  "website": "https://qrdx.dev/",
+  "repository": "https://github.com/qrdxinc/qrdx",
+  "url": "https://mcp.qrdx.dev/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "A QRdx API key, only to save themes and barcodes to your workspace, make AI QR art on its monthly AI art images or use a logo you uploaded: with it the server also lists save_template.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 50
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TaskLite",
+  "description": "tasklite.net: hosted backend, REST API and admin for apps built by AI agents.",
+  "publisher": "tasklite-net",
+  "website": "https://tasklite.net/docs",
+  "repository": "https://github.com/tasklite-net/tasklite-mcp",
+  "url": "https://mcp.tasklite.net/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

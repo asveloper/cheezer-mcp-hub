@@ -1,0 +1,11 @@
+{
+  "name": "AutoScout24 Switzerland",
+  "description": "Find new and used cars for sale in Switzerland on AutoScout24.",
+  "publisher": "SMG Swiss Marketplace Group",
+  "website": "https://autoscout24.ch/",
+  "url": "https://mcp.autoscout24.ch/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

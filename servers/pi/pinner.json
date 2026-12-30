@@ -1,0 +1,10 @@
+{
+  "name": "Pinner",
+  "description": "Store files and host websites on a network without one owner through Pinner.",
+  "publisher": "Pinner",
+  "website": "https://pinner.xyz/",
+  "url": "https://mcp.pinner.xyz/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

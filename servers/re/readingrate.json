@@ -1,0 +1,11 @@
+{
+  "name": "ReadingRate",
+  "description": "Book difficulty, reading times and ranked lists, plus your reading log, quotes and clubs.",
+  "publisher": "simonsbookclub",
+  "website": "https://readingrate.com/",
+  "repository": "https://github.com/simonsbookclub/readingrate-plugin",
+  "url": "https://mcp.readingrate.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Pursuit",
+  "description": "Find U.S. public sector buyers and tenders early, with budgets and contacts.",
+  "publisher": "Pursuit",
+  "website": "https://pursuit.us/",
+  "url": "https://api.pursuit.us/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

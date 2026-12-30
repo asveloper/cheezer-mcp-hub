@@ -1,0 +1,19 @@
+{
+  "name": "BestPrice",
+  "description": "Read-only Greek shopping decisions, search, offers, price history, deal checks, and basket plans.",
+  "publisher": "TheBestCo",
+  "website": "https://www.bestprice.gr/",
+  "repository": "https://github.com/TheBestCo/bestprice-mcp",
+  "url": "https://mcp.bestprice.gr/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 9,
+  "includeTools": [
+    "get_shopping_decision",
+    "search_products",
+    "compare_offers",
+    "get_price_history",
+    "optimize_basket",
+    "check_deal"
+  ]
+}

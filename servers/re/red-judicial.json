@@ -1,0 +1,10 @@
+{
+  "name": "Red Judicial",
+  "description": "Search rulings of Chile's Supreme Court and Chilean laws, with links to the source.",
+  "publisher": "nicobarriga",
+  "repository": "https://github.com/nicobarriga/gemini-cli-extension-redjudicial",
+  "url": "https://ia.redjudicial.cl/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

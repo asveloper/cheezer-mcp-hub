@@ -1,0 +1,12 @@
+{
+  "name": "Liner",
+  "description": "Search the web and scholarly papers and get researched answers with sources from Liner.",
+  "publisher": "Liner",
+  "website": "https://liner.com/",
+  "url": "https://platform.liner.com/api/v1/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Liner Search & Research. Real-time web and scholarly search with cited answers and multi-step deep research."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Trading Agent Data",
+  "description": "Balance sheets, income statements and annual reports from official registers, SEC, EDINET and DART.",
+  "publisher": "Wei-LienWU",
+  "website": "https://www.tradingagentapp.com/",
+  "repository": "https://github.com/Wei-LienWU/pit-fundamentals-mcp",
+  "url": "https://www.tradingagentapp.com/api/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

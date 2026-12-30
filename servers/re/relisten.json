@@ -1,0 +1,10 @@
+{
+  "name": "Relisten",
+  "description": "Find recordings of live concerts by band, year or song and read reviews on Relisten.",
+  "publisher": "Relisten",
+  "website": "https://relisten.net/",
+  "url": "https://mcp.relisten.net/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

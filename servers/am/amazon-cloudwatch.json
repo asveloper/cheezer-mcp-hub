@@ -1,0 +1,139 @@
+{
+  "name": "Amazon CloudWatch",
+  "description": "Find out what is wrong on AWS from CloudWatch's metrics, alarms and logs.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "Access key ID",
+      "hint": "Of a user with only the rights this needs, in the AWS console under IAM.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "Secret access key",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_session_token",
+      "label": "Session token",
+      "hint": "Only for temporary keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_SESSION_TOKEN"
+    },
+    {
+      "id": "aws_default_region",
+      "label": "Region",
+      "hint": "Such as eu-central-1.",
+      "secret": false,
+      "in": "env",
+      "variable": "AWS_DEFAULT_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.cloudwatch-mcp-server",
+      "version": "0.3.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.cloudwatch-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 351162368
+  },
+  "tools": [
+    {
+      "name": "describe_log_groups",
+      "description": "Lists AWS CloudWatch log groups and saved queries associated with them, optionally filtering by a name prefix. This tool retrieves information about log groups in the account, or log groups in…"
+    },
+    {
+      "name": "analyze_log_group",
+      "description": "Analyzes a CloudWatch log group for anomalies, message patterns, and error patterns within a specified time window. This tool performs an analysis of the specified log group by: 1. Discovering and…"
+    },
+    {
+      "name": "execute_log_insights_query",
+      "description": "Executes a CloudWatch Logs Insights query and waits for the results to be available. IMPORTANT: The operation must include exactly one of the following parameters: log_group_names, or…"
+    },
+    {
+      "name": "get_logs_insight_query_results",
+      "description": "Retrieves the results of a previously started CloudWatch Logs Insights query. Usage: If a log query is started by execute_log_insights_query tool and has a polling time out, this tool can be used to…"
+    },
+    {
+      "name": "cancel_logs_insight_query",
+      "description": "Cancels an ongoing CloudWatch Logs Insights query. If the query has already ended, returns an error that the given query is not running. Usage: If a log query is started by execute_log_insights_query…"
+    },
+    {
+      "name": "execute_cwl_insights_batch",
+      "description": "Run a CloudWatch Logs Insights query across multiple log groups, accounts, and regions. Automatically chunks log groups (max 50 per StartQuery), throttles concurrency to 25% of account limits…"
+    },
+    {
+      "name": "recommend_indexes_loggroup",
+      "description": "Recommend field indexes for a specific CloudWatch log group. Analyzes the last 30 days of completed Logs Insights queries (CWLI, SQL, PPL), identifies which fields would benefit most from indexing…"
+    },
+    {
+      "name": "recommend_indexes_account",
+      "description": "Triage tool: find which log groups would benefit from field indexing. Scans the last 30 days of completed Logs Insights queries across the account, groups by log group, and identifies frequently…"
+    },
+    {
+      "name": "get_metric_data",
+      "description": "Retrieves CloudWatch metric data for a specific metric. This tool retrieves metric data from CloudWatch for a specific metric identified by its namespace, metric name, and dimensions, within a…"
+    },
+    {
+      "name": "get_metric_metadata",
+      "description": "Gets metadata for a CloudWatch metric including description, unit and recommended statistics that can be used for metric data retrieval. This tool retrieves comprehensive metadata about a specific…"
+    },
+    {
+      "name": "analyze_metric",
+      "description": "Analyzes CloudWatch metric data to determine seasonality, trend, data density and statistical properties. This tool provides RAW DATA ONLY about historical metric data and performs analysis…"
+    },
+    {
+      "name": "get_recommended_metric_alarms",
+      "description": "Gets recommended alarms for a CloudWatch metric. This tool retrieves alarm recommendations for a specific CloudWatch metric identified by its namespace, metric name, and dimensions. The…"
+    },
+    {
+      "name": "execute_promql_query",
+      "description": "Execute an instant PromQL query against CloudWatch. Returns the current value of metrics at a single point in time (instant vector). For time series over a range, use execute_promql_range_query…"
+    },
+    {
+      "name": "execute_promql_range_query",
+      "description": "Execute a PromQL range query against CloudWatch. Returns time series data over a time range (matrix). Use for trend analysis and graphs. Use this tool when: - The user provides a PromQL expression…"
+    },
+    {
+      "name": "get_promql_label_values",
+      "description": "Get values for a specific PromQL label from CloudWatch. Use label_name=\"name\" to list all available metric names. Use label_name=\"@resource.service.name\" to list all services. Use this tool when…"
+    },
+    {
+      "name": "get_promql_series",
+      "description": "Find time series matching label selectors in CloudWatch. Returns the label sets of all series matching the provided matchers. Useful for discovering what series exist and their label structure. Use…"
+    },
+    {
+      "name": "get_promql_labels",
+      "description": "Get all label names available in CloudWatch PromQL. Returns a list of all label names. Useful for discovering the label structure of OTLP-ingested metrics and enriched vended AWS metrics. Use this…"
+    },
+    {
+      "name": "get_active_alarms",
+      "description": "Gets all CloudWatch Alarms currently in ALARM state. This tool retrieves all CloudWatch Alarms that are currently in the ALARM state, including both metric alarms and composite alarms. Results are…"
+    },
+    {
+      "name": "get_alarm_history",
+      "description": "Gets the history for a CloudWatch alarm with time range suggestions for investigation. This tool retrieves the history for a specified CloudWatch alarm, focusing primarily on state transitions to…"
+    }
+  ]
+}

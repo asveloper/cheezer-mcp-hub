@@ -1,0 +1,12 @@
+{
+  "name": "Fireflies",
+  "description": "Search and summarize meetings recorded with Fireflies and hand follow-up work to its assistant.",
+  "publisher": "Fireflies",
+  "website": "https://fireflies.ai/",
+  "url": "https://api.fireflies.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Fireflies.ai. Search, summarize and act on Fireflies meetings, and put Fred, the Fireflies AI assistant, to work"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "CloudHosting",
+  "description": "Order servers and web hosting at CloudHosting in Latvia and see your services and invoices.",
+  "publisher": "CloudHosting",
+  "website": "https://www.cloudhosting.lv/",
+  "url": "https://mcp.cloudhosting.lv/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "CloudHosting API key",
+      "hint": "In the client area of cloudhosting.lv, on the page API & MCP. A key that only reads cannot order or pay.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

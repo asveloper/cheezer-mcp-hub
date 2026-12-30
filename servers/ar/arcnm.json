@@ -1,0 +1,12 @@
+{
+  "name": "ARCNM",
+  "description": "Work out what a part costs to make from its CAD file, with the source of each figure.",
+  "publisher": "ARCNM",
+  "website": "https://arcnm.io/",
+  "repository": "https://github.com/arcnm/arcnm-mcp",
+  "url": "https://api.arcnm.io/mcp-server/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ARCNM. The physics backbone for AI: deterministic part costs from CAD. No number without a source."
+}

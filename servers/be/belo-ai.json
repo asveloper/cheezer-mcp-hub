@@ -1,0 +1,11 @@
+{
+  "name": "Belo AI",
+  "description": "Analyze your data and official statistics and check the sources and code of each result.",
+  "publisher": "Belo AI",
+  "website": "https://belo.ai/",
+  "url": "https://belo.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Belo AI. Analyze your data and official statistics with SQL, R, and Python, with verifiable sources and code."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Outreach2day",
+  "description": "Cold email skills, DNS checks, mailbox warmup and campaign preflight with Outreach2day.",
+  "publisher": "OutreachToday",
+  "website": "https://outreach2day.com/",
+  "repository": "https://github.com/OutreachToday/mcp",
+  "url": "https://public.outreach2day.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

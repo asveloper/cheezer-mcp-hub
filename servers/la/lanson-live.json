@@ -1,0 +1,11 @@
+{
+  "name": "Lanson Live",
+  "description": "Transcribe audio and video, and search your Lanson Live transcripts.",
+  "publisher": "lansonai",
+  "website": "https://www.lansonai.com/",
+  "repository": "https://github.com/lansonai/lanson-live-gemini",
+  "url": "https://ctx.lansonai.com/live/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

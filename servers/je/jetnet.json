@@ -1,0 +1,11 @@
+{
+  "name": "JETNET",
+  "description": "Look up business aircraft, their owners, flights and market prices in the data of JETNET.",
+  "publisher": "JETNET",
+  "website": "https://jetnet.ai/",
+  "url": "https://mcp.jetnet.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

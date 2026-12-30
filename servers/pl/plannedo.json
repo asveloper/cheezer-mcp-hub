@@ -1,0 +1,11 @@
+{
+  "name": "Plannedo",
+  "description": "Read and update your Plannedo planner: today's tasks, the week, habits, goals and journal.",
+  "publisher": "chinyaev",
+  "website": "https://plannedo.com/help/assistants/overview/",
+  "repository": "https://github.com/chinyaev/plannedo-claude-plugin",
+  "url": "https://plannedo.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

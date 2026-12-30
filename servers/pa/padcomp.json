@@ -1,0 +1,11 @@
+{
+  "name": "PadComp",
+  "description": "Find homes for sale in the U.S. on PadComp, judged by their photos and how well they were repaired.",
+  "publisher": "PadComp",
+  "website": "https://padcomp.com/",
+  "url": "https://mcp.padcomp.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

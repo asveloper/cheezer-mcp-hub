@@ -1,0 +1,11 @@
+{
+  "name": "Pika",
+  "description": "Make and edit videos, pictures and sound with Pika.",
+  "publisher": "Pika",
+  "website": "https://pika.art/",
+  "url": "https://mcp.pika.art/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

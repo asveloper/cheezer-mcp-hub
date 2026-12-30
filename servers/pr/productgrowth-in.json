@@ -1,0 +1,33 @@
+{
+  "name": "productgrowth.in",
+  "description": "Prices of about 650 software tools in ₹, about 200 India figures with sources, daily tech brief.",
+  "publisher": "product-growth-ai",
+  "website": "https://productgrowth.in/for-ai/",
+  "repository": "https://github.com/product-growth-ai/productgrowth-mcp",
+  "url": "https://productgrowth.in/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "(free Kriyā key) or (free data key, more calls a day). Without a key: data calls and 5 Kriyā answers a day.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "key1",
+      "label": "X-Api-Key",
+      "hint": "Second key when Authorization carries the other kind.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Lattice",
+  "description": "Look up goals, feedback, reviews and employee data in Lattice.",
+  "publisher": "Lattice",
+  "website": "https://lattice.com/",
+  "url": "https://api.latticehq.com/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 4
+}

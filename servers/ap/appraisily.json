@@ -1,0 +1,12 @@
+{
+  "name": "Appraisily",
+  "description": "Find past auction prices and read silver marks for things you want valued.",
+  "publisher": "Appraisily",
+  "website": "https://appraisily.com/",
+  "repository": "https://github.com/Appraisily/appraisily-mcp",
+  "url": "https://mcp.appraisily.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Appraisily. Check past auction prices and silver hallmarks in AI chats, plus appraisal prep and sample reports."
+}

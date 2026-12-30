@@ -1,0 +1,11 @@
+{
+  "name": "Augmap",
+  "description": "Make maps of places in the US, sort them into lists and save them with Augmap.",
+  "publisher": "Augmap",
+  "website": "https://augmap.ai/",
+  "url": "https://mcp.augmap.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Augmap. Make maps of places across the continental US with your AI assistant."
+}

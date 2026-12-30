@@ -1,0 +1,24 @@
+{
+  "name": "CompanyData",
+  "description": "Look up companies in the business registers of more than 200 countries.",
+  "publisher": "CompanyData",
+  "website": "https://companydata.com/",
+  "repository": "https://github.com/companydatacom/companydata-mcp-server",
+  "url": "https://companydata.com/mcp/",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CompanyData API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "CompanyData. Company search and enrichment from official business registers in 200+ countries."
+}

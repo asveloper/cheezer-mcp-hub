@@ -1,0 +1,12 @@
+{
+  "name": "Bookboost",
+  "description": "Look up the guests and messages of your hotel in Bookboost. It only reads.",
+  "publisher": "Bookboost",
+  "website": "https://bookboost.io/",
+  "url": "https://mcp.bookboost.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

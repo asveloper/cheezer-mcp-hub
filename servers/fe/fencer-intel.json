@@ -1,0 +1,11 @@
+{
+  "name": "Fencer Intel",
+  "description": "Look up known security holes, breaches and outages and check your packages for them.",
+  "publisher": "Fencer",
+  "website": "https://intel.fencer.dev/",
+  "url": "https://intel.fencer.dev/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Fencer Intel threat feed. Free CVE, GHSA and OSV feed, lockfile checks, and vendor outages, breaches and supply-chain attacks."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Easyserver",
+  "description": "Look after the websites, files and databases you host at Easyserver in Austria.",
+  "publisher": "Easyserver",
+  "website": "https://easyserver.at/",
+  "url": "https://mcp.easyserver.at/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

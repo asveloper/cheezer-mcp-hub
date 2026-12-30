@@ -1,0 +1,12 @@
+{
+  "name": "My Budget Control",
+  "description": "Read your MBC budget totals and prepare expenses for separate human approval. No bank payments.",
+  "publisher": "cenulinq",
+  "website": "https://cenulinq.com/mbc-ai/",
+  "repository": "https://github.com/cenulinq/mbc-ai-connectors",
+  "url": "https://cenulinq.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": ["get_budget", "prepare_expense", "expense_status"]
+}

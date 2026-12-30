@@ -1,0 +1,11 @@
+{
+  "name": "OpenCabinet",
+  "description": "Kitchen design with interactive 3D and render export in Cabinet-X, plus 2D plans and quotes.",
+  "publisher": "JoshLabs-App",
+  "website": "https://opencabinetai.com/",
+  "repository": "https://github.com/JoshLabs-App/opencabinet",
+  "url": "https://opencabinetai.com/api/sales-mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

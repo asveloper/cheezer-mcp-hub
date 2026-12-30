@@ -1,0 +1,12 @@
+{
+  "name": "Riddle",
+  "description": "Build, publish and analyze quizzes, polls, forms and personality tests in Riddle.",
+  "publisher": "Riddle",
+  "website": "https://www.riddle.com/",
+  "url": "https://www.riddle.com/creator/api/v3/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Riddle. Build, publish and analyze quizzes, polls, forms and personality tests. Riddle account required."
+}

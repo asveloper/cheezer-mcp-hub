@@ -1,0 +1,10 @@
+{
+  "name": "CiteLLM",
+  "description": "Ask questions about your PDFs and get every answer linked to the highlighted passage.",
+  "publisher": "Superdocs",
+  "website": "https://citellm.com/",
+  "url": "https://mcp.citellm.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

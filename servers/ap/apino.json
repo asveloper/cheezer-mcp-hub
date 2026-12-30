@@ -1,0 +1,11 @@
+{
+  "name": "Apino",
+  "description": "Look up Slovak and Czech companies, their VAT status and history in public registers.",
+  "publisher": "Apino",
+  "website": "https://apino.sk/",
+  "url": "https://api.apino.sk/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Apino. Slovak and Czech company registers: lookup, VAT payers, e-invoicing readiness, company history."
+}

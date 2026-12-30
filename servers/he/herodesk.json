@@ -1,0 +1,10 @@
+{
+  "name": "Herodesk",
+  "description": "Work with the customer messages of your company in Herodesk, a help desk from Denmark.",
+  "publisher": "Herodesk",
+  "website": "https://herodesk.io/",
+  "url": "https://mcp.herodesk.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

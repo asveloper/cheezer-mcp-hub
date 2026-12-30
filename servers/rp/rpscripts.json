@@ -1,0 +1,11 @@
+{
+  "name": "RPScripts",
+  "description": "Check and write scripts and settings for FiveM game servers and search RPScripts' shop.",
+  "publisher": "RPScripts",
+  "website": "https://rpscripts.net/",
+  "url": "https://rpscripts.net/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "RPScripts FiveM Developer. FiveM dev tools: find resources, check compatibility, validate Lua and server.cfg, generate jobs"
+}

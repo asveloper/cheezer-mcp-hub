@@ -1,0 +1,21 @@
+{
+  "name": "PoachSearch",
+  "description": "Find out who bids on your brand name in search ads, country by country.",
+  "publisher": "PoachSearch",
+  "website": "https://poachsearch.com/developers",
+  "url": "https://poachsearch.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PoachSearch API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PoachSearch Brand Check. Find affiliates bidding on your brand in search ads, by country. First 100 searches free."
+}

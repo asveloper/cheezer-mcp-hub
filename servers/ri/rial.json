@@ -1,0 +1,11 @@
+{
+  "name": "Rial",
+  "description": "Ask for photos by link and check that they are real with Rial.",
+  "publisher": "Rial",
+  "website": "https://docs.rial.io/",
+  "url": "https://mcp.rial.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rial. Request photos by link and verify they are real: templates, verifications and verdicts."
+}

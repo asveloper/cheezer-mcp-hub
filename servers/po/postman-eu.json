@@ -1,0 +1,24 @@
+{
+  "name": "Postman EU",
+  "description": "Work with your API collections and workspaces in Postman, for teams in the EU.",
+  "publisher": "Postman",
+  "website": "https://www.postman.com/",
+  "repository": "https://github.com/postmanlabs/postman-mcp-server",
+  "url": "https://mcp.eu.postman.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Postman API key",
+      "hint": "In Postman under Settings, API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Postman MCP Server. Give your AI agents trusted access to the full Postman platform."
+}

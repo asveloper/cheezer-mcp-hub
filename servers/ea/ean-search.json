@@ -1,0 +1,13 @@
+{
+  "name": "EAN-Search",
+  "description": "Find out which product a barcode belongs to, or find the barcode of a product.",
+  "publisher": "EAN-Search",
+  "website": "https://ean-search.org/",
+  "repository": "https://github.com/eansearch/eansearch-mcp-server",
+  "url": "https://www.ean-search.org/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MCP server for real-time product search by barcode (EAN, UPC, GTIN) or keyword on ean-search.org"
+}

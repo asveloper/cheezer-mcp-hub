@@ -1,0 +1,22 @@
+{
+  "name": "PerfDelta",
+  "description": "Run PageSpeed scans and read Core Web Vitals, scores and history for any public website.",
+  "publisher": "PerfDelta",
+  "website": "https://perfdelta.com/api-docs",
+  "repository": "https://github.com/PerfDelta/perfdelta-mcp",
+  "url": "https://perfdelta.com/api/mcp.php",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "perfdelta_api_key",
+      "label": "Perfdelta API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

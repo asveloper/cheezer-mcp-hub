@@ -1,0 +1,12 @@
+{
+  "name": "Telerivet",
+  "description": "Send and automate SMS, WhatsApp, Viber and voice messages in over 150 countries with Telerivet.",
+  "publisher": "Telerivet",
+  "website": "https://telerivet.com/",
+  "url": "https://api.telerivet.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Telerivet. Send, automate, and orchestrate SMS, WhatsApp, Viber, IVR, and USSD messaging in 150+ countries."
+}

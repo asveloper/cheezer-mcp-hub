@@ -1,0 +1,13 @@
+{
+  "name": "UX Pilot",
+  "description": "Put designs from the chat on your UX Pilot canvas, have them looked over and get their code.",
+  "publisher": "UX Pilot",
+  "website": "https://uxpilot.ai/",
+  "repository": "https://github.com/uxpilot-ai/uxpilot-mcp",
+  "url": "https://mcp.uxpilot.net/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "UX Pilot. Your AI designs live on the UX Pilot canvas or runs its design agent: reviews, React, video, media"
+}

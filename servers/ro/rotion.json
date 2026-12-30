@@ -1,0 +1,10 @@
+{
+  "name": "Rotion",
+  "description": "Keep track of the crates, pallets and kegs your company lends to partners in Rotion.",
+  "publisher": "Rotion",
+  "website": "https://rotion.eu/",
+  "url": "https://mcp.rotion.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

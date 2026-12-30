@@ -1,0 +1,12 @@
+{
+  "name": "Lentra",
+  "description": "Find public tenders for building and medicine in Poland and work through their papers as a team.",
+  "publisher": "Lentra",
+  "website": "https://lentra.pl/asystent-ai-przetargi",
+  "repository": "https://github.com/Lentra-Core/lentra-mcp",
+  "url": "https://app.lentra.pl/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lentra. Polskie przetargi budowlane i medyczne: wyszukiwanie, analiza dokumentacji, pliki, praca zespołu."
+}

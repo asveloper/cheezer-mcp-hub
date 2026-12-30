@@ -1,0 +1,12 @@
+{
+  "name": "IndiaRestros",
+  "description": "Search restaurants in India with menus, dish prices and table booking.",
+  "publisher": "IndiaRestros",
+  "website": "https://indiarestros.com/for-agents",
+  "repository": "https://github.com/rchtjn-ec/indiarestros-mcp",
+  "url": "https://indiarestros.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "IndiaRestros. Indian restaurants, menus, dish prices, phones and table booking."
+}

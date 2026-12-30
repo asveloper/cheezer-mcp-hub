@@ -1,0 +1,13 @@
+{
+  "name": "DocTranslator",
+  "description": "Get a PDF, Word, Excel or PowerPoint file in another language, with its layout as before.",
+  "publisher": "DocTranslator",
+  "website": "https://doctranslator.com/",
+  "repository": "https://github.com/TranslationCloud/doctranslator-mcp",
+  "url": "https://mcp.doctranslator.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DocTranslator. Translate PDF, Word, Excel and PowerPoint files into 100+ languages with the layout kept."
+}

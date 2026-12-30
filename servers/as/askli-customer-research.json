@@ -1,0 +1,23 @@
+{
+  "name": "Askli Customer Research",
+  "description": "Run interviews with real customers and retrieve evidence-backed product findings.",
+  "publisher": "vhegde04",
+  "website": "https://www.askli.chat/integrations",
+  "repository": "https://github.com/vhegde04/askli-gemini-extension",
+  "url": "https://www.askli.chat/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "list_studies",
+    "get_study_status",
+    "create_study",
+    "answer_clarification",
+    "get_plan",
+    "update_plan",
+    "confirm_plan",
+    "get_findings",
+    "analyze_now",
+    "get_transcript"
+  ]
+}

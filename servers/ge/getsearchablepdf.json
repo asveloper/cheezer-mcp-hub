@@ -1,0 +1,10 @@
+{
+  "name": "GetSearchablePDF",
+  "description": "Turn scanned PDFs into PDFs whose text you can search and copy.",
+  "publisher": "Superdocs",
+  "website": "https://superdocs.io/",
+  "url": "https://mcp.getsearchablepdf.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

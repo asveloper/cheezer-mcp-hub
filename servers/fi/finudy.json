@@ -1,0 +1,10 @@
+{
+  "name": "Finudy",
+  "description": "Connect your Finudy account to record receipts, review spending, check budgets and compare observed shop prices from a conversation.",
+  "publisher": "vasquezgroup",
+  "repository": "https://github.com/vasquezgroup/finudy-mcp",
+  "url": "https://api.finudy.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

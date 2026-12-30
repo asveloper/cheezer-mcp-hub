@@ -1,0 +1,11 @@
+{
+  "name": "3GPP Scout",
+  "description": "Rel-15 to Rel-21 spec search plus recent TDocs. Index stays current.",
+  "publisher": "carrotlabsai",
+  "website": "https://3gppscout.com/",
+  "repository": "https://github.com/carrotlabsai/3gpp-scout-mcp",
+  "url": "https://api.3gppscout.com/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

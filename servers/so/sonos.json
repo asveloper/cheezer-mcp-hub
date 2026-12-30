@@ -1,0 +1,11 @@
+{
+  "name": "Sonos",
+  "description": "Play music, set the volume and group rooms on your Sonos speakers.",
+  "publisher": "Sonos",
+  "website": "https://www.sonos.com/",
+  "url": "https://mcp.ws.sonos.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

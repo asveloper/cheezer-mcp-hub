@@ -1,0 +1,11 @@
+{
+  "name": "XFA device security",
+  "description": "XFA device security, read-only: which devices pass their checks or have known vulnerabilities.",
+  "publisher": "gl-ventures",
+  "website": "https://xfa.tech/",
+  "repository": "https://github.com/gl-ventures/xfa-mcp",
+  "url": "https://mcp.xfa.tech/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

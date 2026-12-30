@@ -1,0 +1,11 @@
+{
+  "name": "Altium",
+  "description": "Look up the circuit boards, parts and projects your team keeps in Altium.",
+  "publisher": "Altium",
+  "website": "https://altium.com/",
+  "url": "https://mcp.altium.com/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

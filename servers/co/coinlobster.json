@@ -1,0 +1,11 @@
+{
+  "name": "Coinlobster",
+  "description": "Real-time whale trades, Smart Money Radar, market snapshots, news sentiment, signal outcomes.",
+  "publisher": "Coinlobster",
+  "website": "https://coinlobster.com/",
+  "repository": "https://github.com/CoinLobster/coinlobster-gemini-extension",
+  "url": "https://coinlobster.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 6
+}

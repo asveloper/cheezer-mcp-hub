@@ -1,0 +1,11 @@
+{
+  "name": "Acquy",
+  "description": "Look up French companies, court rulings about them and how safe they are as payers, in Acquy.",
+  "publisher": "Acquy",
+  "website": "https://annuaire.acquy.fr/",
+  "url": "https://mcp.acquy.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Acquy annuaire. French company data (SIRENE, RNE, BODACC, court rulings, public tenders) with a solvency score."
+}

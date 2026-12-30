@@ -1,0 +1,11 @@
+{
+  "name": "BusyBee.Day",
+  "description": "Manage tasks, projects, docs, databases, habits, time tracking, and day plans in BusyBee.Day.",
+  "publisher": "neopixel-sk",
+  "website": "https://busybee.day/",
+  "repository": "https://github.com/neopixel-sk/busybee-mcp",
+  "url": "https://api.busybee.day/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

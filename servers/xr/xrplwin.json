@@ -1,0 +1,10 @@
+{
+  "name": "XRPLWin",
+  "description": "Look up accounts, transactions and tokens on the XRP Ledger with XRPLWin.",
+  "publisher": "XRPLWin",
+  "website": "https://xrplwin.com/",
+  "url": "https://mcp.xrplwin.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

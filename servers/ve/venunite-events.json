@@ -1,0 +1,24 @@
+{
+  "name": "VenuNite Events",
+  "description": "Free US local event search. No signup or API key; 90-day lookahead. Paid commercial and bulk access.",
+  "publisher": "isaacaskew",
+  "website": "https://venunite.com/",
+  "repository": "https://github.com/isaacaskew/venunite-events",
+  "url": "https://mcp.venunite.com/v1/mcp/",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "For search; required for create_ticket_handoff. Never share the key in a URL.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["search_events"]
+}

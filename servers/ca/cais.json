@@ -1,0 +1,11 @@
+{
+  "name": "CAIS",
+  "description": "Look up alternative investment funds and products offered on the CAIS platform.",
+  "publisher": "CAIS",
+  "website": "https://www.caisgroup.com/",
+  "url": "https://mcp.caisgroup.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PostPlanify",
+  "description": "Schedule posts to Instagram, TikTok, LinkedIn, X and 6 more. Track analytics and reply to comments.",
+  "publisher": "PostPlanify",
+  "website": "https://postplanify.com/",
+  "repository": "https://github.com/postplanifyapp/postplanify-mcp",
+  "url": "https://api.postplanify.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

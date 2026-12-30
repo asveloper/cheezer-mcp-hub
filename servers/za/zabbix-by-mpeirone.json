@@ -1,0 +1,70 @@
+{
+  "name": "Zabbix by mpeirone",
+  "description": "Ask Zabbix about your hosts, problems, triggers and measurements, and change them.",
+  "publisher": "mpeirone",
+  "repository": "https://github.com/mpeirone/zabbix-mcp-server",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "zabbix_url",
+      "label": "Address of your Zabbix",
+      "hint": "Such as https://zabbix.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "ZABBIX_URL"
+    },
+    {
+      "id": "zabbix_token",
+      "label": "Zabbix API token",
+      "hint": "In Zabbix under User settings, API tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "ZABBIX_TOKEN"
+    },
+    {
+      "id": "read_only",
+      "label": "Only read",
+      "hint": "true when empty. false lets it change things too.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "READ_ONLY"
+    }
+  ],
+  "stars": 269,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "mpeirone/zabbix-mcp-server",
+      "commit": "0722f48ef6c3a98395cdb2b86d4eaabcecf9914f",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "zabbix-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 71499776
+  },
+  "tools": [
+    {
+      "name": "zabbix_api",
+      "title": "Zabbix Api",
+      "description": "Zabbix server: https://example.com Execute Zabbix API method. This is the main tool for interacting with Zabbix. It requires multiple iterations to achieve complex goals. Use other tools for…"
+    },
+    {
+      "name": "zabbix_api_docs",
+      "title": "Zabbix Api Docs",
+      "description": "Get Zabbix API method documentation. Call this BEFORE zabbix_api() if you are unsure about method parameters. Shows required/optional parameters with types and descriptions."
+    },
+    {
+      "name": "zabbix_api_list",
+      "title": "Zabbix Api List",
+      "description": "Get available Zabbix API objects and methods. Call this to discover what API methods are available before using zabbix_api(). Returns all objects and methods discovered dynamically from Zabbix API."
+    }
+  ]
+}

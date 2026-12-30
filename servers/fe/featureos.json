@@ -1,0 +1,13 @@
+{
+  "name": "FeatureOS",
+  "description": "Manage feedback boards, roadmaps, changelogs and help articles in FeatureOS.",
+  "publisher": "FeatureOS",
+  "website": "https://featureos.com/",
+  "repository": "https://github.com/featureos/featureos-mcp",
+  "url": "https://mcp.featureos.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "FeatureOS. Manage FeatureOS feedback boards, roadmaps, changelogs and help-center articles from any MCP client.. helpdesk, help desk, customer support"
+}

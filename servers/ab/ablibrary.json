@@ -1,0 +1,11 @@
+{
+  "name": "ABLibrary",
+  "description": "Search and read thousands of Islamic books in Arabic, such as works on hadith and law.",
+  "publisher": "ABLibrary",
+  "website": "https://ablibrary.net/",
+  "url": "https://mcp.ablibrary.net/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

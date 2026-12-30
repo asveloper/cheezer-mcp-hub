@@ -1,0 +1,12 @@
+{
+  "name": "Go Brewing",
+  "description": "Find beers without alcohol from Go Brewing and shops near you in the U.S. or Canada that have them.",
+  "publisher": "Go Brewing",
+  "website": "https://gobrewing.com/pages/developers",
+  "url": "https://gobrewing.com/api/agent/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Go Brewing. Non-alcoholic craft beer from Go Brewing: search beers, find stores near you, make a checkout link."
+}

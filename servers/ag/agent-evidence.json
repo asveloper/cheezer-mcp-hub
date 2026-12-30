@@ -1,0 +1,79 @@
+{
+  "name": "Agent Evidence",
+  "description": "Checks claims about AI systems against the evidence given for them, with signatures and digests.",
+  "publisher": "Probity",
+  "repository": "https://github.com/probityai/probity",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 37,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "agent-evidence-mcp",
+      "version": "0.2.10",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "agent-evidence-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 220291072
+  },
+  "tools": [
+    {
+      "name": "verify_claim",
+      "title": "Verify a claim against evidence",
+      "description": "Decide one claim against evidence bytes the caller supplies, with agent-evidence-verify.",
+      "readOnly": true
+    },
+    {
+      "name": "verify_sample",
+      "title": "Run a bundled sample claim",
+      "description": "Run a bundled sample claim: contradicted, not_established or supported.",
+      "readOnly": true
+    },
+    {
+      "name": "list_vector_corpora",
+      "title": "List conformance vector corpora",
+      "description": "Name every shipped corpus with its suite revision and vector counts where it declares them.",
+      "readOnly": true
+    },
+    {
+      "name": "run_vectors",
+      "title": "Replay a conformance vector corpus",
+      "description": "Replay one corpus with the bundled reference verifier; per-vector rows come back in pages.",
+      "readOnly": true
+    },
+    {
+      "name": "explain_vector",
+      "title": "Explain one conformance vector",
+      "description": "Return one vector: its manifest entry, the conditions it tests, and its input bytes.",
+      "readOnly": true
+    },
+    {
+      "name": "lookup_term",
+      "title": "Look up a vocabulary term",
+      "description": "Look a term up in the released vocabulary by exact key; otherwise suggest close keys.",
+      "readOnly": true
+    },
+    {
+      "name": "check_artifact_digest",
+      "title": "Check an artifact digest against a document",
+      "description": "Check that an artifact has a digest a TEA, CycloneDX or in-toto document names.",
+      "readOnly": true
+    },
+    {
+      "name": "canonicalize_json",
+      "title": "Canonicalize JSON under RFC 8785",
+      "description": "Admit one JSON document and return its RFC 8785 canonical bytes, with the jcs-admit crate.",
+      "readOnly": true
+    },
+    {
+      "name": "verify_dsse",
+      "title": "Verify a DSSE envelope",
+      "description": "Verify a DSSE envelope against Ed25519 keys the caller trusts, with the dsse crate.",
+      "readOnly": true
+    }
+  ]
+}

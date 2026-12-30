@@ -1,0 +1,12 @@
+{
+  "name": "CarEdge",
+  "description": "Find cars for sale near you in the U.S., with full prices and contact to dealers.",
+  "publisher": "CarEdge",
+  "website": "https://mcp.caredge.com/docs",
+  "url": "https://mcp.caredge.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "CarEdge. Find cars for sale near a US ZIP, get out-the-door prices, and contact dealers."
+}

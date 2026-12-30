@@ -1,0 +1,11 @@
+{
+  "name": "SetLuca",
+  "description": "Handle leads, replies and calls with SetLuca.",
+  "publisher": "SetLuca",
+  "website": "https://setluca.com/developers",
+  "repository": "https://github.com/setluca/luca-mcp",
+  "url": "https://mcp.setluca.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

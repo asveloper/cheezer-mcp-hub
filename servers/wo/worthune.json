@@ -1,0 +1,23 @@
+{
+  "name": "Worthune",
+  "description": "Plan the money of a household with 61 checked models and see how each figure is worked out.",
+  "publisher": "Worthune",
+  "website": "https://worthune.com/",
+  "url": "https://worthune.com/api/mcp/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Worthune API key",
+      "hint": "Optional: three models work without it, the others need a paid plan. It starts with wk_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Worthune Verified Financial Models. 61 verified financial models and a household planning engine: 20 MCP tools, 6 keyless, specs cited."
+}

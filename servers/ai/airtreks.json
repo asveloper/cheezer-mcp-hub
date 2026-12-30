@@ -1,0 +1,13 @@
+{
+  "name": "AirTreks",
+  "description": "Plan a trip around the world with many stops and estimate its price.",
+  "publisher": "AirTreks",
+  "website": "https://airtreks.com/",
+  "repository": "https://github.com/Airtreks/airtreks-mcp",
+  "url": "https://mcp.airtreks.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "AirTreks MCP. Plan multi-city and RTW trips, estimate prices, and send complete trip requests to AirTreks."
+}

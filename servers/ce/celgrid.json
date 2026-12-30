@@ -1,0 +1,34 @@
+{
+  "name": "Celgrid",
+  "description": "Create pixel art figures, levels and animations for games and export them to Godot or Unity.",
+  "publisher": "Celgrid",
+  "website": "https://celgrid.ai/",
+  "repository": "https://github.com/kallehiitola/celgrid-mcp",
+  "url": "https://celgrid.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "For public discovery.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "key1",
+      "label": "X-Anthropic-Key",
+      "hint": "Anthropic API key for BYOK generation with a flat 15% prepaid Celgrid orchestration fee.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Anthropic-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Celgrid Pixel-Native Sprite & Animation Studio. Create indexed pixel sprites and animations. Export to Godot, Unity, Phaser, and Aseprite."
+}

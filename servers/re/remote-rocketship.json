@@ -1,0 +1,24 @@
+{
+  "name": "Remote Rocketship",
+  "description": "Search remote jobs from companies' own career pages by title, place, pay and skills.",
+  "publisher": "Remote Rocketship",
+  "website": "https://www.remoterocketship.com/developers/",
+  "url": "https://www.remoterocketship.com/api/openclaw/mcp/",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Remote Rocketship API key",
+      "hint": "Create one under API access at remoterocketship.com/account (active subscription required).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Remote Rocketship jobs. Search remote jobs from company career pages by title, location, seniority, salary, and tech stack."
+}

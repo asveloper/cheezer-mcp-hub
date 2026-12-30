@@ -1,0 +1,10 @@
+{
+  "name": "Tracked",
+  "description": "See your workouts, food, weight, recovery and training plan in Tracked.",
+  "publisher": "Tracked",
+  "website": "https://tracked.training/",
+  "url": "https://mcp.tracked.training/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

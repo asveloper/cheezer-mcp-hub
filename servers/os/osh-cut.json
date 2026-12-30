@@ -1,0 +1,12 @@
+{
+  "name": "OSH Cut",
+  "description": "Check the files of your metal parts and see what cutting and bending them costs at OSH Cut.",
+  "publisher": "OSH Cut",
+  "website": "https://www.oshcut.com/",
+  "url": "https://app.oshcut.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OSH Cut. Check custom metal part files and price them at every lead time. No account or API key needed."
+}

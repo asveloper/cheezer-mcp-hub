@@ -1,0 +1,11 @@
+{
+  "name": "Inkbox",
+  "description": "Give your assistant its own email address, phone number, iMessage and WhatsApp with Inkbox.",
+  "publisher": "Inkbox",
+  "website": "https://inkbox.ai/",
+  "url": "https://inkbox.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

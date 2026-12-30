@@ -1,0 +1,11 @@
+{
+  "name": "Schwab Advisor Services",
+  "description": "Look up client accounts and service tasks as an adviser working with Schwab.",
+  "publisher": "Charles Schwab",
+  "website": "https://advisorservices.schwab.com/",
+  "url": "https://agent.schwabinstitutional.com/mcp",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 5
+}

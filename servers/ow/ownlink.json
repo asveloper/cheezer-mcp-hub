@@ -1,0 +1,11 @@
+{
+  "name": "Ownlink",
+  "description": "Share files from your own computer with links and manage those links. OAuth sign-in.",
+  "publisher": "f-robo",
+  "website": "https://ownlink.f-robo.com/ai/",
+  "repository": "https://github.com/f-robo/ownlink-ai",
+  "url": "https://ownlink.f-robo.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

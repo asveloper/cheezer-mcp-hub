@@ -1,0 +1,10 @@
+{
+  "name": "IEB+",
+  "description": "See your shares, bonds and funds in IEB+, an app for investing from Argentina.",
+  "publisher": "IEB",
+  "website": "https://iebmas.com.ar/",
+  "url": "https://mcp.iebmas.com.ar/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

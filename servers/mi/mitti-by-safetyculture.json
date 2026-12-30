@@ -1,0 +1,11 @@
+{
+  "name": "Mitti by SafetyCulture",
+  "description": "Look up the inspections, issues and tasks of your team in SafetyCulture's Mitti.",
+  "publisher": "SafetyCulture",
+  "website": "https://safetyculture.com/",
+  "url": "https://mcp.safetyculture.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Booth6",
+  "description": "Have a phone call made for you, say what it is for and read what was said.",
+  "publisher": "Booth6",
+  "website": "https://booth6.dev/",
+  "url": "https://booth6.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Booth6 API key",
+      "hint": "Create a key at booth6.dev.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Booth6. AI agents make real phone calls, navigate IVR menus, return transcript + JSON. Israel & Europe live."
+}

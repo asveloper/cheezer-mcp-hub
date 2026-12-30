@@ -1,0 +1,11 @@
+{
+  "name": "Yet Another Mail Merge",
+  "description": "Send a personal email to each row of a Google sheet, from your Gmail draft, with YAMM.",
+  "publisher": "YAMM",
+  "website": "https://yamm.com/",
+  "url": "https://mcp.yamm.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

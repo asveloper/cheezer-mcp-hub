@@ -1,0 +1,11 @@
+{
+  "name": "Framesail",
+  "description": "Make a YouTube video from the idea to the finished file: script, pictures, voice and cut.",
+  "publisher": "Framesail",
+  "website": "https://framesail.com/developers",
+  "url": "https://api.framesail.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Create long-form YouTube videos end to end: script, storyboard, voiceover, final MP4."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tripomatic",
+  "description": "Search places, build a plan for each day and edit your trips in Tripomatic.",
+  "publisher": "Tripomatic",
+  "website": "https://tripomatic.com/",
+  "url": "https://mcp.tripomatic.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Tripomatic Trip Planner. Plan trips with Tripomatic: search places, build day-by-day itineraries and edit your trips."
+}

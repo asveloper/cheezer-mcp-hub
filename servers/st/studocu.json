@@ -1,0 +1,11 @@
+{
+  "name": "Studocu",
+  "description": "Find study notes and courses on Studocu and work on your own study projects there.",
+  "publisher": "Studocu",
+  "website": "https://www.studocu.com/",
+  "url": "https://mcp.studocu.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

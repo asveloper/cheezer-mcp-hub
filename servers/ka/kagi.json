@@ -1,0 +1,48 @@
+{
+  "name": "Kagi",
+  "description": "Search the web with Kagi, without ads, and read the pages it finds.",
+  "publisher": "Kagi",
+  "website": "https://kagi.com/",
+  "repository": "https://github.com/kagisearch/kagimcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "kagi_api_key",
+      "label": "Kagi API key",
+      "hint": "At kagi.com/api/keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "KAGI_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "stars": 589,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "kagimcp",
+      "version": "1.2.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "kagimcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 173854720
+  },
+  "tools": [
+    {
+      "name": "kagi_search_fetch",
+      "description": "Fetch web results for a query using the Kagi Search API. Use for general search and when the user explicitly tells you to 'fetch' results/information. Returns JSON with results grouped by category…",
+      "readOnly": true
+    },
+    {
+      "name": "kagi_extract",
+      "description": "Extract the content of a web page as markdown using the Kagi Extract API. Use this to read the full content of a page when needed.",
+      "readOnly": true
+    }
+  ]
+}

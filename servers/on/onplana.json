@@ -1,0 +1,22 @@
+{
+  "name": "Onplana",
+  "description": "AI-native project and portfolio management platform for PMOs. OAuth + PAT.",
+  "publisher": "Onplana",
+  "website": "https://onplana.com/",
+  "repository": "https://github.com/Onplana/onplana-mcp-server",
+  "url": "https://mcp.onplana.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "onplana_pat",
+      "label": "Onplana PAT",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 5
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ApexCharts",
+  "description": "Create and check settings for ApexCharts charts, grids, trees and maps.",
+  "publisher": "ApexCharts",
+  "website": "https://apexcharts.com/",
+  "repository": "https://github.com/apexcharts/apexcharts-mcp",
+  "url": "https://mcp.apexcharts.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "ApexCharts. Generates and validates configs for ApexCharts charts, grid, gantt, tree, sankey, stock and maps."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Syfert Legal Research",
+  "description": "Verify legal citations, case treatment, quotes and whole briefs against 10.7M U.S. opinions.",
+  "publisher": "Gwonk1",
+  "website": "https://syfert.com/",
+  "repository": "https://github.com/Gwonk1/syfert-mcp",
+  "url": "https://mcp.syfert.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "syfert_mcp_token",
+      "label": "Syfert MCP Token",
+      "hint": "Your Syfert MCP token. Get one free at syfert.com/mcp (one email click, no card).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 3
+}

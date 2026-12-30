@@ -1,0 +1,11 @@
+{
+  "name": "Polar Signals",
+  "description": "Find the code that uses the most processor time and memory with Polar Signals.",
+  "publisher": "Polar Signals",
+  "website": "https://polarsignals.com/",
+  "url": "https://api.polarsignals.com/api/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

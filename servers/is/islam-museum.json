@@ -1,0 +1,12 @@
+{
+  "name": "islam.museum",
+  "description": "Explore people, places and ideas of Islamic history and how they are linked.",
+  "publisher": "islam.museum",
+  "website": "https://islam.museum/",
+  "repository": "https://github.com/amado2k5/islam-museum",
+  "url": "https://api.islam.museum/v1/graph/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "islam.museum Knowledge Graph. Free read-only MCP access to islam.museum's knowledge graph of Islamic history — CC0 data, no key."
+}

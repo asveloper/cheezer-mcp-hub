@@ -1,0 +1,22 @@
+{
+  "name": "CueHQ",
+  "description": "Live threads asking for what you sell, with reply drafts in your voice. CueHQ never posts.",
+  "publisher": "CueHQSocial",
+  "website": "https://www.cuehq.social/agents",
+  "repository": "https://github.com/CueHQSocial/cuehq-plugins",
+  "url": "https://www.cuehq.social/mcp",
+  "category": "sales",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "cuehq_api_key",
+      "label": "Cue HQ API key",
+      "hint": "Create one in CueHQ under Settings, Agents.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

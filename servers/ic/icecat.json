@@ -1,0 +1,24 @@
+{
+  "name": "Icecat",
+  "description": "Get details, pictures and certificates of millions of products from Icecat.",
+  "publisher": "Icecat",
+  "website": "https://icecat.biz/",
+  "url": "https://mcp.icecat.biz",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Icecat API key",
+      "hint": "Icecat API authentication token (required, Channel Partners only)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Api-Token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Icecat. Retrieve product specifications and technical details from Icecat's database"
+}

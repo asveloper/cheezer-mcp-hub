@@ -1,0 +1,22 @@
+{
+  "name": "APIVoid",
+  "description": "Check IP addresses, domains and email settings for risks and faults with APIVoid.",
+  "publisher": "APIVoid",
+  "website": "https://apivoid.com/",
+  "url": "https://mcp.apivoid.com/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "APIVoid API key",
+      "hint": "In the APIVoid dashboard (dash.apivoid.com). Each check costs credits.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

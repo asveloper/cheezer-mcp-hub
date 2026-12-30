@@ -1,0 +1,10 @@
+{
+  "name": "Paddle Docs",
+  "description": "Read Paddle's guides for selling software and subscriptions.",
+  "publisher": "PaddleHQ",
+  "repository": "https://github.com/PaddleHQ/paddle-agent-skills",
+  "url": "https://paddlehq.mcp.kapa.ai",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 10
+}

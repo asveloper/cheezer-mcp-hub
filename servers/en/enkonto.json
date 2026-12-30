@@ -1,0 +1,11 @@
+{
+  "name": "EnKonto",
+  "description": "Create, issue and send invoices, proformas and e-invoices and manage customers in EnKonto.",
+  "publisher": "EnKonto",
+  "website": "https://enkonto.com/",
+  "repository": "https://github.com/EnKonto/enkonto-mcp",
+  "url": "https://app.enkonto.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

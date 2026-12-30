@@ -1,0 +1,11 @@
+{
+  "name": "Knack",
+  "description": "Work with the tables and records of the apps you built in Knack.",
+  "publisher": "Knack",
+  "website": "https://knack.com/",
+  "url": "https://mcp.knack.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

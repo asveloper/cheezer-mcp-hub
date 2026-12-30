@@ -1,0 +1,10 @@
+{
+  "name": "ActVox",
+  "description": "Connect to an ActVox workspace. Read and update shared pages, databases, comments and tasks with the access you approve.",
+  "publisher": "ActVox",
+  "repository": "https://github.com/ActVox/actvox-plugins",
+  "url": "https://api.actvox.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

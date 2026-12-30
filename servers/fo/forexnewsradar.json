@@ -1,0 +1,23 @@
+{
+  "name": "ForexNewsRadar",
+  "description": "Live BUY/SELL/STAY OUT macro verdicts & VETO shields for Gold & 18 FX pairs. Free EUR/USD + /trial.",
+  "publisher": "ForexNewsRadar",
+  "website": "https://forexnewsradar.com/",
+  "repository": "https://github.com/ForexNewsRadar/forexnewsradar-mcp",
+  "url": "https://forexnewsradar.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Leave unset for free live EUR/USD (30 req/min). To unlock Gold (XAUUSD), Silver (XAGUSD), and all 18 FX pairs at 240 req/min.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,98 @@
+{
+  "name": "Pythia Oracle",
+  "description": "What Pythia writes on the blockchain for smart contracts: indicators for tokens, their feeds and how to read them.",
+  "publisher": "Pythia Oracle",
+  "website": "https://pythia.c3x-solutions.com/",
+  "repository": "https://github.com/pythia-the-oracle/pythia-oracle-mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["pythia-oracle"],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "pythia-oracle-mcp",
+      "version": "0.12.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "pythia-oracle-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 35246080
+  },
+  "tools": [
+    {
+      "name": "list_tokens",
+      "description": "List all tokens tracked by Pythia with status and reliability info. Returns token symbols, categories, data source count, 30-day uptime, and operational status. Covers cross-chain tokens (BTC, SOL…"
+    },
+    {
+      "name": "get_token_feeds",
+      "description": "Get all available indicator feeds for a specific token. Shows every feed name (EMA, RSI, Bollinger, Volatility across all timeframes), the token's reliability stats, and data source count. Feed names…"
+    },
+    {
+      "name": "get_market_summary",
+      "description": "Get a summary of all tokens tracked by Pythia with operational overview. Returns system-wide stats, tokens grouped by status, uptime distribution, data source health, and infrastructure status…"
+    },
+    {
+      "name": "check_oracle_health",
+      "description": "Check the reliability and uptime of Pythia's oracle system. Returns per-token 30-day uptime (sorted worst-first so problems surface immediately), recent daily status history, data source health, and…"
+    },
+    {
+      "name": "get_contracts",
+      "description": "Get Pythia contract addresses for on-chain integration. Shows all supported chains."
+    },
+    {
+      "name": "get_pricing",
+      "description": "Get Pythia pricing tiers and free trial info. Prices are live from the data feed."
+    },
+    {
+      "name": "get_integration_guide",
+      "description": "Get Solidity code to integrate Pythia into a smart contract. Args: tier: 'discovery' (single value), 'analysis', 'speed', or 'complete'. chain: Optional chain key (e.g. 'mainnet', 'amoy'…"
+    },
+    {
+      "name": "get_events_info",
+      "description": "Get overview of Pythia Events — on-chain indicator alert subscriptions. Returns pricing, supported conditions, subscriber flow, registry addresses per chain, and current subscription stats. Events…"
+    },
+    {
+      "name": "get_events_guide",
+      "description": "Get Solidity code to subscribe to Pythia Events (indicator alerts). Returns a complete contract that approves LINK, subscribes to an indicator alert, listens for PythiaEvent, and can cancel for a…"
+    },
+    {
+      "name": "subscribe_info",
+      "description": "Plan a specific Pythia Events subscription with cost and exact calls. Args: feed_name: Feed name to monitor (e.g. 'pol_RSI_5M_14', 'bitcoin_EMA_1H_20') condition: 0=ABOVE, 1=BELOW, 2=CROSSES_ABOVE…"
+    },
+    {
+      "name": "get_visions_info",
+      "description": "Get overview of Pythia Visions — walk-forward validated market intelligence on-chain. Returns the walk-forward validated patterns with accuracy stats, the Vision Registry contract address…"
+    },
+    {
+      "name": "get_visions_guide",
+      "description": "Get Solidity code to subscribe to Pythia Visions and listen for VisionFired events. Returns a complete contract that subscribes to the PythiaVisionRegistry, receives VisionFired events with pattern…"
+    },
+    {
+      "name": "get_vision_history",
+      "description": "Get recent Pythia Visions fired for a token with pattern breakdown and stats. Args: token: Token symbol to check (default: BTC). Case-insensitive. For the live list of Vision tokens call…"
+    },
+    {
+      "name": "get_vision_payload",
+      "description": "Get the full enriched object for a fired Pythia Vision by id. Returns the rich AI-facing companion to the on-chain VisionFired event: pattern metadata with numeric ranges, failure profile (avg return…"
+    },
+    {
+      "name": "lookup_event_feed",
+      "description": "Reverse-lookup a Pythia Event feedId (bytes32) to its human-readable feed name. Subscribers receive bytes32 feedId in SubscriptionCreated and PythiaEvent events. This tool maps that hash back to the…"
+    },
+    {
+      "name": "list_subscriptions",
+      "description": "Enumerate active Pythia Event subscriptions owned by an address. Returns every subscription where active=true (not yet fired, expired, or cancelled). Without this tool, dApps and dashboards have to…"
+    },
+    {
+      "name": "get_feed_value",
+      "description": "Get the latest computed value of a Pythia indicator feed. Reads from the live cache (feed_values table) populated by the indicator pipeline on every cycle. Off-chain AI agents use this when reasoning…"
+    },
+    {
+      "name": "get_indicator_history",
+      "description": "Read Pythia's public, immutable indicator history for a feed over a date range — and optionally settle a condition against it. Backed by the free day-file archive at…"
+    }
+  ]
+}

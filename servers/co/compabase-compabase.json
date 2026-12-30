@@ -1,0 +1,25 @@
+{
+  "name": "Compabase",
+  "description": "Look up over 3 million companies in Poland with their owners, board members and accounts.",
+  "publisher": "Compabase",
+  "website": "https://compabase.com/",
+  "repository": "https://github.com/ContentWriterco/compabase-mcp",
+  "url": "https://compabase.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Compabase API key",
+      "hint": "At first connect. After signup: from request_signup/check_signup or compabase.com/integrations.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 5,
+  "searchText": "Compabase. 3M+ Polish companies (KRS, CEIDG): financials, people, rankings and public registries."
+}

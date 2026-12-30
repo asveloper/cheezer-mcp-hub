@@ -1,0 +1,11 @@
+{
+  "name": "Kolena",
+  "description": "Check loan files against your own checklist, with the page behind each finding.",
+  "publisher": "Kolena",
+  "website": "https://www.kolena.com/",
+  "url": "https://agents-api.kolena.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

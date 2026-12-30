@@ -1,0 +1,22 @@
+{
+  "name": "CRMWA WhatsApp Cloud CRM",
+  "description": "WhatsApp Cloud CRM for chats, leads, templates, broadcasts, and analytics.",
+  "publisher": "TheMohdSuhail",
+  "website": "https://crmwa.isgul.com/",
+  "repository": "https://github.com/TheMohdSuhail/crmwa-plugin",
+  "url": "https://crmwa.isgul.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "crmwa_mcp_api_key",
+      "label": "Crmwa MCP API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "VPSBenchmarks",
+  "description": "Compare the rented servers of many hosts and how fast they were in tests, on VPSBenchmarks.",
+  "publisher": "VPSBenchmarks",
+  "website": "https://vpsbenchmarks.com/",
+  "url": "https://mcp.vpsbenchmarks.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

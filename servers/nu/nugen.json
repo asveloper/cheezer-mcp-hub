@@ -1,0 +1,20 @@
+{
+  "name": "Nugen",
+  "description": "Run calls to the Nugen AI API.",
+  "publisher": "nugen-in",
+  "repository": "https://github.com/nugen-in/agent-toolkit",
+  "url": "https://mcp.nugen.in/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "nugen_api_key",
+      "label": "Nugen API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

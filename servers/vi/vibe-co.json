@@ -1,0 +1,11 @@
+{
+  "name": "Vibe.co",
+  "description": "Plan, start and measure ads on streaming TV with your Vibe.co account.",
+  "publisher": "Vibe.co",
+  "website": "https://vibe.co/",
+  "url": "https://api.vibe.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

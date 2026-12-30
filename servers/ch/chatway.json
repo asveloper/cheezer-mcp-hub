@@ -1,0 +1,11 @@
+{
+  "name": "Chatway",
+  "description": "AI customer support for live chat, WhatsApp, Facebook Messenger, Instagram DMs and email.",
+  "publisher": "Chatway",
+  "website": "https://chatway.app/",
+  "repository": "https://github.com/Chatway-app/chatway-mcp-server",
+  "url": "https://mcp.chatway.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 35
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Atak Domain",
+  "description": "Check, buy and manage domains and their DNS at the Turkish registrar Atak Domain.",
+  "publisher": "Atak Domain",
+  "website": "https://www.atakdomain.com/agents/connect-your-account.md",
+  "url": "https://api.atakdomain.com/mcp/account",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Atak Domain. Manage your Atak Domain domains, DNS records and name servers; check prices and fill your cart."
+}

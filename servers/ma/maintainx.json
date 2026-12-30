@@ -1,0 +1,10 @@
+{
+  "name": "MaintainX",
+  "description": "See the work orders, machines and upkeep of your plant in MaintainX. It only reads.",
+  "publisher": "MaintainX",
+  "website": "https://maintainx.com/",
+  "url": "https://mcp.maintainx.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

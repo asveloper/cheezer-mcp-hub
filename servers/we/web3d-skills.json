@@ -1,0 +1,54 @@
+{
+  "name": "Web3D Skills",
+  "description": "Search the API of Babylon Lite, check Babylon and WGSL code and pick the right engine for a 3D page.",
+  "publisher": "Raanan Weber",
+  "repository": "https://github.com/RaananW/Web3DSkills",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "web3d-skills-mcp",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "web3d-skills-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 259661824
+  },
+  "tools": [
+    {
+      "name": "search_babylon_lite_api",
+      "title": "Search the Babylon Lite API",
+      "description": "Find @babylonjs/lite exports by name or topic (e.g. 'shadow directional', 'thin instances', 'compute storage buffer'). Returns signatures and one-line docs from the installed version.",
+      "readOnly": true
+    },
+    {
+      "name": "get_babylon_lite_api",
+      "title": "Get Babylon Lite declarations",
+      "description": "Get the full TypeScript declarations (including doc comments and every option field) of @babylonjs/lite exports by exact name. Unknown names return the closest real exports.",
+      "readOnly": true
+    },
+    {
+      "name": "validate_babylon_code",
+      "title": "Validate Babylon code",
+      "description": "Type-check a complete TypeScript module against the Babylon packages installed in the project, flag forbidden patterns (three.js, the BABYLON global, raw WebGL/WebGPU setup, Babylon.js idioms in Lite…",
+      "readOnly": true
+    },
+    {
+      "name": "validate_wgsl",
+      "title": "Validate WGSL",
+      "description": "Compile WGSL with a real WebGPU shader compiler (Tint, as in Chrome; naga as fallback) and report errors with line and column. Targets: a standalone module, or the code Lite builds for…",
+      "readOnly": true
+    },
+    {
+      "name": "recommend_babylon_engine",
+      "title": "Recommend Babylon Lite or Babylon.js",
+      "description": "Decide between Babylon Lite and Babylon.js for a list of required features, using the exports of the installed @babylonjs/lite rather than documentation.",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "VirusTotal",
+  "description": "Threat reports, file and URL submissions, and analysis recovery.",
+  "publisher": "VirusTotal",
+  "website": "https://ai.virustotal.com/",
+  "repository": "https://github.com/VirusTotal/virustotal-mcp",
+  "url": "https://ai.virustotal.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 63
+}

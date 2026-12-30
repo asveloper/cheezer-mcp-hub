@@ -1,0 +1,11 @@
+{
+  "name": "Sezamo",
+  "description": "Find groceries at Sezamo, an online supermarket for Bucharest in Romania.",
+  "publisher": "Rohlik Group",
+  "website": "https://sezamo.ro/",
+  "url": "https://mcp.sezamo.ro/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

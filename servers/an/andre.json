@@ -1,0 +1,12 @@
+{
+  "name": "André",
+  "description": "Look up French election results since 1999 by polling station, with maps, in André.",
+  "publisher": "André",
+  "website": "https://andre.vote/",
+  "repository": "https://github.com/joelgombin/andre-mcp",
+  "url": "https://mcp.andre.vote/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "André — Analyse électorale française. Résultats des élections françaises 1999-2026 par bureau de vote, socio-démo INSEE et cartes."
+}

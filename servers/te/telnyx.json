@@ -1,0 +1,22 @@
+{
+  "name": "Telnyx",
+  "description": "Manage phone numbers, calls, messages and SIM cards in Telnyx.",
+  "publisher": "team-telnyx",
+  "repository": "https://github.com/team-telnyx/ai",
+  "url": "https://api.telnyx.com/v2/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "telnyx_api_key",
+      "label": "Telnyx API key",
+      "hint": "Sent as a token to the Telnyx MCP server. Get one at portal.telnyx.com.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 232
+}

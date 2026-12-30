@@ -1,0 +1,10 @@
+{
+  "name": "Partnr",
+  "description": "Get prices, company figures, funds and news of the Brazilian stock market from Partnr.",
+  "publisher": "Partnr",
+  "website": "https://partnr.ai/",
+  "url": "https://mcp.partnr.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

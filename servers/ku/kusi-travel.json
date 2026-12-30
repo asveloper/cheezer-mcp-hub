@@ -1,0 +1,11 @@
+{
+  "name": "Kusi Travel",
+  "description": "Read travel guides for Peru and the rules for visiting Machu Picchu.",
+  "publisher": "Kusi Travel",
+  "website": "https://kusi.travel/developers/",
+  "url": "https://kusi.travel/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Kusi Travel — Peru Guides & Public Info. Read-only Peru travel guides, Machu Picchu rules, Kusi policies & browser sign-up. No account."
+}

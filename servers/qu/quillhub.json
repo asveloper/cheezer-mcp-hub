@@ -1,0 +1,12 @@
+{
+  "name": "QuillHub",
+  "description": "Search your calls and meetings in QuillHub, read who said what and turn recordings into text.",
+  "publisher": "QuillHub",
+  "website": "https://quillhub.ai/",
+  "repository": "https://github.com/Tim-nocode/quillhub-mcp",
+  "url": "https://mcp.quillhub.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QuillHub. Meeting transcripts for AI agents: search calls, read who said what, transcribe files and links."
+}

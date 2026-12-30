@@ -1,0 +1,23 @@
+{
+  "name": "Geonode",
+  "description": "Web data. Extract web pages, crawl websites, discover URLs, and search the web.",
+  "publisher": "Geonode",
+  "website": "https://geonode.com/",
+  "repository": "https://github.com/geonodecom/gemini-extension",
+  "url": "https://mcp.geonode.com/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "geonode_api_key",
+      "label": "Geonode API key",
+      "hint": "Your Geonode API key from app.geonode.com. Stored in the system keychain.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 7
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Estate AI",
+  "description": "Review properties and request owner approval for new listings, photo uploads and image enhancement in Estate AI.",
+  "publisher": "pixel-perfects-developer",
+  "repository": "https://github.com/pixel-perfects-developer/estate-ai-gemini",
+  "url": "https://estateai-customer-mcp.onrender.com/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "stars": 0,
+  "includeTools": [
+    "list_services",
+    "search_properties",
+    "list_photos",
+    "job_status",
+    "plan_edit",
+    "prepare_property",
+    "prepare_import",
+    "prepare_enhancement"
+  ]
+}

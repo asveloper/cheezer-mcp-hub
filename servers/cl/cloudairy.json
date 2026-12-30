@@ -1,0 +1,11 @@
+{
+  "name": "Cloudairy",
+  "description": "Preview diagrams in chat and save them as editable Cloudairy boards; read and search your boards.",
+  "publisher": "Cloudairy",
+  "website": "https://cloudairy.com/",
+  "repository": "https://github.com/cloudairy-com/cloudairy-mcp-connect",
+  "url": "https://mcp.cloudairy.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

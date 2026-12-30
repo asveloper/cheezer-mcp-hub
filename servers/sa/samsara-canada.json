@@ -1,0 +1,11 @@
+{
+  "name": "Samsara Canada",
+  "description": "Ask about vehicles, drivers, safety and routes of your fleet in Samsara, for accounts in Canada.",
+  "publisher": "Samsara",
+  "website": "https://samsara.com/",
+  "url": "https://mcp.ca.samsara.com/v2/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

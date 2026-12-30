@@ -1,0 +1,25 @@
+{
+  "name": "NewsCatcher",
+  "description": "Find news in many languages, follow a topic over time and look into companies.",
+  "publisher": "NewsCatcher",
+  "website": "https://newscatcherapi.com/",
+  "repository": "https://github.com/Newscatcher/newscatcher-mcp",
+  "url": "https://mcp.newscatcherapi.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "NewsCatcher API key",
+      "hint": "NewsCatcher API key from platform.newscatcherapi.com. Leave it out to sign in with your NewsCatcher account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "NewsCatcher MCP. Search news in any language, track coverage over time, and research companies and events."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ISI Markets",
+  "description": "Look up data on economies, industries, companies and money flows in ISI Markets.",
+  "publisher": "ISI Markets",
+  "website": "https://isimarkets.com/",
+  "url": "https://mcp.isimarkets.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

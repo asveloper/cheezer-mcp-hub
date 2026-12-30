@@ -1,0 +1,13 @@
+{
+  "name": "MathCelebrity",
+  "description": "Solve math problems step by step and make quizzes and practice tasks.",
+  "publisher": "MathCelebrity",
+  "website": "https://www.mathcelebrity.com/agents/",
+  "repository": "https://github.com/mathcelebrity/api",
+  "url": "https://api.mathcelebrity.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MathCelebrity. Solve math problems with steps, make quizzes, define terms and find math calculators."
+}

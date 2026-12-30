@@ -1,0 +1,10 @@
+{
+  "name": "Traitprint",
+  "description": "Portable, user-owned career vault. Query skills, STAR stories, and philosophies, and build the vault with the bundled agent skills.",
+  "publisher": "DataViking-Tech",
+  "repository": "https://github.com/DataViking-Tech/traitprint",
+  "url": "https://api.traitprint.com/functions/v1/mcp-server",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

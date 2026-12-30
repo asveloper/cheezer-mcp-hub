@@ -1,0 +1,11 @@
+{
+  "name": "Sprout",
+  "description": "Read-only cash flow, spending, subscriptions and transaction search from your US and Canadian banks.",
+  "publisher": "MindCraftersGroup",
+  "website": "https://sprout.mindcrafters.group/",
+  "repository": "https://github.com/MindCraftersGroup/sprout-claude-plugin",
+  "url": "https://api-sprout.mindcrafters.group/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

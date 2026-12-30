@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Kicad",
+  "description": "Hosted KiCad: design rule checks, Gerber files, schematic PDFs, board pictures and BOMs.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/kicad/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

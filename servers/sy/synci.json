@@ -1,0 +1,11 @@
+{
+  "name": "Synci",
+  "description": "See the balances, payments and holdings of your bank, investment and crypto accounts. It only reads.",
+  "publisher": "Synci",
+  "website": "https://synci.io/",
+  "url": "https://api.synci.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Synci. Read-only access to your bank, investment, and crypto accounts: balances, transactions, holdings."
+}

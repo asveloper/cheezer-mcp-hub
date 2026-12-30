@@ -1,0 +1,13 @@
+{
+  "name": "Quantus",
+  "description": "Build strategies for Korean and U.S. stocks, test them on past prices and approve each order.",
+  "publisher": "Quantus",
+  "website": "https://www.quantus.kr/",
+  "repository": "https://github.com/STOA-company/quantus-plugins",
+  "url": "https://vibe-api.quantus.kr/mcp/cloud",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Quantus Cloud. Korean & US stock backtesting, market/factor data, and human-confirmed order cards."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "BMLT Meetings",
+  "description": "Find meetings of Narcotics Anonymous anywhere in the world.",
+  "publisher": "BMLT Project",
+  "website": "https://mcp.bmlt.app/",
+  "repository": "https://github.com/bmlt-enabled/bmlt-server-mcp",
+  "url": "https://mcp.bmlt.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BMLT Meetings. Search Narcotics Anonymous meetings worldwide via the BMLT directory."
+}

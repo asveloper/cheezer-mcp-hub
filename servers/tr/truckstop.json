@@ -1,0 +1,11 @@
+{
+  "name": "Truckstop",
+  "description": "Look up loads, freight rates and carriers in North America on Truckstop.",
+  "publisher": "Truckstop",
+  "website": "https://truckstop.com/",
+  "url": "https://mcp.truckstop.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "One",
+  "description": "Find, document and execute authenticated API calls across 1000+ apps.",
+  "publisher": "withoneai",
+  "website": "https://withone.ai/",
+  "repository": "https://github.com/withoneai/mcp",
+  "url": "https://mcp.withone.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 12
+}

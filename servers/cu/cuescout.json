@@ -1,0 +1,11 @@
+{
+  "name": "CueScout",
+  "description": "Check whether AI assistants name your business and what to add to your website with CueScout.",
+  "publisher": "CueScout",
+  "website": "https://cuescout.com/",
+  "url": "https://mcp.cuescout.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "CueScout. Check if ChatGPT or Perplexity names a brand for a buying question, and if AI bots can read a site."
+}

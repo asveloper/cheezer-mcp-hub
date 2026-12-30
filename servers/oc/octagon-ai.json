@@ -1,0 +1,11 @@
+{
+  "name": "Octagon AI",
+  "description": "Cited AI research on public companies: SEC filings, earnings call transcripts, financial statements, market data, and analyst estimates.",
+  "publisher": "Octagon AI",
+  "repository": "https://github.com/OctagonAI/octagon-ai-gemini-extension",
+  "url": "https://mcp.octagonai.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": ["octagon-agent", "octagon-deep-research-agent"]
+}

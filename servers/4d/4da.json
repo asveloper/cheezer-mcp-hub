@@ -1,0 +1,66 @@
+{
+  "name": "4DA",
+  "description": "Tells whether a version of a package is safe to use and what changes with an upgrade, for npm, PyPI, crates.io and Go.",
+  "publisher": "4DA Systems",
+  "website": "https://4da.ai/mcp/",
+  "repository": "https://github.com/4DA-Systems/4DA",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 2,
+  "excludeTools": ["vulnerability_scan", "dependency_health", "upgrade_planner", "ecosystem_pulse"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@4da/mcp-server",
+      "version": "6.7.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 35987456
+  },
+  "tools": [
+    {
+      "name": "upgrade_impact",
+      "title": "Upgrade impact",
+      "description": "What changes between the installed version of ONE dependency and a target: changelog per release, breaking changes, deprecations, security fixes, and this project's files that import it. Call before…",
+      "readOnly": true
+    },
+    {
+      "name": "dependency_check",
+      "title": "Dependency check",
+      "description": "Is a dependency version safe to write? Verdict on an exact version, or safe releases in a constraint (\"7.x\", \"~=3.1\"); npm, crates.io, PyPI, Go. Call BEFORE writing any version to a manifest: add…",
+      "readOnly": true
+    },
+    {
+      "name": "what_should_i_know",
+      "title": "Pre-task briefing",
+      "description": "Pre-task briefing (npm, PyPI, crates.io and Go packages only): advisories and a verdict. Call BEFORE a non-trivial task with its packages and each version; public: false for private registries…",
+      "readOnly": true
+    },
+    {
+      "name": "get_context",
+      "title": "User context",
+      "description": "What 4DA knows about the user: role, tech stack, interests, exclusions, and detected project context. Call FIRST when you need to know what the user works on before answering or recommending.",
+      "readOnly": true
+    },
+    {
+      "name": "decision_memory",
+      "title": "Decision memory",
+      "description": "Record, list, update, or supersede the developer's architectural and tech decisions. Call when the user makes, changes, or asks about a settled decision or convention."
+    },
+    {
+      "name": "check_decision_alignment",
+      "title": "Decision alignment check",
+      "description": "Check whether a technology or pattern aligns with the developer's recorded decisions. Call BEFORE suggesting a major tech change, new library, or architecture shift.",
+      "readOnly": true
+    },
+    {
+      "name": "agent_memory",
+      "title": "Agent memory",
+      "description": "Cross-agent persistent memory: what one agent learns, any agent can recall. Call to store a discovery, decision, or warning, or to recall prior context before starting work."
+    }
+  ]
+}

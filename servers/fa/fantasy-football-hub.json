@@ -1,0 +1,12 @@
+{
+  "name": "Fantasy Football Hub",
+  "description": "Get Fantasy Premier League predictions, fixtures and news for your own team.",
+  "publisher": "Fantasy Football Hub",
+  "website": "https://www.fantasyfootballhub.co.uk/",
+  "url": "https://public-api.fantasyfootballhub.co.uk/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Fantasy Football Hub. Fantasy Premier League predictions, fixture difficulty, team news and your own FPL team and leagues."
+}

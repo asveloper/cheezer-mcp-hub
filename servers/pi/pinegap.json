@@ -1,0 +1,10 @@
+{
+  "name": "Pinegap",
+  "description": "Research listed companies, review earnings and follow an investment idea in Pinegap.",
+  "publisher": "Pinegap",
+  "website": "https://www.pinegap.ai/",
+  "url": "https://mcp.pinegap.ai",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

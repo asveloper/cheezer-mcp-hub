@@ -1,0 +1,12 @@
+{
+  "name": "Nunify",
+  "description": "Look up the data of the events you run in Nunify and manage them from the chat.",
+  "publisher": "Nunify",
+  "website": "https://www.nunify.com/",
+  "url": "https://app.nunify.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nunify. Enables AI assistants to retrieve event data and execute event management operations in Nunify."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ALT/FNDATA",
+  "description": "Look up what watches, art, classic cars and wine sold for at auctions. It only reads.",
+  "publisher": "ALT/FNDATA",
+  "website": "https://altfndata.com/",
+  "repository": "https://github.com/altfndata/altfndata-mcp",
+  "url": "https://mcp.altfndata.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ALT/FNDATA. Auction comparables for luxury & collectibles appraisal: search, stats, price trends, valuations."
+}

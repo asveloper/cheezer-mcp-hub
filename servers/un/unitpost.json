@@ -1,0 +1,11 @@
+{
+  "name": "Unitpost",
+  "description": "Email and SMS infrastructure, run by your agent: send, campaigns, contacts, domains, webhooks.",
+  "publisher": "Unitpost",
+  "website": "https://www.unitpost.com/",
+  "repository": "https://github.com/unitpostcom/unitpost-plugin",
+  "url": "https://mcp.unitpost.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

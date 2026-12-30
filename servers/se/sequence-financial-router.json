@@ -1,0 +1,10 @@
+{
+  "name": "Sequence Financial Router",
+  "description": "See your accounts and how your money moves between them in Sequence. It only reads.",
+  "publisher": "Sequence",
+  "website": "https://getsequence.io/",
+  "url": "https://app.getsequence.io/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

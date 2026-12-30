@@ -1,0 +1,10 @@
+{
+  "name": "Atmos Pro",
+  "description": "See how the Terraform deployments of your team run in Atmos Pro and what no longer matches.",
+  "publisher": "Cloud Posse",
+  "website": "https://atmos-pro.com/",
+  "url": "https://atmos-pro.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

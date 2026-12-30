@@ -1,0 +1,12 @@
+{
+  "name": "Bugsly",
+  "description": "List, read and resolve Bugsly error-tracking issues and check monitors.",
+  "publisher": "airdropfi",
+  "website": "https://bugsly.dev/agents",
+  "repository": "https://github.com/airdropfi/bugsly-gemini-extension",
+  "url": "https://bugsly.dev/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1,
+  "excludeTools": ["get_checkout_url"]
+}

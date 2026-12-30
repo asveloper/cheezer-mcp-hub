@@ -1,0 +1,12 @@
+{
+  "name": "PlayDrop",
+  "description": "Publish, test and share browser games on PlayDrop.",
+  "publisher": "PlayDrop",
+  "website": "https://www.playdrop.ai/",
+  "repository": "https://github.com/playdrop-ai/playdrop-plugin",
+  "url": "https://mcp.playdrop.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PlayDrop. Publish, test and share browser games on PlayDrop from your AI agent."
+}

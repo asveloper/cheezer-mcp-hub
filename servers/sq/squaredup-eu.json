@@ -1,0 +1,13 @@
+{
+  "name": "SquaredUp EU",
+  "description": "Query and manage SquaredUp dashboards and KPIs, for accounts in the EU region.",
+  "publisher": "SquaredUp",
+  "website": "https://docs.squaredup.com/",
+  "repository": "https://github.com/squaredup/mcp",
+  "url": "https://eu.mcp.squaredup.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SquaredUp (EU). Query and manage SquaredUp dashboards, data streams, the knowledge graph, and KPIs (EU region)."
+}

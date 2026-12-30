@@ -1,0 +1,10 @@
+{
+  "name": "VENDi Hub",
+  "description": "Look after your vending machines, their goods and prices in VENDi Hub, a tool in German.",
+  "publisher": "VENDi",
+  "website": "https://vendi-hub.com/",
+  "url": "https://mcp.vendi-hub.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

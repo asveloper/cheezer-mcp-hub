@@ -1,0 +1,10 @@
+{
+  "name": "Compliancely",
+  "description": "Check tax numbers and records of US companies before you work with them in Compliancely.",
+  "publisher": "Compliancely",
+  "website": "https://compliancely.com/",
+  "url": "https://mcp.compliancely.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

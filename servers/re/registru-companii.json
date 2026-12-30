@@ -1,0 +1,11 @@
+{
+  "name": "Registru Companii",
+  "description": "Look up Romanian companies: finances, insolvency, court cases, contracts and tenders.",
+  "publisher": "Registru Companii",
+  "website": "https://registrucompanii.ro/ai",
+  "url": "https://api.registrucompanii.ro/public/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Registru Companii. Romanian company data from official registers: finances, insolvency, courts, contracts, tenders."
+}

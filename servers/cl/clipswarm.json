@@ -1,0 +1,12 @@
+{
+  "name": "ClipSwarm",
+  "description": "Turn recordings and Twitch or Kick streams into short clips with captions and plan the posts.",
+  "publisher": "ClipSwarm",
+  "website": "https://clipswarm.ai/",
+  "repository": "https://github.com/marginsystems/clipswarm-mcp",
+  "url": "https://clipswarm.ai/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ClipSwarm (clipswarm.ai). Official ClipSwarm (clipswarm.ai): streams to captioned shorts, AI clip editor, post scheduling."
+}

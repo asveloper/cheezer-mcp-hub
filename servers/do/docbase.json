@@ -1,0 +1,13 @@
+{
+  "name": "DocBase",
+  "description": "Work with your team's notes in the Japanese knowledge service DocBase.",
+  "publisher": "DocBase",
+  "website": "https://docbase.io/",
+  "repository": "https://github.com/krayinc/docbase-mcp-server",
+  "url": "https://mcp.docbase.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DocBase MCP server for AI agents"
+}

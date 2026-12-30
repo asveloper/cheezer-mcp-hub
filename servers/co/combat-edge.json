@@ -1,0 +1,10 @@
+{
+  "name": "Combat Edge",
+  "description": "MMA analysis with Combat Edge data: fighter profiles, the promotion-blind Combat Edge Elo, rankings, event cards, round-by-round stat leaders and a publicly graded prediction model.",
+  "publisher": "fredlambert",
+  "repository": "https://github.com/fredlambert/combat-edge-gemini-extension",
+  "url": "https://combat-edge.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Accounted",
+  "description": "Keep the books of a company in Sweden: entries, invoices and reports, in Accounted.",
+  "publisher": "Accounted",
+  "website": "https://accounted.se/",
+  "url": "https://app.accounted.se/api/extensions/ext/mcp-server/mcp?tool_namespace=accounted&auth=required",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

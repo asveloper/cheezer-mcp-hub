@@ -1,0 +1,11 @@
+{
+  "name": "HausCraft",
+  "description": "Builds houses in 3D: walls, roofs, rooms and lots, every piece sized, with material takeoffs.",
+  "publisher": "HausCraft",
+  "website": "https://hauscraft.app/",
+  "repository": "https://github.com/hauscraftapp/plugins",
+  "url": "https://hauscraft.app/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

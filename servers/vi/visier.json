@@ -1,0 +1,19 @@
+{
+  "name": "Visier",
+  "description": "Ask questions about hiring, turnover, pay and other workforce data in Visier.",
+  "publisher": "Visier Solutions",
+  "url": "https://{tenant}.app.visier.com/visier-query-mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "fields": [
+    {
+      "id": "tenant",
+      "label": "Visier tenant",
+      "hint": "The first part of the address you sign in at: acme in acme.app.visier.com.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Epidemic Sound",
+  "description": "Find music and sound effects for your videos in Epidemic Sound.",
+  "publisher": "Epidemic Sound",
+  "website": "https://www.epidemicsound.com/",
+  "url": "https://www.epidemicsound.com/a/mcp-service/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Cloud-hosted MCP server for Epidemic Sound"
+}

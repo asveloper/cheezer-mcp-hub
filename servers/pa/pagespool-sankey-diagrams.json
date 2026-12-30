@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Sankey Diagrams",
+  "description": "Sankey diagram maker: where money, energy or applications come from and where they go, to print.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/d3/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

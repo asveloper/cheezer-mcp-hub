@@ -1,0 +1,11 @@
+{
+  "name": "Demostack",
+  "description": "Look after the product demos that your sales team shows to customers in Demostack.",
+  "publisher": "Demostack",
+  "website": "https://demostack.com/",
+  "url": "https://mcp.demostack.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

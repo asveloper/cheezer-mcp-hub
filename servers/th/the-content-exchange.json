@@ -1,0 +1,10 @@
+{
+  "name": "The Content Exchange",
+  "description": "Find articles of other papers that your own may print, on The Content Exchange.",
+  "publisher": "The Content Exchange",
+  "website": "https://tce.exchange/",
+  "url": "https://mcp.tce.exchange/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

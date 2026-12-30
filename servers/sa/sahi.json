@@ -1,0 +1,11 @@
+{
+  "name": "Sahi",
+  "description": "See your money, shares, positions and orders at the Indian broker Sahi and live prices.",
+  "publisher": "Sahi",
+  "website": "https://sahi.com/",
+  "url": "https://mcp.sahi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

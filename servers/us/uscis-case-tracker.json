@@ -1,0 +1,12 @@
+{
+  "name": "USCIS Case Tracker",
+  "description": "Follow your immigration case at the U.S. office USCIS and practice for the citizenship test.",
+  "publisher": "Case Tracker",
+  "website": "https://uscistracker.co/",
+  "repository": "https://github.com/uscistracker/case-tracker-mcp",
+  "url": "https://uscistracker.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Case Tracker. Follow USCIS cases, understand statuses and practice for the civics test. Not affiliated with USCIS."
+}

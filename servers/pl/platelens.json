@@ -1,0 +1,10 @@
+{
+  "name": "PlateLens",
+  "description": "See your meals, sports, weight and blood sugar in the food diary PlateLens. It only reads.",
+  "publisher": "PlateLens",
+  "website": "https://platelens.app/",
+  "url": "https://mcp.platelens.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

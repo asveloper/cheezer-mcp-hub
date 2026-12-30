@@ -1,0 +1,10 @@
+{
+  "name": "Selfinance",
+  "description": "Follow what you own, spend and owe in one place with Selfinance.",
+  "publisher": "Selfinance",
+  "website": "https://selfinance.pro/",
+  "url": "https://mcp.selfinance.pro/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

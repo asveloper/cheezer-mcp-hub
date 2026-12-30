@@ -1,0 +1,12 @@
+{
+  "name": "Keel",
+  "description": "Build trading strategies for Hyperliquid and test them on past data or with paper money.",
+  "publisher": "Keel",
+  "website": "https://usekeel.io/",
+  "url": "https://mcp.usekeel.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["keel"],
+  "reviewed": true,
+  "searchText": "Keel: Hyperliquid backtesting. Backtesting and paper trading for quant and algo strategies on Hyperliquid perps: crypto, stocks, FX"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "RegAI Legal",
+  "description": "Look up laws, court decisions and official rulings of Taiwan. It only reads.",
+  "publisher": "RegAI",
+  "website": "https://regai.tw/",
+  "repository": "https://github.com/RegAI-tw/regai-legal-mcp",
+  "url": "https://mcp.regai.tw/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RegAI Legal MCP (Taiwan). Taiwan law, court decisions and agency regulations for your AI: statutes, rulings, read-only."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Scorecard",
+  "description": "Test how good the answers of your language model app are and find out what makes them better.",
+  "publisher": "Scorecard",
+  "website": "https://scorecard.io/",
+  "repository": "https://github.com/scorecard-ai/scorecard-node",
+  "url": "https://mcp.scorecard.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MCP server providing access to the Scorecard API to evaluate and optimize LLM systems."
+}

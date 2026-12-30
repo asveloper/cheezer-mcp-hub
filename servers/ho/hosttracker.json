@@ -1,0 +1,13 @@
+{
+  "name": "HostTracker",
+  "description": "Check websites from over 300 places and manage monitors and alerts in HostTracker.",
+  "publisher": "HostTracker",
+  "website": "https://www.host-tracker.com/",
+  "repository": "https://github.com/HostTracker/mcp",
+  "url": "https://mcp.host-tracker.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "HostTracker. Website uptime monitoring: run checks from 300+ locations, manage monitors, alerts and incidents"
+}

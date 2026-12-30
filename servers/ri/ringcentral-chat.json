@@ -1,0 +1,11 @@
+{
+  "name": "RingCentral Chat",
+  "description": "Read, search and send messages in your company's RingCentral team chats.",
+  "publisher": "RingCentral",
+  "website": "https://ringcentral.com/",
+  "url": "https://mcp.labs.ringcentral.com/ringex/v1.1.0/team-chat",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

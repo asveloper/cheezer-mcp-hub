@@ -1,0 +1,13 @@
+{
+  "name": "Trent",
+  "description": "Have your code or website checked for security holes and follow their repair with Trent.",
+  "publisher": "Trent",
+  "website": "https://trent.ai/",
+  "repository": "https://github.com/trnt-ai/trent-agent-plugin",
+  "url": "https://mcp.trent.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Trent. Security reviews, threat models over a repo or website, and remediation tracking, in your editor."
+}

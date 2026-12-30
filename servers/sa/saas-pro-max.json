@@ -1,0 +1,11 @@
+{
+  "name": "SaaS Pro Max",
+  "description": "See how people use your product, which campaigns bring in money, and switch features on and off.",
+  "publisher": "SaaS Pro Max",
+  "website": "https://saaspro.dev/",
+  "url": "https://saaspro.dev/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SaaS Pro Max. Product analytics, error tracking, feature flags and SaaS operations with scoped OAuth access."
+}

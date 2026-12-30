@@ -1,0 +1,73 @@
+{
+  "name": "Darkmoon Pro",
+  "description": "Start tests of your own systems on your Darkmoon Pro server, follow them and read what they found.",
+  "publisher": "ASC IT",
+  "repository": "https://github.com/ASCIT31/darkmoon-mcp-server",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "darkmoon_base_url",
+      "label": "Address of your Darkmoon Pro",
+      "hint": "Such as https://darkmoon.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "DARKMOON_BASE_URL"
+    },
+    {
+      "id": "darkmoon_username",
+      "label": "Darkmoon user name",
+      "hint": "Of a user of its dashboard.",
+      "secret": false,
+      "in": "env",
+      "variable": "DARKMOON_USERNAME"
+    },
+    {
+      "id": "darkmoon_password",
+      "label": "Darkmoon password",
+      "secret": true,
+      "in": "env",
+      "variable": "DARKMOON_PASSWORD"
+    }
+  ],
+  "aliases": ["darkmoon"],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@darkmoon_ai/mcp-server",
+      "version": "0.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "darkmoon-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25325568
+  },
+  "tools": [
+    {
+      "name": "run_pentest",
+      "title": "Start a Darkmoon pentest",
+      "description": "Start an autonomous Darkmoon penetration test against one authorized target. The run executes in the background and can take a long time. Returns the run_id; poll it with get_run_status and read…"
+    },
+    {
+      "name": "get_run_status",
+      "title": "Get run status",
+      "description": "Report whether a Darkmoon run is 'running', 'completed', 'error' or 'unknown' (run log not found), with the event count and the 5 most recent events.",
+      "readOnly": true
+    },
+    {
+      "name": "list_campaigns",
+      "title": "List campaigns",
+      "description": "List the Darkmoon campaigns visible to the dashboard user, with ids and status. Use a campaign id with get_findings.",
+      "readOnly": true
+    },
+    {
+      "name": "get_findings",
+      "title": "Get campaign findings",
+      "description": "Return the vulnerabilities and aggregated severity statistics for a Darkmoon campaign (read only). Each finding carries title, severity, CVSS score, category, status (exploited, confirmed or…",
+      "readOnly": true
+    }
+  ]
+}

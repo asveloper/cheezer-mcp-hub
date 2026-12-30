@@ -1,0 +1,11 @@
+{
+  "name": "Émile",
+  "description": "Keep track of the wines in your cellar, search over 100,000 wines and ask what to open.",
+  "publisher": "Émile",
+  "website": "https://emile.wine/",
+  "url": "https://mcp.emile.wine/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Émile. MCP server for the Émile wine cellar — list, add, recommend, scan and search 100k+ wines."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "InfluenceKit",
+  "description": "Follow your campaigns with influencers and how well their posts do, in InfluenceKit.",
+  "publisher": "InfluenceKit",
+  "website": "https://influencekit.com/",
+  "url": "https://api.influencekit.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

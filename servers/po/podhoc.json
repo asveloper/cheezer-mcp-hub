@@ -1,0 +1,10 @@
+{
+  "name": "Podhoc",
+  "description": "Get started with Podhoc and turn your sources into private podcasts with a delegated account.",
+  "publisher": "nexoapex",
+  "repository": "https://github.com/nexoapex/podhoc-agents",
+  "url": "https://api-ext.podhoc.com/v1/mcp/start",
+  "category": "media",
+  "signIn": ["none"],
+  "stars": 0
+}

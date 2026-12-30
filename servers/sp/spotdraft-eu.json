@@ -1,0 +1,11 @@
+{
+  "name": "SpotDraft EU",
+  "description": "Find and review the contracts of your company in SpotDraft, for accounts in the EU.",
+  "publisher": "SpotDraft",
+  "website": "https://spotdraft.com/",
+  "url": "https://mcp.eu.spotdraft.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

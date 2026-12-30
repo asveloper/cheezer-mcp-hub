@@ -1,0 +1,10 @@
+{
+  "name": "Nano Studio Pro",
+  "description": "Personal asset search engine: everything you make or upload is searchable by what's inside it.",
+  "publisher": "spaceshiplabs1",
+  "repository": "https://github.com/spaceshiplabs1/nanostudio-mcp",
+  "url": "https://nanostudiopro.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

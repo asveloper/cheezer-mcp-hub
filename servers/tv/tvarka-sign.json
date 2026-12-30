@@ -1,0 +1,11 @@
+{
+  "name": "Tvarka Sign",
+  "description": "E-signatures and qualified signatures: request signing, embed ceremonies, download sealed documents.",
+  "publisher": "mkiskis",
+  "website": "https://sign-api.tvarka.pro/docs",
+  "repository": "https://github.com/mkiskis/tvarka-sign-gemini",
+  "url": "https://sign-api.tvarka.pro/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

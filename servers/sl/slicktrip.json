@@ -1,0 +1,11 @@
+{
+  "name": "SlickTrip",
+  "description": "Search flights and hotels, find the cheapest days and get alerts when prices drop.",
+  "publisher": "SlickTrip",
+  "website": "https://slicktrip.com/",
+  "url": "https://mcp.slicktrip.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SlickTrip. Live flight, hotel and seat prices, cheapest-day calendars, and price-drop alerts.. travel, booking, trips"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "BidAuthor",
+  "description": "Search open bids and contract awards of public bodies in the U.S. and Canada.",
+  "publisher": "BidAuthor",
+  "website": "https://bidauthor.com/",
+  "url": "https://api.bidauthor.com/mcp/public",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

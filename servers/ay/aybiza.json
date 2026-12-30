@@ -1,0 +1,11 @@
+{
+  "name": "AYBIZA",
+  "description": "Work in your AYBIZA workspace: contacts, deals, tasks, calls, agents and knowledge.",
+  "publisher": "aybizaos",
+  "website": "https://aybiza.com/",
+  "repository": "https://github.com/aybizaos/aybiza-skills",
+  "url": "https://app.aybiza.com/mcp/connector",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

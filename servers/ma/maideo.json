@@ -1,0 +1,12 @@
+{
+  "name": "Maideo",
+  "description": "Have someone clean your home in France and see the price after the tax credit.",
+  "publisher": "Maideo",
+  "website": "https://www.maideo.fr/",
+  "repository": "https://github.com/frederic117/maideo-mcp",
+  "url": "https://api.maideo.fr/public/agent/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Maideo — home cleaning in France. Book home cleaning (ménage à domicile) anywhere in France, 50% off via URSSAF tax credit."
+}

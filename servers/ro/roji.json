@@ -1,0 +1,10 @@
+{
+  "name": "ROJI",
+  "description": "Get letters that prove a US investor is accredited with ROJI.",
+  "publisher": "ROJI",
+  "website": "https://roji.ai/",
+  "url": "https://mcp.roji.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

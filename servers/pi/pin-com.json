@@ -1,0 +1,12 @@
+{
+  "name": "Pin.com",
+  "description": "Find candidates for your open jobs and keep track of them in Pin, a recruiting tool.",
+  "publisher": "Pin",
+  "website": "https://pin.com/",
+  "url": "https://mcp.pin.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "recruiting, hiring, careers"
+}

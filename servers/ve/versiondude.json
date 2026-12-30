@@ -1,0 +1,11 @@
+{
+  "name": "VersionDude",
+  "description": "Look up how long versions of Node.js, Python, PHP, Ubuntu and other software get support.",
+  "publisher": "VersionDude",
+  "website": "https://versiondude.net/",
+  "url": "https://versiondude.net/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "VersionDude support dates. Support and end-of-life dates for Node.js, Python, PHP, Ubuntu and 28 more runtimes and databases."
+}

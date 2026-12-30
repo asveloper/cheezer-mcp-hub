@@ -1,0 +1,10 @@
+{
+  "name": "workforce.ai",
+  "description": "See whom companies, colleges and cities hire, lose and keep, in the charts of workforce.ai.",
+  "publisher": "workforce.ai",
+  "website": "https://workforce.ai/",
+  "url": "https://mcp.workforce.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

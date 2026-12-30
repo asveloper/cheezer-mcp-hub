@@ -1,0 +1,11 @@
+{
+  "name": "Ilolink",
+  "description": "Publish docs to shareable links with read analytics, and share a team registry of agent skills.",
+  "publisher": "wilsonbright",
+  "website": "https://ilolink.com/",
+  "repository": "https://github.com/wilsonbright/ilolink-mcp",
+  "url": "https://mcp.ilolink.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

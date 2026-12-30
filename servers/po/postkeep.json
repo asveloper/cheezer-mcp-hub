@@ -1,0 +1,11 @@
+{
+  "name": "Postkeep",
+  "description": "Gmail, Outlook, iCloud, Fastmail & Yahoo Mail with per-workspace controls.",
+  "publisher": "Postkeep",
+  "website": "https://postkeep.ai/",
+  "repository": "https://github.com/postkeep/postkeep",
+  "url": "https://mcp.postkeep.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

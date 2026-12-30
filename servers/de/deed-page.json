@@ -1,0 +1,23 @@
+{
+  "name": "deed.page",
+  "description": "Publish permanent static websites without an account.",
+  "publisher": "f-o-x11",
+  "website": "https://deed.page/",
+  "repository": "https://github.com/f-o-x11/deed-page-skill",
+  "url": "https://deed.page/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Token returned by your first publish_site call. Tools also accept it as a 'token' argument.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 3
+}

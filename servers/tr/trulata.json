@@ -1,0 +1,11 @@
+{
+  "name": "TruLata",
+  "description": "AI marketing software for service businesses: read, update and add leads, and see your posts.",
+  "publisher": "TruLata",
+  "website": "https://trulata.com/",
+  "repository": "https://github.com/TruLata/trulata-mcp",
+  "url": "https://api.trulata.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SPclips",
+  "description": "Turn Twitch and Kick clips into upright videos with captions and plan the posts. Needs the Pro plan.",
+  "publisher": "SPclips",
+  "website": "https://spclips.com/",
+  "url": "https://spclips.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SPclips. Twitch and Kick clips to 9:16 videos, covers, captions and scheduled posts. Pro plan."
+}

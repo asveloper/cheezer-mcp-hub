@@ -1,0 +1,10 @@
+{
+  "name": "PriceWin",
+  "description": "Live hotel and flight prices compared across Booking.com, Agoda, Trip.com and Traveloka, in USD, through the PriceW server, with the pricewin-travel-search skill.",
+  "publisher": "PriceDotWin",
+  "repository": "https://github.com/PriceDotWin/pricewin-agent-plugin",
+  "url": "https://mcp.price.win/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 2
+}

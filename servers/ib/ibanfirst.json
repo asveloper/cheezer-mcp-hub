@@ -1,0 +1,11 @@
+{
+  "name": "iBanFirst",
+  "description": "See the currency accounts and foreign payments of your company at iBanFirst.",
+  "publisher": "iBanFirst",
+  "website": "https://ibanfirst.com/",
+  "url": "https://mcp.ibanfirst.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

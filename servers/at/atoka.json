@@ -1,0 +1,10 @@
+{
+  "name": "Atoka",
+  "description": "Look up companies in Italy and find new customers among them with Atoka.",
+  "publisher": "SpazioDati",
+  "website": "https://atoka.io/",
+  "url": "https://mcp.atoka.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

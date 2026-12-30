@@ -1,0 +1,20 @@
+{
+  "name": "Sumo Logic",
+  "description": "Query logs, look into security insights and manage dashboards in Sumo Logic.",
+  "publisher": "Sumo Logic",
+  "website": "https://www.sumologic.com/",
+  "url": "https://mcp.{region}.sumologic.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "Region",
+      "hint": "The part of your Sumo Logic address before sumologic.com: us2, eu, au, ca, de, jp, in or kr.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

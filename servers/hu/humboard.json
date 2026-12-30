@@ -1,0 +1,23 @@
+{
+  "name": "Humboard",
+  "description": "Feedback board and help desk run by your agent: ideas, votes, roadmap, changelog, support tickets.",
+  "publisher": "Humboard",
+  "website": "https://humboard.com/",
+  "repository": "https://github.com/humboard-com/humboard-mcp",
+  "url": "https://api.humboard.com/api/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "feedback_mcp_key",
+      "label": "Humboard MCP key",
+      "hint": "From your board's admin: Agent Create key (starts with hbm_).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

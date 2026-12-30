@@ -1,0 +1,49 @@
+{
+  "name": "FRED by stefanoamorelli",
+  "description": "More than 800,000 series of economic data that the Federal Reserve Bank of St. Louis collects: prices, jobs, rates, trade.",
+  "publisher": "Stefano Amorelli",
+  "repository": "https://github.com/stefanoamorelli/fred-mcp-server",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "fred_api_key",
+      "label": "FRED API key",
+      "hint": "Free at fred.stlouisfed.org, under My Account, API Keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "FRED_API_KEY"
+    }
+  ],
+  "stars": 136,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "fred-mcp-server",
+      "version": "1.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "node",
+    "args": ["{code}/node_modules/fred-mcp-server/build/index.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 28594176
+  },
+  "tools": [
+    {
+      "name": "fred_browse",
+      "title": "Browse FRED catalog",
+      "description": "Browse FRED's complete catalog through categories, releases, or sources. Use browse_type='categories' to explore the category tree, 'releases' for data releases, 'sources' for data sources…"
+    },
+    {
+      "name": "fred_search",
+      "title": "Search FRED series",
+      "description": "Search for FRED economic data series by keywords, tags, or filters. Returns matching series with their IDs, titles, and metadata. Use this to find specific series when you know what you're looking…"
+    },
+    {
+      "name": "fred_get_series",
+      "title": "Get FRED series data",
+      "description": "Retrieve data for any FRED series by its ID. Supports data transformations, frequency changes, and date ranges."
+    }
+  ]
+}

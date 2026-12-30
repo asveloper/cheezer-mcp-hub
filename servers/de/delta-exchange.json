@@ -1,0 +1,11 @@
+{
+  "name": "Delta Exchange",
+  "description": "See prices, your orders and positions at the Indian crypto exchange Delta Exchange.",
+  "publisher": "Delta Exchange",
+  "website": "https://delta.exchange/",
+  "url": "https://mcp.delta.exchange/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

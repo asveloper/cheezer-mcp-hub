@@ -1,0 +1,76 @@
+{
+  "name": "Exposure Desk",
+  "description": "Work out how a world event reaches each holding of a fund, with a check of every number.",
+  "publisher": "Straits AI",
+  "repository": "https://github.com/jalexanderrein/straits-ai-osint-exposure-desk",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["render_report"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "jalexanderrein/straits-ai-osint-exposure-desk",
+      "commit": "e8db88770cb9b48ad0dd362bec20f49bdf52473b",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "python3",
+    "args": ["plugins/assess-fund-exposure/mcp/server.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 5693440
+  },
+  "tools": [
+    {
+      "name": "start_assessment",
+      "title": "Start a fund exposure assessment",
+      "description": "Begin assessing how a scenario (war, sanctions, export ban, disaster, regulation) reaches every holding in a fund. Returns the run context, the ordered 20-role PESTEL workflow and the rules. Then run…",
+      "readOnly": true
+    },
+    {
+      "name": "get_role_prompt",
+      "title": "Get a role prompt",
+      "description": "Return the complete approved instruction block for one workflow role (prompt pack v0.3). Roles: 0 Scenario clarifier, 1 Holdings identifier, 2 Historical analogs, 3 PESTEL domain weights, 4a…",
+      "readOnly": true
+    },
+    {
+      "name": "check_response",
+      "title": "Check one role response",
+      "description": "Check a single role response against its exact JSON contract (structure only).",
+      "readOnly": true
+    },
+    {
+      "name": "validate_trace",
+      "title": "Validate a run trace",
+      "description": "Audit an ordered run trace: handoffs, contracts, routing, recomputed financial formulas and review state. Set final=true for a completed, reviewed release. Reports the earliest failing stage and rule.",
+      "readOnly": true
+    },
+    {
+      "name": "calculate_metrics",
+      "title": "Calculate portfolio exposure metrics",
+      "description": "Deterministically calculate PortfolioMetrics from a trace through Agent 6: exposure index bounds and grade, breadth, exposed NAV, direction breakdown, ranked drivers and qualifications.",
+      "readOnly": true
+    },
+    {
+      "name": "list_examples",
+      "title": "List bundled example runs",
+      "description": "List the fully reviewed example runs bundled with the Python package or repository (GTEK Taiwan chip loss; QQQ US AI-chip export ban) with their validated headline metrics and trace paths, for trying…",
+      "readOnly": true
+    },
+    {
+      "name": "get_fixture",
+      "title": "Get a synthetic fixture",
+      "description": "Emit a labeled synthetic replay trace as JSON ('complete' or 'missing') for testing.",
+      "readOnly": true
+    },
+    {
+      "name": "self_test",
+      "title": "Run the engine self-test",
+      "description": "Run the known-answer scenarios and invalid-handoff checks against the real calculator and validator.",
+      "readOnly": true
+    }
+  ]
+}

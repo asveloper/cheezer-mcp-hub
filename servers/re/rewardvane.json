@@ -1,0 +1,10 @@
+{
+  "name": "RewardVane",
+  "description": "Credit and payment cards with their sources: the RewardVane card library, which card pays most for a purchase, and your authorized wallet workspace where the current connection offers it.",
+  "publisher": "houshanai",
+  "repository": "https://github.com/houshanai/rewardvane-plugins",
+  "url": "https://rewardvane.com/api/connector/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 1
+}

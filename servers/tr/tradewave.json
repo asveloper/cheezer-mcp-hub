@@ -1,0 +1,10 @@
+{
+  "name": "TradeWave",
+  "description": "Find the weeks of the year in which shares and other markets often rose or fell with TradeWave.",
+  "publisher": "TradeWave",
+  "website": "https://tradewave.ai/",
+  "url": "https://mcp.tradewave.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

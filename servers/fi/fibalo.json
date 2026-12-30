@@ -1,0 +1,11 @@
+{
+  "name": "Fibalo",
+  "description": "Collect bills and receipts for your German books in Fibalo and hand them to your tax adviser.",
+  "publisher": "Fibalo",
+  "website": "https://fibalo.de/",
+  "url": "https://mcp.fibalo.de/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Fibalo. German bookkeeping: E-Rechnung invoices, DATEV export, BWA, UStVA, Belege and bank data."
+}

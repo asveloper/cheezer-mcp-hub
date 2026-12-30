@@ -1,0 +1,10 @@
+{
+  "name": "Atoa",
+  "description": "Look after the bank payments your business in the UK takes with Atoa.",
+  "publisher": "Atoa",
+  "website": "https://atoa.me/",
+  "url": "https://mcp.atoa.me/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

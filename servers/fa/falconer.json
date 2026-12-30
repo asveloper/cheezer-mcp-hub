@@ -1,0 +1,12 @@
+{
+  "name": "Falconer",
+  "description": "Find what your company knows in Falconer, write more of it down and keep it in order.",
+  "publisher": "Falconer",
+  "website": "https://falconer.com/",
+  "url": "https://falconer.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Falconer. Search, read, create, update, and organize company knowledge in Falconer."
+}

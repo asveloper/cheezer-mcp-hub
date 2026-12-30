@@ -1,0 +1,11 @@
+{
+  "name": "Sezzle",
+  "description": "See your orders and payments in Sezzle, which lets shoppers pay in four parts.",
+  "publisher": "Sezzle",
+  "website": "https://sezzle.com/",
+  "url": "https://mcp.sezzle.com/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ApprovalMax",
+  "description": "See the invoices and bills that wait for approval in your company in ApprovalMax.",
+  "publisher": "ApprovalMax",
+  "website": "https://approvalmax.com/",
+  "url": "https://mcp.approvalmax.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "accounting, bookkeeping"
+}

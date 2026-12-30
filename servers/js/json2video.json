@@ -1,0 +1,13 @@
+{
+  "name": "JSON2Video",
+  "description": "Make many videos from templates, with voices, subtitles and pictures, in JSON2Video.",
+  "publisher": "JSON2Video",
+  "website": "https://json2video.com/",
+  "repository": "https://github.com/JSON2Video/json2video-mcp",
+  "url": "https://mcp.json2video.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "JSON2Video. Video API for automated video production at scale: templates, AI voiceovers, subtitles, AI images"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "xCloud",
+  "description": "Manage servers, WordPress sites, certificates, backups and deployments in xCloud.",
+  "publisher": "xCloud",
+  "website": "https://xcloud.host/",
+  "url": "https://app.xcloud.host/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "xCloud. Official xCloud MCP: manage servers, sites, WordPress, SSL, backups and deploys from any MCP client."
+}

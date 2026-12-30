@@ -1,0 +1,10 @@
+{
+  "name": "Wheelmachine",
+  "description": "Create and manage cloud machines, run code, and test repositories.",
+  "publisher": "Antelligen",
+  "repository": "https://github.com/Antelligen/wheelmachine-plugin",
+  "url": "https://api.wheelmachine.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

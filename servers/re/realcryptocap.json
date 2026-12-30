@@ -1,0 +1,22 @@
+{
+  "name": "RealCryptoCap",
+  "description": "Live crypto prices (HTX primary), real market cap rankings, AI market brief, news and Pro data.",
+  "publisher": "jamesparser",
+  "website": "https://realcryptocap.com/api",
+  "repository": "https://github.com/jamesparser/realcryptocap-mcp",
+  "url": "https://realcryptocap.com/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

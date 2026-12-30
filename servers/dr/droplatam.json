@@ -1,0 +1,10 @@
+{
+  "name": "DropLatam",
+  "description": "Work with online sales that buyers pay for on delivery in DropLatam, from Brazil.",
+  "publisher": "DropLatam",
+  "website": "https://droplatam.com.br/",
+  "url": "https://mcp.droplatam.com.br/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SMARTNPV",
+  "description": "Look after your customers and work out home loans in SMARTNPV, for loan advisers in Israel.",
+  "publisher": "SMARTNPV",
+  "website": "https://snpv.co.il/",
+  "url": "https://mcp.snpv.co.il/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

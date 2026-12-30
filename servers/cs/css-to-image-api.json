@@ -1,0 +1,11 @@
+{
+  "name": "CSS to Image API",
+  "description": "Generate images and PDFs from HTML/CSS, live websites, and reusable templates.",
+  "publisher": "htmlcsstoimage",
+  "website": "https://htmlcsstoimage.com/",
+  "repository": "https://github.com/htmlcsstoimage/agent-plugins",
+  "url": "https://mcp.hcti.io",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 8
+}

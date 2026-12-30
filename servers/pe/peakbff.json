@@ -1,0 +1,11 @@
+{
+  "name": "PeakBFF",
+  "description": "Log meals, workouts and weight and see your progress in the app PeakBFF.",
+  "publisher": "PeakBFF",
+  "website": "https://www.peakbff.com/",
+  "url": "https://mcp.peakbff.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PeakBFF. Gym log and calorie tracker: log meals, water, weight and fasts, review lifts, build programs."
+}

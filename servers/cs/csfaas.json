@@ -1,0 +1,11 @@
+{
+  "name": "CSFaaS",
+  "description": "Get ready for audits such as ISO 27001 and NIS2 in CSFaaS. It only reads.",
+  "publisher": "CSFaaS",
+  "website": "https://www.csfaas.com/",
+  "url": "https://mcp.csfaas.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CSFaaS. Governance, risk and compliance: link controls, owners and evidence across frameworks."
+}

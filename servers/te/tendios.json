@@ -1,0 +1,11 @@
+{
+  "name": "Tendios",
+  "description": "Search public tenders, read their documents and look up buyers in your Tendios account.",
+  "publisher": "Tendios",
+  "website": "https://tendios.com/",
+  "url": "https://mcp.tendios.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Tendios MCP Connector for Public Procurement. Official Tendios MCP: search public tenders, read tender documents, CPVs and buyers."
+}

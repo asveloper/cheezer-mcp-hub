@@ -1,0 +1,13 @@
+{
+  "name": "ShipStatic",
+  "description": "Put an HTML page online without an account and give others the link.",
+  "publisher": "ShipStatic",
+  "website": "https://shipstatic.com/",
+  "repository": "https://github.com/shipstatic/mcp",
+  "url": "https://mcp.shipstatic.com",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ShipStatic. Upload your HTML and get a link to share. Free, no account needed."
+}

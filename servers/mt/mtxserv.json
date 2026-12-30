@@ -1,0 +1,11 @@
+{
+  "name": "mTxServ",
+  "description": "Look after your servers for Minecraft, Rust and other games at mTxServ and ask for support.",
+  "publisher": "mTxServ",
+  "website": "https://mtxserv.com/",
+  "url": "https://mcp.mtxserv.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

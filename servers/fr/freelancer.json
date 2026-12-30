@@ -1,0 +1,11 @@
+{
+  "name": "Freelancer",
+  "description": "Post a job on Freelancer.com, compare offers, hire somebody, write to them and pay.",
+  "publisher": "Freelancer",
+  "website": "https://freelancer.com/",
+  "url": "https://mcp.freelancer.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,12 @@
+{
+  "name": "StayingAPI",
+  "description": "Compare live prices of hotels and holiday homes on Booking.com, Airbnb, Vrbo and others.",
+  "publisher": "StayingAPI",
+  "website": "https://stayingapi.com/",
+  "repository": "https://github.com/stayingapi/hotel-vacation-rental-mcp",
+  "url": "https://mcp.stayingapi.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hotel & Vacation Rental MCP - live prices & reviews across Booking, Airbnb, Vrbo & Google Hotels. Search hotels & rentals: live prices & reviews across Booking.com, Airbnb, Vrbo & Google Hotels.. travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "iFillPDF",
+  "description": "Detect fillable fields in any PDF with AI, scans included, then fill and sign it.",
+  "publisher": "machouz",
+  "website": "https://www.ifillpdf.com/",
+  "repository": "https://github.com/machouz/ifillpdf-forms",
+  "url": "https://mcp.ifillpdf.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

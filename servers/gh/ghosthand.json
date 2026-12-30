@@ -1,0 +1,10 @@
+{
+  "name": "ghosthand",
+  "description": "Control a real iPhone from the chat, either your own or one rented in the cloud.",
+  "publisher": "ghosthand",
+  "website": "https://ghosthand.dev/",
+  "url": "https://ghosthand.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

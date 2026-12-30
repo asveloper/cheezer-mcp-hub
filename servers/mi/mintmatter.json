@@ -1,0 +1,80 @@
+{
+  "name": "Mintmatter",
+  "description": "Draw figures for materials science and chemistry, such as phase diagrams and spectra, and check their claims.",
+  "publisher": "Ben Blaiszik",
+  "repository": "https://github.com/blaiszik/mintmatter",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 11,
+  "excludeTools": ["mint_check", "mint_plot_file", "matter_inspect", "mint_chip"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mintmatter",
+      "version": "0.3.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mintfig",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 154845184
+  },
+  "tools": [
+    {
+      "name": "mint_explain",
+      "title": "Explain Data with mintfig",
+      "description": "Render a message-first multi-panel mintfig figure from a JSON spec. Returns a 72-column 2x4 dot-matrix summary, verified facts + ship gate, a PNG image, and updates the interactive…"
+    },
+    {
+      "name": "mint_card",
+      "title": "Render KPI Summary Card",
+      "description": "Render a compact PR or release KPI summary card (metrics tiles with deltas and sparklines + optional evidence panel). Returns a 72-col terminal KPI card, PNG image, verified facts, and interactive…"
+    },
+    {
+      "name": "mint_poster",
+      "title": "Render Swiss Editorial Poster Card",
+      "description": "Render a minimalist Swiss editorial poster card (square 1:1, portrait 4:5, or landscape 16:9) framing 1–4 mintfig panels with an uppercase monospace kicker, bold headline, subtitle, optional 01/02/03…"
+    },
+    {
+      "name": "mint_compose",
+      "title": "Compose a Journal Plate",
+      "description": "Draw a finished multi-panel figure for a paper (Nature, Science, Cell, PNAS...) in one call: exact column width, solved layout, one color per condition across panels, exact P values and intervals…"
+    },
+    {
+      "name": "mint_edit",
+      "title": "Edit Existing mintfig Figure",
+      "description": "Surgically edit a saved mintfig PNG (via its embedded spec), JSON spec file, or inline spec dict (change takeaway, style, palette, highlight, baseline, drop/keep items, etc.) and return the updated…"
+    },
+    {
+      "name": "mint_diff",
+      "title": "Diff Two Benchmark or Eval Runs",
+      "description": "Compare base vs head benchmark/evaluation runs (hyperfine, pytest-benchmark, go/cargo bench, k6, esbuild, CSV/TSV/JSON/JSONL, or inline mappings/rows) with interval-overlap noise gating. Returns a…"
+    },
+    {
+      "name": "mint_config",
+      "title": "Read or Update mint User/Project Preferences",
+      "description": "Inspect, validate, or safely update persistent mint preferences (TOML config at ~/.config/mint/config.toml or project mint.toml) for favorite figure styles, palettes, journal defaults…"
+    },
+    {
+      "name": "mint_memory",
+      "title": "Recall Recently Rendered mint Figures and Configs",
+      "description": "Recall the most recently rendered mintfig/mintmatter figures, cards, and animations, including their styling configurations (theme, palette, journal, render_style, draw_style, panel kinds, ship…"
+    },
+    {
+      "name": "matter_figure",
+      "title": "Build a Checked Materials Figure",
+      "description": "Builds a publication-grade materials or chemistry figure from data files and/or panel specs and checks it. Reads the data files you name from disk. Each file becomes the panel for its data type…"
+    },
+    {
+      "name": "matter_check",
+      "title": "Check a Materials Figure, Script or Notebook",
+      "description": "Checks a figure. A .json figure spec or a .png written by matter_figure/matter_edit (it carries its spec) is read from disk, rebuilt and audited: ship gate, materials rules, facts, PNG. A .py script…"
+    },
+    {
+      "name": "matter_edit",
+      "title": "Edit a Materials Figure",
+      "description": "Re-renders a figure made by matter_figure with changes, without resending data: retarget (journal, columns, mode, style), change or clear the takeaway, drop panels, or patch one panel's builder…"
+    }
+  ]
+}

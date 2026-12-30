@@ -1,0 +1,10 @@
+{
+  "name": "MeetRox",
+  "description": "Look up what customers said in talks with your sales team in MeetRox, from Brazil. It only reads.",
+  "publisher": "MeetRox",
+  "website": "https://meetrox.ai/",
+  "url": "https://mcp.meetrox.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

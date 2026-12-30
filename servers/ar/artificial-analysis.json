@@ -1,0 +1,10 @@
+{
+  "name": "Artificial Analysis",
+  "description": "Compare AI models and their providers by quality, price and speed.",
+  "publisher": "Artificial Analysis",
+  "repository": "https://github.com/ArtificialAnalysis/artificial-analysis-plugin",
+  "url": "https://mcp.artificialanalysis.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 4
+}

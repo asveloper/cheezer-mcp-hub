@@ -1,0 +1,11 @@
+{
+  "name": "Formant",
+  "description": "See what the robots of your company do in Formant and send them commands.",
+  "publisher": "Formant",
+  "website": "https://formant.io/",
+  "url": "https://mcp.formant.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Eventory",
+  "description": "Follow how tickets for over 500,000 events sell, their prices and restocks with Eventory.",
+  "publisher": "Eventory",
+  "website": "https://eventory.ai/docs/guides/ai-assistants",
+  "url": "https://mcp.eventory.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Eventory. Data API (ticket prices, sales, stock, sale calendar) and Account API (watchlist, Trackers, alerts)."
+}

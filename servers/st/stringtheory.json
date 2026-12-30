@@ -1,0 +1,11 @@
+{
+  "name": "StringTheory",
+  "description": "U.S. campaign finance, congressional votes, bill X-ray, Day-0 hearings, and civic receipts.",
+  "publisher": "PQ-stringtheory",
+  "website": "https://theory.pqlabs.org/developers",
+  "repository": "https://github.com/PQ-stringtheory/stringtheory-plugin",
+  "url": "https://theory.pqlabs.org/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

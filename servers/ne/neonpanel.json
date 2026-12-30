@@ -1,0 +1,11 @@
+{
+  "name": "NeonPanel",
+  "description": "See the stock, sales and forecasts of your Amazon shop in NeonPanel.",
+  "publisher": "NeonPanel",
+  "website": "https://neonpanel.com/",
+  "url": "https://mcp.neonpanel.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

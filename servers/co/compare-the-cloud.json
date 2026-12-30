@@ -1,0 +1,23 @@
+{
+  "name": "Compare the Cloud",
+  "description": "Read-only UK technology provider directory, articles, news and opinion from Compare the Cloud.",
+  "publisher": "danielctc",
+  "website": "https://mcp.comparethecloud.net/",
+  "repository": "https://github.com/danielctc/comparethecloud-mcp",
+  "url": "https://mcp.comparethecloud.net/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "From mcp.comparethecloud.net/register for the higher limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

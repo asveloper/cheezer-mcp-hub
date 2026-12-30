@@ -1,0 +1,11 @@
+{
+  "name": "Mezmo",
+  "description": "Search the logs of your systems in Mezmo and find out what went wrong.",
+  "publisher": "Mezmo",
+  "website": "https://mezmo.com/",
+  "url": "https://mcp.mezmo.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

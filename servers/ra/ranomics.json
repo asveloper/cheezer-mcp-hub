@@ -1,0 +1,23 @@
+{
+  "name": "Ranomics",
+  "description": "Work out what lab tests on proteins cost and order them at Ranomics.",
+  "publisher": "Ranomics",
+  "website": "https://ranomics.com/platform",
+  "repository": "https://github.com/leowan7/ranomics-mcp",
+  "url": "https://mcp.ranomics.com/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Ranomics API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Ranomics Platform. Wet-lab triage for AI binder-design agents. Yeast display, mammalian display, DMS at library scale."
+}

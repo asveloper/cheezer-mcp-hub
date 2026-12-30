@@ -1,0 +1,11 @@
+{
+  "name": "Langmail",
+  "description": "Work with the mail, calendar, contacts and files of your Langmail account.",
+  "publisher": "Langmail",
+  "website": "https://langmail.me/",
+  "url": "https://mcp.langmail.me/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Langmail MCP: mail, calendar and contacts. JMAP MCP server: gives your AI agent the mail, calendar and contacts of your own mailbox."
+}

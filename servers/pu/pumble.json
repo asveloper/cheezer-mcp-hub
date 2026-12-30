@@ -1,0 +1,11 @@
+{
+  "name": "Pumble",
+  "description": "Read and write messages, files and channels in the team chat Pumble.",
+  "publisher": "CAKE.com",
+  "website": "https://pumble.com/",
+  "url": "https://mcp.pumble.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

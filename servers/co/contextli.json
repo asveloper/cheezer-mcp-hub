@@ -1,0 +1,11 @@
+{
+  "name": "Contextli",
+  "description": "Search and read the voice notes you dictated in Contextli. It only reads.",
+  "publisher": "Contextli",
+  "website": "https://contextli.com/loop-engineering",
+  "url": "https://mcp.contextli.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Contextli Voice Notes. Search, browse and read your Contextli voice notes and transcriptions from any MCP client."
+}

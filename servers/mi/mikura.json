@@ -1,0 +1,11 @@
+{
+  "name": "Mikura",
+  "description": "Connect to your company documents, filed and searchable in Mikura.",
+  "publisher": "Mikura",
+  "website": "https://mikura.fr/assistants",
+  "repository": "https://github.com/mikura-hq/mikura",
+  "url": "https://api.mikura.fr/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

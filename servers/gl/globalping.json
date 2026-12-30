@@ -1,0 +1,10 @@
+{
+  "name": "Globalping",
+  "description": "Interact with a global network of probes and run network measurements, benchmarks and tests.",
+  "publisher": "jsdelivr",
+  "repository": "https://github.com/jsdelivr/globalping-mcp",
+  "url": "https://mcp.globalping.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 73
+}

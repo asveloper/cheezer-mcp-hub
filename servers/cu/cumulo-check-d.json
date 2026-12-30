@@ -1,0 +1,11 @@
+{
+  "name": "Cumulo check_d",
+  "description": "See which public endpoints of Cosmos Hub, Celestia, Starknet and other chains work well.",
+  "publisher": "Cumulo",
+  "repository": "https://github.com/Cumulo-pro/check_d/blob/main/docs/mcp.md",
+  "url": "https://mcp.cumulo.com.es/checkd",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Cumulo check_d: public RPC intelligence. Best public RPCs, ranking and chain health for Cosmos Hub, Celestia, XRPL EVM, Gno.land, Starknet"
+}

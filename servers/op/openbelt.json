@@ -1,0 +1,12 @@
+{
+  "name": "OpenBelt",
+  "description": "Build small web apps for your team in the chat and let them run in OpenBelt.",
+  "publisher": "OpenBelt",
+  "website": "https://openbelt.com/",
+  "repository": "https://github.com/janedogco/openbelt",
+  "url": "https://openbelt.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenBelt. Build and run small web apps for your workspace over MCP, with data, realtime, and connections."
+}

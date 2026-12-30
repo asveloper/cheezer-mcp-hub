@@ -1,0 +1,49 @@
+{
+  "name": "CleanRead",
+  "description": "Turn a web page into clean Markdown or into pieces for a knowledge base.",
+  "publisher": "mox-web3",
+  "repository": "https://github.com/mox-web3/cleanread-mcp",
+  "category": "search",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "cleanread_api_key",
+      "label": "CleanRead API key",
+      "hint": "At api.market, where CleanRead is listed.",
+      "secret": true,
+      "in": "env",
+      "variable": "CLEANREAD_API_KEY"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "mox-web3/cleanread-mcp",
+      "commit": "5eaf6b9122c6ce5643faabf498f04e8698323cf5",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["index.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 25116672
+  },
+  "tools": [
+    {
+      "name": "extract_markdown",
+      "description": "Convert a public webpage URL into clean Markdown with metadata and token stats."
+    },
+    {
+      "name": "chunk_for_rag",
+      "description": "Extract a public URL and split it into heading-aware RAG chunks."
+    },
+    {
+      "name": "batch_extract",
+      "description": "Batch convert 1 to 10 public URLs into clean Markdown in a single call."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Versicherungs News Kompakt",
+  "description": "German insurers database: BaFin figures, combined ratios, solvency, rankings, trends.",
+  "publisher": "phoeser",
+  "website": "https://versicherungs-news-kompakt.de/versicherer/daten/",
+  "repository": "https://github.com/phoeser/versicherungs-news-kompakt-plugin",
+  "url": "https://mcp.versicherungs-news-kompakt.de/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0
+}

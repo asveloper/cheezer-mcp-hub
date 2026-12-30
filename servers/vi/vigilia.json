@@ -1,0 +1,11 @@
+{
+  "name": "Vigilia",
+  "description": "Watches your live app, explains every problem in plain language and writes the fix prompt.",
+  "publisher": "getvigilia",
+  "website": "https://getvigilia.com/",
+  "repository": "https://github.com/getvigilia/vigilia-agent-plugins",
+  "url": "https://app.getvigilia.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

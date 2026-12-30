@@ -1,0 +1,12 @@
+{
+  "name": "MORVS",
+  "description": "Search 229 sets of U.S. public records: SEC, FDA, OFAC, OSHA, EPA and others.",
+  "publisher": "MORVS",
+  "website": "https://morvs.ai/",
+  "repository": "https://github.com/morvs-ai/morvs-plugins",
+  "url": "https://api.morvs.ai/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MORVS. Keyless MCP for 229 US public-record datasets: SEC, FDA, OFAC, OSHA, EPA."
+}

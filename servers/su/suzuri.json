@@ -1,0 +1,12 @@
+{
+  "name": "SUZURI",
+  "description": "Make and manage goods with your own designs in the Japanese shop SUZURI.",
+  "publisher": "GMO Pepabo",
+  "repository": "https://github.com/pepabo/suzuri-mcp#readme",
+  "url": "https://mcp.suzuri.jp/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "SUZURI MCP Server. Official remote MCP server for SUZURI."
+}

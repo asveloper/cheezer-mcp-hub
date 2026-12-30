@@ -1,0 +1,10 @@
+{
+  "name": "Real User Qa",
+  "description": "Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video.",
+  "publisher": "IRL-MCPs",
+  "repository": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+  "url": "https://realuserqa.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Lenny Zeltser's Security Guides",
+  "description": "Write better security reports and incident plans with Lenny Zeltser's guides.",
+  "publisher": "Lenny Zeltser",
+  "website": "https://zeltser.com/good-ir-reports-with-ai",
+  "repository": "https://github.com/lennyzeltser/zeltser-website-mcp-server",
+  "url": "https://website-mcp.zeltser.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Improve security writing, score it against rubrics, plan IR, CTI, vuln, and product strategy.. monitoring, observability"
+}

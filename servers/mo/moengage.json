@@ -1,0 +1,11 @@
+{
+  "name": "MoEngage",
+  "description": "Look up the campaigns you send to your customers through MoEngage. It only reads.",
+  "publisher": "MoEngage",
+  "website": "https://moengage.com/",
+  "url": "https://mcp.moengage.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

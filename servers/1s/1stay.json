@@ -1,0 +1,12 @@
+{
+  "name": "1Stay",
+  "description": "Search hotels around the world, see live prices and book a room through 1Stay from Stayker.",
+  "publisher": "Stayker",
+  "website": "https://stayker.com/",
+  "repository": "https://github.com/STAYKER-COM/1Stay-mcp",
+  "url": "https://mcp.stayker.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Hotel booking MCP server. Search, book, and manage reservations across 250K+ properties worldwide.. travel, booking, trips"
+}

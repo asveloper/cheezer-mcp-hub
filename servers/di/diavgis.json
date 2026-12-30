@@ -1,0 +1,12 @@
+{
+  "name": "Diavgis",
+  "description": "Search public tenders and contracts in Greece and see who wins them, on Diavgis. It only reads.",
+  "publisher": "Diavgis",
+  "website": "https://diavgis.gr/docs/en",
+  "repository": "https://github.com/diavgis/diavgis-mcp",
+  "url": "https://mcp.diavgis.gr/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Diavgis — Greek Public Procurement. Greek public procurement: tenders, awards, contracts, payments, suppliers, expiring contracts."
+}

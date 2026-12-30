@@ -1,0 +1,22 @@
+{
+  "name": "Open Ephemeris",
+  "description": "Astrology app: real charts from NASA JPL DE440, not AI guesses.",
+  "publisher": "Open Ephemeris",
+  "website": "https://openephemeris.com/",
+  "repository": "https://github.com/openephemeris/openephemeris-MCP",
+  "url": "https://mcp.openephemeris.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "openephemeris_api_key",
+      "label": "Openephemeris API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 6
+}

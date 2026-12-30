@@ -1,0 +1,11 @@
+{
+  "name": "LinkupAPI",
+  "description": "Send messages by LinkedIn, email and WhatsApp and read the replies through LinkupAPI.",
+  "publisher": "LinkupAPI",
+  "website": "https://linkupapi.com/",
+  "url": "https://mcp.linkupapi.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LinkupAPI. Run LinkedIn, email, WhatsApp and iMessage outreach from any MCP client."
+}

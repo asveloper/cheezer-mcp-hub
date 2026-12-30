@@ -1,0 +1,12 @@
+{
+  "name": "Metaview",
+  "description": "Search interview notes, candidates and hiring data in Metaview.",
+  "publisher": "Metaview",
+  "website": "https://metaview.ai/",
+  "url": "https://mcp.metaview.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "recruiting, hiring, careers"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Papermark",
+  "description": "Manage data rooms and shared documents and see who viewed them in Papermark.",
+  "publisher": "Papermark",
+  "website": "https://www.papermark.com/",
+  "repository": "https://github.com/papermark/skills",
+  "url": "https://mcp.papermark.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 3,
+  "searchText": "Papermark. Manage Papermark data rooms, documents, share links, visitors, and analytics from your AI assistant."
+}

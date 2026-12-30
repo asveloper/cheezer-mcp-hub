@@ -1,0 +1,10 @@
+{
+  "name": "BROSH",
+  "description": "Look after the customers and sales of a small business in the CRM BROSH.",
+  "publisher": "BROSH",
+  "website": "https://brosh.io/",
+  "url": "https://mcp.brosh.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

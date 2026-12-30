@@ -1,0 +1,22 @@
+{
+  "name": "Airflow DAG Doctor",
+  "description": "Diagnose exported Airflow DAG source and task incidents with evidence and explicit coverage gaps.",
+  "publisher": "SameagolStudios",
+  "website": "https://mcp.contentsweep.ai/dag-doctor",
+  "repository": "https://github.com/SameagolStudios/dag-doctor",
+  "url": "https://mcp.contentsweep.ai/v1/dag-doctor/mcp/",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "contentsweep_dag_doctor_api_key",
+      "label": "DAG Doctor API key",
+      "hint": "Verified organization API key for DAG Doctor.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

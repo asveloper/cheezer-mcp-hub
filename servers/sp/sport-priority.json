@@ -1,0 +1,22 @@
+{
+  "name": "Sport Priority",
+  "description": "Add and find the clients, groups and classes of your sports club in Sport Priority, in Russian.",
+  "publisher": "Sport Priority",
+  "website": "https://sportpriority.com/",
+  "url": "https://mcp.sportpriority.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Staff token",
+      "hint": "The token of a member of staff in Sport Priority.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

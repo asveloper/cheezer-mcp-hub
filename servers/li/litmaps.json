@@ -1,0 +1,11 @@
+{
+  "name": "Litmaps",
+  "description": "Find scientific papers through the ones they cite, with Litmaps.",
+  "publisher": "Litmaps",
+  "website": "https://litmaps.com/",
+  "url": "https://mcp.litmaps.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

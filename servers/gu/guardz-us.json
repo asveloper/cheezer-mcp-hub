@@ -1,0 +1,11 @@
+{
+  "name": "Guardz US",
+  "description": "See threats to the small companies whose IT you look after in Guardz, for accounts in the US.",
+  "publisher": "Guardz",
+  "website": "https://guardz.com/",
+  "url": "https://mcp.us.guardz.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

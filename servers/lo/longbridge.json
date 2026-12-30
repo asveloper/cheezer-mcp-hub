@@ -1,0 +1,13 @@
+{
+  "name": "Longbridge",
+  "description": "Follow US and Hong Kong markets and trade stocks, options and funds with Longbridge.",
+  "publisher": "Longbridge",
+  "website": "https://longbridge.com/",
+  "repository": "https://github.com/longbridge/longbridge-mcp",
+  "url": "https://mcp.longbridge.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "US/HK markets — 203 tools: quotes, options, orders, fundamentals, funds, screener, IPO, DCA & grid"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ScreensDesign",
+  "description": "Study real mobile app screens, sign-up flows and paywalls in ScreensDesign.",
+  "publisher": "ScreensDesign",
+  "website": "https://screensdesign.com/",
+  "repository": "https://github.com/screensdesign-com/screensdesign-agent-skill",
+  "url": "https://api.screensdesign.com/v1/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "ScreensDesign. Research mobile apps, onboarding, paywalls, and competitors with real screens, flows, and reviews."
+}

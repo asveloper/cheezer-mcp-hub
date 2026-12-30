@@ -1,0 +1,12 @@
+{
+  "name": "WeBuyCars",
+  "description": "Search used cars and their condition reports in South Africa on WeBuyCars.",
+  "publisher": "WeBuyCars",
+  "website": "https://www.webuycars.co.za/",
+  "url": "https://ai.webuycars.co.za/website",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "WeBuyCars. Search WeBuyCars' live used-vehicle stock, condition reports and FAQs, or start a sell-my-car lead."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "VieNeu",
+  "description": "Turn Vietnamese text into speech with voices from the north, the middle and the south of Vietnam.",
+  "publisher": "VieNeu",
+  "website": "https://vieneu.io/",
+  "url": "https://api.vieneu.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

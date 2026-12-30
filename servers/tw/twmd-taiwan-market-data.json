@@ -1,0 +1,23 @@
+{
+  "name": "TWMD Taiwan Market Data",
+  "description": "Look up prices, finances and filings of companies on Taiwan's stock exchange with TWMD.",
+  "publisher": "TWMD",
+  "website": "https://twmarketdata.com/",
+  "url": "https://mcp.twmarketdata.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TWMD Taiwan Market Data API key",
+      "hint": "TWMD API key (get one at twmarketdata.com). A key-free trial tier is available for sample tickers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Taiwan stock market data (TWMD): official-source, point-in-time-safe datasets via read-only tools."
+}

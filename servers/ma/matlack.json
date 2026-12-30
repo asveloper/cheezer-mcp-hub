@@ -1,0 +1,22 @@
+{
+  "name": "Matlack",
+  "description": "Write proposals and quotes in Matlack, have clients sign them and follow their status.",
+  "publisher": "Matlack",
+  "website": "https://matlack.io/",
+  "url": "https://matlack.io/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Matlack API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Matlack. Draft proposals and PDF signature requests, track their status, and confirm each send in Matlack."
+}

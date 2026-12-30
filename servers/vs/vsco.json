@@ -1,0 +1,11 @@
+{
+  "name": "VSCO",
+  "description": "Work with your photos and client galleries in VSCO, made for photographers.",
+  "publisher": "VSCO",
+  "website": "https://vsco.co/",
+  "url": "https://mcp.vsco.co/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

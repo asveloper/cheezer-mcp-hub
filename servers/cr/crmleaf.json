@@ -1,0 +1,10 @@
+{
+  "name": "CRMLeaf",
+  "description": "Work with the leads, deals, bills and projects of your company in CRMLeaf.",
+  "publisher": "CRMLeaf",
+  "website": "https://crmleaf.com/",
+  "url": "https://mcp.crmleaf.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

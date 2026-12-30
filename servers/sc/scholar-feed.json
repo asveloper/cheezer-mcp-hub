@@ -1,0 +1,11 @@
+{
+  "name": "Scholar Feed",
+  "description": "Search 600,000+ CS/AI/ML papers with a citation graph, foundational lineage and full-text sections. anonymous use allowed.",
+  "publisher": "YGao2005",
+  "website": "https://www.scholarfeed.org/",
+  "repository": "https://github.com/YGao2005/scholar-feed-mcp",
+  "url": "https://mcp.scholarfeed.org/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 15
+}

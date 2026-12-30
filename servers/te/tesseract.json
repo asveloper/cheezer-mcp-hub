@@ -1,0 +1,11 @@
+{
+  "name": "Tesseract",
+  "description": "Make pictures, effects and videos with Tesseract, charged to your own Tesseract plan.",
+  "publisher": "opentech-dev",
+  "website": "https://tesseract.dev/",
+  "repository": "https://github.com/opentech-dev/tesseract-claude-plugin",
+  "url": "https://app.tesseract.dev/api/core/tesseract/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

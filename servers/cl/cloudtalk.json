@@ -1,0 +1,11 @@
+{
+  "name": "CloudTalk",
+  "description": "Look up the calls, recordings and contacts of your call center in CloudTalk.",
+  "publisher": "CloudTalk",
+  "website": "https://cloudtalk.io/",
+  "url": "https://mcp.cloudtalk.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

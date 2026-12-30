@@ -1,0 +1,11 @@
+{
+  "name": "Postbook",
+  "description": "Send articles, PDFs and AI answers to your Kindle as ebooks.",
+  "publisher": "sjoblom",
+  "website": "https://postbook.app/assistants",
+  "repository": "https://github.com/sjoblom/postbook-mcp",
+  "url": "https://postbook.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

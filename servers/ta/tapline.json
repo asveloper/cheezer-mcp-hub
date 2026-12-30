@@ -1,0 +1,11 @@
+{
+  "name": "Tapline",
+  "description": "Structured JSON from YouTube, Airbnb, TikTok, Instagram, Facebook, LinkedIn, Zillow and Google Maps.",
+  "publisher": "TaplineData",
+  "website": "https://tapline.sh/",
+  "repository": "https://github.com/TaplineData/tapline-mcp",
+  "url": "https://api.tapline.sh/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

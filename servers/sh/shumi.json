@@ -1,0 +1,12 @@
+{
+  "name": "Shumi",
+  "description": "Ask about the trend, the funding rates and the mood of a coin with Shumi. It only reads.",
+  "publisher": "Shumi",
+  "website": "https://shumi.ai/",
+  "repository": "https://github.com/shumi-ai/shumi-mcp",
+  "url": "https://mcp.shumi.ai/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Crypto market intelligence: prices, funding rates, narratives, regime, and delta-neutral research."
+}

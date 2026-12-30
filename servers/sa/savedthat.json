@@ -1,0 +1,12 @@
+{
+  "name": "SavedThat",
+  "description": "Search the Reels, TikToks and YouTube videos you saved by what was said in them.",
+  "publisher": "SavedThat",
+  "website": "https://savedthat.app/",
+  "repository": "https://github.com/limerentt/savedthat-claude-plugin",
+  "url": "https://savedthat.app/api/mcp/me",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SavedThat. Search your saved Reels, TikToks and YouTube videos and creator libraries by what was said."
+}

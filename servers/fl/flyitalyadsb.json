@@ -1,0 +1,11 @@
+{
+  "name": "FlyItalyADSB",
+  "description": "Follow aircraft live and in the past from an open tracking network.",
+  "publisher": "FlyItalyADSB",
+  "website": "https://flyitalyadsb.com/",
+  "url": "https://flyitalyadsb.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FlyItalyADSB. Live and historical aircraft tracking from an open ADS-B/MLAT network, with a live map in chat"
+}

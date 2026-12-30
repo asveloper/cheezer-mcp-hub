@@ -1,0 +1,25 @@
+{
+  "name": "OneUptime",
+  "description": "Manage incidents, monitors, status pages and on-call plans in OneUptime.",
+  "publisher": "OneUptime",
+  "website": "https://oneuptime.com/",
+  "repository": "https://github.com/OneUptime/oneuptime",
+  "url": "https://oneuptime.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OneUptime API key",
+      "hint": "A OneUptime project API key, for agents that run unattended.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "OneUptime. Manage incidents, alerts, monitors, status pages, on-call and telemetry in OneUptime.. monitoring, observability"
+}

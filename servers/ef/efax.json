@@ -1,0 +1,22 @@
+{
+  "name": "eFax",
+  "description": "Send a fax with eFax, see whether it got through and read the ones you received.",
+  "publisher": "eFax",
+  "website": "https://www.efax.com/",
+  "url": "https://mcp.efax.com/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "eFax API credential",
+      "hint": "In the eFax web portal under API Settings. It needs the plan eFax Business with the API add-on.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

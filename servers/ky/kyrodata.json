@@ -1,0 +1,23 @@
+{
+  "name": "Kyrodata",
+  "description": "Brazil exports/imports by HS code (ComexStat), soybean, coffee, supply-demand, climate, forecasts.",
+  "publisher": "Kyrodata",
+  "website": "https://kyrodata.com/en-US/developers",
+  "repository": "https://github.com/kyrodata/gemini-extension",
+  "url": "https://mcp.kyrodata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "kyrodata_api_key",
+      "label": "Kyrodata API key",
+      "hint": "Create one at kyrodata.com/user/api-keys it is shown only once.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

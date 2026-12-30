@@ -1,0 +1,22 @@
+{
+  "name": "ZeroMind (OrigoZero game engine)",
+  "description": "Build, run and publish 3D games in the Zero engine.",
+  "publisher": "OrigoZero",
+  "website": "https://origozero.ai/",
+  "repository": "https://github.com/OrigoZero/zeromind-plugin",
+  "url": "https://origozero.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "zeromind_install_secret",
+      "label": "Zeromind install secret",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

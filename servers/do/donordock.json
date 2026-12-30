@@ -1,0 +1,11 @@
+{
+  "name": "DonorDock",
+  "description": "Look after the donors, mails and projects of your nonprofit in DonorDock.",
+  "publisher": "DonorDock",
+  "website": "https://donordock.com/",
+  "url": "https://mcp.donordock.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

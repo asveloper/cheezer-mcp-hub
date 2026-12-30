@@ -1,0 +1,13 @@
+{
+  "name": "HelloSafe Travel Insurance",
+  "description": "Compare prices of travel insurance from over 15 insurers for your trip with HelloSafe.",
+  "publisher": "HelloSafe",
+  "website": "https://hellosafe.com/",
+  "repository": "https://github.com/HelloSafe/travel",
+  "url": "https://hellosafe.com/api/mcp-travel",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Compare travel insurance quotes from 15+ insurers — Schengen, WHV, students, long stays, seniors."
+}

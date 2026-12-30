@@ -1,0 +1,13 @@
+{
+  "name": "Vivid Business",
+  "description": "Open a Vivid business account from the chat.",
+  "publisher": "Vivid Money",
+  "website": "https://vivid.money/",
+  "repository": "https://github.com/vivid-money/vivid-mcp",
+  "url": "https://api.prime.vivid.money/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Vivid MCP. Open a Vivid Business account from your AI chat via MCP."
+}

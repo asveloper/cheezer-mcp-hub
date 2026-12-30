@@ -1,0 +1,12 @@
+{
+  "name": "Sift",
+  "description": "Look into suspicious payments, logins and accounts that Sift found in your shop or app.",
+  "publisher": "Sift",
+  "website": "https://sift.com/",
+  "url": "https://mcp.sift.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-commerce, ecommerce, online store"
+}

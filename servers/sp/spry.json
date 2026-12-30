@@ -1,0 +1,12 @@
+{
+  "name": "SPRY",
+  "description": "Look up appointments, patients, bills and insurance claims of your physical therapy practice in SPRY.",
+  "publisher": "SPRY",
+  "website": "https://sprypt.com/",
+  "url": "https://mcp.sprypt.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "medicine, healthcare"
+}

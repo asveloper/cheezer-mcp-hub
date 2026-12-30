@@ -1,0 +1,11 @@
+{
+  "name": "Daysheets",
+  "description": "Plan the tours of bands and shows in Daysheets, with schedules, flights and guest lists.",
+  "publisher": "Daysheets",
+  "website": "https://daysheets.com/",
+  "url": "https://mcp.daysheets.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

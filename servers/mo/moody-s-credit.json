@@ -1,0 +1,11 @@
+{
+  "name": "Moody's Credit",
+  "description": "Look up Moody's credit ratings, research and data on companies and countries.",
+  "publisher": "Moody's",
+  "website": "https://moodys.com/",
+  "url": "https://mcp.moodys.com/genai-ready-data/Credit/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

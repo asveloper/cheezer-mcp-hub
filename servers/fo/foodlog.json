@@ -1,0 +1,23 @@
+{
+  "name": "FoodLog",
+  "description": "Log meals, look up foods and barcodes and estimate calories from photos.",
+  "publisher": "SIG.AI",
+  "website": "https://foodlog.sig.ai/",
+  "repository": "https://github.com/sigaihealth/foodlogger",
+  "url": "https://foodlog.sig.ai/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FoodLog API key",
+      "hint": "Token from foodlog.sig.ai/account. New users receive 5 trial photo-analysis credits.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "FoodLog MCP. Log meals, look up foods and barcodes, and estimate calories and protein from photos."
+}

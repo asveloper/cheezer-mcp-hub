@@ -1,0 +1,12 @@
+{
+  "name": "Control Plane",
+  "description": "Deploy, scale and debug apps on AWS, Azure, Google Cloud and others with Control Plane.",
+  "publisher": "Control Plane",
+  "website": "https://controlplane.com/",
+  "url": "https://mcp.cpln.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Control Plane. Control Plane (controlplane.com): deploy and operate workloads across AWS, GCP, Azure, and more."
+}

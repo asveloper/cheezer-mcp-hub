@@ -1,0 +1,11 @@
+{
+  "name": "Spytrend",
+  "description": "Analytics, advertising: Facebook/Meta, TikTok, competitor ads. Free plan; Spytrend OAuth in browser.",
+  "publisher": "Spytrend",
+  "website": "https://spytrend.com/",
+  "repository": "https://github.com/Spytrend/spytrend-mcp",
+  "url": "https://mcp.spytrend.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 308
+}

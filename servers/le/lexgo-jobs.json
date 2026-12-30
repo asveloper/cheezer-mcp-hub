@@ -1,0 +1,13 @@
+{
+  "name": "LexGO Jobs",
+  "description": "Find open jobs for lawyers and legal staff in Belgium and Luxembourg, and events for them.",
+  "publisher": "LexGO",
+  "website": "https://www.lexgo.be/developers",
+  "repository": "https://github.com/belexgo/lexgo",
+  "url": "https://www.lexgo.be/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LexGO Jobs. Live Belgian and Luxembourg legal jobs. Unauthenticated. Send candidates to click_url."
+}

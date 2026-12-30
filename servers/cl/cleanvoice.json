@@ -1,0 +1,12 @@
+{
+  "name": "Cleanvoice",
+  "description": "Remove noise and filler words from recordings and get transcripts with Cleanvoice.",
+  "publisher": "Cleanvoice",
+  "website": "https://cleanvoice.ai/",
+  "url": "https://api.cleanvoice.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Cleanvoice. Remove noise, cut filler words and add Studio Sound to audio and video, with transcripts."
+}

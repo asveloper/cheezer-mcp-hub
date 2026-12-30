@@ -1,0 +1,12 @@
+{
+  "name": "Trip To Japan",
+  "description": "Plan a trip to Japan with tours, hotels and ryokans together with the travel agency Trip To Japan.",
+  "publisher": "Trip To Japan",
+  "website": "https://triptojapan.com/",
+  "url": "https://mcp.triptojapan.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cumbuca",
+  "description": "Connect your company to Open Finance in Brazil through Cumbuca and work with bank data.",
+  "publisher": "Cumbuca",
+  "website": "https://cumbuca.com/",
+  "url": "https://mcp.cumbuca.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

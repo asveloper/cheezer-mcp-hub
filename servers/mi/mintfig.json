@@ -1,0 +1,72 @@
+{
+  "name": "Mintfig",
+  "description": "Draw scientific figures, cards and posters from data and get them back as pictures.",
+  "publisher": "Ben Blaiszik",
+  "repository": "https://github.com/blaiszik/mintfig",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 19,
+  "excludeTools": ["mint_check", "mint_plot_file"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mintfig",
+      "version": "0.8.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "extras": ["chip"]
+    },
+    "command": "mintfig",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 153149440
+  },
+  "tools": [
+    {
+      "name": "mint_explain",
+      "title": "Explain Data with mintfig",
+      "description": "Render a message-first multi-panel mintfig figure from a JSON spec. Returns a 72-column 2x4 dot-matrix summary, verified facts + ship gate, a PNG image, and updates the interactive…"
+    },
+    {
+      "name": "mint_card",
+      "title": "Render KPI Summary Card",
+      "description": "Render a compact PR or release KPI summary card (metrics tiles with deltas and sparklines + optional evidence panel). Returns a 72-col terminal KPI card, PNG image, verified facts, and interactive…"
+    },
+    {
+      "name": "mint_poster",
+      "title": "Render Swiss Editorial Poster Card",
+      "description": "Render a minimalist Swiss editorial poster card (square 1:1, portrait 4:5, or landscape 16:9) framing 1–4 mintfig panels with an uppercase monospace kicker, bold headline, subtitle, optional 01/02/03…"
+    },
+    {
+      "name": "mint_compose",
+      "title": "Compose a Journal Plate",
+      "description": "Draw a finished multi-panel figure for a paper (Nature, Science, Cell, PNAS...) in one call: exact column width, solved layout, one color per condition across panels, exact P values and intervals…"
+    },
+    {
+      "name": "mint_edit",
+      "title": "Edit Existing mintfig Figure",
+      "description": "Surgically edit a saved mintfig PNG (via its embedded spec), JSON spec file, or inline spec dict (change takeaway, style, palette, highlight, baseline, drop/keep items, etc.) and return the updated…"
+    },
+    {
+      "name": "mint_diff",
+      "title": "Diff Two Benchmark or Eval Runs",
+      "description": "Compare base vs head benchmark/evaluation runs (hyperfine, pytest-benchmark, go/cargo bench, k6, esbuild, CSV/TSV/JSON/JSONL, or inline mappings/rows) with interval-overlap noise gating. Returns a…"
+    },
+    {
+      "name": "mint_chip",
+      "title": "Render Inline mintchip Graphic or Table",
+      "description": "Render an inline word-sized mintchip graphic (spark, bar, ci, dist, delta, gauge, strip, share, ratio, timeline, rank, waterfall, funnel, num, bullet, heat, hist, status) or a shared-scale table…",
+      "readOnly": true
+    },
+    {
+      "name": "mint_config",
+      "title": "Read or Update mint User/Project Preferences",
+      "description": "Inspect, validate, or safely update persistent mint preferences (TOML config at ~/.config/mint/config.toml or project mint.toml) for favorite figure styles, palettes, journal defaults…"
+    },
+    {
+      "name": "mint_memory",
+      "title": "Recall Recently Rendered mint Figures and Configs",
+      "description": "Recall the most recently rendered mintfig/mintmatter figures, cards, and animations, including their styling configurations (theme, palette, journal, render_style, draw_style, panel kinds, ship…"
+    }
+  ]
+}

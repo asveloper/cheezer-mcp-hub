@@ -1,0 +1,10 @@
+{
+  "name": "Batuta",
+  "description": "Watch for attacks on your company and see its weak spots in Batuta, made for Latin America.",
+  "publisher": "Batuta",
+  "website": "https://batuta.io/",
+  "url": "https://mcp.batuta.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Komprise",
+  "description": "See which files your company keeps in its storage systems and sort them in Komprise.",
+  "publisher": "Komprise",
+  "website": "https://komprise.com/",
+  "url": "https://mcp.komprise.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

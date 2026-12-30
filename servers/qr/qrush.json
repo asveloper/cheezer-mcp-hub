@@ -1,0 +1,10 @@
+{
+  "name": "Qrush",
+  "description": "Put your party into the German nightlife app Qrush and look after guests and tickets.",
+  "publisher": "Qrush",
+  "website": "https://qrushapp.de/",
+  "url": "https://mcp.qrushapp.de/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

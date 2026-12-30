@@ -1,0 +1,11 @@
+{
+  "name": "Shape FS",
+  "description": "Shared file system for people and AI agents: search, read, save, organize, and publish CDN links.",
+  "publisher": "Shape FS",
+  "website": "https://shapefs.com/",
+  "repository": "https://github.com/shapefs/shape-plugin",
+  "url": "https://shapefs.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

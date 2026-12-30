@@ -1,0 +1,22 @@
+{
+  "name": "Google Jobs by johnisanerd",
+  "description": "Google Jobs listings for a query and location, with highlights and direct apply links.",
+  "publisher": "johnisanerd",
+  "repository": "https://github.com/johnisanerd/alphaosint-jobs-mcp",
+  "url": "https://mcp.apify.com/?tools=call-actor,fetch-actor-details,johnvc/Google-Jobs-Scraper",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your Apify API token from console.apify.com/settings/integrations. Each tool call runs an Actor billed to that account; the free plan includes $5 of monthly credit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

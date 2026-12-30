@@ -1,0 +1,10 @@
+{
+  "name": "Intelligo",
+  "description": "Order background checks and read risk reports in Intelligo.",
+  "publisher": "intelligogroup",
+  "repository": "https://github.com/intelligogroup/Intelligo-agents-plugins",
+  "url": "https://clarityapi.intelligo.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CockroachDB Cloud",
+  "description": "Look into your CockroachDB Cloud clusters: databases, tables, queries and their state.",
+  "publisher": "Cockroach Labs",
+  "website": "https://www.cockroachlabs.com/",
+  "url": "https://cockroachlabs.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

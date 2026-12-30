@@ -1,0 +1,11 @@
+{
+  "name": "OpenAI Docs",
+  "description": "Search and read OpenAI's developer documentation and API reference.",
+  "publisher": "OpenAI",
+  "url": "https://developers.openai.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "aliases": ["openaideveloperdocs"],
+  "reviewed": true,
+  "known": 5
+}

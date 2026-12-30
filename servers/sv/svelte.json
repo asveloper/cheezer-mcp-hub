@@ -1,0 +1,13 @@
+{
+  "name": "Svelte",
+  "description": "Read Svelte and SvelteKit docs and have your Svelte code checked and fixed.",
+  "publisher": "Svelte",
+  "website": "https://svelte.dev/",
+  "repository": "https://github.com/sveltejs/ai-tools",
+  "url": "https://mcp.svelte.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Svelte MCP. The official Svelte MCP server providing docs and autofixing tools for Svelte development"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Typesense Cloud",
+  "description": "Run Typesense Cloud clusters and add search to your site or app.",
+  "publisher": "Typesense",
+  "website": "https://typesense.org/",
+  "repository": "https://github.com/typesense/typesense-cloud-mcp",
+  "url": "https://cloud.typesense.org/mcp/v1",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Typesense Cloud. Add fast, typo-tolerant search to your site or app, and run the Typesense clusters behind it."
+}

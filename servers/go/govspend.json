@@ -1,0 +1,11 @@
+{
+  "name": "GovSpend",
+  "description": "See what public offices in the U.S. buy and from whom, in GovSpend.",
+  "publisher": "GovSpend",
+  "website": "https://govspend.com/",
+  "url": "https://mcp.govspend.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

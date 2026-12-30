@@ -1,0 +1,22 @@
+{
+  "name": "FeatBit",
+  "description": "Create feature flags in FeatBit, switch them on and off and see who changed them.",
+  "publisher": "FeatBit",
+  "website": "https://featbit.co/",
+  "url": "https://mcp.featbit.co/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "access_token",
+      "label": "FeatBit access token",
+      "hint": "In FeatBit under Integrations, Access tokens. A personal or a service token.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

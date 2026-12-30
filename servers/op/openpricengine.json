@@ -1,0 +1,23 @@
+{
+  "name": "Openpricengine",
+  "description": "Follow the prices of food, fuel and electronics, today and in the past, with Openpricengine.",
+  "publisher": "Openpricengine",
+  "website": "https://www.openpricengine.com/",
+  "url": "https://mcp.openpricengine.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Openpricengine API key",
+      "hint": "Premium Open Price Engine API key (MCP is Premium-only)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Open Price Engine. Remote Premium MCP access to Open Price Engine retail grocery, fuel, and market prices."
+}

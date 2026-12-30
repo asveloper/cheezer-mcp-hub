@@ -1,0 +1,11 @@
+{
+  "name": "BVNK",
+  "description": "See your company's payments and balances in stablecoins and normal money at BVNK.",
+  "publisher": "BVNK",
+  "website": "https://bvnk.com/",
+  "url": "https://mcp.bvnk.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

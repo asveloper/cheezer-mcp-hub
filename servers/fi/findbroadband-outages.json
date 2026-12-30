@@ -1,0 +1,11 @@
+{
+  "name": "FindBroadband Outages",
+  "description": "See whether the internet of a U.K. provider is down now and when it failed last month.",
+  "publisher": "FindBroadband",
+  "website": "https://www.findbroadbanddeals.com/is-my-broadband-down",
+  "url": "https://www.findbroadbanddeals.com/api/mcp/outages",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Internet Outage Checker by FindBroadband. Is my broadband down? Live UK provider status and the last 30 days of outages"
+}

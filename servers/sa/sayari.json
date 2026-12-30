@@ -1,0 +1,11 @@
+{
+  "name": "Sayari",
+  "description": "Look up companies around the world, their owners and the risks of trading with them in Sayari.",
+  "publisher": "Sayari",
+  "website": "https://sayari.com/",
+  "url": "https://mcp.sayari.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

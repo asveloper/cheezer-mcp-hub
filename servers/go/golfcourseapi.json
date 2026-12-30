@@ -1,0 +1,10 @@
+{
+  "name": "GolfCourseAPI",
+  "description": "Look up more than 30,000 golf courses around the world in GolfCourseAPI. It only reads.",
+  "publisher": "GolfCourseAPI",
+  "website": "https://golfcourseapi.com/",
+  "url": "https://mcp.golfcourseapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

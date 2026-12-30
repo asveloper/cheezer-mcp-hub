@@ -1,0 +1,23 @@
+{
+  "name": "Global Job Search API",
+  "description": "Search remote and local jobs across many job boards at once.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/global-job-search-api",
+  "repository": "https://github.com/AnshumanAtrey/global-job-search-api",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

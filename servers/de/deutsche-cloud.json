@@ -1,0 +1,11 @@
+{
+  "name": "Deutsche Cloud",
+  "description": "Manage servers, PostgreSQL, storage, DNS and deployments in Germany at Deutsche Cloud.",
+  "publisher": "Deutsche Cloud",
+  "website": "https://www.deutschecloud.de/en/",
+  "url": "https://console.platform.deutschecloud.app/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Deutsche Cloud. Manage cloud infrastructure in Germany: compute, PostgreSQL, object storage, DNS, deployments."
+}

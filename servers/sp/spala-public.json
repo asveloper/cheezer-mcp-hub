@@ -1,0 +1,11 @@
+{
+  "name": "Spala Public",
+  "description": "Discovery, OAuth, project operations, and exact project handoff for Spala backend projects.",
+  "publisher": "spala-ai",
+  "website": "https://spala.ai/",
+  "repository": "https://github.com/spala-ai/agent-integrations",
+  "url": "https://mcp.spala.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

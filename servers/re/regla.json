@@ -1,0 +1,10 @@
+{
+  "name": "Regla",
+  "description": "Look after the books, sales and wages of your company in Regla, from Iceland.",
+  "publisher": "Regla",
+  "website": "https://regla.is/",
+  "url": "https://mcp.regla.is/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

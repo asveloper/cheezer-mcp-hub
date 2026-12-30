@@ -1,0 +1,12 @@
+{
+  "name": "SnapLogic",
+  "description": "Build, run and watch data and app integrations in SnapLogic.",
+  "publisher": "SnapLogic",
+  "website": "https://docs.snaplogic.com/",
+  "url": "https://elastic.snaplogic.com/api/1/rest/public/platform_mcp/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "SnapLogic MCP (US). Connect your AI agent to SnapLogic (US) to build, run and monitor integration pipelines."
+}

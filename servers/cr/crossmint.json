@@ -1,0 +1,11 @@
+{
+  "name": "Crossmint",
+  "description": "Manage Crossmint orgs, projects, environments and API keys.",
+  "publisher": "Crossmint",
+  "website": "https://www.crossmint.com/",
+  "repository": "https://github.com/Crossmint/crossmint-mcp",
+  "url": "https://mcp.crossmint.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

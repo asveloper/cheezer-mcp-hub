@@ -1,0 +1,75 @@
+{
+  "name": "Vikunja by democratize-technology",
+  "description": "Read, add and change the tasks, projects and labels in a Vikunja.",
+  "publisher": "democratize-technology",
+  "repository": "https://github.com/democratize-technology/vikunja-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "vikunja_url",
+      "label": "Address of your Vikunja",
+      "hint": "Such as https://vikunja.example.com/api/v1.",
+      "secret": false,
+      "in": "env",
+      "variable": "VIKUNJA_URL"
+    },
+    {
+      "id": "vikunja_api_token",
+      "label": "Vikunja API token",
+      "hint": "In Vikunja under Settings, API Tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "VIKUNJA_API_TOKEN"
+    }
+  ],
+  "stars": 113,
+  "excludeTools": ["vikunja_auth"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@democratize-technology/vikunja-mcp",
+      "version": "0.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "vikunja-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 31731712
+  },
+  "tools": [
+    {
+      "name": "vikunja_tasks",
+      "description": ""
+    },
+    {
+      "name": "vikunja_projects",
+      "description": ""
+    },
+    {
+      "name": "vikunja_labels",
+      "description": ""
+    },
+    {
+      "name": "vikunja_teams",
+      "description": ""
+    },
+    {
+      "name": "vikunja_filters",
+      "description": ""
+    },
+    {
+      "name": "vikunja_templates",
+      "description": ""
+    },
+    {
+      "name": "vikunja_webhooks",
+      "description": ""
+    },
+    {
+      "name": "vikunja_batch_import",
+      "description": ""
+    }
+  ]
+}

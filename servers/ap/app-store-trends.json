@@ -1,0 +1,25 @@
+{
+  "name": "App Store Trends",
+  "description": "See how often apps get downloaded in the App Store and Google Play and where they stand.",
+  "publisher": "trendsmcp.ai",
+  "website": "https://trendsmcp.ai/",
+  "repository": "https://github.com/trendsmcp-ai/app-store-trends-mcp",
+  "url": "https://app-store.api.trendsmcp.ai/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "App Store Trends API key",
+      "hint": "Token. Get your free API key at trendsmcp.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "App Store Trends MCP. App Store and Play downloads and charts over time, Android uses bundle ID. Free key at trendsmcp.ai"
+}

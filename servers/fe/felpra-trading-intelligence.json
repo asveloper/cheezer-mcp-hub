@@ -1,0 +1,23 @@
+{
+  "name": "FELPRA Trading Intelligence",
+  "description": "Verifiable crypto/KR/US market intelligence: signals, hash-chained ledger. Not advice.",
+  "publisher": "felpra-ai",
+  "website": "https://felpra.ai/",
+  "repository": "https://github.com/felpra-ai/felpra-trading-mcp",
+  "url": "https://api.felpra.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "API key for higher rate limits (optional free tier: 1,500 req/day without key)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

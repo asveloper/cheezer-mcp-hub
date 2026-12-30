@@ -1,0 +1,13 @@
+{
+  "name": "DropInBlog",
+  "description": "Write, schedule and publish blog posts in DropInBlog.",
+  "publisher": "DropInBlog",
+  "website": "https://dropinblog.com/",
+  "repository": "https://github.com/DropInBlog/dropinblog-mcp",
+  "url": "https://app.dropinblog.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "DropInBlog. Write, edit, schedule and publish blog posts, and manage authors, categories and SEO in DropInBlog."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wikimedia Code Search",
+  "description": "Search the code of MediaWiki and the other software behind Wikipedia.",
+  "publisher": "Wikimedia Toolforge",
+  "website": "https://toolforge.org/",
+  "url": "https://codesearch-mcp.toolforge.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

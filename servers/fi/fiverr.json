@@ -1,0 +1,12 @@
+{
+  "name": "Fiverr",
+  "description": "Find freelancers on Fiverr, agree on an order, message sellers and accept their work.",
+  "publisher": "Fiverr",
+  "website": "https://www.fiverr.com/",
+  "url": "https://mcp.fiverr.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Fiverr. Find and hire freelancers"
+}

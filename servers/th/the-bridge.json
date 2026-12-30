@@ -1,0 +1,11 @@
+{
+  "name": "The Bridge",
+  "description": "Hosted login, teams, billing and feature flags for your SaaS app, set up by your AI assistant.",
+  "publisher": "thebridgedev",
+  "website": "https://thebridge.dev/",
+  "repository": "https://github.com/thebridgedev/bridge-mcp",
+  "url": "https://api.thebridge.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

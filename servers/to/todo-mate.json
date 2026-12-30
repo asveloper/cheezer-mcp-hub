@@ -1,0 +1,10 @@
+{
+  "name": "todo mate",
+  "description": "Look up and change your to-dos, routines and diary in the Korean app todo mate.",
+  "publisher": "todo mate",
+  "website": "https://todomate.net/",
+  "url": "https://mcp.todomate.net/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

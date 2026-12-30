@@ -1,0 +1,12 @@
+{
+  "name": "PixelFlow",
+  "description": "Set up server-side tracking for Meta and TikTok ads with PixelFlow.",
+  "publisher": "PixelFlow",
+  "website": "https://pixelflow.so/",
+  "repository": "https://github.com/PixelFlow-org/mcp",
+  "url": "https://api.pixelflow.so/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PixelFlow. Server-side conversion tracking for Meta, TikTok, etc. Set up tracking and ask about events."
+}

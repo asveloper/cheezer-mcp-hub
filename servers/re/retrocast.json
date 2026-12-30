@@ -1,0 +1,10 @@
+{
+  "name": "Retrocast",
+  "description": "Look at figures over time and compare forecasts with what really came in Retrocast.",
+  "publisher": "Retrocast",
+  "website": "https://retrocast.com/",
+  "url": "https://mcp.retrocast.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Klisten ToolGuard",
+  "description": "Ask whether an agent may use a tool, and look up the answer later.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-toolguard-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/toolguard",
+  "category": "security",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_api_key",
+      "label": "Klisten API key",
+      "hint": "Use your own scoped key with a spending limit. Never paste it into chat.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["toolguard_gate_check_paid", "toolguard_attestation_get"]
+}

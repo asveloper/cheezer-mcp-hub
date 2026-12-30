@@ -1,0 +1,10 @@
+{
+  "name": "ModernLoop",
+  "description": "Plan job interviews and see their schedules in ModernLoop.",
+  "publisher": "ModernLoop",
+  "website": "https://modernloop.io/",
+  "url": "https://api.modernloop.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CaseBlink",
+  "description": "Do research for the immigration cases of your law firm with CaseBlink.",
+  "publisher": "CaseBlink",
+  "website": "https://caseblink.com/",
+  "url": "https://mcp.research.caseblink.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FactoGraph",
+  "description": "Keep facts a person approved, each with its source, and get answers that cite them.",
+  "publisher": "FactoGraph",
+  "website": "https://www.factograph.app/for-ai-agents.html",
+  "repository": "https://github.com/FactoGraphApp/factograph-mcp",
+  "url": "https://api.factograph.app/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 0
+}

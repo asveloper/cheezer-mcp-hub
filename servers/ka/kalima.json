@@ -1,0 +1,11 @@
+{
+  "name": "Kalima",
+  "description": "Search and read what was said in your recorded meetings, calls and lectures, in Kalima.",
+  "publisher": "Kalima",
+  "website": "https://meetkalima.com/",
+  "url": "https://mcp.meetkalima.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kalima. Search and read your recorded meetings, calls, interviews and lectures, with speaker names."
+}

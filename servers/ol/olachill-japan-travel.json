@@ -1,0 +1,11 @@
+{
+  "name": "OlaChill Japan Travel",
+  "description": "Search and price Japan tours, tickets, ryokan, transfers, charter buses, helicopters, golf and eSIM.",
+  "publisher": "dang13021993",
+  "website": "https://olachill.com/",
+  "repository": "https://github.com/dang13021993/olachill-gemini-extension",
+  "url": "https://olachill.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

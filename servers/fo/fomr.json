@@ -1,0 +1,10 @@
+{
+  "name": "Fomr",
+  "description": "Create, edit, publish, and read Fomr forms and submissions.",
+  "publisher": "Fomr",
+  "repository": "https://github.com/fomr-io/gemini-extension",
+  "url": "https://platform.fomr.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

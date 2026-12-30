@@ -1,0 +1,12 @@
+{
+  "name": "ShipHero",
+  "description": "Manage inventory, orders, purchase orders and returns in ShipHero warehouses.",
+  "publisher": "ShipHero",
+  "website": "https://www.shiphero.com/",
+  "url": "https://mcp.shiphero.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "ShipHero MCP. Official ShipHero WMS server: inventory, orders, shipments, purchase orders and returns."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Aviation Weather",
+  "description": "Get the weather reports pilots use: METAR, TAF, warnings and winds at height.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "repository": "https://github.com/cyanheads/aviation-weather-mcp-server",
+  "url": "https://aviation-weather.caseyjhand.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "NWS METARs, TAFs, PIREPs, SIGMETs, CWAs, AIRMETs, area forecasts and GFS winds aloft."
+}

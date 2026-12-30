@@ -1,0 +1,11 @@
+{
+  "name": "Supermeme",
+  "description": "Turn your ideas into memes with pictures and captions on Supermeme.",
+  "publisher": "Supermeme",
+  "website": "https://supermeme.ai/",
+  "url": "https://mcp.supermeme.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

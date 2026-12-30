@@ -1,0 +1,10 @@
+{
+  "name": "Aiyan",
+  "description": "Aiyan answers grant questions for US nonprofits from its own records instead of the open web: open federal and foundation grant notices, foundations and the grants they have paid, nonprofit filings and finances.",
+  "publisher": "Aiyan",
+  "repository": "https://github.com/aiyan-ai/aiyan-plugins",
+  "url": "https://mcp.aiyan.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

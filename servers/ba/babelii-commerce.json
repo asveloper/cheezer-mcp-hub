@@ -1,0 +1,11 @@
+{
+  "name": "Babelii Commerce",
+  "description": "Buy phone credit, data packages, PLN tokens, bills and game vouchers in Indonesia via an AI agent.",
+  "publisher": "diofis-enterprise",
+  "website": "https://babelii.diofis.net/ai",
+  "repository": "https://github.com/diofis-enterprise/babelii-mcp",
+  "url": "https://babelii.diofis.net/mcp/commerce/",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

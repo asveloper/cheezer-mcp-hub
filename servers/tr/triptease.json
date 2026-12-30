@@ -1,0 +1,11 @@
+{
+  "name": "Triptease",
+  "description": "See how your hotel's ads, offers and direct bookings do in Triptease.",
+  "publisher": "Triptease",
+  "website": "https://triptease.io/",
+  "url": "https://mcp.triptease.io/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

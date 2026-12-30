@@ -1,0 +1,12 @@
+{
+  "name": "Needl.ai",
+  "description": "Ask about the files of your investment firm and see the source of each answer in Needl.ai.",
+  "publisher": "Needl.ai",
+  "website": "https://needl.ai/",
+  "repository": "https://github.com/ai-needl/needl-ai",
+  "url": "https://mcp.needl.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AskNeedl. Enterprise AI for trusted intelligence"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Mastermind Security Design",
+  "description": "Design CCTV, access control and intruder systems. Exports PDF, DXF and IFC.",
+  "publisher": "Sambort",
+  "website": "https://mastermindsecuritydesign.com/docs/ai-agents/",
+  "repository": "https://github.com/Sambort/mastermind-security-design-gemini",
+  "url": "https://mastermindsecuritydesign.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

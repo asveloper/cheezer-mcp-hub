@@ -1,0 +1,11 @@
+{
+  "name": "Egbe",
+  "description": "Find customers and run your business: research, ads, outreach, analytics, hosting and payments.",
+  "publisher": "Egbe",
+  "website": "https://egbe.ai/",
+  "repository": "https://github.com/egbe-ai/egbe-plugins",
+  "url": "https://egbe.dev/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

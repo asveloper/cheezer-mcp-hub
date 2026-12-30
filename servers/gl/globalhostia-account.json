@@ -1,0 +1,11 @@
+{
+  "name": "GlobalHostia Account",
+  "description": "Manage your GlobalHostia account: domains, DNS, email, hosting, servers, invoices and support.",
+  "publisher": "manojkumardevisetty",
+  "website": "https://globalhostia.com/",
+  "repository": "https://github.com/manojkumardevisetty/globalhostia-gemini-extension",
+  "url": "https://globalhostia.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

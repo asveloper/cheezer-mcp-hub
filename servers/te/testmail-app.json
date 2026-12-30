@@ -1,0 +1,11 @@
+{
+  "name": "testmail.app",
+  "description": "Test the emails of your app: test addresses, one-time codes and links.",
+  "publisher": "testmail.app",
+  "website": "https://testmail.app/",
+  "repository": "https://github.com/testmail-app/testmail-mcp",
+  "url": "https://api.testmail.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

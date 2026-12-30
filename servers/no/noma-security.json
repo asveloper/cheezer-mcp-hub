@@ -1,0 +1,11 @@
+{
+  "name": "Noma Security",
+  "description": "Keep the smart tools and assistants that your company uses safe with Noma Security.",
+  "publisher": "Noma Security",
+  "website": "https://noma.security/",
+  "url": "https://mcp.noma.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

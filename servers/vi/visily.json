@@ -1,0 +1,13 @@
+{
+  "name": "Visily",
+  "description": "Design user interfaces from prompts, screenshots and web addresses with Visily.",
+  "publisher": "Visily",
+  "website": "https://www.visily.ai/",
+  "repository": "https://github.com/visily-app/mcp-plugins",
+  "url": "https://app.visily.ai/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Visily UI Design. UI design from prompts, screenshots, and URLs for AI coding agents and theme tokens."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FluidCut",
+  "description": "Turn long videos, podcasts and streams into short clips with captions by saying what you want.",
+  "publisher": "FluidCut",
+  "website": "https://fluidcut.app/",
+  "url": "https://fluidcut.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FluidCut. Video editor inside Claude: paste a YouTube link, get captioned clips and timeline exports."
+}

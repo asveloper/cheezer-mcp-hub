@@ -1,0 +1,11 @@
+{
+  "name": "Abstract API",
+  "description": "Check email addresses, phone numbers and IP addresses on your Abstract API plan.",
+  "publisher": "Abstract API",
+  "website": "https://docs.abstractapi.com/integrations/ai-assistants",
+  "repository": "https://github.com/abstractapi/abstract-api-plugin",
+  "url": "https://mcp.abstractapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

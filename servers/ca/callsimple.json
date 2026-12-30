@@ -1,0 +1,11 @@
+{
+  "name": "CallSimple",
+  "description": "Place AI voice phone calls to Indian (+91) numbers from chat and get back what the person said.",
+  "publisher": "IndianAppGuy",
+  "website": "https://callsimple.app/",
+  "repository": "https://github.com/IndianAppGuy/callsimple-agent",
+  "url": "https://callsimple.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

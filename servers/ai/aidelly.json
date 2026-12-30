@@ -1,0 +1,13 @@
+{
+  "name": "Aidelly",
+  "description": "Plan and approve posts for your clients on 11 networks in Aidelly and see how they do.",
+  "publisher": "Aidelly",
+  "website": "https://www.aidelly.ai/",
+  "repository": "https://github.com/Aidelly/claude-plugin",
+  "url": "https://app.aidelly.ai/api/mcp/public-api",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Agent-operated social media for agencies — www.aidelly.ai. Post, approve, analyze on 11 networks."
+}

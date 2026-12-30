@@ -1,0 +1,11 @@
+{
+  "name": "Stack Internal",
+  "description": "Search your company's own questions and answers in Stack Internal.",
+  "publisher": "Stack Overflow",
+  "website": "https://stackoverflow.co/internal/",
+  "url": "https://mcp.stackinternal.com",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

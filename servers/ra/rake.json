@@ -1,0 +1,11 @@
+{
+  "name": "Rake",
+  "description": "Run firmware on a simulated board before you have built it.",
+  "publisher": "rakelabs-ai",
+  "website": "https://www.rakelabs.ai/",
+  "repository": "https://github.com/rakelabs-ai/rake-mcp",
+  "url": "https://mcp.rakelabs.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

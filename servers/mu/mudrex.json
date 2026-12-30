@@ -1,0 +1,24 @@
+{
+  "name": "Mudrex",
+  "description": "Trade crypto futures on Mudrex and check your risk.",
+  "publisher": "Mudrex",
+  "website": "https://docs.trade.mudrex.com/",
+  "repository": "https://github.com/mudrex/mcp-server",
+  "url": "https://mudrex.com/mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Mudrex API key",
+      "hint": "Mudrex API secret key. Get your API key from mudrex.com/api.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Authentication",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Mudrex MCP Server. MCP server for Mudrex futures trading enabling AI agents to securely access data and risk tools."
+}

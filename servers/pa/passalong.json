@@ -1,0 +1,12 @@
+{
+  "name": "Passalong",
+  "description": "Keep the customer requests, bugs and plans of your team on one board in Passalong.",
+  "publisher": "Passalong",
+  "website": "https://passalong.dev/",
+  "repository": "https://github.com/codellyson/passalong",
+  "url": "https://passalong.dev/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Passalong. One work board for a team and its agents: work, projects, documents and files.. helpdesk, help desk, customer support"
+}

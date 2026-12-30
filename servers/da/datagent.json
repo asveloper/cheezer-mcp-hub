@@ -1,0 +1,10 @@
+{
+  "name": "Datagent",
+  "description": "Research Southeast Asian companies with Datagent.",
+  "publisher": "Datagent",
+  "repository": "https://github.com/datagentio/datagent-plugins",
+  "url": "https://mcp.datagent.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

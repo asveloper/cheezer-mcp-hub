@@ -1,0 +1,11 @@
+{
+  "name": "Allgas",
+  "description": "Voice and chat agents, calls, CRM and inbox, set up and run. OAuth sign-in.",
+  "publisher": "Allgas",
+  "website": "https://www.allgas.ai/",
+  "repository": "https://github.com/allgas-ai/allgas-gemini-extension",
+  "url": "https://mcp.allgas.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

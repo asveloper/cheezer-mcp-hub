@@ -1,0 +1,10 @@
+{
+  "name": "CrossHero",
+  "description": "Look after the members, bookings and payments of your gym in CrossHero.",
+  "publisher": "CrossHero",
+  "website": "https://crosshero.com/",
+  "url": "https://mcp.crosshero.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

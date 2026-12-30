@@ -1,0 +1,23 @@
+{
+  "name": "Figment Mac hosting",
+  "description": "Rent a Mac by the hour or day. Pay as you go from prepaid credit; first payment from $25.",
+  "publisher": "figment-so",
+  "website": "https://figment.so/agents.md",
+  "repository": "https://github.com/figment-so/figment-mac",
+  "url": "https://figment.so/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "With the key from the figment_create_account tool. Without it, pass api_key to each tool.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

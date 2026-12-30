@@ -1,0 +1,11 @@
+{
+  "name": "Articulate",
+  "description": "Outline, create and edit online training courses in Articulate.",
+  "publisher": "Articulate",
+  "website": "https://www.articulate.com/",
+  "url": "https://mcp.articulate.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

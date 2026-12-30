@@ -1,0 +1,11 @@
+{
+  "name": "OpenGeocoding",
+  "description": "Find the coordinates of an address and the address of a point on the map, from open data.",
+  "publisher": "OpenGeocoding",
+  "website": "https://opengeocoding.com/",
+  "url": "https://opengeocoding.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenGeocoding. Geocode addresses, autocomplete searches and reverse geocode coordinates on open data. Free tier."
+}

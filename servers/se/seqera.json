@@ -1,0 +1,11 @@
+{
+  "name": "Seqera",
+  "description": "Look up your Nextflow pipelines, their runs and data in the research platform Seqera.",
+  "publisher": "Seqera",
+  "website": "https://seqera.io/",
+  "url": "https://mcp.seqera.io/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Monta",
+  "description": "Look after the charging points for electric cars that you run with Monta.",
+  "publisher": "Monta",
+  "website": "https://monta.app/",
+  "url": "https://partner-api-mcp.monta.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

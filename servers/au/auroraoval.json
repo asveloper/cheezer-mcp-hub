@@ -1,0 +1,12 @@
+{
+  "name": "AuroraOval",
+  "description": "Find out whether northern lights can be seen tonight, from the solar wind and the clouds.",
+  "publisher": "AuroraOval",
+  "website": "https://auroraoval.com/docs",
+  "repository": "https://github.com/StoicEnso/auroraoval-mcp",
+  "url": "https://auroraoval.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "AuroraOval. Free zero-auth aurora forecast remote MCP server: 1-min NOAA solar wind (Bz), Kp & cloud cover."
+}

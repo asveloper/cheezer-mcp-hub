@@ -1,0 +1,10 @@
+{
+  "name": "Legale",
+  "description": "Look up the contracts of your company in Legale, made for Latin America. It only reads.",
+  "publisher": "Legale.io",
+  "website": "https://legale.io/",
+  "url": "https://mcp.legale.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

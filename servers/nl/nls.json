@@ -1,0 +1,11 @@
+{
+  "name": "NLS",
+  "description": "Spain's MLS: verified property for sale on the Costa del Sol, Costa Blanca and Mallorca.",
+  "publisher": "conoroconnor",
+  "website": "https://thenls.com/mls-spain/",
+  "repository": "https://github.com/conoroconnor/thenls-mcp",
+  "url": "https://thenls.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

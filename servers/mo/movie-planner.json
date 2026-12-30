@@ -1,0 +1,12 @@
+{
+  "name": "Movie Planner",
+  "description": "Keep lists of films to watch and find cinema showtimes in the Russian Movie Planner.",
+  "publisher": "Movie Planner",
+  "website": "https://movie-planner.ru/",
+  "repository": "https://github.com/zapnikita95/movie-planner-mcp",
+  "url": "https://api.movie-planner.ru/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Movie Planner MCP: watchlists, showtimes, tracked cinema ticket links."
+}

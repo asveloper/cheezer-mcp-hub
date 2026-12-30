@@ -1,0 +1,10 @@
+{
+  "name": "Recipto Bills",
+  "description": "Check amounts and due dates of electricity, water, gas, phone and internet bills in India.",
+  "publisher": "Recipto",
+  "website": "https://recip.to/",
+  "url": "https://backend.recip.to/api/mcp/bills",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

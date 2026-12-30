@@ -1,0 +1,11 @@
+{
+  "name": "enercity",
+  "description": "See your electricity and gas contracts and your use at enercity in Germany.",
+  "publisher": "enercity",
+  "website": "https://enercity.de/",
+  "url": "https://mcp.enercity.de/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

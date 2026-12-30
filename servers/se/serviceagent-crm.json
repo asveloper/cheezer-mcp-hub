@@ -1,0 +1,11 @@
+{
+  "name": "ServiceAgent CRM",
+  "description": "Search CRM contacts, deals, tasks, appointments, calls and workflows with workspace-scoped OAuth.",
+  "publisher": "gaufire",
+  "website": "https://serviceagent.ai/",
+  "repository": "https://github.com/gaufire/serviceagent-mcp",
+  "url": "https://process.serviceagent.ai/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

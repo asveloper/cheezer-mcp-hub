@@ -1,0 +1,23 @@
+{
+  "name": "DataSinking",
+  "description": "Full-text financial reports (US, China, Japan, Korea, Taiwan, UK) as clean Markdown for RAG agents.",
+  "publisher": "heubme2020",
+  "website": "https://datasink.ing/",
+  "repository": "https://github.com/heubme2020/datasinking",
+  "url": "https://api.datasink.ing/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Your DataSinking API key as a token Get a free key at datasink.ing.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 25
+}

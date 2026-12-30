@@ -1,0 +1,11 @@
+{
+  "name": "AlphaYou",
+  "description": "US stock filings, funds, insiders and Hyperliquid wallets, with sources and dates. Read-only.",
+  "publisher": "vanshb95",
+  "website": "https://alphayou.net/",
+  "repository": "https://github.com/vanshb95/alphayou-mcp",
+  "url": "https://alphayou.net/api/mcp/market",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

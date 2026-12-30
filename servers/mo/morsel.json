@@ -1,0 +1,11 @@
+{
+  "name": "Morsel",
+  "description": "Keep a diary of your food, water and exercise in Morsel.",
+  "publisher": "Morsel",
+  "website": "https://www.projectmorsel.com/assistant/",
+  "url": "https://api.projectmorsel.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Morsel. An everyday health companion that works with your AI assistant."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Fixor",
+  "description": "Operate your company with Fixor: quotes, sales orders, stock, purchases, dispatch, returns, tasks, finance and accounting.",
+  "publisher": "Fixor",
+  "repository": "https://github.com/fixor-ai/fixor-agent",
+  "url": "https://app.fixor.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

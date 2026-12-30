@@ -1,0 +1,10 @@
+{
+  "name": "Pool",
+  "description": "Save money for one purpose with others in a shared account and send it on, at Pool.",
+  "publisher": "Pool",
+  "website": "https://poolmoney.com/",
+  "url": "https://mcp.poolmoney.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Roame",
+  "description": "Search flights to book with miles and manage flight alerts in Roame.",
+  "publisher": "Roame",
+  "website": "https://roame.travel/help/connected-apps",
+  "url": "https://routes.roame.travel/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Roame. Search award flights and manage flight alerts with your Roame membership.. travel, booking, trips"
+}

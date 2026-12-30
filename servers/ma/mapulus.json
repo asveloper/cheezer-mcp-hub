@@ -1,0 +1,10 @@
+{
+  "name": "Mapulus",
+  "description": "See your clients, sites, visits and areas on one map in Mapulus. It only reads.",
+  "publisher": "Mapulus",
+  "website": "https://mapulus.com/",
+  "url": "https://mcp.mapulus.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

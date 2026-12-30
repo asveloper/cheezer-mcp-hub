@@ -1,0 +1,11 @@
+{
+  "name": "Slack by Nova (CIVAI)",
+  "description": "Use Slack from chat: see channels, catch up on messages, post updates, and reply in threads in your signed-in workspace.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-slack_android-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-slack_android",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

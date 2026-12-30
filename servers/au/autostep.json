@@ -1,0 +1,10 @@
+{
+  "name": "Autostep",
+  "description": "See which tasks in your company repeat and what they cost, in Autostep.",
+  "publisher": "Autostep",
+  "website": "https://autostep.ai/",
+  "url": "https://mcp.autostep.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

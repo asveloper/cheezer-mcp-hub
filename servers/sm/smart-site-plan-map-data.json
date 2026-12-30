@@ -1,0 +1,11 @@
+{
+  "name": "Smart Site Plan Map Data",
+  "description": "Public GIS map data (utilities, parcels, zoning, flood zones) for any US place, opened on a live map.",
+  "publisher": "juno-maps",
+  "website": "https://app.smartsiteplan.com/ai",
+  "repository": "https://github.com/juno-maps/smart-site-plan-mcp",
+  "url": "https://api.smartsiteplan.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

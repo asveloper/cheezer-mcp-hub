@@ -1,0 +1,12 @@
+{
+  "name": "V-Lab",
+  "description": "Get volatility, systemic risk and liquidity measures of the markets from NYU Stern's V-Lab.",
+  "publisher": "NYU Stern",
+  "website": "https://vlab.stern.nyu.edu/",
+  "url": "https://vlab.stern.nyu.edu/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "V-Lab. Volatility, SRISK, CRISK, liquidity and climate data from NYU Stern's V-Lab, with model forecasts."
+}

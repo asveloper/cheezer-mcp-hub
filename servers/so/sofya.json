@@ -1,0 +1,11 @@
+{
+  "name": "Sofya",
+  "description": "Web search, fetch, extract, and research. Markdown output + AI-synthesized answers.",
+  "publisher": "sofya-co",
+  "website": "https://sofya.co/",
+  "repository": "https://github.com/sofya-co/sofya-mcp",
+  "url": "https://mcp.sofya.co/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 2
+}

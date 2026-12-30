@@ -1,0 +1,12 @@
+{
+  "name": "Fless",
+  "description": "Look up rents and areas and start your hunt for a flat in 19 U.S. states with Fless.",
+  "publisher": "Fless",
+  "website": "https://fless.io/ai-agents",
+  "repository": "https://github.com/fless-io/skills",
+  "url": "https://mcp.fless.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Fless Apartment Hunt. Apartment hunting across 19 US states: rents, briefs, hunt links."
+}

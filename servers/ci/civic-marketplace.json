@@ -1,0 +1,10 @@
+{
+  "name": "Civic Marketplace",
+  "description": "Compare contracts and ask suppliers for quotes as a public agency in the U.S.",
+  "publisher": "Civic Marketplace",
+  "website": "https://civicmarketplace.com/",
+  "url": "https://mcp.civicmarketplace.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

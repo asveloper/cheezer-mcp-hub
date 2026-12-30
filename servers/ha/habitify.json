@@ -1,0 +1,11 @@
+{
+  "name": "Habitify",
+  "description": "See your daily habits and how well you keep them in Habitify.",
+  "publisher": "Habitify",
+  "website": "https://habitify.me/",
+  "url": "https://mcp.habitify.me/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

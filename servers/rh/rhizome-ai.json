@@ -1,0 +1,11 @@
+{
+  "name": "Rhizome AI",
+  "description": "Answer questions on drug and device regulation with quotes from FDA and EMA documents.",
+  "publisher": "Rhizome AI",
+  "website": "https://rhizomeai.com/",
+  "url": "https://rhizomeai.com/api/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rhizome AI - FDA & HA Regulatory Research. Answer any FDA, EMA, or other HA question with exact, page-level citations and exhaustive research"
+}

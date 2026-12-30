@@ -1,0 +1,11 @@
+{
+  "name": "fivebar",
+  "description": "See who visits your websites, from where, and how fast pages load, without any cookies.",
+  "publisher": "fivebar",
+  "website": "https://fiveb.ar/",
+  "url": "https://fiveb.ar/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "fivebar. Cookieless web analytics for your sites: visitors, pages, sources, goals and speed."
+}

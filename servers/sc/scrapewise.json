@@ -1,0 +1,23 @@
+{
+  "name": "Scrapewise",
+  "description": "Clean, matched, AI-ready product data from any website.",
+  "publisher": "BEBOTECH-OU",
+  "website": "https://scrapewise.ai/",
+  "repository": "https://github.com/BEBOTECH-OU/scrapewise-mcp",
+  "url": "https://mcp.scrapewise.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "scrapewise_api_key",
+      "label": "Scrape Wise API key",
+      "hint": "Your key from Settings API Keys at scrapewise.ai (Read or Full)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

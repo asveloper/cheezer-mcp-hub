@@ -1,0 +1,11 @@
+{
+  "name": "MyTriv",
+  "description": "Compare prices of hotels and flights from several travel sites on MyTriv, made for Indonesia.",
+  "publisher": "MyTriv",
+  "website": "https://mytriv.com/",
+  "url": "https://mcp.mytriv.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

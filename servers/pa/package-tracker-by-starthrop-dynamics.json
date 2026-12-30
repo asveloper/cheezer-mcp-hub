@@ -1,0 +1,11 @@
+{
+  "name": "Package Tracker by Starthrop Dynamics",
+  "description": "Track parcels from carriers and postal services worldwide in your Package Tracker account.",
+  "publisher": "starthrop-dynamics",
+  "website": "https://package-tracker.starthrop.com/",
+  "repository": "https://github.com/starthrop-dynamics/package-tracker-gemini-extension",
+  "url": "https://package-tracker.starthrop.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

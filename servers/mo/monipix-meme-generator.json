@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Meme Generator",
+  "description": "Create custom memes with classic outlined captions or modern caption bars via Monipix.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/meme-generator",
+  "repository": "https://github.com/monipix/ai-meme-generator-skill",
+  "url": "https://meme-generator.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

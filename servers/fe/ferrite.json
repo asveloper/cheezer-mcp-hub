@@ -1,0 +1,11 @@
+{
+  "name": "Ferrite",
+  "description": "Build, deploy and clone Rust apps with a database, queues, streams and object storage.",
+  "publisher": "iGentAI",
+  "website": "https://ferrite.cloud/",
+  "repository": "https://github.com/iGentAI/ferrite-plugin",
+  "url": "https://mcp.ferrite.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

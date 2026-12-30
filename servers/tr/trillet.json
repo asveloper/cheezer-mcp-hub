@@ -1,0 +1,12 @@
+{
+  "name": "Trillet",
+  "description": "Set up a phone assistant in Trillet, try it out and look after it.",
+  "publisher": "Trillet",
+  "website": "https://trillet.ai/",
+  "url": "https://mcp.trillet.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Trillet MCP. Build, test and manage Trillet voice AI agents from assistants that support MCP."
+}

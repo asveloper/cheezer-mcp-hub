@@ -1,0 +1,10 @@
+{
+  "name": "Postjay",
+  "description": "Schedule and publish social media posts to 18 platforms, including Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Bluesky and Pinterest.",
+  "publisher": "Postjay",
+  "repository": "https://github.com/postjay/postjay-agent",
+  "url": "https://postjay.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

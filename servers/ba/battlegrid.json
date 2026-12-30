@@ -1,0 +1,10 @@
+{
+  "name": "BattleGrid",
+  "description": "BattleGrid is a platform for building AI trading agents and checking every decision they make.",
+  "publisher": "playbattlegrid",
+  "repository": "https://github.com/playbattlegrid/battlegrid-mcp",
+  "url": "https://mcp.battlegrid.trade/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rollevo",
+  "description": "Analyze US business receivables by aging bucket and draft invoice follow-ups without uploading customer records.",
+  "publisher": "Hami-Tahm",
+  "repository": "https://github.com/Hami-Tahm/rollevo-integrations",
+  "url": "https://rollevo.com/api/receivables/",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["analyze_receivables", "draft_follow_up"]
+}

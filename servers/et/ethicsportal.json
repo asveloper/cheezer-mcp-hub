@@ -1,0 +1,11 @@
+{
+  "name": "EthicsPortal",
+  "description": "Set up and run an EU whistleblowing channel. Report content never reaches the assistant.",
+  "publisher": "EthicsPortal",
+  "website": "https://ethicsportal.eu/ai-assistant/",
+  "repository": "https://github.com/ethicsportal/plugins",
+  "url": "https://secure.ethicsportal.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

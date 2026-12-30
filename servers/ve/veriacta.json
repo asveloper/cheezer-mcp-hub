@@ -1,0 +1,11 @@
+{
+  "name": "VeriActa",
+  "description": "Official EU and national law: cited provisions as in force on any date.",
+  "publisher": "VeriActa",
+  "website": "https://veriacta.ai/",
+  "repository": "https://github.com/veriacta/veriacta-mcp",
+  "url": "https://veriacta.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

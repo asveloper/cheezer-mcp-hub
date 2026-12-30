@@ -1,0 +1,11 @@
+{
+  "name": "Simplycure",
+  "description": "Compare food supplements of over 250 makers and recommend them to patients in Simplycure, from France.",
+  "publisher": "Simplycure",
+  "website": "https://simplycure.com/",
+  "url": "https://mcp.simplycure.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

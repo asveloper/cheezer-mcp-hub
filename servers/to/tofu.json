@@ -1,0 +1,11 @@
+{
+  "name": "Tofu",
+  "description": "Put an app you made online with Tofu, with its own address, stored data and sign-in.",
+  "publisher": "Tofu",
+  "website": "https://trytofu.ai/docs/agent",
+  "url": "https://app.trytofu.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tofu. Deploy an app and keep it running: status, logs, versions, domains, databases and sign-in."
+}

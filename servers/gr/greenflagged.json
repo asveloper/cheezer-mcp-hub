@@ -1,0 +1,11 @@
+{
+  "name": "Greenflagged",
+  "description": "Check whether npm packages have been reviewed and go through those your project uses.",
+  "publisher": "Greenflagged",
+  "website": "https://greenflagged.dev/",
+  "url": "https://greenflagged.dev/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Greenflagged. Ask whether npm packages are reviewed and greenflagged, audit a package.json, and request imports."
+}

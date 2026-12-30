@@ -1,0 +1,105 @@
+{
+  "name": "Discourse",
+  "description": "Search and read any public forum that runs on Discourse: topics, posts, categories, tags and users.",
+  "publisher": "Discourse",
+  "website": "https://www.discourse.org/",
+  "repository": "https://github.com/discourse/discourse-mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 83,
+  "excludeTools": [
+    "discourse_get_draft",
+    "discourse_get_query",
+    "discourse_run_query",
+    "discourse_list_private_messages",
+    "discourse_read_private_message"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@discourse/mcp",
+      "version": "0.4.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "discourse-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 32100352
+  },
+  "tools": [
+    {
+      "name": "discourse_select_site",
+      "title": "Select Site",
+      "description": "Validate and select a Discourse site. Returns JSON with site URL and title."
+    },
+    {
+      "name": "discourse_search",
+      "title": "Discourse Search",
+      "description": "Search site content. Returns JSON object with results array of matching topics (id, slug, title) and meta (total, has_more).",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_filter_topics",
+      "title": "Filter Topics",
+      "description": "Discover topics through a filtered, top, or hot view. Filtered uses Discourse TopicsFilter syntax; top uses Discourse's authoritative top score and defaults to weekly; hot is defined exactly as daily…",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_read_topic",
+      "title": "Read Topic",
+      "description": "Read topic metadata and posts. Large post limits can require multiple upstream requests. For moderation queues, prefer reviewable list/detail evidence instead of fanning this tool out across flagged…",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_read_post",
+      "title": "Read Post",
+      "description": "Read a specific post. Returns JSON with id, topic_id, post_number, username, created_at, and raw content.",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_read_topic_posts",
+      "title": "Read Selected Topic Posts",
+      "description": "Read exact, earliest, latest, around-post, or username-filtered topic evidence. Selection is bounded to 50 posts and reports the visible stream size without claiming the entire topic was loaded.",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_read_upload",
+      "title": "Read Upload",
+      "description": "View an image or read an attachment, audio, or video from a post, using the upload:// link in its raw content. Limited to 25 MB.",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_search_posts",
+      "title": "Search Posts",
+      "description": "Search post-level evidence with Discourse query syntax. Unlike discourse_search, this preserves matched posts, highlighted blurbs, authors, topics, categories, and truthful bounded continuation. This…",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_get_user",
+      "title": "Get User",
+      "description": "Get user info. Returns JSON with id, username, name, trust_level, created_at, bio, admin, and moderator.",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_list_user_posts",
+      "title": "List User Posts",
+      "description": "Get paginated list of user posts/replies. Returns JSON object with posts array (id, topic_id, post_number, slug, title, created_at, excerpt, category_id) and meta (page, limit, has_more).",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_list_users",
+      "title": "List Users",
+      "description": "List users via admin API. Requires admin API key. Returns ~100 users per page (Discourse's fixed page size). Returns JSON with users array and pagination meta.",
+      "readOnly": true
+    },
+    {
+      "name": "discourse_get_chat_messages",
+      "title": "Get Chat Messages",
+      "description": "Get messages from a chat channel. Returns JSON object with channel_id, messages array (id, username, created_at, message, edited, thread_id, in_reply_to_id), and meta.",
+      "readOnly": true
+    }
+  ]
+}

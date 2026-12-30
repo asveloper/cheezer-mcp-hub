@@ -1,0 +1,77 @@
+{
+  "name": "eduVULCAN by budzikt",
+  "description": "Read grades, messages and homework in the Polish school register eduVULCAN.",
+  "publisher": "budzikt",
+  "repository": "https://github.com/budzikt/edu-vulcan-mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "vulcan_alias",
+      "label": "eduVULCAN login",
+      "hint": "What you sign in to eduvulcan.pl with.",
+      "secret": false,
+      "in": "env",
+      "variable": "VULCAN_ALIAS"
+    },
+    {
+      "id": "vulcan_password",
+      "label": "eduVULCAN password",
+      "hint": "When it fails, sign in at eduvulcan.pl once: the site sometimes asks for a captcha.",
+      "secret": true,
+      "in": "env",
+      "variable": "VULCAN_PASSWORD"
+    }
+  ],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "budzikt/edu-vulcan-mcp",
+      "commit": "bf7cbbfb1623b3b3b559be30158276704ab4f0a8",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["dist/mcp-server.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 49696768
+  },
+  "tools": [
+    {
+      "name": "list_grades",
+      "description": "List grades for a specific child or the primary account. Returns subjects with partial grades, weighted averages, and period grades. If you don't know the student name, call list_journal_accounts…"
+    },
+    {
+      "name": "list_mailboxes",
+      "description": "List all mailboxes (skrzynki) available for the current account. Returns globalKey needed for list_messages. If you don't know the student name, call list_journal_accounts first."
+    },
+    {
+      "name": "list_messages",
+      "description": "List recent messages from a specific mailbox. Returns message list with apiGlobalKey needed for get_message_details. Typical workflow: list_journal_accounts → list_mailboxes → list_messages."
+    },
+    {
+      "name": "get_message_details",
+      "description": "Get full content (treść) of a specific message by its apiGlobalKey. Use list_messages first to obtain apiGlobalKey values."
+    },
+    {
+      "name": "get_messages_details_bulk",
+      "description": "Get full content (treść) for multiple messages at once by their apiGlobalKeys. More efficient than calling get_message_details repeatedly. Use list_messages first to obtain apiGlobalKey values."
+    },
+    {
+      "name": "list_assignments",
+      "description": "List assessments and homework (Sprawdziany i Zadania Domowe) for a given date range. Returns assignment IDs needed for get_assignment_details. If you don't know the student name, call…"
+    },
+    {
+      "name": "get_assignment_details",
+      "description": "Get full description of a specific homework assignment or test by its numeric ID. Use list_assignments first to obtain IDs."
+    },
+    {
+      "name": "list_journal_accounts",
+      "description": "List all children's accounts available on this portal. Call this first to discover studentName values required by other tools (list_grades, list_mailboxes, list_assignments, etc.). Returns name (full…"
+    }
+  ]
+}

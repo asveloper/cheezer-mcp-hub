@@ -1,0 +1,11 @@
+{
+  "name": "Transatel",
+  "description": "Look after the mobile connections of your devices around the world at Transatel.",
+  "publisher": "Transatel",
+  "website": "https://transatel.com/",
+  "url": "https://mcp.transatel.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

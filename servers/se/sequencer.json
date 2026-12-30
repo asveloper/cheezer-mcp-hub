@@ -1,0 +1,11 @@
+{
+  "name": "Sequencer",
+  "description": "Create AI images, video, and audio, quote generation costs, and edit Sequencer projects.",
+  "publisher": "sequencer-media",
+  "website": "https://sequencer.media/",
+  "repository": "https://github.com/sequencer-media/sequencer-gemini",
+  "url": "https://mcp.sequencer.media/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

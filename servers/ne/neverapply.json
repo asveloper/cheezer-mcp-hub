@@ -1,0 +1,12 @@
+{
+  "name": "NeverApply",
+  "description": "Search jobs without signing in. Sign in for personalized matches and apply.",
+  "publisher": "kasovy",
+  "website": "https://neverapply.co/",
+  "repository": "https://github.com/kasovy/neverapply-mcp",
+  "url": "https://neverapply.co/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "aliases": ["neverapply"],
+  "stars": 0
+}

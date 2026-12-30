@@ -1,0 +1,11 @@
+{
+  "name": "BuildPDFs",
+  "description": "Make designed, print-ready PDFs from a prompt: ebooks, workbooks, proposals and reports.",
+  "publisher": "BuildPDFs",
+  "website": "https://buildpdfs.com/integrations",
+  "repository": "https://github.com/BuildPDFs-HQ/buildpdfs-plugin",
+  "url": "https://buildpdfs.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

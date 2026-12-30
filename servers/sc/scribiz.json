@@ -1,0 +1,12 @@
+{
+  "name": "Scribiz",
+  "description": "Transcripts, summaries, chapters and timestamped search for video links.",
+  "publisher": "Illyism",
+  "website": "https://scribiz.com/",
+  "repository": "https://github.com/Illyism/scribiz-mcp",
+  "url": "https://scribiz.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "aliases": ["scribiz"],
+  "stars": 1
+}

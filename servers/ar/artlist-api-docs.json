@@ -1,0 +1,11 @@
+{
+  "name": "Artlist API Docs",
+  "description": "Learn how to use music, footage and other media from Artlist in your own product.",
+  "publisher": "Artlist",
+  "website": "https://artlist.io/",
+  "url": "https://developer.artlist.io/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

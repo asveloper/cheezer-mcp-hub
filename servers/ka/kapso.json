@@ -1,0 +1,11 @@
+{
+  "name": "Kapso",
+  "description": "Write to customers on WhatsApp through Kapso, read what they answer and prepare templates.",
+  "publisher": "Kapso",
+  "website": "https://kapso.com/",
+  "url": "https://api.kapso.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kapso WhatsApp. Send messages, read conversations and manage templates on the official WhatsApp Cloud API."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Nova Inbox Agent by Nova (CIVAI)",
+  "description": "Read, search and send email from a Nova Inbox address, including threads and attachments.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/nova-inbox-agent",
+  "repository": "https://github.com/civai-technologies/email-inbox-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/nova-inbox-agent",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

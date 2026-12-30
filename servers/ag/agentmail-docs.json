@@ -1,0 +1,10 @@
+{
+  "name": "AgentMail Docs",
+  "description": "Read how to give a program its own email inbox with the API of AgentMail.",
+  "publisher": "AgentMail",
+  "website": "https://agentmail.to/",
+  "url": "https://docs.agentmail.to/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

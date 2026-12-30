@@ -1,0 +1,24 @@
+{
+  "name": "ENTRA Careers",
+  "description": "Search jobs in more than 50 countries from the companies' own pages and compare pay on ENTRA.",
+  "publisher": "ENTRA Careers",
+  "website": "https://entracareers.com/ai-agents",
+  "repository": "https://github.com/dubaikseniia-wq/entra-mcp",
+  "url": "https://mcp.entracareers.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ENTRA Careers API key",
+      "hint": "Employer mode. Value with a key from entracareers.com/employer/profile. Omit for candidate tools.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ENTRA Jobs. Verified AI/tech jobs from company ATSs: search, fit matching, salary stats; employer job posting"
+}

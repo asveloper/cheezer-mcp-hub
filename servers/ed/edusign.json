@@ -1,0 +1,12 @@
+{
+  "name": "Edusign",
+  "description": "Check who attended a course in Edusign and look after its learners and documents.",
+  "publisher": "Edusign",
+  "website": "https://developers.edusign.com/",
+  "url": "https://mcp.edusign.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Edusign. Connect AI assistants to Edusign attendance, courses, learners, documents, and API docs via OAuth."
+}

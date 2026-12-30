@@ -1,0 +1,11 @@
+{
+  "name": "Atende Direito",
+  "description": "Manage contacts, cases, chats and new business of a Brazilian law firm in Atende Direito.",
+  "publisher": "Atende Direito",
+  "website": "https://atendedireito.com.br/",
+  "url": "https://api.atendedireito.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Atende Direito. CRM for Brazilian law firms: contacts, pipeline, chat, lawsuits"
+}

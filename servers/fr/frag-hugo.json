@@ -1,0 +1,12 @@
+{
+  "name": "frag.hugo",
+  "description": "Look up GDPR fines and deadlines and fill in the papers on data protection, from Germany.",
+  "publisher": "frag.hugo",
+  "website": "https://www.fraghugo.de/en/ai-assistant/",
+  "repository": "https://github.com/Jens-KI-007/fraghugo-claude-plugin",
+  "url": "https://mcp.fraghugo.de/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "frag.hugo. GDPR platform: your assistant fills in VVT, TOMs, AVV and DSFA, your DSB reviews them."
+}

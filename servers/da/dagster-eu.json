@@ -1,0 +1,10 @@
+{
+  "name": "Dagster+ EU",
+  "description": "Look into failed runs, assets and schedules of data pipelines in Dagster+, for accounts in the EU.",
+  "publisher": "Dagster",
+  "website": "https://dagster.cloud/",
+  "url": "https://mcp.agent.eu.dagster.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CoinGecko API",
+  "description": "Query prices and market data of coins and tokens from CoinGecko with your own API key.",
+  "publisher": "CoinGecko",
+  "website": "https://coingecko.com/",
+  "url": "https://mcp.pro-api.coingecko.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Proxmint",
+  "description": "Open web pages through proxies from Proxmint and see what traffic you have left.",
+  "publisher": "Proxmint",
+  "website": "https://proxmint.com/",
+  "repository": "https://github.com/proxmint/mcp",
+  "url": "https://proxmint.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Proxmint API key",
+      "hint": "Proxmint API key (dashboard Settings). get_pricing works without one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Proxmint. Fetch pages through your proxies, plus proxy lines, balance, usage and pricing for Proxmint"
+}

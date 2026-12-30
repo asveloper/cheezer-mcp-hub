@@ -1,0 +1,23 @@
+{
+  "name": "MCPScraper API",
+  "description": "Fetch public web pages live and get clean Markdown, text or HTML.",
+  "publisher": "mcpscraper-net",
+  "website": "https://mcpscraper.net/",
+  "repository": "https://github.com/mcpscraper-net/cli",
+  "url": "https://mcpscraper.net/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "mcpscraper_api_key",
+      "label": "API key",
+      "hint": "Your MCPScraper API key, from mcpscraper.net.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Mondniles Effects",
+  "description": "Real video effects on your own footage: datamosh, CRT, lidar scan and more, as a finished file.",
+  "publisher": "raimondssilins",
+  "website": "https://mondniles.com/",
+  "repository": "https://github.com/raimondssilins/mondniles-effects",
+  "url": "https://api.mondniles.com/mcp/effects",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Firewalla MSP",
+  "description": "See what happens in your home or office network in Firewalla MSP.",
+  "publisher": "Firewalla",
+  "website": "https://firewalla.net/",
+  "url": "https://mcp.firewalla.net/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Formo",
+  "description": "Analytics and attribution for onchain apps: events, wallets, funnels, retention, and revenue.",
+  "publisher": "getformo",
+  "website": "https://docs.formo.so/",
+  "repository": "https://github.com/getformo/formo-plugin",
+  "url": "https://api.formo.so/v0/mcp/",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

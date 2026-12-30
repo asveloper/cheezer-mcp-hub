@@ -1,0 +1,11 @@
+{
+  "name": "Solargis",
+  "description": "Work with data on sunshine and weather for planning solar power plants, from Solargis.",
+  "publisher": "Solargis",
+  "website": "https://solargis.com/",
+  "url": "https://mcp.solargis.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Sosumi",
+  "description": "Search and read Apple's developer docs, design guidelines and WWDC talks through Sosumi.",
+  "publisher": "Sosumi",
+  "website": "https://sosumi.ai/",
+  "repository": "https://github.com/NSHipster/sosumi.ai",
+  "url": "https://sosumi.ai/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Sosumi. Search and read Apple developer documentation, HIG, and WWDC transcripts as Markdown."
+}

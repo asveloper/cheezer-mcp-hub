@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Verapdf",
+  "description": "Hosted veraPDF: check a PDF against PDF/A or PDF/UA and see which rules fail.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/verapdf/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

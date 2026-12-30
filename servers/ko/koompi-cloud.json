@@ -1,0 +1,23 @@
+{
+  "name": "KOOMPI Cloud",
+  "description": "Build, preview, and deploy apps, databases, brokers, VPS, storage, and domains on KOOMPI Cloud.",
+  "publisher": "KOOMPI",
+  "website": "https://koompi.cloud/",
+  "repository": "https://github.com/koompi/koompi-cloud-mcp",
+  "url": "https://mcp.koompi.ai/",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "koompi_cloud_token",
+      "label": "KOOMPI Cloud API token",
+      "hint": "Create one at koompi.cloud/settings/api-tokens (starts with kp_).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

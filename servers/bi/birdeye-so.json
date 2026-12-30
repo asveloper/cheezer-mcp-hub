@@ -1,0 +1,11 @@
+{
+  "name": "Birdeye.so",
+  "description": "Look up prices, trades and wallets on Solana and other blockchains with Birdeye.",
+  "publisher": "Birdeye.so",
+  "website": "https://birdeye.so/",
+  "url": "https://mcp.birdeye.so/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

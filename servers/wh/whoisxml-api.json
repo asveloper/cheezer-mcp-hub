@@ -1,0 +1,11 @@
+{
+  "name": "WhoisXML API",
+  "description": "41 WHOIS, DNS, IP, threat intelligence, email, and bulk tools via WhoisXML API.",
+  "publisher": "WhoisXML API",
+  "website": "https://mcp.whoisxmlapi.com/",
+  "repository": "https://github.com/whoisxmlapi/mcp-whoisxmlapi",
+  "url": "https://mcp-hosted.whoisxmlapi.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

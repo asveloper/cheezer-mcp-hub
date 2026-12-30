@@ -1,0 +1,12 @@
+{
+  "name": "Honeycomb EU",
+  "description": "Query traces, events and metrics and check service level goals in Honeycomb, for teams in the EU.",
+  "publisher": "Honeycomb",
+  "website": "https://honeycomb.io/",
+  "url": "https://mcp.eu1.honeycomb.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

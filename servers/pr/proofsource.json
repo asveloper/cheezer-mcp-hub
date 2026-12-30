@@ -1,0 +1,12 @@
+{
+  "name": "Proofsource",
+  "description": "See for which questions chat assistants name your brand, and which rivals they name instead.",
+  "publisher": "Proofsource",
+  "website": "https://proofsource.co/ai-assistants",
+  "repository": "https://github.com/lcbasu/proofsource-plugins",
+  "url": "https://app.proofsource.co/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Proofsource. AI visibility: which buyer questions name your brand in ChatGPT, Perplexity, Claude, AI Overviews."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Pinata",
+  "description": "Upload, search, organize and share files on public and private IPFS with your Pinata account.",
+  "publisher": "PinataCloud",
+  "website": "https://docs.pinata.cloud/",
+  "repository": "https://github.com/PinataCloud/skills",
+  "url": "https://mcp.pinata.cloud",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Leave it out to sign in with your Pinata account instead.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

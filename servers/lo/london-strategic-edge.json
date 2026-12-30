@@ -1,0 +1,21 @@
+{
+  "name": "London Strategic Edge",
+  "description": "Get past and current prices of shares, options, currencies and crypto from London Strategic Edge.",
+  "publisher": "London Strategic Edge",
+  "website": "https://londonstrategicedge.com/",
+  "url": "https://mcp.londonstrategicedge.com/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "London Strategic Edge API key",
+      "hint": "On the Data page of londonstrategicedge.com. There is a plan without costs.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

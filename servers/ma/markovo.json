@@ -1,0 +1,12 @@
+{
+  "name": "Markovo",
+  "description": "Turn PDFs, pictures, audio and videos into text, Word or Markdown files with Markovo.",
+  "publisher": "Markovo",
+  "website": "https://markovo.net/",
+  "repository": "https://github.com/fisher-byte/markovo",
+  "url": "https://markovo.net/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Markovo File to Text, Word and Markdown. Convert files and authorized public HTTPS pages to text, editable Word or Markdown."
+}

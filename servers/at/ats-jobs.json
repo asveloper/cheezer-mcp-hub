@@ -1,0 +1,23 @@
+{
+  "name": "ATS Jobs",
+  "description": "Live jobs from 8 applicant tracking systems: Greenhouse, Lever, Workday, Ashby and four more.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://actorly.atrey.dev/",
+  "repository": "https://github.com/AnshumanAtrey/ats-jobs-mcp",
+  "url": "https://mcp.apify.com/?tools=anshumanatrey/ashby-jobs-search,anshumanatrey/cornerstone-jobs-search,anshumanatrey/deel-jobs-search,anshumanatrey/greenhouse-jobs-search,anshumanatrey/lever-jobs-search,anshumanatrey/smartrecruiters-jobs-search,anshumanatrey/workable-job-search,anshumanatrey/workday-job-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Searches bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

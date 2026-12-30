@@ -1,0 +1,11 @@
+{
+  "name": "Bitpanda",
+  "description": "Look up prices and data of crypto, stocks and metals on Bitpanda, and your own portfolio. It only reads.",
+  "publisher": "Bitpanda",
+  "website": "https://www.bitpanda.com/",
+  "url": "https://mcp.public.bitpanda.com/read",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

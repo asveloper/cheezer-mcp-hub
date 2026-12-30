@@ -1,0 +1,12 @@
+{
+  "name": "Feasible Analytics",
+  "description": "Ask about the visitors of your websites, counted without cookies by Feasible Analytics.",
+  "publisher": "Feasible Analytics",
+  "website": "https://feasible.lol/",
+  "repository": "https://github.com/Feasible-Analytics/app.feasible.lol",
+  "url": "https://app.feasible.lol/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Feasible Analytics. Ask an assistant about your website traffic. Privacy-first web analytics, no cookies. OAuth."
+}

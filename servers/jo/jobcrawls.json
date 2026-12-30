@@ -1,0 +1,11 @@
+{
+  "name": "JobCrawls",
+  "description": "Search jobs in Finland and work out the net pay, in English, Finnish or Swedish.",
+  "publisher": "JobCrawls",
+  "website": "https://www.jobcrawls.com/",
+  "url": "https://www.jobcrawls.com/api/connector",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "JobCrawls. Search jobs in Finland and calculate net salary. Read-only, no login. English, Finnish, Swedish."
+}

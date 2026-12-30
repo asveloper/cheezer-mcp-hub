@@ -1,0 +1,11 @@
+{
+  "name": "Signathing e-signature",
+  "description": "Send PDFs for e-signature, with a public hash-chained evidence log anyone can verify.",
+  "publisher": "jacejb",
+  "website": "https://signathing.com/",
+  "repository": "https://github.com/jacejb/signathing-mcp",
+  "url": "https://signathing.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

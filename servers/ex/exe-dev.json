@@ -1,0 +1,10 @@
+{
+  "name": "Exe Dev",
+  "description": "Create virtual machines on exe.dev, run commands on them and manage them.",
+  "publisher": "boldsoftware",
+  "repository": "https://github.com/boldsoftware/exe-gemini-extension",
+  "url": "https://exe.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TimeChimp",
+  "description": "Track hours and see what your projects earn in TimeChimp, from the Netherlands.",
+  "publisher": "TimeChimp",
+  "website": "https://timechimp.com/",
+  "url": "https://mcp.timechimp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Famulor",
+  "description": "Manage AI assistants, history, calls, campaigns, contacts, knowledge, messaging, and automations.",
+  "publisher": "Famulor-SI",
+  "website": "https://www.famulor.io/",
+  "repository": "https://github.com/Famulor-SI/Famulor-Skill",
+  "url": "https://app.famulor.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "aliases": ["famulor"],
+  "stars": 2
+}

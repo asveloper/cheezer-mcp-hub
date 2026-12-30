@@ -1,0 +1,11 @@
+{
+  "name": "JFrog Docs",
+  "description": "Search the docs of JFrog and its Artifactory for storing packages and builds.",
+  "publisher": "JFrog",
+  "website": "https://jfrog.com/",
+  "url": "https://docs.jfrog.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

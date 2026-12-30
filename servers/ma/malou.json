@@ -1,0 +1,11 @@
+{
+  "name": "Malou",
+  "description": "Look after reviews, posts and the Google listing of your restaurant in Malou.",
+  "publisher": "Malou",
+  "website": "https://malou.io/",
+  "url": "https://mcp.malou.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

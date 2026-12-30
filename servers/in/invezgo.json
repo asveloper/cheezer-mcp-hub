@@ -1,0 +1,11 @@
+{
+  "name": "Invezgo",
+  "description": "Get Indonesian stock prices, broker activity, shareholders and financials, and your own watchlist.",
+  "publisher": "Invezgo",
+  "website": "https://invezgo.com/",
+  "url": "https://mcp.invezgo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Invezgo - Data Saham Indonesia. Data pasar saham Indonesia (IDX) dari Invezgo: harga, broker, shareholder, keuangan, dan lainnya."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Zindex",
+  "description": "Immutable diagrams: create, edit, validate and render versioned diagrams.",
+  "publisher": "Zindex",
+  "website": "https://zindex.ai/",
+  "repository": "https://github.com/zindexai/zindex",
+  "url": "https://api.zindex.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

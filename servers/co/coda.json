@@ -1,0 +1,11 @@
+{
+  "name": "Coda",
+  "description": "Read and write the pages and tables of your docs in Coda.",
+  "publisher": "Coda",
+  "website": "https://coda.io/",
+  "url": "https://coda.io/apis/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

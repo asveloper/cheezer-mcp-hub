@@ -1,0 +1,10 @@
+{
+  "name": "MGT Quoting",
+  "description": "Quote small business insurance for clients of an insurance agency at MGT.",
+  "publisher": "MGT Insurance",
+  "website": "https://mgtinsurance.com/",
+  "url": "https://mcp.mgtinsurance.ai/api/external/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true
+}

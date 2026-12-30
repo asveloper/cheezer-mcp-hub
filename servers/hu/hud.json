@@ -1,0 +1,10 @@
+{
+  "name": "Hud",
+  "description": "See how the functions of your code behave in production, with Hud.",
+  "publisher": "Hud",
+  "website": "https://hud.io/",
+  "url": "https://mcp.hud.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

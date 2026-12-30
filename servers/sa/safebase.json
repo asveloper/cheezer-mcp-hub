@@ -1,0 +1,11 @@
+{
+  "name": "SafeBase",
+  "description": "Show customers how safe your company is and manage its security papers in SafeBase.",
+  "publisher": "SafeBase",
+  "website": "https://safebase.io/",
+  "url": "https://app.safebase.io/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,24 @@
+{
+  "name": "IconSaga",
+  "description": "Find free icons in one style and get them in your own colors for a website or slides.",
+  "publisher": "IconSaga",
+  "website": "https://iconsaga.com/",
+  "repository": "https://github.com/iconsaga/iconsaga",
+  "url": "https://iconsaga.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "IconSaga API key",
+      "hint": "A personal key from your IconSaga account page gives your AI more uses a month. Without one: 30 a day.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "IconSaga. Icons that match, in your colors. Your AI finds them for your website or slides, in 10 languages."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Merit Ukrainian Law",
+  "description": "Search Ukrainian laws, court decisions, companies, sanctions and state registers.",
+  "publisher": "Merit",
+  "website": "https://merit.legal/",
+  "repository": "https://github.com/Merit-Legal/mcp-ukrainian-law",
+  "url": "https://law.merit.legal/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Merit — Ukrainian Law & Registers. Ukrainian law: 55+ sources, 160+ tools. Acts, bills, case law, companies, sanctions, PEP, DSTU."
+}

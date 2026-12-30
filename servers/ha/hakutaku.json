@@ -1,0 +1,11 @@
+{
+  "name": "Hakutaku",
+  "description": "Your second brain: documents, meetings, decisions, tables, agents and connected apps.",
+  "publisher": "Hakutaku",
+  "website": "https://hakutaku.ai/",
+  "repository": "https://github.com/hakutakuAi/hakutaku-plugins",
+  "url": "https://app.hakutaku.ai/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

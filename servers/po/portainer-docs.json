@@ -1,0 +1,11 @@
+{
+  "name": "Portainer Docs",
+  "description": "Learn how to manage Docker and Kubernetes containers with Portainer.",
+  "publisher": "Portainer",
+  "website": "https://portainer.io/",
+  "url": "https://docs.portainer.io/~gitbook/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

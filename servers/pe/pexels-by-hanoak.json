@@ -1,0 +1,87 @@
+{
+  "name": "Pexels by hanoak",
+  "description": "Search the photos and videos of Pexels, look through its collections and get links in every size.",
+  "publisher": "hanoak",
+  "repository": "https://github.com/hanoak/pexels-mcp-server",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "pexels_api_key",
+      "label": "Pexels API key",
+      "hint": "Free at pexels.com/api, under Your API key.",
+      "secret": true,
+      "in": "env",
+      "variable": "PEXELS_API_KEY"
+    }
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@hanoak/pexels-mcp-server",
+      "version": "1.0.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "pexels-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28655616
+  },
+  "tools": [
+    {
+      "name": "pexels_search_photos",
+      "title": "Search Pexels Photos",
+      "description": "Search Pexels for photos matching a query, with optional orientation/size/color/locale filters. Returns compact photo objects with pre-sized URLs and a courtesy credit (attribution is appreciated but…",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_curated_photos",
+      "title": "Curated Pexels Photos",
+      "description": "List Pexels' hand-curated photo picks, refreshed hourly (paginated). Returns compact photo objects. Read-only. Each photo includes several pre-sized URLs in src…",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_get_photo",
+      "title": "Get Pexels Photo",
+      "description": "Get a single Pexels photo by its numeric ID, with full detail, pre-sized URLs, and a courtesy credit. Read-only. Each photo includes several pre-sized URLs in src…",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_search_videos",
+      "title": "Search Pexels Videos",
+      "description": "Search Pexels for videos matching a query, with optional orientation/size/locale filters. Returns compact video objects with rendition links. Read-only. video_files is trimmed to the…",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_popular_videos",
+      "title": "Popular Pexels Videos",
+      "description": "List currently popular Pexels videos, optionally filtered by minimum width/height and duration range. Returns compact video objects. Read-only. video_files is trimmed to the highest-resolution…",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_get_video",
+      "title": "Get Pexels Video",
+      "description": "Get a single Pexels video by its numeric ID, with full detail and every available rendition (unlike the search/popular tools, this returns the complete video_files list, not just the top few)…",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_list_featured_collections",
+      "title": "List Featured Pexels Collections",
+      "description": "List Pexels' featured collections (paginated). Returns collection metadata only — call pexels_get_collection_media for the photos/videos inside one. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_list_my_collections",
+      "title": "List My Pexels Collections",
+      "description": "List the collections belonging to the Pexels account that owns the configured API key (paginated). Since Pexels has no per-conversation OAuth login, this always reflects the API key's own account…",
+      "readOnly": true
+    },
+    {
+      "name": "pexels_get_collection_media",
+      "title": "Get Pexels Collection Media",
+      "description": "Get the photos and/or videos inside a Pexels collection by its ID (paginated, optionally filtered to just photos or just videos). Each item is returned in the same compact shape its own domain tool…",
+      "readOnly": true
+    }
+  ]
+}

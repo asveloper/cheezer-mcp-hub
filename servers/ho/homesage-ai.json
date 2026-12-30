@@ -1,0 +1,13 @@
+{
+  "name": "Homesage.ai",
+  "description": "Enter a U.S. address and get facts about the home for buyers, sellers and investors.",
+  "publisher": "Homesage.ai",
+  "website": "https://homesage.ai/",
+  "repository": "https://github.com/ZR2021DC/homesage-mcp",
+  "url": "https://api.homesage.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Homesage.ai MCP. Turn any US address into answers with real estate AI"
+}

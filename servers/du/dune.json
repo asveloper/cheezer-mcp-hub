@@ -1,0 +1,13 @@
+{
+  "name": "Dune",
+  "description": "Query and chart data of over 130 blockchains with SQL on Dune.",
+  "publisher": "Dune",
+  "website": "https://docs.dune.com/",
+  "url": "https://api.dune.com/mcp/v1",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["dune"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Dune. Dune makes onchain finance observable: query and chart data from 130+ blockchains with DuneSQL."
+}

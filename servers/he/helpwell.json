@@ -1,0 +1,11 @@
+{
+  "name": "HelpWell",
+  "description": "Manage your HelpWell help desk, knowledge base, live chat, contacts, email and marketing automation.",
+  "publisher": "ChainAI-Org",
+  "website": "https://helpwell.ai/",
+  "repository": "https://github.com/ChainAI-Org/helpwell-gemini-extension",
+  "url": "https://app.helpwell.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

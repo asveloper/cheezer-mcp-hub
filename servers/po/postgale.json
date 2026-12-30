@@ -1,0 +1,11 @@
+{
+  "name": "Postgale",
+  "description": "Publish and schedule social posts, with human review where you choose.",
+  "publisher": "Postgale",
+  "website": "https://postgale.com/",
+  "repository": "https://github.com/postgale/postgale-mcp",
+  "url": "https://postgale.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

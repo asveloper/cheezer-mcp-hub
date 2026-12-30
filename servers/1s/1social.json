@@ -1,0 +1,11 @@
+{
+  "name": "1Social",
+  "description": "Publish, schedule and verify social posts across twelve networks.",
+  "publisher": "sultanlive",
+  "website": "https://1social.dev/",
+  "repository": "https://github.com/sultanlive/1social-mcp",
+  "url": "https://mcp.1social.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

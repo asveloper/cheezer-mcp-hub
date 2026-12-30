@@ -1,0 +1,11 @@
+{
+  "name": "Repliers",
+  "description": "Get data on homes for sale in the U.S. and Canada for your own app from Repliers.",
+  "publisher": "Repliers",
+  "website": "https://repliers.io/",
+  "url": "https://mcp.repliers.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

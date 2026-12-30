@@ -1,0 +1,22 @@
+{
+  "name": "House AI",
+  "description": "The Amazon for interior design: redesign rooms, exteriors and yards from a photo, then buy the look.",
+  "publisher": "Apex-Byte-Technologies",
+  "website": "https://www.houseaiapp.com/",
+  "repository": "https://github.com/Apex-Byte-Technologies/house-ai-mcp",
+  "url": "https://mcp.houseaiapp.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "house_ai_token",
+      "label": "House AI token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

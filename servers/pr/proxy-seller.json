@@ -1,0 +1,11 @@
+{
+  "name": "Proxy-Seller",
+  "description": "Look after the proxies you rent at Proxy-Seller and your account there.",
+  "publisher": "Proxy-Seller",
+  "website": "https://proxy-seller.com/",
+  "url": "https://mcp.proxy-seller.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

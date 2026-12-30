@@ -1,0 +1,11 @@
+{
+  "name": "ChatCut",
+  "description": "AI video editing in ChatCut: cut footage, add captions and subtitles, clean up talking-head videos, add motion graphics, and export editable timelines.",
+  "publisher": "ChatCut",
+  "repository": "https://github.com/ChatCut-Inc/agent-plugin",
+  "url": "https://api.chatcut.io/api/external-mcp/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "aliases": ["chatcut"],
+  "stars": 1243
+}

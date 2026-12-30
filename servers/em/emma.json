@@ -1,0 +1,11 @@
+{
+  "name": "Emma",
+  "description": "Ask about your accounts, spending, budgets and subscriptions in the money app Emma.",
+  "publisher": "Emma",
+  "website": "https://emma-app.com/",
+  "url": "https://mcp.emma-app.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

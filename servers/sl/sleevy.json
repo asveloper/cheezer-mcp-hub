@@ -1,0 +1,10 @@
+{
+  "name": "Sleevy",
+  "description": "Save links to read later in Sleevy, sort them into folders and find them again.",
+  "publisher": "Sleevy",
+  "website": "https://sleevy.app/",
+  "url": "https://api.sleevy.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Nubank",
+  "description": "Ask about your Nubank account and card in Brazil and prepare Pix payments that you approve.",
+  "publisher": "Nubank",
+  "website": "https://nubank.com.br/",
+  "url": "https://mcp.nubank.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

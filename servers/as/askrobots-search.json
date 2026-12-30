@@ -1,0 +1,22 @@
+{
+  "name": "AskRobots Search",
+  "description": "Search the web in an independent index, with facts about pages and sites.",
+  "publisher": "AskRobots",
+  "website": "https://search.askrobots.com/api",
+  "repository": "https://github.com/askrobots/askrobots-search-mcp",
+  "url": "https://search.askrobots.com/api/v1/mcp",
+  "category": "search",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AskRobots Search API key",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AskRobots Search. Web search from an independent index, with page and site facts, backlinks and stored page text."
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Sourcegraph",
+  "description": "Search and understand code across all your company's repositories in Sourcegraph.",
+  "publisher": "Sourcegraph",
+  "website": "https://sourcegraph.com/",
+  "repository": "https://github.com/sourcegraph-community/sourcegraph-gemini",
+  "url": "https://{company}.sourcegraphcloud.com/.api/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "company",
+      "label": "Sourcegraph address",
+      "hint": "The first part of your company's address: acme in acme.sourcegraphcloud.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "access_token",
+      "label": "Sourcegraph access token",
+      "hint": "In Sourcegraph, under Settings, Access tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "token {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 1
+}

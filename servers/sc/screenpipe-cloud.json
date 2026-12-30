@@ -1,0 +1,13 @@
+{
+  "name": "Screenpipe Cloud",
+  "description": "Search your screen text and audio transcripts synced by Screenpipe.",
+  "publisher": "Screenpipe",
+  "website": "https://screenpipe.com/",
+  "repository": "https://github.com/screenpipe/screenpipe-cloud",
+  "url": "https://screenpipe.com/api/user/data-sync/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Screenpipe Cloud. Read-only search of synced Screenpipe screen text and audio transcripts. Requires Data Sync."
+}

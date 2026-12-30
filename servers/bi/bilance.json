@@ -1,0 +1,11 @@
+{
+  "name": "Bilance",
+  "description": "Your Bilance finances: spending, budgets, net worth. Optional edits, switchable. Never moves money.",
+  "publisher": "bilancetech",
+  "website": "https://bilanceapp.com/help/connect-ai-apps",
+  "repository": "https://github.com/bilancetech/bilance-ai-plugins",
+  "url": "https://mcp.bilanceapp.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

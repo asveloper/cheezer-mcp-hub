@@ -1,0 +1,13 @@
+{
+  "name": "NsLookup.io",
+  "description": "Check DNS records, certificates and email security of a domain.",
+  "publisher": "NsLookup.io",
+  "website": "https://nslookup.io/",
+  "repository": "https://github.com/NsLookup-io/nslookup-mcp",
+  "url": "https://mcp.nslookup.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "DNS, SSL, email security and uptime checks, plus your NsLookup.io monitoring. 23 read-only tools."
+}

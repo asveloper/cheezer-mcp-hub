@@ -1,0 +1,12 @@
+{
+  "name": "BidGlow",
+  "description": "Publish approved free listings and preview optional bids. No payments.",
+  "publisher": "BidGlow",
+  "website": "https://bidglow.ai/developers#agent-readiness",
+  "repository": "https://github.com/bidglow-ai/agent-publishing-example",
+  "url": "https://bidglow.ai/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["capabilities", "quote", "publish_free"]
+}

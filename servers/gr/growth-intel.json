@@ -1,0 +1,24 @@
+{
+  "name": "Growth Intel",
+  "description": "See your leads, sales steps and ad results from WhatsApp, Instagram, Meta and Google in one place.",
+  "publisher": "Growth Intel",
+  "website": "https://growthintel.net/",
+  "repository": "https://github.com/serkanceyhan/growthintel-mcp",
+  "url": "https://growthintel.net/mcp/leads",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Growth Intel API key",
+      "hint": "Token for workspace access or zero-PII sandbox.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Growth Intel CRM & Ad Attribution. Zero-PII CRM & ad attribution MCP: lead intent scoring, pipeline analytics, and Meta/Google CPQL."
+}

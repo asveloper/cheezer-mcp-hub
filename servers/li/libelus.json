@@ -1,0 +1,11 @@
+{
+  "name": "Libelus",
+  "description": "Keep clients and cases and draft petitions as a lawyer in Brazil in Libelus.",
+  "publisher": "Libelus",
+  "website": "https://libelus.ai/",
+  "url": "https://mcp.libelus.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Libelus. Andamento de processos pelo número CNJ, prazos, CPF/CNPJ e jurisprudência (planos)."
+}

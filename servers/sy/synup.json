@@ -1,0 +1,11 @@
+{
+  "name": "Synup",
+  "description": "Local listings, reviews, posts and rankings for every client and location in Synup.",
+  "publisher": "Synup",
+  "website": "https://synup.com/",
+  "repository": "https://github.com/synup/synup-agent-plugins",
+  "url": "https://ai.synup.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MexCheck",
+  "description": "Check companies, tax numbers, invoices and vehicles from Mexico against the official registers.",
+  "publisher": "MexCheck",
+  "website": "https://mexcheck.com/",
+  "url": "https://mexcheck.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MexCheck. Mexican RFC/SAT 69-B, CFDI, CURP (RENAPO) and INE checks against the official registries."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Samsara",
+  "description": "Ask about vehicles, drivers, safety and routes of your fleet in Samsara.",
+  "publisher": "Samsara",
+  "website": "https://www.samsara.com/",
+  "url": "https://mcp.samsara.com/v2/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

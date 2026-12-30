@@ -1,0 +1,11 @@
+{
+  "name": "Synthflow",
+  "description": "Build and look after phone assistants that make and answer calls in Synthflow.",
+  "publisher": "Synthflow",
+  "website": "https://synthflow.ai/",
+  "url": "https://mcp.synthflow.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Aymu",
+  "description": "Search and install Astro website templates and sections into your project. OAuth sign-in.",
+  "publisher": "Aymu",
+  "website": "https://aymu.dev/",
+  "repository": "https://github.com/aymu-dev/aymu-agent-kit",
+  "url": "https://mcp.aymu.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

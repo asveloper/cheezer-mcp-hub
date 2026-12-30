@@ -1,0 +1,22 @@
+{
+  "name": "Wassenger",
+  "description": "Read and answer the WhatsApp chats of your company and look up contacts in Wassenger.",
+  "publisher": "Wassenger",
+  "website": "https://wassenger.com/",
+  "url": "https://api.wassenger.com/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Wassenger API key",
+      "hint": "At app.wassenger.com, under Developers, API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "WhatsApp Business API by Wassenger. Send and read WhatsApp messages, templates, chats and campaigns through the official Business API."
+}

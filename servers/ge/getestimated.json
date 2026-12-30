@@ -1,0 +1,11 @@
+{
+  "name": "GetEstimatED",
+  "description": "South African building costs: rates, material price index, quick estimates, quote checks, BOQs.",
+  "publisher": "Getkonnekted-AI",
+  "website": "https://getestimated.co.za/",
+  "repository": "https://github.com/Getkonnekted-AI/getestimated-mcp",
+  "url": "https://getestimated.co.za/api/mcp/estimate",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

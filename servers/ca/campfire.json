@@ -1,0 +1,11 @@
+{
+  "name": "Campfire",
+  "description": "Search accounts, bills, budgets, contracts and reports in the Campfire accounting system.",
+  "publisher": "Campfire",
+  "website": "https://campfire.ai/",
+  "url": "https://api.meetcampfire.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

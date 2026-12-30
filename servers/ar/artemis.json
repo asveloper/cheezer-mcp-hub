@@ -1,0 +1,9 @@
+{
+  "name": "Artemis",
+  "description": "Investigate alerts and hunt for threats with the security data your team has in Artemis.",
+  "publisher": "Artemis Security",
+  "url": "https://tac.portal.goartemis.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

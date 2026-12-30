@@ -1,0 +1,11 @@
+{
+  "name": "Raptor Maps",
+  "description": "Ask about the state and faults of your solar farms in Raptor Maps.",
+  "publisher": "Raptor Maps",
+  "website": "https://raptormaps.com/",
+  "url": "https://mcp.raptormaps.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

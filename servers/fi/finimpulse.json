@@ -1,0 +1,12 @@
+{
+  "name": "FinImpulse",
+  "description": "Look up prices, key figures and holders of stocks, ETFs and funds worldwide.",
+  "publisher": "FinImpulse",
+  "website": "https://finimpulse.com/",
+  "repository": "https://github.com/finimpulse/mcp-server-typescript",
+  "url": "https://mcp.finimpulse.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FinImpulse. Global prices, fundamentals and holdings data for stocks, ETFs and funds, built for AI agents."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CircuitRecall",
+  "description": "Describe an electronic circuit and get a checked design as KiCad files, with a parts list.",
+  "publisher": "CircuitRecall",
+  "website": "https://circuitrecall.com/connect/",
+  "url": "https://mcp.circuitrecall.com/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "CircuitRecall. Ask your AI agent for a circuit and get a design to review. Circuit blocks, checks and board files."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cloudflare Bindings",
+  "description": "Manage Workers storage, databases and AI models in your Cloudflare account.",
+  "publisher": "Cloudflare",
+  "repository": "https://github.com/777genius/universal-plugins-for-ai-agents",
+  "url": "https://bindings.mcp.cloudflare.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 6
+}

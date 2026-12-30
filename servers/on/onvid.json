@@ -1,0 +1,11 @@
+{
+  "name": "OnVid",
+  "description": "AI video studio: text to video, animate photos, talking presenters, and storyboarded ads.",
+  "publisher": "onkasolutions",
+  "website": "https://onvid.ai/",
+  "repository": "https://github.com/onkasolutions/onvid-mcp",
+  "url": "https://mcp.onvid.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

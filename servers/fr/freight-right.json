@@ -1,0 +1,11 @@
+{
+  "name": "Freight Right",
+  "description": "Freight rates, quote requests and shipment tracking from your Freight Right account.",
+  "publisher": "Freight Right",
+  "website": "https://developers.freightright.com/",
+  "repository": "https://github.com/freight-right/agent-plugins",
+  "url": "https://mcp.freightright.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

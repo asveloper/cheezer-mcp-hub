@@ -1,0 +1,49 @@
+{
+  "name": "PM Skills Arsenal",
+  "description": "Read detailed guides for the work of product managers, from research to launch.",
+  "publisher": "Avyayalaya",
+  "repository": "https://github.com/Avyayalaya/pm-skills-arsenal",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 7,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Avyayalaya/pm-skills-arsenal",
+      "commit": "a6ed81542b0cb275a3c834a4623c3f8bcffba36c",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "skills/competitive-market-analysis/requirements.txt",
+        "with": ["mcp>=1.26,<2"]
+      }
+    },
+    "command": "python",
+    "args": ["mcp/pm_skills_mcp_server.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 100294656
+  },
+  "tools": [
+    {
+      "name": "tool_list_skills",
+      "description": "List all available PM skills with metadata (name, description, tags, version, framework count)."
+    },
+    {
+      "name": "tool_get_skill",
+      "description": "Load a complete PM skill file by name. Returns the full SKILL.md content."
+    },
+    {
+      "name": "tool_list_agents",
+      "description": "List Agent Prime's 14 agent capabilities (name, role, description)."
+    },
+    {
+      "name": "tool_get_benchmark",
+      "description": "Get benchmark score and evaluation details for a PM skill."
+    },
+    {
+      "name": "tool_run_skill",
+      "description": "Prepare a PM skill + context for LLM execution. Returns skill content + context + instructions."
+    }
+  ]
+}

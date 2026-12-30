@@ -1,0 +1,11 @@
+{
+  "name": "OneUp",
+  "description": "Schedule posts on your social networks and manage them by category in OneUp.",
+  "publisher": "OneUp",
+  "website": "https://oneupapp.io/",
+  "url": "https://feed.oneupapp.io/mcp/oneup",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

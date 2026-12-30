@@ -1,0 +1,13 @@
+{
+  "name": "AllScale",
+  "description": "Work with balances, invoices and payouts of your AllScale business account.",
+  "publisher": "AllScale",
+  "website": "https://www.allscale.io/",
+  "repository": "https://github.com/allscale-io/allscale-mcp",
+  "url": "https://mcp.allscale.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AllScale. Let AI assistants work in an AllScale business account: balances, invoices, checkout links, payouts."
+}

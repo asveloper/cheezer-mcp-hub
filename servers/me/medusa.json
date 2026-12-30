@@ -1,0 +1,11 @@
+{
+  "name": "Medusa",
+  "description": "Work with your Medusa Cloud projects' data and APIs, and search the Medusa documentation.",
+  "publisher": "medusajs",
+  "website": "https://docs.medusajs.com/",
+  "repository": "https://github.com/medusajs/gemini-cli-extension",
+  "url": "https://cloud.medusajs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

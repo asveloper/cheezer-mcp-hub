@@ -1,0 +1,23 @@
+{
+  "name": "React MotionKit",
+  "description": "Find React components that move when people use them and get their code from React MotionKit.",
+  "publisher": "React MotionKit",
+  "website": "https://reactmotionkit.com/use-with-ai",
+  "url": "https://mcp.reactmotionkit.com/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "React MotionKit token",
+      "hint": "The registry token from your dashboard. Without it you see what costs nothing.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "React MotionKit. Find, plan and install React MotionKit animated components for shadcn/ui from your AI assistant."
+}

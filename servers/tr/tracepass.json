@@ -1,0 +1,24 @@
+{
+  "name": "TracePass",
+  "description": "Make the digital product passports the EU asks for and keep track of goods on their way.",
+  "publisher": "TracePass",
+  "website": "https://www.tracepass.eu/",
+  "repository": "https://github.com/malinoto/tracepass-mcp-server",
+  "url": "https://ai.tracepass.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TracePass API key",
+      "hint": "TracePass API key as a token (tp_ prefix). Mint one in the dashboard under Developer -> API Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TracePass. Manage products, EU Digital Product Passports, operator parties, and GS1 EPCIS supply-chain events."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Disclosed Capitol",
+  "description": "See which shares U.S. politicians buy and sell and who gives them money, in Disclosed Capitol.",
+  "publisher": "Disclosed Capitol",
+  "website": "https://www.disclosedcapitol.com/data-files/api",
+  "url": "https://mcp.disclosedcapitol.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Disclosed Capitol API key",
+      "hint": "At disclosedcapitol.com/data-files/api. It costs nothing.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "DC-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Disclosed Capitol. Stock trades by US politicians, plus lobbying, contracts, campaign finance and SEC filings."
+}

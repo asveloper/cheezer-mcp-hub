@@ -1,0 +1,13 @@
+{
+  "name": "Stately",
+  "description": "Draw how an app moves from one state to the next, test it and use it in your code.",
+  "publisher": "Stately",
+  "website": "https://stately.ai/",
+  "repository": "https://github.com/statelyai/viz",
+  "url": "https://mcp.stately.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Stately. Model, visualize, and check application flows and state machines with Stately."
+}

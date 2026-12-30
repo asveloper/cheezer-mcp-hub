@@ -1,0 +1,11 @@
+{
+  "name": "Tiniest Cloud",
+  "description": "Deploy web apps with sign-in, per-user storage, realtime and AI built in.",
+  "publisher": "mohamedyameen",
+  "website": "https://tiniest.cloud/",
+  "repository": "https://github.com/mohamedyameen/tiniest-cloud-plugin",
+  "url": "https://app.tiniest.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

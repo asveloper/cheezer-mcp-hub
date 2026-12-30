@@ -1,0 +1,11 @@
+{
+  "name": "Sistaminuten",
+  "description": "Search package holidays and charter flights from Sweden with live prices on Sistaminuten.",
+  "publisher": "Sistaminuten",
+  "website": "https://www.sistaminuten.se/api",
+  "url": "https://www.sistaminuten.se/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Sistaminuten travel search. Realtime package holiday and charter flight prices from Sweden. Inventory not on Google Flights.. travel, booking, trips"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Fotosize",
+  "description": "Passport, visa and ID photo sizes, head size and background rules from official sources.",
+  "publisher": "Fotosize",
+  "website": "https://fotosize.com/",
+  "repository": "https://github.com/fotosize/fotosize-mcp",
+  "url": "https://fotosize.com/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "fotosize_api_key",
+      "label": "Fotosize API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

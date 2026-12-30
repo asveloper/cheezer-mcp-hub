@@ -1,0 +1,10 @@
+{
+  "name": "Circlee",
+  "description": "Look after the website and online orders of your restaurant in Circlee, a tool in French.",
+  "publisher": "Circlee",
+  "website": "https://circlee.fr/",
+  "url": "https://mcp.circlee.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

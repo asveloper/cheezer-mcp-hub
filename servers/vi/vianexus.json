@@ -1,0 +1,10 @@
+{
+  "name": "viaNexus",
+  "description": "Query prices, news, fundamentals and economic data from the viaNexus marketplace.",
+  "publisher": "viaNexus",
+  "website": "https://vianexus.com/",
+  "url": "https://vast.blueskyapi.com/vianexus/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

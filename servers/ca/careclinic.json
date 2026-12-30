@@ -1,0 +1,12 @@
+{
+  "name": "CareClinic",
+  "description": "See your health plan for today, symptoms and mood in CareClinic and log what you did.",
+  "publisher": "CareClinic",
+  "website": "https://cdn.careclinic.io/",
+  "url": "https://mcp.careclinic.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CareClinic Health Tracker. Review schedules, symptoms, mood, and explicitly confirmed CareClinic check-ins."
+}

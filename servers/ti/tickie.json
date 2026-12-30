@@ -1,0 +1,10 @@
+{
+  "name": "Tickie",
+  "description": "Look after the ticket sales and visitors of your events in Tickie, from France.",
+  "publisher": "Tickie",
+  "website": "https://tickie.io/",
+  "url": "https://mcp.tickie.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

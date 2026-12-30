@@ -1,0 +1,12 @@
+{
+  "name": "Ulule",
+  "description": "Prepare a crowdfunding project on Ulule: its page, goal, pictures and rewards.",
+  "publisher": "Ulule",
+  "website": "https://developers.ulule.com/",
+  "url": "https://api.ulule.com/mcp/public",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Ulule — Crowdfunding. Crowdfunding on Ulule: submit a project proposal, then build its page, goal, images and rewards."
+}

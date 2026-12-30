@@ -1,0 +1,22 @@
+{
+  "name": "SchemaSketch",
+  "description": "Design database diagrams in DBML: create, edit, validate, export SQL, Laravel, Mermaid.",
+  "publisher": "SchemaSketch",
+  "website": "https://schemasketch.dev/",
+  "repository": "https://github.com/SchemaSketch-dev/schemasketch-skills",
+  "url": "https://mcp.schemasketch.dev/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "schemasketch_token",
+      "label": "Schema Sketch token",
+      "hint": "Personal access token. Get one at schemasketch.dev/app: sign in, click \"Connect AI agent\", choose Hosted, generate.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

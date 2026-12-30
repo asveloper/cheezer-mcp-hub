@@ -1,0 +1,11 @@
+{
+  "name": "bb (getbb.app)",
+  "description": "Work with your projects in bb, an open source app for writing code on your own computer.",
+  "publisher": "bb",
+  "website": "https://getbb.app/",
+  "url": "https://mcp.getbb.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

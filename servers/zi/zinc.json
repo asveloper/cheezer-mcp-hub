@@ -1,0 +1,12 @@
+{
+  "name": "Zinc",
+  "description": "Order things from Amazon, Walmart and other large U.S. shops in the chat and pay by card.",
+  "publisher": "Zinc",
+  "website": "https://www.zinc.com/",
+  "url": "https://mcp.zinc.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Zinc. Shop Amazon, Walmart, Target and Best Buy from chat: search, pay by card, track orders."
+}

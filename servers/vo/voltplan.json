@@ -1,0 +1,12 @@
+{
+  "name": "VoltPlan",
+  "description": "Plan the power system of a camper or boat with VoltPlan: cables, fuses, batteries and solar.",
+  "publisher": "VoltPlan",
+  "website": "https://voltplan.app/",
+  "repository": "https://github.com/YUZU-Hub/wiring-diagram-mcp",
+  "url": "https://mcp.voltplan.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "VoltPlan Wiring Diagrams. Generate 12V/24V/48V wiring diagrams and size wires, fuses, batteries, solar, and inverters."
+}

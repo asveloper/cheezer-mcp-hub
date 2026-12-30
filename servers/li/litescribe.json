@@ -1,0 +1,12 @@
+{
+  "name": "LiteScribe",
+  "description": "Search the transcripts, summaries and tasks of your recorded meetings in LiteScribe.",
+  "publisher": "LiteScribe",
+  "website": "https://litescribe.ai/",
+  "repository": "https://github.com/ClintUK/litescribe-mcp",
+  "url": "https://mcp.litescribe.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LiteScribe. Search and read your LiteScribe recordings: transcripts, summaries, action items, screenshots."
+}

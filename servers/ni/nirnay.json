@@ -1,0 +1,47 @@
+{
+  "name": "Nirnay",
+  "description": "Get yes-or-no, choice and score decisions from Gemini's decision model.",
+  "publisher": "NandiVex",
+  "repository": "https://github.com/Nandivex/nirnay",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "gemini_api_key",
+      "label": "Gemini API key",
+      "hint": "At aistudio.google.com.",
+      "secret": true,
+      "in": "env",
+      "variable": "GEMINI_API_KEY"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Nandivex/nirnay",
+      "commit": "986c57dfc3aec12a784ef3d6e59ae295bf425aaf",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["server/index.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 139264
+  },
+  "tools": [
+    {
+      "name": "decide",
+      "description": "Ask Nirnay (Google Gemini Decision 2) typed questions about one input (text, screenshot, audio, video, PDF). Returns probabilities and confidence, never written text.",
+      "readOnly": true
+    },
+    {
+      "name": "decide_batch",
+      "description": "Ask the same questions about many inputs (up to 200), paced to stay inside the rate limits. Use for bulk classification, filtering or scoring.",
+      "readOnly": true
+    }
+  ]
+}

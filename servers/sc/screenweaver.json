@@ -1,0 +1,13 @@
+{
+  "name": "ScreenWeaver",
+  "description": "Write a film script in ScreenWeaver, change its scenes and plan each shot.",
+  "publisher": "ScreenWeaver",
+  "website": "https://www.screenweaver.ai/",
+  "repository": "https://github.com/OUTERFRAME-STUDIO/screenweaver-mcp",
+  "url": "https://app.screenweaver.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ScreenWeaver. Screenplay and storyboard in your AI assistant: import scripts, edit scenes, build shots."
+}

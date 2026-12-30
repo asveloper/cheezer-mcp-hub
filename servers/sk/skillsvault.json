@@ -1,0 +1,11 @@
+{
+  "name": "Skillsvault",
+  "description": "Your organisation's approved agent skills, governed by its policies.",
+  "publisher": "Skillsvault",
+  "website": "https://skillsvault.io/",
+  "repository": "https://github.com/skillsvault/skillsvault-skill",
+  "url": "https://skillsvault.io/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 2
+}

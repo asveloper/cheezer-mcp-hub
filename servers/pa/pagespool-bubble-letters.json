@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Bubble Letters",
+  "description": "Bubble letter generator: a name or a sign in puffed-up letters, or a whole alphabet, to print.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/fontforge/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

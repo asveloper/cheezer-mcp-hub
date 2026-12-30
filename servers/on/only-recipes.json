@@ -1,0 +1,11 @@
+{
+  "name": "Only Recipes",
+  "description": "Save, search and import recipes, manage grocery lists and plan meals in Only Recipes.",
+  "publisher": "Parra-Inc",
+  "website": "https://onlyrecipes.app/",
+  "repository": "https://github.com/Parra-Inc/only-recipes-mcp",
+  "url": "https://onlyrecipes.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

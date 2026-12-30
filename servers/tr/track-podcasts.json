@@ -1,0 +1,22 @@
+{
+  "name": "Track Podcasts",
+  "description": "See which brands sponsor which podcasts.",
+  "publisher": "Track Podcasts",
+  "website": "https://trackpodcasts.com/",
+  "url": "https://trackpodcasts.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Track Podcasts API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Track Podcasts. Who sponsors which podcasts, from transcribed ad reads. Free: 10 calls/day with no key, 25 with one."
+}

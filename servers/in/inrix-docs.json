@@ -1,0 +1,11 @@
+{
+  "name": "INRIX Docs",
+  "description": "Find answers in the docs of INRIX, which offers data on traffic, trips and traffic signals.",
+  "publisher": "INRIX",
+  "website": "https://inrix.com/",
+  "url": "https://mcp.inrix.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

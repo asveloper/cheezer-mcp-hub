@@ -1,0 +1,25 @@
+{
+  "name": "Enterno.io",
+  "description": "Check a website's DNS, certificate, speed, security and SEO with Enterno.io.",
+  "publisher": "Enterno.io",
+  "website": "https://enterno.io/",
+  "repository": "https://github.com/enterno-io/enterno-mcp",
+  "url": "https://enterno.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Enterno.io API key",
+      "hint": "Your Enterno.io API key as a token. Create a free key at enterno.io/en/register.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Enterno.io Site Diagnostics. HTTP, DNS, SSL, WHOIS, ping, security-header, SEO and AI-readiness checks for any website."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "makesPDF",
+  "description": "Compliant PDFs (PDF/A-2A + PDF/UA-1) from markdown or a compact DSL - fast, no headless browser.",
+  "publisher": "makesPDF",
+  "website": "https://makespdf.com/",
+  "repository": "https://github.com/makesPDF/makespdf-mcp",
+  "url": "https://makespdf.com/api/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

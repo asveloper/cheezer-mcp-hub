@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Poster Maker",
+  "description": "Design event, movie, concert, conference, and promo posters with crisp text and aspect ratios.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/",
+  "repository": "https://github.com/monipix/ai-poster-maker-skill",
+  "url": "https://poster-maker.plugins.monipix.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Exa",
+  "description": "Search the web and code docs and read pages in a clean form made for AI.",
+  "publisher": "Exa",
+  "website": "https://exa.ai/",
+  "repository": "https://github.com/exa-labs/exa-mcp-server",
+  "url": "https://mcp.exa.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "aliases": ["exa"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 5382,
+  "searchText": "Exa. Official Exa MCP for web search, content fetching, and multi-step research."
+}

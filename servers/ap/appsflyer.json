@@ -1,0 +1,12 @@
+{
+  "name": "AppsFlyer",
+  "description": "Ask about the installs, costs and results of your app campaigns in AppsFlyer.",
+  "publisher": "AppsFlyer",
+  "website": "https://www.appsflyer.com/",
+  "url": "https://mcp.appsflyer.com/auth/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Analyze your campaigns any way you want, with AI."
+}

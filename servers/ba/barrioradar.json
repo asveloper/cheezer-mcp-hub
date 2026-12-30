@@ -1,0 +1,10 @@
+{
+  "name": "BarrioRadar",
+  "description": "Get reports on homes and neighborhoods in Spain for your clients as an estate agent.",
+  "publisher": "BarrioRadar",
+  "website": "https://barrioradar.com/",
+  "url": "https://mcp.barrioradar.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

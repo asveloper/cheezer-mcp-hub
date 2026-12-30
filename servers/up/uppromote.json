@@ -1,0 +1,23 @@
+{
+  "name": "UpPromote",
+  "description": "Look after the affiliates who promote your Shopify shop with UpPromote.",
+  "publisher": "UpPromote",
+  "website": "https://uppromote.com/",
+  "url": "https://mcp.uppromote.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "UpPromote MCP key",
+      "hint": "In UpPromote under Settings, Integration, MCP, Set up. It starts with mcp_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-commerce, ecommerce, online store"
+}

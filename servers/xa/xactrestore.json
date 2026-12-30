@@ -1,0 +1,11 @@
+{
+  "name": "XactRestore",
+  "description": "Write repair estimates for property insurance claims in XactRestore.",
+  "publisher": "Verisk",
+  "website": "https://verisk.com/",
+  "url": "https://xactrestore-xactremodelserver-usw2-prod.propsol.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

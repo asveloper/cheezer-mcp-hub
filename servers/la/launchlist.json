@@ -1,0 +1,13 @@
+{
+  "name": "LaunchList",
+  "description": "Run a waiting list for your product in LaunchList: invite people and send updates.",
+  "publisher": "LaunchList",
+  "website": "https://getlaunchlist.com/",
+  "repository": "https://github.com/getlaunchlist/launchlist-agents",
+  "url": "https://mcp.getlaunchlist.com",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LaunchList. Run your waitlist from your AI: test an idea, find early users, invite them and send updates."
+}

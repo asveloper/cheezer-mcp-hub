@@ -1,0 +1,12 @@
+{
+  "name": "What Property",
+  "description": "Find homes in the UK to let or do up, and check whether one is worth it before you buy.",
+  "publisher": "What Property",
+  "website": "https://www.whatproperty.co.uk/ai-assistants",
+  "repository": "https://github.com/whatproperty/ai-tools",
+  "url": "https://www.whatproperty.co.uk/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "What Property. UK property investor toolkit: find deals, screen a list or check a home (BTL, HMO, flip, BRRR, SA)."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MarketCheck",
+  "description": "Search car listings in the U.S. and UK, predict prices and decode VINs.",
+  "publisher": "MarketCheck",
+  "website": "https://developers.marketcheck.com/",
+  "repository": "https://github.com/MarketcheckHub/marketcheck-mcp-client",
+  "url": "https://developers.marketcheck.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MarketCheck API. MarketCheck automotive data: search US/UK listings, predict prices, decode VINs, market history."
+}

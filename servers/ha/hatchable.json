@@ -1,0 +1,11 @@
+{
+  "name": "Hatchable",
+  "description": "Build and host web apps with database, sign-in and storage on Hatchable.",
+  "publisher": "Hatchable",
+  "website": "https://hatchable.com/",
+  "url": "https://hatchable.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hatchable. Build, deploy, and host full-stack web apps from any MCP client. DB, auth, storage, cron included."
+}

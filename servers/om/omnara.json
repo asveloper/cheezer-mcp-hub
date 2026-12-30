@@ -1,0 +1,13 @@
+{
+  "name": "Omnara",
+  "description": "Put your own AI helpers online with the open source platform Omnara and run them there.",
+  "publisher": "Omnara",
+  "website": "https://www.omnara.com/",
+  "repository": "https://github.com/omnara-ai/omnara",
+  "url": "https://app.omnara.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Omnara. Deploy durable AI agents with Omnara, an open-source managed-agent platform."
+}

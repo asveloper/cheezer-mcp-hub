@@ -1,0 +1,24 @@
+{
+  "name": "Misar.Blog",
+  "description": "Write and publish articles on your blog at Misar.Blog and see how many people read them.",
+  "publisher": "Misar.Blog",
+  "website": "https://www.misar.blog/",
+  "repository": "https://github.com/Misar-AI/misarblog-mcp",
+  "url": "https://www.misar.blog/api/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Misar.Blog API key",
+      "hint": "Misar.Blog API key. create one at misar.blog/dashboard/settings/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Misar.Blog MCP Server. Publish and manage articles, series, comments, reactions, newsletters, and analytics — from any AI…"
+}

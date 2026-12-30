@@ -1,0 +1,11 @@
+{
+  "name": "Marka",
+  "description": "Buy and sell on Marka, a marketplace from Canada without a sales fee, and follow your orders.",
+  "publisher": "Marka",
+  "website": "https://joinmarka.com/",
+  "url": "https://joinmarka.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Marka. Buy, sell and ship on Marka from your AI agent: listings, orders, billing and seller support."
+}

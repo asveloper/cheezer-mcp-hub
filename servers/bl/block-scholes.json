@@ -1,0 +1,12 @@
+{
+  "name": "Block Scholes",
+  "description": "Get volatility, model prices and forward curves for crypto options from Block Scholes.",
+  "publisher": "Block Scholes",
+  "website": "https://blockscholes.com/",
+  "url": "https://mcp.blockscholes.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Block Scholes. Derived & aggregated data: vol surfaces, model-implied prices, forward curves. Index from 2020."
+}

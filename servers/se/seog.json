@@ -1,0 +1,10 @@
+{
+  "name": "SEOG",
+  "description": "See what to repair in your Google Business Profile so that more people find you on the map.",
+  "publisher": "SEOG",
+  "website": "https://seog.ai/",
+  "url": "https://api.seog.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

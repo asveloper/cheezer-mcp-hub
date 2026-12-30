@@ -1,0 +1,11 @@
+{
+  "name": "evmux",
+  "description": "Run live streams in evmux: scenes, layers, guests, media and banners.",
+  "publisher": "evmux",
+  "website": "https://evmux.com/",
+  "url": "https://console.evmux.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "evmux. Control evmux live streaming studios: scenes, layers, participants, media, banners and broadcast."
+}

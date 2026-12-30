@@ -1,0 +1,11 @@
+{
+  "name": "Flow Relay",
+  "description": "Project context, handoffs, Ask with sources, plans and forecasts from your team's tools.",
+  "publisher": "Flow Relay",
+  "website": "https://www.flowrelay.it/",
+  "repository": "https://github.com/flow-relay/flowrelay-agent-plugin",
+  "url": "https://www.flowrelay.it/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

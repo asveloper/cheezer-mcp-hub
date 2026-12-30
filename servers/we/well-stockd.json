@@ -1,0 +1,11 @@
+{
+  "name": "Well Stockd",
+  "description": "See what food you have at home, find recipes for it, plan meals and add to shopping lists.",
+  "publisher": "Well Stockd",
+  "website": "https://www.wellstockd.com/features",
+  "url": "https://www.wellstockd.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Well Stockd. Check kitchen inventory, what to cook, recipes, meal plan, leftovers, and add to shopping lists."
+}

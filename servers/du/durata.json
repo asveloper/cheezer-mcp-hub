@@ -1,0 +1,10 @@
+{
+  "name": "Durata",
+  "description": "See your workouts and the next weight to lift in Durata, a training diary for the gym.",
+  "publisher": "Durata",
+  "website": "https://getdurata.app/",
+  "url": "https://mcp.getdurata.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

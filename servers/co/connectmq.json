@@ -1,0 +1,22 @@
+{
+  "name": "ConnectMQ",
+  "description": "Look after the MQTT brokers of your devices in ConnectMQ, with access rules and alerts.",
+  "publisher": "ConnectMQ",
+  "website": "https://docs.connectmq.com/",
+  "url": "https://mcp.connectmq.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ConnectMQ API key",
+      "hint": "API key from the ConnectMQ console (profile menu → API keys & AI agents)",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ConnectMQ. Manage ConnectMQ MQTT brokers: devices, topics, ACLs, alerts, webhooks, and publish/read messages."
+}

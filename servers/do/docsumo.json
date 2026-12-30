@@ -1,0 +1,22 @@
+{
+  "name": "Docsumo",
+  "description": "Take the data out of invoices, bank statements and other documents with Docsumo.",
+  "publisher": "Docsumo",
+  "website": "https://docsumo.com/",
+  "url": "https://mcp.docsumo.com/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Docsumo API key",
+      "hint": "At app.docsumo.com, under Settings, API & Webhooks.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

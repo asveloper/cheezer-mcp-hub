@@ -1,0 +1,10 @@
+{
+  "name": "Mypips",
+  "description": "Open and run a mypips store.",
+  "publisher": "Mypips",
+  "repository": "https://github.com/mypips/mypips-store-ai",
+  "url": "https://mcp.mypips.app/mcp/merchant",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

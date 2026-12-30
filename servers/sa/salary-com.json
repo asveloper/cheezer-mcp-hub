@@ -1,0 +1,11 @@
+{
+  "name": "Salary.com",
+  "description": "Look up what jobs pay on the market and plan the pay in your company with Salary.com.",
+  "publisher": "Salary.com",
+  "website": "https://salary.com/",
+  "url": "https://mcp.salary.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

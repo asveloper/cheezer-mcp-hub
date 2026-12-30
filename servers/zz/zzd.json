@@ -1,0 +1,11 @@
+{
+  "name": "Zzd",
+  "description": "Swiss grocery prices, your shopping list, wedding venues, rents, EV cost per km, map posters by zzd.",
+  "publisher": "Yelinz",
+  "website": "https://mcp.zzd.ch/",
+  "repository": "https://github.com/Yelinz/zzd-mcp-gemini",
+  "url": "https://mcp.zzd.ch/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

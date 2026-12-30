@@ -1,0 +1,11 @@
+{
+  "name": "Flowie Exchange",
+  "description": "One API to send and receive compliant e-invoices in 150 countries via Sovos, from any ERP.",
+  "publisher": "FlowieAI",
+  "website": "https://docs.get-flowie.com/",
+  "repository": "https://github.com/FlowieAI/flowie-gemini-extension",
+  "url": "https://back.p2p-flowie.com/exchange/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sceneplane",
+  "description": "Build and change 3D models and scenes in Blender in the cloud, render them and save the files.",
+  "publisher": "Sceneplane",
+  "website": "https://sceneplane.online/docs",
+  "url": "https://mcp.sceneplane.online/v1",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Sceneplane. Cloud Blender for AI agents: scenes, assets, renders, MP4, STL, GLB — over hosted remote MCP."
+}

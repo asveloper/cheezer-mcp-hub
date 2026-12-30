@@ -1,0 +1,10 @@
+{
+  "name": "Temple",
+  "description": "See what your Temple wearable measured about your health, such as your heart rate.",
+  "publisher": "Temple",
+  "website": "https://temple.com/",
+  "url": "https://mcp.temple.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Returnolio",
+  "description": "Look up scores of around 1,000 companies and follow a stock portfolio that is run in the open.",
+  "publisher": "Returnolio",
+  "website": "https://returnolio.com/",
+  "url": "https://mcp.returnolio.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Returnolio. Company scores, the monthly Top 10, the screener, and your own watchlist and portfolio records."
+}

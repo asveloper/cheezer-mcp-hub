@@ -1,0 +1,11 @@
+{
+  "name": "D&B Finance Analytics",
+  "description": "Decide on commercial credit and watch portfolio risk with Dun & Bradstreet data.",
+  "publisher": "Dun & Bradstreet",
+  "website": "https://www.dnb.com/",
+  "url": "https://mcp.financeanalytics.dnb.com/mcp",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 6
+}

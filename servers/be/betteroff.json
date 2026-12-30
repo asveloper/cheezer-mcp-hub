@@ -1,0 +1,11 @@
+{
+  "name": "BetterOff",
+  "description": "Chief and six AI agents check your accounts for fees and tax savings. They can't move money.",
+  "publisher": "betteroff-finance",
+  "website": "https://betteroff.finance/agents",
+  "repository": "https://github.com/betteroff-finance/betteroff.connectors",
+  "url": "https://api.betteroff.finance/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

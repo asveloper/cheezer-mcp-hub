@@ -1,0 +1,11 @@
+{
+  "name": "RescueTime",
+  "description": "See where your time at the computer went, in RescueTime.",
+  "publisher": "RescueTime",
+  "website": "https://rescuetime.com/",
+  "url": "https://www.rescuetime.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

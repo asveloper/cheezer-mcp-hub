@@ -1,0 +1,10 @@
+{
+  "name": "Telinfy",
+  "description": "Send texts and WhatsApp campaigns to customers in India with Telinfy and see the reports.",
+  "publisher": "Telinfy",
+  "website": "https://telinfy.com/",
+  "url": "https://mcp.telinfy.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

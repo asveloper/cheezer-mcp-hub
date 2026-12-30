@@ -1,0 +1,10 @@
+{
+  "name": "Yc Pitch Deck Agent",
+  "description": "Turns startup facts into a YC-style 10-slide deck spec and review; the PPTX is built by your client's PPTX skill. Never invents numbers.",
+  "publisher": "FindAgent",
+  "repository": "https://github.com/FindAgent/gemini-yc-pitch-deck-agent",
+  "url": "https://mcp.findagent.cloud/agents/yc-pitch-deck-agent",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

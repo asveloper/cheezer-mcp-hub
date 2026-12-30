@@ -1,0 +1,13 @@
+{
+  "name": "OverlayQA",
+  "description": "Find where a website differs from its design or is hard to use, with OverlayQA.",
+  "publisher": "OverlayQA",
+  "website": "https://overlayqa.com/",
+  "repository": "https://github.com/OverlayQA/mcp",
+  "url": "https://api.overlayqa.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "OverlayQA. Design QA and UI bug tracking MCP: run Auto Review, WCAG, Figma diffs, and file issues."
+}

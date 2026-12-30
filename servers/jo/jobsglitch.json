@@ -1,0 +1,23 @@
+{
+  "name": "JobsGlitch",
+  "description": "Search over a million open jobs from employers' own hiring systems.",
+  "publisher": "JobsGlitch",
+  "website": "https://jobsglitch.com/developer",
+  "repository": "https://github.com/Jobsglitch/jobsglitch-mcp",
+  "url": "https://jobsglitch.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "JobsGlitch API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "JobsGlitch. Search over a million live jobs taken straight from employers' own hiring systems."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Perigee",
+  "description": "See which satellites pass over you tonight and where the probes in the solar system are.",
+  "publisher": "Perigee",
+  "website": "https://perigee.info/",
+  "repository": "https://github.com/dlamarre-dev/Perigee",
+  "url": "https://perigee-mcp.perigeeinfo.workers.dev/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Perigee. Positions, distances, mission facts and 3D views of objects orbiting the Earth, Moon, Mars and Sun."
+}

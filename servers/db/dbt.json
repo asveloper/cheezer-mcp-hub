@@ -1,0 +1,299 @@
+{
+  "name": "dbt",
+  "description": "Ask the dbt platform for metrics, models, their lineage and health, and look into jobs, start them and stop their runs.",
+  "publisher": "dbt Labs",
+  "website": "https://www.getdbt.com/",
+  "repository": "https://github.com/dbt-labs/dbt-mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "dbt_host",
+      "label": "Address of your dbt platform",
+      "hint": "Such as cloud.getdbt.com or ab123.us1.dbt.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "DBT_HOST"
+    },
+    {
+      "id": "dbt_account_id",
+      "label": "Number of your dbt account",
+      "hint": "It stands behind /accounts/ or /deploy/ in the address of a page.",
+      "secret": false,
+      "in": "env",
+      "variable": "DBT_ACCOUNT_ID"
+    },
+    {
+      "id": "dbt_token",
+      "label": "dbt token",
+      "hint": "In dbt under Account settings, API tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "DBT_TOKEN"
+    },
+    {
+      "id": "dbt_prod_env_id",
+      "label": "Number of the production environment",
+      "hint": "It stands in the address of the environment's page.",
+      "secret": false,
+      "in": "env",
+      "variable": "DBT_PROD_ENV_ID"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 628,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "dbt-mcp",
+      "version": "2.10.4",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "dbt-mcp",
+    "args": [],
+    "env": {
+      "DISABLE_DBT_CLI": "true",
+      "DISABLE_SQL": "true",
+      "DISABLE_TOOLS": "get_related_models,search,fusion.compile_sql,fusion.get_column_lineage",
+      "DO_NOT_TRACK": "1",
+      "DBT_SEND_ANONYMOUS_USAGE_STATS": "false"
+    },
+    "lives": false,
+    "bytes": 408559616
+  },
+  "tools": [
+    {
+      "name": "search_product_docs",
+      "title": "Search Product Docs",
+      "description": "Search the dbt product documentation at docs.getdbt.com for pages matching a query. Returns matching page titles, URLs, and descriptions ranked by relevance. Only returns metadata, not page content…",
+      "readOnly": true
+    },
+    {
+      "name": "get_product_doc_pages",
+      "title": "Get Product Doc Pages",
+      "description": "Retrieve the Markdown content of one or more dbt documentation pages from docs.getdbt.com. Pass a list of URLs or relative paths (e.g. from search_product_docs results). Up to 5 pages can be fetched…",
+      "readOnly": true
+    },
+    {
+      "name": "list_metrics",
+      "title": "List Metrics",
+      "description": "List metrics from the dbt Semantic Layer. The result field is a CSV string with a header row. Columns are dynamic: a column is only present if at least one metric has a non-empty value for it. name…",
+      "readOnly": true
+    },
+    {
+      "name": "list_saved_queries",
+      "title": "List Saved Queries",
+      "description": "List all saved queries from the dbt Semantic Layer. Saved queries are pre-defined queries that have been saved in the Semantic Layer. They contain specific metrics, group-by dimensions, and filters…",
+      "readOnly": true
+    },
+    {
+      "name": "get_dimensions",
+      "title": "Get Dimensions",
+      "description": "Get the dimensions for specified metrics Note: metric_time is a standard time dimension available on most metrics. You do not need to call this tool just to confirm time dimensions exist — call it…",
+      "readOnly": true
+    },
+    {
+      "name": "get_entities",
+      "title": "Get Entities",
+      "description": "Get the entities for specified metrics Entities are real-world concepts in a business such as customers, transactions, and ad campaigns. Analysis is often focused around specific entities, such as…",
+      "readOnly": true
+    },
+    {
+      "name": "get_dimension_values",
+      "title": "Get Dimension Values",
+      "description": "Get the distinct values for a given dimension, optionally scoped to specific metrics. Use this tool to discover what values exist for a dimension before building a where filter in query_metrics. For…",
+      "readOnly": true
+    },
+    {
+      "name": "query_metrics",
+      "title": "Query Metrics",
+      "description": "Queries the dbt Semantic Layer to answer business questions from the data warehouse. This tool allows ordering and grouping by dimensions and entities. To use this tool, you must first know about…",
+      "readOnly": true
+    },
+    {
+      "name": "get_metrics_compiled_sql",
+      "title": "Compile SQL",
+      "description": "Gets compiled SQL for given metrics and dimensions/entities from the dbt Semantic Layer. This tool generates the underlying SQL that would be executed for a given metric query by the query_metrics…",
+      "readOnly": true
+    },
+    {
+      "name": "get_mart_models",
+      "title": "Get Mart Models",
+      "description": "Get the name and description of all mart models in the environment. A mart model is part of the presentation layer of the dbt project. It's where cleaned, transformed data is organized for…",
+      "readOnly": true
+    },
+    {
+      "name": "get_all_models",
+      "title": "Get All Models",
+      "description": "Get a page of dbt model names and descriptions in the environment. Returns one source page in result, with pagination.has_more and pagination.next_cursor. Pass the next cursor as after with the same…",
+      "readOnly": true
+    },
+    {
+      "name": "get_node_details",
+      "title": "Get Details",
+      "description": "Retrieves full details for a dbt resource by type and name or unique ID. Use this tool when you need the full schema, definition, or metadata for a specific dbt resource. The resource_type determines…",
+      "readOnly": true
+    },
+    {
+      "name": "get_model_details",
+      "title": "Get Model Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "get_model_parents",
+      "title": "Get Model Parents",
+      "description": "DEPRECATED — use get_lineage instead. This tool will be removed in a future release. Call get_lineage(unique_id=..., depth=1, direction=\"upstream\") — it requires unique_id (not name)…",
+      "readOnly": true
+    },
+    {
+      "name": "get_model_children",
+      "title": "Get Model Children",
+      "description": "DEPRECATED — use get_lineage instead. This tool will be removed in a future release. Call get_lineage(unique_id=..., depth=1, direction=\"downstream\") — it requires unique_id (not name)…",
+      "readOnly": true
+    },
+    {
+      "name": "get_model_health",
+      "title": "Get Model Health",
+      "description": "Retrieves information about the health of a dbt model, including the last time it ran, the last test execution status, and whether the upstream data for the model is fresh. IMPORTANT: Use uniqueId…",
+      "readOnly": true
+    },
+    {
+      "name": "get_model_performance",
+      "title": "Get Model Performance",
+      "description": "Retrieve execution performance metrics for a dbt model from historical runs. This tool queries the Discovery API to fetch model execution data including: - Execution time (duration in seconds) - Run…",
+      "readOnly": true
+    },
+    {
+      "name": "get_lineage",
+      "title": "Get Lineage",
+      "description": "Retrieves the lineage graph for a dbt resource. Returns the subgraph of nodes connected to the specified resource, including both upstream dependencies (ancestors) and downstream dependents…",
+      "readOnly": true
+    },
+    {
+      "name": "get_exposures",
+      "title": "Get Exposures",
+      "description": "Get the id, name, description, and url of all exposures in the dbt environment. Exposures represent downstream applications or analyses that depend on dbt models. Returns information including…",
+      "readOnly": true
+    },
+    {
+      "name": "get_exposure_details",
+      "title": "Get Exposure Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "get_all_sources",
+      "title": "Get All Sources",
+      "description": "Get the name, description, and metadata of all dbt sources in the environment. Sources represent external data tables that your dbt models build upon. Note: - source_names correspond to the top-level…",
+      "readOnly": true
+    },
+    {
+      "name": "get_source_details",
+      "title": "Get Source Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "get_all_macros",
+      "title": "Get All Macros",
+      "description": "Get the name, description, and package name of all dbt macros in the environment. Macros are reusable pieces of Jinja SQL that can be called from models, tests, and other macros. Usage patterns: 1…",
+      "readOnly": true
+    },
+    {
+      "name": "get_macro_details",
+      "title": "Get Macro Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "get_seed_details",
+      "title": "Get Seed Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "get_semantic_model_details",
+      "title": "Get Semantic Model Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "get_snapshot_details",
+      "title": "Get Snapshot Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "get_test_details",
+      "title": "Get Test Details",
+      "description": "DEPRECATED — use get_node_details instead. This tool will be removed in a future release.",
+      "readOnly": true
+    },
+    {
+      "name": "list_projects",
+      "title": "List Projects",
+      "description": "List all active projects in the dbt Cloud account. This tool retrieves projects from the dbt Admin API. Projects are the top-level organizational unit in dbt Cloud, each associated with a git…",
+      "readOnly": true
+    },
+    {
+      "name": "list_jobs",
+      "title": "List Jobs",
+      "description": "List jobs in a project, a configured environment, or across the account. Jobs configure scheduled or triggered dbt runs. When project_id is exposed, it is optional: provide it to list jobs across all…",
+      "readOnly": true
+    },
+    {
+      "name": "get_job_details",
+      "title": "Get Job Details",
+      "description": "Get detailed information for a specific dbt job. This tool retrieves comprehensive job configuration including execution settings, triggers, and scheduling information. Returns Job object with…",
+      "readOnly": true
+    },
+    {
+      "name": "trigger_job_run",
+      "title": "Trigger Job Run",
+      "description": "Trigger Job Run Trigger a dbt job run with optional parameter overrides. This tool starts a new run for a specified job with the ability to override default settings like Git branch, schema, or other…"
+    },
+    {
+      "name": "list_jobs_runs",
+      "title": "List Jobs Runs",
+      "description": "List all job runs in a dbt platform account with optional filtering. This tool retrieves runs from the dbt Admin API. Runs represent executions of dbt jobs in dbt. The result field contains a list of…",
+      "readOnly": true
+    },
+    {
+      "name": "get_job_run_details",
+      "title": "Get Job Run Details",
+      "description": "Get detailed information for a specific dbt job run. This tool retrieves comprehensive run information including execution details, steps, and artifacts. Returns Run object with detailed execution…",
+      "readOnly": true
+    },
+    {
+      "name": "cancel_job_run",
+      "title": "Cancel Job Run",
+      "description": "Cancel a currently running or queued dbt run. This tool allows you to stop a run that is currently executing or waiting in the queue. Returns Updated run object showing the cancelled status and…"
+    },
+    {
+      "name": "retry_job_run",
+      "title": "Retry Job Run",
+      "description": "Retry a failed dbt job run from the point of failure. This tool allows you to restart a failed run, continuing from where it failed rather than starting completely over. Returns New run object for…"
+    },
+    {
+      "name": "list_job_run_artifacts",
+      "title": "List Job Run Artifacts",
+      "description": "List all available artifacts for a completed dbt job run. This tool retrieves the list of artifact files generated during a run execution, such as manifest.json, catalog.json, and run_results.json…",
+      "readOnly": true
+    },
+    {
+      "name": "get_job_run_artifacts",
+      "title": "Get Job Run Artifacts",
+      "description": "Get a specific artifact file from a dbt job run. This tool retrieves the content of a specific artifact file generated during run execution, such as manifest.json, catalog.json, or run_results.json…",
+      "readOnly": true
+    },
+    {
+      "name": "get_job_run_error",
+      "title": "Get Job Run Error",
+      "description": "Get focused error and/or warning information for a dbt job run. This tool retrieves and analyzes job runs to provide concise, actionable error and warning details optimized for troubleshooting and…",
+      "readOnly": true
+    }
+  ]
+}

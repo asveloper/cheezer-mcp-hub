@@ -1,0 +1,10 @@
+{
+  "name": "Fullyst",
+  "description": "See statistics of your Telegram community and look after its chats with Fullyst.",
+  "publisher": "Fullyst",
+  "website": "https://fullyst.com/",
+  "url": "https://mcp.fullyst.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

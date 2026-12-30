@@ -1,0 +1,11 @@
+{
+  "name": "Ekos",
+  "description": "Look up the stock, packaging and sales of your brewery or other drinks maker in Ekos. It only reads.",
+  "publisher": "Ekos",
+  "website": "https://goekos.com/",
+  "url": "https://mcp.goekos.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

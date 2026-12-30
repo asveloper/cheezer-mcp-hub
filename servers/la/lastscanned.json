@@ -1,0 +1,12 @@
+{
+  "name": "lastscanned",
+  "description": "Track parcels of more than 1,000 carriers, compare shipping prices and check U.S. addresses.",
+  "publisher": "lastscanned",
+  "website": "https://lastscanned.com/",
+  "repository": "https://github.com/dragonhuntr/tracking-api-pricing-benchmark",
+  "url": "https://mcp.lastscanned.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "lastscanned: Package & Container Tracking. Track parcels across 1,087 carriers (2-hop = 1), rates & US address checks via 6 MCP tools."
+}

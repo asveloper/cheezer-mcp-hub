@@ -1,0 +1,11 @@
+{
+  "name": "Trackly SMS",
+  "description": "Manage offers and creatives, prepare US number registration, and hold SMS for human approval.",
+  "publisher": "Trackly-Inc",
+  "website": "https://tracklysms.com/features/ai-agent-sms",
+  "repository": "https://github.com/Trackly-Inc/trackly-sms-gemini",
+  "url": "https://mcp.tracklysms.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

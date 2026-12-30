@@ -1,0 +1,11 @@
+{
+  "name": "IHME Global Burden of Disease",
+  "description": "Explore causes of death, illness and health risks by country from the Global Burden of Disease study.",
+  "publisher": "Institute for Health Metrics and Evaluation",
+  "website": "https://www.healthdata.org/",
+  "url": "https://gbdmcp.healthdata.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

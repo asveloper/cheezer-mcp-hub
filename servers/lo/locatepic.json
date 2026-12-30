@@ -1,0 +1,11 @@
+{
+  "name": "LocatePic",
+  "description": "Analyze solar shadow angles, country road/phone clues & EXIF privacy rules for photo geolocation.",
+  "publisher": "AbigailDavised",
+  "website": "https://locatepic.com/",
+  "repository": "https://github.com/AbigailDavised/locatepic-mcp",
+  "url": "https://locatepic.com/api/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

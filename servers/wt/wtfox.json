@@ -1,0 +1,10 @@
+{
+  "name": "WTFox",
+  "description": "Look after WhatsApp and Telegram messages from people who want to buy a car in WTFox.",
+  "publisher": "WTFox",
+  "website": "https://wtfox.ai/",
+  "url": "https://mcp.wtfox.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

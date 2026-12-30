@@ -1,0 +1,23 @@
+{
+  "name": "Agent Central",
+  "description": "Hosted Amazon Seller Central and Amazon Ads.",
+  "publisher": "agentcentral-to",
+  "website": "https://agentcentral.to/",
+  "repository": "https://github.com/agentcentral-to/agent-central-mcp",
+  "url": "https://mcp.agentcentral.to/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "agent_central_api_key",
+      "label": "Agent Central API key",
+      "hint": "Start with a read-only key; access follows that key's marketplace and tool permissions.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 7
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Voiceflow",
+  "description": "Build, test and look after assistants for chats and phone calls in Voiceflow.",
+  "publisher": "Voiceflow",
+  "website": "https://www.voiceflow.com/docs",
+  "url": "https://mcp.voiceflow.com/mcp?version=3&dynamic=true",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Voiceflow. Build, test, and manage Voiceflow agents in your workspace. Sign in with OAuth."
+}

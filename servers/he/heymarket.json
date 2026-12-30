@@ -1,0 +1,11 @@
+{
+  "name": "Heymarket",
+  "description": "Look up the text messages and contacts your team handles in Heymarket.",
+  "publisher": "Heymarket",
+  "website": "https://heymarket.com/",
+  "url": "https://mcp.heymarket.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

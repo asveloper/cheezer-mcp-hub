@@ -1,0 +1,10 @@
+{
+  "name": "StocksCafe",
+  "description": "Follow your shares, dividends and options in StocksCafe, made for investors in Asia.",
+  "publisher": "StocksCafe",
+  "website": "https://stocks.cafe/",
+  "url": "https://mcp.stocks.cafe/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

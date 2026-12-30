@@ -1,0 +1,12 @@
+{
+  "name": "Paper Plane Post",
+  "description": "Turn your photo and words into a real postcard or letter that is mailed to 194 countries.",
+  "publisher": "Paper Plane Post",
+  "website": "https://paperplanepost.com/for/agents",
+  "repository": "https://github.com/paperplanepost/agents",
+  "url": "https://api.paperplanepost.com/v1/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Paper Plane Post. Postcards, letters, and Certified Mail, sent from chat"
+}

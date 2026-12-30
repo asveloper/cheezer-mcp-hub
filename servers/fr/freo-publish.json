@@ -1,0 +1,10 @@
+{
+  "name": "Freo Publish",
+  "description": "Publish what your agent built to a link with access control.",
+  "publisher": "nanosolutions",
+  "repository": "https://github.com/nanosolutions/freo-skills",
+  "url": "https://freo.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

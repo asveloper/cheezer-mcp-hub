@@ -1,0 +1,11 @@
+{
+  "name": "Fonoa",
+  "description": "Check tax numbers, work out the tax on sales and send in electronic invoices with Fonoa.",
+  "publisher": "Fonoa",
+  "website": "https://fonoa.com/",
+  "url": "https://mcp.fonoa.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

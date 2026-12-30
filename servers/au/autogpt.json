@@ -1,0 +1,13 @@
+{
+  "name": "AutoGPT",
+  "description": "Build helpers in AutoGPT that do tasks for you on their own, and run them.",
+  "publisher": "AutoGPT",
+  "website": "https://agpt.co/",
+  "repository": "https://github.com/Significant-Gravitas/AutoGPT",
+  "url": "https://mcp.agpt.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "AutoGPT. Find, build and run your AutoGPT agents from any AI assistant."
+}

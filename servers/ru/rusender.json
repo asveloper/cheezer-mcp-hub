@@ -1,0 +1,12 @@
+{
+  "name": "RuSender",
+  "description": "Manage email campaigns, contacts and their results in the Russian service RuSender.",
+  "publisher": "RuSender",
+  "website": "https://rusender.ru/",
+  "repository": "https://github.com/Rusender/rusender-mcp",
+  "url": "https://mcp.rusender.ru/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RuSender. Manage email campaigns, contacts and deliverability analytics in RuSender from an AI assistant.. email marketing, newsletters, mailing"
+}

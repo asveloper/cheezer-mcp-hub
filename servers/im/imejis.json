@@ -1,0 +1,12 @@
+{
+  "name": "Imejis",
+  "description": "Design picture templates and fill them with your own texts and images in Imejis.",
+  "publisher": "Imejis",
+  "website": "https://www.imejis.io/agents",
+  "repository": "https://github.com/MediaAssist/imejis-mcp",
+  "url": "https://api.imejis.io/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Imejis. Generate on-brand images from your AI agent: design, edit, and render templates over MCP."
+}

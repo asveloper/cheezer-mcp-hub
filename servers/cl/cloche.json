@@ -1,0 +1,12 @@
+{
+  "name": "Cloche",
+  "description": "Share apps you made in the chat with your colleagues, under the rules of your company, with Cloche.",
+  "publisher": "Cloche",
+  "website": "https://cloche.dev/",
+  "repository": "https://github.com/cloche-it/plugin",
+  "url": "https://mcp.cloche.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cloche. Publish and share apps built with AI, with company security and data policies enforced."
+}

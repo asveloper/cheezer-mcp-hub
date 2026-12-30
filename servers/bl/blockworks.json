@@ -1,0 +1,11 @@
+{
+  "name": "Blockworks",
+  "description": "Look up crypto prices, on-chain figures, news and research on Blockworks.",
+  "publisher": "Blockworks",
+  "website": "https://blockworks.com/",
+  "url": "https://mcp.blockworks.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

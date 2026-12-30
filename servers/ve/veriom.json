@@ -1,0 +1,10 @@
+{
+  "name": "Veriom",
+  "description": "Check the architecture of your software for risks, from its code and cloud, in Veriom.",
+  "publisher": "Veriom",
+  "website": "https://veriom.ai/",
+  "url": "https://mcp.veriom.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

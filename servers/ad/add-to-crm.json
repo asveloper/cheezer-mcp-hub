@@ -1,0 +1,12 @@
+{
+  "name": "Add to CRM",
+  "description": "Find the work email of people and companies and add them to your own CRM.",
+  "publisher": "Add to CRM",
+  "website": "https://addtocrm.com/",
+  "repository": "https://github.com/crm-inputs/mcp",
+  "url": "https://mcp.addtocrm.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Add to CRM. Find work contact details and add people and companies to your own CRM."
+}

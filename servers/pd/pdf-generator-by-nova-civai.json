@@ -1,0 +1,11 @@
+{
+  "name": "PDF Generator by Nova (CIVAI)",
+  "description": "Create PDF documents from your request. Preview the content first, then download when ready.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-bgpt-pdf-generator-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-bgpt-pdf-generator",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

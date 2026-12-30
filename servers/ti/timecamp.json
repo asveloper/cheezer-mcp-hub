@@ -1,0 +1,11 @@
+{
+  "name": "TimeCamp",
+  "description": "See the hours your team tracked and what your projects cost in TimeCamp.",
+  "publisher": "TimeCamp",
+  "website": "https://timecamp.com/",
+  "url": "https://mcp.timecamp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

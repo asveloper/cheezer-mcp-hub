@@ -1,0 +1,13 @@
+{
+  "name": "TestMu Embody",
+  "description": "Borrow a real phone, a Mac or a Linux machine in the cloud and operate it from the chat.",
+  "publisher": "TestMu AI",
+  "repository": "https://github.com/LambdaTest/embody",
+  "url": "https://embody-mcp.lambdatest.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "aliases": ["testmu-embody"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "TestMu Embody. Your agent's own real iPhone, Android phone, emulator, iOS Simulator, macOS or Linux machine."
+}

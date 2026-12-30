@@ -1,0 +1,12 @@
+{
+  "name": "CrowdStrike Falcon",
+  "description": "Look into the alerts, incidents and devices of your company in CrowdStrike Falcon.",
+  "publisher": "CrowdStrike",
+  "website": "https://crowdstrike.com/",
+  "url": "https://mcp.crowdstrike.com/v1",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "monitoring, observability"
+}

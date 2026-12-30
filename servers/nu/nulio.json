@@ -1,0 +1,11 @@
+{
+  "name": "Nulio",
+  "description": "Ask questions about the data of your 1C:Enterprise databases with your own rights.",
+  "publisher": "netbka",
+  "website": "https://nulio.ru/",
+  "repository": "https://github.com/netbka/nulio-plugins",
+  "url": "https://nulio.ru/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

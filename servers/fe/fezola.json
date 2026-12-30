@@ -1,0 +1,11 @@
+{
+  "name": "Fezola",
+  "description": "Use Gmail, Outlook, Slack, WhatsApp, HubSpot, Notion and ads in one place.",
+  "publisher": "mehdis34",
+  "website": "https://fezola.com/en",
+  "repository": "https://github.com/mehdis34/fezola-mcp",
+  "url": "https://api.fezola.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Softprobe",
+  "description": "Look into sessions, traces, answers and tool errors of your agents.",
+  "publisher": "Softprobe",
+  "repository": "https://github.com/softprobe/softprobe-plugin",
+  "url": "https://blackbox.softprobe.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

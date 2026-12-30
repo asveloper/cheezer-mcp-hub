@@ -1,0 +1,11 @@
+{
+  "name": "Payments AI",
+  "description": "Launch products and branded checkouts on Payments AI, the Merchant of Record for AI-built apps.",
+  "publisher": "Payments AI",
+  "website": "https://payments.ai/mor",
+  "repository": "https://github.com/paymentsai/Payments-AI-skills",
+  "url": "https://mor.payments.ai/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 2
+}

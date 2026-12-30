@@ -1,0 +1,21 @@
+{
+  "name": "Dataplicity",
+  "description": "Check on your Linux devices in the field, read their logs and find out what is wrong.",
+  "publisher": "Dataplicity",
+  "website": "https://dataplicity.com/",
+  "url": "https://mcp.dataplicity.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Dataplicity API key",
+      "hint": "An API key of your organization in Dataplicity.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

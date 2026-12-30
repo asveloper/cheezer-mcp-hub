@@ -1,0 +1,11 @@
+{
+  "name": "Ignav Flights",
+  "description": "Compare cash fares and award flights, search flexible dates and get booking links.",
+  "publisher": "gusgordon",
+  "website": "https://ignav.com/",
+  "repository": "https://github.com/gusgordon/ignav-skill",
+  "url": "https://ignav.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

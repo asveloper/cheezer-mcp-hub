@@ -1,0 +1,12 @@
+{
+  "name": "Upstream",
+  "description": "Run live streams around the clock, switch scenes and reply to the chat.",
+  "publisher": "Upstream.so",
+  "website": "https://upstream.so/",
+  "repository": "https://github.com/upstream-so/upstream-mcp",
+  "url": "https://studio.upstream.so/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Upstream.so. Run 24/7 live streams, import media, switch Live Studio scenes, reply to chat and update overlays."
+}

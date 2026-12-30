@@ -1,0 +1,11 @@
+{
+  "name": "Welltory",
+  "description": "See your stress, energy, sleep and heart data from the Welltory app.",
+  "publisher": "Welltory",
+  "website": "https://welltory.com/",
+  "url": "https://mcp.welltory.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

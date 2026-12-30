@@ -1,0 +1,11 @@
+{
+  "name": "LegalZoom",
+  "description": "Find guidance and services for starting a business, wills, trademarks and other legal needs.",
+  "publisher": "LegalZoom",
+  "website": "https://www.legalzoom.com/",
+  "url": "https://www.legalzoom.com/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

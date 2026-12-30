@@ -1,0 +1,13 @@
+{
+  "name": "Fish Audio",
+  "description": "Make speech, design voices and transcribe audio with Fish Audio.",
+  "publisher": "Fish Audio",
+  "website": "https://docs.fish.audio/",
+  "repository": "https://github.com/fishaudio/fish-audio-plugin",
+  "url": "https://api.fish.audio/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Fish Audio. Generate speech, clone and design voices, transcribe audio, and create sound, images, and video."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "TrendAgent",
+  "description": "Find flats in new buildings in Russia for your clients in TrendAgent, a service for estate agents.",
+  "publisher": "TrendAgent",
+  "website": "https://trendagent.ru/",
+  "url": "https://mcp.trendagent.ru/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

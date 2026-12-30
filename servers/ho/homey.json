@@ -1,0 +1,11 @@
+{
+  "name": "Homey",
+  "description": "See and control the lights, heating and other devices of your home that you connected to Homey.",
+  "publisher": "Athom",
+  "website": "https://athom.com/",
+  "url": "https://mcp.athom.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

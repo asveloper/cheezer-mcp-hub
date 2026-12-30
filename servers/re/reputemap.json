@@ -1,0 +1,23 @@
+{
+  "name": "ReputeMap",
+  "description": "Read Google reviews and stats, draft AI replies, publish the ones you approve, request reviews.",
+  "publisher": "ReputeMap",
+  "website": "https://reputemap.com/",
+  "repository": "https://github.com/reputemap-com/mcp",
+  "url": "https://api.reputemap.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "— create an API key at app.reputemap.com/settings/api-keys (requires a paid plan or trial)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Heppu",
+  "description": "Draft phone assistants that run in the EU, and check them for gaps before they go live.",
+  "publisher": "Heppu",
+  "website": "https://studio.heppu.dev/",
+  "repository": "https://github.com/Heppu-AI-Oy/heppu-dev",
+  "url": "https://mcp.heppu.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Heppu Voice. Draft EU voice agents, check missing fields and review browser test timings in Heppu."
+}

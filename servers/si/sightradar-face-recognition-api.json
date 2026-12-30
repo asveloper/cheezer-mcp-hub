@@ -1,0 +1,11 @@
+{
+  "name": "SightRadar Face Recognition API",
+  "description": "Compare faces in photos and find a person's pictures in your own collection.",
+  "publisher": "sightradar-hq",
+  "website": "https://sightradar.com/",
+  "repository": "https://github.com/sightradar-hq/sightradar-mcp",
+  "url": "https://mcp.sightradar.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

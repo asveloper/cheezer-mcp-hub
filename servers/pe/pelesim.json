@@ -1,0 +1,11 @@
+{
+  "name": "Pelesim",
+  "description": "Find, buy and top up eSIM plans for travel to more than 200 destinations.",
+  "publisher": "Pelesim",
+  "website": "https://pelesim.com/",
+  "url": "https://api.pelesim.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search and buy travel eSIMs for 200+ destinations, get the QR code, and top up an existing eSIM."
+}

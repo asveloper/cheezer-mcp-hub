@@ -1,0 +1,10 @@
+{
+  "name": "Waeyuk",
+  "description": "Manage your mental-wellness account from the terminal.",
+  "publisher": "boooda11",
+  "repository": "https://github.com/boooda11/waeyuk-gemini-extension",
+  "url": "https://gemini.waeyuk.com/mcp/",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

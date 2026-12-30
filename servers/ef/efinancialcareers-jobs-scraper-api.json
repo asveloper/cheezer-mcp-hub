@@ -1,0 +1,23 @@
+{
+  "name": "eFinancialCareers Jobs Scraper & API",
+  "description": "Search finance jobs and their pay on eFinancialCareers.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/efinancialcareers-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/efinancialcareers-jobs-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/efinancialcareers-jobs-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

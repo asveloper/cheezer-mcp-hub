@@ -1,0 +1,13 @@
+{
+  "name": "OpenTrain",
+  "description": "Search jobs in labeling data and judging AI answers on OpenTrain.",
+  "publisher": "OpenTrain AI",
+  "website": "https://www.opentrain.ai/docs/developers/overview",
+  "repository": "https://github.com/OpenTrain-AI/OpenTrain-Platform-Monorepo",
+  "url": "https://app.opentrain.ai/mcp/jobs",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OpenTrain. Hire human data labelers, RLHF annotators, and evaluators from your coding agent."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tljus Brasil",
+  "description": "Pesquisa jurídica brasileira oficial (leis, artigos, DOU, 8 tribunais e Dropbox) e carteira jurídica via TLJUS.",
+  "publisher": "techlicensebr",
+  "repository": "https://github.com/techlicensebr/tljus-mcp-plugin",
+  "url": "https://api.tljus.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

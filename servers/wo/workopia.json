@@ -1,0 +1,12 @@
+{
+  "name": "Workopia",
+  "description": "Search over 6 million jobs and get a resume and cover letter fitted to one.",
+  "publisher": "Workopia",
+  "website": "https://workopia.io/",
+  "repository": "https://github.com/workopia/workopia-mcp",
+  "url": "https://workopia.io/api/mcp-jobs",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Workopia — Job Search. Search 6.3M+ live jobs from companies' own career pages, plus resume tailoring & cover letters.. recruiting, hiring, careers"
+}

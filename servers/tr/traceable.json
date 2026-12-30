@@ -1,0 +1,11 @@
+{
+  "name": "Traceable",
+  "description": "Read and draft requirements, controlled documents and trace links in Traceable Docs.",
+  "publisher": "Traceable",
+  "website": "https://traceabledocs.com/",
+  "repository": "https://github.com/Traceable-Org/traceable-gemini-extension",
+  "url": "https://app.traceabledocs.com/api/mcp/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

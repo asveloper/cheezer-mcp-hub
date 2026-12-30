@@ -1,0 +1,11 @@
+{
+  "name": "viral.app",
+  "description": "UGC analytics and Creator Hub for TikTok, Instagram and YouTube: tracking, campaigns, jobs, events.",
+  "publisher": "fmd-labs",
+  "website": "https://viral.app/docs/brands/api",
+  "repository": "https://github.com/fmd-labs/viral-app-agents",
+  "url": "https://viral.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

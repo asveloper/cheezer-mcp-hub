@@ -1,0 +1,11 @@
+{
+  "name": "Funnel",
+  "description": "Analyze marketing spend and results across all the channels connected to your Funnel account.",
+  "publisher": "Funnel",
+  "website": "https://funnel.io/",
+  "url": "https://mcp.ai.funnel.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

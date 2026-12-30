@@ -1,0 +1,11 @@
+{
+  "name": "Trendmule",
+  "description": "Rising Google and YouTube searches by country and topic, daily. Free account: 5 calls a month.",
+  "publisher": "Trendmule",
+  "website": "https://trendmule.com/",
+  "repository": "https://github.com/trendmule/trendmule-mcp",
+  "url": "https://trendmule.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

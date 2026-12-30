@@ -1,0 +1,12 @@
+{
+  "name": "Bool",
+  "description": "Build a web app by describing it, then change it and put it online with Bool.",
+  "publisher": "CodeHS",
+  "website": "https://bool.com/",
+  "repository": "https://github.com/codehs/bool-plugin",
+  "url": "https://bool.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bool. Make your own apps and tools: build, edit and publish web apps from a conversation."
+}

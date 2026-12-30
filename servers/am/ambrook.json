@@ -1,0 +1,13 @@
+{
+  "name": "Ambrook",
+  "description": "Read your books in Ambrook: profit, balance sheets, invoices and bills.",
+  "publisher": "Ambrook",
+  "website": "https://ambrook.com/",
+  "repository": "https://github.com/ambrook/ambrook-plugin",
+  "url": "https://api.ambrook.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Ambrook. Read Ambrook books: P&L, balance sheets, unpaid invoices, bills due, and transactions. Read-only.. accounting, bookkeeping"
+}

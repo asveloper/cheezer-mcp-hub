@@ -1,0 +1,22 @@
+{
+  "name": "AEO API",
+  "description": "Read brand mentions, citations, prompts and account usage.",
+  "publisher": "AEO API",
+  "website": "https://aeoapi.dev/",
+  "repository": "https://github.com/aeo-api/aeoapi-mcp",
+  "url": "https://api.aeoapi.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "aeo_api_key",
+      "label": "Aeo API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

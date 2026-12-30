@@ -1,0 +1,100 @@
+{
+  "name": "AWS CloudFormation and CDK",
+  "description": "Check CloudFormation templates, find out why a deployment failed and look up the CDK's documentation.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "Access key ID",
+      "hint": "Of a user with only the rights this needs, in the AWS console under IAM.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "Secret access key",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_session_token",
+      "label": "Session token",
+      "hint": "Only for temporary keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_SESSION_TOKEN"
+    },
+    {
+      "id": "aws_region",
+      "label": "Region",
+      "hint": "Such as eu-central-1.",
+      "secret": false,
+      "in": "env",
+      "variable": "AWS_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.aws-iac-mcp-server",
+      "version": "1.0.27",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.aws-iac-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 188469248
+  },
+  "tools": [
+    {
+      "name": "validate_cloudformation_template",
+      "description": "Validate CloudFormation template syntax, schema, and resource properties using cfn-lint. This tool performs syntax and schema validation for CloudFormation templates. It validates: - JSON/YAML syntax…"
+    },
+    {
+      "name": "check_cloudformation_template_compliance",
+      "description": "Validate CloudFormation template against security and compliance rules using cfn-guard. This tool performs compliance validation for CloudFormation templates. It validates: - Security best practices…"
+    },
+    {
+      "name": "troubleshoot_cloudformation_deployment",
+      "description": "Troubleshoot CloudFormation deployment failures with root cause analysis and CloudTrail integration. This tool provides failure analysis for CloudFormation deployments by correlating stack events…"
+    },
+    {
+      "name": "get_cloudformation_pre_deploy_validation_instructions",
+      "description": "Get instructions for CloudFormation pre-deployment validation. Returns structured JSON guidance for using CloudFormation's pre-deployment validation feature that catches deployment errors before…"
+    },
+    {
+      "name": "search_cdk_documentation",
+      "description": "Searches AWS CDK documentation knowledge bases and returns relevant excerpts. Usage This tool searches across multiple CDK documentation sources to find relevant information about CDK constructs…"
+    },
+    {
+      "name": "search_cloudformation_documentation",
+      "description": "Searches AWS CloudFormation documentation knowledge bases and returns relevant excerpts. Usage This tool searches AWS CloudFormation documentation to find information about resource types…"
+    },
+    {
+      "name": "search_cdk_samples_and_constructs",
+      "description": "Searches CDK code samples, examples, constructs, and patterns documentation. Usage This tool searches across CDK code samples, community constructs, and implementation patterns to find working…"
+    },
+    {
+      "name": "cdk_best_practices",
+      "description": "Returns CDK best practices and security guidelines. Usage This tool provides comprehensive CDK development guidelines, security best practices, and architectural recommendations. Always run this tool…"
+    },
+    {
+      "name": "read_iac_documentation_page",
+      "description": "Fetch full AWS doc pages as markdown. search_documentation already returns verbatim page chunks, so don't re-read a URL whose chunk you already have to \"confirm\" or \"round out\" an answer -- the chunk…",
+      "readOnly": true
+    }
+  ]
+}

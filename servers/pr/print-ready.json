@@ -1,0 +1,10 @@
+{
+  "name": "Print Ready",
+  "description": "Design useful parts for a 3D printer.",
+  "publisher": "hockenmaier",
+  "repository": "https://github.com/hockenmaier/print-ready-plugins",
+  "url": "https://api.printreadyparts.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

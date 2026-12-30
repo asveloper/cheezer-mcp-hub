@@ -1,0 +1,10 @@
+{
+  "name": "Promptless",
+  "description": "Search and edit your product documentation and keep it up to date with Promptless.",
+  "publisher": "Promptless",
+  "website": "https://promptless.ai/",
+  "url": "https://api.gopromptless.ai/mcp/with-direct-edits",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

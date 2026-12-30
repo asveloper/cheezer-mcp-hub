@@ -1,0 +1,10 @@
+{
+  "name": "Bref Cloud",
+  "description": "Work with the PHP applications you run on AWS Lambda through Bref Cloud.",
+  "publisher": "Bref",
+  "website": "https://bref.cloud/",
+  "url": "https://bref.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

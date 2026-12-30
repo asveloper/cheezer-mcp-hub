@@ -1,0 +1,13 @@
+{
+  "name": "Thai Properties Network",
+  "description": "Match your client's wishes to Thai property listings as a broker.",
+  "publisher": "Thai Properties Network",
+  "website": "https://thaipropertiesnetwork.com/",
+  "repository": "https://github.com/realtytable/agent-skills",
+  "url": "https://api.thaipropertiesnetwork.com/mcp/tpn",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Thai Properties Network. Match a client brief to Thai property listings that welcome co-agents.. real estate, property"
+}

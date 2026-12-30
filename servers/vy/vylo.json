@@ -1,0 +1,10 @@
+{
+  "name": "Vylo",
+  "description": "Search notes, transcripts and action items of meetings recorded with Vylo.",
+  "publisher": "Vylo",
+  "website": "https://vylo.one/",
+  "url": "https://mcp.vylo.one/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+  "name": "AMC by INFlow",
+  "description": "Control the devices you paired with AMC, with your approval.",
+  "publisher": "inflow-digital",
+  "website": "https://inflow.com.tw/app/amc",
+  "repository": "https://github.com/inflow-digital/amc-gemini-cli",
+  "url": "https://amc.inflow.com.tw/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "remote_devices",
+    "amc_list_directory",
+    "amc_read_file",
+    "amc_start_search",
+    "amc_get_more_search_results"
+  ]
+}

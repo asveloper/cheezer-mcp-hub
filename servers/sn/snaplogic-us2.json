@@ -1,0 +1,12 @@
+{
+  "name": "SnapLogic US2",
+  "description": "Build, run and watch integrations in SnapLogic, for accounts at elastic2.snaplogic.com.",
+  "publisher": "SnapLogic",
+  "website": "https://docs.snaplogic.com/",
+  "url": "https://elastic2.snaplogic.com/api/1/rest/public/platform_mcp/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "SnapLogic MCP (US2). Connect your AI agent to SnapLogic (US2) to build, run and monitor integration pipelines."
+}

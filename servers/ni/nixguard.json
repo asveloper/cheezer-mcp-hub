@@ -1,0 +1,11 @@
+{
+  "name": "NixGuard",
+  "description": "AI security engineer: alerts, vulnerabilities, endpoints, SOC 2 and ISO 27001 controls and evidence.",
+  "publisher": "thenexlabs",
+  "website": "https://nixguard.com/",
+  "repository": "https://github.com/thenexlabs/nixguard-mcp",
+  "url": "https://app.nixguard.com/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

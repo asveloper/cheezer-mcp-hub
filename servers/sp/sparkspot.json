@@ -1,0 +1,10 @@
+{
+  "name": "SparkSpot",
+  "description": "Find a private parking space in Bruges, Ghent, Antwerp or on the coast of Belgium.",
+  "publisher": "SparkSpot",
+  "website": "https://sparkspot.be/",
+  "url": "https://api.sparkspot.be/mcp/public/parkingspots",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

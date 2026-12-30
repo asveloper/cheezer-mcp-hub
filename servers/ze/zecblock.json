@@ -1,0 +1,13 @@
+{
+  "name": "ZecBlock",
+  "description": "Look up blocks, payments, fees and shielded pools of the Zcash network. It only reads.",
+  "publisher": "ZecBlock",
+  "website": "https://zecblock.com/",
+  "repository": "https://github.com/Kenbak/zecblock",
+  "url": "https://api.zecblock.com/v1/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ZecBlock: Zcash mainnet data. Read-only Zcash mainnet data: blocks, transactions, shielded pools, swaps and SQL. No key needed."
+}

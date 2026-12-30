@@ -1,0 +1,10 @@
+{
+  "name": "Mayrit",
+  "description": "Businesses, catalogues and public prices. No account, read-only.",
+  "publisher": "eurobono",
+  "repository": "https://github.com/eurobono/mayrit-plugin",
+  "url": "https://mayritlive.ai/mcp/publico",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

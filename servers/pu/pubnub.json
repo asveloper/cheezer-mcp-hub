@@ -1,0 +1,11 @@
+{
+  "name": "PubNub",
+  "description": "Work with PubNub, which sends chat messages and live updates in your apps.",
+  "publisher": "PubNub",
+  "website": "https://pubnub.com/",
+  "url": "https://mcp.pubnub.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dext",
+  "description": "Ask about client records, VAT, overdue debts and team workload of an accounting firm in Dext.",
+  "publisher": "Dext",
+  "website": "https://dext.com/",
+  "url": "https://app.dext.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

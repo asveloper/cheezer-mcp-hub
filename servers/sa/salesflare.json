@@ -1,0 +1,11 @@
+{
+  "name": "Salesflare",
+  "description": "Search and update customers, deals and tasks in the Salesflare CRM.",
+  "publisher": "Salesflare",
+  "website": "https://salesflare.com/",
+  "url": "https://mcp.salesflare.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

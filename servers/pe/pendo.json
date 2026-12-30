@@ -1,0 +1,11 @@
+{
+  "name": "Pendo",
+  "description": "Ask how people use your product: visitors, features, guides, feedback and recorded sessions in Pendo.",
+  "publisher": "Pendo",
+  "website": "https://www.pendo.io/",
+  "url": "https://app.pendo.io/mcp/v0/shttp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Traces",
+  "description": "Keep your sessions with coding assistants in Traces and share them with your team.",
+  "publisher": "Traces",
+  "website": "https://traces.com/",
+  "url": "https://mcp.traces.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Advent of Code by derailed-dash",
+  "description": "Read the puzzles of Advent of Code and your own input for them.",
+  "publisher": "derailed-dash",
+  "repository": "https://github.com/derailed-dash/aoc-utils-mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aoc_session_cookie",
+      "label": "Advent of Code session",
+      "hint": "The value of the cookie called session, in your browser's tools while you are signed in to adventofcode.com.",
+      "secret": true,
+      "in": "env",
+      "variable": "AOC_SESSION_COOKIE"
+    }
+  ],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "derailed-dash/aoc-utils-mcp",
+      "commit": "ee97cc69065bae259bf0b55670172390c3869b9d",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "python": "3.13",
+        "from": "."
+      }
+    },
+    "command": "fastmcp",
+    "args": ["run", "{code}/mcp-server/src/server.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 177156096
+  },
+  "tools": [
+    {
+      "name": "get_puzzle",
+      "title": "Get Puzzle",
+      "description": "Fetches the AoC puzzle description for a given year and day."
+    },
+    {
+      "name": "get_puzzle_input_data",
+      "title": "Get Puzzle Input Data",
+      "description": "Fetches AoC puzzle input data for a given year and day."
+    }
+  ]
+}

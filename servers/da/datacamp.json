@@ -1,0 +1,11 @@
+{
+  "name": "DataCamp",
+  "description": "Search DataCamp's courses, tutorials and cheat sheets and manage your team's learning.",
+  "publisher": "DataCamp",
+  "website": "https://www.datacamp.com/",
+  "url": "https://mcp.datacamp.com/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Lixray Agent",
+  "description": "Turn existing context into a small useful Lix repository for a person, function, team, or company.",
+  "publisher": "opral",
+  "repository": "https://github.com/opral/lixray-agent-plugin",
+  "url": "https://lixray.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

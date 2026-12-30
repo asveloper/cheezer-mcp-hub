@@ -1,0 +1,12 @@
+{
+  "name": "PropBar",
+  "description": "Look up crime, schools, residents and home values of places in the UK.",
+  "publisher": "PropBar",
+  "website": "https://propbar.co.uk/",
+  "repository": "https://github.com/Propbar/mcp",
+  "url": "https://mcp.propbar.co.uk",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "UK property research tools - crime stats, schools, demographics, valuations for AI."
+}

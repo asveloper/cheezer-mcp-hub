@@ -1,0 +1,12 @@
+{
+  "name": "BeeL.",
+  "description": "Write bills by the Spanish VeriFactu rules and look after your customers in BeeL.",
+  "publisher": "BeeL.",
+  "website": "https://docs.beel.es/",
+  "repository": "https://github.com/beel-es/beel-mcp",
+  "url": "https://mcp.beel.es/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BeeL. Spanish e-invoicing with VeriFactu (AEAT): issue invoices, manage customers, validate NIFs."
+}

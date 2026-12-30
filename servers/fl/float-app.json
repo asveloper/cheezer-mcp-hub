@@ -1,0 +1,12 @@
+{
+  "name": "Float App",
+  "description": "See the cash flow forecast of your company, made from its bookkeeping data, in Float.",
+  "publisher": "Float",
+  "website": "https://floatapp.com/",
+  "url": "https://mcp.floatapp.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "accounting, bookkeeping"
+}

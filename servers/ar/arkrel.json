@@ -1,0 +1,22 @@
+{
+  "name": "Arkrel",
+  "description": "Turn documents into verified, structured data: fields, tables, and automatic checks.",
+  "publisher": "Arkrel",
+  "website": "https://arkrel.com/",
+  "repository": "https://github.com/arkrel/arkrel-integrations",
+  "url": "https://arkrel.com/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "arkrel_api_key",
+      "label": "Arkrel API key",
+      "hint": "Create one at arkrel.com on the API keys page (free plan: 50 pages a month).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

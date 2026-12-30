@@ -1,0 +1,11 @@
+{
+  "name": "Almanac",
+  "description": "Search, read and write documents your team shares with AI agents in Almanac.",
+  "publisher": "nextcolabs",
+  "website": "https://almanac.io/",
+  "repository": "https://github.com/nextcolabs/almanac-agent",
+  "url": "https://almanac.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

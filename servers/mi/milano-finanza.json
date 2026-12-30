@@ -1,0 +1,11 @@
+{
+  "name": "Milano Finanza",
+  "description": "Read news on the stock market, business and taxes in Italy from Milano Finanza.",
+  "publisher": "Class Editori",
+  "website": "https://milanofinanza.it/",
+  "url": "https://mcp.milanofinanza.it/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

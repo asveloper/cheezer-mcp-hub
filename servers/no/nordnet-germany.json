@@ -1,0 +1,10 @@
+{
+  "name": "Nordnet Germany",
+  "description": "See your shares, funds and savings at the online broker Nordnet in Germany.",
+  "publisher": "Nordnet",
+  "website": "https://nordnet.de/",
+  "url": "https://mcp.nordnet.de/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

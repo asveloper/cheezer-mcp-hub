@@ -1,0 +1,10 @@
+{
+  "name": "NewsAPI.ai",
+  "description": "Search news articles and events from over 150,000 publishers in many languages.",
+  "publisher": "Event Registry",
+  "website": "https://newsapi.ai/",
+  "url": "https://mcp.newsapi.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

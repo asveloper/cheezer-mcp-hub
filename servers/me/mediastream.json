@@ -1,0 +1,10 @@
+{
+  "name": "Mediastream",
+  "description": "Look after the videos, audio and live streams your company publishes with Mediastream.",
+  "publisher": "Mediastream",
+  "website": "https://mediastre.am/",
+  "url": "https://mcp.mediastre.am/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

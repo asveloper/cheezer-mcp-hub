@@ -1,0 +1,12 @@
+{
+  "name": "HoneyLabs",
+  "description": "Look up who attacks computers on the web and how, as seen by the traps of HoneyLabs. It only reads.",
+  "publisher": "HoneyLabs",
+  "website": "https://honeylabs.net/",
+  "repository": "https://github.com/honeylabshq/honeylabs-mcp",
+  "url": "https://mcp.honeylabs.net/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "HoneyLabs. Honeypot probe data: IP reputation, scanners, CVE probing, TLS and SSH fingerprints."
+}

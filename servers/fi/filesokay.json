@@ -1,0 +1,11 @@
+{
+  "name": "FilesOkay",
+  "description": "Run FilesOkay file operations, such as video compression, from your AI coding agent.",
+  "publisher": "FilesOkay",
+  "website": "https://filesokay.com/",
+  "repository": "https://github.com/filesokay/agent-plugin",
+  "url": "https://mcp.filesokay.com",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

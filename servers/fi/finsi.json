@@ -1,0 +1,24 @@
+{
+  "name": "Finsi",
+  "description": "Ask how your Shopify brand does: sales, ads, emails and who buys again. It only reads.",
+  "publisher": "Finsi",
+  "website": "https://www.finsi.ai/",
+  "url": "https://api.finsi.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Finsi API key",
+      "hint": "API key from Finsi agent connections. Use the.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Finsi MCP. Read-only Finsi data for Shopify brands: revenue, ads, email, cohorts, reports, and recommendations."
+}

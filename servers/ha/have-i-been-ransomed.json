@@ -1,0 +1,10 @@
+{
+  "name": "Have I Been Ransomed",
+  "description": "Check whether your email address or phone number leaked in a breach or ransomware attack.",
+  "publisher": "Have I Been Ransomed",
+  "website": "https://haveibeenransom.com/",
+  "url": "https://haveibeenransom.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

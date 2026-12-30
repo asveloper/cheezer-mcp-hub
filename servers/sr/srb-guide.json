@@ -1,0 +1,10 @@
+{
+  "name": "SRB.GUIDE",
+  "description": "Read step by step guides in Russian to living in Serbia at SRB.GUIDE. It only reads.",
+  "publisher": "SRB.GUIDE",
+  "website": "https://srb.guide/",
+  "url": "https://mcp.srb.guide/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

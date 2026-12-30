@@ -1,0 +1,11 @@
+{
+  "name": "Sibill",
+  "description": "See the bank accounts, payments and invoices of your company in Sibill, made for Italy.",
+  "publisher": "Sibill",
+  "website": "https://sibill.com/",
+  "url": "https://mcp.sibill.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

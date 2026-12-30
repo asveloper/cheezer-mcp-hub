@@ -1,0 +1,23 @@
+{
+  "name": "Genomic Intelligence",
+  "description": "Predict what a piece of DNA does, such as where genes start and how active they are.",
+  "publisher": "Genomic Intelligence",
+  "website": "https://genomicintelligence.ai/",
+  "url": "https://mcp.genomicintelligence.ai/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Genomic Intelligence API key",
+      "hint": "Key for a higher quota; omit for the keyless public demo quota.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Genomic Intelligence. Hosted DNA language models: promoter, splice, enhancer, chromatin, expression, annotation"
+}

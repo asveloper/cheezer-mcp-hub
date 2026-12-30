@@ -1,0 +1,12 @@
+{
+  "name": "Australian Parliament",
+  "description": "Search speeches and votes of Australia's parliament and look up its members.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "repository": "https://github.com/cyanheads/australia-parliament-mcp-server",
+  "url": "https://australia-parliament.caseyjhand.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Read and search Australian federal Hansard and recorded votes, and look up parliamentarians."
+}

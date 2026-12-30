@@ -1,0 +1,10 @@
+{
+  "name": "Last9",
+  "description": "Production logs, metrics, traces and profiles from Last9.",
+  "publisher": "Last9",
+  "repository": "https://github.com/last9/last9-mcp-server",
+  "url": "https://app.last9.io/api/mcp?toolsets=investigate",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 64
+}

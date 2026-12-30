@@ -1,0 +1,11 @@
+{
+  "name": "Sesame HR",
+  "description": "Keep track of work hours, shifts and holidays of your team in Sesame.",
+  "publisher": "Sesame",
+  "website": "https://sesametime.com/",
+  "url": "https://mcp.sesametime.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

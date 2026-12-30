@@ -1,0 +1,12 @@
+{
+  "name": "ArtifactKit",
+  "description": "Put pages, calculators and slides you made in a chat online and share them by link.",
+  "publisher": "ArtifactKit",
+  "website": "https://artifactkit.dev/",
+  "repository": "https://github.com/lefthookhq/artifactkit",
+  "url": "https://mcp.artifactkit.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ArtifactKit. Publish, version and share HTML artifacts across agents. Open source, hosted or on your domain."
+}

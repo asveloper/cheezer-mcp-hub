@@ -1,0 +1,24 @@
+{
+  "name": "Options Profit Calculator",
+  "description": "Work out the profit, loss and chances of U.S. stock options.",
+  "publisher": "Options Profit Calculator",
+  "website": "https://www.optionsprofitcalculator.com/api-docs.html",
+  "url": "https://www.optionsprofitcalculator.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Options Profit Calculator API key",
+      "hint": "Your API key (opc_live_...). Get a free one at optionsprofitcalculator.com/api-signup.html.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Options Profit Calculator. Options probability of profit, P/L graphs, option chains and a trade finder for US stocks."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "QA Runbook",
+  "description": "Read the test plan of your app, record the results on each platform and report problems.",
+  "publisher": "QA Runbook",
+  "website": "https://qarunbook.com/",
+  "repository": "https://github.com/Ifeanyiejindu/qarunbook",
+  "url": "https://qarunbook.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "QA Runbook API key",
+      "hint": "From Connect your AI on qarunbook.com. The token is yours, not the workspace's: it acts as you, with your role.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Shared app-testing runbook: read the plan, record results per platform, raise and fix issues."
+}

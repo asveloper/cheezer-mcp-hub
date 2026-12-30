@@ -1,0 +1,11 @@
+{
+  "name": "Peplink InControl",
+  "description": "Look after the routers and networks of your company in Peplink's InControl.",
+  "publisher": "Peplink",
+  "website": "https://peplink.com/",
+  "url": "https://mcp.ic.peplink.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

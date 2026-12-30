@@ -1,0 +1,11 @@
+{
+  "name": "Dandex",
+  "description": "Look up Danish companies: accounts, credit checks and ownership.",
+  "publisher": "Dandex",
+  "website": "https://dandex.ai/",
+  "url": "https://dandex.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Dandex. Danish Company Data: search, financials, credit checks, business signals and ownership networks."
+}

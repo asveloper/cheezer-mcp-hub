@@ -1,0 +1,11 @@
+{
+  "name": "Rencore",
+  "description": "See who and what can reach the data in your Microsoft 365 and fix risks in Rencore.",
+  "publisher": "Rencore",
+  "website": "https://rencore.com/",
+  "url": "https://mcp.rencore.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

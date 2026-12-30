@@ -1,0 +1,10 @@
+{
+  "name": "Invoice Converter",
+  "description": "Turn PDF bills into e-invoices by the German rules (XRechnung, ZUGFeRD) or in UBL.",
+  "publisher": "invoice-converter.com",
+  "website": "https://invoice-converter.com/",
+  "url": "https://mcp.invoice-converter.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

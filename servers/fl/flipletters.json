@@ -1,0 +1,10 @@
+{
+  "name": "FlipLetters",
+  "description": "Turn a text into the video of an old departure board, with its sound.",
+  "publisher": "FlipLetters",
+  "website": "https://flipletters.com/",
+  "url": "https://app.flipletters.com/mcp/v1",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

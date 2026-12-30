@@ -1,0 +1,11 @@
+{
+  "name": "Amendment",
+  "description": "Federal and 50-state bills, U.S. Code, CFR and Constitution, plus who lobbies on federal bills.",
+  "publisher": "withgovernance",
+  "website": "https://amendment.app/data",
+  "repository": "https://github.com/withgovernance/amendment-mcp",
+  "url": "https://mcp.amendment.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

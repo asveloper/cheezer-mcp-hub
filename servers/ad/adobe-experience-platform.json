@@ -1,0 +1,11 @@
+{
+  "name": "Adobe Experience Platform",
+  "description": "Ask about audiences, campaigns and customer data in Adobe's marketing products.",
+  "publisher": "Adobe",
+  "website": "https://business.adobe.com/",
+  "url": "https://aep-ai-ama.adobe.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

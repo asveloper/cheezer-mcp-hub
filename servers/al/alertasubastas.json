@@ -1,0 +1,12 @@
+{
+  "name": "AlertaSubastas",
+  "description": "Search public auctions in Spain with full records of what is for sale.",
+  "publisher": "AlertaSubastas",
+  "website": "https://alertasubastas.com/",
+  "repository": "https://github.com/alertasubastas/alertasubastas-claude-plugin",
+  "url": "https://alertasubastas.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "AlertaSubastas. Search Spain's public auctions (BOE, Social Security, tax agency, notaries) with full asset records."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Testkube",
+  "description": "Run your software tests in Testkube, see why one failed and compare earlier runs.",
+  "publisher": "Testkube",
+  "website": "https://testkube.io/",
+  "url": "https://api.testkube.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

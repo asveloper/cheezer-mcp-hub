@@ -1,0 +1,11 @@
+{
+  "name": "WPBueno",
+  "description": "Manage your WordPress sites from any assistant: health, SEO, uptime and edits with live previews.",
+  "publisher": "theappchefs",
+  "website": "https://app.wpbueno.com/",
+  "repository": "https://github.com/theappchefs/wpbueno-mcp",
+  "url": "https://app.wpbueno.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

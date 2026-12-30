@@ -1,0 +1,23 @@
+{
+  "name": "Ujeebu",
+  "description": "Fetch web pages, articles and Google results as clean data with Ujeebu.",
+  "publisher": "Ujeebu",
+  "website": "https://ujeebu.com/",
+  "url": "https://mcp.ujeebu.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Ujeebu API key",
+      "hint": "Without a key only ujeebu_signup and ujeebu_signup_status work (an agent can create an account and get a key)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Ujeebu. Web scraping, Google SERP, Markdown and ChatGPT/Gemini answers as typed tools for AI agents."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wepy",
+  "description": "Read-only workspace context. Requires an approved Wepy account and a compatible client.",
+  "publisher": "hostkicker-dev",
+  "website": "https://www.wepy.ai/",
+  "repository": "https://github.com/hostkicker-dev/wepy-mcp",
+  "url": "https://api.wepy.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Carta",
+  "description": "Look up who owns which share of a company, fund holdings and investor records in Carta.",
+  "publisher": "Carta",
+  "website": "https://carta.com/",
+  "url": "https://mcp.app.carta.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

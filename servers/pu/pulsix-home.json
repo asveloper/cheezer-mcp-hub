@@ -1,0 +1,11 @@
+{
+  "name": "Pulsix Home",
+  "description": "Look up the warranties, appliances, repairs and electricity use of your home in Pulsix Home.",
+  "publisher": "Pulsix Home",
+  "website": "https://pulsixhome.ai/docs",
+  "url": "https://pulsixhome.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pulsix Home. Find home warranties, appliance models, repair history and energy use in homeowner-approved records."
+}

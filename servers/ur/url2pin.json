@@ -1,0 +1,12 @@
+{
+  "name": "URL2Pin",
+  "description": "Turn links to products and articles into Pinterest pins and schedule them on your boards.",
+  "publisher": "URL2Pin",
+  "website": "https://url2pin.com/",
+  "repository": "https://github.com/url2pin/url2pin-mcp",
+  "url": "https://mcp.url2pin.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "URL2Pin. Turn product and blog links into Pinterest pins, pick the right boards and schedule them."
+}

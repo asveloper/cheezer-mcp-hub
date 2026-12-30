@@ -1,0 +1,11 @@
+{
+  "name": "Timefire",
+  "description": "Timefire's public record of AI stock forecasts: graded books, track record and proof.",
+  "publisher": "Timefire",
+  "website": "https://timefire.ai/",
+  "repository": "https://github.com/timefire-ai/timefire-plugin",
+  "url": "https://api.timefire.ai/mcp/",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 1
+}

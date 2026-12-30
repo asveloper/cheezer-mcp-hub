@@ -1,0 +1,13 @@
+{
+  "name": "Evaboot",
+  "description": "Export leads from LinkedIn Sales Navigator and find their work emails.",
+  "publisher": "Evaboot",
+  "website": "https://evaboot.com/",
+  "repository": "https://github.com/evaboot-team/evaboot-mcp",
+  "url": "https://mcp.evaboot.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Evaboot. Extract LinkedIn Sales Navigator leads and find or validate their professional emails."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Sorgera E-Invoicing Compliance",
+  "description": "Validate Peppol BIS, 7 PINT, ZUGFeRD, Factur-X & KSeF FA(3) invoices and render Hybrid PDF/A-3B.",
+  "publisher": "cannmatik",
+  "website": "https://services.sorgera.com/docs/agents",
+  "repository": "https://github.com/cannmatik/sorgera-agent-plugins",
+  "url": "https://services.sorgera.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "sorgera_api_token",
+      "label": "Sorgera API token",
+      "hint": "For public lookup/rates/changelog. Required for validation, PDF/A-3B rendering (render_invoice_pdf), conversion, and credit balance. Create one at services.sorgera.com/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

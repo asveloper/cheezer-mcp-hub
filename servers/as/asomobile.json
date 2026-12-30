@@ -1,0 +1,24 @@
+{
+  "name": "ASOMobile",
+  "description": "See which words apps rank for in the App Store and Google Play, and what users write.",
+  "publisher": "ASOMobile",
+  "website": "https://api.asomobile.net/",
+  "url": "https://mcp.asomobile.net/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ASOMobile API key",
+      "hint": "From app.asomobile.net/api-dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ASOMobile. App Store & Google Play ASO data: keywords, app indexing, competitors, top charts, reviews, ASA."
+}

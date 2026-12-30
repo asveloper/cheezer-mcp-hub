@@ -1,0 +1,11 @@
+{
+  "name": "IntentHound",
+  "description": "Find people in Facebook groups, on Reddit and X who ask for what you sell, with reply drafts.",
+  "publisher": "IntentHound",
+  "website": "https://getintenthound.com/",
+  "url": "https://app.getintenthound.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "IntentHound. Buying-intent lead monitoring for Facebook groups, Reddit, and X with AI scoring and reply drafts."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "DMARC Examiner",
+  "description": "Read the DMARC reports on your domains and see which senders fail, in DMARC Examiner.",
+  "publisher": "DMARC Examiner",
+  "website": "https://dmarc-examiner.com/",
+  "repository": "https://github.com/dmarc-examiner/mcp",
+  "url": "https://mcp.dmarc-examiner.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Read your own DMARC aggregate and forensic reports: sources, alignment, alerts, CSV export."
+}

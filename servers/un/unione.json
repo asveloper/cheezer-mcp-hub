@@ -1,0 +1,11 @@
+{
+  "name": "UniOne",
+  "description": "Send transactional email and manage domains, templates and webhooks in UniOne.",
+  "publisher": "unione-repo",
+  "website": "https://unione.io/",
+  "repository": "https://github.com/unione-repo/unione-skills",
+  "url": "https://mcp.unione.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

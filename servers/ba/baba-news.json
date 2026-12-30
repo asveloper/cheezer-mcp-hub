@@ -1,0 +1,23 @@
+{
+  "name": "baba News",
+  "description": "Read Israeli news in Hebrew and English and compare how sources cover it.",
+  "publisher": "baba",
+  "website": "https://news.itsbaba.com/developers",
+  "repository": "https://github.com/isaachorowitz/baba-news-api",
+  "url": "https://news.itsbaba.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "baba News API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "baba News by baba Hebrew. Israeli news in Hebrew and English: stories, sources, comparisons, coverage gaps, people and trends."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ContentIn for Agents",
+  "description": "Your LinkedIn voice, material, best posts and ICP-scored leads. You confirm posts.",
+  "publisher": "Kinzi",
+  "website": "https://contentin.io/linkedin-for-ai-agents/",
+  "repository": "https://github.com/Kinzi/contentin-agent-skills",
+  "url": "https://mcp.contentin.io/mcp-server",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Payment Intelligence",
+  "description": "Explain, clean and check ISO 20022 payment messages, IBANs, BICs and LEIs.",
+  "publisher": "Raafet57",
+  "repository": "https://github.com/Raafet57/Payment-intelligence-Plugin",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 37,
+  "excludeTools": ["lookup_reference_data"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Raafet57/Payment-intelligence-Plugin",
+      "commit": "da7202c390503c2877b0919d50e41bdbc7cc7ecf",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["server/runtime/index.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 1429504
+  },
+  "tools": [
+    {
+      "name": "validate_iban",
+      "title": "Validate IBAN",
+      "description": "Validate an IBAN offline against the bundled SWIFT IBAN Registry snapshot: country, length, BBAN structure and MOD-97 check digits. Does not confirm the account exists.",
+      "readOnly": true
+    },
+    {
+      "name": "validate_lei",
+      "title": "Validate LEI",
+      "description": "Validate a Legal Entity Identifier offline (ISO 17442): 20 characters and the ISO 7064 MOD 97-10 check digits, with the check digits the first 18 characters call for when they don't match. Does not…",
+      "readOnly": true
+    },
+    {
+      "name": "build_iban",
+      "title": "Build IBAN",
+      "description": "Build an IBAN from its BBAN fields and compute the MOD-97 check digits. Call without fields first to get the country's field template.",
+      "readOnly": true
+    },
+    {
+      "name": "check_bic",
+      "title": "Check BIC syntax",
+      "description": "ISO 9362 BIC syntax and ISO 3166 country-code checks. No bank directory is bundled. With reference_path (or the PAYMENT_INTELLIGENCE_REFERENCE_PATH setting), also looks the BIC up in the user's own…",
+      "readOnly": true
+    },
+    {
+      "name": "explain_payment_message",
+      "title": "Explain payment message",
+      "description": "Explain an ISO 20022 payment message. pacs.008, pacs.009 and camt.053 get a plain-language narrative; pacs.002, pacs.004, camt.052 and camt.054 get a structured field projection. Case messages…",
+      "readOnly": true
+    },
+    {
+      "name": "scrub_payment_message",
+      "title": "Scrub payment message",
+      "description": "Replace names, IBANs, account ids, UETRs and references in a pacs/camt message with consistent pseudonyms. With path + output_path, writes the scrubbed copy to disk and returns only masked…"
+    },
+    {
+      "name": "check_cbpr_readiness",
+      "title": "Check CBPR+ readiness",
+      "description": "Local CBPR+ readiness check: AppHdr/Document namespaces, schema-profile coverage, UETR, BIC and IBAN syntax, LEI check digits, and SR2025 usage rules for BizSvc per message and variant, AppHdr…",
+      "readOnly": true
+    },
+    {
+      "name": "analyze_payment_lifecycle",
+      "title": "Analyze payment lifecycle",
+      "description": "Group a set of ACK/NACK, pacs and camt files by shared identifiers (UETR, EndToEndId, TxId) into threads with a timeline and warnings. Case messages (camt.026, camt.027, camt.028, camt.029, camt.056…",
+      "readOnly": true
+    },
+    {
+      "name": "validate_ssi_file",
+      "title": "Validate SSI file",
+      "description": "Validate a standing settlement instruction (SSI) file: a SWIFTRef SSI Plus V3 extract or a CSV/TSV export. Checks BIC, ISO country, ISO 4217 currency and SSI asset-category formats, required fields…",
+      "readOnly": true
+    },
+    {
+      "name": "check_payment_against_ssi",
+      "title": "Check payment against SSI file",
+      "description": "Check that a payment pays the beneficiary institution through the correspondent and account in the user's own SSI file. Reads the route from a pacs.008 (creditor agent, last intermediary…",
+      "readOnly": true
+    },
+    {
+      "name": "decode_reason_code",
+      "title": "Decode status or reason code",
+      "description": "Explain an ISO 20022 status or reason code such as RJCT, AC01 or MD07: curated notes for common codes, the Swift Tracker and case status codes, and the definitions from the ISO External Code Sets…",
+      "readOnly": true
+    }
+  ]
+}

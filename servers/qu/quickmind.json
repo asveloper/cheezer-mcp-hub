@@ -1,0 +1,11 @@
+{
+  "name": "QuickMind",
+  "description": "Look up your dictations and meeting notes from QuickMind. It only reads.",
+  "publisher": "QuickMind",
+  "website": "https://tryquickmind.com/",
+  "url": "https://api.tryquickmind.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "meeting notes, transcription"
+}

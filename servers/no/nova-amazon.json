@@ -1,0 +1,11 @@
+{
+  "name": "Nova Amazon",
+  "description": "Amazon Seller Central, Vendor Central, Ads and DSP data, profit-ready and more.",
+  "publisher": "nova-data-analytics",
+  "website": "https://novadata.io/",
+  "repository": "https://github.com/nova-data-analytics/nova-amazon-mcp",
+  "url": "https://mcp.novadata.io/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 1
+}

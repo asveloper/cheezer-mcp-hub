@@ -1,0 +1,11 @@
+{
+  "name": "DeepIP",
+  "description": "Search patents, file histories and litigation for patent work in DeepIP.",
+  "publisher": "DeepIP",
+  "website": "https://www.deepip.ai/",
+  "url": "https://app.deepip.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Enad",
+  "description": "Look up the product data, texts and pictures of your brand in Enad.",
+  "publisher": "Enad",
+  "website": "https://enad.io/",
+  "url": "https://mcp.enad.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Cycloid",
+  "description": "Look into your projects, pipelines and ready-made cloud setups on the platform Cycloid.",
+  "publisher": "Cycloid",
+  "website": "https://cycloid.io/",
+  "repository": "https://github.com/cycloidio/cycloid-mcp-server",
+  "url": "https://mcp.cycloid.io/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Cycloid API key",
+      "hint": "API key for authentication.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-CY-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "An MCP server that let you interact with Cycloid.io Internal Development Portal and Platform"
+}

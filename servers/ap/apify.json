@@ -1,0 +1,25 @@
+{
+  "name": "Apify",
+  "description": "Collect data from any website with thousands of ready-made scrapers and automations on Apify.",
+  "publisher": "Apify",
+  "website": "https://apify.com/",
+  "url": "https://mcp.apify.com",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Apify API token",
+      "hint": "In the Apify Console under Settings, API & Integrations.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["apify"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Apify. Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store"
+}

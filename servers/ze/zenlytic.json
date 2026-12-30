@@ -1,0 +1,11 @@
+{
+  "name": "Zenlytic",
+  "description": "Ask questions about the data of your company in Zenlytic.",
+  "publisher": "Zenlytic",
+  "website": "https://zenlytic.com/",
+  "url": "https://mcp.zenlytic.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

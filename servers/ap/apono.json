@@ -1,0 +1,11 @@
+{
+  "name": "Apono",
+  "description": "Give people access to cloud servers and databases only for as long as they need it, with Apono.",
+  "publisher": "1Password",
+  "website": "https://apono.io/",
+  "url": "https://mcp.apono.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

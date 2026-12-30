@@ -1,0 +1,146 @@
+{
+  "name": "Deliberation",
+  "description": "Get a second opinion from Gemini, Grok and models on OpenRouter and compare their verdicts.",
+  "publisher": "Anton Babenko",
+  "repository": "https://github.com/antonbabenko/deliberation",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "gemini_api_key",
+      "label": "Gemini API key",
+      "hint": "At aistudio.google.com. One of the three keys is enough.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GEMINI_API_KEY"
+    },
+    {
+      "id": "xai_api_key",
+      "label": "xAI API key",
+      "hint": "For Grok. At console.x.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "XAI_API_KEY"
+    },
+    {
+      "id": "openrouter_api_key",
+      "label": "OpenRouter API key",
+      "hint": "At openrouter.ai/keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "OPENROUTER_API_KEY"
+    }
+  ],
+  "stars": 198,
+  "excludeTools": ["ask-gpt", "codex-login", "session-get", "session-revisit", "session-annotate", "analyze"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "antonbabenko/deliberation",
+      "commit": "3e67e93085a01fb998e0c5f27e87ed95b4cf211c",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["server/mcp/index.js"],
+    "env": {},
+    "lives": true,
+    "bytes": 8196096
+  },
+  "tools": [
+    {
+      "name": "ask-all",
+      "description": "Fan out one question to GPT, Gemini, Grok, and any configured OpenRouter models in parallel for independent second opinions, then return all results (advisory, no cross-contamination). Pass expert to…",
+      "readOnly": true
+    },
+    {
+      "name": "consensus",
+      "description": "Run the FULL multi-round consensus convergence loop server-side with a provider arbiter (blind pass + peer fan-out -> adjudicate -> revise) and return the converged verdict. Default depth is…",
+      "readOnly": true
+    },
+    {
+      "name": "consensus-step",
+      "description": "Client-driven consensus loop where YOU (the host model) are the arbiter, one action per call: init (returns sessionId + blind prompt) -> record_blind (your pre-commit verdict) -> dispatch_peers…"
+    },
+    {
+      "name": "panel",
+      "description": "Return the names of the providers ask-all WOULD dispatch for the current config + expert (enabled built-ins + eligible OpenRouter aliases, fanout cap applied), WITHOUT calling them. Use this to…",
+      "readOnly": true
+    },
+    {
+      "name": "ask-one",
+      "description": "Second opinion from ONE named provider in the active panel (e.g. codex, gemini, grok, openrouter: - get the names from panel). Issue N in parallel (one per panel name) so each renders independently…",
+      "readOnly": true
+    },
+    {
+      "name": "ping-models",
+      "description": "Send one tiny prompt (reply \"pong\") to every model that takes part in ask-all or consensus: the enabled built-ins and every model record with askAll or consensus on, whatever its experts list and…",
+      "readOnly": true
+    },
+    {
+      "name": "doctor",
+      "description": "Health check for this deliberation install: config validity (config/config.schema.json), provider CLIs and keys (codex, agy, XAI_API_KEY, OpenRouter key, local providers), sessions/debug flags, the…",
+      "readOnly": true
+    },
+    {
+      "name": "ask-gemini",
+      "description": "Single-provider second opinion via gemini (advisory, single-shot). Pass expert to apply one of the expert personas. Calls the external gemini provider (via the Gemini CLI; rate limits apply) and…",
+      "readOnly": true
+    },
+    {
+      "name": "ask-grok",
+      "description": "Single-provider second opinion via grok (advisory, single-shot). Pass expert to apply one of the expert personas. Calls the external grok provider (needs XAI_API_KEY; rate limits apply) and returns a…",
+      "readOnly": true
+    },
+    {
+      "name": "ask-openrouter",
+      "description": "Single-provider second opinion via openrouter (advisory, single-shot). Pass expert to apply one of the expert personas. Calls the external openrouter provider (needs the OpenRouter API key env; rate…",
+      "readOnly": true
+    },
+    {
+      "name": "architect",
+      "description": "Software architect for system design, tradeoff analysis, and complex decisions. Use for architecture, API/schema design, multi-service interactions, or when a fix has failed twice and needs a fresh…",
+      "readOnly": true
+    },
+    {
+      "name": "plan-reviewer",
+      "description": "Work-plan reviewer that verifies a plan is executable before anyone builds. Use to validate an implementation plan for clarity, completeness, and gaps before starting significant work. Fans out to…",
+      "readOnly": true
+    },
+    {
+      "name": "scope-analyst",
+      "description": "Pre-planning consultant that catches ambiguities, hidden requirements, and pitfalls before planning begins. Use when a request is vague or could be interpreted multiple ways. Fans out to the…",
+      "readOnly": true
+    },
+    {
+      "name": "code-reviewer",
+      "description": "Senior engineer doing code review for bugs, security holes, and maintainability - not style nitpicks. Use to review a diff or file before merging. Fans out to the configured provider panel with this…",
+      "readOnly": true
+    },
+    {
+      "name": "security-analyst",
+      "description": "Security engineer for threat modeling and vulnerability assessment. Use for auth/authorization changes, untrusted input handling, new endpoints, or a focused security audit. Fans out to the…",
+      "readOnly": true
+    },
+    {
+      "name": "researcher",
+      "description": "Research specialist for external libraries, frameworks, APIs, and open-source code. Use for 'how do I use X', best-practice, or 'why does this dependency behave this way' questions, with evidence and…",
+      "readOnly": true
+    },
+    {
+      "name": "debugger",
+      "description": "Debugging specialist that produces ranked root-cause hypotheses and the smallest safe fix from a bug report, logs, and code - or says honestly that the evidence shows no bug. Use for crashes, failing…",
+      "readOnly": true
+    },
+    {
+      "name": "writing-editor",
+      "description": "Line editor for prose - posts, articles, promo copy, landing pages, READMEs. Checks that the opening tells its reader what it is and who it is for, flags machine-sounding patterns and returns line…",
+      "readOnly": true
+    }
+  ]
+}

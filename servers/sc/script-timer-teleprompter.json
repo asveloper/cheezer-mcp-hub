@@ -1,0 +1,10 @@
+{
+  "name": "Script Timer Teleprompter",
+  "description": "Estimate your script's read time per section against a target, then read it on an in-chat teleprompter at that same adjustable pace.",
+  "publisher": "FindAgent",
+  "repository": "https://github.com/FindAgent/gemini-script-timer-teleprompter",
+  "url": "https://mcp.findagent.cloud/agents/script-timer-teleprompter",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

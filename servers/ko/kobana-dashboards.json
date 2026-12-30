@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Dashboards",
+  "description": "Portal users, team and organization of Kobana Magic Dashboard customer portals.",
+  "publisher": "universokobana",
+  "website": "https://docs.dashboards.kobana.com.br/",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://mcp.dashboards.kobana.com.br",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

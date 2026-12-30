@@ -1,0 +1,11 @@
+{
+  "name": "Gig Logistics by Nova (CIVAI)",
+  "description": "Track your Gig Logistics parcels and shipments.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-bgpt-giglogistics-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-bgpt-giglogistics",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

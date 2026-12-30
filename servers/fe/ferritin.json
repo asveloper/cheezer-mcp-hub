@@ -1,0 +1,12 @@
+{
+  "name": "Ferritin",
+  "description": "Read the docs of Rust's standard library and of any crate on crates.io.",
+  "publisher": "Ferritin",
+  "website": "https://ferritin.rs/",
+  "repository": "https://github.com/jbr/ferritin",
+  "url": "https://ferritin.rs/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Ferritin — Rust documentation. Search and read Rust documentation for the standard library and any crate on crates.io"
+}

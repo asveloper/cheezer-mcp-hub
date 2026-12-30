@@ -1,0 +1,11 @@
+{
+  "name": "Sunsama",
+  "description": "Plan your day with the tasks and the calendar of your Sunsama account.",
+  "publisher": "Sunsama",
+  "website": "https://sunsama.com/",
+  "url": "https://api.sunsama.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rent Manager",
+  "description": "Look up the homes, tenants and payments you manage in Rent Manager.",
+  "publisher": "London Computer Systems",
+  "website": "https://rentmanager.com/",
+  "url": "https://mcp.rentmanager.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

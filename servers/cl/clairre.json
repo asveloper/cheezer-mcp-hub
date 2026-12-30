@@ -1,0 +1,10 @@
+{
+  "name": "ClairRE",
+  "description": "Search more than 10,000 agent skills for finance, HR, legal, sales and operations.",
+  "publisher": "drchinp",
+  "repository": "https://github.com/drchinp/clairre-gemini",
+  "url": "https://app.clairre.io/api/v1/connector",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

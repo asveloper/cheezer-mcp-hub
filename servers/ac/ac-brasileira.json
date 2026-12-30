@@ -1,0 +1,10 @@
+{
+  "name": "AC Brasileira",
+  "description": "Look after your digital certificates from AC Brasileira in Brazil.",
+  "publisher": "AC Brasileira",
+  "website": "https://acbrasileira.com.br/",
+  "url": "https://mcp.acbrasileira.com.br/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

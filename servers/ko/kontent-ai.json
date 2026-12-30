@@ -1,0 +1,22 @@
+{
+  "name": "Kontent.ai",
+  "description": "Manage content, content types and workflows in Kontent.ai.",
+  "publisher": "Kontent.ai",
+  "website": "https://kontent.ai/",
+  "url": "https://manage-mcp.kontent.ai/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Kontent.ai API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Kontent.ai MCP server. Hosted Kontent.ai MCP server to manage content, types, taxonomies, and workflows"
+}

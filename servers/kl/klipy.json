@@ -1,0 +1,13 @@
+{
+  "name": "Klipy",
+  "description": "Let Klipy keep your CRM up to date from your talks with customers and write to them again.",
+  "publisher": "Klipy",
+  "website": "https://klipy.ai/",
+  "repository": "https://github.com/klipyai/poc-nextjs-nylas",
+  "url": "https://api.klipy.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AI CRO for Agencies and MSPs: full automatic CRM; multichannel tracking; draft follow-ups."
+}

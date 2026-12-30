@@ -1,0 +1,12 @@
+{
+  "name": "Chirp Home Automation",
+  "description": "See what the sensors of your Chirp smart home report, add new ones and run automations.",
+  "publisher": "Chirp Wireless",
+  "website": "https://chirpwireless.io/",
+  "repository": "https://github.com/chirpwireless/chirp-mcp",
+  "url": "https://mcp-auth.chirpwireless.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Chirp Home Automation. Check, add and control the smart home sensors and automations in your own Chirp home."
+}

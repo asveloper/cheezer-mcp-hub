@@ -1,0 +1,10 @@
+{
+  "name": "Picsio",
+  "description": "Connect to your Pics.io digital asset library. Browse and search collections, find assets with rich filters — keywords, people, ratings, color labels, file types, dates — read full metadata, and pull safe previews.",
+  "publisher": "TopTechPhoto",
+  "repository": "https://github.com/TopTechPhoto/picsio-mcp-plugin",
+  "url": "https://mcp.pics.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 7
+}

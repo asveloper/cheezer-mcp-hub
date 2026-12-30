@@ -1,0 +1,13 @@
+{
+  "name": "GlockApps",
+  "description": "Test whether your emails land in the inbox of Gmail, Outlook and others.",
+  "publisher": "GlockApps",
+  "website": "https://glockapps.com/",
+  "repository": "https://github.com/glocksoftware/glockapps-mcp",
+  "url": "https://api.glockapps.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "GlockApps — Inbox Placement Testing. Inbox placement tests across Gmail, Outlook, Yahoo and 30+ providers."
+}

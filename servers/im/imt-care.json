@@ -1,0 +1,10 @@
+{
+  "name": "IMT Care",
+  "description": "Look up companies and their insurance benefits as a broker in IMT Care. It only reads.",
+  "publisher": "IMT Care",
+  "website": "https://imt.care/",
+  "url": "https://mcp.imt.care/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

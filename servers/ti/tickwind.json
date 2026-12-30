@@ -1,0 +1,11 @@
+{
+  "name": "Tickwind",
+  "description": "Follow insider trades, 13F, options flow and buybacks on the U.S. market.",
+  "publisher": "Tickwind",
+  "website": "https://www.tickwind.com/",
+  "url": "https://api.tickwind.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Tickwind US Market Boards. No-API-key US market boards from SEC, Cboe, FINRA and CFTC: options flow, insiders, 13F, buybacks"
+}

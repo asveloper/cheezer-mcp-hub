@@ -1,0 +1,11 @@
+{
+  "name": "Wathba",
+  "description": "Saudi payments, OTP and domains for AI coding agents.",
+  "publisher": "Wathba",
+  "website": "https://platform.wathba.sa/",
+  "repository": "https://github.com/wathba-org/wathba-plugin",
+  "url": "https://api.wathba.sa/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

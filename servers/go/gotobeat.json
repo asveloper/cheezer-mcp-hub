@@ -1,0 +1,11 @@
+{
+  "name": "Gotobeat",
+  "description": "Find tickets for concerts and live events in the UK and Europe on Gotobeat.",
+  "publisher": "Gotobeat",
+  "website": "https://gotobeat.com/",
+  "url": "https://mcp.gotobeat.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

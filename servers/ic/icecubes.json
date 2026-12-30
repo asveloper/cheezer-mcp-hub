@@ -1,0 +1,11 @@
+{
+  "name": "IceCubes",
+  "description": "Botless meeting notes: search Meet, Zoom and Teams transcripts, summaries and action items.",
+  "publisher": "manuaws2026-maker",
+  "website": "https://icecubes.app/docs/integrations/other-ai-tools",
+  "repository": "https://github.com/manuaws2026-maker/IceCubesClaudePlugin",
+  "url": "https://icecubes.app/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

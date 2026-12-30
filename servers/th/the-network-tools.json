@@ -1,0 +1,10 @@
+{
+  "name": "The Network Tools",
+  "description": "Look up DNS records, certificates, owners and blacklists of a domain or IP address.",
+  "publisher": "The Network Tools",
+  "website": "https://thenetworktools.com/",
+  "url": "https://thenetworktools.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

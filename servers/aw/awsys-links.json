@@ -1,0 +1,10 @@
+{
+  "name": "AWSYS Links",
+  "description": "Short links, QR codes and click stats for your AWSYS.CO account. Sign in with OAuth.",
+  "publisher": "AlphaWaveSystems",
+  "repository": "https://github.com/AlphaWaveSystems/awsys-ai-plugins",
+  "url": "https://awsys.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

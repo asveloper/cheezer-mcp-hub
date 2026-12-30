@@ -1,0 +1,10 @@
+{
+  "name": "SpeakApp",
+  "description": "Find the voice notes, recordings and transcripts you made with SpeakApp.",
+  "publisher": "SpeakApp",
+  "website": "https://speakapp.com/",
+  "url": "https://mcp.speakapp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

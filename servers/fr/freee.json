@@ -1,0 +1,11 @@
+{
+  "name": "freee",
+  "description": "Draft bookings, register data and analyze accounts in freee, the Japanese accounting service.",
+  "publisher": "freee",
+  "website": "https://corp.freee.co.jp/",
+  "url": "https://mcp.freee.co.jp/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

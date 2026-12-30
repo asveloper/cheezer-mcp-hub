@@ -1,0 +1,12 @@
+{
+  "name": "Zendesk",
+  "description": "Search, sort, update and report on support tickets in Zendesk.",
+  "publisher": "Zendesk",
+  "website": "https://support.zendesk.com/",
+  "url": "https://mcp.zendesk.com/integrations/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "helpdesk, help desk, customer support"
+}

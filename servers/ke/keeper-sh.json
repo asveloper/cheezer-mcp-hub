@@ -1,0 +1,12 @@
+{
+  "name": "Keeper.sh",
+  "description": "See and book events and find free time across your Google, Outlook and iCloud calendars.",
+  "publisher": "Keeper.sh",
+  "website": "https://www.keeper.sh/",
+  "repository": "https://github.com/ridafkih/keeper.sh",
+  "url": "https://www.keeper.sh/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Keeper.sh. Keeper.sh calendar sync: read and book events, RSVP and find free time across synced calendars."
+}

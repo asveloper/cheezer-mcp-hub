@@ -1,0 +1,10 @@
+{
+  "name": "OpenLegi",
+  "description": "Search French and EU laws, tax rules and company notices, each answer with its source.",
+  "publisher": "OpenLegi",
+  "website": "https://openlegi.fr/",
+  "url": "https://mcp.openlegi.fr/legifrance/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

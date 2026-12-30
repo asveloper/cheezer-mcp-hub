@@ -1,0 +1,24 @@
+{
+  "name": "ChartQuery",
+  "description": "Draw charts, diagrams, QR codes, barcodes and printer labels as pictures.",
+  "publisher": "ChartQuery",
+  "website": "https://chartquery.com/",
+  "url": "https://mcp.chartquery.com/",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ChartQuery API key",
+      "hint": "ChartQuery API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["chartquery"],
+  "reviewed": true,
+  "searchText": "ChartQuery. Generate chart images, diagrams, barcodes, QR codes and thermal labels on demand. PNG, SVG or PDF o…"
+}

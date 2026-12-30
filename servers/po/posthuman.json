@@ -1,0 +1,11 @@
+{
+  "name": "Posthuman",
+  "description": "Social media scheduler your AI assistant runs: plan, schedule, edit and track posts on one calendar.",
+  "publisher": "justposthuman",
+  "website": "https://justposthuman.com/",
+  "repository": "https://github.com/justposthuman/posthuman-plugin",
+  "url": "https://justposthuman.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Solana Name Service",
+  "description": "Check whether a .sol name is free on Solana and see the names and records of a wallet.",
+  "publisher": "SNS",
+  "website": "https://sns.id/",
+  "url": "https://mcp.sns.id/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

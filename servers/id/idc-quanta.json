@@ -1,0 +1,11 @@
+{
+  "name": "IDC Quanta",
+  "description": "Search IDC's research and forecasts on the technology market, with sources cited.",
+  "publisher": "IDC",
+  "website": "https://www.idc.com/",
+  "url": "https://mcp.idc.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

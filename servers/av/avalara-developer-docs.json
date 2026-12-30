@@ -1,0 +1,13 @@
+{
+  "name": "Avalara Developer Docs",
+  "description": "Look up how to work out sales tax in your software with the APIs of Avalara.",
+  "publisher": "Avalara",
+  "website": "https://developer.avalara.com/",
+  "repository": "https://github.com/avadev/mcp",
+  "url": "https://mcp.avalara.com/docs",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Avalara Developer Documentation. Provides access to Avalara developer documentation, integration guides, and code examples"
+}

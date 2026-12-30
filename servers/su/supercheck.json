@@ -1,0 +1,12 @@
+{
+  "name": "Supercheck",
+  "description": "Look at the tests, monitors and incidents of your website in Supercheck and find the cause.",
+  "publisher": "Supercheck",
+  "website": "https://supercheck.io/",
+  "repository": "https://github.com/supercheck-io/supercheck",
+  "url": "https://app.supercheck.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Supercheck. Tests, runs, monitors and incidents in Supercheck: read status, manage incidents, run AI root cause.. monitoring, observability"
+}

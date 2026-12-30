@@ -1,0 +1,11 @@
+{
+  "name": "Bump.sh",
+  "description": "Look up the API documentation published on Bump.sh and what changed in it.",
+  "publisher": "Bump.sh",
+  "website": "https://bump.sh/",
+  "url": "https://bump.sh/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

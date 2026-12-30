@@ -1,0 +1,11 @@
+{
+  "name": "AutoAgency (AutoAgencia)",
+  "description": "Your whole business, run by AI: CRM, ads, WhatsApp conversations, invoices and approvals.",
+  "publisher": "Shietnar",
+  "website": "https://autoagencia.io/developers",
+  "repository": "https://github.com/Shietnar/autoagencia-mcp",
+  "url": "https://autoagencia.io/api/public/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

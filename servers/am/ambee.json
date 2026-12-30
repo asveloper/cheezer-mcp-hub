@@ -1,0 +1,21 @@
+{
+  "name": "Ambee",
+  "description": "See pollen, air quality and weather now and for the next two days with Ambee.",
+  "publisher": "Ambee",
+  "website": "https://ambeedata.com/",
+  "url": "https://api-mcp-server.ambeedata.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Ambee API key",
+      "hint": "In the Ambee API dashboard (api-dashboard.getambee.com).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

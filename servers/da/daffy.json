@@ -1,0 +1,11 @@
+{
+  "name": "Daffy",
+  "description": "Check your Daffy giving fund, your past donations and the charities behind them.",
+  "publisher": "Daffy",
+  "website": "https://www.daffy.org/",
+  "url": "https://public.daffy.org/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

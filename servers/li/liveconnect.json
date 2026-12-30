@@ -1,0 +1,10 @@
+{
+  "name": "LiveConnect",
+  "description": "Answer customers from WhatsApp, Instagram and your website in one inbox in LiveConnect.",
+  "publisher": "LiveConnect",
+  "website": "https://liveconnect.chat/",
+  "url": "https://mcp.liveconnect.chat/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

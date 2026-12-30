@@ -1,0 +1,11 @@
+{
+  "name": "InfiniteWatch",
+  "description": "Analyze customer conversations, find trends and compare channels in InfiniteWatch.",
+  "publisher": "InfiniteWatch",
+  "website": "https://app.infinitewatch.ai/",
+  "url": "https://mcp.infinitewatch.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "helpdesk, help desk, customer support"
+}

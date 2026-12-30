@@ -1,0 +1,11 @@
+{
+  "name": "FinKeel",
+  "description": "Read-only FinKeel totals: income, expenses, net cash flow; receipt coverage for Business.",
+  "publisher": "arctave",
+  "website": "https://finkeel.app/help",
+  "repository": "https://github.com/arctave/finkeel-ai",
+  "url": "https://mcp.finkeel.app",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

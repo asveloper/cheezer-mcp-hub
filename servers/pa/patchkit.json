@@ -1,0 +1,10 @@
+{
+  "name": "PatchKit",
+  "description": "Put new versions of your PC game online and look after its launcher in PatchKit.",
+  "publisher": "PatchKit",
+  "website": "https://patchkit.net/",
+  "url": "https://mcp.patchkit.net/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

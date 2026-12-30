@@ -1,0 +1,23 @@
+{
+  "name": "SciWeave",
+  "description": "Search 300 million scientific works and get answers with their sources in SciWeave.",
+  "publisher": "SciWeave",
+  "website": "https://sciweave.com/",
+  "repository": "https://github.com/desci-labs/sciweave-mcp",
+  "url": "https://mcp.sciweave.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SciWeave API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SciWeave. AI research grounded in 300M scientific works — every citation a verifiable DOI."
+}

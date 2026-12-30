@@ -1,0 +1,10 @@
+{
+  "name": "Xsolla AI Kit",
+  "description": "Xsolla agent skills toolkit — guided workflows from zero to a live game shop: a headless shop you host (payments, catalog, login, webhooks) or, in preview, an unpublished Shop Builder site assembled from a plain-language game description.",
+  "publisher": "xsolla",
+  "repository": "https://github.com/xsolla/xsolla-ai-kit",
+  "url": "https://xsolla.mcp.kapa.ai",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 11
+}

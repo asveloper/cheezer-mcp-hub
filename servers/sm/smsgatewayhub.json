@@ -1,0 +1,12 @@
+{
+  "name": "SMSGatewayHub",
+  "description": "Send SMS, WhatsApp and RCS messages in India and see whether they arrived.",
+  "publisher": "SMSGatewayHub",
+  "website": "https://www.smsgatewayhub.com/",
+  "url": "https://www.smsgatewayhub.com/cpaas/v1/mcp.ashx",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SMSGatewayHub. Send SMS, WhatsApp and RCS in India, check delivery status, templates, sender IDs and balance."
+}

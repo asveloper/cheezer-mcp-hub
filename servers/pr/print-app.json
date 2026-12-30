@@ -1,0 +1,11 @@
+{
+  "name": "Print.App",
+  "description": "Prepare designs that customers of a print shop can edit, with products and prices, in Print.App.",
+  "publisher": "Print.App",
+  "website": "https://print.app/",
+  "url": "https://api.print.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Print.App. Build print design templates, and set up store products, editor options and prices for print shops."
+}

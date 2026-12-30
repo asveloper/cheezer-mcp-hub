@@ -1,0 +1,12 @@
+{
+  "name": "DipScout",
+  "description": "Check the price history of AliExpress products and find real price drops.",
+  "publisher": "DipScout",
+  "website": "https://dipscout.com/",
+  "repository": "https://github.com/czimbr/Ali",
+  "url": "https://dipscout.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "AliExpress price history in USD and real price drops, verified against our own price history."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Kubit",
+  "description": "Ask how people use your product, straight from your data warehouse, in Kubit.",
+  "publisher": "Kubit",
+  "website": "https://docs.kubit.ai/",
+  "repository": "https://github.com/Kubit-AI/mcp-server",
+  "url": "https://mcp.kubit.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Kubit. Bring Kubit into your AI workflow — query your warehouse with natural language"
+}

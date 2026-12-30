@@ -1,0 +1,12 @@
+{
+  "name": "Financial Datasets",
+  "description": "Get financial statements, prices, filings and news of U.S. listed companies.",
+  "publisher": "Financial Datasets",
+  "website": "https://www.financialdatasets.ai/",
+  "url": "https://mcp.financialdatasets.ai",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Financial Datasets. Structured, real-time stock market data for 27,000+ active and delisted U.S. tickers."
+}

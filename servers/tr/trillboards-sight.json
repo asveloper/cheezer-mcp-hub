@@ -1,0 +1,23 @@
+{
+  "name": "Trillboards Sight",
+  "description": "See how long riders would look at your ad, which part they look at and what to change.",
+  "publisher": "Trillboards",
+  "website": "https://trillboards.com/",
+  "url": "https://api.trillboards.com/mcp/sight",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Trillboards Sight API key",
+      "hint": "Leave it out to call register_partner, which returns a sandbox key in one call.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Trillboards Sight. Score an ad's attention: how much riders watch, where they look, what to change."
+}

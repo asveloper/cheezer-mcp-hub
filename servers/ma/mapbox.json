@@ -1,0 +1,12 @@
+{
+  "name": "Mapbox",
+  "description": "Find addresses and places, plan routes, compute travel times and make maps with Mapbox.",
+  "publisher": "Mapbox",
+  "website": "https://www.mapbox.com/",
+  "url": "https://mcp.mapbox.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Geospatial intelligence with Mapbox APIs like geocoding, POI search, directions, isochrones, etc."
+}

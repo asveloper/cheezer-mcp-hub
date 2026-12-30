@@ -1,0 +1,13 @@
+{
+  "name": "Coliving.com",
+  "description": "Find furnished rooms by the month in shared homes.",
+  "publisher": "Coliving.com",
+  "website": "https://mcp.coliving.com/docs",
+  "repository": "https://github.com/colivinggroup/mcp",
+  "url": "https://mcp.coliving.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Coliving. Find furnished monthly rooms in shared homes. Compare prices, amenities, and listing details."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Diffit",
+  "description": "Make reading material and exercises at your students' level from any topic or text.",
+  "publisher": "Diffit",
+  "website": "https://web.diffit.me/",
+  "url": "https://api.diffit.me/mcp/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

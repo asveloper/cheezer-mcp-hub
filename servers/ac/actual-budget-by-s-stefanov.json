@@ -1,0 +1,133 @@
+{
+  "name": "Actual Budget by s-stefanov",
+  "description": "Ask your Actual Budget where the money went: accounts, transactions, categories, spending and budgets.",
+  "publisher": "s-stefanov",
+  "repository": "https://github.com/s-stefanov/actual-mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "actual_server_url",
+      "label": "Address of your Actual",
+      "hint": "Such as https://actual.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "ACTUAL_SERVER_URL"
+    },
+    {
+      "id": "actual_password",
+      "label": "Password of the server",
+      "secret": true,
+      "in": "env",
+      "variable": "ACTUAL_PASSWORD"
+    },
+    {
+      "id": "actual_budget_sync_id",
+      "label": "Sync ID",
+      "hint": "In Actual under Settings, Advanced settings. Leave it empty for the first budget.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ACTUAL_BUDGET_SYNC_ID"
+    },
+    {
+      "id": "actual_budget_encryption_password",
+      "label": "Password of the budget",
+      "hint": "Only when your budget is encrypted.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ACTUAL_BUDGET_ENCRYPTION_PASSWORD"
+    }
+  ],
+  "stars": 315,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "actual-mcp",
+      "version": "1.16.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "actual-mcp",
+    "args": [],
+    "env": {
+      "ACTUAL_DATA_DIR": "{home}/data"
+    },
+    "lives": false,
+    "bytes": 263839744
+  },
+  "tools": [
+    {
+      "name": "get-transactions",
+      "description": "List transactions newest first, a page at a time (default 100), with simple filters: account, date range, amount range, one category (exact name or ID), partial payee name, or uncategorized (matches…"
+    },
+    {
+      "name": "spending-by-category",
+      "description": "Get spending breakdown by category for a specified date range"
+    },
+    {
+      "name": "monthly-summary",
+      "description": "Get monthly income, expenses, and savings"
+    },
+    {
+      "name": "balance-history",
+      "description": "Get account balance history over time"
+    },
+    {
+      "name": "budget-vs-actual",
+      "description": "Compare budgeted amounts against actual spending per category, for recent months. Returns JSON; amounts are integer cents."
+    },
+    {
+      "name": "net-worth",
+      "description": "Track assets, liabilities, and net worth across all accounts over time. Returns JSON; amounts are integer cents."
+    },
+    {
+      "name": "category-trends",
+      "description": "Show how spending in each category changes month over month, with trend direction. Returns JSON; amounts are integer cents."
+    },
+    {
+      "name": "spending-by-payee",
+      "description": "Rank payees by how much money was spent with (or received from) each one. Returns JSON; amounts are integer cents."
+    },
+    {
+      "name": "cash-flow",
+      "description": "Report income, expenses, and net cash flow per month or week. Returns JSON; amounts are integer cents."
+    },
+    {
+      "name": "get-accounts",
+      "description": "Retrieve a list of all accounts with their current balance and ID."
+    },
+    {
+      "name": "get-grouped-categories",
+      "description": "Retrieve a list of all category groups with their id, name, type and category list."
+    },
+    {
+      "name": "get-payees",
+      "description": "Retrieve a list of all payees with their id, name, categoryId and transferAccountId."
+    },
+    {
+      "name": "get-rules",
+      "description": "Retrieve a list of all rules. PS amount comes in cents: positive for deposit, negative for payment"
+    },
+    {
+      "name": "get-custom-reports",
+      "description": "Retrieve every saved custom report from the budget's Reports section"
+    },
+    {
+      "name": "get-dashboards",
+      "description": "Retrieve every dashboard page and the widgets laid out on it. These are the dashboards under the Reports section of the sidebar."
+    },
+    {
+      "name": "get-budget-months",
+      "description": "Retrieve a list of all available budget months in YYYY-MM format."
+    },
+    {
+      "name": "get-budget-month",
+      "description": "Retrieve budget data for a specific month, including budgeted amounts, spending, and balances per category."
+    },
+    {
+      "name": "query",
+      "description": "Run a read-only ActualQL query. Returns JSON: {rows, rowCount, limit, offset}, or {count} with count: true. To list transactions or find uncategorized ones, prefer get-transactions: it applies…"
+    }
+  ]
+}

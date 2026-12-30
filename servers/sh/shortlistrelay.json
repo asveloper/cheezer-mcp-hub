@@ -1,0 +1,21 @@
+{
+  "name": "ShortlistRelay",
+  "description": "Compare public sales service prices by market and billing unit with sources and review dates.",
+  "publisher": "ShortlistRelay",
+  "website": "https://shortlistrelay.com/developers",
+  "repository": "https://github.com/ShortlistRelay/shortlistrelay-gemini",
+  "url": "https://shortlistrelay.com/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "search_offers",
+    "get_offer",
+    "compare_offers",
+    "estimate_pilot",
+    "compare_sales_routes",
+    "match_sales_agencies",
+    "draft_sales_intro",
+    "draft_agency_intro"
+  ]
+}

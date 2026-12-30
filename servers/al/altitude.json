@@ -1,0 +1,12 @@
+{
+  "name": "Altitude",
+  "description": "Ask about the money of your company in its Altitude account.",
+  "publisher": "Altitude",
+  "website": "https://docs.altitude.xyz/",
+  "url": "https://mcp.altitude.xyz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Altitude. Access your Altitude financial data from the AI tools you already use."
+}

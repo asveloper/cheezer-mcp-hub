@@ -1,0 +1,11 @@
+{
+  "name": "Memgraph Docs",
+  "description": "Search and read the docs of the graph database Memgraph.",
+  "publisher": "Memgraph",
+  "website": "https://memgraph.com/",
+  "url": "https://mcp-docs.memgraph.com",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Memgraph docs. Search and read the Memgraph documentation. Remote server, no API key."
+}

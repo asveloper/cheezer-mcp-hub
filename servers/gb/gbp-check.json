@@ -1,0 +1,10 @@
+{
+  "name": "GBP Check",
+  "description": "Look up the reviews and local rankings of your clients' Google profiles in GBP Check. It only reads.",
+  "publisher": "GBP Check",
+  "website": "https://gbpcheck.com/",
+  "url": "https://mcp.gbpcheck.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

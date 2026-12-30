@@ -1,0 +1,12 @@
+{
+  "name": "Fly.io",
+  "description": "Manage apps, machines, volumes, secrets and Postgres on Fly.io.",
+  "publisher": "Fly.io",
+  "website": "https://mcp.fly.io/",
+  "url": "https://mcp.fly.io",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Fly MCP. Manage Fly.io apps, Machines, volumes, secrets, Managed Postgres, and Sprites with OAuth."
+}

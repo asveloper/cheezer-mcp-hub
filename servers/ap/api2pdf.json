@@ -1,0 +1,22 @@
+{
+  "name": "Api2Pdf",
+  "description": "Turn web pages, Markdown and Office files into PDFs and merge PDFs with Api2Pdf.",
+  "publisher": "Api2Pdf",
+  "website": "https://api2pdf.com/",
+  "url": "https://mcp.api2pdf.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Api2Pdf API key",
+      "hint": "In the Api2Pdf portal. Each PDF is paid from the balance of this key.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

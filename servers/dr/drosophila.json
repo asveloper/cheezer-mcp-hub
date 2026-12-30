@@ -1,0 +1,10 @@
+{
+  "name": "Drosophila",
+  "description": "Look up fruit fly genes, alleles, GAL4 lines and stocks in FlyBase, and body parts in the 3D Drosophila Atlas. Skills say which server to ask and how.",
+  "publisher": "data-goblin",
+  "repository": "https://github.com/data-goblin/drosophila",
+  "url": "https://drosophila-atlas.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0
+}

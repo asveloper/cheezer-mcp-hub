@@ -1,0 +1,11 @@
+{
+  "name": "Air Radar",
+  "description": "Stock research: company reports, SEC filings, insider trades, market search and email alerts.",
+  "publisher": "liamcheah",
+  "website": "https://airradar.pro/",
+  "repository": "https://github.com/liamcheah/airradar-plugin",
+  "url": "https://airradar.pro/api/developer/mcp/public",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

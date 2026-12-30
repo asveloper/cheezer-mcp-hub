@@ -1,0 +1,11 @@
+{
+  "name": "Huoye",
+  "description": "A home for the pages your AI agent makes: private drafts, versions, share when you choose.",
+  "publisher": "Huoye",
+  "website": "https://huoye.app/",
+  "repository": "https://github.com/huoyeapp/huoye-agents",
+  "url": "https://app.huoye.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

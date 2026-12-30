@@ -1,0 +1,23 @@
+{
+  "name": "Prowler",
+  "description": "Look up checks for the safety of cloud accounts. With an API key, also what they found in yours.",
+  "publisher": "Prowler",
+  "website": "https://prowler.com/",
+  "url": "https://mcp.prowler.com/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Prowler API key",
+      "hint": "An API key of your Prowler Cloud account. Without it you can only look up checks and docs.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

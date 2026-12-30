@@ -1,0 +1,11 @@
+{
+  "name": "Genfeed",
+  "description": "Create, review, schedule and publish on-brand posts, images, videos and articles with Genfeed.",
+  "publisher": "Genfeed",
+  "website": "https://genfeed.ai/",
+  "repository": "https://github.com/genfeedai/agent",
+  "url": "https://mcp.genfeed.ai/mcp?toolsets=core,scheduler,content,generation,analytics,brand,knowledge,onboarding",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

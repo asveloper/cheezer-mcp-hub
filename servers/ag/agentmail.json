@@ -1,0 +1,12 @@
+{
+  "name": "AgentMail",
+  "description": "Open mailboxes in AgentMail and send, receive, search and answer emails from them.",
+  "publisher": "AgentMail",
+  "website": "https://www.agentmail.to/",
+  "url": "https://mcp.agentmail.to/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "AgentMail. Email inboxes for AI agents: send, receive, reply, search, and manage threaded email over MCP."
+}

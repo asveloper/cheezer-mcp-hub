@@ -1,0 +1,31 @@
+{
+  "name": "Dynatrace",
+  "description": "Ask about logs, metrics, events and problems of your systems in Dynatrace.",
+  "publisher": "Dynatrace",
+  "website": "https://www.dynatrace.com/",
+  "repository": "https://github.com/Dynatrace/dynatrace-for-ai",
+  "url": "https://{environment_id}.apps.dynatrace.com/platform-reserved/mcp-gateway/v0.1/servers/dynatrace-mcp/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "environment_id",
+      "label": "Dynatrace environment",
+      "hint": "The first part of your address: abc12345 in abc12345.apps.dynatrace.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "Dynatrace platform token",
+      "hint": "In Dynatrace under Platform tokens. It needs mcp-gateway:servers:invoke, mcp-gateway:servers:read and what the tools read.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Dynatrace. Connect AI assistants to Dynatrace to query observability data and analyze problems."
+}

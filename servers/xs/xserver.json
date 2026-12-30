@@ -1,0 +1,11 @@
+{
+  "name": "XServer",
+  "description": "Look after your web hosting at XServer in Japan.",
+  "publisher": "XServer",
+  "website": "https://xserver.ne.jp/",
+  "url": "https://api.xserver.ne.jp/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

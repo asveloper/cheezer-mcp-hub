@@ -1,0 +1,14 @@
+{
+  "name": "Rootly",
+  "description": "Manage incidents, on-call schedules and reviews afterwards in Rootly.",
+  "publisher": "Rootly",
+  "website": "https://rootly.com/",
+  "repository": "https://github.com/rootlyhq/rootly-mcp-server",
+  "url": "https://mcp.rootly.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 45,
+  "searchText": "Rootly. Incident management, on-call scheduling, and intelligent analysis powered by Rootly.. monitoring, observability"
+}

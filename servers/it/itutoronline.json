@@ -1,0 +1,12 @@
+{
+  "name": "iTutorOnline",
+  "description": "Find an online tutor by subject, language, price and rating and prepare a booking.",
+  "publisher": "iTutorOnline",
+  "website": "https://itutoronline.com/book-a-tutor-with-ai",
+  "repository": "https://github.com/LouisVanh/itutoronline-mcp",
+  "url": "https://itutoronline.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Find and book verified 1-on-1 online tutors by subject, language, price and rating."
+}

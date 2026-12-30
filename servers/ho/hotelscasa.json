@@ -1,0 +1,12 @@
+{
+  "name": "HotelsCasa",
+  "description": "Search hotels, apartments, tours, flights and rental cars worldwide.",
+  "publisher": "HotelsCasa",
+  "website": "https://hotelscasa.com/",
+  "repository": "https://github.com/hotelscasa/hotelscasa-mcp",
+  "url": "https://mcp.hotelscasa.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "HotelsCasa. Travel search: 1.3M hotels and apartments, owner homes, tours, flights, taxi, car rental.. travel, booking, trips"
+}

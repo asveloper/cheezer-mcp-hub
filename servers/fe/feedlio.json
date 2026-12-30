@@ -1,0 +1,12 @@
+{
+  "name": "Feedlio",
+  "description": "Write posts for 13 social networks in Feedlio, plan them and put them out.",
+  "publisher": "Feedlio",
+  "website": "https://feedlio.io/",
+  "repository": "https://github.com/feedlio-io/feedlio-mcp",
+  "url": "https://mcp.feedlio.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Feedlio. Plan, schedule and publish social media posts to 13 platforms from any AI assistant."
+}

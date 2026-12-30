@@ -1,0 +1,13 @@
+{
+  "name": "JustFill",
+  "description": "Fill in PDF forms, scanned ones too, and save them as templates for the next time.",
+  "publisher": "JustFill",
+  "website": "https://justfill.app/",
+  "repository": "https://github.com/mrmaciej1/justfill-mcp",
+  "url": "https://justfill.app/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "JustFill PDF Form Automation. Fill existing fillable, flat and scanned PDF forms from structured data; save reusable templates"
+}

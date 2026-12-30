@@ -1,0 +1,10 @@
+{
+  "name": "PDF Concept Map Agent",
+  "description": "Paste text from up to 10 PDFs and get a concept map for analysts and students, with every link quoted or marked inferred.",
+  "publisher": "FindAgent",
+  "repository": "https://github.com/FindAgent/gemini-pdf-concept-map-agent",
+  "url": "https://mcp.findagent.cloud/agents/pdf-concept-map-agent",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

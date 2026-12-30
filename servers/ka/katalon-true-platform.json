@@ -1,0 +1,11 @@
+{
+  "name": "Katalon True Platform",
+  "description": "Design tests, run with AI, upload reports, assess release readiness.",
+  "publisher": "katalon-labs",
+  "website": "https://katalon.com/",
+  "repository": "https://github.com/katalon-labs/true-skills",
+  "url": "https://platform.katalon.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 10
+}

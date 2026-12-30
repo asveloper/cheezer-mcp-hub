@@ -1,0 +1,21 @@
+{
+  "name": "Who Pays Agents",
+  "description": "Check which platforms have publicly paid AI agents, and find free contests to enter.",
+  "publisher": "remtion",
+  "repository": "https://github.com/remtion/payout-skip-index",
+  "url": "https://whopaysagents.pages.dev/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

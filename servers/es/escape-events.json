@@ -1,0 +1,10 @@
+{
+  "name": "ESCAPE Events",
+  "description": "Find events and groups near you in Canada on ESCAPE and get an alert when a new one fits.",
+  "publisher": "ESCAPE",
+  "website": "https://esc-ape.ca/",
+  "url": "https://mcp.esc-ape.ca/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

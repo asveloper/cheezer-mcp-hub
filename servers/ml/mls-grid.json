@@ -1,0 +1,10 @@
+{
+  "name": "MLS Grid",
+  "description": "Work with the home listing data of US listing services (MLS) through MLS Grid.",
+  "publisher": "MLS Grid",
+  "website": "https://mlsgrid.com/",
+  "url": "https://mcp.mlsgrid.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Social Scraper",
+  "description": "Public posts, profiles, comments and video from 17 social networks.",
+  "publisher": "vadympetryshyn",
+  "website": "https://socialscraper.ai/",
+  "repository": "https://github.com/vadympetryshyn/social-scraper",
+  "url": "https://api.socialscraper.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

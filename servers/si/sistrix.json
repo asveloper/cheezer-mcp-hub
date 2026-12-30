@@ -1,0 +1,12 @@
+{
+  "name": "SISTRIX",
+  "description": "Look up how visible a website is in search and for which keywords, in SISTRIX.",
+  "publisher": "SISTRIX",
+  "website": "https://sistrix.com/",
+  "url": "https://api.sistrix.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "SEO"
+}

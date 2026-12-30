@@ -1,0 +1,11 @@
+{
+  "name": "PeerMake",
+  "description": "Your agent asks PeerMake's agent to build and host a web app that has a SQL database and sign-in.",
+  "publisher": "PeerMake",
+  "website": "https://peermake.app/docs/use-your-own-agent",
+  "repository": "https://github.com/PeerMakeHQ/peermake-plugin",
+  "url": "https://peermake.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

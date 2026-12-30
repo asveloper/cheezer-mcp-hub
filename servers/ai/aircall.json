@@ -1,0 +1,11 @@
+{
+  "name": "Aircall",
+  "description": "Look up the calls, recordings and contacts of your team's phones in Aircall.",
+  "publisher": "Aircall",
+  "website": "https://aircall.io/",
+  "url": "https://mcp.aircall.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Scanova",
+  "description": "Make QR codes, change them later and see how often people scan them with Scanova.",
+  "publisher": "Scanova",
+  "website": "https://scanova.io/",
+  "url": "https://mcp.scanova.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

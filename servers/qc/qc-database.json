@@ -1,0 +1,12 @@
+{
+  "name": "QC Database",
+  "description": "Look after the quality checks, plans and work packages of building projects in QC Database.",
+  "publisher": "QC Database",
+  "website": "https://qcdatabase.ai/",
+  "repository": "https://github.com/ProcessQualitySolutions/qcdatabase_mcp",
+  "url": "https://mcp.qcdatabase.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QCDatabase.AI. Connects AI assistants to QCDatabase.AI for everyday construction quality-control work."
+}

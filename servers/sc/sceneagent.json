@@ -1,0 +1,11 @@
+{
+  "name": "SceneAgent",
+  "description": "Turn 3D scans into sim-ready robot scenes for Isaac Sim and MuJoCo, then evaluate policies in them.",
+  "publisher": "lukehollis",
+  "website": "https://sceneagent.dev/",
+  "repository": "https://github.com/lukehollis/sceneagent-mcp",
+  "url": "https://app.sceneagent.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 4
+}

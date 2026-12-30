@@ -1,0 +1,15 @@
+{
+  "name": "PostHog",
+  "description": "Query product analytics, manage feature flags and experiments and look into errors in PostHog.",
+  "publisher": "PostHog",
+  "website": "https://posthog.com/",
+  "repository": "https://github.com/PostHog/ai-plugin",
+  "url": "https://mcp.posthog.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "aliases": ["posthog"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 109,
+  "searchText": "PostHog. Query analytics, manage feature flags and experiments, and investigate errors in PostHog."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Registercheck",
+  "description": "Look up German companies: officers, shareholders and changes in the register.",
+  "publisher": "Registercheck",
+  "website": "https://docs.registercheck.de/",
+  "url": "https://mcp.registercheck.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Registercheck. German commercial register: company profiles, officers, shareholders, events and monitoring."
+}

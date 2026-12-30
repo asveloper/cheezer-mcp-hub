@@ -1,0 +1,12 @@
+{
+  "name": "Sedna Genesis",
+  "description": "Search and compare yachts for charter and ask for a booking through Sedna.",
+  "publisher": "Sedna System",
+  "website": "https://genesis.sednasystem.com/landing",
+  "repository": "https://github.com/eitsedna/genesis",
+  "url": "https://mcp.sednasystem.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Sedna Genesis. Customer-facing yacht search and charter request MCP server by Sedna System."
+}

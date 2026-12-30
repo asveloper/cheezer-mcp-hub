@@ -1,0 +1,11 @@
+{
+  "name": "Flexport",
+  "description": "Track freight by sea, air and road and look up orders and costs in Flexport.",
+  "publisher": "Flexport",
+  "website": "https://www.flexport.com/",
+  "url": "https://mcp.flexport.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

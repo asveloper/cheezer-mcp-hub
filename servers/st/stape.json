@@ -1,0 +1,32 @@
+{
+  "name": "Stape",
+  "description": "Look after your Google Tag Manager server containers hosted at Stape.",
+  "publisher": "Stape",
+  "website": "https://stape.io/",
+  "url": "https://mcp.stape.io/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Stape account API key",
+      "hint": "In Stape click your account name, then Account settings, API Keys. Stape shows a new key only once.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "{value}"
+    },
+    {
+      "id": "region",
+      "label": "Region, for EU accounts",
+      "hint": "Write EU if your account is at Stape's EU site. Leave it empty for all others.",
+      "secret": false,
+      "optional": true,
+      "in": "header",
+      "header": "X-Stape-Region",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

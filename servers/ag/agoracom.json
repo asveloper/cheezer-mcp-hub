@@ -1,0 +1,11 @@
+{
+  "name": "AGORACOM",
+  "description": "Read company news and investor discussions about small listed companies on AGORACOM.",
+  "publisher": "AGORACOM",
+  "website": "https://agoracom.com/",
+  "url": "https://mcp.agoracom.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

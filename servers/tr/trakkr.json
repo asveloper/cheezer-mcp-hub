@@ -1,0 +1,32 @@
+{
+  "name": "Trakkr",
+  "description": "AI visibility analytics for brands across citations, prompts, competitors, research, and reports.",
+  "publisher": "macklpgr",
+  "website": "https://trakkr.ai/",
+  "repository": "https://github.com/macklpgr/trakkr-gemini-cli-extension",
+  "url": "https://api.trakkr.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "list_brands",
+    "get_visibility_scores",
+    "get_model_breakdown",
+    "get_citations",
+    "get_rankings",
+    "get_competitors",
+    "get_opportunities",
+    "get_actions",
+    "get_action_stats",
+    "list_audits",
+    "get_audit_findings",
+    "list_page_analyses",
+    "get_page_analysis",
+    "get_changes",
+    "get_reports",
+    "get_search_performance",
+    "list_brand_groups",
+    "compare_brands",
+    "get_portfolio_actions"
+  ]
+}

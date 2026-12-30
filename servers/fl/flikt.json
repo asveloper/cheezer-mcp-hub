@@ -1,0 +1,10 @@
+{
+  "name": "Flikt",
+  "description": "Find conflicts and gaps in the plans of a building before work starts, with Flikt.",
+  "publisher": "Flikt",
+  "website": "https://flikt.ai/",
+  "url": "https://mcp.flikt.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

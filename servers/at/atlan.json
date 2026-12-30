@@ -1,0 +1,11 @@
+{
+  "name": "Atlan",
+  "description": "Search your data catalog, see where data comes from and read agreed definitions in Atlan.",
+  "publisher": "Atlan",
+  "website": "https://atlan.com/",
+  "url": "https://mcp.atlan.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

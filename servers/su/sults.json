@@ -1,0 +1,10 @@
+{
+  "name": "SULTS",
+  "description": "Run the daily work of your company in SULTS, management software from Brazil.",
+  "publisher": "SULTS",
+  "website": "https://sults.com.br/",
+  "url": "https://mcp.sults.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

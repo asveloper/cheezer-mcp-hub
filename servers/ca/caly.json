@@ -1,0 +1,11 @@
+{
+  "name": "Caly",
+  "description": "Scheduling: event types, open slots, and booking, rescheduling or cancelling meetings in Caly.",
+  "publisher": "DevinoSolutions",
+  "website": "https://trycaly.com/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://mcp.trycaly.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

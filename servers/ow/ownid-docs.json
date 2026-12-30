@@ -1,0 +1,10 @@
+{
+  "name": "OwnID Docs",
+  "description": "Learn how to check users and let them sign in without a password with OwnID.",
+  "publisher": "OwnID",
+  "website": "https://ownid.com/",
+  "url": "https://docs.ownid.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

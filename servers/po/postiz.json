@@ -1,0 +1,12 @@
+{
+  "name": "Postiz",
+  "description": "Schedule and publish posts on 28 social networks and read their results in Postiz.",
+  "publisher": "Postiz",
+  "repository": "https://github.com/gitroomhq/postiz-agent",
+  "url": "https://mcp.postiz.com/mcp-oauth-dynamic",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 634
+}

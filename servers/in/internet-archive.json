@@ -1,0 +1,11 @@
+{
+  "name": "Internet Archive",
+  "description": "Read old versions of web pages and search books, films and recordings in the Internet Archive.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "url": "https://internet-archive.caseyjhand.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search the Wayback Machine and IA library (125M+ items), fetch snapshots, item metadata, and text."
+}

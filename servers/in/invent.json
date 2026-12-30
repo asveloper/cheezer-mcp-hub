@@ -1,0 +1,12 @@
+{
+  "name": "Invent",
+  "description": "Answer customers in your Invent inbox, write to many at once and look after contacts.",
+  "publisher": "Invent",
+  "website": "https://www.useinvent.com/",
+  "url": "https://api.useinvent.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Invent. Your customer inbox, contacts, AI assistants, broadcasts and tables, from any AI app."
+}

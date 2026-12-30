@@ -1,0 +1,11 @@
+{
+  "name": "Rillet",
+  "description": "Search and manage ledger, invoices and reports in the Rillet accounting system.",
+  "publisher": "Rillet",
+  "website": "https://www.rillet.com/",
+  "url": "https://api.rillet.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

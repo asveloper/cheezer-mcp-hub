@@ -1,0 +1,10 @@
+{
+  "name": "Expivi",
+  "description": "Build a tool in Expivi with which buyers put together your product in 3D, with rules and prices.",
+  "publisher": "Expivi",
+  "website": "https://expivi.net/",
+  "url": "https://mcp.expivi.net/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

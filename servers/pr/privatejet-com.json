@@ -1,0 +1,11 @@
+{
+  "name": "PrivateJet.com",
+  "description": "Search private jets and see what a flight with one would cost on PrivateJet.com.",
+  "publisher": "PrivateJet.com",
+  "website": "https://privatejet.com/",
+  "url": "https://mcp.privatejet.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PrivateJet.com. Private jet charter search and instant price estimates. travel, booking, trips"
+}

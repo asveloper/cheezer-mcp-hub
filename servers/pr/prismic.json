@@ -1,0 +1,11 @@
+{
+  "name": "Prismic",
+  "description": "Manage documents and releases in the content platform Prismic.",
+  "publisher": "Prismic",
+  "website": "https://prismic.io/",
+  "url": "https://mcp.prismic.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

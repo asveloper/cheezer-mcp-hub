@@ -1,0 +1,13 @@
+{
+  "name": "Elmo",
+  "description": "Follow whether chat assistants name your brand for the questions that matter to you.",
+  "publisher": "Elmo",
+  "website": "https://www.elmohq.com/",
+  "repository": "https://github.com/elmohq/elmo",
+  "url": "https://app.elmohq.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Elmo. Track prompts on ChatGPT/Claude and all other models to measure AI visibility and perform AEO."
+}

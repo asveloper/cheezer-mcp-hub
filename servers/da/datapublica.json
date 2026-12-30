@@ -1,0 +1,10 @@
+{
+  "name": "Datapublica",
+  "description": "Look up buildings and companies in Denmark, keep lists and get told when something changes.",
+  "publisher": "Datapublica",
+  "website": "https://datapublica.dk/",
+  "url": "https://mcp.datapublica.dk/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

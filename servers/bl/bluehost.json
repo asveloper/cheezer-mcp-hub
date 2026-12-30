@@ -1,0 +1,11 @@
+{
+  "name": "Bluehost",
+  "description": "Find and order domain names and servers at Bluehost and change the DNS entries of your domains.",
+  "publisher": "Bluehost",
+  "website": "https://bluehost.com/",
+  "url": "https://mcp.bluehost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6
+}

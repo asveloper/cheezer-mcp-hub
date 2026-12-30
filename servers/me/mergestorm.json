@@ -1,0 +1,11 @@
+{
+  "name": "Mergestorm",
+  "description": "Software factory: issue and PR reviews, auto-fixes, stacked PRs and a merge queue.",
+  "publisher": "marginsystems",
+  "website": "https://mergestorm.ai/",
+  "repository": "https://github.com/marginsystems/mergestorm-mcp",
+  "url": "https://api.mergestorm.ai/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

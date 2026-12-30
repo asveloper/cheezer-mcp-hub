@@ -1,0 +1,11 @@
+{
+  "name": "TrueLayer",
+  "description": "Connect your bank accounts through TrueLayer and ask about your money.",
+  "publisher": "TrueLayer",
+  "website": "https://truelayer.com/",
+  "url": "https://mcp.truelayer.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

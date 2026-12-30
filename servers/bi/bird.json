@@ -1,0 +1,12 @@
+{
+  "name": "Bird",
+  "description": "Send email, texts and WhatsApp messages, place calls and work through an inbox with Bird.",
+  "publisher": "Bird",
+  "website": "https://www.bird.com/",
+  "url": "https://mcp.bird.com",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Bird. Send and receive across email, SMS, WhatsApp, and voice. One API, one contract."
+}

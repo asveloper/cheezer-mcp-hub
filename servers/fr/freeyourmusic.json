@@ -1,0 +1,11 @@
+{
+  "name": "FreeYourMusic",
+  "description": "Move playlists between Spotify, Apple Music, TIDAL and other music services.",
+  "publisher": "FreeYourMusic",
+  "website": "https://freeyourmusic.com/",
+  "url": "https://api.freeyourmusic.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

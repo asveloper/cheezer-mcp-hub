@@ -1,0 +1,11 @@
+{
+  "name": "India Statistics (MoSPI)",
+  "description": "Query India's official statistics on prices, jobs, industry and national accounts.",
+  "publisher": "Government of India, MoSPI",
+  "website": "https://www.mospi.gov.in/",
+  "url": "https://mcp.mospi.gov.in",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4
+}

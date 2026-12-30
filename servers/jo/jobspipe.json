@@ -1,0 +1,11 @@
+{
+  "name": "JobsPipe",
+  "description": "Live and closed job postings from 60+ sources in one schema. Sign in with OAuth, or use a key.",
+  "publisher": "JobsPipe",
+  "website": "https://jobspipe.dev/",
+  "repository": "https://github.com/jobspipe/mcp",
+  "url": "https://mcp.jobspipe.dev/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

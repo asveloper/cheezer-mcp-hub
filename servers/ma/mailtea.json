@@ -1,0 +1,11 @@
+{
+  "name": "Mailtea",
+  "description": "Send email and newsletters, plus skills for email and website design.",
+  "publisher": "Mailtea",
+  "website": "https://mailtea.app/",
+  "repository": "https://github.com/mailtea-app/mailtea-agent-plugin",
+  "url": "https://api.mailtea.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

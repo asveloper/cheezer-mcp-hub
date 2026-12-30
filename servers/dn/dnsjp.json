@@ -1,0 +1,12 @@
+{
+  "name": "DNSJP",
+  "description": "Check email authentication, mail routing and the certificates of the domains you look after.",
+  "publisher": "DNSJP",
+  "website": "https://dnsjp.jp/",
+  "repository": "https://github.com/Yasufumi20220701/dnsjp-gemini-cli",
+  "url": "https://dnsjp.jp/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0
+}

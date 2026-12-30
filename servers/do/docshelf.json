@@ -1,0 +1,68 @@
+{
+  "name": "Docshelf",
+  "description": "Keep the documentation of a language or library in one version, search it and add notes of your own.",
+  "publisher": "rjstone",
+  "repository": "https://github.com/rjstone/docshelf-plugin",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["suggest"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "rjstone/docshelf-plugin",
+      "commit": "e1f26efc7e46ef32e63e7fc0d75df95b928bafc1",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "python3",
+    "args": ["skills/docshelf/scripts/docshelf.py", "--mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 2338816
+  },
+  "tools": [
+    {
+      "name": "list",
+      "description": "List installed docvols."
+    },
+    {
+      "name": "search",
+      "description": "Search entry names, then headings inside pages (exact, prefix, substring; fuzzy for entries only)."
+    },
+    {
+      "name": "show",
+      "description": "Show a page or section as text."
+    },
+    {
+      "name": "toc",
+      "description": "List a page's headings with their REFs."
+    },
+    {
+      "name": "fts",
+      "description": "Full-text search inside pages (SQLite FTS5)."
+    },
+    {
+      "name": "types",
+      "description": "List each docvol's entry types with counts."
+    },
+    {
+      "name": "sources",
+      "description": "Search the DevDocs list of documentations to install."
+    },
+    {
+      "name": "install",
+      "description": "Download documentations from DevDocs."
+    },
+    {
+      "name": "remove",
+      "description": "Delete an installed docvol (notes are kept)."
+    },
+    {
+      "name": "notes",
+      "description": "Find, print, check or write a docvol's notes file."
+    }
+  ]
+}

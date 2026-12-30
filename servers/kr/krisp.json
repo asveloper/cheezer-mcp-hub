@@ -1,0 +1,11 @@
+{
+  "name": "Krisp",
+  "description": "Search transcripts, notes and action items of meetings recorded with Krisp.",
+  "publisher": "Krisp",
+  "website": "https://krisp.ai/",
+  "url": "https://mcp.krisp.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

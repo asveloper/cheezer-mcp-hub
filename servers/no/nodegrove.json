@@ -1,0 +1,12 @@
+{
+  "name": "Nodegrove",
+  "description": "Check whether an open model runs on your graphics card and how fast with Nodegrove.",
+  "publisher": "Nodegrove",
+  "website": "https://nodegrove.io/",
+  "repository": "https://github.com/nodegrove/vram-mcp",
+  "url": "https://mcp.nodegrove.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Nodegrove VRAM: can I run it?. Can this LLM run on my GPU? VRAM, speed ceiling and what fits instead, for any model and GPU."
+}

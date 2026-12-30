@@ -1,0 +1,11 @@
+{
+  "name": "Fin3000",
+  "description": "Write German invoices, book them for DATEV and prepare tax filings.",
+  "publisher": "Fin3000",
+  "website": "https://fin3000.com/",
+  "repository": "https://github.com/Fin3000/fin3000-gemini",
+  "url": "https://api.fin3000.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

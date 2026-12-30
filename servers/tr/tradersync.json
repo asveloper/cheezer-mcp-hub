@@ -1,0 +1,11 @@
+{
+  "name": "TraderSync",
+  "description": "Keep a journal of your trades in TraderSync: add notes, labels and plans and see what works.",
+  "publisher": "TraderSync",
+  "website": "https://tradersync.com/",
+  "url": "https://mcp.tradersync.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

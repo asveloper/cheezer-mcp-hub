@@ -1,0 +1,11 @@
+{
+  "name": "UseMyContext.ai",
+  "description": "Keep your own words and files in one place and let AI apps read them.",
+  "publisher": "UseMyContext.ai",
+  "website": "https://usemycontext.ai/",
+  "repository": "https://github.com/usemycontext/gemini-cli-extension",
+  "url": "https://mcp.usemycontext.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

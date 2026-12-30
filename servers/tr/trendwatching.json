@@ -1,0 +1,11 @@
+{
+  "name": "TrendWatching",
+  "description": "Look up new products and the consumer trends behind them at TrendWatching.",
+  "publisher": "TrendWatching",
+  "website": "https://trendwatching.com/",
+  "url": "https://mcp.trendwatching.com/mcp/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

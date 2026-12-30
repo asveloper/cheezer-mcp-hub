@@ -1,0 +1,12 @@
+{
+  "name": "Agent-Native Mail",
+  "description": "Read, sort and answer your mail in Builder.io's Mail app.",
+  "publisher": "Builder.io",
+  "website": "https://agent-native.com/",
+  "url": "https://mail.agent-native.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Agent-Native Mail. Agent-Native Superhuman - email client with keyboard shortcuts and AI triage"
+}

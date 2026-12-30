@@ -1,0 +1,12 @@
+{
+  "name": "PlanetScale",
+  "description": "Work with PlanetScale databases, branches and schemas and run SQL queries.",
+  "publisher": "PlanetScale",
+  "website": "https://planetscale.com/",
+  "url": "https://mcp.pscale.dev/mcp/planetscale",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "PlanetScale. Connect to PlanetScale databases, branches, schema, query insights, and execute SQL"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "MapBulk",
+  "description": "Google Maps business leads with the emails they publish and website context.",
+  "publisher": "MapBulk",
+  "website": "https://mapbulk.com/docs/?article=mcp",
+  "repository": "https://github.com/mapbulk/mapbulk-google-maps-mcp",
+  "url": "https://api.mapbulk.com/mcp",
+  "category": "sales",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "mapbulk_api_key",
+      "label": "Map Bulk API key",
+      "hint": "API key from app.mapbulk.com (API, MCP & CLI). Needs the Scale or Max plan.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

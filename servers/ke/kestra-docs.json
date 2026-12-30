@@ -1,0 +1,10 @@
+{
+  "name": "Kestra Docs",
+  "description": "Search the docs and plugins of Kestra and check the workflows you write for it.",
+  "publisher": "Kestra",
+  "website": "https://kestra.io/",
+  "url": "https://api.kestra.io/v1/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PagerDuty EU",
+  "description": "See who is on call and handle incidents in PagerDuty, for accounts kept in the EU.",
+  "publisher": "PagerDuty",
+  "website": "https://docs.pagerduty.com/",
+  "url": "https://mcp.eu.pagerduty.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "PagerDuty. PagerDuty's official hosted MCP server: incidents, on-call, services, schedules and more.. monitoring, observability"
+}

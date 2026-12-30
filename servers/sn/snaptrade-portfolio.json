@@ -1,0 +1,12 @@
+{
+  "name": "SnapTrade Portfolio",
+  "description": "Read your brokerage accounts, holdings and orders through SnapTrade.",
+  "publisher": "SnapTrade",
+  "website": "https://snaptrade.com/",
+  "url": "https://agent.snaptrade.com/mcp/portfolio",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SnapTrade Portfolio. Read-only brokerage accounts, balances, holdings, orders and transactions via SnapTrade."
+}

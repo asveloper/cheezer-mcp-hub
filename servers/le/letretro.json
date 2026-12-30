@@ -1,0 +1,10 @@
+{
+  "name": "letRetro",
+  "description": "See the results and open tasks of your team's retrospectives in letRetro. It only reads.",
+  "publisher": "letRetro",
+  "website": "https://letretro.com/",
+  "url": "https://mcp.letretro.com/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

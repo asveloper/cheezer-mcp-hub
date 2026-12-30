@@ -1,0 +1,11 @@
+{
+  "name": "OvertCMS",
+  "description": "Create CMS projects, schemas, content, forms, and SEO/llms.txt, and deploy live sites.",
+  "publisher": "OvertCMS",
+  "website": "https://overtcms.com/",
+  "repository": "https://github.com/OvertCMS/overt-cms-core",
+  "url": "https://mcp.overtcms.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 5
+}

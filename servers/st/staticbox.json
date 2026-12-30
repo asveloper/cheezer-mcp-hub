@@ -1,0 +1,11 @@
+{
+  "name": "StaticBox",
+  "description": "Hosted Chrome to test your own sites. Stays signed in; you approve and watch live.",
+  "publisher": "staticbox-co",
+  "website": "https://staticbox.co/",
+  "repository": "https://github.com/staticbox-co/staticbox",
+  "url": "https://staticbox.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

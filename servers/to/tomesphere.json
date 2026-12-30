@@ -1,0 +1,12 @@
+{
+  "name": "Tomesphere",
+  "description": "Search and read 8.6 million arXiv and biomedical papers with their citations.",
+  "publisher": "Tomesphere",
+  "website": "https://tomesphere.com/",
+  "repository": "https://github.com/MonishSoundarRaj/tomesphere",
+  "url": "https://mcp.tomesphere.com/api/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Tomesphere. Search and read 8.6M arXiv and biomedical papers: full text, citations, genes, trials, PDB."
+}

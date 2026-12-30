@@ -1,0 +1,11 @@
+{
+  "name": "Coris EU",
+  "description": "Check shops that take payments for risk and fraud in Coris, for accounts in the EU.",
+  "publisher": "Coris",
+  "website": "https://docs.coris.ai/",
+  "url": "https://mcp.eu.coris.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Coris (EU). Read your Coris merchant portfolio (EU accounts): merchants, alerts, rules, disputes and reports."
+}

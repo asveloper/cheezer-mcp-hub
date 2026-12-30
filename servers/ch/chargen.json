@@ -1,0 +1,12 @@
+{
+  "name": "CharGen",
+  "description": "Prepare your Dungeons & Dragons game: the story, characters, worlds and pictures of them.",
+  "publisher": "CharGen",
+  "website": "https://char-gen.com/",
+  "url": "https://api.char-gen.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CharGen. Remote MCP server for D&D: CharGen campaigns, NPCs, and multi-reference image and video generation."
+}

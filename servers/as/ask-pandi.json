@@ -1,0 +1,12 @@
+{
+  "name": "Ask Pandi",
+  "description": "Ask research questions, follow progress, and get answers with numbered citations. No Pandi login.",
+  "publisher": "webeng",
+  "website": "https://askpandi.com/",
+  "repository": "https://github.com/webeng/ask-pandi-mcp",
+  "url": "https://askpandi.com/api/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": ["ask_pandi", "get_ask"]
+}

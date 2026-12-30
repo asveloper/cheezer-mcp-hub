@@ -1,0 +1,11 @@
+{
+  "name": "SalesMap",
+  "description": "Checked buying signals and ranked lead lists. Never contacts anyone.",
+  "publisher": "solozerolabs",
+  "website": "https://salesmap.site/",
+  "repository": "https://github.com/solozerolabs/salesmap-plugin",
+  "url": "https://api.salesmap.site/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

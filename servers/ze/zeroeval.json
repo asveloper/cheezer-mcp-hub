@@ -1,0 +1,21 @@
+{
+  "name": "ZeroEval",
+  "description": "See what the language model in your app answered, judge it and improve the prompts in ZeroEval.",
+  "publisher": "ZeroEval",
+  "website": "https://zeroeval.com/",
+  "url": "https://mcp.zeroeval.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "ZeroEval project API key",
+      "hint": "In the ZeroEval dashboard (app.zeroeval.com), under Settings, API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

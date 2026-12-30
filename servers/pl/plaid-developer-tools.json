@@ -1,0 +1,11 @@
+{
+  "name": "Plaid Developer Tools",
+  "description": "Monitor and debug your app's connection to banks through Plaid.",
+  "publisher": "Plaid",
+  "website": "https://plaid.com/",
+  "url": "https://api.dashboard.plaid.com/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

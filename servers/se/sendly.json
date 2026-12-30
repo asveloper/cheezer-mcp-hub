@@ -1,0 +1,11 @@
+{
+  "name": "Sendly",
+  "description": "Send email, manage contacts, campaigns and workflows, and diagnose deliverability in Sendly.",
+  "publisher": "DevinoSolutions",
+  "website": "https://docs.sendly.now/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.sendly.now/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

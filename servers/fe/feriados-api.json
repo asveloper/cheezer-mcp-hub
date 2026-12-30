@@ -1,0 +1,10 @@
+{
+  "name": "Feriados API",
+  "description": "Look up public holidays in Brazil, down to each town, with Feriados API.",
+  "publisher": "Feriados API",
+  "website": "https://feriadosapi.com/",
+  "url": "https://mcp.feriadosapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Wappalyzer",
+  "description": "See which technologies a website uses and find sites by technology with Wappalyzer.",
+  "publisher": "Wappalyzer",
+  "website": "https://www.wappalyzer.com/",
+  "url": "https://workspace.wappalyzer.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Wappalyzer. Identify website technologies, count audiences, and buy exports by card without an account."
+}

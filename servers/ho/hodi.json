@@ -1,0 +1,11 @@
+{
+  "name": "Hodi",
+  "description": "Deploy from Git, run Odoo and manage domains, DNS and databases on Hodi.",
+  "publisher": "Hodi",
+  "website": "https://hodi.host/connecteur-ia/",
+  "url": "https://hodi.host/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hodi. Deploy from Git, run Odoo, manage domains, DNS, email, databases, PHP, logs and invoices on Hodi."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "mlab.sh",
+  "description": "Research threats, attackers, flaws and domains and keep security cases in mlab.sh.",
+  "publisher": "mlab.sh",
+  "website": "https://mlab.sh/",
+  "repository": "https://github.com/mlab-sh/mcp",
+  "url": "https://mlab.sh/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "mlab.sh. Threat intel and DFIR: IOCs, CVEs, actors, SBOMs, domain scans, cases, memory, Kubernetes, Proxmox."
+}

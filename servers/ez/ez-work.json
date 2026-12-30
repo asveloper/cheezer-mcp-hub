@@ -1,0 +1,12 @@
+{
+  "name": "EZ@Work",
+  "description": "Look after clients, projects, hours and bills as a freelancer in EZ@Work.",
+  "publisher": "EZ@Work",
+  "website": "https://ezatwork.com/",
+  "repository": "https://github.com/eranfinish/ezatwork-mcp",
+  "url": "https://mcp.ezatwork.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "EZ@Work. Manage clients, projects, time, and invoices in EZ@Work — business management for freelancers."
+}

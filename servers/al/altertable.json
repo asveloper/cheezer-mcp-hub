@@ -1,0 +1,10 @@
+{
+  "name": "Altertable",
+  "description": "Store your company's data and query it with SQL in Altertable.",
+  "publisher": "Altertable",
+  "website": "https://altertable.ai/",
+  "url": "https://mcp.altertable.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

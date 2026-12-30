@@ -1,0 +1,45 @@
+{
+  "name": "Lex Machina: ISAP",
+  "description": "Look up Polish acts and regulations at ISAP, the register of the Sejm, and read their text.",
+  "publisher": "michaleiatrak-star",
+  "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 386,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "michaleiatrak-star/Lex-Machina",
+      "commit": "1c842da9da0b3c2bfac3238db0357376d46f1763",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "isap"],
+    "env": {},
+    "lives": false,
+    "bytes": 135966720
+  },
+  "tools": [
+    {
+      "name": "isap_lookup",
+      "title": "Akt prawny w Sejm ELI (Dz.U.) — po identyfikatorze albo tytule, ze statusem",
+      "description": "Podaj eli (np. DU/1964/93) dla odczytu deterministycznego albo query (tytuł). Zwraca status obowiązywania w schemacie (obowiazuje / uchylony / tekst_jednolity_nieaktualny / nieznany) i surowy status…",
+      "readOnly": true
+    },
+    {
+      "name": "isap_tekst",
+      "title": "Treść aktu (obowiązujące brzmienie) — artykuł, wyszukiwanie, strona",
+      "description": "Treść z PDF AKTUALNEGO tekstu jednolitego (automatyczne przejście z pozycji pierwotnej). artykul = artykuł albo jednostka ('16 ust. 1 pkt 11': tylko ona, z kontekstem rodziców); cały artykuł (np…",
+      "readOnly": true
+    },
+    {
+      "name": "isap_diagnoza",
+      "title": "ELI — diagnoza połączenia (api.sejm.gov.pl i eli.gov.pl)",
+      "description": "Gdy isap_lookup lub isap_tekst zwracają ERROR albo LAW_SOURCE_VERIFICATION_REQUIRED: sprawdza oba urzędowe hosty ELI (DNS, TLS 443, HTTP z rozpoznaniem odmowy zapory F5) i mówi, czy to blokada…",
+      "readOnly": true
+    }
+  ]
+}

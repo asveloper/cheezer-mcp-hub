@@ -1,0 +1,23 @@
+{
+  "name": "Indeed Jobs Scraper & API by AnshumanAtrey",
+  "description": "Search jobs on Indeed in 62 countries with their salaries.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/indeed-api-scraper",
+  "repository": "https://github.com/AnshumanAtrey/indeed-api-scraper",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/indeed-api-scraper",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

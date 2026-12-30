@@ -1,0 +1,11 @@
+{
+  "name": "Compatify",
+  "description": "Check whether an accessory, part or refill fits a device or appliance.",
+  "publisher": "Compatify",
+  "website": "https://compatify.io/",
+  "repository": "https://github.com/CompatifyIO/compatify-plugin",
+  "url": "https://mcp.compatify.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

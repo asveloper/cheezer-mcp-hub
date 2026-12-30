@@ -1,0 +1,11 @@
+{
+  "name": "DocNexus",
+  "description": "US provider, KOL, executive and organization search over de-identified claims data.",
+  "publisher": "DocNexus",
+  "website": "https://mcp.docnexus.ai/",
+  "repository": "https://github.com/docnexusai/docnexus-mcp-server",
+  "url": "https://mcp.docnexus.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

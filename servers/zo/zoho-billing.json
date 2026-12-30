@@ -1,0 +1,11 @@
+{
+  "name": "Zoho Billing",
+  "description": "Manage subscriptions, plans, invoices and payments in Zoho Billing.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://billing.zohomcp.com/mcp/message",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

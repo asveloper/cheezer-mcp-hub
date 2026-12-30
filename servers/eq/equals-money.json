@@ -1,0 +1,11 @@
+{
+  "name": "Equals Money",
+  "description": "Work with the payments of your company in many currencies at Equals Money, from the UK.",
+  "publisher": "Equals",
+  "website": "https://equalsmoney.com/",
+  "url": "https://mcp.equalsmoney.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

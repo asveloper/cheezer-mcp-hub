@@ -1,0 +1,11 @@
+{
+  "name": "Onfire",
+  "description": "Find technical buyers, their signals and contact details with Onfire.",
+  "publisher": "Onfire",
+  "website": "https://onfire.ai/",
+  "url": "https://mcp.onfire.ai/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Onfire. GTM intelligence, prospecting, and buying signals for technical-buyer GTM."
+}

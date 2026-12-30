@@ -1,0 +1,11 @@
+{
+  "name": "Orca Scan",
+  "description": "Keep track of stock and equipment by barcode in your Orca Scan sheets.",
+  "publisher": "Orca Scan",
+  "website": "https://orcascan.com/",
+  "url": "https://mcp.orcascan.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

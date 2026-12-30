@@ -1,0 +1,22 @@
+{
+  "name": "Instacart",
+  "description": "Turn a recipe or a shopping list into an Instacart page where everything can be ordered.",
+  "publisher": "Instacart",
+  "website": "https://www.instacart.com/",
+  "url": "https://mcp.instacart.com/mcp",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Instacart Developer Platform API key",
+      "hint": "From Instacart's developer platform, once it has accepted your application.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

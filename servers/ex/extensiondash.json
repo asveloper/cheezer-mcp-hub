@@ -1,0 +1,11 @@
+{
+  "name": "ExtensionDash",
+  "description": "See how your browser extension and its rivals do in the Chrome and Firefox stores.",
+  "publisher": "ExtensionDash",
+  "website": "https://extensiondash.com/",
+  "url": "https://extensiondash.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "ExtensionDash. Research extension listings and search results; track installs, keyword rankings, and competitors."
+}

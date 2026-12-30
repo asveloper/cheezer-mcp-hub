@@ -1,0 +1,10 @@
+{
+  "name": "NeSatılır",
+  "description": "See what sells on the Turkish marketplaces Trendyol and Hepsiburada in NeSatılır. It only reads.",
+  "publisher": "NeSatılır",
+  "website": "https://nesatilir.com/",
+  "url": "https://mcp.nesatilir.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Appfigures",
+  "description": "Read your apps' sales, ratings and rankings and research the app market in Appfigures.",
+  "publisher": "Appfigures",
+  "website": "https://appfigures.com/",
+  "repository": "https://github.com/appfigures/cli",
+  "url": "https://mcp.appfigures.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Appfigures. Access your app analytics, ASO tools, and app market intelligence with Appfigures."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ScamMinder",
+  "description": "Check whether a website may be a scam and see the evidence from ScamMinder.",
+  "publisher": "ScamMinder",
+  "website": "https://scamminder.com/api-docs",
+  "url": "https://scamminder.com/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ScamMinder API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ScamMinder. Check website scam risk and retrieve evidence using your ScamMinder developer API credits."
+}

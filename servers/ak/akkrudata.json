@@ -1,0 +1,11 @@
+{
+  "name": "AkkruData",
+  "description": "SEC filings, financial statements, metrics, insider and institutional holdings as structured data.",
+  "publisher": "AkkruData",
+  "website": "https://www.akkrudata.ai/",
+  "repository": "https://github.com/akkrudata/mcp",
+  "url": "https://api.akkrudata.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "blue·auth Document Signing",
+  "description": "Send AI-created PDFs for signature, track signers, and return verifiable document evidence.",
+  "publisher": "ricdanyalgil",
+  "website": "https://blueauth.co/",
+  "repository": "https://github.com/ricdanyalgil/blueauth-gemini-extension",
+  "url": "https://blueauth.co/api/mcp-server/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

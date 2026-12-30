@@ -1,0 +1,13 @@
+{
+  "name": "Juicer",
+  "description": "Schedule social posts and build feeds of them for your website in Juicer.",
+  "publisher": "Juicer",
+  "website": "https://developers.juicer.io/",
+  "repository": "https://github.com/juicer-io/skills",
+  "url": "https://api.juicer.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Juicer. Schedule and publish social posts, build website social feeds and look up public posts."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Hunguest Hotels",
+  "description": "Compare the hotels, offers and prices of the Hunguest spa hotels in Hungary.",
+  "publisher": "Hunguest Hotels",
+  "website": "https://hunguesthotels.hu/",
+  "url": "https://mcp.hunguesthotels.hu/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

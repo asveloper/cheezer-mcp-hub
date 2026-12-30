@@ -1,0 +1,11 @@
+{
+  "name": "Luaward",
+  "description": "Luau script protection, licensing, and Pulse live in-game QA.",
+  "publisher": "Luaward",
+  "website": "https://luaward.com/",
+  "repository": "https://github.com/luaward/plugin",
+  "url": "https://luaward.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

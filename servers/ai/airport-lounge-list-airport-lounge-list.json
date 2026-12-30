@@ -1,0 +1,10 @@
+{
+  "name": "Airport Lounge List",
+  "description": "Find a lounge at the airport you fly from and see which card or membership lets you in.",
+  "publisher": "Airport Lounge List",
+  "website": "https://airportloungelist.com/",
+  "url": "https://airportloungelist.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

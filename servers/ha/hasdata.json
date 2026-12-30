@@ -1,0 +1,12 @@
+{
+  "name": "HasData",
+  "description": "Get data from search engines, maps, shops, real estate, jobs and social media.",
+  "publisher": "HasData",
+  "website": "https://hasdata.com/",
+  "url": "https://mcp.hasdata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HasData. All HasData scraping tools in one MCP server: Google, TikTok, Instagram, maps, e-commerce and more."
+}

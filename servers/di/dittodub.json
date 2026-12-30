@@ -1,0 +1,10 @@
+{
+  "name": "DittoDub",
+  "description": "Manage DittoDub video dubbing projects, transcripts, YouTube sources, deliverables, and preview-first credit quotes.",
+  "publisher": "RedAvocado",
+  "repository": "https://github.com/RedAvocado/dittodub-gemini-extension",
+  "url": "https://mcp.dittodub.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

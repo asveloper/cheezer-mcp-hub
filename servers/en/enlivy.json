@@ -1,0 +1,10 @@
+{
+  "name": "Enlivy",
+  "description": "Write offers, contracts and invoices that your clients accept, sign and pay online in Enlivy.",
+  "publisher": "Enlivy",
+  "website": "https://enlivy.com/",
+  "url": "https://mcp.enlivy.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

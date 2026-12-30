@@ -1,0 +1,60 @@
+{
+  "name": "Any GraphQL by blurrah",
+  "description": "Read the schema of any GraphQL API and send it queries.",
+  "publisher": "blurrah",
+  "repository": "https://github.com/blurrah/mcp-graphql",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "endpoint",
+      "label": "Address of the GraphQL API",
+      "hint": "Such as https://api.example.com/graphql.",
+      "secret": false,
+      "in": "env",
+      "variable": "ENDPOINT"
+    },
+    {
+      "id": "headers",
+      "label": "Headers with your key",
+      "hint": "As JSON, such as {\"Authorization\": \"Bearer abc123\"}.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "HEADERS"
+    },
+    {
+      "id": "allow_mutations",
+      "label": "Allow changes",
+      "hint": "true lets it change things too.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ALLOW_MUTATIONS"
+    }
+  ],
+  "stars": 408,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "mcp-graphql",
+      "version": "2.0.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-graphql",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 21696512
+  },
+  "tools": [
+    {
+      "name": "introspect-schema",
+      "description": "Introspect the GraphQL schema, use this tool before doing a query to get the schema information if you do not have it available as a resource already."
+    },
+    {
+      "name": "query-graphql",
+      "description": "Query a GraphQL endpoint with the given query and variables"
+    }
+  ]
+}

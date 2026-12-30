@@ -1,0 +1,11 @@
+{
+  "name": "Global Database",
+  "description": "Company data from 400+ official registries: profiles, financials, ownership, directors, KYB checks.",
+  "publisher": "Global Database",
+  "website": "https://mcp.globaldatabase.com/",
+  "repository": "https://github.com/global-database/mcp-server",
+  "url": "https://mcp.globaldatabase.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 1
+}

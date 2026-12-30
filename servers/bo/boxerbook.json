@@ -1,0 +1,12 @@
+{
+  "name": "Boxerbook",
+  "description": "Look up boxing schedules, results, records and rankings.",
+  "publisher": "Boxerbook",
+  "website": "https://boxerbook.com/developers",
+  "repository": "https://github.com/maxvotek/boxerbook-mcp",
+  "url": "https://mcp.boxerbook.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Boxerbook. Boxing data: schedule, results, records, rankings; win probability and odds for fight models."
+}

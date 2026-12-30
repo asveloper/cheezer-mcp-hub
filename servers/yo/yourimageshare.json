@@ -1,0 +1,25 @@
+{
+  "name": "YourImageShare",
+  "description": "Upload, list and delete pictures on YourImageShare.",
+  "publisher": "YourImageShare",
+  "website": "https://yourimageshare.com/",
+  "repository": "https://github.com/yourimageshare/yourimageshare",
+  "url": "https://yourimageshare.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "YourImageShare API key",
+      "hint": "Free, on the API tab at yourimageshare.com/my-account. Without it pictures are uploaded without an account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MCP server exposing the YourImageShare upload API (upload/list/delete) as tools for AI agents."
+}

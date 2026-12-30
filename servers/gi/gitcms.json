@@ -1,0 +1,11 @@
+{
+  "name": "GitCMS",
+  "description": "Write, check and publish texts for a website whose files live in Git, with GitCMS.",
+  "publisher": "GitCMS",
+  "website": "https://gitcms.dev/",
+  "url": "https://mcp.gitcms.dev/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GitCMS. Agent-first CMS for code-built websites: draft, review, schedule and publish content kept in Git."
+}

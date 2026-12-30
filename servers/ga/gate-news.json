@@ -1,0 +1,12 @@
+{
+  "name": "Gate News",
+  "description": "Read crypto news, notices of exchanges and what moved the market, collected by the exchange Gate.",
+  "publisher": "Gate",
+  "website": "https://gatemcp.ai/",
+  "repository": "https://github.com/gate/gate-mcp",
+  "url": "https://api.gatemcp.ai/mcp/news",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Gate News MCP. Gate news MCP for crypto news, structured events, announcements, and social sentiment."
+}

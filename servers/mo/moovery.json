@@ -1,0 +1,10 @@
+{
+  "name": "Moovery",
+  "description": "See deliveries, pickups and money of your delivery business in Moovery, from Brazil. It only reads.",
+  "publisher": "Moovery",
+  "website": "https://moovery.app/",
+  "url": "https://mcp.moovery.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

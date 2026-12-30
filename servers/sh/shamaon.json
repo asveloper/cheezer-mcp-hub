@@ -1,0 +1,11 @@
+{
+  "name": "Shamaon",
+  "description": "Find possible customers who have a reason to buy now, with the source for each of them.",
+  "publisher": "Shamaon",
+  "website": "https://shamaon.com/",
+  "url": "https://api.shamaon.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Shamaon. Find clients from Claude: leads with quoted evidence from their site, plus outreach plans."
+}

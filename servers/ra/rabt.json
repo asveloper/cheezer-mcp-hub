@@ -1,0 +1,11 @@
+{
+  "name": "Rabt",
+  "description": "Answer customers on WhatsApp, Instagram, X, TikTok, email, calls and web chat from Rabt.",
+  "publisher": "rabt-systems",
+  "website": "https://rabt.systems/en/developers",
+  "repository": "https://github.com/rabt-systems/rabt-mcp",
+  "url": "https://api.rabt.systems/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

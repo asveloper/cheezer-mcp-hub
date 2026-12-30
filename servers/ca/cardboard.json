@@ -1,0 +1,12 @@
+{
+  "name": "Cardboard",
+  "description": "Upload clips, cut them, add titles, captions and music and export the video in Cardboard.",
+  "publisher": "Cardboard",
+  "website": "https://cardboard.ai/",
+  "url": "https://mcp.cardboard.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Cardboard AI. Edit your own videos by chatting in Claude or ChatGPT: cut, caption, add music and export."
+}

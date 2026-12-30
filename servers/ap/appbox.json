@@ -1,0 +1,10 @@
+{
+  "name": "Appbox",
+  "description": "See which apps you run at the host Appbox and which ones you can install. It only reads.",
+  "publisher": "Appbox",
+  "website": "https://appbox.co/",
+  "url": "https://mcp.appbox.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

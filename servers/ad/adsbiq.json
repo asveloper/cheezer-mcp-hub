@@ -1,0 +1,12 @@
+{
+  "name": "ADSBiq",
+  "description": "See which aircraft are in the air right now, near a place or by number, from an open network.",
+  "publisher": "ADSBiq",
+  "website": "https://adsbiq.com/",
+  "repository": "https://github.com/Sky-Power-Services/adsbiq-mcp-server",
+  "url": "https://adsbiq.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Read-only access to live ADSBiq aircraft and network state, with community contribution metadata."
+}

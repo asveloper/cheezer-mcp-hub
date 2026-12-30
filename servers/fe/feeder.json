@@ -1,0 +1,12 @@
+{
+  "name": "Feeder",
+  "description": "Read, search and sort the RSS feeds you follow in Feeder. Needs Feeder Plus.",
+  "publisher": "Feeder",
+  "website": "https://feeder.co/",
+  "url": "https://feeder.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Feeder. Read, search and organize the RSS feeds you follow in Feeder. Tool calls need Feeder Plus."
+}

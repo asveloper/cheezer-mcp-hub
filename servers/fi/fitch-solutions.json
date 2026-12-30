@@ -1,0 +1,11 @@
+{
+  "name": "Fitch Solutions",
+  "description": "Search Fitch's credit research, ratings and country risk data.",
+  "publisher": "Fitch Solutions",
+  "website": "https://fitchsolutions.com/",
+  "url": "https://api.fitch.group/nexus/mcp",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 3
+}

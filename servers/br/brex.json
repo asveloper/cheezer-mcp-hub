@@ -1,0 +1,11 @@
+{
+  "name": "Brex",
+  "description": "Review company spending, cards, bills and budgets in Brex and act on them.",
+  "publisher": "Brex",
+  "website": "https://brex.com/",
+  "url": "https://api.brex.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

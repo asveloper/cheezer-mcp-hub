@@ -1,0 +1,11 @@
+{
+  "name": "MyFlohmarkt",
+  "description": "Find flea markets in Germany by city, date and distance on MyFlohmarkt.",
+  "publisher": "MyFlohmarkt",
+  "website": "https://my-flohmarkt.de/",
+  "url": "https://mcp.my-flohmarkt.de/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "myFlohmarkt Flea Market Catalog. Search German flea markets (Flohmarkt, Trödelmarkt) by city, PLZ, date range or radius."
+}

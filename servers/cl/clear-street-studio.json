@@ -1,0 +1,11 @@
+{
+  "name": "Clear Street Studio",
+  "description": "Query holdings, positions, orders, trades and profit in your Clear Street Studio portfolio.",
+  "publisher": "Clear Street",
+  "website": "https://clearstreet.io/",
+  "url": "https://mcp.clearstreet.io/v1/studio/toolsets/public-api-read",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

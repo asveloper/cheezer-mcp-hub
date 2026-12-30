@@ -1,0 +1,12 @@
+{
+  "name": "Spring Prompt",
+  "description": "Test one prompt on up to eight models, see which answers pass your checks and improve it.",
+  "publisher": "Spring Prompt",
+  "website": "https://springprompt.com/agents",
+  "repository": "https://github.com/incremento/springprompt-mcp",
+  "url": "https://springprompt.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Spring Prompt. Score answers against your checks, choose a model and improve your prompt from failures."
+}

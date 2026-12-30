@@ -1,0 +1,11 @@
+{
+  "name": "BlazePhoenix on-chain DEX aggregator",
+  "description": "On-chain DEX aggregator: quotes and verified swap calldata computed on your own RPC. No API key.",
+  "publisher": "blazephoenixxyz-crypto",
+  "website": "https://blazephoenix.xyz/agents/",
+  "repository": "https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp",
+  "url": "https://blazephoenix.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 1
+}

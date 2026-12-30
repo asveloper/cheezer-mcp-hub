@@ -1,0 +1,12 @@
+{
+  "name": "Bootpay",
+  "description": "Look up how to add payments and KakaoTalk messages for South Korea to your app with Bootpay.",
+  "publisher": "Bootpay",
+  "website": "https://developers.bootpay.ai/",
+  "repository": "https://github.com/bootpay/bootpay-mcp",
+  "url": "https://mcp.bootpay.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Bootpay. Korean payments & KakaoTalk AlimTalk: PG integration code, docs, billing, AlimTalk sending."
+}

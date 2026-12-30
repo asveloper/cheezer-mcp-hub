@@ -1,0 +1,12 @@
+{
+  "name": "EXANTE",
+  "description": "Follow markets and manage your accounts, portfolio and orders at the broker EXANTE.",
+  "publisher": "EXANTE",
+  "website": "https://exante.eu/",
+  "url": "https://mcp-api.exante.eu/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "EXANTE. Market data, accounts, portfolio and orders via the EXANTE HTTP API."
+}

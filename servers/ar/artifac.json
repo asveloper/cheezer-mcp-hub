@@ -1,0 +1,10 @@
+{
+  "name": "Artifac",
+  "description": "Create and update interactive web pages, apps, and sites on Artifac, with saved data and files. Bundles the Artifac skill and connects the Artifac.",
+  "publisher": "LeeorNahum",
+  "repository": "https://github.com/LeeorNahum/Artifac-Plugin",
+  "url": "https://mcp.artif.ac/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

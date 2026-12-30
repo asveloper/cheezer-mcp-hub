@@ -1,0 +1,11 @@
+{
+  "name": "KELA",
+  "description": "Look up stolen passwords and other signs of a coming attack on your company that KELA finds.",
+  "publisher": "KELA",
+  "website": "https://ke-la.com/",
+  "url": "https://mcp.ke-la.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

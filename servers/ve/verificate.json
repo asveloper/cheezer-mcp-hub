@@ -1,0 +1,23 @@
+{
+  "name": "Verificate",
+  "description": "Check AI-written code against fixed rules and get a review before it is merged.",
+  "publisher": "Verificate",
+  "website": "https://verificate.ai/",
+  "repository": "https://github.com/VerificateAI/verificate-gemini-extension",
+  "url": "https://mcp.verificate.ai/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Omit it to use the free tier: 100 validations, no signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

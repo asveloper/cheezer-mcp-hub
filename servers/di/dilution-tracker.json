@@ -1,0 +1,10 @@
+{
+  "name": "Dilution Tracker",
+  "description": "See how many new shares a small U.S. company may still sell, with the data of Dilution Tracker.",
+  "publisher": "Dilution Tracker",
+  "website": "https://dilutiontracker.com/",
+  "url": "https://mcp.dilutiontracker.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

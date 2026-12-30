@@ -1,0 +1,11 @@
+{
+  "name": "SchedulePost",
+  "description": "Schedule short videos to TikTok, YouTube Shorts, Instagram Reels, Facebook Reels and Telegram.",
+  "publisher": "aeither",
+  "website": "https://schedulepost.fulinlabs.com/",
+  "repository": "https://github.com/aeither/schedulepost-skills",
+  "url": "https://schedulepost.fulinlabs.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Weft",
+  "description": "One board for you and your AI: hand tasks and get a report back.",
+  "publisher": "AndreiFinogeev",
+  "website": "https://letsweft.com/",
+  "repository": "https://github.com/AndreiFinogeev/weft-gemini-extension",
+  "url": "https://letsweft.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

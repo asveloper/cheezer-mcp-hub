@@ -1,0 +1,11 @@
+{
+  "name": "Dial by Behaf",
+  "description": "Have Indian businesses called for bookings, questions and status checks, in Indian languages.",
+  "publisher": "behaf",
+  "website": "https://www.behaf.co/dial",
+  "repository": "https://github.com/behaf/dial-mcp",
+  "url": "https://dial.behaf.co/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

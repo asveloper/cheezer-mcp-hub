@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Terrain",
+  "description": "Real mountains, islands and valleys in 3D: terrain for a game, or a model for a 3D printer.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/terrain/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

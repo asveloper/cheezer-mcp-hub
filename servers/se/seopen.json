@@ -1,0 +1,11 @@
+{
+  "name": "SEOpen",
+  "description": "SEO data: Search Console, rankings, site audits, AI visibility, backlinks and fixes.",
+  "publisher": "SEOpen",
+  "website": "https://getseopen.com/docs/agents/connect",
+  "repository": "https://github.com/SEOpen/seopen-agent",
+  "url": "https://app.getseopen.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

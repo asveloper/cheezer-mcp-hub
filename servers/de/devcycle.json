@@ -1,0 +1,13 @@
+{
+  "name": "DevCycle",
+  "description": "Create, change and switch feature flags in DevCycle.",
+  "publisher": "DevCycle",
+  "website": "https://docs.devcycle.com/",
+  "repository": "https://github.com/DevCycleHQ/cli",
+  "url": "https://mcp.devcycle.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DevCycle MCP server for feature flag management"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Zeotap",
+  "description": "Work with the customer data and audiences your company keeps in Zeotap.",
+  "publisher": "Zeotap",
+  "website": "https://zeotap.com/",
+  "url": "https://mcp.zeotap.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Zeotap AI API key",
+      "hint": "In Zeotap under Govern, API Keys, AI API Keys. Choose only the rights it needs. It starts with sk_ and is shown once.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

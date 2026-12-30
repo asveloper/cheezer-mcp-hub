@@ -1,0 +1,23 @@
+{
+  "name": "Unipile",
+  "description": "Read the docs of Unipile's API for LinkedIn, WhatsApp and email and try it out.",
+  "publisher": "Unipile",
+  "website": "https://www.unipile.com/",
+  "url": "https://developer.unipile.com/mcp?branch=v2.0",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Unipile API key",
+      "hint": "From dashboardv2.unipile.com. The docs can be read without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

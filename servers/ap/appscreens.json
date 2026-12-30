@@ -1,0 +1,13 @@
+{
+  "name": "AppScreens",
+  "description": "Make the pictures for your app's page in the App Store and Google Play, in many languages.",
+  "publisher": "AppScreens",
+  "website": "https://appscreens.com/developers/connect",
+  "repository": "https://github.com/AppScreens/app-store-screenshots-skill",
+  "url": "https://api.appscreens.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AppScreens: App Store and Google Play Screenshots. Editable App Store and Google Play screenshots: design, localize, preview, export and upload."
+}

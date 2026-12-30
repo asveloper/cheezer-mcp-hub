@@ -1,0 +1,11 @@
+{
+  "name": "Sales Marker",
+  "description": "Find companies in Japan that are looking for what you sell, with Sales Marker.",
+  "publisher": "Sales Marker",
+  "website": "https://sales-marker.jp/",
+  "url": "https://mcp.sales-marker.jp/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

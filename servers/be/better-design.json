@@ -1,0 +1,11 @@
+{
+  "name": "Better Design",
+  "description": "A design harness for AI coding agents: design systems, design principles, icons and UI review.",
+  "publisher": "better-designs",
+  "website": "https://better-design.com/",
+  "repository": "https://github.com/better-designs/better-design-plugin",
+  "url": "https://better-design.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 1
+}

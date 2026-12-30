@@ -1,0 +1,11 @@
+{
+  "name": "Context Nest",
+  "description": "A shared, governed brain: versioned context with approvals, local or hosted.",
+  "publisher": "PromptOwl",
+  "website": "https://promptowl.ai/contextnest",
+  "repository": "https://github.com/PromptOwl/ContextNest",
+  "url": "https://nest.promptowl.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 22
+}

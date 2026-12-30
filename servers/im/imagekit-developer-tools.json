@@ -1,0 +1,13 @@
+{
+  "name": "ImageKit Developer Tools",
+  "description": "Search ImageKit's docs and build the addresses that resize and change your images.",
+  "publisher": "ImageKit",
+  "website": "https://imagekit.io/docs/build-with-ai",
+  "repository": "https://github.com/imagekit-developer/skills",
+  "url": "https://devtools-mcp.imagekit.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "ImageKit DevTools. Official ImageKit developer server: search the docs and build transformation URLs. No sign-in."
+}

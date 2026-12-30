@@ -1,0 +1,10 @@
+{
+  "name": "Instantly",
+  "description": "Manage Instantly campaigns, leads, sender accounts, inbox replies and deliverability analytics.",
+  "publisher": "Instantly",
+  "repository": "https://github.com/pitchlane-video/leadgen-skills",
+  "url": "https://mcp.instantly.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 2
+}

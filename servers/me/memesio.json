@@ -1,0 +1,11 @@
+{
+  "name": "Memesio",
+  "description": "Make a meme from a template or your own picture, with your caption.",
+  "publisher": "Memesio",
+  "website": "https://memesio.com/",
+  "url": "https://memesio.com/api/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Memesio Meme Generator. MCP server for meme generation, template search, caption rendering, and AI meme creation."
+}

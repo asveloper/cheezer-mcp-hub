@@ -1,0 +1,11 @@
+{
+  "name": "Flexmls",
+  "description": "Look up home listings and sold prices in Flexmls, used by real estate brokers in the USA.",
+  "publisher": "FBS",
+  "website": "https://flexmls.com/",
+  "url": "https://mcp.flexmls.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

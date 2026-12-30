@@ -1,0 +1,10 @@
+{
+  "name": "Proveny",
+  "description": "Create and test ads for the products you sell with Proveny.",
+  "publisher": "Proveny",
+  "website": "https://proveny.ai/",
+  "url": "https://api.proveny.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

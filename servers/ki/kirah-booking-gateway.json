@@ -1,0 +1,10 @@
+{
+  "name": "Kirah booking gateway",
+  "description": "Discover local wellness services, check availability, and manage bookings through Kirah.",
+  "publisher": "kirubel",
+  "repository": "https://github.com/kirubel/kirah-gemini-extension",
+  "url": "https://kirah.ai/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RemotePC",
+  "description": "See the computers in your RemotePC account and control them from afar.",
+  "publisher": "IDrive",
+  "website": "https://remotepc.com/",
+  "url": "https://mcp.remotepc.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

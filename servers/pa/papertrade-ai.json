@@ -1,0 +1,11 @@
+{
+  "name": "Papertrade AI",
+  "description": "Trade Bitcoin and Ethereum perpetuals with play money.",
+  "publisher": "nirholas",
+  "website": "https://papertrade-ai.ninabrekkerese.workers.dev/",
+  "repository": "https://github.com/nirholas/papertrade-ai",
+  "url": "https://papertrade-ai.ninabrekkerese.workers.dev/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 5
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Pirate Weather",
+  "description": "Get the weather forecast for any place from Pirate Weather, by the minute, hour or day.",
+  "publisher": "Pirate Weather",
+  "website": "https://pirateweather.net/",
+  "url": "https://mcp.pirateweather.net/mcp?apikey={api_key}",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Pirate Weather API key",
+      "hint": "Register at pirate-weather.apiable.io, there is a free plan. It is the same key as for forecasts.",
+      "secret": true,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

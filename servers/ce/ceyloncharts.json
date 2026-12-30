@@ -1,0 +1,10 @@
+{
+  "name": "CeylonCharts",
+  "description": "Look into stocks on the Colombo Stock Exchange in Sri Lanka with CeylonCharts.",
+  "publisher": "CeylonCharts",
+  "website": "https://ceyloncharts.com/",
+  "url": "https://mcp.ceyloncharts.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

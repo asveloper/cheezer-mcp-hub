@@ -1,0 +1,11 @@
+{
+  "name": "SuperOnline",
+  "description": "Fill your basket at the online supermarket SuperOnline in Buenos Aires, pay and follow the order.",
+  "publisher": "SuperOnline",
+  "website": "https://superonline.ar/comprar-con-ia",
+  "url": "https://mcp.superonline.ar/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SuperOnline. Supermercado online de Argentina: buscá productos, armá el carrito, pagá y seguí tus pedidos."
+}

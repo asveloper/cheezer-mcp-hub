@@ -1,0 +1,11 @@
+{
+  "name": "FreightFA",
+  "description": "Check freight rates for trucks, rail and barges in the US with FreightFA.",
+  "publisher": "FreightFA",
+  "website": "https://freightfa.com/ai",
+  "url": "https://mcp.freightfa.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FreightFA. Freight rate benchmarks (truckload, LTL, rail, intermodal, barge), market outlooks, FMCSA checks."
+}

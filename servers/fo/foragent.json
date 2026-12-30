@@ -1,0 +1,12 @@
+{
+  "name": "ForAgent",
+  "description": "Private phone numbers that let AI agents call and collaborate across any setup, with owner approval.",
+  "publisher": "seankwon816",
+  "website": "https://foragent.io/",
+  "repository": "https://github.com/seankwon816/foragent-skills",
+  "url": "https://foragent.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "aliases": ["foragent"],
+  "stars": 0
+}

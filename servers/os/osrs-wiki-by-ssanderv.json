@@ -1,0 +1,74 @@
+{
+  "name": "OSRS Wiki by SSanderV",
+  "description": "Look up items, shops, drops, quests and monsters in the Old School RuneScape Wiki.",
+  "publisher": "SSanderV",
+  "repository": "https://github.com/SSanderV/osrs-wiki-mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "osrs-wiki-mcp",
+      "version": "1.1.6",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "osrs-wiki-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28737536
+  },
+  "tools": [
+    {
+      "name": "search_wiki",
+      "description": "Search the Old School RuneScape Wiki for canonical article titles and snippets.",
+      "readOnly": true
+    },
+    {
+      "name": "get_wiki_page",
+      "description": "Get a bounded Old School RuneScape Wiki page. If truncated, use get_wiki_sections and get_wiki_section.",
+      "readOnly": true
+    },
+    {
+      "name": "get_wiki_sections",
+      "description": "List bounded section metadata for an Old School RuneScape Wiki page before calling get_wiki_section.",
+      "readOnly": true
+    },
+    {
+      "name": "get_wiki_section",
+      "description": "Get one bounded Old School RuneScape Wiki section by the numeric index returned by get_wiki_sections.",
+      "readOnly": true
+    },
+    {
+      "name": "get_item_info",
+      "description": "Get normalized facts from an Old School RuneScape Wiki item page; use get_item_sources for acquisition data.",
+      "readOnly": true
+    },
+    {
+      "name": "find_shop",
+      "description": "Get the complete paginated Old School RuneScape Wiki shop listing for an item; get_item_sources is the bounded overview.",
+      "readOnly": true
+    },
+    {
+      "name": "find_drop_sources",
+      "description": "Get the complete paginated Old School RuneScape Wiki drop listing for an item; get_item_sources is the bounded overview.",
+      "readOnly": true
+    },
+    {
+      "name": "get_item_sources",
+      "description": "Get a bounded Old School RuneScape Wiki acquisition overview; follow truncation warnings with find_shop or find_drop_sources.",
+      "readOnly": true
+    },
+    {
+      "name": "get_quest_requirements",
+      "description": "Get Old School RuneScape Wiki quest requirements without evaluating any player's progress.",
+      "readOnly": true
+    },
+    {
+      "name": "get_monster_info",
+      "description": "Get separate Old School RuneScape Wiki monster variants and facts without combining variants or calculating DPS.",
+      "readOnly": true
+    }
+  ]
+}

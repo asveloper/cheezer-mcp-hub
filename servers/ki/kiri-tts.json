@@ -1,0 +1,10 @@
+{
+  "name": "Kiri TTS",
+  "description": "Turn text into speech in Khmer and English and recordings into text with Kiri TTS.",
+  "publisher": "Kiri TTS",
+  "website": "https://kiritts.com/",
+  "url": "https://mcp.kiritts.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

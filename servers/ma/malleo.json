@@ -1,0 +1,11 @@
+{
+  "name": "Malleo",
+  "description": "Set Malleo up in your web app and read its insights, requests, usage and access rules.",
+  "publisher": "getmalleo",
+  "website": "https://getmalleo.com/",
+  "repository": "https://github.com/getmalleo/malleo-plugin",
+  "url": "https://getmalleo.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

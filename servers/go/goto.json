@@ -1,0 +1,11 @@
+{
+  "name": "GoTo",
+  "description": "Look up the contacts, messages and recorded calls of your phone system in GoTo. It only reads.",
+  "publisher": "GoTo",
+  "website": "https://goto.com/",
+  "url": "https://mcp.goto.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

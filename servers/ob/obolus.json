@@ -1,0 +1,12 @@
+{
+  "name": "Obolus",
+  "description": "Work out what is left of a salary after tax and compare that between eight countries.",
+  "publisher": "Obolus",
+  "website": "https://www.obolusfinanz.de/en/developers",
+  "repository": "https://github.com/sanzation/obolus-finance-api",
+  "url": "https://www.obolusfinanz.de/api/mcp/public",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Obolus. Read-only payroll calculations and multi-country tax comparisons for eight countries."
+}

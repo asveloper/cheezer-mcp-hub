@@ -1,0 +1,11 @@
+{
+  "name": "cmux",
+  "description": "Work with your computers and terminals in cmux and run coding tasks there.",
+  "publisher": "cmux",
+  "website": "https://cmux.com/",
+  "url": "https://cmux.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

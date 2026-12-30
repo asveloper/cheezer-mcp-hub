@@ -1,0 +1,10 @@
+{
+  "name": "Mobula API Docs",
+  "description": "Read how to get live crypto prices and wallet data with the API of Mobula.",
+  "publisher": "Mobula",
+  "website": "https://mobula.io/",
+  "url": "https://docs.mobula.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

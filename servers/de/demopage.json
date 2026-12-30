@@ -1,0 +1,12 @@
+{
+  "name": "DemoPage",
+  "description": "Put a guided demo of your product on your website and see what visitors asked and who they are.",
+  "publisher": "DemoPage",
+  "website": "https://demopage.io/",
+  "repository": "https://github.com/gaufire/demopage-plugins",
+  "url": "https://app.demopage.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "DemoPage. Build and embed a live AI product demo from your code, track buyer Q&A, and sync demo leads to CRM."
+}

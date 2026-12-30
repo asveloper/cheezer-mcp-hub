@@ -1,0 +1,13 @@
+{
+  "name": "Agent-Native Analytics",
+  "description": "Connect your data sources and ask for charts in Builder.io's analytics app.",
+  "publisher": "Builder.io",
+  "website": "https://www.agent-native.com/apps/analytics",
+  "repository": "https://github.com/BuilderIO/agent-native",
+  "url": "https://analytics.agent-native.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Agent-Native Analytics. Agent-Native Amplitude/Mixpanel - connect data sources, prompt for charts"
+}

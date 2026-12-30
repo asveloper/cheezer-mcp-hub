@@ -1,0 +1,10 @@
+{
+  "name": "CELPIP Simulator",
+  "description": "Practice for CELPIP, the English test for moving to Canada, and see your score in CELPIP Simulator.",
+  "publisher": "CELPIP Simulator",
+  "website": "https://celpipsimulator.com/",
+  "url": "https://mcp.celpipsimulator.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

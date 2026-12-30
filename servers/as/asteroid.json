@@ -1,0 +1,11 @@
+{
+  "name": "Asteroid",
+  "description": "Fetch and enter data in health portals and programs that have no API, with Asteroid.",
+  "publisher": "Asteroid",
+  "website": "https://asteroid.ai/",
+  "url": "https://mcp.asteroid.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

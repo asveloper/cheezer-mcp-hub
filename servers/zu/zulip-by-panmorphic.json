@@ -1,0 +1,133 @@
+{
+  "name": "Zulip by panmorphic",
+  "description": "Read, search and write messages in a Zulip organization.",
+  "publisher": "Anthony Kougkas",
+  "repository": "https://github.com/panmorphic/zulipchat-mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "zulip_site",
+      "label": "Address of your Zulip",
+      "hint": "Such as https://example.zulipchat.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "ZULIP_SITE"
+    },
+    {
+      "id": "zulip_email",
+      "label": "Email",
+      "secret": false,
+      "in": "env",
+      "variable": "ZULIP_EMAIL"
+    },
+    {
+      "id": "zulip_api_key",
+      "label": "Zulip API key",
+      "hint": "In Zulip under Personal settings, Account & privacy.",
+      "secret": true,
+      "in": "env",
+      "variable": "ZULIP_API_KEY"
+    }
+  ],
+  "stars": 33,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "zulipchat-mcp",
+      "version": "0.9.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "zulipchat-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 83382272
+  },
+  "tools": [
+    {
+      "name": "send_message",
+      "title": "Send message",
+      "description": "Send a Zulip message to people by name, email or ID, or to a #channel topic, in one call. type=direct takes names, emails or user IDs in to; a name must match exactly one person or nothing is sent…"
+    },
+    {
+      "name": "edit_message",
+      "title": "Edit message",
+      "description": "Edit a Zulip message's text, rename its topic, or move it to another channel. propagate_mode change_one touches one message; change_later and change_all rename or move every later or every message in…"
+    },
+    {
+      "name": "add_reaction",
+      "title": "Add reaction",
+      "description": "React to a Zulip message with an emoji, or remove=true to undo. Only the 12 approved agent emoji are accepted (thumbs_up, heart, rocket, fire, tada, check_mark, warning, thinking, bulb, wrench, star…"
+    },
+    {
+      "name": "get_message",
+      "title": "Get message",
+      "description": "Fetch one Zulip message by ID, with content cut at max_chars (content_truncated=true when cut). content_format=markdown returns the source the sender typed; rendered_html is the default. To read a…",
+      "readOnly": true
+    },
+    {
+      "name": "search_messages",
+      "title": "Search messages",
+      "description": "Read or search Zulip messages: a channel topic's latest messages, unread or mentions, or text, sender and time filters. Filters combine; stream plus topic with no query reads the thread. Rows are…",
+      "readOnly": true
+    },
+    {
+      "name": "catch_up",
+      "title": "Catch up on unread",
+      "description": "Show what is unread in Zulip, grouped by conversation: how many messages, whether you were mentioned and the latest one, with direct messages and mentions first. Start here for \"what did I miss\"…",
+      "readOnly": true
+    },
+    {
+      "name": "open_link",
+      "title": "Open Zulip link",
+      "description": "Read the Zulip conversation behind a pasted link: the messages around the one it points at (linked=true), or the latest ones for a topic or channel link. Follows messages whose topic was moved or…",
+      "readOnly": true
+    },
+    {
+      "name": "teleport_chat",
+      "title": "Teleport chat to Zulip",
+      "description": "Hand this conversation to the owner's Zulip agent bot so they can continue it in a DM with that bot. The bot DMs the owner message (summarize where things stand); the owner's replies reach that agent…"
+    },
+    {
+      "name": "get_streams",
+      "title": "List channels",
+      "description": "List Zulip channels (streams) you can see or are subscribed to: id, name, description and privacy per channel, or Zulip's full objects with verbose=true. For one channel's subscribers and topics use…",
+      "readOnly": true
+    },
+    {
+      "name": "get_stream_topics",
+      "title": "List channel topics",
+      "description": "List the recent topics in a Zulip channel, most recent first, by channel name or ID. Returns up to max_results topic names with their latest message ID; truncated=true and total_topics tell you more…",
+      "readOnly": true
+    },
+    {
+      "name": "resolve_user",
+      "title": "Resolve user",
+      "description": "Find a Zulip user's email from a full or partial name, with the matched name and a confidence score. No single match is a NOT_FOUND error. send_message already resolves names itself; for the user ID…",
+      "readOnly": true
+    },
+    {
+      "name": "get_users",
+      "title": "List users",
+      "description": "List Zulip organization members a page at a time (user_id, name, email, role; full objects with verbose=true), optionally one role or chosen user_ids. When next_cursor is present, call again with…",
+      "readOnly": true
+    },
+    {
+      "name": "manage_message_flags",
+      "title": "Manage message flags",
+      "description": "Mark Zulip messages read or unread, or star and unstar them, for every message in one channel, one topic, or one narrow. stream_id takes a channel ID or name. A partial result keeps the counts of the…"
+    },
+    {
+      "name": "server_info",
+      "title": "Server info",
+      "description": "Show the connected Zulip account, identities and enabled tools: server version, user and bot identities, tool profile, transport and the names of the tools this session may call.",
+      "readOnly": true
+    },
+    {
+      "name": "switch_identity",
+      "title": "Switch identity",
+      "description": "Switch the default Zulip identity between user and bot for every later call in this server process. stdio only. To send a single message as the bot use send_message with as_bot=true."
+    }
+  ]
+}

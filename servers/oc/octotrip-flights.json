@@ -1,0 +1,10 @@
+{
+  "name": "OctoTrip Flights",
+  "description": "Free, no-login flight search with real-time pricing from multiple airlines.",
+  "publisher": "OctoTrip",
+  "repository": "https://github.com/OctoTrip/flights",
+  "url": "https://mcp.octotrip.app/flights/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 4
+}

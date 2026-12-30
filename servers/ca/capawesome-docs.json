@@ -1,0 +1,12 @@
+{
+  "name": "Capawesome Docs",
+  "description": "Search the docs of Capawesome's plugins and cloud for Capacitor apps.",
+  "publisher": "Capawesome",
+  "website": "https://capawesome.io/",
+  "repository": "https://github.com/capawesome-team/mcp",
+  "url": "https://mcp.capawesome.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "The official MCP server for Capawesome documentation and Capawesome Cloud."
+}

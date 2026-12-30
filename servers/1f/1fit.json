@@ -1,0 +1,10 @@
+{
+  "name": "1Fit",
+  "description": "Work with your 1Fit membership, which opens many gyms, pools and sports near you.",
+  "publisher": "1Fit",
+  "website": "https://1fit.app/",
+  "url": "https://mcp.1fit.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

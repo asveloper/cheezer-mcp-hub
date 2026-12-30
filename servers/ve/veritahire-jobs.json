@@ -1,0 +1,11 @@
+{
+  "name": "VeritaHire Jobs",
+  "description": "Search U.S. jobs from employers' career sites and check whether they are still open.",
+  "publisher": "VeritaHire",
+  "website": "https://veritahire.com/for-ai/",
+  "url": "https://veritahire.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "VeritaHire live jobs. Live US jobs from employers' own career sites, still-open checks, competitive hiring reports."
+}

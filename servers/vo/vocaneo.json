@@ -1,0 +1,11 @@
+{
+  "name": "Vocaneo",
+  "description": "French job profiles, RNCP diplomas and 135,000 training programs. Read-only, no account.",
+  "publisher": "CIB-PROD",
+  "website": "https://vocaneo.com/connecteur",
+  "repository": "https://github.com/CIB-PROD/vocaneo-gemini",
+  "url": "https://mcp.vocaneo.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 0
+}

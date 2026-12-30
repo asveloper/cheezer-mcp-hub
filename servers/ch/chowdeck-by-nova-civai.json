@@ -1,0 +1,11 @@
+{
+  "name": "ChowDeck by Nova (CIVAI)",
+  "description": "Order food on ChowDeck: browse restaurants, set your delivery address, build a cart, and check out when you are ready.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-bgpt-chowdeck-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-bgpt-chowdeck",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

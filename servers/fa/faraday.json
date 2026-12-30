@@ -1,0 +1,11 @@
+{
+  "name": "Faraday",
+  "description": "Predict which consumers will buy or leave, from data on U.S. adults in Faraday.",
+  "publisher": "Faraday",
+  "website": "https://faraday.ai/",
+  "url": "https://mcp.faraday.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ybug",
+  "description": "Read and sort website feedback and bug reports in Ybug.",
+  "publisher": "Ybug",
+  "website": "https://ybug.io/",
+  "repository": "https://github.com/Ybug-io/mcp-server",
+  "url": "https://mcp.ybug.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Ybug. Read, filter and triage Ybug website feedback and bug reports from your AI assistant"
+}

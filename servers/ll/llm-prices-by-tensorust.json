@@ -1,0 +1,22 @@
+{
+  "name": "LLM Prices by Tensorust",
+  "description": "Compare what AI models cost at different providers and estimate the price of a request.",
+  "publisher": "tensorust-ai",
+  "website": "https://tensorust.com/",
+  "url": "https://prices.tensorust.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LLM Prices by Tensorust API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LLM Prices by Tensorust (Matthew Busel). Compare LLM API prices and budgets. Get usage reports with Pro or pay per report over HTTP."
+}

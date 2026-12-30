@@ -1,0 +1,11 @@
+{
+  "name": "Litmiq MCP Security Scanner",
+  "description": "Security scans for public and AI agent repos, A+ to F scorecards, Security Index.",
+  "publisher": "Litmiq",
+  "website": "https://litmiq.com/",
+  "repository": "https://github.com/litmiq/mcp-security-server",
+  "url": "https://litmiq.com/api/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

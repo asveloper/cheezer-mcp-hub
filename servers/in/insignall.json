@@ -1,0 +1,10 @@
+{
+  "name": "Insignall",
+  "description": "Remote IT support for your own Windows computers in Insignall: status, files, named fixes and commands, each run only after the person at the computer allows it.",
+  "publisher": "cecon",
+  "repository": "https://github.com/cecon/insignall-plugins",
+  "url": "https://mcp.insignall.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

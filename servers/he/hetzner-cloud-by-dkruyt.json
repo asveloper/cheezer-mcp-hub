@@ -1,0 +1,159 @@
+{
+  "name": "Hetzner Cloud by dkruyt",
+  "description": "Manage your Hetzner Cloud: its servers, volumes, firewalls and SSH keys.",
+  "publisher": "dkruyt",
+  "repository": "https://github.com/dkruyt/mcp-hetzner",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "hcloud_token",
+      "label": "Hetzner Cloud API token",
+      "hint": "At console.hetzner.cloud, in your project under Security, API tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "HCLOUD_TOKEN"
+    }
+  ],
+  "stars": 163,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "dkruyt/mcp-hetzner",
+      "commit": "aedcffb5025dc67cb3b71f6586d3869f8855d788",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "with": ["mcp<2", "hcloud<2.23"]
+      }
+    },
+    "command": "mcp-hetzner",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 43913216
+  },
+  "tools": [
+    {
+      "name": "list_servers",
+      "description": "List all servers in your Hetzner Cloud account. Returns a list of all server instances with their details. Example: - Basic list: list_servers()"
+    },
+    {
+      "name": "get_server",
+      "description": "Get details about a specific server. Returns detailed information about a server identified by its ID. Example: - Get server details: {\"server_id\": 12345}"
+    },
+    {
+      "name": "create_server",
+      "description": "Create a new server. Creates a new server with the specified configuration. Examples: - Basic server: {\"name\": \"web-server\", \"server_type\": \"cx11\", \"image\": \"ubuntu-22.04\"} - With SSH keys: {\"name\"…"
+    },
+    {
+      "name": "delete_server",
+      "description": "Delete a server. Permanently deletes a server identified by its ID. Example: - Delete server: {\"server_id\": 12345}"
+    },
+    {
+      "name": "list_images",
+      "description": "List available images. Returns a list of all available OS images that can be used to create servers. Example: - List images: list_images()"
+    },
+    {
+      "name": "list_server_types",
+      "description": "List available server types. Returns information about all available server configurations. Example: - List server types: list_server_types()"
+    },
+    {
+      "name": "list_locations",
+      "description": "List available locations. Returns information about all available datacenter locations. Example: - List locations: list_locations()"
+    },
+    {
+      "name": "power_on",
+      "description": "Power on a server. Powers on a server that is currently powered off. Example: - Power on server: {\"server_id\": 12345}"
+    },
+    {
+      "name": "power_off",
+      "description": "Power off a server. Powers off a server. Note: This is equivalent to pulling the power plug and may cause data loss. Consider using a graceful shutdown if possible. Example: - Power off server…"
+    },
+    {
+      "name": "reboot",
+      "description": "Reboot a server. Performs a soft reboot (graceful shutdown and restart) of the server. Example: - Reboot server: {\"server_id\": 12345}"
+    },
+    {
+      "name": "list_firewalls",
+      "description": "List all firewalls in your Hetzner Cloud account. Returns a list of all firewall instances with their details. Example: - Basic list: list_firewalls()"
+    },
+    {
+      "name": "get_firewall",
+      "description": "Get details about a specific firewall. Returns detailed information about a firewall identified by its ID. Example: - Get firewall details: {\"firewall_id\": 12345}"
+    },
+    {
+      "name": "create_firewall",
+      "description": "Create a new firewall. Creates a new firewall with the specified name, rules, and resources. Examples: - Basic firewall: {\"name\": \"web-firewall\"} - With rules: {\"name\": \"web-firewall\", \"rules\"…"
+    },
+    {
+      "name": "update_firewall",
+      "description": "Update a firewall. Updates the name or labels of an existing firewall. Example: - Update name: {\"firewall_id\": 12345, \"name\": \"new-name\"} - Update labels: {\"firewall_id\": 12345, \"labels\": {\"key\"…"
+    },
+    {
+      "name": "delete_firewall",
+      "description": "Delete a firewall. Permanently deletes a firewall identified by its ID. Example: - Delete firewall: {\"firewall_id\": 12345}"
+    },
+    {
+      "name": "set_firewall_rules",
+      "description": "Set rules for a firewall. Sets the rules of a firewall. All existing rules will be overwritten. Pass an empty rules array to remove all rules. Example: - Set rules: {\"firewall_id\": 12345, \"rules\"…"
+    },
+    {
+      "name": "apply_firewall_to_resources",
+      "description": "Apply a firewall to resources. Applies a firewall to multiple resources like servers or server groups by label. Examples: - Apply to server: {\"firewall_id\": 12345, \"resources\": [{\"type\": \"server\"…"
+    },
+    {
+      "name": "remove_firewall_from_resources",
+      "description": "Remove a firewall from resources. Removes a firewall from multiple resources. Examples: - Remove from server: {\"firewall_id\": 12345, \"resources\": [{\"type\": \"server\", \"server_id\": 123}]} - Remove by…"
+    },
+    {
+      "name": "list_volumes",
+      "description": "List all volumes in your Hetzner Cloud account. Returns a list of all volume instances with their details. Example: - Basic list: list_volumes()"
+    },
+    {
+      "name": "get_volume",
+      "description": "Get details about a specific volume. Returns detailed information about a volume identified by its ID. Example: - Get volume details: {\"volume_id\": 12345}"
+    },
+    {
+      "name": "create_volume",
+      "description": "Create a new volume. Creates a new volume with the specified configuration. Examples: - Basic volume: {\"name\": \"data-volume\", \"size\": 10} - With location: {\"name\": \"db-volume\", \"size\": 100…"
+    },
+    {
+      "name": "delete_volume",
+      "description": "Delete a volume. Permanently deletes a volume identified by its ID. Example: - Delete volume: {\"volume_id\": 12345}"
+    },
+    {
+      "name": "attach_volume",
+      "description": "Attach a volume to a server. Attaches a volume to a server and optionally mounts it. Example: - Attach volume: {\"volume_id\": 12345, \"server_id\": 67890} - Attach and mount: {\"volume_id\": 12345…"
+    },
+    {
+      "name": "detach_volume",
+      "description": "Detach a volume from a server. Detaches a volume from the server it's currently attached to. Example: - Detach volume: {\"volume_id\": 12345}"
+    },
+    {
+      "name": "resize_volume",
+      "description": "Resize a volume. Increases the size of a volume (size can only be increased, not decreased). Example: - Resize volume: {\"volume_id\": 12345, \"size\": 100}"
+    },
+    {
+      "name": "list_ssh_keys",
+      "description": "List all SSH keys in your Hetzner Cloud account. Returns a list of all SSH key instances with their details. Example: - Basic list: list_ssh_keys()"
+    },
+    {
+      "name": "get_ssh_key",
+      "description": "Get details about a specific SSH key. Returns detailed information about an SSH key identified by its ID. Example: - Get SSH key details: {\"ssh_key_id\": 12345}"
+    },
+    {
+      "name": "create_ssh_key",
+      "description": "Create a new SSH key. Creates a new SSH key with the specified name and public key data. Examples: - Basic SSH key: {\"name\": \"my-ssh-key\", \"public_key\": \"ssh-rsa AAAAB3NzaC1...\"} - With labels…"
+    },
+    {
+      "name": "update_ssh_key",
+      "description": "Update an SSH key. Updates the name or labels of an existing SSH key. Example: - Update name: {\"ssh_key_id\": 12345, \"name\": \"new-key-name\"} - Update labels: {\"ssh_key_id\": 12345, \"name\"…"
+    },
+    {
+      "name": "delete_ssh_key",
+      "description": "Delete an SSH key. Permanently deletes an SSH key identified by its ID. Example: - Delete SSH key: {\"ssh_key_id\": 12345}"
+    }
+  ]
+}

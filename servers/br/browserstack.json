@@ -1,0 +1,12 @@
+{
+  "name": "BrowserStack",
+  "description": "Run and debug tests of websites and mobile apps on real devices in BrowserStack.",
+  "publisher": "BrowserStack",
+  "website": "https://browserstack.com/",
+  "url": "https://mcp.browserstack.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "BrowserStack's Official MCP Server"
+}

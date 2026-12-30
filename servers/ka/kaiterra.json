@@ -1,0 +1,12 @@
+{
+  "name": "Kaiterra",
+  "description": "Read the indoor air quality of your buildings from Kaiterra's sensors.",
+  "publisher": "Kaiterra",
+  "website": "https://kaiterra.com/",
+  "url": "https://app.kaiterra.com/ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Kaiterra MCP. Indoor air quality data and insights from Kaiterra sensors in your commercial buildings."
+}

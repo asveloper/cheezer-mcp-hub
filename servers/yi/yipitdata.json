@@ -1,0 +1,11 @@
+{
+  "name": "YipitData",
+  "description": "Look up what shoppers buy and how brands and companies do in your YipitData account.",
+  "publisher": "YipitData",
+  "website": "https://yipitdata.com/",
+  "url": "https://mcp.portal.yipitdata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

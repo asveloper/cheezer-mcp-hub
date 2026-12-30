@@ -1,0 +1,12 @@
+{
+  "name": "Live Times Transit",
+  "description": "See bus and train departures, find stops and plan a journey.",
+  "publisher": "Live Bus Times",
+  "website": "https://livebustimes.org/",
+  "repository": "https://github.com/travelwhiz-ltd/TravelWhizWebAPI",
+  "url": "https://livebustimes.org/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Live Times Transit. Read-only public transit departures, stop search, and city coverage for bus and train users."
+}

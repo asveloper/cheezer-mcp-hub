@@ -1,0 +1,13 @@
+{
+  "name": "Virtual Fly Brain",
+  "description": "Explore the fruit fly's brain: neurons, images and connections.",
+  "publisher": "Virtual Fly Brain",
+  "website": "https://virtualflybrain.org/",
+  "repository": "https://github.com/VirtualFlyBrain/VFB3-MCP",
+  "url": "https://mcp.virtualflybrain.org",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "VirtualFlyBrain. MCP server for Drosophila neuroscience data from VirtualFlyBrain"
+}

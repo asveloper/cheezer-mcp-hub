@@ -1,0 +1,10 @@
+{
+  "name": "AWS Context",
+  "description": "Ask about the data and knowledge of your company that you have gathered in AWS Context.",
+  "publisher": "Amazon Web Services",
+  "website": "https://api.aws/",
+  "url": "https://context-mcp.us-east-1.api.aws/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

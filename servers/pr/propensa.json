@@ -1,0 +1,11 @@
+{
+  "name": "Propensa",
+  "description": "Commercial real estate CRM for brokers: properties, clients, leases, deals, and commissions.",
+  "publisher": "Swifton-Digital",
+  "website": "https://www.propensa.com/connect",
+  "repository": "https://github.com/Swifton-Digital/propensa-gemini-extension",
+  "url": "https://www.propensa.com/api/mcp/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

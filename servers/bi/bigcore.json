@@ -1,0 +1,10 @@
+{
+  "name": "Bigcore",
+  "description": "Create and delete cloud servers at Bigcore and see their snapshots and your bills.",
+  "publisher": "Bigcore",
+  "website": "https://bigcore.net/",
+  "url": "https://mcp.bigcore.net/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

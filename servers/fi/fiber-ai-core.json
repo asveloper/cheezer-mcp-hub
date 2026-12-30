@@ -1,0 +1,22 @@
+{
+  "name": "Fiber AI Core",
+  "description": "Look up companies and contacts with Fiber's basic tools.",
+  "publisher": "fiber-ai",
+  "repository": "https://github.com/fiber-ai/fiber-ai-plugin",
+  "url": "https://mcp.fiber.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "fiber_api_key",
+      "label": "Fiber AI API Key",
+      "hint": "Your Fiber AI API key (get one at fiber.ai/app/api). Starts with sk_live_ or sk_test_. Used by fiber-ai-v2 and fiber-ai-core; fiber-ai-v3 uses OAuth instead.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 2
+}

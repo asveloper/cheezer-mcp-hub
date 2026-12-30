@@ -1,0 +1,11 @@
+{
+  "name": "Logto Cloud",
+  "description": "Manage the apps, users and sign-in of your Logto Cloud tenant.",
+  "publisher": "Logto",
+  "website": "https://logto.io/",
+  "url": "https://mcp.logto.io/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

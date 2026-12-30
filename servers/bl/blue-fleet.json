@@ -1,0 +1,10 @@
+{
+  "name": "Blue Fleet",
+  "description": "Look up the vehicles and figures of your car rental company in Blue Fleet from Brazil. It only reads.",
+  "publisher": "Blue Fleet",
+  "website": "https://bluefleet.com.br/",
+  "url": "https://mcp.bluefleet.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

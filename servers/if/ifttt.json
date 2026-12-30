@@ -1,0 +1,12 @@
+{
+  "name": "IFTTT",
+  "description": "Connect and control over a thousand apps and devices and build automations in IFTTT.",
+  "publisher": "IFTTT",
+  "website": "https://ifttt.com/",
+  "url": "https://ifttt.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "IFTTT MCP server. Automate 1,000+ services from any MCP-compatible AI agent: build Applets, run actions and queries."
+}

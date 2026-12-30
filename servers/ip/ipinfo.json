@@ -1,0 +1,11 @@
+{
+  "name": "IPinfo",
+  "description": "Look up location, network, company and privacy details of IP addresses.",
+  "publisher": "IPinfo",
+  "website": "https://ipinfo.io/",
+  "repository": "https://github.com/ipinfo/mcp",
+  "url": "https://mcp.ipinfo.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

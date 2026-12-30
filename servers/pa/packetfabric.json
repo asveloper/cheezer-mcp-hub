@@ -1,0 +1,24 @@
+{
+  "name": "PacketFabric",
+  "description": "Look up and manage your private network links to clouds and data centers at PacketFabric.",
+  "publisher": "PacketFabric",
+  "repository": "https://github.com/PacketFabric/public-mcp",
+  "url": "https://mcp.packetfabric.com/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PacketFabric API key",
+      "hint": "Optional: pricing and location lookups work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PacketFabric. Query and manage PacketFabric NaaS: ports, virtual circuits, cloud routers, pricing, metrics."
+}

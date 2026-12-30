@@ -1,0 +1,11 @@
+{
+  "name": "Mastra",
+  "description": "Work with your projects at Mastra, which makes a TypeScript framework for AI apps.",
+  "publisher": "Mastra",
+  "website": "https://mastra.ai/",
+  "url": "https://platform.mastra.ai/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

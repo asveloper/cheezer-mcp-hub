@@ -1,0 +1,11 @@
+{
+  "name": "Homematch",
+  "description": "Search homes to rent or buy all over Switzerland, by place or way to work, on Homematch.",
+  "publisher": "peak intelligence",
+  "website": "https://homematch.ch/",
+  "url": "https://mcp.homematch.ch/",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

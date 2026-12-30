@@ -1,0 +1,11 @@
+{
+  "name": "PayMe POS docs",
+  "description": "Search PayMe POS (paymepos.com) API docs: card terminal and online payments. No key needed.",
+  "publisher": "PayMe",
+  "website": "https://www.paymepos.com/docs/guides/coding-agents",
+  "repository": "https://github.com/paymepos/agent",
+  "url": "https://mcp.paymepos.com/docs/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

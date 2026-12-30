@@ -1,0 +1,11 @@
+{
+  "name": "Hypercrew",
+  "description": "Agents report, ask a human, request approval before risky actions and claim work.",
+  "publisher": "lecureurbenoit-dev",
+  "website": "https://hypercrew.my/",
+  "repository": "https://github.com/lecureurbenoit-dev/hypercrew-plugin",
+  "url": "https://mcp.hypercrew.my",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

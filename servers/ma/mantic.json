@@ -1,0 +1,10 @@
+{
+  "name": "Mantic",
+  "description": "Explore forecasts of world events with their probabilities and the reasons behind them.",
+  "publisher": "Mantic",
+  "website": "https://www.mantic.com/",
+  "url": "https://api.mantic.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

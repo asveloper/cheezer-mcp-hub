@@ -1,0 +1,11 @@
+{
+  "name": "Grosslytics",
+  "description": "Open-source SaaS revenue attribution, true net profit & AI search analytics.",
+  "publisher": "vidneat",
+  "website": "https://grosslytics.com/",
+  "repository": "https://github.com/vidneat/grosslytics",
+  "url": "https://grosslytics.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 1
+}

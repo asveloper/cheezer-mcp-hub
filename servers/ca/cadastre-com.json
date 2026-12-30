@@ -1,0 +1,10 @@
+{
+  "name": "Cadastre.com",
+  "description": "Look up land register data and past sale prices for estate agents in France on Cadastre.com.",
+  "publisher": "Cadastre.com",
+  "website": "https://cadastre.com/",
+  "url": "https://mcp.cadastre.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

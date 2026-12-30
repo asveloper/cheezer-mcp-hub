@@ -1,0 +1,11 @@
+{
+  "name": "TimeLog",
+  "description": "Track time on your projects in TimeLog and see whether they pay off.",
+  "publisher": "TimeLog",
+  "website": "https://timelog.com/",
+  "url": "https://mcp.timelog.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

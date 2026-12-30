@@ -1,0 +1,12 @@
+{
+  "name": "Serpel",
+  "description": "Follow your Google rankings, find keywords and check the pages of your website in Serpel.",
+  "publisher": "Serpel",
+  "website": "https://serpel.app/",
+  "repository": "https://github.com/Serpelapp/serpel-plugin",
+  "url": "https://serpel.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Serpel. SEO rankings, search performance, keyword opportunities, competitors and site audits.. SEO"
+}

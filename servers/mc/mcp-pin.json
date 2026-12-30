@@ -1,0 +1,37 @@
+{
+  "name": "mcp-pin",
+  "description": "Tells whether the tools of a public MCP server changed since they were first seen.",
+  "publisher": "Gautam Khosla",
+  "repository": "https://github.com/GautamTalksDev/mcp-pin",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 4,
+  "excludeTools": ["mcp_pin_my_servers", "mcp_pin_change_summary"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "mcp-pin",
+      "version": "0.2.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-pin",
+    "args": ["lookup"],
+    "env": {},
+    "lives": false,
+    "bytes": 540672
+  },
+  "tools": [
+    {
+      "name": "mcp_pin_server_status",
+      "title": "Public MCP server status",
+      "description": "Look up a public MCP server in the signed public log kept by mcp-pin, to see whether its tool definitions have changed and when. Use it before installing or approving an MCP server, or when the user…",
+      "readOnly": true
+    },
+    {
+      "name": "mcp_pin_how_to_protect",
+      "title": "How to protect MCP servers",
+      "description": "Give the exact steps to put mcp-pin in front of MCP servers in one AI app, so the user can copy them. Use it when the user asks how to protect their MCP servers or set up mcp-pin. Input: app, one of…",
+      "readOnly": true
+    }
+  ]
+}

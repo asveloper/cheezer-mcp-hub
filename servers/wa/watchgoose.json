@@ -1,0 +1,11 @@
+{
+  "name": "Watchgoose",
+  "description": "Monitor cron jobs and recurring work through a project-scoped Watchgoose connection.",
+  "publisher": "pixeware",
+  "website": "https://watchgoose.com/",
+  "repository": "https://github.com/pixeware/watchgoose-plugin",
+  "url": "https://mcp.watchgoose.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

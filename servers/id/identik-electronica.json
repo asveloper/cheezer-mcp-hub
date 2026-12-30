@@ -1,0 +1,22 @@
+{
+  "name": "Identik Electronica",
+  "description": "Prepare, send and follow documents for electronic signature in Argentina.",
+  "publisher": "Identik-me",
+  "website": "https://identik.me/developers/",
+  "repository": "https://github.com/Identik-me/identik-mcp",
+  "url": "https://electronica.identik.me/api/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "identik_electronica_token",
+      "label": "Token de firma electrónica",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SheetDB",
+  "description": "Read, add and change rows of your Google Sheets through SheetDB.",
+  "publisher": "SheetDB",
+  "website": "https://sheetdb.io/",
+  "url": "https://sheetdb.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SheetDB. Read and write Google Sheets rows via SheetDB APIs; per-API agent permissions, approved deletes."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Northfork",
+  "description": "Find recipes and groceries, make shopping lists and send them to the cart of a supermarket.",
+  "publisher": "Northfork",
+  "website": "https://northfork.se/",
+  "url": "https://mcp.northfork.se/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

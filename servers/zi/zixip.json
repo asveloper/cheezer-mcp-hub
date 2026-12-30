@@ -1,0 +1,11 @@
+{
+  "name": "Zixip",
+  "description": "Build and host small-business websites, links, QR codes, a CRM and a shop.",
+  "publisher": "Zixip",
+  "website": "https://zixip.com/",
+  "repository": "https://github.com/zixip/gemini-extension",
+  "url": "https://app.zixip.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

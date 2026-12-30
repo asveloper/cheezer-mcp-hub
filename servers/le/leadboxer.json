@@ -1,0 +1,12 @@
+{
+  "name": "LeadBoxer",
+  "description": "Find the company behind a domain or IP address and the right people in it with LeadBoxer.",
+  "publisher": "LeadBoxer",
+  "website": "https://developers.leadboxer.com/",
+  "url": "https://mcp.leadboxer.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LeadBoxer: company and contact enrichment, IP to company. Company and contact enrichment: firmographics from a domain or IP, people and emails by persona."
+}

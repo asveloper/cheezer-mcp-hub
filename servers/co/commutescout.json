@@ -1,0 +1,23 @@
+{
+  "name": "CommuteScout",
+  "description": "Plan U.S. trips around closed roads, snow and traffic with live data from CommuteScout.",
+  "publisher": "CommuteScout",
+  "website": "https://commutescout.com/",
+  "repository": "https://github.com/nicglazkov/commutescout",
+  "url": "https://mcp.commutescout.com/mcp",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CommuteScout API key",
+      "hint": "CommuteScout API key (required). Free at commutescout.com/map: Settings, then API keys. Also enables saved places (home, work).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Trip planning and best time to leave, with live road data from 37 US states, traffic, weather."
+}

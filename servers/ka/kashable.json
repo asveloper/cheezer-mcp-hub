@@ -1,0 +1,11 @@
+{
+  "name": "Kashable",
+  "description": "See what you still owe on your Kashable loan in the U.S. and pay the next part.",
+  "publisher": "Kashable",
+  "website": "https://kashable.com/",
+  "url": "https://mcp.kashable.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Prembly",
+  "description": "Check people and companies and spot fraud with the identity checks of Prembly.",
+  "publisher": "Prembly",
+  "website": "https://prembly.com/",
+  "repository": "https://github.com/prembly/mcp-server",
+  "url": "https://mcp.prembly.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Prembly MCP Server. Identity verification, compliance and fraud detection checks from Prembly, for LLM clients."
+}

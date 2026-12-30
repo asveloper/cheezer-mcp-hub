@@ -1,0 +1,23 @@
+{
+  "name": "DocQuery",
+  "description": "Ask questions across an Excel or Airtable table and the PDFs that belong to it.",
+  "publisher": "acrogenesis",
+  "website": "https://docquery.io/",
+  "repository": "https://github.com/acrogenesis/docquery-mcp",
+  "url": "https://docquery.io/api/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Token: your DocQuery workspace API key (try dq_demo_readonly for example data).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

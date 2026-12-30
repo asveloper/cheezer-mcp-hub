@@ -1,0 +1,11 @@
+{
+  "name": "TodoAlojamiento",
+  "description": "Look after the rooms, bookings and guests of your hotel in TodoAlojamiento, for Latin America.",
+  "publisher": "TodoAlojamiento",
+  "website": "https://todoalojamiento.com/",
+  "url": "https://mcp.todoalojamiento.com/",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

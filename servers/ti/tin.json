@@ -1,0 +1,11 @@
+{
+  "name": "Tin",
+  "description": "Open-source marketing system, designed for coding agents.",
+  "publisher": "tin-computer",
+  "website": "https://tin.computer/",
+  "repository": "https://github.com/tin-computer/tin",
+  "url": "https://app.tin.computer/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 300
+}

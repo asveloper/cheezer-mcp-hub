@@ -1,0 +1,12 @@
+{
+  "name": "Airtable",
+  "description": "Read, create and update bases, tables and records in Airtable.",
+  "publisher": "Airtable",
+  "website": "https://airtable.com/",
+  "url": "https://mcp.airtable.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Official Airtable MCP server — database and operations layer for agents."
+}

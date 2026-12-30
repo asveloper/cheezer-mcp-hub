@@ -1,0 +1,11 @@
+{
+  "name": "RentReboot Apartment Search",
+  "description": "NYC rent data and guides; OAuth tools for apartment alerts, saved searches and lottery status.",
+  "publisher": "imiraoui",
+  "website": "https://rentreboot.com/",
+  "repository": "https://github.com/imiraoui/rentreboot-mcp",
+  "url": "https://rentreboot.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

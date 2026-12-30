@@ -1,0 +1,11 @@
+{
+  "name": "Alpinedataworks Catalog",
+  "description": "Browse the full catalog of AlpineDataWorks' economic, market and health data.",
+  "publisher": "btabiado",
+  "website": "https://alpinedataworks.com/services/catalog/",
+  "repository": "https://github.com/btabiado/adw-mcp",
+  "url": "https://catalog.alpinedataworks.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

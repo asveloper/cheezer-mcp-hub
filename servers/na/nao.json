@@ -1,0 +1,11 @@
+{
+  "name": "nao",
+  "description": "Ask questions of your company's data warehouse with nao.",
+  "publisher": "nao Labs",
+  "website": "https://getnao.io/",
+  "url": "https://app.getnao.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

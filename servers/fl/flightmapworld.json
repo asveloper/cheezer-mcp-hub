@@ -1,0 +1,12 @@
+{
+  "name": "FlightMapWorld",
+  "description": "See which airlines fly where, nonstop or not, with flight times and lowest fares.",
+  "publisher": "FlightMapWorld",
+  "website": "https://flightmapworld.com/",
+  "repository": "https://github.com/nocodeno/flightmapworld-mcp",
+  "url": "https://flightmapworld.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FlightMapWorld. Flight routes worldwide: nonstop destinations, airlines, flight times and the lowest fares.. travel, booking, trips"
+}

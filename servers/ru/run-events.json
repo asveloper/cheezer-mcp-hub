@@ -1,0 +1,10 @@
+{
+  "name": "run.events",
+  "description": "Look up the talks, speakers and tickets of events made with run.events.",
+  "publisher": "run.events",
+  "website": "https://runevents.ai/",
+  "url": "https://mcp.runevents.ai/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true
+}

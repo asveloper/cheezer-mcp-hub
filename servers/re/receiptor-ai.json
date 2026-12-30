@@ -1,0 +1,11 @@
+{
+  "name": "Receiptor AI",
+  "description": "Collect receipts and invoices from your mailboxes and keep them in order.",
+  "publisher": "Receiptor AI",
+  "website": "https://receiptor.ai/",
+  "url": "https://mcp.receiptor.ai",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

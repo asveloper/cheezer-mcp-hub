@@ -1,0 +1,11 @@
+{
+  "name": "QuestionPunk",
+  "description": "Create, edit and publish surveys and AI interviews, then read responses and reports.",
+  "publisher": "QuestionPunk",
+  "website": "https://mcp.questionpunk.com/docs",
+  "repository": "https://github.com/questionpunk/questionpunk-mcp",
+  "url": "https://app.questionpunk.com/api/v1",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

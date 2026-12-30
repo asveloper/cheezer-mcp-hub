@@ -1,0 +1,11 @@
+{
+  "name": "Palanor",
+  "description": "Look up figures on economies, markets and companies and see where and when each comes from.",
+  "publisher": "Palanor",
+  "website": "https://palanor.com/",
+  "url": "https://mcp.palanor.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Palanor. Economic, market and company data, with source, licence and date on every value. OAuth sign-in."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GovGazette",
+  "description": "Find open contracts of the U.S. government, who won research money and which firms are barred.",
+  "publisher": "GovGazette",
+  "website": "https://govgazette.com/",
+  "repository": "https://github.com/mooshee/govgazette-mcp",
+  "url": "https://govgazette.com/api/v1/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "GovGazette. Find federal contracting opportunities, research awards and vendors, and review exclusion evidence."
+}

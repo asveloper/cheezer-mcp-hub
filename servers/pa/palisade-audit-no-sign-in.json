@@ -1,0 +1,11 @@
+{
+  "name": "Palisade Audit (no sign-in)",
+  "description": "Audit any domain's SPF, DKIM, DMARC, MTA-STS and BIMI from public DNS. No account, no sign-in.",
+  "publisher": "palisadeemail",
+  "website": "https://www.palisade.email/",
+  "repository": "https://github.com/palisadeemail/palisade-mcp",
+  "url": "https://api.palisade.email/mcp/public",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

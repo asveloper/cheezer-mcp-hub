@@ -1,0 +1,46 @@
+{
+  "name": "Repomix",
+  "description": "Pack a public Git repository into one text that a model can read, then search it and read the parts you need.",
+  "publisher": "Repomix",
+  "website": "https://repomix.com/",
+  "repository": "https://github.com/yamadashy/repomix",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 30202,
+  "excludeTools": ["pack_codebase", "attach_packed_output", "generate_skill"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "repomix",
+      "version": "1.20.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "repomix",
+    "args": ["--mcp"],
+    "env": {},
+    "lives": true,
+    "bytes": 113090560
+  },
+  "tools": [
+    {
+      "name": "read_repomix_output",
+      "title": "Read Repomix Output",
+      "description": "Read the contents of a Repomix-generated output file. Supports partial reading with line range specification for large files. This tool is designed for environments where direct file system access is…",
+      "readOnly": true
+    },
+    {
+      "name": "grep_repomix_output",
+      "title": "Grep Repomix Output",
+      "description": "Search for patterns in a Repomix output file using grep-like functionality with JavaScript RegExp syntax. Returns matching lines with optional context lines around matches.",
+      "readOnly": true
+    },
+    {
+      "name": "pack_remote_repository",
+      "title": "Pack Remote Repository",
+      "description": "Fetch, clone, and package a GitHub repository into a consolidated file for AI analysis. This tool automatically clones the remote repository, analyzes its structure, and generates a comprehensive…",
+      "readOnly": true
+    }
+  ]
+}

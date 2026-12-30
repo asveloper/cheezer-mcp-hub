@@ -1,0 +1,10 @@
+{
+  "name": "DroneMobile",
+  "description": "Find out where your car is and check its state with the DroneMobile system built into it.",
+  "publisher": "Firstech",
+  "website": "https://dronemobile.com/",
+  "url": "https://mcp.dronemobile.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "fal.ai",
+  "description": "Generate and edit images, video, audio and 3D with fal. Discover models and check prices.",
+  "publisher": "fal-ai-community",
+  "website": "https://fal.ai/",
+  "repository": "https://github.com/fal-ai-community/fal-gemini-extension",
+  "url": "https://mcp.fal.ai/mcp-relay",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 1
+}

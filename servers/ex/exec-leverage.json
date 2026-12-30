@@ -1,0 +1,12 @@
+{
+  "name": "Exec Leverage",
+  "description": "Work out what a client's company is worth and how it can grow, as an adviser in Exec Leverage.",
+  "publisher": "Exec Leverage",
+  "website": "https://execleverage.com/connect-ai",
+  "repository": "https://github.com/mrmallette/exec-leverage-mcp",
+  "url": "https://app.execleverage.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Exec Leverage. Run an advisory practice from your AI assistant: valuations, diagnostics, growth plans, records."
+}

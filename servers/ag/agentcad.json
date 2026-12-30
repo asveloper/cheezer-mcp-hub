@@ -1,0 +1,10 @@
+{
+  "name": "agentcad",
+  "description": "Design parts by describing them and get CAD files such as STEP and STL, with a preview.",
+  "publisher": "agentcad",
+  "website": "https://agentcad.dev/",
+  "url": "https://api.agentcad.dev/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

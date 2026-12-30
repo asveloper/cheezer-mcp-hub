@@ -1,0 +1,11 @@
+{
+  "name": "Cloverleaf",
+  "description": "Understand how you and your colleagues work together, from your team's Cloverleaf assessments.",
+  "publisher": "Cloverleaf",
+  "website": "https://cloverleaf.me/",
+  "url": "https://app.cloverleaf.me/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

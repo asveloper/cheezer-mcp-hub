@@ -1,0 +1,14 @@
+{
+  "name": "SalesBlink",
+  "description": "Run cold email sequences, leads, templates and mailboxes in SalesBlink.",
+  "publisher": "SalesBlink",
+  "website": "https://salesblink.io/",
+  "repository": "https://github.com/open-salesblink/skill",
+  "url": "https://mcp.salesblink.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 30,
+  "searchText": "SalesBlink Cold Email. Cold email sequences, leads, templates, mailboxes, inbox, and analytics via the SalesBlink API."
+}

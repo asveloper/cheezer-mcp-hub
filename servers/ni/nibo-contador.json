@@ -1,0 +1,11 @@
+{
+  "name": "Nibo Contador",
+  "description": "Look after the clients and tasks of your accounting office in Nibo, from Brazil.",
+  "publisher": "Nibo",
+  "website": "https://nibo.com.br/",
+  "url": "https://mcp-contador.nibo.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

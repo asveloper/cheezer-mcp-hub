@@ -1,0 +1,11 @@
+{
+  "name": "PageIndex",
+  "description": "Ask long documents questions and get the pages the answers stand on, with PageIndex.",
+  "publisher": "PageIndex",
+  "website": "https://pageindex.ai/",
+  "url": "https://mcp.pageindex.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

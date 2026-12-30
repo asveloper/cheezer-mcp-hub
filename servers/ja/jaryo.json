@@ -1,0 +1,24 @@
+{
+  "name": "Jaryo",
+  "description": "Check whether a company in Korea exists and is active and see what public records say of it.",
+  "publisher": "Jaryo",
+  "website": "https://jaryo.org/",
+  "repository": "https://github.com/windmarks74/jaryo-mcp",
+  "url": "https://mcp.jaryo.org",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Jaryo API key",
+      "hint": "Not needed for verify_company or list_sources. Free key: jaryo.org/keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Jaryo - Korean company records, sourced. Start with verify_company (no key). ~960k Korean corporations, not only listed: official IDs linked, live NTS status, English names"
+}

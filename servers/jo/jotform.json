@@ -1,0 +1,14 @@
+{
+  "name": "Jotform",
+  "description": "Create forms, surveys and quizzes and analyze the submissions in Jotform.",
+  "publisher": "Jotform",
+  "website": "https://www.jotform.com/",
+  "repository": "https://github.com/jotform/mcp-server",
+  "url": "https://mcp.jotform.com/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 30,
+  "searchText": "Jotform MCP"
+}

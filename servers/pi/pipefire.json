@@ -1,0 +1,11 @@
+{
+  "name": "Pipefire",
+  "description": "Cold email for agencies: SPF, DKIM, DMARC, blacklist checks, plus campaigns and replies.",
+  "publisher": "mikelovatt",
+  "website": "https://pipefire.ai/",
+  "repository": "https://github.com/mikelovatt/pipefire-cli",
+  "url": "https://pipefire.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

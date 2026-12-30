@@ -1,0 +1,11 @@
+{
+  "name": "PSKReporter",
+  "description": "See where in the world amateur radio stations are heard right now and which bands are open.",
+  "publisher": "PSKReporter",
+  "website": "https://pskreporter.info/",
+  "url": "https://mcp.pskreporter.info/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

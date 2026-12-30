@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Freecad",
+  "description": "Hosted FreeCAD: turn a FreeCAD script into a STEP file, a FreeCAD project and an STL, with views.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/freecad/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

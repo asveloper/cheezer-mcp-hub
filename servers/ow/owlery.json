@@ -1,0 +1,10 @@
+{
+  "name": "Owlery",
+  "description": "Ask about the loads and deliveries of your goods in Owlery. It only reads.",
+  "publisher": "Owlery",
+  "website": "https://owlery.ai/",
+  "url": "https://mcp.owlery.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

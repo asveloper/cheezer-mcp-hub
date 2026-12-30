@@ -1,0 +1,11 @@
+{
+  "name": "Stellar",
+  "description": "Read your A/B tests, funnels and heatmaps from Stellar. It only reads.",
+  "publisher": "Stellar",
+  "website": "https://gostellar.app/",
+  "url": "https://api.gostellar.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Stellar. Read-only MCP server for Stellar A/B tests, significance, funnels, heatmaps, and CRO opportunities."
+}

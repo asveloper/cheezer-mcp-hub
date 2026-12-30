@@ -1,0 +1,11 @@
+{
+  "name": "ChartMogul",
+  "description": "Analyze subscribers, recurring revenue and churn in ChartMogul.",
+  "publisher": "ChartMogul",
+  "website": "https://chartmogul.com/",
+  "url": "https://mcp.chartmogul.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

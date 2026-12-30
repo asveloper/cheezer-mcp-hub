@@ -1,0 +1,23 @@
+{
+  "name": "Semrush",
+  "description": "Research keywords, competitors, traffic, backlinks and ads with Semrush data.",
+  "publisher": "Semrush",
+  "website": "https://www.semrush.com/",
+  "url": "https://mcp.semrush.com/v2/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Semrush API key",
+      "hint": "In your Semrush profile, under API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Apikey {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "SEO"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "BeOn",
+  "description": "See the WhatsApp and text message campaigns and chats of your company in BeOn. It only reads.",
+  "publisher": "BeOn",
+  "website": "https://beon.chat/",
+  "url": "https://mcp.beon.chat/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

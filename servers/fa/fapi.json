@@ -1,0 +1,11 @@
+{
+  "name": "FAPI",
+  "description": "Sell courses and e-books online and look after the orders in FAPI, from the Czech Republic.",
+  "publisher": "FAPI",
+  "website": "https://fapi.cz/",
+  "url": "https://mcp.fapi.cz/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

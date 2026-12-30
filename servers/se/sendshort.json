@@ -1,0 +1,12 @@
+{
+  "name": "SendShort",
+  "description": "Turn long YouTube videos into short ones and schedule them for TikTok and YouTube.",
+  "publisher": "SendShort",
+  "website": "https://www.sendshort.ai/",
+  "url": "https://app.sendshort.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "SendShort. Turn long YouTube videos into shorts and music videos, and schedule posts to TikTok and YouTube"
+}

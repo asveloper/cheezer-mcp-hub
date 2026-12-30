@@ -1,0 +1,11 @@
+{
+  "name": "v0",
+  "description": "Build web apps and interfaces from a description and refine them with v0.",
+  "publisher": "Vercel",
+  "website": "https://vercel.com/",
+  "url": "https://v0.app/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

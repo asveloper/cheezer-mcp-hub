@@ -1,0 +1,11 @@
+{
+  "name": "Award Travel Finder",
+  "description": "Search award flight availability and points pricing across 27 airlines and 23 loyalty programs.",
+  "publisher": "Award Travel Finder",
+  "website": "https://awardtravelfinder.com/",
+  "repository": "https://github.com/AwardTravelFinder/mcp",
+  "url": "https://mcp.awardtravelfinder.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 23
+}

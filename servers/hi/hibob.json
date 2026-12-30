@@ -1,0 +1,12 @@
+{
+  "name": "HiBob",
+  "description": "Ask about employees, time off and other HR data in Bob.",
+  "publisher": "HiBob",
+  "website": "https://hibob.com/",
+  "url": "https://mcp.hibob.com/mcp/public",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "HR, human resources"
+}

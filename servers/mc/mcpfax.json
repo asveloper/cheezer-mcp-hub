@@ -1,0 +1,12 @@
+{
+  "name": "mcpfax",
+  "description": "Send real faxes worldwide and get a PDF report.",
+  "publisher": "mcpfax",
+  "website": "https://mcpfax.de/connect.php?lang=en",
+  "repository": "https://github.com/Ploetzeneder/mcpfax",
+  "url": "https://mcpfax.de/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "mcpfax. Send real faxes worldwide from your AI assistant. Prepaid, no subscription, PDF send report."
+}

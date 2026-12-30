@@ -1,0 +1,10 @@
+{
+  "name": "Brightdeck",
+  "description": "Create PowerPoint presentations from a prompt, or add slides to one you have.",
+  "publisher": "Brightdeck",
+  "website": "https://brightdeck.ai/",
+  "url": "https://api.brightdeck.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

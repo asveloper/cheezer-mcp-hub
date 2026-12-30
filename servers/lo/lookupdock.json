@@ -1,0 +1,11 @@
+{
+  "name": "LookupDock",
+  "description": "Phone, email and IP signals for signup checks, with shared credits and explicit uncertainty.",
+  "publisher": "bit-of-a-shambles",
+  "website": "https://lookupdock.com/",
+  "repository": "https://github.com/bit-of-a-shambles/lookupdock-mcp",
+  "url": "https://lookupdock.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

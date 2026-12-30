@@ -1,0 +1,10 @@
+{
+  "name": "Audiogram API",
+  "description": "Search podcasts and get what was said in them as text with Audiogram API.",
+  "publisher": "Audiogram API",
+  "website": "https://audiogramapi.com/",
+  "url": "https://mcp.audiogramapi.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

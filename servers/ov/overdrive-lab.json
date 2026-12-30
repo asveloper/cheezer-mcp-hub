@@ -1,0 +1,11 @@
+{
+  "name": "Overdrive Lab",
+  "description": "Write, schedule and publish a brand's social media posts, then read how they did.",
+  "publisher": "shifteddevlabs",
+  "website": "https://overdrivelab.com/agents",
+  "repository": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+  "url": "https://mcp.overdrivelab.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

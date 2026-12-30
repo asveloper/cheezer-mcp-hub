@@ -1,0 +1,12 @@
+{
+  "name": "nimistu",
+  "description": "Look up Estonian companies, their people and trademarks in public data on nimistu.ee.",
+  "publisher": "nimistu",
+  "website": "https://nimistu.ee/",
+  "repository": "https://github.com/Nimistu/nimistu-mcp",
+  "url": "https://nimistu.ee/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "nimistu - public data on Estonian companies. Public data on Estonian companies, people and trademarks from nimistu.ee. Free, no API key."
+}

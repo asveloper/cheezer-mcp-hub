@@ -1,0 +1,10 @@
+{
+  "name": "MPFIT",
+  "description": "See the stock and orders of your fulfillment warehouse in MPFIT from Russia. It only reads.",
+  "publisher": "MPFIT",
+  "website": "https://mpfit.ru/",
+  "url": "https://mcp.mpfit.ru/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

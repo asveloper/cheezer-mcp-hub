@@ -1,0 +1,22 @@
+{
+  "name": "Mikrus",
+  "description": "Look after your virtual servers at Mikrus, a host in Poland, and run commands on them.",
+  "publisher": "Mikrus",
+  "website": "https://mikr.us/",
+  "url": "https://mcp.mikr.us/",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "access_key",
+      "label": "Mikrus MCP access key",
+      "hint": "In the Mikrus panel under Konfiguracja MCP, where you first switch the access on.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

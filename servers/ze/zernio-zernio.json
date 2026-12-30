@@ -1,0 +1,13 @@
+{
+  "name": "Zernio",
+  "description": "Plan posts for your social networks, answer messages and run ads from Zernio.",
+  "publisher": "Zernio",
+  "website": "https://docs.zernio.com/",
+  "repository": "https://github.com/zernio-dev/zernio-python",
+  "url": "https://mcp.zernio.com/v2/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Zernio. Schedule social posts, manage inboxes, run ads and read analytics. Find MCP recipes in the docs."
+}

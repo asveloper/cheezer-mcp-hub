@@ -1,0 +1,12 @@
+{
+  "name": "Simplesat",
+  "description": "Read customer feedback and satisfaction scores from Simplesat.",
+  "publisher": "Simplesat",
+  "website": "https://simplesat.io/",
+  "url": "https://api.simplesat.io/mcp/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Simplesat. Search your Simplesat customer feedback and see CSAT and NPS scores and trends. Read-only."
+}

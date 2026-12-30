@@ -1,0 +1,12 @@
+{
+  "name": "Power Players",
+  "description": "Find out who represents you in the U.S., how people rate them and how to reach them.",
+  "publisher": "Power Players",
+  "website": "https://powerplayers.app/connect-ai",
+  "repository": "https://github.com/Playpowerpolitics/powerplayers-mcp",
+  "url": "https://powerplayers.app/api/mcp/v1",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Power Players. Ratings of US officials and candidates, plus ballots, contact tools and donation prep."
+}

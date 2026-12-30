@@ -1,0 +1,12 @@
+{
+  "name": "WebQC Chemistry",
+  "description": "Balance equations and work out molar mass, pH, gas laws and reaction speeds.",
+  "publisher": "WebQC",
+  "website": "https://www.webqc.org/integrations.php",
+  "url": "https://api.webqc.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "WebQC Chemistry. Balance equations, molar mass, limiting reagent, redox, oxidation states, pH, gas laws, kinetics."
+}

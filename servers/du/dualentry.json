@@ -1,0 +1,11 @@
+{
+  "name": "DualEntry",
+  "description": "Search, create and manage bills, invoices and journal entries in DualEntry.",
+  "publisher": "DualEntry",
+  "website": "https://dualentry.com/",
+  "url": "https://api.dualentry.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Sui Knowledge Base",
+  "description": "Look up how to build on the Sui blockchain in its documentation.",
+  "publisher": "Sui",
+  "website": "https://sui.io/",
+  "repository": "https://github.com/MystenLabs/sui",
+  "url": "https://sui.mcp.kapa.ai",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Sui Knowledge Base (kapa.ai). Semantic search across Sui documentation and knowledge sources, powered by kapa.ai"
+}

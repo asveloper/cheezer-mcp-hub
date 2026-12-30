@@ -1,0 +1,11 @@
+{
+  "name": "Belvo",
+  "description": "Connect your accounts in Latin America through Belvo and understand your own finances.",
+  "publisher": "Belvo",
+  "website": "https://belvo.com/",
+  "url": "https://panorama-mcp.belvo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

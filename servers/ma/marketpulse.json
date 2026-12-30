@@ -1,0 +1,11 @@
+{
+  "name": "MarketPulse",
+  "description": "SEC EDGAR filings & 6 XBRL metrics (10k+ tickers), cached FRED/ECB macro & 24-provider catalysts.",
+  "publisher": "quorumpulse",
+  "website": "https://quorumpulse.com/",
+  "repository": "https://github.com/quorumpulse/mcp",
+  "url": "https://quorumpulse.com/markets/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0
+}

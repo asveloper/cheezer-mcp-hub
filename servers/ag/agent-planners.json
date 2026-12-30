@@ -1,0 +1,11 @@
+{
+  "name": "Agent Planners",
+  "description": "Compare Google Ads and Meta spend with GA4 and Shopify sales, then run approved campaign changes.",
+  "publisher": "LRENZ",
+  "website": "https://www.agentplanners.com/",
+  "repository": "https://github.com/LRENZ/agent-planners",
+  "url": "https://www.agentplanners.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

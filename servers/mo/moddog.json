@@ -1,0 +1,21 @@
+{
+  "name": "ModDog",
+  "description": "Read-only access to your Discord server's ModDog moderation queue, rules, analytics, and community activity. Currently for ModDog Beta access customers only.",
+  "publisher": "NateHag",
+  "repository": "https://github.com/NateHag/moddog-gemini-extension",
+  "url": "https://app.moddogbot.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "moddog_api_key",
+      "label": "Moddog API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

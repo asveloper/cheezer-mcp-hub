@@ -1,0 +1,10 @@
+{
+  "name": "GlacierGrid",
+  "description": "Watch over the cooling and heating machines in all your branches in GlacierGrid.",
+  "publisher": "GlacierGrid",
+  "website": "https://glaciergrid.com/",
+  "url": "https://mcp.glaciergrid.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

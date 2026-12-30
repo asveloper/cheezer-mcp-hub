@@ -1,0 +1,22 @@
+{
+  "name": "Kobo Terminal",
+  "description": "Look up shares on the Nigerian stock market: prices since 2000, dividends and company figures.",
+  "publisher": "Kobo Terminal",
+  "website": "https://koboterminal.com/",
+  "url": "https://koboterminal.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Kobo Terminal API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Kobo Terminal NGX. Nigerian stock market (NGX) data: live prices, history since 2000, dividends, fundamentals."
+}

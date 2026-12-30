@@ -1,0 +1,24 @@
+{
+  "name": "FineProxy",
+  "description": "Buy, set up and watch data center proxies at FineProxy.",
+  "publisher": "FineProxy",
+  "website": "https://fineproxy.org/",
+  "repository": "https://github.com/Vladimirizv/fineproxy-mcp-server",
+  "url": "https://fineproxy.org/account_new/api/v1/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FineProxy API key",
+      "hint": "FineProxy API key (starts with fb_) sent as a token. Create it in Dashboard → Settings → API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "FineProxy. Buy, configure and monitor FineProxy datacenter proxies from an AI agent."
+}

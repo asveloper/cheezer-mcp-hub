@@ -1,0 +1,11 @@
+{
+  "name": "Thunderduck",
+  "description": "Query databases, BigQuery and files together with SQL in Thunderduck.",
+  "publisher": "Thunderduck",
+  "website": "https://thunderduck.ai/",
+  "url": "https://mcp.thunderduck.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Thunderduck. Query Postgres, MySQL, BigQuery, Iceberg and files with DuckDB, with per-query cost checks."
+}

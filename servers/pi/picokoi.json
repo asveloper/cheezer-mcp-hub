@@ -1,0 +1,11 @@
+{
+  "name": "Picokoi",
+  "description": "Send notifications from scripts, apps and agents and watch scheduled jobs.",
+  "publisher": "AbelNavarro",
+  "website": "https://picokoi.com/",
+  "repository": "https://github.com/AbelNavarro/picokoi-agent-skills",
+  "url": "https://picokoi.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

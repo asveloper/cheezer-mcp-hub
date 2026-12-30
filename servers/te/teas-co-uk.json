@@ -1,0 +1,11 @@
+{
+  "name": "teas.co.uk",
+  "description": "teas.co.uk, a UK tea shop, in four tools: Ask Lee, the shop as a mini site, basket, account.",
+  "publisher": "leestucker",
+  "website": "https://teas.co.uk/ai/",
+  "repository": "https://github.com/leestucker/teas-co-uk-mcp",
+  "url": "https://teas.co.uk/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

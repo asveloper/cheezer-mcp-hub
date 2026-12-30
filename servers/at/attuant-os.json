@@ -1,0 +1,10 @@
+{
+  "name": "Attuant OS",
+  "description": "Reach your company's products in Attuant with the permissions you already have.",
+  "publisher": "Attuant",
+  "repository": "https://github.com/attuant/attuant-os-mcp",
+  "url": "https://hub.attuant.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

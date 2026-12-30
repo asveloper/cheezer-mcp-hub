@@ -1,0 +1,12 @@
+{
+  "name": "Achriom",
+  "description": "Keep track of the films, books, music and games you know and get ideas for more in Achriom.",
+  "publisher": "Achriom",
+  "website": "https://www.achriom.com/",
+  "repository": "https://github.com/achriom/achriom-mcp",
+  "url": "https://mcp.achriom.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Achriom. A taste catalog your AI can read: books, movies, music, shows, games and more, and lists that play."
+}

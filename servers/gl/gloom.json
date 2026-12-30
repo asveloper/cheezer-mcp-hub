@@ -1,0 +1,12 @@
+{
+  "name": "Gloom",
+  "description": "Get stock quotes, SEC filings and transcripts from Gloom. Live data costs extra.",
+  "publisher": "Gloom",
+  "website": "https://gloom.sh/",
+  "url": "https://api.gloom.sh/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Gloom. Financial data MCP server. Free account: delayed quotes, SEC filings. Paid: live data, transcripts"
+}

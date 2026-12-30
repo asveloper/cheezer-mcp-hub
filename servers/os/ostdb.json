@@ -1,0 +1,11 @@
+{
+  "name": "OSTDB",
+  "description": "Find the soundtracks of nearly 5,000 video games, with links to Spotify, in OSTDB. It only reads.",
+  "publisher": "OSTDB",
+  "website": "https://ostdb.net/api",
+  "url": "https://mcp.ostdb.net/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OSTDB – Video Game Soundtracks. Search official video game soundtracks with Spotify, Apple Music and album.link links."
+}

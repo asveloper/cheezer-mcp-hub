@@ -1,0 +1,10 @@
+{
+  "name": "Voqalize",
+  "description": "Build Voqalize voice agents from your coding agent: playbooks for designing and building them, the Stage skills, and the Voqalize.",
+  "publisher": "Voqalize",
+  "repository": "https://github.com/voqalize/voqalize",
+  "url": "https://app.voqalize.com/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

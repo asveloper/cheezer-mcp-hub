@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Gotenberg",
+  "description": "Hosted Gotenberg: Word, PowerPoint, Excel and other office files, HTML files and web pages to PDF.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/gotenberg/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

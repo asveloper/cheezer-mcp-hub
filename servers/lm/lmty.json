@@ -1,0 +1,11 @@
+{
+  "name": "LMTY",
+  "description": "AI skills for company and market research: research any company, track how your market and competitors are moving, prepare for competitive deals, and see what people say about you in public. Open source.",
+  "publisher": "LMTYdotcom",
+  "website": "https://lmty.com/",
+  "repository": "https://github.com/LMTYdotcom/skills",
+  "url": "https://mcp.lmty.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 93
+}

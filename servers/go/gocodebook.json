@@ -1,0 +1,12 @@
+{
+  "name": "GoCodebook",
+  "description": "Look up sections of California's building codes and local zoning codes, word for word.",
+  "publisher": "GoCodebook",
+  "website": "https://gocodebook.com/",
+  "url": "https://gocodebook.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "GoCodebook — California Building Codes. Verbatim California Title 24 and local zoning code lookup by section number, with citations."
+}

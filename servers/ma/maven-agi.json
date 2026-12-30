@@ -1,0 +1,11 @@
+{
+  "name": "Maven AGI",
+  "description": "Set up the assistants that answer your customers in Maven AGI and ask them questions.",
+  "publisher": "Maven AGI",
+  "website": "https://mavenagi.com/",
+  "url": "https://mcp.mavenagi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Creatomate",
+  "description": "Make videos from templates and your own data in Creatomate.",
+  "publisher": "Creatomate",
+  "website": "https://creatomate.com/",
+  "url": "https://api.creatomate.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

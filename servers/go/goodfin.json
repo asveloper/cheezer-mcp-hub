@@ -1,0 +1,10 @@
+{
+  "name": "Goodfin",
+  "description": "Research shares in private companies before they go public, in Goodfin.",
+  "publisher": "Goodfin",
+  "website": "https://goodfin.com/",
+  "url": "https://mcp.goodfin.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Smstools",
+  "description": "Work with the text messages your company sends to its customers through Smstools.",
+  "publisher": "Smstools",
+  "website": "https://smstools.com/",
+  "url": "https://mcp.smstools.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

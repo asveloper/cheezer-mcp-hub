@@ -1,0 +1,11 @@
+{
+  "name": "La Revue Fiduciaire",
+  "description": "Search texts on French tax, labor and company law from La Revue Fiduciaire.",
+  "publisher": "La Revue Fiduciaire",
+  "website": "https://revue-fiduciaire.com/",
+  "url": "https://mcp.revue-fiduciaire.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

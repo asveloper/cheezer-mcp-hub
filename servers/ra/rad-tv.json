@@ -1,0 +1,12 @@
+{
+  "name": "Rad TV",
+  "description": "Look after your videos, playlists and channels on Rad TV. Needs a subscription.",
+  "publisher": "Rad TV",
+  "website": "https://rad.live/",
+  "url": "https://api.rad.live/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Rad TV. Manage your Rad TV videos, playlists and channels from your AI assistant (Rad TV subscription)."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "bodenrichtwert.ai",
+  "description": "Look up the official land value for an address in most parts of Germany. It only reads.",
+  "publisher": "bodenrichtwert.ai",
+  "website": "https://bodenrichtwert.ai/",
+  "url": "https://mcp.bodenrichtwert.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "bodenrichtwert.ai — Verlässliche Bodenrichtwerte für Mensch und KI. German land values (Bodenrichtwerte) by address + land-use type. Coverage varies; not in SH/SN/BY."
+}

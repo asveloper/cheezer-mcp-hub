@@ -1,0 +1,11 @@
+{
+  "name": "Made Market",
+  "description": "See the deals, tasks and contacts of your investment bank in Made Market. It only reads.",
+  "publisher": "Made Market",
+  "website": "https://mademarket.co/",
+  "url": "https://mcp.mademarket.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CRM"
+}

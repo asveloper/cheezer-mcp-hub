@@ -1,0 +1,11 @@
+{
+  "name": "VULK",
+  "description": "Create and continue apps and websites with your own VULK plan and credits.",
+  "publisher": "VULK",
+  "website": "https://vulk.dev/",
+  "repository": "https://github.com/VULK-dev/vulk-mcp-server",
+  "url": "https://app.vulk.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 8
+}

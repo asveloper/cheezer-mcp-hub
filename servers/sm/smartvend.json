@@ -1,0 +1,10 @@
+{
+  "name": "SmartVend",
+  "description": "See the sales and card payments of your vending machines in SmartVend in Russia.",
+  "publisher": "SmartVend",
+  "website": "https://smartvend.ru/",
+  "url": "https://mcp.smartvend.ru/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

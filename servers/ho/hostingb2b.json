@@ -1,0 +1,10 @@
+{
+  "name": "HostingB2B",
+  "description": "Look after your servers and cloud at the hosting company HostingB2B.",
+  "publisher": "HostingB2B",
+  "website": "https://hostingb2b.com/",
+  "url": "https://mcp.hostingb2b.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

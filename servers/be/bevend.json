@@ -1,0 +1,10 @@
+{
+  "name": "Bevend",
+  "description": "See how your vending machines are running in Bevend from Ukraine. It only reads.",
+  "publisher": "Bevend",
+  "website": "https://bevend.com.ua/",
+  "url": "https://mcp.bevend.com.ua/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

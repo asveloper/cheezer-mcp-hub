@@ -1,0 +1,11 @@
+{
+  "name": "KAT Cloud",
+  "description": "Get phone numbers in South Korea, make calls and send text messages through KAT Cloud.",
+  "publisher": "KAT Cloud",
+  "website": "https://katcloud.kr/",
+  "url": "https://api.katcloud.kr/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "KAT Cloud. Korean phone numbers for AI agents: 070 numbers, AI calls, SMS, call logs"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Remote Nomad Jobs",
+  "description": "Search jobs that you can do from anywhere in the world on Remote Nomad Jobs.",
+  "publisher": "Remote Nomad Jobs",
+  "website": "https://www.remotenomadjobs.com/",
+  "url": "https://mcp.remotenomadjobs.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Remote Nomad Jobs. Remote jobs you can do from anywhere in the world: search jobs, companies, salaries and perks."
+}

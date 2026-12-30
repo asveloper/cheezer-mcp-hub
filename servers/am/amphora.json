@@ -1,0 +1,10 @@
+{
+  "name": "Amphora",
+  "description": "Work with the documents, approvals and invoices of your office in Amphora, from Estonia.",
+  "publisher": "Amphora",
+  "website": "https://amphora.ee/",
+  "url": "https://mcp.amphora.ee/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

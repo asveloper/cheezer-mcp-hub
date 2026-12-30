@@ -1,0 +1,11 @@
+{
+  "name": "OpnForm",
+  "description": "Create online forms in OpnForm, even without an account, and share them.",
+  "publisher": "OpnForm",
+  "website": "https://opnform.com/",
+  "url": "https://api.opnform.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

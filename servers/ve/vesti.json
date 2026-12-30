@@ -1,0 +1,10 @@
+{
+  "name": "Vesti",
+  "description": "Find parties and other events in Chile on Vesti.",
+  "publisher": "Vesti",
+  "website": "https://vesti.cl/",
+  "url": "https://mcp.vesti.cl/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

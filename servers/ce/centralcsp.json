@@ -1,0 +1,10 @@
+{
+  "name": "CentralCSP",
+  "description": "See which outside scripts run on your website and what its security policy stops, in CentralCSP.",
+  "publisher": "CentralCSP",
+  "website": "https://centralcsp.com/",
+  "url": "https://mcp.centralcsp.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

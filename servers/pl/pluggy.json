@@ -1,0 +1,11 @@
+{
+  "name": "Pluggy",
+  "description": "Search the docs of Pluggy, which links apps with bank accounts in Brazil.",
+  "publisher": "Pluggy",
+  "website": "https://pluggy.ai/",
+  "url": "https://mcp.pluggy.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

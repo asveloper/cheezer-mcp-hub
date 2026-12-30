@@ -1,0 +1,11 @@
+{
+  "name": "ForthClear Liquidation Marketplace",
+  "description": "Search surplus, overstock and returned lots, request quotes, and check out via OAuth or API key.",
+  "publisher": "Reits0",
+  "website": "https://app.forthclear.io/",
+  "repository": "https://github.com/Reits0/forthclear-plugin",
+  "url": "https://app.forthclear.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

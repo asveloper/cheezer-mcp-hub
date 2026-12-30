@@ -1,0 +1,11 @@
+{
+  "name": "Feisty Duck",
+  "description": "Use the books and training on TLS and encryption in your Feisty Duck account.",
+  "publisher": "Feisty Duck",
+  "website": "https://feistyduck.com/",
+  "url": "https://mcp.feistyduck.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

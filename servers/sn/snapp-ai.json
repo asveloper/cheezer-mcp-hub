@@ -1,0 +1,12 @@
+{
+  "name": "Snapp AI",
+  "description": "Build apps for iPhone and Android by describing them and put them into the app stores.",
+  "publisher": "Snapp AI",
+  "website": "https://snappai.co/connect",
+  "repository": "https://github.com/savaskalkan/snapp-mcp",
+  "url": "https://snappai.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Snapp. Build iOS and Android apps, websites and games by chat. One-tap store publishing in Snapp."
+}

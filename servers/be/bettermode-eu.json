@@ -1,0 +1,11 @@
+{
+  "name": "Bettermode EU",
+  "description": "Manage spaces, posts and members in Bettermode, for communities in the EU.",
+  "publisher": "Bettermode",
+  "website": "https://bettermode.com/",
+  "url": "https://mcp.bettermode.de/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

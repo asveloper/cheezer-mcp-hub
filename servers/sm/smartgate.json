@@ -1,0 +1,22 @@
+{
+  "name": "SmartGate",
+  "description": "Search, fetch, compress, dedup, budget, memory, pipelines. Not an LLM proxy.",
+  "publisher": "smartgate-network",
+  "website": "https://smartgate.network/",
+  "repository": "https://github.com/smartgate-network/smartgate-workflows",
+  "url": "https://smartgate.network/api/mcp",
+  "category": "search",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "smartgate_api_key",
+      "label": "Smart Gate API key",
+      "hint": "Key from smartgate.network Dashboard → API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 3
+}

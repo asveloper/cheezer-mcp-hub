@@ -1,0 +1,23 @@
+{
+  "name": "Conduit",
+  "description": "24-tool hosted SEC EDGAR connector: filings, fundamentals, segments, peers, insiders.",
+  "publisher": "nrupala",
+  "website": "https://pipavia.com/",
+  "repository": "https://github.com/nrupala/conduit-gemini-extension",
+  "url": "https://mcp.pipavia.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "conduit_api_key",
+      "label": "Conduit API Key",
+      "hint": "Your Conduit API key from pipavia.com (a free tier is available).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

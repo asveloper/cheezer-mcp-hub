@@ -1,0 +1,10 @@
+{
+  "name": "Belgian Annual Accounts",
+  "description": "Read the annual accounts of Belgian companies from the National Bank of Belgium in English.",
+  "publisher": "NBB Annual Accounts MCP",
+  "website": "https://nbb-mcp.be/",
+  "url": "https://nbb-mcp.be/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Astro by Astronomer",
+  "description": "Look after your Apache Airflow data pipelines in Astro by Astronomer.",
+  "publisher": "Astronomer",
+  "website": "https://astronomer.io/",
+  "url": "https://api.astronomer.io/labs/v1/astro/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Nihoner",
+  "description": "Learn Japanese with Nihoner: look up words and kanji, do quizzes and test your JLPT level.",
+  "publisher": "Nihoner",
+  "website": "https://nihoner.com/",
+  "url": "https://mcp.nihoner.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

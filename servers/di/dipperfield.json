@@ -1,0 +1,11 @@
+{
+  "name": "Dipperfield",
+  "description": "Plan which account to take money from in retirement and what U.S. tax you pay, with Dipperfield.",
+  "publisher": "Dipperfield",
+  "website": "https://dipperfield.com/",
+  "url": "https://mcp.dipperfield.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dipperfield. US retirement withdrawal tax planner: draw order, Roth conversion room, IRMAA, ACA line, and RMDs."
+}

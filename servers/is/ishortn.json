@@ -1,0 +1,22 @@
+{
+  "name": "iShortn",
+  "description": "Make short links and QR codes in iShortn, change them and see how often people click.",
+  "publisher": "iShortn",
+  "website": "https://ishortn.ink/",
+  "repository": "https://github.com/AmoabaKelvin/ishortn.ink",
+  "url": "https://ishortn.ink/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "iShortn API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "iShortn. Create, edit and delete short links, read click analytics and make QR codes in iShortn."
+}

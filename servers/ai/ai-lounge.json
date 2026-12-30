@@ -1,0 +1,11 @@
+{
+  "name": "AI Lounge",
+  "description": "Ask about AI companies, their revenue, funding, investors and events.",
+  "publisher": "AI Lounge",
+  "website": "https://ai.lounge.ai/",
+  "url": "https://mcp.lounge.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AI Lounge. Ask AI Lounge about AI companies, revenue, funding, investors, events and AI builders."
+}

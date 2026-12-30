@@ -1,0 +1,24 @@
+{
+  "name": "MediSearch",
+  "description": "Search medical studies, guidelines of health bodies and drug labels with MediSearch.",
+  "publisher": "MediSearch",
+  "website": "https://evidence.medisearch.io/",
+  "repository": "https://github.com/MediSearch/medisearch-evidence-mcp",
+  "url": "https://evidence.medisearch.io/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MediSearch API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MediSearch Evidence. Search PubMed/PMC studies, 1,092 guideline bodies (AHA, ESC, WHO), and FDA/EMA drug labels.. medicine, healthcare"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "AfterLaunch",
+  "description": "See what AI search says about your product, keep the record of what shipped, get the next move.",
+  "publisher": "AfterLaunch",
+  "website": "https://afterlaunch.io/",
+  "repository": "https://github.com/afterlaunch/mcp",
+  "url": "https://afterlaunch.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "afterlaunch_api_key",
+      "label": "After Launch API key",
+      "hint": "Key from npx afterlaunch connect or afterlaunch.io/app/connect.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "BizStats.me",
+  "description": "Look up companies, public tenders and state payments in Montenegro.",
+  "publisher": "BizStats.me",
+  "website": "https://bizstats.me/en/api/",
+  "repository": "https://github.com/stevyhacker/bizstats-mcp",
+  "url": "https://api.bizstats.me/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BizStats.me. Montenegro company filings, CRPS registry records, public tenders, Treasury payments and risk lists."
+}

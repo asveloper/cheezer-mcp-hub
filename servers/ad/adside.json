@@ -1,0 +1,24 @@
+{
+  "name": "Adside",
+  "description": "Let Adside set up your ads on Google, Meta and LinkedIn and make them work better.",
+  "publisher": "Adside",
+  "website": "https://www.adside.ai/",
+  "url": "https://api.adside.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Adside API key",
+      "hint": "API key from your Adside account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AI agents that manage paid ads on Meta, LinkedIn, and Google Ads from any MCP client."
+}

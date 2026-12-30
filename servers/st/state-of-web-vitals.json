@@ -1,0 +1,13 @@
+{
+  "name": "State of Web Vitals",
+  "description": "Compare how fast websites are by CMS, CDN and framework.",
+  "publisher": "corewebvitals.io",
+  "website": "https://www.corewebvitals.io/state-of-cwv",
+  "repository": "https://github.com/corewebvitals/state-of-cwv-mcp",
+  "url": "https://www.corewebvitals.io/api/state-of-cwv/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "State of Web Vitals. Core Web Vitals metrics by CMS, CDN, and framework — free remote MCP, no auth."
+}

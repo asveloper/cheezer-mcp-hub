@@ -1,0 +1,10 @@
+{
+  "name": "Surense",
+  "description": "See the customers, contacts and meetings of your insurance agency in Israel in Surense. It only reads.",
+  "publisher": "Surense",
+  "website": "https://surense.com/",
+  "url": "https://mcp.surense.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

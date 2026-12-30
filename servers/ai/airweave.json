@@ -1,0 +1,25 @@
+{
+  "name": "Airweave",
+  "description": "Search everything you collected from your company's apps in Airweave with a plain question.",
+  "publisher": "Airweave",
+  "website": "https://airweave.ai/",
+  "repository": "https://github.com/airweave-ai/airweave",
+  "url": "https://mcp.airweave.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Airweave API key",
+      "hint": "Your Airweave API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Airweave Search. MCP server for searching Airweave collections with natural language queries."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "TripClap",
+  "description": "Ask travel agencies in India for offers for a trip made for you, through TripClap.",
+  "publisher": "TripClap",
+  "website": "https://tripclap.com/",
+  "url": "https://mcp.tripclap.com/",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

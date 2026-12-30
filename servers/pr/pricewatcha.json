@@ -1,0 +1,11 @@
+{
+  "name": "Pricewatcha",
+  "description": "Follow the price of goods in online shops and get a mail when it falls with Pricewatcha.",
+  "publisher": "Pricewatcha",
+  "website": "https://pricewatcha.com/",
+  "url": "https://mcp.pricewatcha.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Track prices & price history on any online shop, with alerts and an API. e-commerce, ecommerce, online store"
+}

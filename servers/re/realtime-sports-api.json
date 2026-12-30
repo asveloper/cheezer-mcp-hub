@@ -1,0 +1,23 @@
+{
+  "name": "Realtime Sports API",
+  "description": "Look up live scores, plays and schedules of U.S. leagues and 23 football leagues.",
+  "publisher": "Realtime Sports API",
+  "website": "https://www.realtimesportsapi.com/",
+  "url": "https://www.realtimesportsapi.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Realtime Sports API API key",
+      "hint": "Your Realtime Sports API key as a token. Free key, no card (1,000 calls in the first 30 days): realtimesportsapi.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Realtime Sports API. Live scores, play-by-play, box scores, odds, injuries: NFL, NBA, NHL, MLB, NCAA, 23 soccer leagues"
+}

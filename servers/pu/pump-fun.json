@@ -1,0 +1,22 @@
+{
+  "name": "pump.fun",
+  "description": "Look up public profiles, posts about coins and the best earners at pump.fun. It only reads.",
+  "publisher": "pump.fun",
+  "website": "https://pump.fun/",
+  "url": "https://mcp.pump.fun/mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "pump.fun API key",
+      "hint": "Apply at developers.pump.fun. Once approved, create a key there, it costs $10 a month. It starts with pf_live_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LawnPro",
+  "description": "Look up the customers, schedule, estimates and invoices of your lawn care business.",
+  "publisher": "LawnPro",
+  "website": "https://lawnprosoftware.com/",
+  "url": "https://secure.lawnprosoftware.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

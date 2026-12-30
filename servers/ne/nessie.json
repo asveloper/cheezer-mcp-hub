@@ -1,0 +1,11 @@
+{
+  "name": "Nessie",
+  "description": "Search your team's chats with different chat assistants in one place, in Nessie.",
+  "publisher": "Nessie Labs",
+  "website": "https://nessielabs.com/",
+  "url": "https://mcp.nessielabs.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nessie. Shared memory and context across ChatGPT, Claude, Claude Code, Codex, Cursor and 20+ AI tools"
+}

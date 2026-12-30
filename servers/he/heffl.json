@@ -1,0 +1,11 @@
+{
+  "name": "Heffl",
+  "description": "Work with your contacts, deals and follow-ups in Heffl, a CRM for small companies.",
+  "publisher": "Heffl",
+  "website": "https://heffl.com/",
+  "url": "https://api.heffl.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CRM"
+}

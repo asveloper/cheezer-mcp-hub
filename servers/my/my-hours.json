@@ -1,0 +1,12 @@
+{
+  "name": "My Hours",
+  "description": "Track time on your projects and tasks and see reports in My Hours.",
+  "publisher": "My Hours",
+  "website": "https://myhours.com/",
+  "url": "https://mcp.myhours.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "project management, to-do lists, todo"
+}

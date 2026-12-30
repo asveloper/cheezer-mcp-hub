@@ -1,0 +1,12 @@
+{
+  "name": "TableAll",
+  "description": "Find Michelin-starred restaurants in Japan with menus and free tables on TableAll.",
+  "publisher": "TableAll",
+  "website": "https://tableall.com/",
+  "url": "https://mcp.tableall.com/sse",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Access Japan's finest Michelin-starred restaurants. Search, check availability, and browse menus."
+}

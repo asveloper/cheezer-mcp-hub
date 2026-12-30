@@ -1,0 +1,10 @@
+{
+  "name": "Data Stone",
+  "description": "Find companies in Brazil that could become customers with the data of Data Stone.",
+  "publisher": "Data Stone",
+  "website": "https://datastone.com.br/",
+  "url": "https://mcp.datastone.com.br/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

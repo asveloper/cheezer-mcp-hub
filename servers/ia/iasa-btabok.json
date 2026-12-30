@@ -1,0 +1,11 @@
+{
+  "name": "Iasa BTABoK",
+  "description": "Search the handbook of Iasa for IT architects and draw models of your systems with it.",
+  "publisher": "Iasa",
+  "website": "https://iasaglobal.org/",
+  "url": "https://mcp.iasaglobal.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

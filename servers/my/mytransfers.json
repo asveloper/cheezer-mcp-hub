@@ -1,0 +1,11 @@
+{
+  "name": "MyTransfers",
+  "description": "Find private transfers from airports worldwide and see their prices on MyTransfers.",
+  "publisher": "MyTransfers",
+  "website": "https://mytransfers.com/",
+  "url": "https://mcp.mytransfers.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

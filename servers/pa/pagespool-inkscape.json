@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Inkscape",
+  "description": "Hosted Inkscape: export SVG to PNG, PDF or EPS, a PNG at the size and background you set.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/inkscape/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 2
+}

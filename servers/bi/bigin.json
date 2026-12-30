@@ -1,0 +1,11 @@
+{
+  "name": "Bigin",
+  "description": "Manage contacts, pipelines and tasks of a small business in Bigin.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://bigin.zohomcp.com/mcp/message",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

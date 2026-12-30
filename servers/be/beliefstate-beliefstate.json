@@ -1,0 +1,13 @@
+{
+  "name": "BeliefState",
+  "description": "Look into a company on the stock market: its results, reports, risks and what investors say.",
+  "publisher": "BeliefState",
+  "website": "https://docs.beliefstate.ai/",
+  "repository": "https://github.com/Antcolombo/beliefstate-agent-integrations",
+  "url": "https://beliefstate.ai/v1/research/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "BeliefState. Stock research by ticker or company name. Check earnings, filings, risks and cited investor views."
+}

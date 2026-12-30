@@ -1,0 +1,11 @@
+{
+  "name": "Moveworks Docs",
+  "description": "Read how to build helpers that answer staff and do tasks with Moveworks.",
+  "publisher": "Moveworks",
+  "website": "https://moveworks.com/",
+  "url": "https://docs.moveworks.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

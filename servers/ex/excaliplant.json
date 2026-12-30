@@ -1,0 +1,48 @@
+{
+  "name": "Excaliplant",
+  "description": "Turn PlantUML into hand-drawn diagrams as Excalidraw, SVG or PNG.",
+  "publisher": "grethel-labs",
+  "repository": "https://github.com/grethel-labs/excaliplant",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 3,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@grethel-labs/excaliplant",
+      "version": "1.15.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "excaliplant-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 15503360
+  },
+  "tools": [
+    {
+      "name": "render_plantuml",
+      "title": "Render PlantUML",
+      "description": "Render PlantUML source text to an SVG, a PNG image or an Excalidraw JSON document. Only the first @start...@end block (or the given page of a newpage document) is rendered. Parse warnings are…",
+      "readOnly": true
+    },
+    {
+      "name": "validate_plantuml",
+      "title": "Validate PlantUML",
+      "description": "Parse PlantUML source text without rendering it. Returns the detected diagram kind and the diagnostics (line-based warnings) of every @start...@end block.",
+      "readOnly": true
+    },
+    {
+      "name": "list_diagram_types",
+      "title": "List diagram types",
+      "description": "List the diagram types excaliplant can render (kind, title and the @start tags that select them) and the available themes.",
+      "readOnly": true
+    },
+    {
+      "name": "get_example",
+      "title": "Get example diagram",
+      "description": "Return bundled PlantUML example sources. Without arguments, or with only kind, it lists the available examples; with name (and optionally kind) it returns the source of one example.",
+      "readOnly": true
+    }
+  ]
+}

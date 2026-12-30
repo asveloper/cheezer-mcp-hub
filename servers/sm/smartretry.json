@@ -1,0 +1,11 @@
+{
+  "name": "SmartRetry",
+  "description": "Look up why a card payment was refused and which bank issued the card with SmartRetry.",
+  "publisher": "SmartRetry",
+  "website": "https://www.smartretry.com/",
+  "url": "https://tools.mcp.smartretry.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SmartRetry Payment Tools. Free BIN, issuer, MCC and decline code lookups for card payments (Visa, Mastercard, Stripe, Adyen)."
+}

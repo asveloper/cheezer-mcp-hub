@@ -1,0 +1,23 @@
+{
+  "name": "OnArrival Travel",
+  "description": "Book flights and hotels on your OnArrival account. You pay by payment link.",
+  "publisher": "OnArrival",
+  "website": "https://agents.onarrival.com/",
+  "repository": "https://github.com/OnArrival/agent-plugins",
+  "url": "https://mcp.onarrival.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "onarrival_connection",
+      "label": "On Arrival connection",
+      "hint": "The oa_agt_… part of a connection you create at agents.onarrival.com.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

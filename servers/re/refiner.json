@@ -1,0 +1,11 @@
+{
+  "name": "Refiner",
+  "description": "Look at the surveys in your app, their answers and reports in Refiner. It only reads.",
+  "publisher": "Refiner",
+  "website": "https://refiner.io/",
+  "url": "https://app.refiner.io/v001/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

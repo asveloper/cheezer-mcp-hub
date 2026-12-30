@@ -1,0 +1,24 @@
+{
+  "name": "Browser Use",
+  "description": "Let a cloud browser do web tasks, fill in forms and collect data with Browser Use.",
+  "publisher": "Browser Use",
+  "website": "https://browser-use.com/",
+  "repository": "https://github.com/browser-use/browser-use",
+  "url": "https://api.browser-use.com/v3/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Browser Use API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Browser-Use-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Stealth browser infrastructure for AI agents: run web tasks, fill forms, extract data."
+}

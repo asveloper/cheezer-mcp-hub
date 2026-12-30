@@ -1,0 +1,10 @@
+{
+  "name": "Clara",
+  "description": "Let Clara answer the phone of your business and see who called and why.",
+  "publisher": "Clara",
+  "website": "https://heyitsclara.com/",
+  "url": "https://mcp.heyitsclara.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

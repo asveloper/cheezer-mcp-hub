@@ -1,0 +1,23 @@
+{
+  "name": "Gangway AIS",
+  "description": "Look up ships, ports, arrivals and waiting times at anchor. A free account gives you the key.",
+  "publisher": "Gangway AIS",
+  "website": "https://gangwayais.com/",
+  "url": "https://gangwayais.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Gangway AIS API key",
+      "hint": "A free account's key answers nine of the tools, 24 hours behind; the others need a paid plan.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Gangway AIS. Vessels, ports, port calls and waiting times at anchor from licensed AIS. Read only; needs a key."
+}

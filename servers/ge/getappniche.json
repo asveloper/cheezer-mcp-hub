@@ -1,0 +1,23 @@
+{
+  "name": "GetAppNiche",
+  "description": "See what apps in the App Store and Google Play earn, how many get them and what users write.",
+  "publisher": "GetAppNiche",
+  "website": "https://getappniche.com/",
+  "repository": "https://github.com/getappniche-com/mcp",
+  "url": "https://api.getappniche.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GetAppNiche API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Official GetAppNiche server: App Store & Google Play revenue, downloads, keywords and reviews."
+}

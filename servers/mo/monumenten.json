@@ -1,0 +1,34 @@
+{
+  "name": "Monumenten",
+  "description": "Tells whether a Dutch address is a listed building or in a protected townscape, as the rent point system counts it.",
+  "publisher": "Woonstad Rotterdam",
+  "repository": "https://github.com/woonstadrotterdam/mcp-monumenten",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-monumenten",
+      "version": "4.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-monumenten",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 314773504
+  },
+  "tools": [
+    {
+      "name": "get_verblijfsobject_id",
+      "description": "Get verblijfsobject ID using address. Use postal_code + house_number OR street + house_number + city. Additional filters like house_letter and house_suffix can be provided for more precise matching.",
+      "readOnly": true
+    },
+    {
+      "name": "get_monumental_status",
+      "description": "Get the monumental status of a verblijfsobject. Always mention the source for the Rijksmonument status if it is a Rijksmonument. (RCE = Rijksdienst voor het Cultureel Erfgoed.) Reply in the user's…",
+      "readOnly": true
+    }
+  ]
+}

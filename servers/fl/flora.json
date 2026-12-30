@@ -1,0 +1,13 @@
+{
+  "name": "FLORA",
+  "description": "Work on images, videos, sound and 3D on FLORA's shared creative canvas.",
+  "publisher": "FLORA",
+  "website": "https://flora.ai/",
+  "repository": "https://github.com/florafauna-ai/flora-mcp-skills",
+  "url": "https://agents.flora.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "FLORA. Generate and edit images, video, audio, text and 3D on FLORA's AI creative canvas."
+}

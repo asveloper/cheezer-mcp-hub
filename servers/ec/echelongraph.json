@@ -1,0 +1,12 @@
+{
+  "name": "EchelonGraph",
+  "description": "Look up software flaws, whether they are used in attacks and which of your parts have them.",
+  "publisher": "EchelonGraph",
+  "website": "https://echelongraph.io/",
+  "repository": "https://github.com/echelongraph/echelongraph-mcp",
+  "url": "https://mcp.echelongraph.io/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "EchelonGraph CVE & Exposure. CVE, KEV, EPSS, SBOM and advisory lookups; per-CVE exposure from Shodan data ( Shodan). Keyless."
+}

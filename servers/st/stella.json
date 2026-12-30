@@ -1,0 +1,11 @@
+{
+  "name": "Stella",
+  "description": "Search case law and legislation and work with accessible matters and documents in stella.",
+  "publisher": "Stella",
+  "website": "https://stll.app/docs/get-started/connect-ai-assistant/",
+  "repository": "https://github.com/stella/plugins",
+  "url": "https://api.stll.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

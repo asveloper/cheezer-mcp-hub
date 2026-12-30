@@ -1,0 +1,11 @@
+{
+  "name": "Seiji-DB Lab",
+  "description": "Count how often a word was said in Japan's parliament since 1890.",
+  "publisher": "Seiji-DB",
+  "website": "https://seiji-db.jp/",
+  "url": "https://seiji-db.jp/lab/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Seiji-DB Lab. Count words in Japanese Diet speeches since 1890 with a Seiji-DB Lab account. Official sources."
+}

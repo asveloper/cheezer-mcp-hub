@@ -1,0 +1,11 @@
+{
+  "name": "PapaHR",
+  "description": "Ask who is away, how hiring goes and what your team costs, in the HR system PapaHR.",
+  "publisher": "PapaHR",
+  "website": "https://papahr.com/",
+  "url": "https://papahr.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PapaHR. Ask Claude or ChatGPT about your team in PapaHR: who is away, hiring, probation, eNPS, HR costs."
+}

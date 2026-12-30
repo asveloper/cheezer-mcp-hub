@@ -1,0 +1,10 @@
+{
+  "name": "Domain Name API",
+  "description": "Register, renew and move domain names for your customers with Domain Name API.",
+  "publisher": "Domain Name API",
+  "website": "https://domainnameapi.com/",
+  "url": "https://mcp.domainnameapi.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

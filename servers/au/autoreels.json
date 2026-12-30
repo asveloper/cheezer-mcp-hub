@@ -1,0 +1,13 @@
+{
+  "name": "AutoReels",
+  "description": "Start a series of short videos on a topic that AutoReels makes and posts at set times.",
+  "publisher": "AutoReels",
+  "website": "https://autoreels.ai/ai-assistants",
+  "repository": "https://github.com/xindex2/autoreels-mcp",
+  "url": "https://autoreels.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AutoReels: faceless AI video channels. Create faceless AI video series that post on a schedule to TikTok, YouTube, Instagram and more."
+}

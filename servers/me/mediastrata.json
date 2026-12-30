@@ -1,0 +1,11 @@
+{
+  "name": "MediaStrata",
+  "description": "AI video dubbing in 78 languages: uploads, transcripts, voice casting, quotes, jobs, dubbed files.",
+  "publisher": "cmaftuleac",
+  "website": "https://mediastrata.pro/",
+  "repository": "https://github.com/cmaftuleac/mediastrata-gemini-extension",
+  "url": "https://mediastrata.pro/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

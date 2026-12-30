@@ -1,0 +1,23 @@
+{
+  "name": "Smartsheet Australia",
+  "description": "Read and update sheets, rows, reports and projects in Smartsheet, for accounts in Australia.",
+  "publisher": "Smartsheet",
+  "website": "https://www.smartsheet.com/",
+  "url": "https://mcp.smartsheet.au",
+  "category": "productivity",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Smartsheet API token",
+      "hint": "In Smartsheet under Account, Apps & Integrations, API Access, of the same region.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

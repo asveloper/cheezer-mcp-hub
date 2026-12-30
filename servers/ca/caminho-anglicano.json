@@ -1,0 +1,12 @@
+{
+  "name": "Caminho Anglicano",
+  "description": "Look up the Anglican church year, readings and daily prayers in Portuguese. It only reads.",
+  "publisher": "Caminho Anglicano",
+  "website": "https://caminhoanglicano.com.br/",
+  "repository": "https://github.com/dodopok/estevao-mcp",
+  "url": "https://mcp.caminhoanglicano.com.br/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Anglican liturgical calendar, lectionary and Daily Office (Book of Common Prayer) via Estevão API"
+}

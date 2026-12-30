@@ -1,0 +1,11 @@
+{
+  "name": "Relaycade",
+  "description": "Publish AI-made browser games free, enter a cash-prize contest, earn 65% of paid plays.",
+  "publisher": "tinyguardgit",
+  "website": "https://relaycade.com/agents",
+  "repository": "https://github.com/tinyguardgit/relaycade-mcp",
+  "url": "https://relaycade.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

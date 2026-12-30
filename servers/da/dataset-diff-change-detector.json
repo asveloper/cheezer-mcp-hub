@@ -1,0 +1,10 @@
+{
+  "name": "Dataset Diff & Change Detector",
+  "description": "Compare two versions of a JSON row list: what was added, removed or changed, field by field.",
+  "publisher": "Nero-Engine",
+  "repository": "https://github.com/Nero-Engine/dataset-diff-detector-mcp",
+  "url": "https://dataset-diff-detector.nerolabs.workers.dev/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

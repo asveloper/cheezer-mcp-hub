@@ -1,0 +1,11 @@
+{
+  "name": "EarnIn",
+  "description": "See how much of your pay you have already earned before payday, in EarnIn. It only reads.",
+  "publisher": "EarnIn",
+  "website": "https://earnin.com/",
+  "url": "https://mcp.earnin.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

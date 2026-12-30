@@ -1,0 +1,10 @@
+{
+  "name": "MaxRewards",
+  "description": "See spending, bills, offers and points of your U.S. credit cards in MaxRewards. It only reads.",
+  "publisher": "MaxRewards",
+  "website": "https://maxrewards.com/",
+  "url": "https://mcp.maxrewards.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

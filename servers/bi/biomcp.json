@@ -1,0 +1,11 @@
+{
+  "name": "BioMCP",
+  "description": "Search papers, clinical trials, genes and variants for research on diseases.",
+  "publisher": "GenomOncology",
+  "website": "https://biomcp.org/",
+  "url": "https://biomcp.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BioMCP: biomedical research. Search PubMed, ClinicalTrials.gov, ClinVar, openFDA and more: trials, drugs, genes, variants, papers. medicine, healthcare"
+}

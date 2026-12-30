@@ -1,0 +1,11 @@
+{
+  "name": "Jotter",
+  "description": "Save notes and conversation context from one AI assistant and load them into another.",
+  "publisher": "HelixMediaLabs",
+  "website": "https://jotter.fyi/",
+  "repository": "https://github.com/HelixMediaLabs/jotter-plugin",
+  "url": "https://jotter.fyi/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

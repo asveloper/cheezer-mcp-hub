@@ -1,0 +1,11 @@
+{
+  "name": "Revenue.io",
+  "description": "Look up the calls of your sales team and how they went, in Revenue.io.",
+  "publisher": "Revenue.io",
+  "website": "https://revenue.io/",
+  "url": "https://mcp.revenue.io/",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Overmind",
+  "description": "Prepare data from your own app, train small models on it and put them to use in Overmind.",
+  "publisher": "Overmind",
+  "website": "https://overmindlab.ai/",
+  "url": "https://api.overmindlab.ai/api/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RudderStack",
+  "description": "Inspect RudderStack workspaces, pipelines, and schemas, and manage transformations and audiences.",
+  "publisher": "rudderlabs",
+  "website": "https://www.rudderstack.com/",
+  "repository": "https://github.com/rudderlabs/rudderstack-mcp",
+  "url": "https://mcp.rudderstack.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 1
+}

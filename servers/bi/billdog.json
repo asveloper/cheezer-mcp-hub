@@ -1,0 +1,11 @@
+{
+  "name": "BillDog",
+  "description": "Beyond paywalls & analytics: BillDog + CortX AI IAPs, A/B tests, journeys & messaging (64 tools).",
+  "publisher": "BillDog",
+  "website": "https://billdog.io/",
+  "repository": "https://github.com/billdogai/billdog-mcp",
+  "url": "https://api.billdog.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

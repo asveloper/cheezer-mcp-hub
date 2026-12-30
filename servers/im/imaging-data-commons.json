@@ -1,0 +1,12 @@
+{
+  "name": "Imaging Data Commons",
+  "description": "Find open medical images of cancer, such as CT and MRI scans, from the U.S. cancer institute.",
+  "publisher": "National Cancer Institute",
+  "website": "https://cancer.gov/",
+  "url": "https://api.imaging.datacommons.cancer.gov/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "medicine, healthcare"
+}

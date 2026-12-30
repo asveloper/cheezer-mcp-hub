@@ -1,0 +1,10 @@
+{
+  "name": "Cover",
+  "description": "Run your publishing house in Cover, software for publishers from Germany.",
+  "publisher": "COVERNET",
+  "website": "https://covernet.de/",
+  "url": "https://mcp.covernet.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

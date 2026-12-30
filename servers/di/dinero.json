@@ -1,0 +1,12 @@
+{
+  "name": "Dinero",
+  "description": "Send invoices and do the bookkeeping of a Danish business in Dinero.",
+  "publisher": "Dinero",
+  "website": "https://dinero.dk/",
+  "url": "https://mcp.dinero.dk/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "accounting, bookkeeping"
+}

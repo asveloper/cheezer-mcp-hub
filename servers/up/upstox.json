@@ -1,0 +1,11 @@
+{
+  "name": "Upstox",
+  "description": "See your shares, funds, orders and market prices at the Indian broker Upstox.",
+  "publisher": "Upstox",
+  "website": "https://upstox.com/",
+  "url": "https://mcp.upstox.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

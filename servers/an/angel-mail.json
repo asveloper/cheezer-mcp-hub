@@ -1,0 +1,10 @@
+{
+  "name": "Angel Mail",
+  "description": "Sort your Gmail and get draft replies in your own style. Nothing is sent before you say yes.",
+  "publisher": "Angel Mail",
+  "website": "https://angelmail.io/",
+  "url": "https://app.angelmail.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

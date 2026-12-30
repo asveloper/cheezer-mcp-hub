@@ -1,0 +1,11 @@
+{
+  "name": "Droply",
+  "description": "Publish pages, documents and files as shareable links, and update them without changing the link.",
+  "publisher": "fcl11",
+  "website": "https://droply.so/",
+  "repository": "https://github.com/fcl11/droply-cli",
+  "url": "https://droply.so/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

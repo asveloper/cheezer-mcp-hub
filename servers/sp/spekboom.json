@@ -1,0 +1,10 @@
+{
+  "name": "Spekboom",
+  "description": "Find safari camps and farm stays in South Africa that help nature on Spekboom.",
+  "publisher": "Spekboom",
+  "website": "https://spekboom.org/",
+  "url": "https://mcp.spekboom.org/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

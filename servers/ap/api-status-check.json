@@ -1,0 +1,12 @@
+{
+  "name": "API Status Check",
+  "description": "Check whether a website or cloud service is down right now and how often it failed before.",
+  "publisher": "API Status Check",
+  "website": "https://apistatuscheck.com/",
+  "repository": "https://github.com/shibley/apistatuscheck-mcp-server",
+  "url": "https://apistatuscheck.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "API Status Check. Live status probes plus published uptime and incident history for 280+ APIs and cloud services."
+}

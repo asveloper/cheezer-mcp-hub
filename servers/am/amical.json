@@ -1,0 +1,11 @@
+{
+  "name": "Amical",
+  "description": "Find the texts and notes you dictated with Amical, an open-source dictation app.",
+  "publisher": "Amical",
+  "website": "https://amical.ai/",
+  "url": "https://mcp.amical.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

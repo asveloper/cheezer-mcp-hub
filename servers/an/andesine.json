@@ -1,0 +1,11 @@
+{
+  "name": "Andesine",
+  "description": "Search, write and publish pages of your knowledge base, website content and docs in Andesine.",
+  "publisher": "Vrite",
+  "repository": "https://github.com/vriteio/andesine",
+  "url": "https://api.andesine.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 2343
+}

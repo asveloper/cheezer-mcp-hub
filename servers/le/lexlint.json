@@ -1,0 +1,11 @@
+{
+  "name": "LexLint",
+  "description": "Find out which laws apply to your software in each country, with sources, in LexLint.",
+  "publisher": "LexLint",
+  "website": "https://mcp.lexlint.io/",
+  "url": "https://mcp.lexlint.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "LexLint: a lint for the law that governs software. Declare what your app does and where it operates; get cited, jurisdiction-specific findings."
+}

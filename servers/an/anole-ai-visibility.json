@@ -1,0 +1,11 @@
+{
+  "name": "Anole AI Visibility",
+  "description": "Audit website AI readiness, publish Markdown pages and manage llms.txt.",
+  "publisher": "piotrlitwa",
+  "website": "https://anole.app/en/connect",
+  "repository": "https://github.com/piotrlitwa/anole-connector",
+  "url": "https://anole.app/mcp/",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

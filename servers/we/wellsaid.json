@@ -1,0 +1,11 @@
+{
+  "name": "WellSaid",
+  "description": "Turn text into voice recordings with the voices of WellSaid.",
+  "publisher": "WellSaid Labs",
+  "website": "https://wellsaidlabs.com/",
+  "url": "https://mcp.wellsaidlabs.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Anchor Browser",
+  "description": "Run tasks on websites in cloud browsers with Anchor Browser.",
+  "publisher": "Anchor Browser",
+  "website": "https://anchorbrowser.io/",
+  "url": "https://api.anchorbrowser.io/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Anchor Browser. Cloud browsers for AI agents: get past bot detection, sign in with MFA, run web tasks at scale."
+}

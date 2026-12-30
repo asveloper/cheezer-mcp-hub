@@ -1,0 +1,11 @@
+{
+  "name": "YogaMag",
+  "description": "Find yoga poses, routines and articles on YogaMag, and calculate a birth chart.",
+  "publisher": "YogaMag",
+  "website": "https://yogamag.co.in/",
+  "url": "https://yogamag.co.in/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "YogaMag. Read-only yoga library: poses, routines, articles, books, plus birth chart and numerology tools."
+}

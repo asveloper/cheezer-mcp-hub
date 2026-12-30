@@ -1,0 +1,11 @@
+{
+  "name": "BulkTranscripts YouTube",
+  "description": "YouTube transcripts: one video, a whole channel or playlist, search, new uploads.",
+  "publisher": "pratie",
+  "website": "https://bulktranscripts.co/",
+  "repository": "https://github.com/pratie/bulktranscripts-mcp",
+  "url": "https://bulktranscripts.co/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Maps Census",
+  "description": "Count the businesses on Google Maps by place and kind and see how many are online.",
+  "publisher": "Scrap.io",
+  "website": "https://scrap.io/",
+  "url": "https://scrap.io/mcp/census",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Maps Census. Statistics on Google Maps businesses by place and business type: counts, shares and online presence."
+}

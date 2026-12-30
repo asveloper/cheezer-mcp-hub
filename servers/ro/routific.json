@@ -1,0 +1,11 @@
+{
+  "name": "Routific",
+  "description": "Plan the shortest routes for your deliveries with Routific and send them to your drivers.",
+  "publisher": "Routific",
+  "website": "https://routific.com/",
+  "url": "https://mcp.routific.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

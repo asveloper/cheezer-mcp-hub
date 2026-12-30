@@ -1,0 +1,11 @@
+{
+  "name": "Country Generator",
+  "description": "Pick random countries and look up capitals, populations, areas, and borders for every country.",
+  "publisher": "Country Generator",
+  "website": "https://countrygenerator.com/",
+  "repository": "https://github.com/countrygenerator/mcp-server",
+  "url": "https://countrygenerator.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

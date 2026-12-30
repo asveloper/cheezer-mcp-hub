@@ -1,0 +1,11 @@
+{
+  "name": "LetsBot",
+  "description": "Answer WhatsApp conversations, send templates and get reports in LetsBot.",
+  "publisher": "LetsBot",
+  "website": "https://letsbot.net/en/home.html",
+  "url": "https://letsbot.net/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LetsBot. WhatsApp Business API for AI agents: messages, templates, inbox, campaigns, CRM and store orders."
+}

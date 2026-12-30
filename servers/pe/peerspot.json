@@ -1,0 +1,13 @@
+{
+  "name": "PeerSpot",
+  "description": "Read and compare users' reviews and rankings of business software on PeerSpot.",
+  "publisher": "PeerSpot",
+  "website": "https://www.peerspot.com/public-api-docs#description/introduction",
+  "repository": "https://github.com/itcentralstation/peerspot-mcp",
+  "url": "https://www.peerspot.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "PeerSpot. Real-user reviews and rankings of B2B software. Use to research, compare or shortlist products."
+}

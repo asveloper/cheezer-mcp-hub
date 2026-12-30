@@ -1,0 +1,1355 @@
+{
+  "name": "Nextcloud by cbcoutinho",
+  "description": "Work with your Nextcloud: files, notes, calendars, contacts, tables, Deck boards and recipes.",
+  "publisher": "cbcoutinho",
+  "repository": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "nextcloud_host",
+      "label": "Address of your Nextcloud",
+      "hint": "Such as https://cloud.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "NEXTCLOUD_HOST"
+    },
+    {
+      "id": "nextcloud_username",
+      "label": "User name",
+      "secret": false,
+      "in": "env",
+      "variable": "NEXTCLOUD_USERNAME"
+    },
+    {
+      "id": "nextcloud_password",
+      "label": "App password",
+      "hint": "In Nextcloud under Personal settings, Security, Devices & sessions.",
+      "secret": true,
+      "in": "env",
+      "variable": "NEXTCLOUD_PASSWORD"
+    }
+  ],
+  "stars": 456,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "nextcloud-mcp-server",
+      "version": "0.293.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.13"
+    },
+    "command": "nextcloud-mcp-server",
+    "args": ["run", "--transport", "stdio"],
+    "env": {},
+    "lives": false,
+    "bytes": 306192384
+  },
+  "tools": [
+    {
+      "name": "nc_notes_create_note",
+      "title": "Create Note",
+      "description": "Create a new note (requires notes.write scope)"
+    },
+    {
+      "name": "nc_notes_update_note",
+      "title": "Update Note",
+      "description": "Update an existing note's title, content, or category (requires notes.write scope). REQUIRED: etag parameter must be provided to prevent overwriting concurrent changes. Get the current ETag by first…"
+    },
+    {
+      "name": "nc_notes_append_content",
+      "title": "Append to Note",
+      "description": "Append content to an existing note. The tool adds a --- between the note and what will be appended."
+    },
+    {
+      "name": "nc_notes_search_notes",
+      "title": "Search Notes",
+      "description": "Search notes by title, category or content (requires notes.read scope). Runs the Notes app's own search provider (Nextcloud Unified Search) as the calling user. query is split on whitespace and a…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_notes_list_notes",
+      "title": "List Notes",
+      "description": "List notes, returning id, title, and category, plus the total count. Without category, total_found is the user's total number of notes, so this answers \"how many notes do I have\" exactly. Search…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_notes_get_note",
+      "title": "Get Note",
+      "description": "Get a specific note by its ID (requires notes.read scope). Also reads a note another user shared with you, even when Nextcloud placed the share outside your Notes folder. Such a note is returned…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_notes_get_attachment",
+      "title": "Get Note Attachment",
+      "description": "Get a specific attachment from a note. content holds the file's exact bytes, encoded as encoding says: utf-8 (the text itself) for a text/* file that is valid UTF-8, base64 for anything else. A file…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_notes_delete_note",
+      "title": "Delete Note",
+      "description": "Delete a note permanently"
+    },
+    {
+      "name": "nc_tables_list_tables",
+      "title": "List Tables",
+      "description": "List all tables available to the user",
+      "readOnly": true
+    },
+    {
+      "name": "nc_tables_get_schema",
+      "title": "Get Table Schema",
+      "description": "Get the schema/structure of a specific table including columns and views",
+      "readOnly": true
+    },
+    {
+      "name": "nc_tables_read_table",
+      "title": "Read Table Rows",
+      "description": "Read rows from a table with optional pagination. Pass columns (column IDs from nc_tables_get_schema) to return only those cells of each row (omit it for all cells, while [] returns rows with no…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_tables_read_view",
+      "title": "Read Table View Rows",
+      "description": "Read the rows of a table view, with the view's filters and sorting applied. View IDs are listed under views in nc_tables_get_schema. Filters and sorting are managed by the table owner in the Tables…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_tables_get_row",
+      "title": "Get Table Row",
+      "description": "Get a single table row by ID. Pass columns (column IDs) to return only those cells (omit it for all cells, while [] returns no cells).",
+      "readOnly": true
+    },
+    {
+      "name": "nc_tables_insert_row",
+      "title": "Insert Table Row",
+      "description": "Insert a new row into a table. Data should be a dictionary mapping column IDs to values, e.g. {1: \"text\", 2: 42}"
+    },
+    {
+      "name": "nc_tables_update_row",
+      "title": "Update Table Row",
+      "description": "Update an existing row in a table. Data should be a dictionary mapping column IDs to new values, e.g. {1: \"new text\", 2: 99}"
+    },
+    {
+      "name": "nc_tables_delete_row",
+      "title": "Delete Table Row",
+      "description": "Delete a row from a table"
+    },
+    {
+      "name": "nc_webdav_list_directory",
+      "title": "List Files and Directories",
+      "description": "List files and directories in the specified NextCloud path. When EXCLUDED_TAGS is configured: raises ToolError if the listed path itself is tagged (or sits inside a tagged folder), and otherwise…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_read_file",
+      "title": "Read File",
+      "description": "Read the content of a file from NextCloud. For photos, screenshots and other images, use nc_webdav_view_image instead: it shows you the image itself, while this tool returns it as base64 text or OCR…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_grep_file",
+      "title": "Search Text in File",
+      "description": "Find an exact string in one text file and return only the matching lines. Use this when you already know which file holds a value and need to find it without reading the whole file, then read around…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_write_file",
+      "title": "Write File",
+      "description": "Write content to a file in NextCloud. To change part of an existing text file, use nc_webdav_edit_file instead: it takes only the passage to replace, not the whole file. Writes are fail-closed: an…"
+    },
+    {
+      "name": "nc_webdav_edit_file",
+      "title": "Edit File",
+      "description": "Change part of a text file in place, by exact text replacement. Prefer this over nc_webdav_write_file for changing an existing text file: send only the passage to replace and its replacement, not the…"
+    },
+    {
+      "name": "nc_webdav_create_directory",
+      "title": "Create Directory",
+      "description": "Create a directory in NextCloud. Raises ToolError when EXCLUDED_TAGS is configured and the target path lies inside a folder carrying an excluded system tag. Args: path: Full path of the directory to…"
+    },
+    {
+      "name": "nc_webdav_delete_resource",
+      "title": "Delete File or Directory",
+      "description": "Delete a file or directory in NextCloud. Raises ToolError when EXCLUDED_TAGS is configured and the target path, an ancestor folder or anything inside it carries an excluded system tag. Args: path…"
+    },
+    {
+      "name": "nc_webdav_move_resource",
+      "title": "Move or Rename File",
+      "description": "Move or rename a file or directory in NextCloud. Raises ToolError when EXCLUDED_TAGS is configured and either the source or destination path (or one of their ancestor folders) carries an excluded…"
+    },
+    {
+      "name": "nc_webdav_copy_resource",
+      "title": "Copy File or Directory",
+      "description": "Copy a file or directory in NextCloud. Raises ToolError when EXCLUDED_TAGS is configured and either the source or destination path (or one of their ancestor folders) carries an excluded system tag…"
+    },
+    {
+      "name": "nc_webdav_search_files",
+      "title": "Search Files",
+      "description": "Search for files in NextCloud using WebDAV SEARCH. This is a high-level search tool that supports common search patterns. For more complex queries, use the specific search tools. Args: scope…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_find_by_name",
+      "title": "Find Files by Name",
+      "description": "Find files by name pattern in NextCloud. Args: pattern: Name pattern to search for (supports % wildcard) scope: Directory path to search in (empty string for user root) limit: Maximum number of…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_find_by_type",
+      "title": "Find Files by Type",
+      "description": "Find files by MIME type in NextCloud. Args: mime_type: MIME type to search for (supports % wildcard) scope: Directory path to search in (empty string for user root) limit: Maximum number of results…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_list_favorites",
+      "title": "List Favorite Files",
+      "description": "List all favorite files in NextCloud. Args: scope: Directory path to search in (empty string for all favorites) limit: Maximum number of results to return Returns: SearchFilesResponse with list of…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_list_comments",
+      "title": "List File Comments",
+      "description": "Read the comments people have left on a file in NextCloud. Comments are how a team annotates a file in place -- review requests, hand-offs, context that does not belong in the file itself. Raises…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_create_comment",
+      "title": "Comment on File",
+      "description": "Post a comment on a file in NextCloud. To notify someone, mention them by Nextcloud user ID: @username, or @\"user id with spaces\". Nextcloud parses the mention out of the message when it stores the…"
+    },
+    {
+      "name": "nc_webdav_list_trash",
+      "title": "List Trash",
+      "description": "List deleted files in the user's trash bin. Each entry carries the id needed to restore it, the location it was deleted from, and when it was deleted.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_restore_from_trash",
+      "title": "Restore From Trash",
+      "description": "Restore a deleted file from the trash bin to its original location. Args: entry_id: The id from nc_webdav_list_trash (not the file name)."
+    },
+    {
+      "name": "nc_webdav_list_versions",
+      "title": "List File Versions",
+      "description": "List the versions of a file, newest first. Nextcloud lists the current revision alongside the stored ones, and it is flagged is_current. Read any of them with nc_webdav_read_version without changing…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_read_version",
+      "title": "Read File Version",
+      "description": "Read one version of a file without restoring it. Use this to inspect or compare an earlier revision. The live file is not touched. Text is returned as text and anything else base64-encoded, within…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_diff_versions",
+      "title": "Compare File Versions",
+      "description": "Show what changed between two versions of a text file. Compares two revisions picked by their version_id from nc_webdav_list_versions, without restoring or changing anything. Either side may be the…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_restore_version",
+      "title": "Restore File Version",
+      "description": "Roll a file back to an earlier version. The current content is not lost: Nextcloud stores it as a version in turn, so the rollback itself can be undone. Args: path: Path to the file, relative to the…"
+    },
+    {
+      "name": "nc_webdav_set_version_label",
+      "title": "Set File Version Label",
+      "description": "Name a file version as a checkpoint, rename it, or clear its name. Named versions are shown in Nextcloud's version list and are kept when older unnamed versions expire. The file's content is not…"
+    },
+    {
+      "name": "nc_webdav_list_tags",
+      "title": "List Tags",
+      "description": "List all system tags available for tagging files.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_get_file_tags",
+      "title": "Get File Tags",
+      "description": "List the tags assigned to one file. Args: path: Path to the file, relative to the user's files root.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_find_by_tag_name",
+      "title": "Find Files By Tag",
+      "description": "Find all files carrying a given tag. Args: tag: Tag name, case-sensitive.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_tag_file",
+      "title": "Tag File",
+      "description": "Attach a tag to a file, creating the tag if it does not exist yet. Args: path: Path to the file, relative to the user's files root. tag: Tag name."
+    },
+    {
+      "name": "nc_webdav_untag_file",
+      "title": "Untag File",
+      "description": "Remove a tag from a file. The tag itself keeps existing. Args: path: Path to the file, relative to the user's files root. tag: Tag name."
+    },
+    {
+      "name": "nc_webdav_view_image",
+      "title": "View Image",
+      "description": "Show an image file so you can look at it (photos, screenshots, scans). Returns the image itself, which a vision model sees as a picture, not as text. Use this instead of nc_webdav_read_file for…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_webdav_download_file",
+      "title": "Download File",
+      "description": "Get a link to the original bytes of a file, for the client and not for you. Use this when the user or the client needs the file itself (a ZIP archive, an Office document, a PDF, an image) rather than…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_share_create",
+      "title": "Create Share",
+      "description": "Create a share for a file or folder in Nextcloud. Share a file or folder with another user or group. The authenticated user must own the file/folder being shared. Args: path: Path to file/folder to…"
+    },
+    {
+      "name": "nc_share_create_public_link",
+      "title": "Create Public Download Link",
+      "description": "Create a short-lived, read-only public download link for a file. Use this for binary files (especially images) the client needs as bytes rather than as text: nc_webdav_read_file base64s anything it…"
+    },
+    {
+      "name": "nc_share_delete",
+      "title": "Delete Share",
+      "description": "Delete a share by its ID. Remove a share that you created. You must be the owner of the share. Args: share_id: The ID of the share to delete Returns: JSON string confirming deletion"
+    },
+    {
+      "name": "nc_share_get",
+      "title": "Get Share Details",
+      "description": "Get information about a specific share. Retrieve details about a share by its ID. You must have access to the share (either as owner or recipient). Args: share_id: The ID of the share Returns: JSON…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_share_list",
+      "title": "List Shares",
+      "description": "List shares created by you or shared with you. Args: path: Optional path to filter shares for a specific file/folder shared_with_me: If True, list shares that others shared with you. If False…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_share_update",
+      "title": "Update Share",
+      "description": "Update the permissions of an existing share. Modify the permissions for a share you created. You must be the owner. Args: share_id: The ID of the share to update permissions: New permissions value…"
+    },
+    {
+      "name": "nc_calendar_list_calendars",
+      "title": "List Calendars",
+      "description": "List all available calendars for the user",
+      "readOnly": true
+    },
+    {
+      "name": "nc_calendar_create_event",
+      "title": "Create Calendar Event",
+      "description": "Create a comprehensive calendar event with full feature support. Args: calendar_name: Name of the calendar to create the event in title: Event title start_datetime: ISO format. Three modes…"
+    },
+    {
+      "name": "nc_calendar_list_events",
+      "title": "List Calendar Events",
+      "description": "List events in a calendar (or all calendars) within date range with advanced filtering. Args: ctx: MCP context calendar_name: Name of the calendar to search. Required unless…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_calendar_get_event",
+      "title": "Get Calendar Event",
+      "description": "Get detailed information about a specific event",
+      "readOnly": true
+    },
+    {
+      "name": "nc_calendar_update_event",
+      "title": "Update Calendar Event",
+      "description": "Update any aspect of an existing event. Only the arguments you pass are touched. Everything else on the stored event is preserved. See nc_calendar_create_event for the shared parameter semantics…"
+    },
+    {
+      "name": "nc_calendar_delete_event",
+      "title": "Delete Calendar Event",
+      "description": "Delete a calendar event, or one occurrence of a recurring event. Without recurrence_id the whole stored event is deleted, which for a recurring event is every occurrence. With recurrence_id (the…"
+    },
+    {
+      "name": "nc_calendar_create_meeting",
+      "title": "Create Meeting",
+      "description": "Quick meeting creation with smart defaults This is a convenience function for creating events with common meeting defaults. It automatically: - Calculates end time based on duration - Sets status to…"
+    },
+    {
+      "name": "nc_calendar_get_upcoming_events",
+      "title": "Get Upcoming Events",
+      "description": "Get upcoming events in next N days",
+      "readOnly": true
+    },
+    {
+      "name": "nc_calendar_find_availability",
+      "title": "Find Availability",
+      "description": "Find available time slots for scheduling meetings. Analyses the events in your calendars (and, for any attendees given, their free/busy as reported by the server) and returns the gaps that are long…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_calendar_bulk_operations",
+      "title": "Bulk Calendar Operations",
+      "description": "Perform bulk operations (update/delete) on events matching filter criteria. This tool allows you to efficiently modify or delete multiple events at once by applying filters to find matching events…"
+    },
+    {
+      "name": "nc_calendar_manage_calendar",
+      "title": "Manage Calendar",
+      "description": "Manage calendar creation, deletion, and properties. This tool provides comprehensive calendar management functionality including creating new calendars, deleting existing ones, and updating calendar…"
+    },
+    {
+      "name": "nc_calendar_list_todos",
+      "title": "List Todo Tasks",
+      "description": "List todos/tasks in a calendar with optional filtering. Args: calendar_name: Name of the calendar to list todos from ctx: MCP context status: Filter by status (NEEDS-ACTION, IN-PROCESS, COMPLETED…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_calendar_create_todo",
+      "title": "Create Todo Task",
+      "description": "Create a new todo/task in a calendar. Args: calendar_name: Name of the calendar to create the todo in summary: Todo title/summary ctx: MCP context description: Detailed description of the todo…"
+    },
+    {
+      "name": "nc_calendar_move_todo",
+      "title": "Move Todo Task",
+      "description": "Move a task between calendars while preserving its UID and data. Uses an atomic CalDAV MOVE, refusing to overwrite a destination task or discard a concurrent source edit. Moving a parent does not…"
+    },
+    {
+      "name": "nc_calendar_update_todo",
+      "title": "Update Todo Task",
+      "description": "Update an existing todo/task. Args: calendar_name: Name of the calendar containing the todo todo_uid: UID of the todo to update ctx: MCP context summary: New summary/title description: New…"
+    },
+    {
+      "name": "nc_calendar_complete_todo",
+      "title": "Complete Todo Task",
+      "description": "Mark a todo/task complete. Sets STATUS, PERCENT-COMPLETE and COMPLETED together. Doing this through nc_calendar_update_todo requires knowing that all three are needed and setting each explicitly…"
+    },
+    {
+      "name": "nc_calendar_delete_todo",
+      "title": "Delete Todo Task",
+      "description": "Delete a todo/task from a calendar. A missing todo is reported as success (status 404) so retries are safe. A server *refusal* — a scheduled/iMIP object, or a stale entry in the calendar trashbin…"
+    },
+    {
+      "name": "nc_calendar_search_todos",
+      "title": "Search Todo Tasks",
+      "description": "Search todos across all calendars with optional filtering. Args: ctx: MCP context status: Filter by status (NEEDS-ACTION, IN-PROCESS, COMPLETED, CANCELLED) min_priority: Filter by minimum priority…",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_get_collectives",
+      "title": "List Collectives",
+      "description": "List all Nextcloud Collectives the user has access to",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_get_pages",
+      "title": "List Collective Pages",
+      "description": "List all pages in a Nextcloud Collective Args: collective_id: ID of the collective",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_get_page",
+      "title": "Get Collective Page",
+      "description": "Get a page's metadata and markdown content from a Nextcloud Collective. To change the content, use collectives_update_page_content and pass it the etag returned here. A page tagged with a name from…",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_search_pages",
+      "title": "Search Collective Pages",
+      "description": "Full-text search within a Nextcloud Collective Pages that EXCLUDED_TAGS or ALLOWED_TAGS deny (by a system tag on the page's file or folders, or by a Collectives tag) are left out of the results and…",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_get_tags",
+      "title": "List Collective Tags",
+      "description": "List all tags in a Nextcloud Collective, with their names and colours. Use this to resolve the tag IDs in a page's tags field. Collectives tags (Collectives 3.1.0+) belong to the Collectives app and…",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_get_trashed_pages",
+      "title": "List Trashed Collective Pages",
+      "description": "List trashed pages in a Nextcloud Collective Args: collective_id: ID of the collective",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_get_trashed_collectives",
+      "title": "List Trashed Collectives",
+      "description": "List all trashed Nextcloud Collectives. Returns collectives that have been soft-deleted and can be restored or permanently deleted.",
+      "readOnly": true
+    },
+    {
+      "name": "collectives_create_collective",
+      "title": "Create Collective",
+      "description": "Create a new Nextcloud Collective Args: name: Name of the collective emoji: Optional emoji for the collective"
+    },
+    {
+      "name": "collectives_set_collective_emoji",
+      "title": "Set Collective Emoji",
+      "description": "Set or clear the emoji on a Nextcloud Collective. Setting the same emoji twice produces the same result (idempotent). Pass emoji=None to clear the emoji. Args: collective_id: ID of the collective…"
+    },
+    {
+      "name": "collectives_trash_collective",
+      "title": "Trash Collective",
+      "description": "Move a Nextcloud Collective to trash (soft delete). The collective can be restored or permanently deleted afterwards. Args: collective_id: ID of the collective to trash"
+    },
+    {
+      "name": "collectives_delete_collective",
+      "title": "Delete Collective",
+      "description": "Permanently delete a Nextcloud Collective. WARNING: This is irreversible. The collective must be in the trash first (use collectives_trash_collective). All pages and content will be permanently…"
+    },
+    {
+      "name": "collectives_restore_collective",
+      "title": "Restore Collective",
+      "description": "Restore a Nextcloud Collective from trash. Args: collective_id: ID of the trashed collective to restore"
+    },
+    {
+      "name": "collectives_create_page",
+      "title": "Create Collective Page",
+      "description": "Create a new page in a Nextcloud Collective, optionally with content. Without content (or with an empty string) the page is an empty markdown file. To change it later, use…"
+    },
+    {
+      "name": "collectives_update_page_content",
+      "title": "Update Collective Page Content",
+      "description": "Write the markdown content of a Collectives page. Give exactly one of: - edits: change part of the page by exact text replacement. Each edit replaces old_string (which must match exactly and occur…"
+    },
+    {
+      "name": "collectives_move_page",
+      "title": "Move Collective Page",
+      "description": "Move or copy a page within a Nextcloud Collective Refused, with nothing changed, when EXCLUDED_TAGS or ALLOWED_TAGS deny the page or the target parent page (by a system tag on its file or folders, or…"
+    },
+    {
+      "name": "collectives_trash_page",
+      "title": "Trash Collective Page",
+      "description": "Move a page to trash in a Nextcloud Collective (soft delete). Trashed pages can be restored with collectives_restore_page. The Collectives API does not support permanent page deletion. Trashed pages…"
+    },
+    {
+      "name": "collectives_restore_page",
+      "title": "Restore Collective Page",
+      "description": "Restore a page from trash in a Nextcloud Collective With EXCLUDED_TAGS or ALLOWED_TAGS set, the page's original path and Collectives tags (as collectives_get_trashed_pages reports them) are checked…"
+    },
+    {
+      "name": "collectives_set_page_emoji",
+      "title": "Set Collective Page Emoji",
+      "description": "Set or clear the emoji on a Nextcloud Collective page Refused, with nothing changed, on a page EXCLUDED_TAGS / ALLOWED_TAGS deny. Args: collective_id: ID of the collective page_id: ID of the page…"
+    },
+    {
+      "name": "collectives_create_tag",
+      "title": "Create Collective Tag",
+      "description": "Create a new tag in a Nextcloud Collective Collectives tags belong to the Collectives app and are separate from Nextcloud system (file) tags, but EXCLUDED_TAGS / ALLOWED_TAGS count both (see…"
+    },
+    {
+      "name": "collectives_assign_tag",
+      "title": "Assign Tag to Collective Page",
+      "description": "Assign a tag to a page in a Nextcloud Collective The tag's ID then appears in the page's tags field. Collectives tags are separate from Nextcloud system (file) tags, but EXCLUDED_TAGS / ALLOWED_TAGS…"
+    },
+    {
+      "name": "collectives_remove_tag",
+      "title": "Remove Tag from Collective Page",
+      "description": "Remove a tag from a page in a Nextcloud Collective. This is a reversible operation — the tag still exists and can be reassigned with collectives_assign_tag. Refused, with nothing changed, on a page…"
+    },
+    {
+      "name": "nc_contacts_list_addressbooks",
+      "title": "List Address Books",
+      "description": "List all addressbooks for the user.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_contacts_list_contacts",
+      "title": "List Contacts",
+      "description": "List all contacts in the specified addressbook. Args: addressbook: The URI slug of the addressbook (e.g. \"contacts\"), not the display name. Use nc_contacts_list_addressbooks to find available URI…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_contacts_search_contacts",
+      "title": "Search Contacts",
+      "description": "Search contacts by free-text query across name, nickname, email, and phone. The query is matched case-insensitively as a substring against: - the contact's full name (FN) - any nickname - every email…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_contacts_create_addressbook",
+      "title": "Create Address Book",
+      "description": "Create a new addressbook. Args: name: The name of the addressbook. display_name: The display name of the addressbook."
+    },
+    {
+      "name": "nc_contacts_delete_addressbook",
+      "title": "Delete Address Book",
+      "description": "Delete an addressbook."
+    },
+    {
+      "name": "nc_contacts_create_contact",
+      "title": "Create Contact",
+      "description": "Create a new contact. Args: addressbook: The URI slug of the addressbook (e.g. \"contacts\"), not the display name. Use nc_contacts_list_addressbooks to find available URI slugs. uid: The unique ID for…"
+    },
+    {
+      "name": "nc_contacts_delete_contact",
+      "title": "Delete Contact",
+      "description": "Delete a contact. Args: addressbook: The URI slug of the addressbook (e.g. \"contacts\"), not the display name. Use nc_contacts_list_addressbooks to find available URI slugs. uid: The unique ID of the…"
+    },
+    {
+      "name": "nc_contacts_update_contact",
+      "title": "Update Contact",
+      "description": "Update an existing contact while preserving all existing properties. Args: addressbook: The URI slug of the addressbook (e.g. \"contacts\"), not the display name. Use nc_contacts_list_addressbooks to…"
+    },
+    {
+      "name": "nc_cookbook_import_recipe",
+      "title": "Import Recipe from URL",
+      "description": "Import a recipe from a URL using schema.org metadata. This extracts recipe data from websites that use schema.org Recipe markup. Many popular recipe sites support this standard."
+    },
+    {
+      "name": "nc_cookbook_list_recipes",
+      "title": "List Recipes",
+      "description": "Get all recipes in the database",
+      "readOnly": true
+    },
+    {
+      "name": "nc_cookbook_get_recipe",
+      "title": "Get Recipe",
+      "description": "Get a specific recipe by its ID",
+      "readOnly": true
+    },
+    {
+      "name": "nc_cookbook_create_recipe",
+      "title": "Create Recipe",
+      "description": "Create a new recipe. Required: name Optional: All other recipe fields following schema.org/Recipe format. Times should be in ISO8601 duration format (e.g., 'PT30M' for 30 minutes)."
+    },
+    {
+      "name": "nc_cookbook_update_recipe",
+      "title": "Update Recipe",
+      "description": "Update an existing recipe. Provide only the fields you want to update. Unspecified fields remain unchanged."
+    },
+    {
+      "name": "nc_cookbook_delete_recipe",
+      "title": "Delete Recipe",
+      "description": "Delete a recipe permanently"
+    },
+    {
+      "name": "nc_cookbook_search_recipes",
+      "title": "Search Recipes",
+      "description": "Search for recipes by keywords, tags, and categories",
+      "readOnly": true
+    },
+    {
+      "name": "nc_cookbook_list_categories",
+      "title": "List Recipe Categories",
+      "description": "Get all known categories. Note: A category name of '*' indicates recipes with no category.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_cookbook_get_recipes_in_category",
+      "title": "Get Recipes in Category",
+      "description": "Get all recipes in a specific category. Use '_' as the category name to get recipes with no category.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_cookbook_list_keywords",
+      "title": "List Recipe Keywords",
+      "description": "Get all known keywords/tags",
+      "readOnly": true
+    },
+    {
+      "name": "nc_cookbook_get_recipes_with_keywords",
+      "title": "Get Recipes with Keywords",
+      "description": "Get all recipes that have specific keywords/tags",
+      "readOnly": true
+    },
+    {
+      "name": "nc_cookbook_set_config",
+      "title": "Set Cookbook Configuration",
+      "description": "Set Cookbook app configuration. Args: folder: Recipe folder path in user's files update_interval: Automatic rescan interval in minutes print_image: Whether to print images with recipes"
+    },
+    {
+      "name": "nc_cookbook_reindex",
+      "title": "Reindex Recipes",
+      "description": "Trigger a rescan of all recipes into the caching database. This rebuilds the search index and should be used after manual file changes."
+    },
+    {
+      "name": "deck_get_boards",
+      "title": "List Deck Boards",
+      "description": "Get all Nextcloud Deck boards. Boards are returned as compact summaries by default to keep the response small: each row carries the board's id, title, color, archived flag, deletedAt and deep link…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_board",
+      "title": "Get Deck Board",
+      "description": "Get details of a specific Nextcloud Deck board. Args: board_id: The ID of the board include_acl: Include the board's ACL entries (default True). Set False to reduce response size when ACLs are not…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_stacks",
+      "title": "List Deck Stacks",
+      "description": "Get all stacks in a Nextcloud Deck board. Cards are returned as compact summaries by default to keep the response small on large boards. Filtering/projection happen client-side after the API returns…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_stack",
+      "title": "Get Deck Stack",
+      "description": "Get details of a specific Nextcloud Deck stack. Cards are returned as compact summaries by default. See deck_get_stacks for the shared parameter semantics. Args: board_id: The ID of the board…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_archived_stacks",
+      "title": "List Archived Deck Stacks",
+      "description": "List archived stacks (with their archived cards) for a Nextcloud Deck board. This is the archived-only shortcut: it returns *only* archived cards in a single call. The active list tools…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_cards",
+      "title": "List Deck Cards",
+      "description": "Get all cards in a Nextcloud Deck stack. Cards are returned as compact summaries by default. Filtering and projection are applied client-side after the API returns the full stack, so they reduce the…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_board_overview",
+      "title": "Get Deck Board Overview",
+      "description": "Get a compact, whole-board snapshot in a single call. Returns the board title, its label legend, and every stack with its cards projected to compact summary rows. Prefer it for \"show me the board\" /…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_cards_by_due_date",
+      "title": "Find Deck Cards by Due Date",
+      "description": "Find open Deck cards by due date across ALL boards in one call. Use this for due-date questions: \"what is overdue?\", \"what is due this week?\", \"what is due before Friday?\", \"what's due on my…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_card",
+      "title": "Get Deck Card",
+      "description": "Get details of a specific Nextcloud Deck card, attachments included. Only card_id is required, and archived cards are found too. - card_id alone (for example from a nc_semantic_search deck_card…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_labels",
+      "title": "List Deck Labels",
+      "description": "Get all labels in a Nextcloud Deck board",
+      "readOnly": true
+    },
+    {
+      "name": "deck_get_label",
+      "title": "Get Deck Label",
+      "description": "Get details of a specific Nextcloud Deck label",
+      "readOnly": true
+    },
+    {
+      "name": "deck_create_board",
+      "title": "Create Deck Board",
+      "description": "Create a new Nextcloud Deck board Args: title: The title of the new board color: The hexadecimal color of the new board (e.g. FF0000)"
+    },
+    {
+      "name": "deck_update_board",
+      "title": "Update Deck Board",
+      "description": "Rename, recolour, archive or unarchive a Nextcloud Deck board. Omitted fields keep their current values. archived=True archives the board and archived=False unarchives it. At least one field must be…"
+    },
+    {
+      "name": "deck_delete_board",
+      "title": "Delete Deck Board",
+      "description": "Delete a Nextcloud Deck board. This is a soft delete: deck_undo_delete_board restores the board as long as Deck has not purged it yet (Deck's retention window). Args: board_id: The ID of the board"
+    },
+    {
+      "name": "deck_undo_delete_board",
+      "title": "Restore Deleted Deck Board",
+      "description": "Restore a Nextcloud Deck board deleted with deck_delete_board. Args: board_id: The ID of the deleted board"
+    },
+    {
+      "name": "deck_create_stack",
+      "title": "Create Deck Stack",
+      "description": "Create a new stack in a Nextcloud Deck board Args: board_id: The ID of the board title: The title of the new stack order: Order for sorting the stacks"
+    },
+    {
+      "name": "deck_update_stack",
+      "title": "Update Deck Stack",
+      "description": "Update a Nextcloud Deck stack Args: board_id: The ID of the board stack_id: The ID of the stack title: New title for the stack order: New order for the stack"
+    },
+    {
+      "name": "deck_delete_stack",
+      "title": "Delete Deck Stack",
+      "description": "Delete a Nextcloud Deck stack Args: board_id: The ID of the board stack_id: The ID of the stack"
+    },
+    {
+      "name": "deck_create_card",
+      "title": "Create Deck Card",
+      "description": "Create a new card in a Nextcloud Deck stack Args: board_id: The ID of the board stack_id: The ID of the stack title: The title of the new card type: Type of the card (default: plain) order: Order for…"
+    },
+    {
+      "name": "deck_update_card",
+      "title": "Update Deck Card",
+      "description": "Update a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card title: New title for the card description: New description for the card…"
+    },
+    {
+      "name": "deck_delete_card",
+      "title": "Delete Deck Card",
+      "description": "Delete a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card"
+    },
+    {
+      "name": "deck_archive_card",
+      "title": "Archive Deck Card",
+      "description": "Archive a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card"
+    },
+    {
+      "name": "deck_unarchive_card",
+      "title": "Unarchive Deck Card",
+      "description": "Unarchive a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card"
+    },
+    {
+      "name": "deck_reorder_card",
+      "title": "Reorder Deck Card",
+      "description": "Reorder a Nextcloud Deck card within a board. Moves a card to a new position, optionally into a different stack on the SAME board. To move a card to a stack on a DIFFERENT board, use…"
+    },
+    {
+      "name": "deck_move_card_to_board",
+      "title": "Move Deck Card to Another Board",
+      "description": "Move a Nextcloud Deck card to a stack on a different board. The card keeps its identity (same id, comments, attachments), along with its archived state, due date and user assignments (an assignee…"
+    },
+    {
+      "name": "deck_create_label",
+      "title": "Create Deck Label",
+      "description": "Create a new label in a Nextcloud Deck board Args: board_id: The ID of the board title: The title of the new label color: The color of the new label (hex format without #)"
+    },
+    {
+      "name": "deck_update_label",
+      "title": "Update Deck Label",
+      "description": "Update a Nextcloud Deck label Args: board_id: The ID of the board label_id: The ID of the label title: New title for the label color: New color for the label (hex format without #)"
+    },
+    {
+      "name": "deck_delete_label",
+      "title": "Delete Deck Label",
+      "description": "Delete a Nextcloud Deck label Args: board_id: The ID of the board label_id: The ID of the label"
+    },
+    {
+      "name": "deck_assign_label_to_card",
+      "title": "Assign Label to Deck Card",
+      "description": "Assign a label to a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card label_id: The ID of the label to assign"
+    },
+    {
+      "name": "deck_remove_label_from_card",
+      "title": "Remove Label from Deck Card",
+      "description": "Remove a label from a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card label_id: The ID of the label to remove"
+    },
+    {
+      "name": "deck_assign_user_to_card",
+      "title": "Assign User to Deck Card",
+      "description": "Assign a user to a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card user_id: The user ID to assign"
+    },
+    {
+      "name": "deck_unassign_user_from_card",
+      "title": "Unassign User from Deck Card",
+      "description": "Unassign a user from a Nextcloud Deck card Args: board_id: The ID of the board stack_id: The ID of the stack card_id: The ID of the card user_id: The user ID to unassign"
+    },
+    {
+      "name": "deck_assign_dependent_card",
+      "title": "Add Dependent Card to Deck Card",
+      "description": "Mark a Nextcloud Deck card as depending on another card. Mirrors Deck's \"Add dependent card\" action. The dependency is directional and stored on card_id: it surfaces in that card's dependentCards…"
+    },
+    {
+      "name": "deck_remove_dependent_card",
+      "title": "Remove Dependent Card from Deck Card",
+      "description": "Remove a dependency between two Nextcloud Deck cards. Removes the dependency of card_id on dependent_card_id that was created by deck_assign_dependent_card. Args: board_id: The ID of the board…"
+    },
+    {
+      "name": "deck_get_card_comments",
+      "title": "List Deck Card Comments",
+      "description": "List comments on a Nextcloud Deck card. Returns compact comments by default (dropping mentions, actor type and display name). Ordering and truncation apply within the returned page. Args: card_id…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_create_card_comment",
+      "title": "Create Deck Card Comment",
+      "description": "Create a comment on a Nextcloud Deck card. Deck caps a comment at 1000 characters, measured after trimming whitespace and counted in Unicode code points. Markdown and @-mentions are NOT expanded…"
+    },
+    {
+      "name": "deck_update_card_comment",
+      "title": "Update Deck Card Comment",
+      "description": "Update a Nextcloud Deck card comment. The same 1000-character limit applies as for creation (measured after trimming, in Unicode code points), but the message CANNOT be split: an update replaces one…"
+    },
+    {
+      "name": "deck_delete_card_comment",
+      "title": "Delete Deck Card Comment",
+      "description": "Delete a Nextcloud Deck card comment Only the comment's author can delete it. The server returns 403 otherwise. Args: card_id: The ID of the card the comment belongs to comment_id: The ID of the…"
+    },
+    {
+      "name": "deck_attach_file",
+      "title": "Attach File to Deck Card",
+      "description": "Attach an existing Nextcloud file to a Deck card without copying. Creates a share of path with the card (shareType=12, shareWith= ). The file stays in its original location. Clicking the attachment…"
+    },
+    {
+      "name": "deck_attach_note",
+      "title": "Attach Note to Deck Card",
+      "description": "Attach a Nextcloud Note to a Deck card without copying. Convenience wrapper: looks up the note's filesystem path from the Notes app settings + note metadata, then shares the file with the card (same…"
+    },
+    {
+      "name": "deck_list_attachments",
+      "title": "List Deck Card Attachments",
+      "description": "List attachments on a Nextcloud Deck card. Returns both shared-file attachments (type=\"file\", created via :func:deck_attach_file / :func:deck_attach_note) and uploaded binary attachments…",
+      "readOnly": true
+    },
+    {
+      "name": "deck_delete_attachment",
+      "title": "Delete Deck Card Attachment",
+      "description": "Delete an attachment from a Nextcloud Deck card. For type=\"file\" attachments this removes the share linking the file to the card. The underlying file in the user's Files is left untouched. For…"
+    },
+    {
+      "name": "nc_news_list_folders",
+      "title": "List News Folders",
+      "description": "List all News folders (requires news.read scope).",
+      "readOnly": true
+    },
+    {
+      "name": "nc_news_list_feeds",
+      "title": "List News Feeds",
+      "description": "List all News feeds with metadata (requires news.read scope). Returns feeds with unread counts, error status, and overall starred count.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_news_list_items",
+      "title": "List News Items",
+      "description": "List News items (articles) with optional filtering (requires news.read scope). Args: feed_id: Filter by specific feed ID folder_id: Filter by specific folder ID starred_only: Return only starred…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_news_get_item",
+      "title": "Get News Item",
+      "description": "Get a specific News item by ID with full content (requires news.read scope). Args: item_id: Item ID Returns: GetItemResponse with full item details including HTML body",
+      "readOnly": true
+    },
+    {
+      "name": "nc_news_get_starred_items",
+      "title": "Get Starred News Items",
+      "description": "Get starred (favorited) News items (requires news.read scope). Convenience method for retrieving user's starred articles. Args: limit: Maximum number of items to return (default 50, -1 for all)…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_news_get_unread_items",
+      "title": "Get Unread News Items",
+      "description": "Get unread News items (requires news.read scope). Convenience method for retrieving unread articles across all feeds. Args: limit: Maximum number of items to return (default 50, -1 for all) offset…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_news_get_feed_health",
+      "title": "Get News Feed Health",
+      "description": "Get health status for a specific feed (requires news.read scope). Returns error count and last error message if the feed has update issues. Args: feed_id: Feed ID to check Returns: FeedHealthResponse…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_news_get_status",
+      "title": "Get News App Status",
+      "description": "Get News app status and version (requires news.read scope). Returns version information and any configuration warnings.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_list_accounts",
+      "title": "List Mail Accounts",
+      "description": "List the user's configured mail accounts (requires mail.read scope).",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_list_mailboxes",
+      "title": "List Mail Mailboxes",
+      "description": "List the mailboxes (folders) of a mail account (requires mail.read scope). Args: account_id: Account ID (from nc_mail_list_accounts) Returns: ListMailboxesResponse with mailboxes. Use a mailbox's…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_list_messages",
+      "title": "List Mail Messages",
+      "description": "List message envelopes in a mailbox, newest first (requires mail.read scope). Reads envelope metadata from Nextcloud Mail's cache. Does not fetch bodies. Use nc_mail_get_message to fetch a full body…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_get_message",
+      "title": "Get Mail Message",
+      "description": "Get a single mail message with its full body (requires mail.read scope). The Mail app fetches the body from IMAP server-side. Args: message_id: Numeric message id (database_id from…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_send_message",
+      "title": "Send Mail Message",
+      "description": "Send an email through a configured Nextcloud Mail account (requires mail.send scope). The From: identity is derived by the Mail app from account_id. Recipients are arrays of {\"label\": \"...\", \"email\"…"
+    },
+    {
+      "name": "nc_mail_save_draft",
+      "title": "Save Mail Draft",
+      "description": "Save an email as a draft WITHOUT sending it (requires mail.draft scope). Nothing is delivered to anyone. The draft is written to the account's Drafts mailbox (created as \"Drafts\" if the account has…"
+    },
+    {
+      "name": "nc_mail_get_attachment",
+      "title": "Get Mail Attachment",
+      "description": "Get a single mail attachment's metadata and content (requires mail.read scope). For an image you want to look at, use nc_mail_view_attachment instead: it shows the picture, where this returns base64…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_view_attachment",
+      "title": "View Mail Attachment",
+      "description": "Show an image attachment so you can look at it (requires mail.read scope). Returns the image itself, which a vision model sees as a picture, not as text. Use this instead of nc_mail_get_attachment…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_get_message_source",
+      "title": "Get Mail Message Source",
+      "description": "Get a message's raw RFC 2822 source (requires mail.read scope). The complete original message including all headers — use this when the parsed view from nc_mail_get_message is not enough (checking…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_mail_set_flags",
+      "title": "Set Mail Message Flags",
+      "description": "Set IMAP flags on a message, e.g. mark it read (requires mail.write scope). Only the flags you pass are changed. Omitted ones are left alone. Use seen=True after processing a message so it does not…"
+    },
+    {
+      "name": "nc_mail_create_tag",
+      "title": "Create Mail Tag",
+      "description": "Create a mail tag, or return the existing one (requires mail.write scope). Tags are IMAP keywords private to the user. The Mail app has no tag-listing endpoint, so this is also how you look a tag up…"
+    },
+    {
+      "name": "nc_mail_set_tag",
+      "title": "Tag Mail Message",
+      "description": "Assign a tag to a message (requires mail.write scope). The tag is created if it does not exist yet, so this works without a separate nc_mail_create_tag call. Args: message_id: Numeric message id tag…"
+    },
+    {
+      "name": "nc_mail_remove_tag",
+      "title": "Untag Mail Message",
+      "description": "Remove a tag from a message (requires mail.write scope). Args: message_id: Numeric message id tag: Tag display name Returns: MailTagResponse with the removed tag."
+    },
+    {
+      "name": "nc_mail_move_message",
+      "title": "Move Mail Message",
+      "description": "Move a message to another mailbox (requires mail.write scope). Args: message_id: Numeric message id destination_mailbox_id: Target mailbox id (database_id from nc_mail_list_mailboxes) Returns…"
+    },
+    {
+      "name": "nc_mail_delete_message",
+      "title": "Delete Mail Message",
+      "description": "Delete a message: move it to Trash (requires mail.write scope). The tool first looks up the message's mailbox and the account's trash mailbox, then: - a message outside Trash is moved to Trash (never…"
+    },
+    {
+      "name": "talk_list_conversations",
+      "title": "List Talk Conversations",
+      "description": "List the user's Talk conversations (rooms). Args: modified_since: Optional Unix timestamp. Only conversations modified after this time are returned. include_status: Whether to include user-status…",
+      "readOnly": true
+    },
+    {
+      "name": "talk_get_conversation",
+      "title": "Get Talk Conversation",
+      "description": "Get details of a Talk conversation by its token. Args: token: Unique room token (returned by talk_list_conversations).",
+      "readOnly": true
+    },
+    {
+      "name": "talk_get_messages",
+      "title": "Get Talk Messages",
+      "description": "Read chat history for a Talk conversation. Returns the most recent messages (older first when paginated). Does not move the user's read marker. Call talk_mark_as_read separately if desired. Each…",
+      "readOnly": true
+    },
+    {
+      "name": "talk_list_participants",
+      "title": "List Talk Conversation Participants",
+      "description": "List the participants of a Talk conversation. Args: token: Conversation token. include_status: Include each participant's user-status info.",
+      "readOnly": true
+    },
+    {
+      "name": "talk_send_message",
+      "title": "Send Talk Message",
+      "description": "Post a chat message into a Talk conversation as the user. A random referenceId is attached so spreed dedupes the post if the request is retried. Args: token: Conversation token. message: Message text…"
+    },
+    {
+      "name": "talk_mark_as_read",
+      "title": "Mark Talk Conversation as Read",
+      "description": "Move the user's read marker forward in a Talk conversation. Args: token: Conversation token. last_read_message: Optional message ID to mark as the new read position. When omitted, spreed marks…"
+    },
+    {
+      "name": "talk_create_conversation",
+      "title": "Create Talk Conversation",
+      "description": "Create a new Talk conversation (room). Args: room_name: Display name for the room. Required for a group (2) or public (3) room. Omit it for a one-to-one room, which spreed names after the other…"
+    },
+    {
+      "name": "talk_add_participant",
+      "title": "Add Talk Participant",
+      "description": "Add a participant to a group or public Talk conversation. A one-to-one conversation cannot take additional participants -- the server rejects that with a room-type error. Args: token: Conversation…"
+    },
+    {
+      "name": "talk_list_reactions",
+      "title": "List Talk Message Reactions",
+      "description": "List the reactions on a Talk chat message, grouped by emoji. Args: token: Conversation token. message_id: ID of the message to read reactions from. reaction: Optional single emoji to filter to.",
+      "readOnly": true
+    },
+    {
+      "name": "talk_react",
+      "title": "React to Talk Message",
+      "description": "React to a Talk chat message with an emoji. Returns the message's reactions after the change, so the caller does not need a follow-up read. Args: token: Conversation token. message_id: ID of the…"
+    },
+    {
+      "name": "talk_remove_reaction",
+      "title": "Remove Talk Message Reaction",
+      "description": "Remove the user's own reaction from a Talk chat message. Removing a reaction the user has not made is reported by the server as a not-found error rather than succeeding silently. Args: token…"
+    },
+    {
+      "name": "nc_shopping_list_get_lists",
+      "title": "List Shopping Lists",
+      "description": "List every shopping list the user owns or has had shared with them.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_shopping_list_get_list",
+      "title": "Get Shopping List",
+      "description": "Get a single shopping list by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_shopping_list_create_list",
+      "title": "Create Shopping List",
+      "description": "Create a new shopping list. Titles are not unique — calling this twice with the same title makes two lists."
+    },
+    {
+      "name": "nc_shopping_list_update_list",
+      "title": "Rename Shopping List",
+      "description": "Rename an existing shopping list."
+    },
+    {
+      "name": "nc_shopping_list_delete_list",
+      "title": "Delete Shopping List",
+      "description": "Delete a shopping list and every item on it. Only the owner may do this."
+    },
+    {
+      "name": "nc_shopping_list_get_items",
+      "title": "List Shopping List Items",
+      "description": "Get every item on a shopping list, ticked-off ones included.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_shopping_list_add_items",
+      "title": "Add Shopping List Items",
+      "description": "Add one or more items to a shopping list. Takes a list so a whole recipe's ingredients land in one call, e.g. [{\"name\": \"flour\", \"quantity\": \"2\", \"unit\": \"cups\"}, {\"name\": \"eggs\", \"quantity\": \"3\"}]…"
+    },
+    {
+      "name": "nc_shopping_list_update_item",
+      "title": "Update Shopping List Item",
+      "description": "Update an item's name, quantity, unit or shop area. Only the arguments given are changed. Omitted ones keep their value, which also means this tool can set a field but not *clear* one back to empty…"
+    },
+    {
+      "name": "nc_shopping_list_check_item",
+      "title": "Check Shopping List Item",
+      "description": "Tick an item off the list, or put it back (checked=false)."
+    },
+    {
+      "name": "nc_shopping_list_delete_item",
+      "title": "Delete Shopping List Item",
+      "description": "Delete a single item from a shopping list."
+    },
+    {
+      "name": "nc_shopping_list_clear_checked_items",
+      "title": "Clear Checked Shopping List Items",
+      "description": "Delete every ticked-off item on a shopping list."
+    },
+    {
+      "name": "nc_shopping_list_uncheck_all_items",
+      "title": "Uncheck All Shopping List Items",
+      "description": "Put every ticked-off item on a shopping list back among the open items."
+    },
+    {
+      "name": "nc_pantry_list_houses",
+      "title": "List Pantry Houses",
+      "description": "List the Pantry houses (households) the user is a member of.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_pantry_list_lists",
+      "title": "List Pantry Checklists",
+      "description": "List the active checklists of a Pantry house. Args: house: House name or ID. Omit it when the user belongs to a single house.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_pantry_list_categories",
+      "title": "List Pantry Categories",
+      "description": "List the item categories of a Pantry house. Args: house: House name or ID. Omit it when the user belongs to a single house.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_pantry_get_items",
+      "title": "Get Pantry Checklist Items",
+      "description": "Get the items on a Pantry checklist. Args: checklist: Checklist name or ID, e.g. 'Groceries'. house: House name or ID. Omit it when the user belongs to a single house. include_done: Also return the…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_pantry_add_items",
+      "title": "Add Pantry Items",
+      "description": "Add one or more items to a Pantry checklist without duplicating them. Takes a list so a whole shopping run lands in one call, e.g. [{\"name\": \"milk\", \"quantity\": \"2 l\"}, {\"name\": \"eggs\"}]. Names are…"
+    },
+    {
+      "name": "nc_pantry_update_item",
+      "title": "Update Pantry Item",
+      "description": "Change an item's name, quantity, category or description. Only the arguments given are changed. Pass an empty string to clear the quantity, the category or the description. Use nc_pantry_check_items…"
+    },
+    {
+      "name": "nc_pantry_check_items",
+      "title": "Check Pantry Items",
+      "description": "Check items off a Pantry checklist, or put them back (done=false). Items already in the requested state are returned unchanged. IDs that are not on the checklist come back in skipped_ids. Args…"
+    },
+    {
+      "name": "nc_pantry_remove_items",
+      "title": "Remove Pantry Items",
+      "description": "Remove items from Pantry by moving them to the house trash. They can be restored from the trash in Pantry until the house's retention period empties it. Args: item_ids: Item IDs, from…"
+    },
+    {
+      "name": "nc_pantry_add_recipe_ingredients",
+      "title": "Add Recipe Ingredients to Pantry",
+      "description": "Add a Cookbook recipe's ingredients to a Pantry checklist. Each ingredient line is split into a name and a quantity (\"200 g de harina\" becomes \"harina\", \"200 g\"), scaled to servings, and noted with…"
+    },
+    {
+      "name": "nc_whiteboard_list",
+      "title": "List Whiteboards",
+      "description": "List the Nextcloud whiteboards in a folder and everything below it. Board templates are listed too. Args: path: Folder to search in (empty string for all of the user's files) Returns…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_whiteboard_get",
+      "title": "Get Whiteboard",
+      "description": "Read what is on a Nextcloud whiteboard: its shapes, texts and arrows. Returns a compact view. Each element has its position and size, its text (a label is the text of its shape or arrow) and, for an…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_whiteboard_create",
+      "title": "Create Whiteboard",
+      "description": "Create an empty Nextcloud whiteboard. Fails if a file already exists at the path. Add content with nc_whiteboard_add_elements, passing the etag this returns. Args: path: Path of the new board. The…"
+    },
+    {
+      "name": "nc_whiteboard_add_elements",
+      "title": "Add Whiteboard Elements",
+      "description": "Add shapes, texts, arrows and frames to a Nextcloud whiteboard. A shape takes its label as text. An arrow connects two elements by id: existing ones, or ones added in the same call with an id given…"
+    },
+    {
+      "name": "nc_whiteboard_update_elements",
+      "title": "Update Whiteboard Elements",
+      "description": "Change the text, position, size or colours of elements on a whiteboard. Elements are named by their id from nc_whiteboard_get. A shape moves with its label, a frame with what is in it, and arrows…"
+    },
+    {
+      "name": "nc_whiteboard_delete_elements",
+      "title": "Delete Whiteboard Elements",
+      "description": "Delete elements from a Nextcloud whiteboard. A shape's label goes with it. An arrow that ends at a deleted element stays, unattached at that end. What is in a deleted frame stays. Nextcloud keeps…"
+    },
+    {
+      "name": "nc_lucarne_list_channels",
+      "title": "List Lucarne Channels",
+      "description": "List the Lucarne channel subscriptions (requires lucarne.read scope). Args: catalog_id: Only the channels filed in this catalogue uncategorized: Only the channels that are in no catalogue",
+      "readOnly": true
+    },
+    {
+      "name": "nc_lucarne_subscribe_channel",
+      "title": "Subscribe to Lucarne Channel",
+      "description": "Subscribe to a YouTube channel in Lucarne (requires lucarne.write scope). Lucarne finishes setting the channel up in the background, so its title and videos may take a moment to appear. Args: url…"
+    },
+    {
+      "name": "nc_lucarne_list_catalogs",
+      "title": "List Lucarne Catalogues",
+      "description": "List the Lucarne catalogues with their channel count (requires lucarne.read scope).",
+      "readOnly": true
+    },
+    {
+      "name": "nc_lucarne_get_catalog",
+      "title": "Get Lucarne Catalogue",
+      "description": "Get a Lucarne catalogue with the IDs of its channels (requires lucarne.read scope).",
+      "readOnly": true
+    },
+    {
+      "name": "nc_lucarne_create_catalog",
+      "title": "Create Lucarne Catalogue",
+      "description": "Create an empty Lucarne catalogue (requires lucarne.write scope). Names are unique per user, ignoring case, so a duplicate is refused."
+    },
+    {
+      "name": "nc_lucarne_update_catalog",
+      "title": "Rename Lucarne Catalogue",
+      "description": "Rename a Lucarne catalogue (requires lucarne.write scope)."
+    },
+    {
+      "name": "nc_lucarne_delete_catalog",
+      "title": "Delete Lucarne Catalogue",
+      "description": "Delete a Lucarne catalogue (requires lucarne.write scope). The channels it contained stay subscribed and become uncatalogued."
+    },
+    {
+      "name": "nc_lucarne_add_channels_to_catalog",
+      "title": "Add Channels to Lucarne Catalogue",
+      "description": "File channels into a Lucarne catalogue (requires lucarne.write scope). The channels already in the catalogue are kept, and filing a channel that is already there changes nothing. Get channel IDs from…"
+    },
+    {
+      "name": "nc_lucarne_remove_channels_from_catalog",
+      "title": "Remove Channels from Lucarne Catalogue",
+      "description": "Take channels out of a Lucarne catalogue (requires lucarne.write scope). The channels stay subscribed, they simply stop being in this catalogue. Needs Lucarne 1.3.0 or later. Args: catalog_id…"
+    },
+    {
+      "name": "nc_lucarne_list_playlists",
+      "title": "List Lucarne Playlists",
+      "description": "List the Lucarne playlists with their video count (requires lucarne.read scope).",
+      "readOnly": true
+    },
+    {
+      "name": "nc_lucarne_create_playlist",
+      "title": "Create Lucarne Playlist",
+      "description": "Create an empty personal Lucarne playlist (requires lucarne.write scope)."
+    },
+    {
+      "name": "nc_lucarne_update_playlist",
+      "title": "Rename Lucarne Playlist",
+      "description": "Rename a Lucarne playlist (requires lucarne.write scope). A playlist imported from YouTube keeps its title: the response shows the title actually stored, which is how to tell the rename was ignored."
+    },
+    {
+      "name": "nc_lucarne_delete_playlist",
+      "title": "Delete Lucarne Playlist",
+      "description": "Delete a Lucarne playlist (requires lucarne.write scope). Lucarne deletes asynchronously, so the playlist may linger briefly. Args: playlist_id: Playlist to delete delete_videos: Also delete the…"
+    },
+    {
+      "name": "nc_lucarne_add_video_to_playlist",
+      "title": "Add Video to Lucarne Playlist",
+      "description": "Add a YouTube video to a personal Lucarne playlist (requires lucarne.write scope). Lucarne inspects the video in the background, so it joins the playlist a moment later. A playlist imported from…"
+    },
+    {
+      "name": "nc_activity_list_filters",
+      "title": "List Activity Filters",
+      "description": "List the activity stream filters this Nextcloud offers. Common ones are all, self (by you), by (by others) and files. Apps add their own.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_activity_list",
+      "title": "List Activity",
+      "description": "Read the Nextcloud activity stream: who changed, shared or commented on what. To find what changed since a previous session, pass sort=\"asc\" and the next_since you kept, read on while has_more is…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_photos_list_albums",
+      "title": "List Photo Albums",
+      "description": "List Photos albums: your own and those shared with you.",
+      "readOnly": true
+    },
+    {
+      "name": "nc_photos_list_album_files",
+      "title": "List Album Files",
+      "description": "List the files in a Photos album, with their file ids and paths. Args: album: Album name, from nc_photos_list_albums shared_with_you: Set for an album another user shared with you limit: Files per…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_photos_get_file_albums",
+      "title": "Find Albums Containing File",
+      "description": "Find which Photos albums a file is in. Moving or renaming a file keeps its albums. Deleting it removes it from every album, and restoring or re-uploading does not add it back, so record the result…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_photos_create_album",
+      "title": "Create Photo Album",
+      "description": "Create an empty Photos album. Args: album: Name for the album. It may not contain a slash"
+    },
+    {
+      "name": "nc_photos_rename_album",
+      "title": "Rename Photo Album",
+      "description": "Rename one of your own albums. Its files and sharing are kept. Args: album: Current name, from nc_photos_list_albums new_name: New name. It may not contain a slash"
+    },
+    {
+      "name": "nc_photos_delete_album",
+      "title": "Delete Photo Album",
+      "description": "Delete one of your own albums. The files in it are kept. This cannot be undone: the grouping and the album's sharing are lost. The response lists what the album held. Args: album: Album name, from…"
+    },
+    {
+      "name": "nc_photos_add_file_to_album",
+      "title": "Add File to Album",
+      "description": "Add one of your files to one of your own albums. The file is referenced, not copied or moved. Args: album: Album name, from nc_photos_list_albums path: Path of the file in your files"
+    },
+    {
+      "name": "nc_photos_remove_file_from_album",
+      "title": "Remove File from Album",
+      "description": "Remove a file from one of your own albums. The file itself is kept. Args: album: Album name, from nc_photos_list_albums file_id: Nextcloud file id, from nc_photos_list_album_files"
+    },
+    {
+      "name": "nc_search_list_providers",
+      "title": "List Search Providers",
+      "description": "List the Nextcloud search providers available to you, for nc_search. Each has an id to pass in nc_search's providers and the filters it supports. fulltextsearch (when installed) searches file…",
+      "readOnly": true
+    },
+    {
+      "name": "nc_search",
+      "title": "Nextcloud Search",
+      "description": "Search Nextcloud through its own Unified Search providers, as you. Needs no vector sync. With providers omitted, one provider is queried: fulltextsearch (file content, OCR text included) when it is…",
+      "readOnly": true
+    }
+  ]
+}

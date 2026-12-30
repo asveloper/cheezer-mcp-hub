@@ -1,0 +1,61 @@
+{
+  "name": "EU E-Invoice API",
+  "description": "Check and read e-invoices of the EU, such as XRechnung, ZUGFeRD, Peppol, KSeF and FatturaPA, and write them as XML.",
+  "publisher": "EU E-Invoice API",
+  "website": "https://einvoice-api.eu/",
+  "repository": "https://github.com/einvoiceapi/einvoice-api",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "einvoice_api_key",
+      "label": "E-Invoice API key",
+      "hint": "Free at einvoice-api.eu, in the developer portal.",
+      "secret": true,
+      "in": "env",
+      "variable": "EINVOICE_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@einvoiceapi/mcp",
+      "version": "1.0.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "einvoice-api-mcp",
+    "args": [],
+    "env": {
+      "EINVOICE_API_BASE_URL": "https://einvoice-api-main-f5141d8.zuplo.app"
+    },
+    "lives": false,
+    "bytes": 28479488
+  },
+  "tools": [
+    {
+      "name": "validate_invoice",
+      "title": "Validate e-invoice",
+      "description": "Validate an XRechnung / EN 16931 invoice (CII or UBL XML), a Peppol BIS, CIUS-RO, Croatian eRačun (HR-CIUS), Polish KSeF FA(3) or Italian FatturaPA invoice, or a ZUGFeRD / Factur-X PDF against the…",
+      "readOnly": true
+    },
+    {
+      "name": "parse_invoice",
+      "title": "Parse e-invoice to JSON",
+      "description": "Read an XRechnung / EN 16931 XML or a ZUGFeRD / Factur-X PDF into normalized EN 16931 JSON (fields annotated with their BT numbers), validate it, and recompute the totals. Returns invoice (normalized…",
+      "readOnly": true
+    },
+    {
+      "name": "generate_invoice",
+      "title": "Generate e-invoice",
+      "description": "Generate an e-invoice (XRechnung, plain EN 16931, CIUS-RO, Peppol BIS, KSeF FA(3) or FatturaPA XML, or a ZUGFeRD / Factur-X PDF/A-3) from normalized EN 16931 JSON. Every document is validated by the…"
+    },
+    {
+      "name": "list_formats",
+      "title": "List formats and rule sets",
+      "description": "List the rule-set versions the API validates against (the defaults and upcoming preview versions) and the invoice formats each one covers (GET /v1/formats). Use it to choose values for rulesets…",
+      "readOnly": true
+    }
+  ]
+}

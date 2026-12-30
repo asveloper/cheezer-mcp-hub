@@ -1,0 +1,10 @@
+{
+  "name": "Motor Fiscal",
+  "description": "Look up the invoices and tax papers of your company in Brazil in Motor Fiscal. It only reads.",
+  "publisher": "Motor Fiscal",
+  "website": "https://motorfiscal.com.br/",
+  "url": "https://mcp.motorfiscal.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

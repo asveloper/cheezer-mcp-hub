@@ -1,0 +1,10 @@
+{
+  "name": "Sophtron",
+  "description": "See your U.S. bank, card, utility and insurance accounts in one place through Sophtron.",
+  "publisher": "Sophtron",
+  "website": "https://sophtron.com/",
+  "url": "https://mcp.sophtron.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

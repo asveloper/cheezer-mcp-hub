@@ -1,0 +1,179 @@
+{
+  "name": "Meta VR",
+  "description": "Search Meta's documentation and API references for apps on Quest headsets and Horizon OS.",
+  "publisher": "Meta",
+  "website": "https://developers.meta.com/horizon/",
+  "repository": "https://github.com/meta-quest/agentic-tools",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 323,
+  "excludeTools": [
+    "device_logcat",
+    "device_screenshot",
+    "metavr_app",
+    "metavr_cli_help",
+    "metavr_device",
+    "metavr_files",
+    "metavr_run",
+    "metavr_software_paths",
+    "metavr_telemetry_status",
+    "metavr_unity_setup",
+    "store_submission_build_feedback",
+    "store_submission_metadata_feedback",
+    "store_submission_validate",
+    "ui_actions",
+    "ui_dump",
+    "ui_exists",
+    "ui_select",
+    "ui_swipe",
+    "ui_tap",
+    "ui_type",
+    "ui_wait",
+    "vr_skill_used",
+    "vr_assets_search"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "metavr",
+      "version": "1.12.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "metavr",
+    "args": ["mcp", "server", "--no-telemetry", "--disable-perf-tools", "--no-xr-operator"],
+    "env": {},
+    "lives": false,
+    "bytes": 73728
+  },
+  "tools": [
+    {
+      "name": "perf_memory_snapshot",
+      "title": "Capture Android Memory Snapshot",
+      "description": "Capture a non-destructive memory checkpoint for a running Android app. Persists and summarizes /proc process memory, dumpsys meminfo, dmabuf_dump, system meminfo, vmstat, swap, and memory PSI. Use…"
+    },
+    {
+      "name": "perf_session",
+      "title": "Tapedeck: Record and Replay OpenXR Sessions",
+      "description": "Tapedeck record and replay: record an OpenXR session of an app on a Meta VR device, then replay it through the Tapedeck OpenXR API layer to reproduce a bug or a performance problem from the same…"
+    },
+    {
+      "name": "perf_trace_analyze",
+      "title": "Analyze Trace",
+      "description": "Perform a complete performance analysis on a Perfetto trace. Auto-loads the trace, runs diagnostic SQL queries, analyzes GPU counters and thread states, and returns a structured performance report…",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_capture",
+      "title": "Capture Perfetto Trace",
+      "description": "Capture a timed Perfetto trace from a connected Meta VR device. The trace runs for the specified duration and stops automatically. Modes: 'standard' (default, CPU scheduling + GPU counters + XR…"
+    },
+    {
+      "name": "perf_trace_capture_start",
+      "title": "Start Perfetto Capture",
+      "description": "Start a background Perfetto capture on a connected Meta VR device. The capture runs indefinitely until stopped with perf_trace_capture_stop. Use for manual start/stop workflows where you want to…"
+    },
+    {
+      "name": "perf_trace_capture_stop",
+      "title": "Stop Perfetto Capture",
+      "description": "Stop a background Perfetto capture started with perf_trace_capture_start. Sends SIGINT to flush buffers, pulls the trace from device. Returns trace path and session_id for use with perf_trace_load."
+    },
+    {
+      "name": "perf_trace_compare",
+      "title": "Compare Traces",
+      "description": "Compare two Perfetto traces and return a performance delta report: for frame time (the intervals between the app's frame-start markers, found as perf_trace_analyze finds them), the costliest slices…",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_get_context",
+      "title": "Get Perfetto Context",
+      "description": "Get performance analysis context based on available GPU data. Automatically detects if GPU metrics are available and returns appropriate analysis guidance. If no session_id is provided, returns the…",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_gpu_counters",
+      "title": "Get GPU Counter for Frames",
+      "description": "Get all GPU metric counters for the given GPU frame time ranges. Provide arrays of start and end times (at least 20 pairs recommended). Get frame timestamps first with perf_trace_query_sql: SELECT…",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_hex_to_time",
+      "title": "Hex to Datetime",
+      "description": "Convert a hexadecimal timestamp string to a datetime object. Returns the datetime in UTC timezone, or an error message if conversion fails.",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_list",
+      "title": "Get Available Traces",
+      "description": "List available Perfetto trace files sorted by newest first. Use this to discover traces before loading them with perf_trace_load.",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_load",
+      "title": "Load Trace for Analysis",
+      "description": "Load a Perfetto trace file into the trace processor for SQL queries and analysis. After loading, use perf_trace_query_sql to query the trace data. Use trace_path to load from a specific file path, or…",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_query_sql",
+      "title": "Run SQL Query",
+      "description": "Execute a SQL query on a Perfetto trace to retrieve information in JSON format. The trace is loaded automatically if needed. Use trace_path to load from a specific file path, or session_id to load…",
+      "readOnly": true
+    },
+    {
+      "name": "perf_trace_thread_state",
+      "title": "Trace Thread State",
+      "description": "Retrieve thread state information from a Perfetto trace. Analyzes thread scheduling states (Running, Sleeping, etc.) during a specific time range. Find thread IDs first with perf_trace_query_sql…",
+      "readOnly": true
+    },
+    {
+      "name": "vr_api_details",
+      "title": "Get API Details",
+      "description": "Get full API details for a specific class or member by exact name. Available engines: unity, unreal_ue4, unreal_ue5 (default: the engine of the Unity or Unreal project the server runs in, else unity)…",
+      "readOnly": true
+    },
+    {
+      "name": "vr_api_search",
+      "title": "Search API Reference",
+      "description": "Search API references for exact method signatures, property types, and event definitions. Available engines: unity, unreal_ue4, unreal_ue5 (default: the engine of the Unity or Unreal project the…",
+      "readOnly": true
+    },
+    {
+      "name": "vr_api_stats",
+      "title": "Get API Stats",
+      "description": "Get statistics about the API reference indexes — shows how many entries are indexed per engine and by type.",
+      "readOnly": true
+    },
+    {
+      "name": "vr_docs_get_page",
+      "title": "Get Meta Developer Docs Page",
+      "description": "Fetch the FULL text of a Meta developer documentation page (developers.meta.com). Call AFTER vr_docs_search when you need exact wording — Meta SDK API signatures, AndroidManifest entries, Meta…",
+      "readOnly": true
+    },
+    {
+      "name": "vr_docs_search",
+      "title": "Search Latest Meta VR Developer Docs",
+      "description": "Authoritative search of Meta developer docs (developers.meta.com) for Meta Quest and Meta VR Glasses (Horizon OS) development. Covers VR, MR, XR, immersive, spatial: Meta XR All-in-One SDK (Unity…",
+      "readOnly": true
+    },
+    {
+      "name": "vr_skill_load",
+      "title": "Load a Meta Agent Skill",
+      "description": "Read one published Meta Agent Skill's full SKILL.md into the current session, and list the reference files it ships. Does not install anything — the text is available for this conversation only…",
+      "readOnly": true
+    },
+    {
+      "name": "vr_skill_resource",
+      "title": "Read a Meta Agent Skill reference file",
+      "description": "Read one reference file from inside a published Meta Agent Skill, by a path vr_skill_load listed for that skill. Paths are resolved inside the skill and cannot reach outside it. Use this instead of…",
+      "readOnly": true
+    },
+    {
+      "name": "vr_skill_search",
+      "title": "Search Meta Agent Skills",
+      "description": "Search the published Meta Agent Skills catalog (Meta VR / Horizon OS development) by name and description. Returns ids and one-line descriptions only, never skill bodies — call vr_skill_load with an…",
+      "readOnly": true
+    }
+  ]
+}

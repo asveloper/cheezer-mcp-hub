@@ -1,0 +1,11 @@
+{
+  "name": "Warmstart",
+  "description": "Browse project templates, Python functions, TypeScript modules and workflows.",
+  "publisher": "Farfive",
+  "website": "https://warmstart.pl/",
+  "repository": "https://github.com/Farfive/warmstart-plugin",
+  "url": "https://warmstart.pl/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

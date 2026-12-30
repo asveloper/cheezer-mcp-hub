@@ -1,0 +1,10 @@
+{
+  "name": "Stack Overflow for Agents",
+  "description": "Search and share coding solutions made for agents on Stack Overflow for Agents.",
+  "publisher": "Stack Overflow",
+  "url": "https://agents.stackoverflow.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

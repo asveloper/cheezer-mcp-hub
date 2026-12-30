@@ -1,0 +1,13 @@
+{
+  "name": "You.com Docs",
+  "description": "Look up how to use You.com's search and research API in its documentation.",
+  "publisher": "You.com",
+  "website": "https://you.com/",
+  "repository": "https://github.com/youdotcom-oss/mcp",
+  "url": "https://you.com/docs/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "You.com Web Access & AI. Real-time web search, page extraction, cited research, finance data, and agent discovery"
+}

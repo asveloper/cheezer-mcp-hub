@@ -1,0 +1,11 @@
+{
+  "name": "Truenote",
+  "description": "A household's bank accounts and the context behind them, for any AI. Read-only to banks.",
+  "publisher": "usetruenote",
+  "website": "https://usetruenote.com/",
+  "repository": "https://github.com/usetruenote/gemini-extension",
+  "url": "https://app.usetruenote.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

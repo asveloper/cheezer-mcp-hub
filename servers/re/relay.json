@@ -1,0 +1,11 @@
+{
+  "name": "Relay",
+  "description": "Read and edit the notes of the Obsidian folders you share through Relay.",
+  "publisher": "Relay",
+  "website": "https://relay.md/",
+  "url": "https://mcp.relay.md/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Relay MCP. Obsidian MCP server for Claude and ChatGPT. Read and edit notes in selected Relay Cloud folders."
+}

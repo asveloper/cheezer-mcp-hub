@@ -1,0 +1,13 @@
+{
+  "name": "InternetData",
+  "description": "Look up IP addresses, networks and domains with InternetData.",
+  "publisher": "InternetData",
+  "website": "https://internetdata.io/",
+  "repository": "https://github.com/internetdata/mcp",
+  "url": "https://mcp.internetdata.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "InternetData. Look up any IP address, AS or domain, and list InternetData's databases and your license for each."
+}

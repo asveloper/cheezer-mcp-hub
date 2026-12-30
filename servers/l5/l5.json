@@ -1,0 +1,10 @@
+{
+  "name": "L5",
+  "description": "Run your own L5 (l5.com) coin store: list coins from photos, edit and end listings, consign to L5 auctions, mark sales shipped, and start provenance searches that open on l5.com.",
+  "publisher": "L5numis",
+  "repository": "https://github.com/L5numis/l5-gemini",
+  "url": "https://mcp.l5.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

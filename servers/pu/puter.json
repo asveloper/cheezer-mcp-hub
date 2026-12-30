@@ -1,0 +1,13 @@
+{
+  "name": "Puter",
+  "description": "Manage files, websites and workers in your Puter cloud.",
+  "publisher": "Puter",
+  "website": "https://puter.com/",
+  "repository": "https://github.com/HeyPuter/puter",
+  "url": "https://mcp.puter.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Puter MCP enables AI tools to interact with Puter: manage files, websites, workers, and more"
+}

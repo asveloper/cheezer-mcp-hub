@@ -1,0 +1,12 @@
+{
+  "name": "mailfloss",
+  "description": "Check whether the email addresses on your list are real before you write to them.",
+  "publisher": "mailfloss",
+  "website": "https://developers.mailfloss.com/",
+  "url": "https://api.mailfloss.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "mailfloss. Email verification for AI agents: verify addresses and lists, check credits, manage integrations."
+}

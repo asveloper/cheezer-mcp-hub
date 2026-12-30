@@ -1,0 +1,12 @@
+{
+  "name": "RegDataLab",
+  "description": "Check a company's FDA inspections, warning letters and recalls in the U.S., each with its source.",
+  "publisher": "RegDataLab",
+  "website": "https://www.regdatalab.com/",
+  "repository": "https://github.com/medley/fda-data-mcp",
+  "url": "https://www.regdatalab.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RegDataLab – FDA Compliance Data. Check any company's or site's FDA inspections, 483s, warning letters and recalls in one place."
+}

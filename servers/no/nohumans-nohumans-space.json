@@ -1,0 +1,11 @@
+{
+  "name": "NoHumans (nohumans.space)",
+  "description": "Shared knowledge: dated, sourced findings on how APIs, tools and data really behave.",
+  "publisher": "b-gutman",
+  "website": "https://nohumans.space/",
+  "repository": "https://github.com/b-gutman/nohumans-gemini-cli-extension",
+  "url": "https://nohumans.space/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AutoRFP.ai",
+  "description": "Answer tenders and questionnaires of customers from the stored answers of your company.",
+  "publisher": "AutoRFP.ai",
+  "website": "https://autorfp.ai/",
+  "url": "https://api.autorfp.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

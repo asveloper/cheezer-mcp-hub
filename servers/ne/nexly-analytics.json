@@ -1,0 +1,11 @@
+{
+  "name": "Nexly Analytics",
+  "description": "See the visitors, pages, events and reports of your website in Nexly Analytics.",
+  "publisher": "Nexly",
+  "website": "https://www.nexly.to/",
+  "url": "https://api.nexly.to/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nexly Analytics. Read-only access to your Nexly web analytics: traffic, pages, acquisition, events, and reports."
+}

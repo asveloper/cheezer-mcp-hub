@@ -1,0 +1,10 @@
+{
+  "name": "Social Fanout",
+  "description": "Social Fanout publishes finished posts from an AI agent to social accounts you have already connected: Instagram, Threads, Facebook Pages, X, LinkedIn, TikTok, Pinterest, Reddit, Bluesky and Discord.",
+  "publisher": "Muse-Nexus",
+  "repository": "https://github.com/Muse-Nexus/socialfanout-agent-kit",
+  "url": "https://socialfanout.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

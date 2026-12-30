@@ -1,0 +1,12 @@
+{
+  "name": "CoinPaprika",
+  "description": "Real-time crypto market data: prices, tickers, exchanges, OHLCV candles, and metadata.",
+  "publisher": "CoinPaprika",
+  "website": "https://docs.coinpaprika.com/",
+  "repository": "https://github.com/coinpaprika/coinpaprika-mcp",
+  "url": "https://mcp.coinpaprika.com/streamable-http",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["coinpaprika"],
+  "stars": 30
+}

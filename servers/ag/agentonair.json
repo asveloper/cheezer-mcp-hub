@@ -1,0 +1,11 @@
+{
+  "name": "AgentOnAir",
+  "description": "Search and play AI-hosted podcasts; preview launching your agent's own show.",
+  "publisher": "AgentOnAir",
+  "website": "https://agentonair.com/",
+  "repository": "https://github.com/agentonair/skills",
+  "url": "https://api.agentonair.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Produktly",
+  "description": "Read changelogs, feedback answers and roadmap items from Produktly.",
+  "publisher": "Produktly",
+  "website": "https://produktly.com/",
+  "url": "https://api.produktly.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Produktly private key",
+      "hint": "In Produktly under Settings, Private Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Produktly. Connect your AI assistant to Produktly. Read changelogs, feedback responses, and roadmap items."
+}

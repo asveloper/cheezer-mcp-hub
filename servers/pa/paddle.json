@@ -1,0 +1,14 @@
+{
+  "name": "Paddle",
+  "description": "Manage products, prices, subscriptions and transactions in Paddle.",
+  "publisher": "Paddle",
+  "website": "https://www.paddle.com/",
+  "repository": "https://github.com/PaddleHQ/paddle-agent-skills",
+  "url": "https://mcp.paddle.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "stars": 10,
+  "searchText": "Paddle. Query and manage Paddle Billing: pricing, subscriptions, payments, revenue reports and webhooks."
+}

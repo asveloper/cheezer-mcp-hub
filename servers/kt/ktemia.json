@@ -1,0 +1,24 @@
+{
+  "name": "Ktemia",
+  "description": "Search flights, hotels and rental cars and compare the prices of all sellers on Ktemia.",
+  "publisher": "Ktemia",
+  "website": "https://www.ktemia.com/",
+  "repository": "https://github.com/Ktemiaa/ktemia-mcp",
+  "url": "https://mcp.ktemia.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Ktemia API key",
+      "hint": "At app.ktemia.com/api-keys. It costs nothing.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Ktemia. Search and compare flights, hotels and rental cars, with each seller's price and booking link.. travel, booking, trips"
+}

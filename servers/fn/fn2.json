@@ -1,0 +1,12 @@
+{
+  "name": "FN2",
+  "description": "Let FN2 look into shares, company results and the economy for you, also at set times.",
+  "publisher": "FN2",
+  "website": "https://fn2.ai/",
+  "url": "https://mcp.fn2.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "FN2 AI. Stock, earnings and macro research with scheduled agents. FN2 account and OAuth required."
+}

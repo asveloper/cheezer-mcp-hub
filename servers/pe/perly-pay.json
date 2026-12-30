@@ -1,0 +1,248 @@
+{
+  "name": "Perly Pay",
+  "description": "Try out selling for crypto with a test key, or read your real payments, invoices and customers at Perly Pay.",
+  "publisher": "Perly",
+  "website": "https://pay.perly.io/",
+  "repository": "https://github.com/volodymyrslipak/perly-pay-ai",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "perly_pay_secret_key",
+      "label": "Perly Pay secret key",
+      "hint": "At pay.perly.io, under Developers, API keys. One with sk_test_ makes things in test mode, one with sk_live_ only reads.",
+      "secret": true,
+      "in": "env",
+      "variable": "PERLY_PAY_SECRET_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "perly-pay-mcp",
+      "version": "0.3.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "perly-pay-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 16764928
+  },
+  "tools": [
+    {
+      "name": "list_invoices",
+      "title": "List invoices",
+      "description": "List invoices. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_invoice",
+      "title": "Create an invoice",
+      "description": "Create an invoice. Lines are prices ({ price, quantity }) or your own ({ description, amount, quantity }), in one currency. For a single amount, amount + description is short for one line. customer…"
+    },
+    {
+      "name": "retrieve_invoice",
+      "title": "Retrieve an invoice",
+      "description": "Retrieve an invoice.",
+      "readOnly": true
+    },
+    {
+      "name": "cancel_invoice",
+      "title": "Cancel an invoice",
+      "description": "Cancel an invoice. Only while nothing has arrived. Money that arrives later is still seen (the address stays watched) and lands in review. Test keys only: refused with a live key. Cannot be undone…"
+    },
+    {
+      "name": "simulate_payment",
+      "title": "Simulate a payment (test mode only)",
+      "description": "Simulate a payment (test mode only). Test keys only. full pays the amount due: the invoice turns paid and is fulfilled — entitlements, license keys, a receipt, and the events your webhooks get. short…"
+    },
+    {
+      "name": "create_checkout_session",
+      "title": "Create a checkout session",
+      "description": "Create a checkout session. A cart of 1–20 prices in one currency. Send the buyer to url, or open it in an overlay with pay.js (data-session=\"cs_…\"). The buyer comes back to return_url after paying…"
+    },
+    {
+      "name": "retrieve_checkout_session",
+      "title": "Retrieve a checkout session",
+      "description": "Retrieve a checkout session.",
+      "readOnly": true
+    },
+    {
+      "name": "list_products",
+      "title": "List products",
+      "description": "List products. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_product",
+      "title": "Create a product",
+      "description": "Create a product. Test keys only: refused with a live key."
+    },
+    {
+      "name": "update_product",
+      "title": "Update a product",
+      "description": "Update a product. Set active: false to stop selling it; products are never deleted (invoices point at them). Test keys only: refused with a live key."
+    },
+    {
+      "name": "list_prices",
+      "title": "List prices",
+      "description": "List prices. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_price",
+      "title": "Create a price",
+      "description": "Create a price. Every model: one_time, pay_what_you_want (with a minimum), fixed_term (N days of access), subscription (interval, trial, grace, prepay), lifetime (optional cap and cohort tiers)…"
+    },
+    {
+      "name": "update_price",
+      "title": "Update a price",
+      "description": "Update a price. Nickname, active, refund terms (refunds replaces them whole; what you leave out takes its default) and metadata. Amounts and the model never change. Test keys only: refused with a…"
+    },
+    {
+      "name": "list_customers",
+      "title": "List customers",
+      "description": "List customers. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_customer",
+      "title": "Create a customer",
+      "description": "Create a customer. Test keys only: refused with a live key."
+    },
+    {
+      "name": "retrieve_customer",
+      "title": "Retrieve a customer",
+      "description": "Retrieve a customer.",
+      "readOnly": true
+    },
+    {
+      "name": "list_subscriptions",
+      "title": "List subscriptions",
+      "description": "List subscriptions. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_subscription",
+      "title": "Create a subscription",
+      "description": "Create a subscription. Renewed by invoice: the customer pays each period themselves. Without a trial the first invoice opens now (latest_invoice); the subscription turns active when it is paid. Test…"
+    },
+    {
+      "name": "retrieve_subscription",
+      "title": "Retrieve a subscription",
+      "description": "Retrieve a subscription.",
+      "readOnly": true
+    },
+    {
+      "name": "list_payment_links",
+      "title": "List payment links",
+      "description": "List payment links. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_payment_link",
+      "title": "Create a payment link",
+      "description": "Create a payment link. A page at /l/ that sells one price. Share it anywhere, or open it with pay.js. Test keys only: refused with a live key."
+    },
+    {
+      "name": "update_payment_link",
+      "title": "Update a payment link",
+      "description": "Update a payment link. Test keys only: refused with a live key."
+    },
+    {
+      "name": "check_entitlement",
+      "title": "Check access",
+      "description": "Check access. One call: may this customer use this product now? Name the customer by customer, customer_email or customer_external_id, and the product by product (or price).",
+      "readOnly": true
+    },
+    {
+      "name": "list_entitlements",
+      "title": "List entitlements",
+      "description": "List entitlements. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "consume_entitlement_credits",
+      "title": "Spend credits",
+      "description": "Spend credits. Spends credits from one credit pack, atomically. Refused when fewer are left. action labels the spend for your reports; with an Idempotency-Key a retry never spends twice. To spend…"
+    },
+    {
+      "name": "list_credit_usage",
+      "title": "List credit spends",
+      "description": "List credit spends. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "list_payments",
+      "title": "List payments",
+      "description": "List payments. Transfers seen on chain into addresses we handed out, newest first. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "retrieve_payment",
+      "title": "Retrieve a payment",
+      "description": "Retrieve a payment.",
+      "readOnly": true
+    },
+    {
+      "name": "list_refunds",
+      "title": "List refunds",
+      "description": "List refunds. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_refund",
+      "title": "Open a refund",
+      "description": "Open a refund. Starts a refund in the asset that was paid. We email the buyer a link to give an address; the link is never returned, since whoever holds it decides where the money goes. With no email…"
+    },
+    {
+      "name": "list_receipts",
+      "title": "List receipts",
+      "description": "List receipts. One for every fulfilled payment and every confirmed refund, newest first. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "retrieve_receipt",
+      "title": "Retrieve a receipt",
+      "description": "Retrieve a receipt.",
+      "readOnly": true
+    },
+    {
+      "name": "list_events",
+      "title": "List events",
+      "description": "List events. What happened in the last 30 days, newest first. type filters (invoice.paid, or invoice.*). Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "list_webhook_endpoints",
+      "title": "List webhook endpoints",
+      "description": "List webhook endpoints. Newest first; pass next_cursor back as cursor for the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "create_webhook_endpoint",
+      "title": "Create a webhook endpoint",
+      "description": "Create a webhook endpoint. The response carries secret — the only time you see it. Keep it to verify Perly-Signature. Test keys only: refused with a live key."
+    },
+    {
+      "name": "delete_webhook_endpoint",
+      "title": "Delete a webhook endpoint",
+      "description": "Delete a webhook endpoint. Test keys only: refused with a live key. Cannot be undone — Deletes the webhook endpoint: its events stop. Ask the person first, then call with confirm: true."
+    },
+    {
+      "name": "verify_webhook_signature",
+      "title": "Verify a webhook signature",
+      "description": "Checks a Perly Pay webhook on this machine: the HMAC-SHA256 in its Perly-Signature header against the raw body and the endpoint's signing secret, and that it is under five minutes old. Nothing is…",
+      "readOnly": true
+    },
+    {
+      "name": "pay_links",
+      "title": "Dashboard pages for what a person must do",
+      "description": "The Perly Pay dashboard pages for steps no API key can take: pay a Perly Pay bill, connect a wallet (public key only), go live, set up two-factor sign-in, manage API keys and live webhooks, send live…",
+      "readOnly": true
+    }
+  ]
+}

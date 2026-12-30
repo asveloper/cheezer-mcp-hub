@@ -1,0 +1,11 @@
+{
+  "name": "ERPPro",
+  "description": "See what your company sold and which goods are missing in the Brazilian ERPPro. It only reads.",
+  "publisher": "ERPPro",
+  "website": "https://erppro.com.br/conector-ia/",
+  "url": "https://erp.erppro.com.br/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ERPPro. Consulte vendas, equipe, alertas, estoque em falta e totais financeiros do ERPPro. Somente leitura."
+}

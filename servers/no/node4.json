@@ -1,0 +1,11 @@
+{
+  "name": "Node4",
+  "description": "Ask your AI assistant about your Node4 proxies, connection limits, bandwidth, plans and invoices.",
+  "publisher": "Node4",
+  "website": "https://node4.io/",
+  "repository": "https://github.com/Node4-io/node4-mcp",
+  "url": "https://node4.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

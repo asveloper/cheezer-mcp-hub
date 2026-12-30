@@ -1,0 +1,11 @@
+{
+  "name": "MyPropEdge",
+  "description": "Compare prop-firm plans and test trades against tracked rules. No trading tools.",
+  "publisher": "Desmath3",
+  "website": "https://edge.mypropguard.io/ai",
+  "repository": "https://github.com/Desmath3/MyPropEdge-MCP",
+  "url": "https://edge.mypropguard.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Canopy",
+  "description": "Take crypto payments in your app: create deposit addresses and see whether the money arrived.",
+  "publisher": "Canopy",
+  "website": "https://www.canopypay.io/",
+  "url": "https://www.canopypay.io/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Canopy. Create crypto deposit intents, list payable chains and tokens, and read settlement status."
+}

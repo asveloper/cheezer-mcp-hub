@@ -1,0 +1,11 @@
+{
+  "name": "Dokyumi",
+  "description": "Take the fields you need out of PDFs and pictures and get them as structured data.",
+  "publisher": "Dokyumi",
+  "website": "https://dokyumi.com/",
+  "url": "https://dokyumi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dokyumi Document Extraction. Save schemas, preflight processing charges, extract approved documents and export owned results."
+}

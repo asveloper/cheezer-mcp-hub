@@ -1,0 +1,10 @@
+{
+  "name": "Peerseek",
+  "description": "Sell calls, answers, guides and courses to your followers at Peerseek.",
+  "publisher": "Peerseek",
+  "website": "https://peerseek.io/",
+  "url": "https://mcp.peerseek.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

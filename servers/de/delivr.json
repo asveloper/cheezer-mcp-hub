@@ -1,0 +1,11 @@
+{
+  "name": "Delivr",
+  "description": "Read audiences, website visitors and campaign results from Delivr.",
+  "publisher": "Delivr",
+  "website": "https://docs.delivr.ai/",
+  "url": "https://api.delivr.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Delivr. Person-level intent, audiences, website visitors and campaign results from your Delivr account."
+}

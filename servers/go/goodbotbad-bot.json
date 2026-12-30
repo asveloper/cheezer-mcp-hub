@@ -1,0 +1,11 @@
+{
+  "name": "goodbotbad.bot",
+  "description": "Read transcripts of chatbots and see how people voted on them.",
+  "publisher": "goodbotbad.bot",
+  "website": "https://goodbotbad.bot/",
+  "repository": "https://github.com/goodbotbadbot/goodbotbadbot",
+  "url": "https://goodbotbad.bot/mcp",
+  "category": "other",
+  "signIn": ["oauth"],
+  "stars": 0
+}

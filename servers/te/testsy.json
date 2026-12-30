@@ -1,0 +1,23 @@
+{
+  "name": "Testsy",
+  "description": "Run plain-English QA tests on websites and mobile apps, then inspect each check and its evidence.",
+  "publisher": "Testsy",
+  "website": "https://testsy.dev/",
+  "repository": "https://github.com/testsy-ai/testsy-gemini-extension",
+  "url": "https://app.testsy.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "testsy_ai_api_key",
+      "label": "Testsy API key",
+      "hint": "A workspace key from Testsy Settings → API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Drata EU",
+  "description": "Check what your company needs for security audits in Drata, for accounts in the EU.",
+  "publisher": "Drata",
+  "website": "https://drata.com/",
+  "url": "https://mcp-euc1.drata.com/mcp/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

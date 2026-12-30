@@ -1,0 +1,10 @@
+{
+  "name": "Millistream",
+  "description": "Look up share prices and other market data from many exchanges through Millistream.",
+  "publisher": "Millistream",
+  "website": "https://millistream.com/",
+  "url": "https://mcp.millistream.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

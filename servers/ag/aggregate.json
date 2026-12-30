@@ -1,0 +1,12 @@
+{
+  "name": "Aggregate",
+  "description": "See the money of your business across banks, cards, Stripe and QuickBooks. It cannot move any.",
+  "publisher": "Aggregate",
+  "website": "https://aggregate.finance/",
+  "repository": "https://github.com/Izzy-Gottz/aggregate-finance",
+  "url": "https://app.aggregate.finance/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Aggregate. Finance MCP for banks, cards, books and payroll. Read tools, optional write tools. Can't move money."
+}

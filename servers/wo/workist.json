@@ -1,0 +1,11 @@
+{
+  "name": "Workist",
+  "description": "Look after the orders and quotes that Workist enters into the software of your company.",
+  "publisher": "Workist",
+  "website": "https://workist.com/",
+  "url": "https://mcp.workist.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

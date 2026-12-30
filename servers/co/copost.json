@@ -1,0 +1,10 @@
+{
+  "name": "CoPost",
+  "description": "Plan posts and answer messages from many social networks in CoPost.",
+  "publisher": "CoPost",
+  "website": "https://copost.io/",
+  "url": "https://mcp.copost.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

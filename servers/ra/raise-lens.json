@@ -1,0 +1,11 @@
+{
+  "name": "Raise Lens",
+  "description": "Search grants, tenders and funders for sustainability projects.",
+  "publisher": "Raise Lens",
+  "website": "https://raiselens.com/connect",
+  "url": "https://mcp.raiselens.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Raise Lens. Search sustainability grants, tenders and funders, with open status, deadlines and source links"
+}

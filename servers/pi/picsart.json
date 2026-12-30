@@ -1,0 +1,11 @@
+{
+  "name": "Picsart",
+  "description": "Edit photos and videos, remove backgrounds and generate images with Picsart.",
+  "publisher": "Picsart",
+  "website": "https://picsart.com/",
+  "url": "https://api.picsart.com/connectors/media-tools/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PerfBee",
+  "description": "Crawl sites for broken links, SEO and AI readiness issues with their HTML element; test page speed.",
+  "publisher": "PerfBee",
+  "website": "https://perfbee.com/",
+  "repository": "https://github.com/perfbee/perfbee-mcp",
+  "url": "https://dashboard.perfbee.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "perfbee_api_key",
+      "label": "Perf Bee API key",
+      "hint": "Create a key in the PerfBee dashboard under Settings API keys. A free account works.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

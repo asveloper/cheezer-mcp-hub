@@ -1,0 +1,12 @@
+{
+  "name": "ScreenVerb",
+  "description": "Find a screenshot again in your ScreenVerb library, read what is on it and keep them in order.",
+  "publisher": "ScreenVerb",
+  "website": "https://screenverb.com/",
+  "repository": "https://github.com/davidtranjs/screenverb-mcp",
+  "url": "https://mcp.screenverb.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ScreenVerb. Search, read and organize the screenshots in your ScreenVerb cloud library."
+}

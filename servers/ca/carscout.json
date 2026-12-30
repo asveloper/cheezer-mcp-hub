@@ -1,0 +1,12 @@
+{
+  "name": "CarScout",
+  "description": "See used car prices in the U.S., check recalls and VINs and get told of new dealer offers.",
+  "publisher": "CarScout",
+  "website": "https://usecarscout.com/",
+  "repository": "https://github.com/brunoamorim39/carscout-mcp",
+  "url": "https://mcp.usecarscout.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "CarScout. US used-car market prices, NHTSA recalls, VIN decoding, and daily dealer-listing scouts."
+}

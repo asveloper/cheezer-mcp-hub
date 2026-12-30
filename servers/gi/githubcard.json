@@ -1,0 +1,23 @@
+{
+  "name": "GitHubCard",
+  "description": "Create GitHub profile and repository cards for READMEs, link previews and social posts.",
+  "publisher": "ghcardhq",
+  "website": "https://githubcard.com/",
+  "repository": "https://github.com/ghcardhq/githubcard-mcp",
+  "url": "https://githubcard.com/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "ghcard_api_key",
+      "label": "Git Hub Card API key",
+      "hint": "For catalogue tools. Required to create, list, edit or delete cards. Get one at githubcard.com/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 15
+}

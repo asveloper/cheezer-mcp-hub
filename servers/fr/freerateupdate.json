@@ -1,0 +1,11 @@
+{
+  "name": "FreeRateUpdate",
+  "description": "Compare U.S. mortgage and home equity rates, loan limits and lenders.",
+  "publisher": "FreeRateUpdate",
+  "website": "https://www.freerateupdate.com/",
+  "url": "https://fru-api.freerateupdate.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FreeRateUpdate Mortgage & Home Equity Shopping. Mortgage and home equity rates, loan limits, lender HMDA and SEC figures, home values, news"
+}

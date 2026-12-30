@@ -1,0 +1,11 @@
+{
+  "name": "AgentDrives",
+  "description": "Compare software by what agents could do in tests, from reading docs to managing accounts.",
+  "publisher": "AgentDrives",
+  "website": "https://agentdrives.com/",
+  "repository": "https://github.com/AgentDrives/agentdrives-mcp",
+  "url": "https://agentdrives.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

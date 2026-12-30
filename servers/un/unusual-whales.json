@@ -1,0 +1,11 @@
+{
+  "name": "Unusual Whales",
+  "description": "See unusual options trades, dark pool volume and other US market data.",
+  "publisher": "Unusual Whales",
+  "website": "https://unusualwhales.com/",
+  "url": "https://mcp.unusualwhales.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

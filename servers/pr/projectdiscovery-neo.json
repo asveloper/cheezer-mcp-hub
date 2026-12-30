@@ -1,0 +1,22 @@
+{
+  "name": "ProjectDiscovery Neo",
+  "description": "Test your company's apps and networks for weak points and read what was found.",
+  "publisher": "ProjectDiscovery",
+  "website": "https://projectdiscovery.io/",
+  "url": "https://mcp.projectdiscovery.io/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Neo API key",
+      "hint": "In Neo, under Settings, API Key. It starts with neo_sk_.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

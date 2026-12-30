@@ -1,0 +1,21 @@
+{
+  "name": "Shamra Academia",
+  "description": "Search, read and cite research papers in Arabic and English.",
+  "publisher": "Shamra Academia",
+  "website": "https://shamra-academia.com/",
+  "url": "https://mcp.shamra-academia.com/mcp",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Shamra Academia API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "The only MCP server for Arabic academic research — search, read & cite Arabic + English papers."
+}

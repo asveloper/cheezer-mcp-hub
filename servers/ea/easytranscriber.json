@@ -1,0 +1,22 @@
+{
+  "name": "EasyTranscriber",
+  "description": "YouTube transcripts, AI summaries, search, channels, playlists and comments.",
+  "publisher": "EasyTranscriber",
+  "website": "https://www.easytranscriber.com/",
+  "repository": "https://github.com/EasyTranscriber/easytranscriber-mcp",
+  "url": "https://mcp.easytranscriber.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "easytranscriber_api_key",
+      "label": "Easy Transcriber API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

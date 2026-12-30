@@ -1,0 +1,13 @@
+{
+  "name": "Blog2Social",
+  "description": "Publish posts to your social networks with Blog2Social and read their results.",
+  "publisher": "Blog2Social",
+  "website": "https://www.blog2social.com/",
+  "repository": "https://github.com/Adenion/blog2social-api-mcp",
+  "url": "https://api.blog2social.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Blog2Social - Social Media Publishing. Connect AI agents to Blog2Social and automate social media content workflows via MCP."
+}

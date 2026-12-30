@@ -1,0 +1,23 @@
+{
+  "name": "SpecBridge",
+  "description": "Match the part numbers of makers to U.S. federal stock numbers and find open federal orders.",
+  "publisher": "SpecBridge",
+  "website": "https://nsnbridge.com/developers",
+  "url": "https://nsnbridge.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SpecBridge API key",
+      "hint": "SpecBridge API key (14-day free trial at nsnbridge.com/developers; sandbox allowed without key).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SpecBridge NSN-to-OEM & Federal SAM.gov RFQ MCP Server. Cross-reference 103k+ OEM SKUs to 13-digit NSNs, CAGE codes, BOM risk, and live SAM.gov bids."
+}

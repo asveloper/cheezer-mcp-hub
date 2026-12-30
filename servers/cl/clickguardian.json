@@ -1,0 +1,10 @@
+{
+  "name": "ClickGuardian",
+  "description": "See the fake clicks on your Google and Microsoft ads in ClickGuardian.",
+  "publisher": "ClickGuardian",
+  "website": "https://clickguardian.ai/",
+  "url": "https://mcp.clickguardian.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

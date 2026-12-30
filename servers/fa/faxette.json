@@ -1,0 +1,12 @@
+{
+  "name": "Faxette",
+  "description": "Send a fax to the U.S., Canada, Mexico or Europe and see whether it arrived. You pay per fax.",
+  "publisher": "Faxette",
+  "website": "https://www.faxette.com/",
+  "repository": "https://github.com/goosegods/faxette-plugins",
+  "url": "https://mcp.faxette.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Faxette. Send a fax to the US, Canada, Mexico and Europe from a chat. The person pays per fax on Faxette."
+}

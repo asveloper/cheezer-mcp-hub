@@ -1,0 +1,10 @@
+{
+  "name": "Zigflow",
+  "description": "Look up and check workflows written in YAML for Zigflow, which runs them on Temporal.",
+  "publisher": "Zigflow",
+  "website": "https://zigflow.dev/",
+  "url": "https://mcp.zigflow.dev/",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

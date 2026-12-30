@@ -1,0 +1,11 @@
+{
+  "name": "printIQ",
+  "description": "See quotes, orders and jobs of your print shop in printIQ. It only reads.",
+  "publisher": "printIQ",
+  "website": "https://printiq.com/",
+  "url": "https://mcp.printiq.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

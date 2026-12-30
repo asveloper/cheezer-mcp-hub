@@ -1,0 +1,10 @@
+{
+  "name": "RadioCult",
+  "description": "Plan the shows of your own online radio station and run it in RadioCult.",
+  "publisher": "RadioCult",
+  "website": "https://radiocult.fm/",
+  "url": "https://mcp.radiocult.fm/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

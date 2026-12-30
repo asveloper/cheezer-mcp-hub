@@ -1,0 +1,14 @@
+{
+  "name": "mabl",
+  "description": "Create, run and analyze automated tests of web and mobile apps in mabl.",
+  "publisher": "mabl",
+  "website": "https://www.mabl.com/",
+  "repository": "https://github.com/mablhq/mabl-mcp-server",
+  "url": "https://mcp.mabl.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 0,
+  "searchText": "mabl. AI-powered test automation: run tests, analyze failures, query results across mabl workspaces."
+}

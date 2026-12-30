@@ -1,0 +1,11 @@
+{
+  "name": "FreeTTS",
+  "description": "Text to speech in 149 languages: MP3 links from any assistant. Free without an account.",
+  "publisher": "FreeTTS",
+  "website": "https://freetts.org/",
+  "repository": "https://github.com/freetts/mcp",
+  "url": "https://mcp.freetts.org/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Planfix Russia",
+  "description": "Work with tasks, projects and contacts in a Planfix account at planfix.ru.",
+  "publisher": "Planfix",
+  "website": "https://planfix.ru/",
+  "url": "https://mcp.planfix.ru/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "project management, to-do lists, todo"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "SellerShield",
+  "description": "Pre-listing check for Korean sellers: IP, KC, food and customs risks as PASS/WARN/BLOCK.",
+  "publisher": "shindongsu68-bot",
+  "website": "https://sellershield-kr.vercel.app/",
+  "repository": "https://github.com/shindongsu68-bot/sellershield-mcp",
+  "url": "https://sellershield-kr.vercel.app/mcp",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "sellershield_api_key",
+      "label": "Seller Shield API Key",
+      "hint": "SellerShield pro plan API key (starts with ssk_). Issued at sellershield-kr.vercel.app/mcp-connect.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

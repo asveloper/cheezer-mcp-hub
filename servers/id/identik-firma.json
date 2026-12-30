@@ -1,0 +1,22 @@
+{
+  "name": "Identik Firma",
+  "description": "Prepare and send documents for digital signature in Argentina.",
+  "publisher": "Identik-me",
+  "website": "https://identik.me/developers/",
+  "repository": "https://github.com/Identik-me/identik-mcp",
+  "url": "https://firma.identik.me/api/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "identik_firma_token",
+      "label": "Token de firma digital",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

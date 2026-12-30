@@ -1,0 +1,10 @@
+{
+  "name": "Heroku",
+  "description": "Manage apps, add-ons and databases on Heroku.",
+  "publisher": "Heroku",
+  "repository": "https://github.com/777genius/universal-plugins-for-ai-agents",
+  "url": "https://mcp.heroku.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 6
+}

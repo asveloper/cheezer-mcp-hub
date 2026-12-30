@@ -1,0 +1,13 @@
+{
+  "name": "openstatus",
+  "description": "Manage monitors, status pages, incidents and maintenance in openstatus.",
+  "publisher": "openstatus",
+  "website": "https://www.openstatus.dev/",
+  "repository": "https://github.com/openstatusHQ/openstatus",
+  "url": "https://api.openstatus.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "openstatus. Manage monitors, status pages, incidents and maintenances in your openstatus workspace.. monitoring, observability"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Oxford Economics",
+  "description": "Query Oxford Economics' forecasts and data on countries, cities and industries.",
+  "publisher": "Oxford Economics",
+  "website": "https://www.oxfordeconomics.com/",
+  "url": "https://services.oxfordeconomics.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

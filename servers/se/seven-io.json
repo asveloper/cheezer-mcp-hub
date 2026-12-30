@@ -1,0 +1,11 @@
+{
+  "name": "seven.io",
+  "description": "Send text messages and see your balance, contacts and prices at seven.io, from Germany.",
+  "publisher": "seven.io",
+  "website": "https://seven.io/",
+  "url": "https://mcp.seven.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

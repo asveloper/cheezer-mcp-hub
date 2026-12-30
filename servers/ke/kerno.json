@@ -1,0 +1,10 @@
+{
+  "name": "Kerno",
+  "description": "Check code against the rules of your team before it is merged, with Kerno.",
+  "publisher": "Kerno",
+  "website": "https://kerno.io/",
+  "url": "https://mcp.kerno.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

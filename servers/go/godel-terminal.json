@@ -1,0 +1,11 @@
+{
+  "name": "Godel Terminal",
+  "description": "Get stock quotes, news and alerts and control your Godel Terminal.",
+  "publisher": "Godel",
+  "website": "https://platform.godelterminal.com/",
+  "url": "https://api.godelterminal.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Godel. Live quotes, price history, news and alerts, and control of your Godel Terminal."
+}

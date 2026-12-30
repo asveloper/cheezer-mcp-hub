@@ -1,0 +1,23 @@
+{
+  "name": "TrendsFast",
+  "description": "Find public threads where people ask for a product like yours, and see what trends in your field.",
+  "publisher": "TrendsFast",
+  "website": "https://trendsfast.com/",
+  "url": "https://trendsfast.com/api/mcp/v3",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TrendsFast API key",
+      "hint": "A TrendsFast project API key as a token. Create one at trendsfast.com/dashboard/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TrendsFast. Niche trend intelligence for agents: what is trending, what customers ask, with sources and dates."
+}

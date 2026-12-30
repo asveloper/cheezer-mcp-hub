@@ -1,0 +1,179 @@
+{
+  "name": "CalDAV by ni-c",
+  "description": "Plan the events, tasks and notes of any calendar that speaks CalDAV, such as Fastmail or Nextcloud.",
+  "publisher": "ni-c",
+  "repository": "https://github.com/ni-c/caldav-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "caldav_url",
+      "label": "Address of the calendar server",
+      "hint": "Such as https://caldav.fastmail.com or https://cloud.example.com/remote.php/dav.",
+      "secret": false,
+      "in": "env",
+      "variable": "CALDAV_URL"
+    },
+    {
+      "id": "caldav_username",
+      "label": "User name",
+      "hint": "For most, the email address.",
+      "secret": false,
+      "in": "env",
+      "variable": "CALDAV_USERNAME"
+    },
+    {
+      "id": "caldav_password",
+      "label": "Password",
+      "hint": "An app password where your provider has them.",
+      "secret": true,
+      "in": "env",
+      "variable": "CALDAV_PASSWORD"
+    },
+    {
+      "id": "caldav_timezone",
+      "label": "Time zone",
+      "hint": "Such as Europe/Berlin.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "CALDAV_TIMEZONE"
+    }
+  ],
+  "stars": 7,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@ni-c/caldav-mcp",
+      "version": "0.2.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "caldav-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 29360128
+  },
+  "tools": [
+    {
+      "name": "list_calendars",
+      "title": "List the calendars",
+      "description": "Every calendar this server may use, with the id to pass to the other tools. Always asks the server rather than answering from a cache — being current is this tool’s whole job.",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_info",
+      "title": "What the connected CalDAV server can do",
+      "description": "Reports the DAV compliance tokens, which components each calendar accepts, and whether the optional features this server relies on actually work here. The first thing to run when something behaves…",
+      "readOnly": true
+    },
+    {
+      "name": "list_events",
+      "title": "List events in a time range",
+      "description": "Events between two points in time, from every calendar this server may see or from the ones named. Recurring events are expanded into their individual occurrences, so each one has its own id and can…",
+      "readOnly": true
+    },
+    {
+      "name": "get_event",
+      "title": "Read one event in full",
+      "description": "The complete event behind an id from a listing: the untruncated description, every reminder, every attendee, every attachment as metadata. An occurrence id answers with that one instance; a series id…",
+      "readOnly": true
+    },
+    {
+      "name": "search_events",
+      "title": "Search events by text",
+      "description": "Finds events whose summary, description or location contains a term. The search runs on the CalDAV server, one request per field and per calendar — the specification combines several field filters…",
+      "readOnly": true
+    },
+    {
+      "name": "get_free_busy",
+      "title": "When the calendar is busy",
+      "description": "Busy periods in a time range — start and end only, no titles and no attendees. The datasparing way to ask \"when am I free\": nothing anybody else wrote comes back, so there is no untrusted content in…",
+      "readOnly": true
+    },
+    {
+      "name": "list_tasks",
+      "title": "List tasks",
+      "description": "Tasks with a start or due date inside a time range. A task with neither has no place in a window: the server may well return it, but a windowed listing leaves it out and says how many it was given…",
+      "readOnly": true
+    },
+    {
+      "name": "get_task",
+      "title": "Read one task in full",
+      "description": "The complete task behind an id from list_tasks, with its untruncated description and every reminder.",
+      "readOnly": true
+    },
+    {
+      "name": "list_journals",
+      "title": "List journal entries",
+      "description": "Dated notes in a calendar, inside a time range. Most calendar clients hide these; a CalDAV server stores them alongside events and tasks, and some workflows use them as a diary.",
+      "readOnly": true
+    },
+    {
+      "name": "get_journal",
+      "title": "Read one journal entry in full",
+      "description": "The complete note behind an id from list_journals, untruncated. This is the longest piece of somebody else’s prose this server hands over, so the text channel carries it inside an explicit untrusted…",
+      "readOnly": true
+    },
+    {
+      "name": "create_event",
+      "title": "Create an event",
+      "description": "Adds an event to a calendar. The UID and the file name are generated here, so an existing entry can never be overwritten by accident. Times without an offset are read in the timezone argument or in…"
+    },
+    {
+      "name": "update_event",
+      "title": "Change an event",
+      "description": "Changes the fields named and leaves everything else exactly as it was — including properties this server does not model, attendees, attachments and reminders it cannot write. Pass null to clear a…"
+    },
+    {
+      "name": "delete_event",
+      "title": "Delete an event",
+      "description": "Removes an event. An occurrence id removes just that occurrence — which iCalendar does by adding an exception date to the series, so the rest of the series is untouched. A series id removes the whole…"
+    },
+    {
+      "name": "move_event",
+      "title": "Move an event to another calendar",
+      "description": "Copies an event into another calendar and removes it from the first. The content survives, the address does not: every id that named this event stops working, and a listing is needed to get the new…"
+    },
+    {
+      "name": "respond_to_event",
+      "title": "Accept or decline an invitation",
+      "description": "Sets your own participation status on an event you were invited to. On a server with scheduling enabled this sends a reply to the organiser, which cannot be unsent — so it asks first. It changes only…"
+    },
+    {
+      "name": "create_task",
+      "title": "Create a task",
+      "description": "Adds a task to a calendar that accepts them. list_calendars reports which do — a collection created for events only will refuse a task, and this server checks before writing rather than passing the…"
+    },
+    {
+      "name": "update_task",
+      "title": "Change a task",
+      "description": "Changes the fields named and leaves everything else as it was. Pass null to clear a field. Guarded by the entry’s ETag. To mark a task done use complete_task, which records the completion time as…"
+    },
+    {
+      "name": "complete_task",
+      "title": "Mark a task done, or reopen it",
+      "description": "Sets the task’s status. Marking it done records the completion time and sets it to 100 %; reopening clears both. The previous state is written down in the entry, so this is reversible — which is why…"
+    },
+    {
+      "name": "delete_task",
+      "title": "Delete a task",
+      "description": "Removes a task. A CalDAV server keeps no history: this cannot be undone. To mark a task done instead, use complete_task."
+    },
+    {
+      "name": "create_journal",
+      "title": "Create a journal entry",
+      "description": "Adds a dated note to a calendar that accepts journal entries. list_calendars reports which do."
+    },
+    {
+      "name": "update_journal",
+      "title": "Change a journal entry",
+      "description": "Replaces the fields named. A CalDAV server keeps no version history, so the previous text of a note is gone once this succeeds — pass only the fields to change, and pass null to clear one. Guarded by…"
+    },
+    {
+      "name": "delete_journal",
+      "title": "Delete a journal entry",
+      "description": "Removes a dated note. A CalDAV server keeps no history, and a note is somebody’s writing: this cannot be undone."
+    }
+  ]
+}

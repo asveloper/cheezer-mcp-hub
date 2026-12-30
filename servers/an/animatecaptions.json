@@ -1,0 +1,24 @@
+{
+  "name": "AnimateCaptions",
+  "description": "Add moving captions to a video, word by word, in one of 37 styles.",
+  "publisher": "AnimateCaptions",
+  "website": "https://animatecaptions.com/developers",
+  "repository": "https://github.com/garrywilliamss/animatecaptions-mcp-server",
+  "url": "https://animatecaptions.com/api/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AnimateCaptions API key",
+      "hint": "Your AnimateCaptions API key as a token. Create a free key at animatecaptions.com/developers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AnimateCaptions. Add animated word-by-word captions to videos (TikTok/Reels/Shorts style) and get the MP4."
+}

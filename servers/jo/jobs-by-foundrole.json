@@ -1,0 +1,11 @@
+{
+  "name": "Jobs by FoundRole",
+  "description": "Search remote jobs and tailor your resume to them.",
+  "publisher": "foundrole",
+  "website": "https://www.foundrole.com/",
+  "repository": "https://github.com/foundrole/jobs-mcp-proxy",
+  "url": "https://www.foundrole.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 2
+}

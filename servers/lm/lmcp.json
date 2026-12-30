@@ -1,0 +1,13 @@
+{
+  "name": "LMCP",
+  "description": "Use the email, calendar, messages and files of your own Mac or Windows computer.",
+  "publisher": "LMCP",
+  "website": "https://local-mcp.com/connect",
+  "repository": "https://github.com/colibird-ai/local-mcp-releases",
+  "url": "https://local-mcp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 92,
+  "searchText": "LMCP. Mac & Windows: let ChatGPT, Claude & Cursor use your email, calendar, iMessage, Teams, files."
+}

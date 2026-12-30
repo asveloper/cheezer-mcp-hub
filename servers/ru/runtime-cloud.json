@@ -1,0 +1,12 @@
+{
+  "name": "Runtime Cloud",
+  "description": "Rent sandboxes, browsers, build runners and web services in the cloud of Runtime.",
+  "publisher": "Runtime",
+  "website": "https://withruntime.com/",
+  "repository": "https://github.com/withruntime/runtime",
+  "url": "https://api.withruntime.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Runtime Cloud. Runtime Cloud (withruntime.com): a cheaper, faster, and better cloud: sandboxes, browsers, CI, apps."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Layerre",
+  "description": "Turn a Canva design into a template and make many pictures or PDFs from it with Layerre.",
+  "publisher": "Layerre",
+  "website": "https://layerre.com/",
+  "repository": "https://github.com/Layerre/layerre-mcp",
+  "url": "https://mcp.layerre.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Layerre. Turn Canva designs into templates and render image/PDF variants via the Layerre API."
+}

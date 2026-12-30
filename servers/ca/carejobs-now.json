@@ -1,0 +1,11 @@
+{
+  "name": "CareJobs.Now",
+  "description": "US healthcare jobs with posted pay, how each hospital interviews, visas, stipends and resume help.",
+  "publisher": "yumaheymans",
+  "website": "https://carejobs.now/data",
+  "repository": "https://github.com/yumaheymans/carejobs-mcp",
+  "url": "https://carejobs.now/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 3
+}

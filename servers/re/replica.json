@@ -1,0 +1,11 @@
+{
+  "name": "Replica",
+  "description": "Look up data on traffic, land and buildings to plan roads and transit, in Replica.",
+  "publisher": "Replica",
+  "website": "https://replicahq.com/",
+  "url": "https://mcp.replicahq.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

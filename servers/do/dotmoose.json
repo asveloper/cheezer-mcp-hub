@@ -1,0 +1,12 @@
+{
+  "name": "DotMoose",
+  "description": "Look after your web hosting at DotMoose from Canada.",
+  "publisher": "DotMoose Hosting",
+  "website": "https://dotmoose.com/",
+  "repository": "https://github.com/dotmoosehosting/dotmoose-mcp",
+  "url": "https://mcp.dotmoose.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Manage existing DotMoose hosting services through OAuth-protected MCP tools."
+}

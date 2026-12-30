@@ -1,0 +1,11 @@
+{
+  "name": "OnMusic",
+  "description": "AI music studio: songs from a prompt or lyrics, voice covers, song translation, stems, music videos.",
+  "publisher": "onkasolutions",
+  "website": "https://onmusic.ai/",
+  "repository": "https://github.com/onkasolutions/onmusic-mcp",
+  "url": "https://mcp.onmusic.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "HeapFile",
+  "description": "Keep a memory of work done, with the evidence behind it.",
+  "publisher": "HeapFile",
+  "website": "https://heapfile.ai/",
+  "repository": "https://github.com/HeapFile-AI/heapfile-ai-integrations",
+  "url": "https://mcp.heapfile.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["own_app"],
+  "stars": 0
+}

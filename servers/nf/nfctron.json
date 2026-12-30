@@ -1,0 +1,11 @@
+{
+  "name": "NFCtron",
+  "description": "Find festivals, concerts and other events and their tickets at NFCtron from the Czech Republic.",
+  "publisher": "NFCtron",
+  "website": "https://nfctron.com/",
+  "url": "https://mcp.nfctron.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

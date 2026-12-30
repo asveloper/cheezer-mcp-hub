@@ -1,0 +1,11 @@
+{
+  "name": "ZeeMaps",
+  "description": "Turn a list of places into a map in ZeeMaps, then change it, copy it and share it.",
+  "publisher": "ZeeMaps",
+  "website": "https://zeemaps.com/",
+  "url": "https://mcp.zeemaps.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

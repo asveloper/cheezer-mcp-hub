@@ -1,0 +1,21 @@
+{
+  "name": "Agentii",
+  "description": "Look up U.S. company filings, earnings dates, medicines and FDA decisions, with the source page.",
+  "publisher": "Agentii",
+  "website": "https://agentii.ai/",
+  "url": "https://mcp.agentii.ai/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Agentii API key",
+      "hint": "At agentii.ai/api-keys. The first seven days are free. It starts with sk_live_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CronCool",
+  "description": "Have web addresses called on a schedule, see how each run went and start a job by hand.",
+  "publisher": "CronCool",
+  "website": "https://www.cron.cool/",
+  "url": "https://mcp.cron.cool/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Croncool Cron Jobs. Check your cron jobs, recent runs, workflows and webhooks, and run a job now when you confirm."
+}

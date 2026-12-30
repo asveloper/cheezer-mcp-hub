@@ -1,0 +1,11 @@
+{
+  "name": "Untap",
+  "description": "Check UK Delay Repay, UK261 flights and TfL refunds. Save claims and check commutes on request.",
+  "publisher": "aneduaim",
+  "website": "https://untap.money/connect",
+  "repository": "https://github.com/aneduaim/untap-mcp",
+  "url": "https://untap.money/api/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Divio",
+  "description": "Look after the web apps you host at Divio and their environments.",
+  "publisher": "Divio",
+  "website": "https://divio.com/",
+  "url": "https://mcp.divio.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

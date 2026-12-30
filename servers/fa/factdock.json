@@ -1,0 +1,11 @@
+{
+  "name": "Factdock",
+  "description": "Search official, academic, patent and medical primary sources worldwide, in 109 languages.",
+  "publisher": "Factdock",
+  "website": "https://fact-dock.com/",
+  "repository": "https://github.com/factdock/factdock-mcp",
+  "url": "https://fact-dock.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

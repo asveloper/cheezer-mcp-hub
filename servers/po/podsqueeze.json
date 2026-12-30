@@ -1,0 +1,11 @@
+{
+  "name": "Podsqueeze",
+  "description": "Get transcripts, show notes and short clips from your podcast episodes in Podsqueeze.",
+  "publisher": "Podsqueeze",
+  "website": "https://podsqueeze.com/",
+  "url": "https://mcp.podsqueeze.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

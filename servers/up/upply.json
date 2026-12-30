@@ -1,0 +1,11 @@
+{
+  "name": "Upply",
+  "description": "Compare prices for transport and follow your shipments with the data of Upply.",
+  "publisher": "Upply",
+  "website": "https://upply.com/",
+  "url": "https://mcp.upply.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

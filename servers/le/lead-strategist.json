@@ -1,0 +1,11 @@
+{
+  "name": "Lead Strategist",
+  "description": "Find Danish companies with register data and yearly accounts for your sales.",
+  "publisher": "Lead Strategist",
+  "website": "https://leadstrategist.dk/",
+  "url": "https://leadstrategist.dk/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Lead Strategist: Danish CVR company data. Danish company data (CVR) and annual-report financials for B2B lead research. Read-only."
+}

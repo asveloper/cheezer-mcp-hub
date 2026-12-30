@@ -1,0 +1,11 @@
+{
+  "name": "Baremetrics",
+  "description": "Ask about your subscribers, monthly income and churn in Baremetrics.",
+  "publisher": "Baremetrics",
+  "website": "https://baremetrics.com/",
+  "url": "https://app.baremetrics.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

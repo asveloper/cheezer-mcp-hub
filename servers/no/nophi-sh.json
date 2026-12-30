@@ -1,0 +1,11 @@
+{
+  "name": "nophi.sh",
+  "description": "Phishing-awareness for SMBs at €1 per person: public facts, plus account tools after OAuth sign-in.",
+  "publisher": "nophi.sh",
+  "website": "https://nophi.sh/en/ai-agents",
+  "repository": "https://github.com/nophi-sh/nophish-mcp",
+  "url": "https://app.nophi.sh/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

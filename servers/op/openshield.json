@@ -1,0 +1,10 @@
+{
+  "name": "openshield",
+  "description": "Check what users post and who signs up for abuse and fraud, with openshield.",
+  "publisher": "openshield",
+  "website": "https://openshield.dev/",
+  "url": "https://mcp.openshield.dev/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "YouSpot",
+  "description": "Keep your contacts, companies, notes and files together in YouSpot and find them again.",
+  "publisher": "YouSpot",
+  "website": "https://youspot.com/",
+  "repository": "https://github.com/OnStartups/youspot-agent-tools",
+  "url": "https://youspot.com/mcp/v1",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "YouSpot. Query one person's second brain: contacts, companies, notes, files and connected accounts."
+}

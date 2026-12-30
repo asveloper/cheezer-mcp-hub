@@ -1,0 +1,23 @@
+{
+  "name": "Cap Shield",
+  "description": "Keep memory for your agent and shrink its context to save tokens.",
+  "publisher": "robinlidberg-dot",
+  "website": "https://cap-shield.se/",
+  "repository": "https://github.com/robinlidberg-dot/cap-shield-mcp",
+  "url": "https://cap-shield.se/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Only needed for the tools that store or retrieve memory, pack data or issue passes; measure_traffic, list_packages, start_sandbox, verify_pass and get_account work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Chirpie (chirpie.ai)",
+  "description": "Chirpie (chirpie.ai): the publishing connector. Post to X, Bluesky, LinkedIn and more.",
+  "publisher": "Firefloco",
+  "website": "https://chirpie.ai/",
+  "repository": "https://github.com/Firefloco/chirpie-mcp",
+  "url": "https://chirpie.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Replyhand",
+  "description": "Run your Replyhand inbox, contacts, AI agent and reports from your own AI assistant.",
+  "publisher": "Braintu",
+  "website": "https://replyhand.com/",
+  "repository": "https://github.com/Braintu/replyhand-plugin",
+  "url": "https://replyhand.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

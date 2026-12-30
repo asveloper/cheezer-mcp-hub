@@ -1,0 +1,12 @@
+{
+  "name": "Floo",
+  "description": "Deploy and manage web apps with their database, storage and scheduled jobs on Floo.",
+  "publisher": "Floo",
+  "website": "https://getfloo.com/",
+  "url": "https://api.getfloo.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["floo"],
+  "reviewed": true,
+  "searchText": "floo. Build and run production web apps with your agent: hosting, Postgres, auth, jobs and storage."
+}

@@ -1,0 +1,72 @@
+{
+  "name": "CloudCostWise",
+  "description": "Find waste in an AWS account, including kinds that AWS's own tools miss. It only reads.",
+  "publisher": "CloudWise",
+  "website": "https://cloudcostwise.io/",
+  "repository": "https://github.com/cloudwise-app/cloudcostwise",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "AWS access key ID",
+      "hint": "Of a user that may only read, in the AWS console under IAM. A scan costs a few cents at AWS (Cost Explorer).",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "AWS secret access key",
+      "hint": "Shown once, when the access key is made.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_default_region",
+      "label": "AWS region",
+      "hint": "Such as eu-central-1. us-east-1 is always looked at too.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_DEFAULT_REGION"
+    }
+  ],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "cloudcostwise",
+      "version": "0.1.29",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "cloudcostwise",
+    "args": ["mcp"],
+    "env": {},
+    "lives": true,
+    "bytes": 69943296
+  },
+  "tools": [
+    {
+      "name": "scan",
+      "description": "Scan the user's AWS account for waste with their local credentials (read-only; any non-read AWS call is refused). Takes 30-60 s per region; up to 4 regions run at once. COST: the RI/Savings Plans…",
+      "readOnly": true
+    },
+    {
+      "name": "list_findings",
+      "description": "List findings from the last scan, with ids, optionally filtered by waste type or a minimum monthly saving in USD.",
+      "readOnly": true
+    },
+    {
+      "name": "explain_finding",
+      "description": "Explain one finding: what was detected, the threshold, the pricing used, why it is waste, the risk of acting, and how validated this check is.",
+      "readOnly": true
+    },
+    {
+      "name": "fix_guidance",
+      "description": "How to fix one finding: the recommended action and, where known, the AWS CLI command, as text for the user to review. Never executes anything.",
+      "readOnly": true
+    }
+  ]
+}

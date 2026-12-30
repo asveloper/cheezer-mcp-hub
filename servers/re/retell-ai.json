@@ -1,0 +1,22 @@
+{
+  "name": "Retell AI",
+  "description": "Build, test and look after the phone assistants of your company in Retell.",
+  "publisher": "Retell AI",
+  "website": "https://retellai.com/",
+  "url": "https://mcp.retellai.com",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Retell AI API key",
+      "hint": "At dashboard.retellai.com, under API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

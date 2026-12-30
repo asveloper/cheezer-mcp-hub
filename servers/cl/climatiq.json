@@ -1,0 +1,11 @@
+{
+  "name": "Climatiq",
+  "description": "Look up emission factors and work out the carbon footprint of your activities in Climatiq.",
+  "publisher": "Climatiq",
+  "website": "https://climatiq.io/",
+  "url": "https://mcp.climatiq.io/",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

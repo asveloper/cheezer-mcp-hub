@@ -1,0 +1,11 @@
+{
+  "name": "FilingPulse",
+  "description": "Look up insider trades, company events and planned IPOs in U.S. filings with FilingPulse. It only reads.",
+  "publisher": "FilingPulse",
+  "website": "https://filingpulse.io/",
+  "url": "https://mcp.filingpulse.io/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Hosted SEC EDGAR filings: Form 4 insider trades, 8-K events, S-1/IPO registrations. Read-only."
+}

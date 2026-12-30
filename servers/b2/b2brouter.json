@@ -1,0 +1,13 @@
+{
+  "name": "B2Brouter",
+  "description": "Read your e-invoices and tax reports in B2Brouter.",
+  "publisher": "B2Brouter",
+  "website": "https://www.b2brouter.net/",
+  "repository": "https://github.com/B2Brouter/b2brouter-mcp",
+  "url": "https://app.b2brouter.net/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "B2Brouter. Read-only access to your B2Brouter e-invoices, tax reports (Verifactu, KSeF, SDI...) and directory."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Listenbox",
+  "description": "Turn a YouTube channel into a podcast and see its episodes and numbers.",
+  "publisher": "Listenbox",
+  "website": "https://listenbox.app/agents/",
+  "url": "https://mcp.listenbox.app/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Listenbox. Podcast hosting for YouTube creators: shows, episodes and analytics for Apple Podcasts and Spotify."
+}

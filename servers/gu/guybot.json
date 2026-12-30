@@ -1,0 +1,10 @@
+{
+  "name": "GuyBot",
+  "description": "Set up, check and change your Discord server. Nothing changes until you approve the plan in the GuyBot dashboard.",
+  "publisher": "daven-team",
+  "repository": "https://github.com/daven-team/guybot-mcp",
+  "url": "https://guybot.xyz/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

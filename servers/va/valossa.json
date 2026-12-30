@@ -1,0 +1,12 @@
+{
+  "name": "Valossa",
+  "description": "Find out what is seen and said in a video, get it summed up and cut clips from it.",
+  "publisher": "Valossa",
+  "website": "https://mcp-assistant.valossa.com/documentation",
+  "url": "https://mcp-assistant.valossa.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Video analysis AI: transcripts, summaries, visual scenes/shots, clips, answers in natural language."
+}

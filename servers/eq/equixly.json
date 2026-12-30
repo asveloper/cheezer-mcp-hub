@@ -1,0 +1,11 @@
+{
+  "name": "Equixly",
+  "description": "See the security holes that Equixly finds in your APIs and web apps.",
+  "publisher": "Equixly",
+  "website": "https://equixly.com/",
+  "url": "https://mcp.equixly.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

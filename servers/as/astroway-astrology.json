@@ -1,0 +1,22 @@
+{
+  "name": "AstroWay Astrology",
+  "description": "Calculate birth charts with planets, houses and aspects through AstroWay.",
+  "publisher": "AstroWay",
+  "website": "https://api.astroway.info/",
+  "url": "https://mcp.astroway.info/mcp/core",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AstroWay Astrology API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AstroWay Core astrology. Natal charts, planets, houses, aspects, dignities, rendering and the calendar."
+}

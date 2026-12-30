@@ -1,0 +1,11 @@
+{
+  "name": "Tembo",
+  "description": "Give coding tasks to Tembo, which works on your repositories in the cloud.",
+  "publisher": "Tembo",
+  "website": "https://tembo.io/",
+  "url": "https://mcp.tembo.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

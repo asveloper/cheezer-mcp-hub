@@ -1,0 +1,10 @@
+{
+  "name": "Extro Trip Planner",
+  "description": "Create useful, shareable Extro trip plans from verified events and places.",
+  "publisher": "Shwoobie",
+  "repository": "https://github.com/Shwoobie/extro-agent-plugins",
+  "url": "https://extroapp.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

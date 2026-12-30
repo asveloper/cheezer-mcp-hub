@@ -1,0 +1,136 @@
+{
+  "name": "Design Inspiration",
+  "description": "Browse award-winning sites, app screens and the design systems of known brands, with colors and techniques.",
+  "publisher": "notsointresting",
+  "repository": "https://github.com/notsointresting/design-inspiration-mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 11,
+  "excludeTools": ["browse_stitch_projects"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "notsointresting/design-inspiration-mcp",
+      "commit": "817716d983513147cc06611c3e4d6073f912e93f",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["src/index.js", "--docs-path", "{code}/design-md"],
+    "env": {},
+    "lives": false,
+    "bytes": 43261952
+  },
+  "tools": [
+    {
+      "name": "browse_awwwards",
+      "description": "Top-rated sites from Awwwards filtered by category and award level. Returns design notes, color hints, tech tags."
+    },
+    {
+      "name": "browse_dribbble",
+      "description": "Trending Dribbble shots by tag. Returns color palettes, techniques, and design notes extracted from shots."
+    },
+    {
+      "name": "browse_siteinspire",
+      "description": "Curated sites from SiteInspire — best for minimal, editorial, typographic, and experimental aesthetics."
+    },
+    {
+      "name": "browse_css_awards",
+      "description": "CSS Design Awards — cutting-edge CSS, WebGL, 3D, and technically impressive interactions."
+    },
+    {
+      "name": "browse_behance",
+      "description": "Curated Behance projects — branding, UI/UX, motion design, illustration, iconography."
+    },
+    {
+      "name": "browse_landbook",
+      "description": "Landing page gallery (Land-book) — the best source for SaaS landing page patterns, CTAs, above-the-fold strategies. Each entry includes headline, CTA copy, layout pattern, and conversion tactics."
+    },
+    {
+      "name": "browse_godly",
+      "description": "Godly — motion and animation-focused inspiration. WebGL, scroll animations, micro-interactions, page transitions, cursor effects. Each entry includes techniques and implementation hints."
+    },
+    {
+      "name": "browse_mobbin",
+      "description": "Mobbin — mobile UI patterns from real apps (iOS/Android). Screen types: onboarding, home, search, editor, dashboard, lesson. Each entry includes UX notes and interaction patterns."
+    },
+    {
+      "name": "browse_brand_designs",
+      "description": "Explore curated DESIGN.md files from top brands (Airbnb, Stripe, Apple, etc.). Returns full design system specs for AI agents."
+    },
+    {
+      "name": "search_inspiration",
+      "description": "Search across ALL sources simultaneously — Awwwards, SiteInspire, CSS Awards. One query, combined results. Best when you're not sure which source to use."
+    },
+    {
+      "name": "get_design_skills",
+      "description": "CSS/JS design techniques: glassmorphism, neumorphism, brutalism, scroll effects, dark-mode system, noise textures, variable fonts."
+    },
+    {
+      "name": "get_color_palettes",
+      "description": "11 mood-matched palettes with hex values and ready-to-paste CSS variable declarations."
+    },
+    {
+      "name": "get_typography_pairings",
+      "description": "10 font pairs with Google Fonts imports and CSS usage snippets (display + body)."
+    },
+    {
+      "name": "get_layout_patterns",
+      "description": "Layout templates with full HTML/CSS/Tailwind/React code: hero, bento, split, fullscreen, magazine, card-stack."
+    },
+    {
+      "name": "get_component_snippets",
+      "description": "Copy-paste UI components: buttons (3 variants), navbars (2), cards (2), inputs (2), badge, loader — with CSS + Tailwind."
+    },
+    {
+      "name": "get_animation_library",
+      "description": "9 animations with full CSS + JS: stagger reveal, scroll trigger, cursor follower, parallax, typewriter, counter roll-up, gradient blobs, text clip reveal, hover image preview."
+    },
+    {
+      "name": "get_micro_copy",
+      "description": "Copywriting patterns with psychological rationale: CTA buttons, hero headlines, error messages, onboarding copy, social proof, pricing. Each includes bad/good comparison and the reason why it works."
+    },
+    {
+      "name": "generate_design_tokens",
+      "description": "Generate a complete CSS custom property system: color tokens (from brand hex), spacing scale, typographic scale, shadow system, border radii, transitions, z-index. Returns complete :root CSS output."
+    },
+    {
+      "name": "get_accessibility_guide",
+      "description": "WCAG 2.1 AA accessibility patterns with implementation-ready HTML, ARIA markup, CSS, and JS. Covers contrast, navigation, modals, forms, images, motion, and touch targets."
+    },
+    {
+      "name": "get_premium_taste",
+      "description": "Retrieve high-end design engineering baselines and rules (Variance, Motion, Density) to ensure premium UI quality."
+    },
+    {
+      "name": "get_design_brief",
+      "description": "Generate a complete design brief: palette, typography, layout, component, animations, design tokens, micro-copy, accessibility checklist + implementation roadmap. Supports Google Stitch optimized…"
+    },
+    {
+      "name": "generate_design_md",
+      "description": "Generate a structured DESIGN.md file content for your project, following the Google Stitch format and High-end Design Taste guidelines."
+    },
+    {
+      "name": "generate_react_component",
+      "description": "Scaffold a React component combining Stitch patterns, Tailwind v4, and High-end Design Taste."
+    },
+    {
+      "name": "get_stitch_patterns",
+      "description": "Retrieve Google Stitch UI prompt templates and patterns."
+    },
+    {
+      "name": "audit_ui_component",
+      "description": "Visually audits UI code against High-end Design Taste guidelines."
+    },
+    {
+      "name": "auto_fix_accessibility",
+      "description": "Auto-fixes common accessibility issues in HTML (missing alts, aria-labels, alert roles)."
+    },
+    {
+      "name": "get_r3f_patterns",
+      "description": "Retrieve React Three Fiber and Three.js 3D WebGL patterns."
+    }
+  ]
+}

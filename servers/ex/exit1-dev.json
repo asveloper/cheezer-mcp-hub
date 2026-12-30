@@ -1,0 +1,12 @@
+{
+  "name": "exit1.dev",
+  "description": "Set up checks and alerts for your websites in exit1.dev and see how long they were up.",
+  "publisher": "exit1.dev",
+  "website": "https://exit1.dev/",
+  "repository": "https://github.com/Mopra/exit1.dev.mcp",
+  "url": "https://app.exit1.dev/mcp/v1",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Exit1 Uptime Monitoring. Set up uptime monitoring from your editor: create checks, alerts, and query uptime. Can sign you up."
+}

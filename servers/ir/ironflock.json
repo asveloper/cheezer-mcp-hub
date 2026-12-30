@@ -1,0 +1,10 @@
+{
+  "name": "IronFlock",
+  "description": "Query data of your industrial machines and sensors in IronFlock.",
+  "publisher": "IronFlock",
+  "website": "https://ironflock.com/",
+  "url": "https://api.ironflock.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

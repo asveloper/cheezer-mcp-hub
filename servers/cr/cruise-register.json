@@ -1,0 +1,11 @@
+{
+  "name": "Cruise Register",
+  "description": "Cruise prices for your party, deals, itineraries, ports, shore excursions and price alerts.",
+  "publisher": "jacques-blom",
+  "website": "https://www.cruiseregister.com/",
+  "repository": "https://github.com/jacques-blom/cruise-register-plugin",
+  "url": "https://mcp.cruiseregister.com",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

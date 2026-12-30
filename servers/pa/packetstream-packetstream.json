@@ -1,0 +1,25 @@
+{
+  "name": "PacketStream",
+  "description": "Search the web as people in another country see it and read pages as plain text.",
+  "publisher": "PacketStream",
+  "website": "https://packetstream.io/",
+  "repository": "https://github.com/packetstream/packetstream-mcp",
+  "url": "https://api.packetstream.io/v1/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PacketStream API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "stars": 1,
+  "searchText": "PacketStream. Live web search results and web pages as Markdown; page fetches use a residential network."
+}

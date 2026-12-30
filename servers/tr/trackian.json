@@ -1,0 +1,10 @@
+{
+  "name": "Trackian",
+  "description": "Trackian marketing analytics: GA4, ad platforms, Search Console, online stores and AI anomaly findings, read and (opt-in) change over OAuth.",
+  "publisher": "Trackian",
+  "repository": "https://github.com/trackian/gemini-plugin",
+  "url": "https://api.trackian.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

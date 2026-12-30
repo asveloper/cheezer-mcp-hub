@@ -1,0 +1,11 @@
+{
+  "name": "Addepar",
+  "description": "Analyze client portfolios, holdings and performance kept in Addepar.",
+  "publisher": "Addepar",
+  "website": "https://addepar.com/",
+  "url": "https://mcp.addepar.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Poppy",
+  "description": "Find posts that did far better than usual, get their transcripts and publish your own in Poppy.",
+  "publisher": "Poppy",
+  "website": "https://getpoppy.ai/",
+  "url": "https://api.getpoppy.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Poppy. Pull transcripts, outlier scores & viral content across IG, TikTok, YouTube, X, LinkedIn, then post."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Jobicy",
+  "description": "Search and compare remote jobs and their pay on Jobicy.",
+  "publisher": "Jobicy",
+  "website": "https://jobicy.com/agents",
+  "repository": "https://github.com/Jobicy/remote-jobs-mcp-server",
+  "url": "https://jobicy.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Jobicy Remote Jobs. Search remote jobs, compare vacancies, check published pay, and explore companies and careers."
+}

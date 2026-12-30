@@ -1,0 +1,10 @@
+{
+  "name": "ChatGuru",
+  "description": "Work with customer chats from WhatsApp and Instagram in ChatGuru, from Brazil.",
+  "publisher": "ChatGuru",
+  "website": "https://chatguru.com.br/",
+  "url": "https://mcp.chatguru.com.br/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

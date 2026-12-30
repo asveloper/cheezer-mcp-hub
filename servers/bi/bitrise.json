@@ -1,0 +1,26 @@
+{
+  "name": "Bitrise",
+  "description": "Set up and run builds, tests and releases of mobile apps on Bitrise.",
+  "publisher": "Bitrise",
+  "website": "https://bitrise.io/",
+  "repository": "https://github.com/bitrise-io/bitrise-mcp",
+  "url": "https://mcp.bitrise.io",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Bitrise personal access token",
+      "hint": "In Bitrise under Account settings, Security.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 44,
+  "searchText": "Bitrise. Set up & manage mobile CI/CD on Bitrise: build, test, distribute iOS, Android, Flutter, RN apps."
+}

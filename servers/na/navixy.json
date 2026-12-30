@@ -1,0 +1,11 @@
+{
+  "name": "Navixy",
+  "description": "See where the vehicles of your company are and what their trackers report in Navixy.",
+  "publisher": "Navixy",
+  "website": "https://navixy.com/",
+  "url": "https://mcp.navixy.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

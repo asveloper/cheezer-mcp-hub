@@ -1,0 +1,25 @@
+{
+  "name": "Amazon Trends",
+  "description": "See how many people look for a product on Amazon over time and how fast that grows.",
+  "publisher": "trendsmcp.ai",
+  "website": "https://trendsmcp.ai/",
+  "repository": "https://github.com/trendsmcp-ai/amazon-trends-mcp",
+  "url": "https://amazon.api.trendsmcp.ai/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Amazon Trends API key",
+      "hint": "Token. Get your free API key at trendsmcp.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Amazon Trends MCP. Amazon product search demand over time, with growth for any keyword. Free key at trendsmcp.ai"
+}

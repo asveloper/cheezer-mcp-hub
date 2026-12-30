@@ -1,0 +1,11 @@
+{
+  "name": "Jet Tracker",
+  "description": "Look up business jets in Brazil: owners, flights, market and upkeep.",
+  "publisher": "Jet Tracker",
+  "website": "https://jettracker.com.br/desenvolvedores",
+  "url": "https://jettracker.com.br/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Jet Tracker. Brazilian business aviation: registry, owner, flights, base, market, maintenance and sale signals.. travel, booking, trips"
+}

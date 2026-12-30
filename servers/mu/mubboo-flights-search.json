@@ -1,0 +1,12 @@
+{
+  "name": "Mubboo Flights Search",
+  "description": "Search flights and compare fares across travel sites.",
+  "publisher": "Mubboo-Ai",
+  "website": "https://mubboo.flights/",
+  "repository": "https://github.com/Mubboo-Ai/mubboo-flights-mcp",
+  "url": "https://mubboo.flights/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["find_airports", "prepare_flight_search", "get_service_info"]
+}

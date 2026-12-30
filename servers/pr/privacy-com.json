@@ -1,0 +1,11 @@
+{
+  "name": "Privacy.com",
+  "description": "Create and manage virtual payment cards and review spending on Privacy.com.",
+  "publisher": "Privacy.com",
+  "website": "https://privacy.com/",
+  "url": "https://mcp.privacy.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

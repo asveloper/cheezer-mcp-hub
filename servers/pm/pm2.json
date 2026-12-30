@@ -1,0 +1,11 @@
+{
+  "name": "PM2",
+  "description": "Watch your Node.js apps in PM2, restart them and set alerts.",
+  "publisher": "Keymetrics",
+  "website": "https://keymetrics.io/",
+  "url": "https://mcp.keymetrics.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

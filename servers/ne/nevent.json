@@ -1,0 +1,12 @@
+{
+  "name": "Nevent",
+  "description": "See the ticket buyers, campaigns and ads of your festival or club in Nevent from Spain.",
+  "publisher": "Nevent",
+  "website": "https://nevent.ai/en/features/nevent-ai/",
+  "repository": "https://github.com/nevent-dev/mcp-nevent",
+  "url": "https://mcp.nevent.ai/",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Nevent MCP. Talk to your live-events CRM (campaigns, analytics, paid ads, segments) in Claude and ChatGPT."
+}

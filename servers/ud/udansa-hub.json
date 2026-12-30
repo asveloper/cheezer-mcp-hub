@@ -1,0 +1,11 @@
+{
+  "name": "udansa Hub",
+  "description": "Plan dance courses and events, manage locations, rooms and teachers of your udansa Hub business.",
+  "publisher": "udansa",
+  "website": "https://udansa-hub.com/",
+  "repository": "https://github.com/udansa/udansa-hub-plugin",
+  "url": "https://mcp.udansa-hub.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

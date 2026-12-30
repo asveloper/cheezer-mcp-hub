@@ -1,0 +1,86 @@
+{
+  "name": "bestax",
+  "description": "Look up the components, props, examples and CSS variables of bestax-bulma, React components for Bulma v1.",
+  "publisher": "allxsmith",
+  "repository": "https://github.com/allxsmith/bestax-skills",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 3,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "bestax-mcp",
+      "version": "1.21.35",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "bestax-mcp",
+    "args": [],
+    "env": {
+      "BESTAX_MCP_NO_VERSION_CHECK": "1"
+    },
+    "lives": false,
+    "bytes": 79519744
+  },
+  "tools": [
+    {
+      "name": "search_bestax",
+      "title": "Search bestax",
+      "description": "Search components, props, usage examples, CSS variables and agent skills at once. The entry point — each hit names the tool to call for the full thing. Use this before guessing a component name.",
+      "readOnly": true
+    },
+    {
+      "name": "list_components",
+      "title": "List components",
+      "description": "Every documented component of @allxsmith/bestax-bulma, @allxsmith/bestax-charts, @allxsmith/bestax-ai and @allxsmith/bestax-forms, with a one-line purpose, grouped by category. Cheap — use it to find…",
+      "readOnly": true
+    },
+    {
+      "name": "get_component",
+      "title": "Get component documentation",
+      "description": "Import statement, summary and prop table for one component, and what to install for one from a package beside the library. Add include for examples, CSS variables, accessibility notes or related…",
+      "readOnly": true
+    },
+    {
+      "name": "get_props",
+      "title": "Get props",
+      "description": "The prop table for a component, or for one part of a compound family (pass a dot-path like \"Navbar.Brand\"). Cheaper than get_component when the props are all you need.",
+      "readOnly": true
+    },
+    {
+      "name": "get_examples",
+      "title": "Get usage examples",
+      "description": "Working examples from the component's documentation page. Every one is executed on the docs site, so they compile against this version.",
+      "readOnly": true
+    },
+    {
+      "name": "get_css_variables",
+      "title": "Get CSS and Sass variables",
+      "description": "The --bulma-* custom properties a component reads, with their Sass names and defaults. This is how you restyle bestax — reach for these before writing custom CSS. Omit component to search across all…",
+      "readOnly": true
+    },
+    {
+      "name": "get_helper_props",
+      "title": "Get helper props",
+      "description": "The helper props bestax components accept (spacing, colour, typography, flexbox, visibility) and their valid values. Most components take them, so check one with get_props before passing a helper…",
+      "readOnly": true
+    },
+    {
+      "name": "lookup_bulma_classes",
+      "title": "Look up Bulma classes",
+      "description": "The bestax component and props for a Bulma class string, one row per class: \"button is-primary\", \"columns is-mobile\", \"has-text-centered mt-4\". Call this BEFORE writing a Bulma class by hand, and…",
+      "readOnly": true
+    },
+    {
+      "name": "list_skills",
+      "title": "List agent skills",
+      "description": "The bestax Agent Skills — task-level guides for forms, theming, layout scaffolding, icons, custom components, migration and CSS size. Read one with get_skill when a task matches.",
+      "readOnly": true
+    },
+    {
+      "name": "get_skill",
+      "title": "Get an agent skill",
+      "description": "A skill's instructions, or one of its reference documents. Load the skill first; pull a reference only when you need that depth.",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Porin form protection",
+  "description": "Add Porin bot and AI agent protection to web forms: integration code, test tokens, form checks.",
+  "publisher": "inferencepath",
+  "website": "https://inferencepath.io/",
+  "repository": "https://github.com/inferencepath/porin-integrations",
+  "url": "https://porincheck.inferencepath.io/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

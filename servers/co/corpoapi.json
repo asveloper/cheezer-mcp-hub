@@ -1,0 +1,23 @@
+{
+  "name": "CorpoAPI",
+  "description": "Look up companies in registers around the world with owners and filings in CorpoAPI.",
+  "publisher": "CorpoAPI",
+  "website": "https://corpoapi.com/",
+  "url": "https://mcp.corpoapi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CorpoAPI API key",
+      "hint": "CorpoAPI key (ck_live_...). The same key as the REST API; calls are metered identically.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CorpoAPI. Free global company registry data API: profiles, directors, owners, filings, financials, LEI."
+}

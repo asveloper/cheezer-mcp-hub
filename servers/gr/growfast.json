@@ -1,0 +1,12 @@
+{
+  "name": "GrowFast",
+  "description": "Find B2B customers for a product: score matching companies, draft emails, listen on Reddit.",
+  "publisher": "airdropfi",
+  "website": "https://growfast.sh/docs",
+  "repository": "https://github.com/airdropfi/growfast-gemini-extension",
+  "url": "https://growfast.sh/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "excludeTools": ["send_reply", "set_autopilot", "find_companies", "research_company"]
+}

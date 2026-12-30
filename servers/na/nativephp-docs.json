@@ -1,0 +1,10 @@
+{
+  "name": "NativePHP Docs",
+  "description": "Search the docs and plugins of NativePHP, which turns Laravel apps into phone and desktop apps.",
+  "publisher": "NativePHP",
+  "website": "https://nativephp.com/",
+  "url": "https://nativephp.com/api/mcp/message",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

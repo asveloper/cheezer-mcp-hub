@@ -1,0 +1,10 @@
+{
+  "name": "Lisek",
+  "description": "Order groceries in Poland from Lisek, which brings them in about 15 minutes.",
+  "publisher": "Lisek.app",
+  "website": "https://lisek.app/",
+  "url": "https://mcp.lisek.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

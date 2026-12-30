@@ -1,0 +1,11 @@
+{
+  "name": "CommentWatchDog",
+  "description": "Moderate Instagram and Facebook comments, build DM automations and set up AI agents by asking.",
+  "publisher": "iamanantgupta",
+  "website": "https://commentwatchdog.com/",
+  "repository": "https://github.com/iamanantgupta/commentwatchdog-mcp",
+  "url": "https://app.commentwatchdog.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

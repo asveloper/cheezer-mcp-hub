@@ -1,0 +1,10 @@
+{
+  "name": "ComputeSDK",
+  "description": "Run code in cloud sandboxes across 26+ providers, manage ComputeSDK Actions CI runs, check provider keys, and read benchmark results.",
+  "publisher": "ComputeSDK",
+  "repository": "https://github.com/computesdk/gemini-extension",
+  "url": "https://platform.computesdk.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

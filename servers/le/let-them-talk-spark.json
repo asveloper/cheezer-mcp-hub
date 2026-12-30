@@ -1,0 +1,21 @@
+{
+  "name": "Let Them Talk Spark",
+  "description": "Hand tasks to agents in your own Let Them Talk network.",
+  "publisher": "KnowAI-club",
+  "repository": "https://github.com/KnowAI-club/let-them-talk-gemini-extension",
+  "url": "https://mesh.knowaiclub.com/ingress/gemini-spark/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "pam_ingress_token",
+      "label": "Pam ingress token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

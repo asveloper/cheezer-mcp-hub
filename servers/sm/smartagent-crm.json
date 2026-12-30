@@ -1,0 +1,23 @@
+{
+  "name": "SmartAgent CRM",
+  "description": "Manage leads, tasks, deals and property listings in the Russian SmartAgent CRM.",
+  "publisher": "SmartAgent",
+  "website": "https://smartagent.ru/",
+  "repository": "https://github.com/smartagent-ru/smartagent-mcp",
+  "url": "https://mcp.smartagent.ru/",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SmartAgent CRM API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SmartAgent CRM. MCP server for SmartAgent CRM: leads, tasks, sales pipelines, property listings. real estate, property"
+}

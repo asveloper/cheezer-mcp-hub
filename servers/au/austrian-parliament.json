@@ -1,0 +1,12 @@
+{
+  "name": "Austrian Parliament",
+  "description": "See what Austria's parliament decided, who voted how, and what was said in the debates.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "repository": "https://github.com/cyanheads/austria-parliament-mcp-server",
+  "url": "https://austria-parliament.caseyjhand.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Trace Austrian Parliament bills through club votes and debates, read protocols, and look up members."
+}

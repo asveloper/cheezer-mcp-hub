@@ -1,0 +1,20 @@
+{
+  "name": "Tines 3B",
+  "description": "Create, test and publish apps and automations for your company on Tines 3B.",
+  "publisher": "Tines",
+  "website": "https://www.tines.com/",
+  "url": "https://{tenant}.3b.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "tenant",
+      "label": "Tines 3B tenant",
+      "hint": "The first part of the address you open 3B at: acme in acme.3b.dev.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

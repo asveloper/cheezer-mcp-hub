@@ -1,0 +1,11 @@
+{
+  "name": "IdeaFast",
+  "description": "Check a startup idea against the problems people describe on Reddit.",
+  "publisher": "IdeaFast",
+  "website": "https://www.ideafast.pro/help/connect-ai-apps",
+  "url": "https://www.ideafast.pro/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "IdeaFast.pro. Check your startup idea against Reddit before you build."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SeekOut",
+  "description": "Find people for your open jobs in SeekOut, a search engine for recruiters.",
+  "publisher": "SeekOut",
+  "website": "https://seekout.io/",
+  "url": "https://seekout-search-mcp.seekout.io/tools",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

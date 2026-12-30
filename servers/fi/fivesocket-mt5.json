@@ -1,0 +1,11 @@
+{
+  "name": "FiveSocket MT5",
+  "description": "Live MetaTrader 5 balance, positions, history, charts and optional trading.",
+  "publisher": "FiveSocket",
+  "website": "https://fivesocket.com/",
+  "repository": "https://github.com/fivesocket/mt5-mcp-server",
+  "url": "https://api.fivesocket.com/mcp/read",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

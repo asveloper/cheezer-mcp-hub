@@ -1,0 +1,11 @@
+{
+  "name": "Melon",
+  "description": "Browse Korean music charts, search songs and get personal picks from Melon.",
+  "publisher": "Kakao Entertainment",
+  "website": "https://newsroom.kakaoent.com/",
+  "url": "https://mcp.melon.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

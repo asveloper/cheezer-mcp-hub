@@ -1,0 +1,13 @@
+{
+  "name": "LinkaGoGo",
+  "description": "Search, add, tag and export your bookmarks in LinkaGoGo.",
+  "publisher": "LinkaGoGo",
+  "website": "https://linkagogo.com/",
+  "repository": "https://github.com/hbroek/lgg-claude",
+  "url": "https://www.linkagogo.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "LinkaGoGo. Manage LinkaGoGo bookmarks with AI assistants — search, add, organize, tag, export."
+}

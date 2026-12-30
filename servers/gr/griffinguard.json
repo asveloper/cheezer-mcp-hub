@@ -1,0 +1,10 @@
+{
+  "name": "GriffinGuard",
+  "description": "Search what scanners and botnets send to computers on the web, in GriffinGuard. It only reads.",
+  "publisher": "GriffinGuard",
+  "website": "https://griffinguard.io/",
+  "url": "https://mcp.griffinguard.io/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

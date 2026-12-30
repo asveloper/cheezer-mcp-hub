@@ -1,0 +1,12 @@
+{
+  "name": "Stack Overflow",
+  "description": "Search questions and answers on Stack Overflow and read them with their comments.",
+  "publisher": "Stack Overflow",
+  "website": "https://stackoverflow.com/",
+  "url": "https://mcp.stackoverflow.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Stack Overflow MCP Server. Access Stack Overflow's trusted and verified technical questions and answers."
+}

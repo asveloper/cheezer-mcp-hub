@@ -1,0 +1,12 @@
+{
+  "name": "EnCirca Domains",
+  "description": "Search, register, renew and move domains with EnCirca.",
+  "publisher": "EnCirca",
+  "website": "https://www.encirca.com/",
+  "url": "https://mcp.encirca.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "EnCirca Domains. Search, Register , Renew , Transfer and Manage domains"
+}

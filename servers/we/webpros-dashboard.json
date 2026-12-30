@@ -1,0 +1,11 @@
+{
+  "name": "WebPros Dashboard",
+  "description": "Look after your web servers and sites with Plesk or cPanel in the WebPros Dashboard.",
+  "publisher": "WebPros",
+  "website": "https://webpros.com/",
+  "url": "https://mcp.webpros.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

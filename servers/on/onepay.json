@@ -1,0 +1,11 @@
+{
+  "name": "OnePay",
+  "description": "Ask about balances, spending and savings in your OnePay accounts.",
+  "publisher": "OnePay",
+  "website": "https://www.onepay.com/",
+  "url": "https://mcp.onepay.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bouncer",
+  "description": "Check whether email addresses really exist before you write to them, with Bouncer.",
+  "publisher": "Bouncer",
+  "website": "https://usebouncer.com/",
+  "url": "https://api.usebouncer.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

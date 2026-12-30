@@ -1,0 +1,425 @@
+{
+  "name": "Shapeword",
+  "description": "Build and light 3D scenes by describing them and get a rendered picture.",
+  "publisher": "thenail",
+  "repository": "https://github.com/thenail/shapeword-plugin",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["export_gltf", "export_mesh", "import_gltf", "import_mesh"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "thenail/shapeword-plugin",
+      "commit": "76056cd79b77ebe85eb7c771f22c67a279e58ae5",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["server/server.mjs"],
+    "env": {
+      "SHAPEWORD_FOLDER": "{home}"
+    },
+    "lives": true,
+    "bytes": 5357568
+  },
+  "tools": [
+    {
+      "name": "check_scene",
+      "title": "Check scene",
+      "description": "Look for mistakes that are hard to see: faces of two objects in the same plane (they flicker, 'z-fighting', in viewers and in Blender), objects floating a little above...",
+      "readOnly": true
+    },
+    {
+      "name": "get_scene",
+      "title": "Get scene",
+      "description": "List every object in the scene with its name, kind, location, rotation, scale, material and world-space dimensions, plus the bounds of the whole scene",
+      "readOnly": true
+    },
+    {
+      "name": "create_primitive",
+      "title": "Create primitive",
+      "description": "Add a primitive shape to the scene"
+    },
+    {
+      "name": "set_transform",
+      "title": "Set transform",
+      "description": "Set an object's location, rotation and/or scale"
+    },
+    {
+      "name": "set_material",
+      "title": "Set material",
+      "description": "Set the surface of one or more objects: base color, roughness, metallic, a pattern (wood, marble, bricks, tiles, checker, stripes, noise), a glow (emission) and/or glass..."
+    },
+    {
+      "name": "get_material",
+      "title": "Get material",
+      "description": "Open a material as a node graph to change and give back with set_material 'graph': an object's (name) or a preset's (material: brick, oak, marble, ...)",
+      "readOnly": true
+    },
+    {
+      "name": "rename_object",
+      "title": "Rename object",
+      "description": "Give an object a new name"
+    },
+    {
+      "name": "duplicate_object",
+      "title": "Duplicate object",
+      "description": "Copy an object, including its shape, transform and color"
+    },
+    {
+      "name": "set_collection",
+      "title": "Set collection",
+      "description": "Put objects into a named collection to organize the scene (\"Furniture\", \"Trees\", \"Walls\"), or take them out with an empty name"
+    },
+    {
+      "name": "set_parent",
+      "title": "Set parent",
+      "description": "Attach objects to a parent so they move, turn, scale and animate with it: a shade on its lamp, wheels on a car, a camera on a moving rig, everything on a table"
+    },
+    {
+      "name": "delete_objects",
+      "title": "Delete objects",
+      "description": "Delete objects by name, or a whole collection"
+    },
+    {
+      "name": "clear_scene",
+      "title": "Clear scene",
+      "description": "Delete every object to start over"
+    },
+    {
+      "name": "create_extrusion",
+      "title": "Create extrusion",
+      "description": "Create a solid by extruding a flat outline straight up along Z, like a cookie cutter: use it for custom profiles such as L-shaped walls, letters, gears, brackets or..."
+    },
+    {
+      "name": "create_lathe",
+      "title": "Create lathe",
+      "description": "Create a round solid by spinning a profile 360 degrees around the Z axis, like a potter's wheel: use it for vases, bottles, bowls, cups, lamp shades, chess pieces,..."
+    },
+    {
+      "name": "create_tube",
+      "title": "Create tube",
+      "description": "Create a tube that follows a path through 3D points: pipes, cables, wires, mug and drawer handles, chair frames, railings, bent rods, rings (closed: true)"
+    },
+    {
+      "name": "create_loft",
+      "title": "Create loft",
+      "description": "Create a smooth body through cross-sections: car bodies, boat hulls, fuselages, bottles with a square foot and a round neck, shoes, vases, handles, limbs"
+    },
+    {
+      "name": "create_terrain",
+      "title": "Create terrain",
+      "description": "Create natural ground: hills, mountains, dunes, a canyon or an island, worn by running water (erosion), with valleys, ridges and washed-out feet"
+    },
+    {
+      "name": "create_text",
+      "title": "Create text",
+      "description": "Create solid 3D text in an installed font: signs, labels, logos, house numbers, engraved or raised lettering (combine with a boolean)"
+    },
+    {
+      "name": "list_fonts",
+      "title": "List fonts",
+      "description": "List the fonts installed on this computer that create_text can use, by family with their styles.",
+      "readOnly": true
+    },
+    {
+      "name": "boolean",
+      "title": "Boolean",
+      "description": "Combine solids, using their current positions in the scene"
+    },
+    {
+      "name": "array_object",
+      "title": "Array object",
+      "description": "Turn an object into a row of evenly spaced copies that stay one object: fence posts, shelves, stairs, keyboard keys, windows"
+    },
+    {
+      "name": "mirror_object",
+      "title": "Mirror object",
+      "description": "Add a mirror image to an object, so the object becomes both halves: model one side of a symmetric thing (a chair's left legs, a car's left wheel) and mirror it"
+    },
+    {
+      "name": "check_print",
+      "title": "Check print",
+      "description": "Check objects before 3D printing them on a filament (FDM) printer, as they stand: the bed is at their lowest point",
+      "readOnly": true
+    },
+    {
+      "name": "edit_faces",
+      "title": "Edit faces",
+      "description": "Pick flat faces of a mesh object and extrude, inset, scale or move them, as in Blender's edit mode: pull a tower out of a roof, inset a panel and push it in for a..."
+    },
+    {
+      "name": "sculpt",
+      "title": "Sculpt",
+      "description": "Sculpt a mesh object's surface with strokes described in words, as a sculptor's brush would make them: raise a bump or a horn, carve a hollow or an eye socket, inflate,..."
+    },
+    {
+      "name": "create_tree",
+      "title": "Create tree",
+      "description": "Add a finished tree or bush: a trunk with a leafy crown (the crown is a child object named ' crown')"
+    },
+    {
+      "name": "create_rock",
+      "title": "Create rock",
+      "description": "Add a natural rock or boulder with a flat base, lumpy and mottled grey"
+    },
+    {
+      "name": "create_furniture",
+      "title": "Create furniture",
+      "description": "Add a finished piece of furniture with realistic proportions and rounded edges: table, chair, stool, bench, bookcase (with shelves), sofa or armchair (frame, cushions..."
+    },
+    {
+      "name": "create_backdrop",
+      "title": "Create backdrop",
+      "description": "Add a seamless photo-studio backdrop: a floor that curves up into a wall at the back (+Y), with no corner or horizon line behind the subject"
+    },
+    {
+      "name": "grow_hair",
+      "title": "Grow hair",
+      "description": "Grow grass, fur or hair on an object's surface: thousands of thin strands as one child object of kind 'hair' (default name ' grass', ' fur' or ' ..."
+    },
+    {
+      "name": "add_modifier",
+      "title": "Add modifier",
+      "description": "Add a non-destructive modifier to the end of an object's modifier stack"
+    },
+    {
+      "name": "set_modifier",
+      "title": "Set modifier",
+      "description": "Change settings of an existing modifier: any of its type's arguments, 'enabled' to switch it off and on, or 'new_name'"
+    },
+    {
+      "name": "remove_modifier",
+      "title": "Remove modifier",
+      "description": "Remove a modifier from an object's stack"
+    },
+    {
+      "name": "move_modifier",
+      "title": "Move modifier",
+      "description": "Move a modifier to another position in the stack (0 = applied first)"
+    },
+    {
+      "name": "apply_modifiers",
+      "title": "Apply modifiers",
+      "description": "Make the object's current modified shape its own shape and clear its modifier stack"
+    },
+    {
+      "name": "set_visibility",
+      "title": "Set visibility",
+      "description": "Show or hide objects, by name or a whole collection"
+    },
+    {
+      "name": "create_light",
+      "title": "Create light",
+      "description": "Add a point, spot or area light to light part of the scene: desk and ceiling lamps, candles, spotlights on a product, softboxes and light from windows (area)"
+    },
+    {
+      "name": "set_light",
+      "title": "Set light",
+      "description": "Change a light's type, color, power, spot cone or area size"
+    },
+    {
+      "name": "create_camera",
+      "title": "Create camera",
+      "description": "Add a camera: a saved viewpoint for final images"
+    },
+    {
+      "name": "set_camera",
+      "title": "Set camera",
+      "description": "Change a camera's lens, clipping or depth of field, or make it the active camera"
+    },
+    {
+      "name": "set_environment",
+      "title": "Set environment",
+      "description": "Set the scene-wide lighting: what surrounds the scene (sky), the sun (direction, color, strength; it casts the shadows), how strongly the surroundings light the scene..."
+    },
+    {
+      "name": "set_keyframe",
+      "title": "Set keyframe",
+      "description": "Animate an object: record its location, rotation and/or scale at a time in seconds"
+    },
+    {
+      "name": "delete_keyframes",
+      "title": "Delete keyframes",
+      "description": "Remove keyframes from an object: all of them, one channel's, or only those at one time"
+    },
+    {
+      "name": "follow_path",
+      "title": "Follow path",
+      "description": "Animate an object along a path: from 'start' to 'end' seconds it travels once along a curve through the points (a car on a road, a train on its track, a bird circling, a..."
+    },
+    {
+      "name": "track_object",
+      "title": "Track object",
+      "description": "Keep objects facing another object all the time, wherever either of them moves: a camera that keeps a moving car in the frame, a spotlight following a dancer, heads or..."
+    },
+    {
+      "name": "set_time",
+      "title": "Set time",
+      "description": "Move the scene to a moment of its animation, in seconds: the viewer and capture_view show it, and get_scene reports animated objects where they are then"
+    },
+    {
+      "name": "save_scene",
+      "title": "Save scene",
+      "description": "Save the whole scene to a .shapeword file so work can be continued later with open_scene: every object with its shape, modifiers, material and images, lights, cameras,..."
+    },
+    {
+      "name": "open_scene",
+      "title": "Open scene",
+      "description": "Replace the current scene with one saved in a .shapeword file"
+    },
+    {
+      "name": "render_image",
+      "title": "Render image",
+      "description": "Render a final, photographic image through a camera by path tracing: soft shadows from the sun and every lamp, light bouncing between surfaces (color bleeding, lit..."
+    },
+    {
+      "name": "drop_objects",
+      "title": "Drop objects",
+      "description": "Let objects fall under gravity and settle where they come to rest, tumbling, sliding and piling onto each other and onto everything else: fruit into a bowl, a heap of..."
+    },
+    {
+      "name": "place_on",
+      "title": "Place on",
+      "description": "Move objects straight down until they rest on whatever is below them: another object or the ground"
+    },
+    {
+      "name": "align_objects",
+      "title": "Align objects",
+      "description": "Line objects up along world axes by their bounding boxes: same bottom (side 'min' on 'z'), centered on each other ('center'), flush right edges ('max' on 'x')"
+    },
+    {
+      "name": "distribute_objects",
+      "title": "Distribute objects",
+      "description": "Space objects evenly along a world axis by their bounding boxes, in their current order along it"
+    },
+    {
+      "name": "scatter_objects",
+      "title": "Scatter objects",
+      "description": "Scatter copies of an object over the surface of another: trees on terrain, rocks on a beach, flowers in a bed, books on a table, crowds on a square"
+    },
+    {
+      "name": "place_along_path",
+      "title": "Place along path",
+      "description": "Place copies of an object at even steps along a path: fence posts and rails, street lamps beside a road, trees along an avenue, stepping stones, columns around a curved..."
+    },
+    {
+      "name": "raycast",
+      "title": "Raycast",
+      "description": "Find the first surface along a line: what is below a point (the default direction is straight down), how high the ground or a table is at a spot, whether a path is...",
+      "readOnly": true
+    },
+    {
+      "name": "measure",
+      "title": "Measure",
+      "description": "Measure between two objects (each with its children) by their bounding boxes: the gap along each world axis (negative where they overlap), the shortest distance between...",
+      "readOnly": true
+    },
+    {
+      "name": "create_bones",
+      "title": "Create bones",
+      "description": "Make a skeleton for posing and animating: bones from a head point to a tail point, in world meters, each joined to a parent bone so it turns with it (a forearm with the..."
+    },
+    {
+      "name": "bind_skin",
+      "title": "Bind skin",
+      "description": "Bind meshes to bones so they bend with them, with automatic weights as Blender's: each part follows the bones nearest to it that it can reach without leaving the mesh..."
+    },
+    {
+      "name": "pose_bones",
+      "title": "Pose bones",
+      "description": "Pose a skeleton: turn bones by XYZ Euler degrees from their rest pose (about their parent bone's axes, so a forearm bends the same way however the upper arm is turned),..."
+    },
+    {
+      "name": "set_ik",
+      "title": "Set ik",
+      "description": "Give a bone a live reach (inverse kinematics, Blender's IK constraint): at every moment of the animation the chain of bones ending at it turns so its tail touches the..."
+    },
+    {
+      "name": "create_clip",
+      "title": "Create clip",
+      "description": "Make a named animation clip from keyframes, to play any number of times with play_clip: key one walk cycle (or a wave, a jump, a door swinging) once, make it a clip,..."
+    },
+    {
+      "name": "play_clip",
+      "title": "Play clip",
+      "description": "Play an animation clip (from create_clip or an imported glTF file) on the timeline: from 'start', 'repeat' times through or looped 'until' a time, at 'speed', fading in..."
+    },
+    {
+      "name": "set_on_click",
+      "title": "Set on click",
+      "description": "Make something move when the user clicks it in the Shapeword window: a lid that opens, a drawer that slides out, a wheel that spins"
+    },
+    {
+      "name": "explode_objects",
+      "title": "Explode objects",
+      "description": "Animate an exploded view: the parts of a model glide apart so that each can be seen, and with back: true together again"
+    },
+    {
+      "name": "create_shape_key",
+      "title": "Create shape key",
+      "description": "Give a mesh another shape it can blend into: a smile, a blink, a breath, a bulge, a dent, a door panel pushed in"
+    },
+    {
+      "name": "set_shape_key",
+      "title": "Set shape key",
+      "description": "Set how much of each shape key a mesh shows: 0 none, 1 the whole shape (a full smile), 0.5 half; keys add up, and values beyond 0..1 exaggerate or reverse a shape"
+    },
+    {
+      "name": "simulate_cloth",
+      "title": "Simulate cloth",
+      "description": "Make objects cloth and let them fall, drape and fold over everything else: a tablecloth over a table, a blanket or sheet on a bed, a towel over a chair, a curtain..."
+    },
+    {
+      "name": "set_recipe",
+      "title": "Set recipe",
+      "description": "Change how an object was made and rebuild it in place: a table's dimensions, a box's bevel, a text's words, a tree's seed, a vase's profile"
+    },
+    {
+      "name": "set_relations",
+      "title": "Set relations",
+      "description": "Say where objects stand relative to others, instead of giving coordinates, and keep it true: a vase on a table, a sofa against a wall, a lamp beside the sofa, a chair..."
+    },
+    {
+      "name": "apply_scene",
+      "title": "Apply scene",
+      "description": "Build or change any part of the scene in one call by describing it: every object by name with how it is made, its material and what it stands on, against or beside. New names are created, existing…"
+    },
+    {
+      "name": "get_scene_document",
+      "title": "Get scene document",
+      "description": "Read the scene, or some objects, as the document apply_scene takes: how each thing is made, its material and what it stands on. Change what you want and give only that to apply_scene.",
+      "readOnly": true
+    },
+    {
+      "name": "tool_help",
+      "title": "Tool help",
+      "description": "The full description and arguments of tools, before you use one whose arguments you do not know, and guides by topic. The tool list says only what each tool is for. Ask for all you will need in one…",
+      "readOnly": true
+    },
+    {
+      "name": "undo",
+      "title": "Undo",
+      "description": "Undo the most recent scene changes"
+    },
+    {
+      "name": "redo",
+      "title": "Redo",
+      "description": "Redo changes that were undone"
+    },
+    {
+      "name": "run_tools",
+      "title": "Run tools",
+      "description": "Run many tool calls in one call: use it whenever you already know the next several steps (all the furniture of a room, a set of lights, building something and then looking at it). Steps run in order…"
+    },
+    {
+      "name": "capture_view",
+      "title": "Capture view",
+      "description": "Draw a small, quick picture of the scene to check shapes, placement and colors. 'camera' looks through the scene's active camera (or the one named in 'camera'); the other views look from that side…",
+      "readOnly": true
+    }
+  ]
+}

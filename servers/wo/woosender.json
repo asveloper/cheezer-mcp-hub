@@ -1,0 +1,10 @@
+{
+  "name": "WooSender",
+  "description": "Look up the leads, messages and booked meetings of your sales team in WooSender.",
+  "publisher": "WooSender",
+  "website": "https://woosender.com/",
+  "url": "https://mcp.woosender.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

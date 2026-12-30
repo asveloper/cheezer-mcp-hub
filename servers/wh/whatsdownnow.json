@@ -1,0 +1,12 @@
+{
+  "name": "WhatsDownNow",
+  "description": "Check whether a known app, bank or cloud service is down right now and get told when it is.",
+  "publisher": "WhatsDownNow",
+  "website": "https://whatsdownnow.com/developers",
+  "repository": "https://github.com/jacobpmiller/whatsdownnow-mcp",
+  "url": "https://whatsdownnow.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "WhatsDownNow. Live outage status, AI fallbacks, and alerts for 250 apps, AI APIs, and cloud services. No auth."
+}

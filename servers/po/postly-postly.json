@@ -1,0 +1,11 @@
+{
+  "name": "Postly",
+  "description": "Write, plan and publish posts on your social networks with Postly.",
+  "publisher": "Postly",
+  "website": "https://postly.ai/",
+  "url": "https://mcp.postly.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

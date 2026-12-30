@@ -1,0 +1,11 @@
+{
+  "name": "Mobilebox",
+  "description": "A mobile sandbox for every agent: cloud Android phones and iOS simulators, from $0.01/min.",
+  "publisher": "Mobilebox",
+  "website": "https://mobilebox.dev/",
+  "repository": "https://github.com/mobilebox-dev/mobilebox",
+  "url": "https://mobilebox.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

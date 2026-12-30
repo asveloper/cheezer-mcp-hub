@@ -1,0 +1,11 @@
+{
+  "name": "Rollbar",
+  "description": "Look into the errors of your apps and what caused them in Rollbar.",
+  "publisher": "Rollbar",
+  "website": "https://rollbar.com/",
+  "url": "https://api.rollbar.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

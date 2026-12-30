@@ -1,0 +1,13 @@
+{
+  "name": "VR.org",
+  "description": "Read VR and AR news, release dates, deals and guides from VR.org.",
+  "publisher": "VR.org",
+  "website": "https://vr.org/",
+  "repository": "https://github.com/evanatpizzarobot/vr-org-mcp",
+  "url": "https://vr.org/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "VR.org VR / AR / XR Reader. Read-only VR / AR / XR news, articles, release dates, games, mods, deals and guides from VR.org."
+}

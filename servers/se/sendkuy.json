@@ -1,0 +1,12 @@
+{
+  "name": "SendKuy",
+  "description": "Write to your customers by WhatsApp, text message and email through SendKuy.",
+  "publisher": "SendKuy",
+  "website": "https://docs.sendkuy.com/",
+  "repository": "https://github.com/sendkuy/sendkuy-mcp",
+  "url": "https://mcp.sendkuy.com",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SendKuy. Send WhatsApp, SMS and email, verify OTP codes and run campaigns with SendKuy."
+}

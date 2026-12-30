@@ -1,0 +1,11 @@
+{
+  "name": "Prospya",
+  "description": "Get lists of local businesses in 15 countries, such as shops and restaurants, with contacts.",
+  "publisher": "Prospya",
+  "website": "https://prospya.com/",
+  "url": "https://prospya.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Prospya. Find local businesses (shops, trades, restaurants) in 15 countries with phone, email and website."
+}

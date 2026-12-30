@@ -1,0 +1,12 @@
+{
+  "name": "Flightera",
+  "description": "Look up flight status, delays, gate times and airport weather from Flightera.",
+  "publisher": "Flightera",
+  "website": "https://flightera.net/",
+  "url": "https://www.flightera.net/dapi/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Flightera Flight Data. Flight status, delays, gate times, schedule changes and airport weather from the Flightera API.. travel, booking, trips"
+}

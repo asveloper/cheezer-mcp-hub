@@ -1,0 +1,10 @@
+{
+  "name": "Jaz",
+  "description": "Work with the books, invoices and reports of your small company in Jaz.",
+  "publisher": "Jaz",
+  "website": "https://jaz.ai/",
+  "url": "https://mcp.jaz.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

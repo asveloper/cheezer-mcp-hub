@@ -1,0 +1,11 @@
+{
+  "name": "Lansweeper",
+  "description": "Look up the computers, devices and software in your company's network in Lansweeper.",
+  "publisher": "Lansweeper",
+  "website": "https://lansweeper.com/",
+  "url": "https://mcp.lansweeper.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

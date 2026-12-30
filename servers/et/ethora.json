@@ -1,0 +1,12 @@
+{
+  "name": "Ethora",
+  "description": "Run your chat platform in Ethora: apps, users, rooms and the chat window on your website.",
+  "publisher": "Ethora",
+  "website": "https://ethora.com/",
+  "repository": "https://github.com/dappros/ethora-mcp-server",
+  "url": "https://mcp.chat.ethora.com/mcp/oauth",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ethora chat platform MCP: apps, users, rooms, AI agents, chat widgets. Hosted or stdio."
+}

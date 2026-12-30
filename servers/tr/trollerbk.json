@@ -1,0 +1,10 @@
+{
+  "name": "TrollerBk",
+  "description": "Follow new business bankruptcies at every US court with TrollerBk.",
+  "publisher": "TrollerBk",
+  "website": "https://trollerbk.com/",
+  "url": "https://mcp.trollerbk.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RedirHub",
+  "description": "Manage the redirects of your domains and links in RedirHub.",
+  "publisher": "RedirHub",
+  "website": "https://redirhub.com/",
+  "url": "https://mcp.redirhub.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

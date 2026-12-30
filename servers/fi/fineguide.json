@@ -1,0 +1,11 @@
+{
+  "name": "FineGuide",
+  "description": "Work with customers, messages, workflows and calls in FineGuide.",
+  "publisher": "FineGuide",
+  "website": "https://fineguide.ai/",
+  "url": "https://fineguide.ai/api/core/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FineGuide. Work in your FineGuide CRM, AI assistants, inbox, workflows and Voice QA from any AI app."
+}

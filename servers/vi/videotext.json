@@ -1,0 +1,10 @@
+{
+  "name": "VideoText",
+  "description": "Check, fix, translate and convert subtitles with VideoText.",
+  "publisher": "VideoText",
+  "website": "https://videotext.io/",
+  "url": "https://mcp.videotext.io/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

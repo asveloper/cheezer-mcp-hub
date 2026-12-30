@@ -1,0 +1,10 @@
+{
+  "name": "Domino",
+  "description": "Work with workspaces, jobs, datasets, apps and model endpoints on the Domino Data Lab platform.",
+  "publisher": "dominodatalab",
+  "repository": "https://github.com/dominodatalab/domino-ai-plugin",
+  "url": "https://docs.domino.ai/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 7
+}

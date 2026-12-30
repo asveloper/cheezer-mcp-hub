@@ -1,0 +1,10 @@
+{
+  "name": "SecureCloud",
+  "description": "Look up the files your company keeps in SecureCloud, in data centers in Germany. It only reads.",
+  "publisher": "SecureCloud",
+  "website": "https://securecloud.de/",
+  "url": "https://mcp.securecloud.de/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Mermaid",
+  "description": "Turn Mermaid code into rendered diagrams, check its syntax and refine it.",
+  "publisher": "Mermaid Chart",
+  "website": "https://www.mermaidchart.com/",
+  "url": "https://mcp.mermaid.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

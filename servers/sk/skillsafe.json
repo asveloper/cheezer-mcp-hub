@@ -1,0 +1,11 @@
+{
+  "name": "SkillSafe",
+  "description": "Search the SkillSafe registry of security-scanned agent skills and scan skill files for risks.",
+  "publisher": "SkillSafe",
+  "website": "https://skillsafe.ai/",
+  "repository": "https://github.com/skillsafe/skillsafe-plugin",
+  "url": "https://api.skillsafe.ai/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

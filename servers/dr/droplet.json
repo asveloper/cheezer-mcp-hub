@@ -1,0 +1,10 @@
+{
+  "name": "Droplet",
+  "description": "Build online forms and pass them on step by step in Droplet.",
+  "publisher": "Droplet",
+  "website": "https://droplet.io/",
+  "url": "https://mcp.droplet.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

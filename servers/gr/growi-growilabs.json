@@ -1,0 +1,277 @@
+{
+  "name": "GROWI",
+  "description": "Search, read and write the pages of your team's GROWI wiki, with their comments, tags and history.",
+  "publisher": "GROWI",
+  "website": "https://growi.org/en/",
+  "repository": "https://github.com/growilabs/growi-mcp-server",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "growi_base_url",
+      "label": "Address of your GROWI",
+      "hint": "Such as https://wiki.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "GROWI_BASE_URL_1"
+    },
+    {
+      "id": "growi_api_token",
+      "label": "GROWI API token",
+      "hint": "In GROWI, under User settings, API settings.",
+      "secret": true,
+      "in": "env",
+      "variable": "GROWI_API_TOKEN_1"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "stars": 21,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@growi/mcp-server",
+      "version": "1.9.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-server",
+    "args": [],
+    "env": {
+      "GROWI_DEFAULT_APP_NAME": "wiki",
+      "GROWI_APP_NAME_1": "wiki"
+    },
+    "lives": false,
+    "bytes": 36958208
+  },
+  "tools": [
+    {
+      "name": "createPage",
+      "title": "Create Page",
+      "description": "Create a new page in GROWI"
+    },
+    {
+      "name": "updatePage",
+      "title": "Update Page",
+      "description": "Update an existing page in GROWI by replacing the entire body. The response includes the new revision ID required for a subsequent update. For partial modifications, prefer the token-efficient…"
+    },
+    {
+      "name": "editPage",
+      "title": "Edit Page (partial)",
+      "description": "Edit parts of a GROWI page with string replacements, WITHOUT sending the whole body. Each edit replaces an exact literal oldString with newString (oldString must match exactly once unless replaceAll…"
+    },
+    {
+      "name": "renamePage",
+      "description": "Rename or move a page in GROWI"
+    },
+    {
+      "name": "deletePages",
+      "description": "Delete pages in GROWI"
+    },
+    {
+      "name": "searchPages",
+      "title": "Search Pages",
+      "description": "Search pages in GROWI using Elasticsearch",
+      "readOnly": true
+    },
+    {
+      "name": "publishPage",
+      "title": "Publish Page",
+      "description": "Publish a page by its ID"
+    },
+    {
+      "name": "unpublishPage",
+      "title": "Unpublish Page",
+      "description": "Unpublish a page by its ID"
+    },
+    {
+      "name": "duplicatePage",
+      "title": "Duplicate Page",
+      "description": "Duplicate a page. Can recursively duplicate the page with its descendants."
+    },
+    {
+      "name": "pageListingInfo",
+      "title": "Get summary information for pages",
+      "description": "Get summary information for pages in GROWI by IDs or path",
+      "readOnly": true
+    },
+    {
+      "name": "getPageWholeContents",
+      "title": "Get Page Whole Contents",
+      "description": "Get page data including the full markdown body of the specific GROWI page. For large pages, prefer getPageOutline + getPageSection to read only what you need; use editPage for partial modifications.",
+      "readOnly": true
+    },
+    {
+      "name": "getPage",
+      "title": "Get Page (Deprecated)",
+      "description": "DEPRECATED: will be removed in 2.0.0. Use getPageOutline (heading structure), getPageSection (partial read), or getPageWholeContents (full body) instead. For backward compatibility this currently…",
+      "readOnly": true
+    },
+    {
+      "name": "getPageOutline",
+      "title": "Get Page Outline",
+      "description": "Get the heading outline of a GROWI page (heading levels, texts, line ranges and section sizes) WITHOUT the page body. Token-efficient entry point for large pages: use it to locate a section, then…",
+      "readOnly": true
+    },
+    {
+      "name": "getPageSection",
+      "title": "Get Page Section",
+      "description": "Read only a part of a GROWI page: either a section addressed by its heading text, or a line range (both as returned by getPageOutline). Token-efficient alternative to getPage for large pages. The…",
+      "readOnly": true
+    },
+    {
+      "name": "getPageInfo",
+      "title": "Get summary information for a page",
+      "description": "Get summary information about a specific GROWI page",
+      "readOnly": true
+    },
+    {
+      "name": "getPageListingChildren",
+      "title": "Get Page Listing Children",
+      "description": "Get children pages for a specified page by ID or path in GROWI",
+      "readOnly": true
+    },
+    {
+      "name": "getPageListingRoot",
+      "title": "Get Page Listing Root",
+      "description": "Get root page listing information from GROWI",
+      "readOnly": true
+    },
+    {
+      "name": "getPageTag",
+      "title": "Get Page Tags",
+      "description": "Get tags for a specific page in GROWI",
+      "readOnly": true
+    },
+    {
+      "name": "getRecentPages",
+      "title": "Get Recent Pages",
+      "description": "Get recently updated pages from GROWI with pagination support",
+      "readOnly": true
+    },
+    {
+      "name": "getUserRecentPages",
+      "title": "Get User Recent Pages",
+      "description": "Get recently created pages by a specific user in GROWI",
+      "readOnly": true
+    },
+    {
+      "name": "listRevisions",
+      "title": "List Revisions",
+      "description": "List revisions for a page in GROWI with pagination support. Revision bodies are omitted (bodyLength is returned instead); use getRevision for a specific revision body, or getRevisionDiffs to compare…",
+      "readOnly": true
+    },
+    {
+      "name": "getRevision",
+      "title": "Get Revision Details",
+      "description": "Get detailed information about a specific revision in GROWI",
+      "readOnly": true
+    },
+    {
+      "name": "listRevisionChanges",
+      "title": "List Revision Changes",
+      "description": "List the authenticated user's consecutive-edit runs across all pages in GROWI. Each entry includes the baseline (from) and final (to) revision of the run with page accessibility flags, ordered for…",
+      "readOnly": true
+    },
+    {
+      "name": "getRevisionDiffs",
+      "title": "Get Revision Diffs",
+      "description": "Compute unified diffs for a batch of revision pairs (up to 20) in GROWI. Authorization is checked independently per pair: inaccessible pairs return status \"forbidden\" and structurally invalid pairs…",
+      "readOnly": true
+    },
+    {
+      "name": "updateTag",
+      "title": "Update Page Tags",
+      "description": "Update tags for a page in GROWI"
+    },
+    {
+      "name": "getTagList",
+      "title": "Get Tag List",
+      "description": "Get list of tags in GROWI with pagination support",
+      "readOnly": true
+    },
+    {
+      "name": "searchTags",
+      "title": "Search Tags",
+      "description": "Search for tags in GROWI",
+      "readOnly": true
+    },
+    {
+      "name": "createShareLink",
+      "title": "Create Share Link",
+      "description": "Create a share link for a page in GROWI"
+    },
+    {
+      "name": "deleteShareLinks",
+      "title": "Delete Share Links",
+      "description": "Delete all share links for a page in GROWI"
+    },
+    {
+      "name": "deleteShareLinkById",
+      "title": "Delete Share Link by ID",
+      "description": "Delete a specific share link by ID in GROWI"
+    },
+    {
+      "name": "getShareLinks",
+      "title": "Get Share Links",
+      "description": "Get share links for a specific page in GROWI",
+      "readOnly": true
+    },
+    {
+      "name": "getComments",
+      "title": "Get Page Comments",
+      "description": "Get the comments of a page in GROWI. Returns both regular comments and inline comments (comments anchored to a quoted passage of the page body), including replies, newest first. Use the isInline…",
+      "readOnly": true
+    },
+    {
+      "name": "addComment",
+      "title": "Add Comment",
+      "description": "Add a comment to a page in GROWI, or reply to a regular comment by giving its ID as replyTo. To comment on a passage of the page body, use addInlineComment; to reply to an inline comment, use…"
+    },
+    {
+      "name": "removeComment",
+      "title": "Remove Comment",
+      "description": "Remove a comment from a page in GROWI"
+    },
+    {
+      "name": "addInlineComment",
+      "title": "Add Inline Comment",
+      "description": "Add an inline comment to a page in GROWI: a comment anchored to a passage of the page body, shown highlighted on the page. Requires GROWI v8.0.13 or later. Give the passage as markdownQuote, copied…"
+    },
+    {
+      "name": "replyToInlineComment",
+      "title": "Reply to Inline Comment",
+      "description": "Reply to an inline comment in GROWI. Replies are one level deep: reply to the inline comment itself, not to one of its replies. Get the inline comments of a page with getComments (items with isInline…"
+    },
+    {
+      "name": "updateInlineComment",
+      "title": "Update Inline Comment",
+      "description": "Change the body of an inline comment in GROWI. The quoted passage and the resolved state stay as they are. Only the creator of the comment may edit it. To edit a reply, use updateInlineCommentReply…"
+    },
+    {
+      "name": "updateInlineCommentReply",
+      "title": "Update Inline Comment Reply",
+      "description": "Change the body of a reply to an inline comment in GROWI. Only the creator of the reply may edit it. Requires GROWI v8.0.4 or later."
+    },
+    {
+      "name": "resolveInlineComment",
+      "title": "Resolve Inline Comment",
+      "description": "Mark an inline comment thread in GROWI as resolved, or reopen it with resolved=false. Anyone who may comment on the page may do this, not only the creator. Requires GROWI v8.0.4 or later."
+    },
+    {
+      "name": "removeInlineComment",
+      "title": "Remove Inline Comment",
+      "description": "Remove an inline comment from a page in GROWI, together with all of its replies. Only the creator of the comment may remove it. To remove a single reply, use removeInlineCommentReply. Requires GROWI…"
+    },
+    {
+      "name": "removeInlineCommentReply",
+      "title": "Remove Inline Comment Reply",
+      "description": "Remove a reply to an inline comment in GROWI. Only the creator of the reply may remove it. Requires GROWI v8.0.4 or later."
+    },
+    {
+      "name": "suggestPath",
+      "title": "Suggest Save Path",
+      "description": "Get suggested save paths for content in GROWI. Analyzes the content body and returns directory path candidates with grant (permission) constraints.",
+      "readOnly": true
+    }
+  ]
+}

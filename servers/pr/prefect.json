@@ -1,0 +1,11 @@
+{
+  "name": "Prefect",
+  "description": "Look into flow runs, deployments and logs of your Prefect workflows.",
+  "publisher": "Prefect",
+  "website": "https://www.prefect.io/",
+  "url": "https://prefect.fastmcp.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

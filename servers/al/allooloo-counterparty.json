@@ -1,0 +1,12 @@
+{
+  "name": "Allooloo Counterparty",
+  "description": "Check whether a firm on the capital markets has a license, from the registers of its regulators.",
+  "publisher": "Allooloo",
+  "website": "https://getcounterparty.ai/",
+  "repository": "https://github.com/allooloo/getcounterparty",
+  "url": "https://mcp.getcounterparty.ai/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Allooloo Counterparty. Licence status of capital markets firms, read from the regulator's own register. Signed, receipted."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "EquipDash",
+  "description": "Run your rental shop or tours in EquipDash: bookings, products, customers and payments.",
+  "publisher": "EquipDash",
+  "website": "https://equipdash.com/",
+  "url": "https://app.equipdash.com/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

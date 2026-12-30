@@ -1,0 +1,12 @@
+{
+  "name": "Rumoro",
+  "description": "Follow what people say about your product on Reddit, X, Hacker News, GitHub and other sites.",
+  "publisher": "Rumoro",
+  "website": "https://rumoro.dev/",
+  "repository": "https://github.com/rumoro-dev/rumoro-mcp",
+  "url": "https://mcp.rumoro.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Rumoro. Track what people say about your product on Reddit, X, Hacker News, GitHub and more"
+}

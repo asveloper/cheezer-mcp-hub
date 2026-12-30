@@ -1,0 +1,12 @@
+{
+  "name": "Decibel Shield",
+  "description": "See how loud a city or address is, how loud common sounds are and how long ears can take them.",
+  "publisher": "Decibel Shield",
+  "website": "https://decibelshield.app/",
+  "repository": "https://github.com/appstackllc/decibelshieldwebsite",
+  "url": "https://decibelshield.app/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Noise data tools: city noise rankings, decibel levels of common sounds, NIOSH safe-exposure math."
+}

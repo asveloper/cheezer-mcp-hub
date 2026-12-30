@@ -1,0 +1,11 @@
+{
+  "name": "Code4",
+  "description": "Issues, code reviews, CI/CD, deployments, docs and team knowledge search in Code4.",
+  "publisher": "code4-space",
+  "website": "https://code4.space/",
+  "repository": "https://github.com/code4-space/mcp",
+  "url": "https://mcp.code4.space/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

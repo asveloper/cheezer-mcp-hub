@@ -1,0 +1,12 @@
+{
+  "name": "wikiprompt",
+  "description": "Find a ready prompt for an AI tool among 900, sorted by model, style and type.",
+  "publisher": "wikiprompt",
+  "website": "https://mcp.wikiprompt.org/",
+  "repository": "https://github.com/lschiaffino/wikiprompt",
+  "url": "https://mcp.wikiprompt.org/mcp",
+  "category": "productivity",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "The Wikipedia of AI prompts: search 900+ curated prompts by model, style and type, in 7 languages"
+}

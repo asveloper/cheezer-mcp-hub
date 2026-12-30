@@ -1,0 +1,11 @@
+{
+  "name": "Devin",
+  "description": "Give coding tasks to Devin, follow its sessions and ask about your repositories.",
+  "publisher": "Cognition",
+  "website": "https://devin.ai/",
+  "url": "https://mcp.devin.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

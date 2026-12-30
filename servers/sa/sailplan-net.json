@@ -1,0 +1,12 @@
+{
+  "name": "sailplan.net",
+  "description": "Plan sailing trips with marinas, bays, shelter from the wind and marine weather.",
+  "publisher": "sailplan.net",
+  "website": "https://sailplan.net/ai",
+  "repository": "https://github.com/lukaszolek/sailplan-mcp",
+  "url": "https://sailplan.net/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Sailplan.net Nautical & Voyage Planner. Sailing planner MCP: 13.9k+ marinas, 35.5k+ bays, shelter, weather, polars & GPX video export."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Payabli",
+  "description": "Look up the payments your software platform takes for its customers in Payabli.",
+  "publisher": "Payabli",
+  "website": "https://payabli.com/",
+  "url": "https://mcp.payabli.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

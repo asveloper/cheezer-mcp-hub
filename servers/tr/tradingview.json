@@ -1,0 +1,11 @@
+{
+  "name": "TradingView",
+  "description": "Look up prices, news and indicators on TradingView, filter stocks and set alerts. Needs a paid plan.",
+  "publisher": "TradingView",
+  "website": "https://tradingview.com/",
+  "url": "https://mcp.tradingview.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

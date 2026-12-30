@@ -1,0 +1,19 @@
+{
+  "name": "Keito",
+  "description": "Track time, expenses, project archives, and invoices with Keito.",
+  "publisher": "osodevops",
+  "website": "https://keito.ai/",
+  "repository": "https://github.com/osodevops/keito-gemini-extension",
+  "url": "https://mcp.keito.ai",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "keito_whoami",
+    "keito_list_clients",
+    "keito_list_projects",
+    "keito_list_project_labels",
+    "keito_get_project",
+    "keito_update_project"
+  ]
+}

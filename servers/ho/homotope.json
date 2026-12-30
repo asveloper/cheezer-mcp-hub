@@ -1,0 +1,11 @@
+{
+  "name": "Homotope",
+  "description": "Vectorize images to SVG, PDF, EPS or DXF, and check a DXF before cutting.",
+  "publisher": "stevenroman91",
+  "website": "https://homotope.app/",
+  "repository": "https://github.com/stevenroman91/homotope-gemini-cli",
+  "url": "https://homotope.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

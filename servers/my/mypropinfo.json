@@ -1,0 +1,11 @@
+{
+  "name": "MyPropInfo",
+  "description": "Your properties on a map, forwarded to the people you choose, from your own AI app.",
+  "publisher": "krishna-404",
+  "website": "https://mypropinfo.com/",
+  "repository": "https://github.com/krishna-404/mypropinfo-mcp",
+  "url": "https://mcp.mypropinfo.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

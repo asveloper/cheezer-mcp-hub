@@ -1,0 +1,10 @@
+{
+  "name": "Ip2Geo",
+  "description": "Look up the country, city and network of an IP address with Ip2Geo.",
+  "publisher": "Ip2Geo",
+  "website": "https://ip2geo.dev/",
+  "url": "https://mcp.ip2geo.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

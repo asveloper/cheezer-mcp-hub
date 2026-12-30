@@ -1,0 +1,11 @@
+{
+  "name": "Bookstore Counter",
+  "description": "Ask about your bookstore: what sold, slow and dead stock, what to reorder, sections, vendors and returns due. Your own Bookstore Counter data, read-only; connect with a one-time code from the Bookstore Counter app. By Adelyons.",
+  "publisher": "adelyons-mcp",
+  "website": "https://mcp.adelyons.com/bookstorecounter",
+  "repository": "https://github.com/adelyons-mcp/bookstore-counter",
+  "url": "https://mcp.adelyons.com/bookstorecounter/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

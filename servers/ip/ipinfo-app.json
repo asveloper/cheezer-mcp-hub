@@ -1,0 +1,10 @@
+{
+  "name": "ipinfo.app",
+  "description": "Check an IP address for proxies and threats and look up networks and their owners on ipinfo.app.",
+  "publisher": "ipinfo.app",
+  "website": "https://ipinfo.app/",
+  "url": "https://mcp.ipinfo.app/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true
+}

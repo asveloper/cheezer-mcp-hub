@@ -1,0 +1,10 @@
+{
+  "name": "Eventpass",
+  "description": "Find events in Thailand, with their tickets and offers, on Eventpass.",
+  "publisher": "Eventpass",
+  "website": "https://eventpass.co/",
+  "url": "https://mcp.eventpass.co/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

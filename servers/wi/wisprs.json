@@ -1,0 +1,12 @@
+{
+  "name": "Wisprs",
+  "description": "Turn recordings, lectures and YouTube links into text, then search, sum up and export it.",
+  "publisher": "Wisprs",
+  "website": "https://wisprs.co/",
+  "repository": "https://github.com/Wisprs/wisprs-ai-connectors",
+  "url": "https://wisprs.co/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Wisprs. Transcribe audio, video and YouTube links, then search, summarize and export your transcripts."
+}

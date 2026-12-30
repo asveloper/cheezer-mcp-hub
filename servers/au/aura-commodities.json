@@ -1,0 +1,10 @@
+{
+  "name": "Aura Commodities",
+  "description": "See how weather, supply and demand change for 11 commodities, in the data of Aura. It only reads.",
+  "publisher": "Aura Commodities",
+  "website": "https://auracommodities.com/",
+  "url": "https://mcp.auracommodities.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

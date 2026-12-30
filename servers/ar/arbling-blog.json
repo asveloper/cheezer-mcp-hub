@@ -1,0 +1,23 @@
+{
+  "name": "Arbling Blog",
+  "description": "Your Arbling blog setup, Search Console topics, article drafts, approvals and WordPress drafts.",
+  "publisher": "yev-arbling",
+  "website": "https://arbling.com/",
+  "repository": "https://github.com/yev-arbling/arbling-blog-gemini-extension",
+  "url": "https://api.arbling.com/api/mcp/blog",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "arbling_blog_access",
+      "label": "Arbling blog key",
+      "hint": "A blog key (blog:read or blog:write) from your Arbling cabinet: Settings -> Tracking code -> Read access for your own AI agents -> Blog setup and articles.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

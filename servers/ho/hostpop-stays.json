@@ -1,0 +1,10 @@
+{
+  "name": "HostPOP Stays",
+  "description": "Search vacation homes across the U.S. that you book directly with the host.",
+  "publisher": "HostPOP",
+  "website": "https://gethostpop.com/",
+  "url": "https://gethostpop.com/api/mcp/stays",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

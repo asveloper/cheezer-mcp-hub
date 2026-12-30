@@ -1,0 +1,10 @@
+{
+  "name": "Crustdata Docs",
+  "description": "Look up how to search for companies, jobs and professionals with Crustdata's APIs.",
+  "publisher": "Crustdata",
+  "website": "https://crustdata.com/",
+  "url": "https://docs.crustdata.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

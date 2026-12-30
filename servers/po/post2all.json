@@ -1,0 +1,11 @@
+{
+  "name": "Post2all",
+  "description": "Schedule, publish, and analyze social posts on 15 platforms including X, LinkedIn, and Instagram.",
+  "publisher": "zexahq",
+  "website": "https://www.post2all.com/",
+  "repository": "https://github.com/zexahq/post2all-agent",
+  "url": "https://mcp.post2all.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

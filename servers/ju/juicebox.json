@@ -1,0 +1,12 @@
+{
+  "name": "Juicebox",
+  "description": "Start searches for job candidates and review the results in Juicebox.",
+  "publisher": "Juicebox",
+  "website": "https://juicebox.ai/",
+  "url": "https://mcp.juicebox.ai/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "recruiting, hiring, careers"
+}

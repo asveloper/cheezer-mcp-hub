@@ -1,0 +1,12 @@
+{
+  "name": "SkyFi",
+  "description": "Search, order and analyze satellite pictures through SkyFi.",
+  "publisher": "SkyFi",
+  "website": "https://skyfi.com/",
+  "url": "https://mcp.skyfi.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SkyFi. Search, task, and order SkyFi satellite imagery and geospatial analytics."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Elektramat",
+  "description": "Search cables, fuse boxes and other electrical parts at the Dutch shop Elektramat.",
+  "publisher": "Elektramat",
+  "website": "https://elektramat.nl/",
+  "url": "https://mcp.elektramat.nl/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

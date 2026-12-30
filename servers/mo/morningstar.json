@@ -1,0 +1,11 @@
+{
+  "name": "Morningstar",
+  "description": "Look up Morningstar's data, ratings and research on funds, stocks and markets.",
+  "publisher": "Morningstar",
+  "website": "https://www.morningstar.com/",
+  "url": "https://mcp.morningstar.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

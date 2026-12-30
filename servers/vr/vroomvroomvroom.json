@@ -1,0 +1,11 @@
+{
+  "name": "VroomVroomVroom",
+  "description": "Compare the prices of rental cars in Australia on VroomVroomVroom.",
+  "publisher": "VroomVroomVroom",
+  "website": "https://vroomvroomvroom.com/",
+  "url": "https://ai.vroomvroomvroom.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

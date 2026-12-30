@@ -1,0 +1,12 @@
+{
+  "name": "Visa Developer",
+  "description": "Search Visa's developer docs and get the API specs of its payment products.",
+  "publisher": "Visa",
+  "website": "https://developer.visa.com/",
+  "url": "https://developer.visa.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Visa Developer Center MCP Server. Search Visa Developer docs and retrieve OpenAPI specs for Visa product APIs to build integrations."
+}

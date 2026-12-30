@@ -1,0 +1,11 @@
+{
+  "name": "Pamukkale Turizm",
+  "description": "Look up bus trips and tickets of the Turkish bus company Pamukkale.",
+  "publisher": "Pamukkale Turizm",
+  "website": "https://pamukkale.com.tr/",
+  "url": "https://mcp.pamukkale.com.tr/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bookstorez",
+  "description": "Make a designed ebook with a cover from your own notes, and list it in your Bookstorez shop.",
+  "publisher": "Harber-Glaves",
+  "website": "https://bookstorez.io/connect-ai",
+  "repository": "https://github.com/Harber-Glaves/bookstorez",
+  "url": "https://bookstorez.io/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

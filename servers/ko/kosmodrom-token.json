@@ -1,0 +1,22 @@
+{
+  "name": "Kosmodrom Token",
+  "description": "Task tracker for product teams: projects, features, tasks, bugs, team chats and code context.",
+  "publisher": "Kosmodrom-ai",
+  "website": "https://kosmodrom.ai/",
+  "repository": "https://github.com/Kosmodrom-ai/plugin-gemini",
+  "url": "https://mcp-pat.kosmodrom.ai",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "kosmodrom_token",
+      "label": "Kosmodrom personal access token",
+      "hint": "Only for the kosmodrom-token server: a personal token from the Kosmodrom profile, AI agents tab (kmt_...).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

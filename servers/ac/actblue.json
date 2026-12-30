@@ -1,0 +1,11 @@
+{
+  "name": "ActBlue",
+  "description": "Look up the donations and forms of your campaign or nonprofit on ActBlue in the US.",
+  "publisher": "ActBlue",
+  "website": "https://actblue.com/",
+  "url": "https://mcp.actblue.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

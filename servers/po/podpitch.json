@@ -1,0 +1,13 @@
+{
+  "name": "PodPitch",
+  "description": "Find podcasts that suit you as a guest and write to their hosts with PodPitch.",
+  "publisher": "PodPitch",
+  "website": "https://podpitch.com/",
+  "repository": "https://github.com/PodPitch/podpitch-plugins",
+  "url": "https://api.podpitch.com/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PodPitch. Find relevant podcasts without an account. Connect PodPitch for private campaigns and outreach."
+}

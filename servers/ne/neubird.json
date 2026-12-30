@@ -1,0 +1,11 @@
+{
+  "name": "NeuBird",
+  "description": "Find the cause of problems in your cloud systems with NeuBird.",
+  "publisher": "NeuBird",
+  "website": "https://neubird.ai/",
+  "url": "https://mcp.neubird.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

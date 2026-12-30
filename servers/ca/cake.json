@@ -1,0 +1,10 @@
+{
+  "name": "CAKE",
+  "description": "Shop CAKE: search the CAKE catalog with your member pricing and CAKE Cards.",
+  "publisher": "cakemembers",
+  "repository": "https://github.com/cakemembers/agent-plugin",
+  "url": "https://cakemembers.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

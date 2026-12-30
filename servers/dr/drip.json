@@ -1,0 +1,12 @@
+{
+  "name": "Drip",
+  "description": "Manage subscribers, tags, campaigns, workflows and broadcasts in Drip.",
+  "publisher": "Drip",
+  "website": "https://developer.drip.com/",
+  "url": "https://api.getdrip.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Drip. Drip email marketing: read and manage subscribers, tags, campaigns, workflows, broadcasts, metrics."
+}

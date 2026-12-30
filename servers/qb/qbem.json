@@ -1,0 +1,10 @@
+{
+  "name": "QBem",
+  "description": "Ask about the health plans and other benefits of your staff in QBem, from Brazil. It only reads.",
+  "publisher": "QBem",
+  "website": "https://qbem.net.br/",
+  "url": "https://mcp.qbem.net.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

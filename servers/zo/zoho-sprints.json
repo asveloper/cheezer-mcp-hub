@@ -1,0 +1,11 @@
+{
+  "name": "Zoho Sprints",
+  "description": "Manage backlogs, sprints and work items of a software team in Zoho Sprints.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://sprints.zohomcp.com/mcp/message",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

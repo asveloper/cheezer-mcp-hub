@@ -1,0 +1,11 @@
+{
+  "name": "iBlueText",
+  "description": "Send iMessage, SMS and WhatsApp from a dedicated line, run text campaigns and read replies.",
+  "publisher": "iBlueText",
+  "website": "https://ibluetext.com/ai-assistants",
+  "repository": "https://github.com/iBlueText/ibluetext-mcp",
+  "url": "https://ibluetext.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

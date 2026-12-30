@@ -1,0 +1,11 @@
+{
+  "name": "Ledatia",
+  "description": "Look up laws, rules and court decisions of Ecuador with their official source, in Ledatia.",
+  "publisher": "Ledatia",
+  "website": "https://ledatia.com/",
+  "url": "https://mcp.ledatia.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LEDATIA. Leyes, reglamentos, resoluciones y jurisprudencia de Ecuador con su fuente oficial, en tu IA."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "VinAudit",
+  "description": "Look up the history of a used car in the U.S. by its VIN with VinAudit.",
+  "publisher": "VinAudit",
+  "website": "https://vinaudit.com/",
+  "url": "https://mcp.vinaudit.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

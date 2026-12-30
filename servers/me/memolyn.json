@@ -1,0 +1,12 @@
+{
+  "name": "Memolyn",
+  "description": "Ask what was decided in the meetings you recorded with Memolyn, and keep notes there.",
+  "publisher": "Memolyn",
+  "website": "https://memolyn.ai/",
+  "repository": "https://github.com/otter-workspace-team/memolyn-mcp",
+  "url": "https://memolyn.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Memolyn. One shared memory for ChatGPT, Claude, Codex and other AI apps. Sign in with OAuth."
+}

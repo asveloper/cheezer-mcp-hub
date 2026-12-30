@@ -1,0 +1,12 @@
+{
+  "name": "Tella",
+  "description": "Edit, organize, export and publish the videos you recorded in Tella.",
+  "publisher": "Tella",
+  "website": "https://tella.com/",
+  "url": "https://api.tella.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Tella. Create, edit, organize, export, and publish videos in Tella."
+}

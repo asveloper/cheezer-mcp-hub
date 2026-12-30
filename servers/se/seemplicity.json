@@ -1,0 +1,10 @@
+{
+  "name": "Seemplicity",
+  "description": "See which weak points in your company's systems matter and whether they are fixed, in Seemplicity.",
+  "publisher": "Seemplicity",
+  "website": "https://seemplicity.io/",
+  "url": "https://mcp.seemplicity.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

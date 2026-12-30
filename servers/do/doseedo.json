@@ -1,0 +1,11 @@
+{
+  "name": "Doseedo",
+  "description": "Let instruments play your MIDI files, separate the tracks of a song and write music for a film.",
+  "publisher": "Doseedo",
+  "website": "https://doseedo.com/",
+  "url": "https://api.doseedo.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Doseedo: Film Scoring, AI Instruments, Chord Charts, Sound Effects & Stems. Score video, make music as an agent: 100+ AI instruments play your MIDI, audio, stems, Logic/Ableton"
+}

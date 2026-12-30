@@ -1,0 +1,11 @@
+{
+  "name": "Cosend",
+  "description": "WhatsApp Business inbox: read and answer chats, run campaigns, deploy automations.",
+  "publisher": "Cosend",
+  "website": "https://cosend.app/",
+  "repository": "https://github.com/cosendhq/cosend-plugin",
+  "url": "https://mcp.cosend.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

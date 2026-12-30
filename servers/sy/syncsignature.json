@@ -1,0 +1,11 @@
+{
+  "name": "SyncSignature",
+  "description": "Manage team email signatures: teammates, groups, templates, banner campaigns, click analytics.",
+  "publisher": "SyncSignature",
+  "website": "https://syncsignature.com/",
+  "repository": "https://github.com/SyncSignature/mcp",
+  "url": "https://mcp.syncsignature.com/mcp",
+  "category": "marketing",
+  "signIn": ["own_app"],
+  "stars": 0
+}

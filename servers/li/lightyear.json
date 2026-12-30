@@ -1,0 +1,11 @@
+{
+  "name": "Lightyear",
+  "description": "See your shares, funds and savings at Lightyear, an investment app in Europe.",
+  "publisher": "Lightyear",
+  "website": "https://lightyear.com/",
+  "url": "https://mcp.lightyear.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

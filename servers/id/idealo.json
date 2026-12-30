@@ -1,0 +1,13 @@
+{
+  "name": "idealo",
+  "description": "Search products and compare prices in six European countries on idealo.",
+  "publisher": "idealo",
+  "website": "https://idealo.com/",
+  "repository": "https://github.com/idealo/mcp-server-guide",
+  "url": "https://mcp.idealo.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "idealo MCP Server. Search products, compare prices and discover deals across 6 European markets with your AI assistant."
+}

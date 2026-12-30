@@ -1,0 +1,22 @@
+{
+  "name": "Monitorank",
+  "description": "Follow each day where your website and your rivals stand on Google, in Monitorank.",
+  "publisher": "Monitorank",
+  "website": "https://monitorank.com/",
+  "url": "https://mcp.monitorank.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Monitorank API key",
+      "hint": "In your Monitorank account, under API. Allow writing for the key if you want to add websites and keywords.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

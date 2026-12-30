@@ -1,0 +1,11 @@
+{
+  "name": "Maple EU",
+  "description": "Look into the traces, logs and metrics of your apps in Maple, for accounts in the EU.",
+  "publisher": "Maple",
+  "website": "https://maple.dev/",
+  "url": "https://api.eu.maple.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

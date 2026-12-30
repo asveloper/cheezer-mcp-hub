@@ -1,0 +1,13 @@
+{
+  "name": "Avalara Registrations and Licenses",
+  "description": "Handle tax registrations and business licenses with Avalara.",
+  "publisher": "Avalara",
+  "website": "https://developer.avalara.com/",
+  "repository": "https://github.com/avadev/mcp",
+  "url": "https://mcp.avalara.com/bl",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Avalara Tax Registrations and Business Licenses. Provides access to Avalara Tax Registration and Business Licenses APIs for filings and registrations"
+}

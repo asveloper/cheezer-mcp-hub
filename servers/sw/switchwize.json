@@ -1,0 +1,11 @@
+{
+  "name": "SwitchWize",
+  "description": "Twenty-four read-only US rate, savings-gap, Fed, card and CD tools with sources and freshness.",
+  "publisher": "SwitchWize",
+  "website": "https://www.switchwize.com/developers",
+  "repository": "https://github.com/switchwize/switchwize-mcp",
+  "url": "https://www.switchwize.com/api/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 1
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Xweather",
+  "description": "Get current, forecast and past weather, lightning and alerts from Xweather.",
+  "publisher": "Vaisala",
+  "website": "https://xweather.com/",
+  "url": "https://mcp.api.xweather.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Xweather client ID and secret",
+      "hint": "Both from your Xweather account, joined by an underscore: ID_SECRET.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Xweather Weather MCP. Hosted MCP server for Xweather weather data: conditions, forecasts, alerts, and more."
+}

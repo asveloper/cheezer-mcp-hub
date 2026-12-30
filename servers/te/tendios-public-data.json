@@ -1,0 +1,11 @@
+{
+  "name": "Tendios Public Data",
+  "description": "Look up public tenders, suppliers and public buyers in Europe without an account.",
+  "publisher": "Tendios",
+  "website": "https://tendios.com/",
+  "url": "https://growth-api.tendios.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Tendios Growth MCP. Public keyless MCP: search public tenders, suppliers and contracting authorities in Europe."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "StackWho",
+  "description": "Look up what software 680,000 companies run on their websites and who uses a given one.",
+  "publisher": "StackWho",
+  "website": "https://stackwho.com/api/",
+  "url": "https://stackwho.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "StackWho Tech Stacks. Tech stack knowledge base: which companies use a technology, and what any company is built with."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Recrutei",
+  "description": "Look up open jobs and candidates, add notes and tags in Recrutei, a hiring tool from Brazil.",
+  "publisher": "Recrutei",
+  "website": "https://recrutei.com.br/",
+  "url": "https://mcp.recrutei.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "recruiting, hiring, careers"
+}

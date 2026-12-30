@@ -1,0 +1,10 @@
+{
+  "name": "StarPlayer",
+  "description": "See the protected course videos you stream with StarPlayer, from South Korea. It only reads.",
+  "publisher": "StarPlayer",
+  "website": "https://starplayer.net/",
+  "url": "https://mcp.starplayer.net/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

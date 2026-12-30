@@ -1,0 +1,279 @@
+{
+  "name": "Freshdesk by effytech",
+  "description": "Read, write and answer the tickets of a Freshdesk help desk, and look up its contacts, companies and articles.",
+  "publisher": "effytech",
+  "repository": "https://github.com/effytech/freshdesk_mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "freshdesk_domain",
+      "label": "Freshdesk domain",
+      "hint": "Without https, such as example.freshdesk.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "FRESHDESK_DOMAIN"
+    },
+    {
+      "id": "freshdesk_api_key",
+      "label": "Freshdesk API key",
+      "hint": "In Freshdesk under Profile settings, View API key.",
+      "secret": true,
+      "in": "env",
+      "variable": "FRESHDESK_API_KEY"
+    }
+  ],
+  "stars": 70,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "freshdesk-mcp",
+      "version": "1.2.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "with": ["mcp<2"]
+    },
+    "command": "freshdesk-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 41955328
+  },
+  "tools": [
+    {
+      "name": "get_ticket_fields",
+      "description": "Get ticket fields from Freshdesk."
+    },
+    {
+      "name": "get_tickets",
+      "description": "Get tickets from Freshdesk with pagination support."
+    },
+    {
+      "name": "create_ticket",
+      "description": "Create a ticket in Freshdesk"
+    },
+    {
+      "name": "update_ticket",
+      "description": "Update a ticket in Freshdesk."
+    },
+    {
+      "name": "delete_ticket",
+      "description": "Delete a ticket in Freshdesk."
+    },
+    {
+      "name": "get_ticket",
+      "description": "Get a ticket in Freshdesk."
+    },
+    {
+      "name": "search_tickets",
+      "description": "Search for tickets in Freshdesk."
+    },
+    {
+      "name": "get_ticket_conversation",
+      "description": "Get a ticket conversation in Freshdesk."
+    },
+    {
+      "name": "create_ticket_reply",
+      "description": "Create a reply to a ticket in Freshdesk."
+    },
+    {
+      "name": "create_ticket_note",
+      "description": "Create a note for a ticket in Freshdesk."
+    },
+    {
+      "name": "update_ticket_conversation",
+      "description": "Update a conversation for a ticket in Freshdesk."
+    },
+    {
+      "name": "get_agents",
+      "description": "Get all agents in Freshdesk with pagination support."
+    },
+    {
+      "name": "list_contacts",
+      "description": "List all contacts in Freshdesk with pagination support."
+    },
+    {
+      "name": "get_contact",
+      "description": "Get a contact in Freshdesk."
+    },
+    {
+      "name": "search_contacts",
+      "description": "Search for contacts in Freshdesk."
+    },
+    {
+      "name": "update_contact",
+      "description": "Update a contact in Freshdesk."
+    },
+    {
+      "name": "list_canned_responses",
+      "description": "List all canned responses in Freshdesk."
+    },
+    {
+      "name": "list_canned_response_folders",
+      "description": "List all canned response folders in Freshdesk."
+    },
+    {
+      "name": "view_canned_response",
+      "description": "View a canned response in Freshdesk."
+    },
+    {
+      "name": "create_canned_response",
+      "description": "Create a canned response in Freshdesk."
+    },
+    {
+      "name": "update_canned_response",
+      "description": "Update a canned response in Freshdesk."
+    },
+    {
+      "name": "create_canned_response_folder",
+      "description": "Create a canned response folder in Freshdesk."
+    },
+    {
+      "name": "update_canned_response_folder",
+      "description": "Update a canned response folder in Freshdesk."
+    },
+    {
+      "name": "list_solution_articles",
+      "description": "List all solution articles in Freshdesk."
+    },
+    {
+      "name": "list_solution_folders",
+      "description": ""
+    },
+    {
+      "name": "list_solution_categories",
+      "description": "List all solution categories in Freshdesk."
+    },
+    {
+      "name": "view_solution_category",
+      "description": "View a solution category in Freshdesk."
+    },
+    {
+      "name": "create_solution_category",
+      "description": "Create a solution category in Freshdesk."
+    },
+    {
+      "name": "update_solution_category",
+      "description": "Update a solution category in Freshdesk."
+    },
+    {
+      "name": "create_solution_category_folder",
+      "description": "Create a solution category folder in Freshdesk."
+    },
+    {
+      "name": "view_solution_category_folder",
+      "description": "View a solution category folder in Freshdesk."
+    },
+    {
+      "name": "update_solution_category_folder",
+      "description": "Update a solution category folder in Freshdesk."
+    },
+    {
+      "name": "create_solution_article",
+      "description": "Create a solution article in Freshdesk."
+    },
+    {
+      "name": "view_solution_article",
+      "description": "View a solution article in Freshdesk."
+    },
+    {
+      "name": "update_solution_article",
+      "description": "Update a solution article in Freshdesk."
+    },
+    {
+      "name": "view_agent",
+      "description": "View an agent in Freshdesk."
+    },
+    {
+      "name": "create_agent",
+      "description": "Create an agent in Freshdesk."
+    },
+    {
+      "name": "update_agent",
+      "description": "Update an agent in Freshdesk."
+    },
+    {
+      "name": "search_agents",
+      "description": "Search for agents in Freshdesk."
+    },
+    {
+      "name": "list_groups",
+      "description": "List all groups in Freshdesk."
+    },
+    {
+      "name": "create_group",
+      "description": "Create a group in Freshdesk."
+    },
+    {
+      "name": "view_group",
+      "description": "View a group in Freshdesk."
+    },
+    {
+      "name": "create_ticket_field",
+      "description": "Create a ticket field in Freshdesk."
+    },
+    {
+      "name": "view_ticket_field",
+      "description": "View a ticket field in Freshdesk."
+    },
+    {
+      "name": "update_ticket_field",
+      "description": "Update a ticket field in Freshdesk."
+    },
+    {
+      "name": "update_group",
+      "description": "Update a group in Freshdesk."
+    },
+    {
+      "name": "list_contact_fields",
+      "description": "List all contact fields in Freshdesk."
+    },
+    {
+      "name": "view_contact_field",
+      "description": "View a contact field in Freshdesk."
+    },
+    {
+      "name": "create_contact_field",
+      "description": "Create a contact field in Freshdesk."
+    },
+    {
+      "name": "update_contact_field",
+      "description": "Update a contact field in Freshdesk."
+    },
+    {
+      "name": "get_field_properties",
+      "description": "Get properties of a specific field by name."
+    },
+    {
+      "name": "list_companies",
+      "description": "List all companies in Freshdesk with pagination support."
+    },
+    {
+      "name": "view_company",
+      "description": "Get a company in Freshdesk."
+    },
+    {
+      "name": "search_companies",
+      "description": "Search for companies in Freshdesk."
+    },
+    {
+      "name": "find_company_by_name",
+      "description": "Find a company by name in Freshdesk."
+    },
+    {
+      "name": "list_company_fields",
+      "description": "List all company fields in Freshdesk."
+    },
+    {
+      "name": "view_ticket_summary",
+      "description": "Get the summary of a ticket in Freshdesk."
+    },
+    {
+      "name": "update_ticket_summary",
+      "description": "Update the summary of a ticket in Freshdesk."
+    },
+    {
+      "name": "delete_ticket_summary",
+      "description": "Delete the summary of a ticket in Freshdesk."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FinancialFilings",
+  "description": "Filings and XBRL financials for listed companies worldwide: official filings, as published.",
+  "publisher": "financial-reports",
+  "website": "https://financialfilings.com/",
+  "repository": "https://github.com/financial-reports/financial-reports-mcp-server",
+  "url": "https://mcp.financialfilings.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 2
+}

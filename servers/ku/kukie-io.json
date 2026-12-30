@@ -1,0 +1,11 @@
+{
+  "name": "Kukie.io",
+  "description": "Read and change the cookie banners of your websites in Kukie.io and start scans.",
+  "publisher": "Kukie.io",
+  "website": "https://kukie.io/",
+  "url": "https://app.kukie.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kukie.io. Read your Kukie.io sites, make previewed changes to banners and settings, and start scans."
+}

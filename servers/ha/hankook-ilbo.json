@@ -1,0 +1,13 @@
+{
+  "name": "Hankook Ilbo",
+  "description": "Read headlines, sections and the most read news of the Korean daily Hankook Ilbo.",
+  "publisher": "Hankook Ilbo",
+  "website": "https://www.hankookilbo.com/",
+  "repository": "https://github.com/hkilbo/hankookilbo-mcp",
+  "url": "https://mcp.hankookilbo.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "한국일보 뉴스 (Hankookilbo). Hankookilbo (Korean daily) news metadata: titles, dates, sections, bylines, links, and excerpts."
+}

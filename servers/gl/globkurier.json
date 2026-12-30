@@ -1,0 +1,13 @@
+{
+  "name": "GlobKurier",
+  "description": "Track parcels and compare shipping services with the Polish GlobKurier.",
+  "publisher": "GlobKurier",
+  "website": "https://globkurier.pl/",
+  "repository": "https://github.com/GlobKurier-pl/mcp-server",
+  "url": "https://mcp.globkurier.pl/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "GlobKurier Shipping MCP. Track shipments and search shipping products (DPD, InPost, DHL, FedEx, UPS, GLS) via GlobKurier API."
+}

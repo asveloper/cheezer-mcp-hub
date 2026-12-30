@@ -1,0 +1,23 @@
+{
+  "name": "BizIQ",
+  "description": "Check a Russian company or sole trader before a deal: who owns it, its money, debts and risks.",
+  "publisher": "BizIQ",
+  "website": "https://biziq.ru/",
+  "url": "https://mcp.biziq.ru/?lang=en",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BizIQ API key",
+      "hint": "Personal key from biziq.ru/me raises the daily call norm. Works without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "BizIQ — Russian company registry. Russian companies and sole traders (EGRUL/EGRIP): owners, finances, debts, risk grade, trademarks."
+}

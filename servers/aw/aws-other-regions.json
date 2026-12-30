@@ -1,0 +1,20 @@
+{
+  "name": "AWS (other regions)",
+  "description": "Call AWS APIs, run scripts and read AWS documentation through the AWS server in a region near you.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/products/developer-tools/agent-toolkit-for-aws",
+  "url": "https://aws-mcp.{region}.api.aws/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "AWS region",
+      "hint": "Such as eu-central-1, eu-west-1, eu-west-2, us-west-2, ap-northeast-1, ap-southeast-1 or ap-southeast-2.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 7
+}

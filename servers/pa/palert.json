@@ -1,0 +1,10 @@
+{
+  "name": "Palert",
+  "description": "Follow prices of goods at Ozon, Wildberries and Yandex Market in Russia and see their history.",
+  "publisher": "Palert",
+  "website": "https://palert.ru/",
+  "url": "https://mcp.palert.ru/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Nomas Research",
+  "description": "Look up what U.S. companies told the SEC, already sorted: news, planned insider sales, new funding.",
+  "publisher": "Nomas Research",
+  "website": "https://nomas.fyi/",
+  "repository": "https://github.com/carterchencc/nomas_mcp",
+  "url": "https://mcp.nomas.fyi/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nomas Research. Parsed SEC events by CIK/CUSIP: 8-K items, Form 144, Form D, FTD. Not EDGAR HTML."
+}

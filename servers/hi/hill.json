@@ -1,0 +1,11 @@
+{
+  "name": "Hill",
+  "description": "See your account and the market for shares of companies before they go public, on Hill. It only reads.",
+  "publisher": "Hill",
+  "website": "https://hill.com/",
+  "url": "https://mcp.hill.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

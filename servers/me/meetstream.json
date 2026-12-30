@@ -1,0 +1,11 @@
+{
+  "name": "MeetStream",
+  "description": "Bots for Zoom, Google Meet and Teams calls: recordings, live transcripts, chat and voice agents.",
+  "publisher": "MeetStream",
+  "website": "https://docs.meetstream.ai/",
+  "repository": "https://github.com/meetstream-ai/meetstream-plugin",
+  "url": "https://mcp.meetstream.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

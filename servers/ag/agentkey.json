@@ -1,0 +1,11 @@
+{
+  "name": "AgentKey",
+  "description": "Read live web, social, finance, shopping, business, weather and map data through one account.",
+  "publisher": "Chainbase Labs",
+  "repository": "https://github.com/chainbase-labs/Agentkey",
+  "url": "https://api.agentkey.app/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 697
+}

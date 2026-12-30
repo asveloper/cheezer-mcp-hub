@@ -1,0 +1,23 @@
+{
+  "name": "LaunchQA",
+  "description": "Read what LaunchQA found when it tested your website and work through the fixes.",
+  "publisher": "LaunchQA",
+  "website": "https://launchqa.io/",
+  "repository": "https://github.com/davonwil3/launchqa-mcp",
+  "url": "https://launchqa.io/api/v1/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LaunchQA API key",
+      "hint": "Token created by a LaunchQA workspace owner or admin in Settings, under Integrations. Tokens expire after 30 days.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LaunchQA. Read LaunchQA website QA findings and work on approved fixes from your AI coding tool."
+}

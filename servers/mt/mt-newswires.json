@@ -1,0 +1,11 @@
+{
+  "name": "MT Newswires",
+  "description": "Read financial news from around the world as MT Newswires publishes it.",
+  "publisher": "MT Newswires",
+  "website": "https://www.mtnewswires.com/",
+  "url": "https://mcp.mtnewswires.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

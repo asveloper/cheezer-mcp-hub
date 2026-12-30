@@ -1,0 +1,12 @@
+{
+  "name": "TripMemo",
+  "description": "Choose a cover for a photo book of your trip, then add your pictures and order it.",
+  "publisher": "TripMemo",
+  "website": "https://tripmemo.app/ai",
+  "repository": "https://github.com/tripmemoapp/tripmemo-mcp",
+  "url": "https://tripmemo.app/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TripMemo photo books. Choose a travel photo book cover in chat, then add your photos and order on TripMemo."
+}

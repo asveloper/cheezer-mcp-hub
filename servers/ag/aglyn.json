@@ -1,0 +1,23 @@
+{
+  "name": "Aglyn",
+  "description": "Work in your Aglyn workspace: sites, content, contacts, orders, forms, bookings and media.",
+  "publisher": "Aglyn",
+  "website": "https://aglyn.com/",
+  "repository": "https://github.com/aglyn/aglyn-mcp",
+  "url": "https://app.aglyn.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "An API key, instead of signing in. Leave it out and the client is asked to sign in.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

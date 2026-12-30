@@ -1,0 +1,10 @@
+{
+  "name": "WealthAgent",
+  "description": "Explore saved Canadian retirement plans, compare scenarios and review projected cash flow. Read-only preview. Customer connections are unavailable.",
+  "publisher": "WealthAgent",
+  "repository": "https://github.com/WealthAgent/wealthagent-plugin-gemini",
+  "url": "https://mcp.wealthagent.ca",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

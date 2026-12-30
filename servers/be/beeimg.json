@@ -1,0 +1,11 @@
+{
+  "name": "BeeIMG",
+  "description": "Upload and manage pictures and albums on the image host BeeIMG.",
+  "publisher": "BeeIMG",
+  "website": "https://beeimg.com/",
+  "url": "https://beeimg.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BeeIMG Image Hosting. Upload, delete, and manage images on BeeIMG with albums, folders, privacy controls, and API access."
+}

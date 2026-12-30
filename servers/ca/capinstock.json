@@ -1,0 +1,10 @@
+{
+  "name": "CapinStock",
+  "description": "See how much money lies in your stock and what to order next in CapinStock.",
+  "publisher": "CapinStock",
+  "website": "https://capinstock.com/",
+  "url": "https://mcp.capinstock.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Pixelbolt",
+  "description": "Draw and animate pixel art from recipes, see every frame and get a link to download it.",
+  "publisher": "skulitom",
+  "repository": "https://github.com/skulitom/Pixelbolt",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 209,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "skulitom/Pixelbolt",
+      "commit": "0732aac39b9f4f4ae3b081b96bc5b28b5c607d2b",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["bin/pixelbolt.js", "mcp", "--no-skill"],
+    "env": {},
+    "lives": false,
+    "bytes": 42799104
+  },
+  "tools": [
+    {
+      "name": "pixel_help",
+      "title": "Pixelbolt guide and schema",
+      "description": "Quick start or topic: guide, workflow, craft, draw, schema, example, stack, poses, scenes, autotile, fx, fluid, wave, crystal, powder, bodies, normals, presets, preset. Search with presets and find…"
+    },
+    {
+      "name": "pixel_validate",
+      "title": "Validate a pixel art recipe",
+      "description": "Check a pixel art recipe for mistakes before inspecting or exporting it. Returns its revision id, size, frame timing, animations and clipping, without images or files."
+    },
+    {
+      "name": "pixel_inspect",
+      "title": "Inspect pixel art frames",
+      "description": "Review a PNG contact sheet with frame names and durations. Select frames or one animation in playback order. Use grid for exact pixels, region to zoom and view: walks for moving seams and crossings…"
+    },
+    {
+      "name": "pixel_patch",
+      "title": "Patch pixel art",
+      "description": "Fix or tweak pixel art (one pixel, a colour, a frame or its timing) without redrawing it. Pass revision or project plus changes applied in order, such as {\"set\": \"frames[blink].duration\", \"value\"…"
+    },
+    {
+      "name": "pixel_render",
+      "title": "Export pixel art files",
+      "description": "Export game files, contact sheet and checks from project, revision, preset or fromPng. Use saveAs for paths."
+    },
+    {
+      "name": "pixel_compile",
+      "title": "Compile poses, tilesets, effects or fluids",
+      "description": "Compile a source or preset into an editable recipe revision and contact sheet. Source formats cover sprite stacks, poses and strokes, unlit scenes, autotiles, particles and spells, fluids (smoke…"
+    },
+    {
+      "name": "pixel_scene",
+      "title": "Compose a pixel art scene",
+      "description": "Compose a pixelforge-scene and return its preview, placements, lights and warnings. Assets may be inline recipes, files under the server root or {\"revision\": id}. Export a replayable bundle, a…"
+    },
+    {
+      "name": "pixel_import",
+      "title": "Import a PNG as a recipe",
+      "description": "Import a native-resolution PNG or sprite sheet into an editable recipe revision. Supports RGB, RGBA, greyscale and indexed PNGs up to 8 bits per channel. A cutout also returns a pose sourceRevision…"
+    }
+  ]
+}

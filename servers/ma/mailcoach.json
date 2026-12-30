@@ -1,0 +1,12 @@
+{
+  "name": "Mailcoach",
+  "description": "Read email lists, campaigns and templates in Mailcoach and draft new ones.",
+  "publisher": "Spatie",
+  "website": "https://www.mailcoach.app/",
+  "url": "https://mcp.mailcoach.app",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Mailcoach. Read Mailcoach lists, campaigns and templates; optionally draft campaigns and templates."
+}

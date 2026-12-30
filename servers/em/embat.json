@@ -1,0 +1,11 @@
+{
+  "name": "Embat",
+  "description": "Ask about your company's cash, debt, payments and accounting in Embat.",
+  "publisher": "Embat",
+  "website": "https://www.embat.io/",
+  "url": "https://tellme.embat.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

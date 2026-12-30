@@ -1,0 +1,11 @@
+{
+  "name": "DropTrack",
+  "description": "Analyze music tracks, find submission opportunities, and plan promotion with your DropTrack account.",
+  "publisher": "DropTrack",
+  "website": "https://www.droptrack.com/",
+  "repository": "https://github.com/droptrack/droptrack-ai-integrations",
+  "url": "https://mcp.droptrack.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

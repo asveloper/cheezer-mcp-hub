@@ -1,0 +1,25 @@
+{
+  "name": "TronSave",
+  "description": "Rent energy and bandwidth for cheaper transfers on the TRON network, or offer yours.",
+  "publisher": "TronSave",
+  "website": "https://docs.tronsave.io/",
+  "repository": "https://github.com/tronsave/tronsave-mcp",
+  "url": "https://mcp.tronsave.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TronSave API key",
+      "hint": "ApiKey unlocks internal-balance tools. Without it, public tools work and the agent can log in with tronsave_login.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TronSave. Buy, sell and extend TRON Energy/Bandwidth on the TronSave market. Quotes need no login."
+}

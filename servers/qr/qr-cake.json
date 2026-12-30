@@ -1,0 +1,12 @@
+{
+  "name": "QR Cake",
+  "description": "Make QR codes in your own style in QR Cake, change their target and see how often they are used.",
+  "publisher": "QR Cake",
+  "website": "https://qrcake.com/",
+  "repository": "https://github.com/scriptedtools/qrcake-mcp",
+  "url": "https://api.qrcake.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QR Cake. Create, update, restyle and track the dynamic QR codes in your QR Cake account."
+}

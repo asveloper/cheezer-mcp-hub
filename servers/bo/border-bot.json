@@ -1,0 +1,10 @@
+{
+  "name": "border.bot",
+  "description": "Find customs codes for your products and work out duties and taxes with border.bot.",
+  "publisher": "border.bot",
+  "website": "https://border.bot/",
+  "url": "https://mcp.border.bot/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

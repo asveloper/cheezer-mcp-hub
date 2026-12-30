@@ -1,0 +1,12 @@
+{
+  "name": "BestRobotMower",
+  "description": "Compare robot lawn mowers by price and garden size and find the one that fits yours.",
+  "publisher": "BestRobotMower",
+  "website": "https://bestrobotmower.co/dataset",
+  "repository": "https://github.com/yumaheymans/bestrobotmower-mcp",
+  "url": "https://bestrobotmower.co/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Robot lawn mower dataset from BestRobotMower.co: specs, prices, 0-5 scores, buying recommendations."
+}

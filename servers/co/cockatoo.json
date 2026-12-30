@@ -1,0 +1,11 @@
+{
+  "name": "Cockatoo",
+  "description": "Create, edit and publish hosted business websites with owner-approved access.",
+  "publisher": "louisblythe",
+  "website": "https://cockatoo.com.au/agents/",
+  "repository": "https://github.com/louisblythe/cockatoo-mcp",
+  "url": "https://app.cockatoo.com.au/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

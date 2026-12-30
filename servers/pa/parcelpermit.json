@@ -1,0 +1,12 @@
+{
+  "name": "ParcelPermit",
+  "description": "Look up building permits, zoning and the past work of contractors in 20 U.S. cities.",
+  "publisher": "ParcelPermit",
+  "website": "https://parcelpermit.com/",
+  "repository": "https://github.com/StoicEnso/parcelpermit-mcp",
+  "url": "https://parcelpermit.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ParcelPermit. Free zero-auth US building permit remote MCP server across 20 US metros: permits & zoning data."
+}

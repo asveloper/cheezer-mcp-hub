@@ -1,0 +1,10 @@
+{
+  "name": "Pepys Transcribe",
+  "description": "Transcribe audio & video: diarization, timed SRT/VTT, podcasts, paste-a-link, whole-feed batch.",
+  "publisher": "ankurmans",
+  "repository": "https://github.com/ankurmans/pepys-mcp",
+  "url": "https://pepys.co/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 1
+}

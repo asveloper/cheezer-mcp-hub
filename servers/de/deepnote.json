@@ -1,0 +1,11 @@
+{
+  "name": "Deepnote",
+  "description": "Work with the notebooks and data projects of your Deepnote workspace.",
+  "publisher": "Deepnote",
+  "website": "https://deepnote.com/",
+  "url": "https://deepnote.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

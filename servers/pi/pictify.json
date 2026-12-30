@@ -1,0 +1,11 @@
+{
+  "name": "Pictify",
+  "description": "Fill templates with your data to make images, PDFs, GIFs and videos in Pictify.",
+  "publisher": "Pictify",
+  "website": "https://pictify.io/",
+  "url": "https://mcp.pictify.io/",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Generate images, GIFs, videos, and PDFs from HTML, URLs, or templates — from your AI agent."
+}

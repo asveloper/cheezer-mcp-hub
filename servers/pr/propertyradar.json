@@ -1,0 +1,11 @@
+{
+  "name": "PropertyRadar",
+  "description": "Find homes and land in the U.S. whose owners may want to sell, in PropertyRadar.",
+  "publisher": "PropertyRadar",
+  "website": "https://propertyradar.com/",
+  "url": "https://mcp.propertyradar.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

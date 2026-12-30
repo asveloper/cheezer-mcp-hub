@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Chess Review",
+  "description": "Chess game review with Stockfish: the turning points, the stronger moves and a page to print.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/stockfish/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 2
+}

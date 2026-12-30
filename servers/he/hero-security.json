@@ -1,0 +1,10 @@
+{
+  "name": "Hero Security",
+  "description": "See which outside companies can reach your systems and how risky that is, in Hero Security.",
+  "publisher": "Hero Security",
+  "website": "https://herosecurity.ai/",
+  "url": "https://api.herosecurity.ai/stable/mcp/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

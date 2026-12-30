@@ -1,0 +1,11 @@
+{
+  "name": "CoinJar",
+  "description": "See your coins and their prices at the crypto exchange CoinJar.",
+  "publisher": "CoinJar",
+  "website": "https://coinjar.com/",
+  "url": "https://mcp.coinjar.com/",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

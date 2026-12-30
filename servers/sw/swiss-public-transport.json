@@ -1,0 +1,12 @@
+{
+  "name": "Swiss Public Transport",
+  "description": "Look up stations, connections and live departures of Swiss public transport.",
+  "publisher": "Opendata.ch",
+  "website": "https://transport.opendata.ch/",
+  "url": "https://transport.opendata.ch/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Swiss public transport. Stations, connections and departures of Swiss public transport, with real-time delays."
+}

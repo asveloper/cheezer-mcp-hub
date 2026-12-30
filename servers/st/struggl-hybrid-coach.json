@@ -1,0 +1,23 @@
+{
+  "name": "STRUGGL Hybrid Coach",
+  "description": "Zero-LLM-Math sports science calculators (Hyrox, 1RM/RPE, Zone 2, MEV/MRV) & workout ledger.",
+  "publisher": "Kubyer",
+  "website": "https://struggl.singandclap.com/connect",
+  "repository": "https://github.com/Kubyer/struggl-mcp",
+  "url": "https://struggl.singandclap.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "For all 7 public science calculators token from struggl.singandclap.com/connect for personal ledger sync.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

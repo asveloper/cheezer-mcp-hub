@@ -1,0 +1,11 @@
+{
+  "name": "Winquill",
+  "description": "Find public tenders in the UK, U.S., Canada and EU and prepare your offers in Winquill.",
+  "publisher": "Eshmere",
+  "website": "https://winquill.com/",
+  "url": "https://mcp.tenda.eshmere.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Winquill. Public tenders and contract awards in the UK, US, Canada and EU, and help preparing bids."
+}

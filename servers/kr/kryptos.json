@@ -1,0 +1,13 @@
+{
+  "name": "Kryptos",
+  "description": "See all your coins and moves in one place and get the figures for your crypto taxes from Kryptos.",
+  "publisher": "Kryptos",
+  "website": "https://kryptos.io/",
+  "repository": "https://github.com/Kryptoskatt/ai-plugin",
+  "url": "https://mcp.kryptos.io/",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Kryptos. Kryptos crypto portfolio, transaction, tax and accounting tools and reconciliation."
+}

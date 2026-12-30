@@ -1,0 +1,11 @@
+{
+  "name": "NodeRings",
+  "description": "Search hosting plans and manage VMs, DNS and GeoDNS on the NodeRings marketplace.",
+  "publisher": "NodeRings",
+  "website": "https://noderings.com/",
+  "repository": "https://github.com/noderings/mcp",
+  "url": "https://mcp.noderings.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

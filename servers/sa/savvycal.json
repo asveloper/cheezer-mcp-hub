@@ -1,0 +1,11 @@
+{
+  "name": "SavvyCal",
+  "description": "Manage your scheduling links and the meetings booked through them in SavvyCal.",
+  "publisher": "SavvyCal",
+  "website": "https://savvycal.com/",
+  "url": "https://savvycal.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

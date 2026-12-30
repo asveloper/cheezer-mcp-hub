@@ -1,0 +1,23 @@
+{
+  "name": "Pseo Keyword Checker",
+  "description": "Rewrite English product descriptions and preserve the exact keywords in your SEO brief.",
+  "publisher": "syntropicsignal-ai",
+  "repository": "https://github.com/syntropicsignal-ai/pseo-keyword-checker",
+  "url": "https://rewrite.vectorlens.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "pseo_rewrite_token",
+      "label": "p SEO Rewrite access token",
+      "hint": "Enter the pilot token issued for your registered pSEO Rewrite account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["rewrite_seo_copy", "preview_rewrite"]
+}

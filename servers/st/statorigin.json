@@ -1,0 +1,12 @@
+{
+  "name": "StatOrigin",
+  "description": "Find statistics about 40 industries, each with its source and the quote.",
+  "publisher": "StatOrigin",
+  "website": "https://statorigin.org/",
+  "repository": "https://github.com/SudoAI-App/StatOrigin",
+  "url": "https://statorigin.org/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "StatOrigin. Sourced industry statistics. Read-only."
+}

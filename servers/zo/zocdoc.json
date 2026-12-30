@@ -1,0 +1,11 @@
+{
+  "name": "Zocdoc",
+  "description": "Find doctors in the U.S. who take your insurance, read reviews and book.",
+  "publisher": "Zocdoc",
+  "website": "https://www.zocdoc.com/",
+  "url": "https://api-developer.zocdoc.com/mcp/v2",
+  "category": "lifestyle",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,13 @@
+{
+  "name": "foriio",
+  "description": "Find Japanese creators, publish your works and manage jobs on foriio.",
+  "publisher": "foriio",
+  "website": "https://www.foriio.com/",
+  "repository": "https://github.com/foriio/foriio-unified",
+  "url": "https://mcp.foriio.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "foriio. Official foriio MCP server — search creators, publish works, inspect analytics, and manage jobs."
+}

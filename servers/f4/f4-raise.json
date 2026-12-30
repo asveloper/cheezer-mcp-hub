@@ -1,0 +1,12 @@
+{
+  "name": "F4 Raise",
+  "description": "Find venture capital firms that fit your startup, with companies they have backed.",
+  "publisher": "F4",
+  "website": "https://f4.fund/raise/assistant",
+  "url": "https://app.f4.fund/api/public/raise/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "F4 Raise. Ranks VC firms for a startup from a short description, with similar companies each firm backed."
+}

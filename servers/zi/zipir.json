@@ -1,0 +1,10 @@
+{
+  "name": "Zipir",
+  "description": "Turn documents into source-cited video lessons for safety, procedure and training teams.",
+  "publisher": "Bitcomethub",
+  "repository": "https://github.com/Bitcomethub/zipir-gemini-extension",
+  "url": "https://api.zipirapp.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

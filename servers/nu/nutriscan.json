@@ -1,0 +1,24 @@
+{
+  "name": "NutriScan",
+  "description": "Get calories and nutrients from a photo of a meal, a pack label or the name of a food.",
+  "publisher": "NutriScan",
+  "website": "https://nutriscan.app/",
+  "repository": "https://github.com/NutriScan-App/food-recognition-nutrition-api",
+  "url": "https://platform-api.nutriscan.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "NutriScan API key",
+      "hint": "Your NutriScan API key as a token. Get a free test key at platform.nutriscan.app.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "NutriScan. Nutrition from a meal photo, a pack label or text, plus food search by name with stable ids."
+}

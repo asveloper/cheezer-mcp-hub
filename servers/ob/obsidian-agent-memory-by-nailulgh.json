@@ -1,0 +1,67 @@
+{
+  "name": "Obsidian Agent Memory by nailulgh",
+  "description": "Long-term memory for several agents, kept as Obsidian notes in Markdown.",
+  "publisher": "nailulgh",
+  "repository": "https://github.com/nailulgh/obsidian-agent-memory",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 3,
+  "excludeTools": ["vault_search", "vault_read", "vault_list", "vault_capture"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "nailulgh/obsidian-agent-memory",
+      "commit": "238fb5dd7f6e1b07e381b0d2b5f1ce405785753e",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "python3",
+    "args": ["-m", "obsidian_mem.mcp_server"],
+    "env": {
+      "PYTHONPATH": "{code}/src",
+      "OBSIDIAN_MEMORY_DIR": "{home}/memory"
+    },
+    "lives": false,
+    "bytes": 733184
+  },
+  "tools": [
+    {
+      "name": "memory_status",
+      "description": "Show Obsidian memory vault path, device identity, conflict counts, active/archived counts, and index location."
+    },
+    {
+      "name": "memory_router",
+      "description": "Read [RUNTIME CONTEXT] + 00_MEMORY_ROUTER.md (compact Map of Content). Always call this first before loading project notes."
+    },
+    {
+      "name": "memory_search",
+      "description": "Search active Obsidian AI memory zones using zone-separated SQLite FTS5 BM25 ranking (excludes Session History & superseded decisions by default)."
+    },
+    {
+      "name": "memory_read",
+      "description": "Read a specific memory note with [RUNTIME CONTEXT], head_events, and conflict metadata."
+    },
+    {
+      "name": "memory_save",
+      "description": "Save or update a memory note via v3.0 single-writer causal event log with HLC ordering, device/agent provenance, partial-update preservation, and bi-temporal decision lifecycle."
+    },
+    {
+      "name": "memory_resolve",
+      "description": "Resolve an N-way unresolved multi-device conflict by merging all concurrent DAG heads into one authoritative global state."
+    },
+    {
+      "name": "memory_archive",
+      "description": "Move a completed/stale memory note into 05_Archive/ via causal event and refresh 00_MEMORY_ROUTER.md."
+    },
+    {
+      "name": "memory_drafts",
+      "description": "List isolated voice/transcript drafts pending review, or read a specific draft by draft_id."
+    },
+    {
+      "name": "memory_promote_draft",
+      "description": "Promote a reviewed isolated voice/transcript draft into active memory (source=user)."
+    }
+  ]
+}

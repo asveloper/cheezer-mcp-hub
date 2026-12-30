@@ -1,0 +1,11 @@
+{
+  "name": "Cobrain",
+  "description": "Shared Markdown memory. OAuth, no API keys.",
+  "publisher": "Overpress-Media",
+  "website": "https://cobrain.space/",
+  "repository": "https://github.com/Overpress-Media/cobrain-plugin",
+  "url": "https://cobrain.space/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 3
+}

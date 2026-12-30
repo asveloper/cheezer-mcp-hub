@@ -1,0 +1,25 @@
+{
+  "name": "Drex",
+  "description": "Let Drex, a model by Nace, answer questions of yes or no, choice and rating for your app.",
+  "publisher": "Nace AI",
+  "website": "https://nace.ai/",
+  "repository": "https://github.com/nace-ai/drex-gemini-cli",
+  "url": "https://console.nace.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Drex API key",
+      "hint": "At console.nace.ai, under API Keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "stars": 1
+}

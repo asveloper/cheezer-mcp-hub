@@ -1,0 +1,22 @@
+{
+  "name": "Rapid Indexer",
+  "description": "Send new pages and backlinks to Googlebot fast, then check which URLs Google has indexed.",
+  "publisher": "rollounden",
+  "website": "https://rapid-indexer.com/",
+  "repository": "https://github.com/rollounden/rapid-indexer-mcp",
+  "url": "https://mcp.rapid-indexer.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "rapid_indexer_api_key",
+      "label": "Rapid indexer API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

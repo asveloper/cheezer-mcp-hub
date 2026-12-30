@@ -1,0 +1,10 @@
+{
+  "name": "PayTraq",
+  "description": "Look after the invoices, accounts and stock of your company in PayTraq.",
+  "publisher": "PayTraq",
+  "website": "https://paytraq.com/",
+  "url": "https://mcp.paytraq.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

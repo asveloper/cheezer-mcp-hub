@@ -1,0 +1,12 @@
+{
+  "name": "CompanyEnrich",
+  "description": "Look up firms and who works there, see which others are like them and how to write to them.",
+  "publisher": "CompanyEnrich",
+  "website": "https://companyenrich.com/",
+  "repository": "https://github.com/CompanyEnrich/mcp-server",
+  "url": "https://mcp.companyenrich.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CompanyEnrich. B2B company and people data: enrich, search, find similar companies, and get work emails."
+}

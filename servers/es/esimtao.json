@@ -1,0 +1,11 @@
+{
+  "name": "EsimTao",
+  "description": "Calculate travel data needs, check phone eSIM hardware & compare fair GB prices globally.",
+  "publisher": "AbigailDavised",
+  "website": "https://esimtao.com/",
+  "repository": "https://github.com/AbigailDavised/esimtao-mcp",
+  "url": "https://esimtao.com/api/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

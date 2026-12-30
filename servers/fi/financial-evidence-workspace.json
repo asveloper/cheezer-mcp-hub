@@ -1,0 +1,21 @@
+{
+  "name": "Financial Evidence Workspace",
+  "description": "Read-only cited financial datasets, bounded research queries and source diagnostics.",
+  "publisher": "beepboop2025",
+  "repository": "https://github.com/beepboop2025/financial-evidence-skills",
+  "url": "https://agents.seiche.info/products/financial-evidence/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 1,
+  "includeTools": [
+    "financial_evidence_workflow",
+    "financial_evidence_datasets",
+    "financial_evidence_funding_review",
+    "financial_evidence_query",
+    "financial_evidence_sources",
+    "financial_evidence_route",
+    "financial_evidence_packet",
+    "financial_evidence_agent_query",
+    "financial_evidence_review"
+  ]
+}

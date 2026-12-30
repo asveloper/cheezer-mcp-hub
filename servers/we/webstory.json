@@ -1,0 +1,11 @@
+{
+  "name": "Webstory",
+  "description": "Build and edit Webstory story drafts, share reels, and read numbers, comments, chats and orders.",
+  "publisher": "Webstory",
+  "website": "https://docs.webstoryapp.com/agents",
+  "repository": "https://github.com/WebStory-App/webstory-mcp",
+  "url": "https://webstoryapp.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

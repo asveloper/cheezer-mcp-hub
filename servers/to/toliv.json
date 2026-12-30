@@ -1,0 +1,10 @@
+{
+  "name": "Toliv",
+  "description": "Look after your events and their tickets in Chile on Toliv.",
+  "publisher": "Toliv",
+  "website": "https://toliv.com/",
+  "url": "https://mcp.toliv.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

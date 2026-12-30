@@ -1,0 +1,11 @@
+{
+  "name": "Whautomate",
+  "description": "Look after customers who write on WhatsApp and other chats, and their bookings, in Whautomate.",
+  "publisher": "Whautomate",
+  "website": "https://whautomate.com/",
+  "url": "https://mcp.whautomate.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

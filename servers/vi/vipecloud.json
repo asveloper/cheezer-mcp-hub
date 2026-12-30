@@ -1,0 +1,10 @@
+{
+  "name": "VipeCloud",
+  "description": "Work with leads and messages of your franchise in the CRM VipeCloud.",
+  "publisher": "VipeCloud",
+  "website": "https://vipecloud.com/",
+  "url": "https://prod-mcp.vipecloud.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

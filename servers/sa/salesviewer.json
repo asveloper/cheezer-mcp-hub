@@ -1,0 +1,11 @@
+{
+  "name": "SalesViewer",
+  "description": "See which companies visit your website with SalesViewer. It only reads.",
+  "publisher": "SalesViewer",
+  "website": "https://salesviewer.com/",
+  "url": "https://mcp.salesviewer.com/",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

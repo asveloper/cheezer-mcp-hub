@@ -1,0 +1,13 @@
+{
+  "name": "RevScope",
+  "description": "See which visitors and campaigns bring your website money in RevScope.",
+  "publisher": "RevScope",
+  "website": "https://revscope.co/docs/ai/",
+  "repository": "https://github.com/eloff/revscope",
+  "url": "https://api.revscope.co/v2/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "RevScope. Query web traffic and revenue attribution analytics with Google and Stripe integrations"
+}

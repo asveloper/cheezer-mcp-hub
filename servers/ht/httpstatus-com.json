@@ -1,0 +1,11 @@
+{
+  "name": "HttpStatus.com",
+  "description": "Test web addresses, stand in for an API and check headers and DNS with HttpStatus.com.",
+  "publisher": "HttpStatus.com",
+  "website": "https://httpstatus.com/",
+  "url": "https://mcp.httpstatus.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AI-callable tools for API mocking, testing, monitoring, security, and automation."
+}

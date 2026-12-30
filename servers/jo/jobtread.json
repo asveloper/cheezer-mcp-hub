@@ -1,0 +1,12 @@
+{
+  "name": "JobTread",
+  "description": "Keep track of the estimates, costs and tasks of your building projects in JobTread.",
+  "publisher": "JobTread",
+  "website": "https://jobtread.com/",
+  "url": "https://api.jobtread.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "project management, to-do lists, todo"
+}

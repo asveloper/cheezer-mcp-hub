@@ -1,0 +1,11 @@
+{
+  "name": "CallRevu",
+  "description": "See reports on the phone calls of your car dealership in CallRevu.",
+  "publisher": "CallRevu",
+  "website": "https://callrevu.com/",
+  "url": "https://mcp.callrevu.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

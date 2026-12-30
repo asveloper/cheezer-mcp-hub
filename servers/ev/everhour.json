@@ -1,0 +1,12 @@
+{
+  "name": "Everhour",
+  "description": "Track time on tasks and see the budgets and reports of your projects in Everhour.",
+  "publisher": "Everhour",
+  "website": "https://everhour.com/",
+  "url": "https://api.everhour.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "project management, to-do lists, todo"
+}

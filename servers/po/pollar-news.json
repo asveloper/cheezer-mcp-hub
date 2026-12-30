@@ -1,0 +1,12 @@
+{
+  "name": "Pollar News",
+  "description": "Search European news, daily briefs and running stories of Pollar. It only reads.",
+  "publisher": "Pollar",
+  "website": "https://pollar.news/",
+  "url": "https://mcp.pollar.news/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Pollar News. Independent European news from Pollar: search, explainers, brief, threads, audio, films. Read-only."
+}

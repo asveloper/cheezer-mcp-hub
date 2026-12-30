@@ -1,0 +1,646 @@
+{
+  "name": "Azure DevOps by Tiberriver256",
+  "description": "Work with Azure DevOps: work items, repositories, pull requests, pipelines and wikis.",
+  "publisher": "Tiberriver256",
+  "repository": "https://github.com/Tiberriver256/mcp-server-azure-devops",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "azure_devops_org_url",
+      "label": "Address of your organization",
+      "hint": "Such as https://dev.azure.com/example.",
+      "secret": false,
+      "in": "env",
+      "variable": "AZURE_DEVOPS_ORG_URL"
+    },
+    {
+      "id": "azure_devops_pat",
+      "label": "Personal access token",
+      "hint": "At dev.azure.com under User settings, Personal access tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "AZURE_DEVOPS_PAT"
+    },
+    {
+      "id": "azure_devops_default_project",
+      "label": "Project",
+      "hint": "The one to work in when you name none.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "AZURE_DEVOPS_DEFAULT_PROJECT"
+    }
+  ],
+  "stars": 409,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@tiberriver256/mcp-server-azure-devops",
+      "version": "0.2.12",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-server-azure-devops",
+    "args": [],
+    "env": {
+      "AZURE_DEVOPS_AUTH_METHOD": "pat"
+    },
+    "lives": false,
+    "bytes": 93102080
+  },
+  "tools": [
+    {
+      "name": "get_me",
+      "title": "Get Me",
+      "description": "Get details of the authenticated user (id, displayName, email)",
+      "readOnly": true
+    },
+    {
+      "name": "list_organizations",
+      "title": "List Organizations",
+      "description": "List all Azure DevOps organizations accessible to the current authentication",
+      "readOnly": true
+    },
+    {
+      "name": "list_projects",
+      "title": "List Projects",
+      "description": "List all projects in an organization",
+      "readOnly": true
+    },
+    {
+      "name": "get_project",
+      "title": "Get Project",
+      "description": "Get core metadata for a specific project (use get_project_details for process templates, work item types, fields, and teams)",
+      "readOnly": true
+    },
+    {
+      "name": "get_project_details",
+      "title": "Get Project Details",
+      "description": "Get comprehensive details of a project including process, work item types, and teams",
+      "readOnly": true
+    },
+    {
+      "name": "list_teams",
+      "title": "List Teams",
+      "description": "List teams in a project or across all projects in the organization/collection",
+      "readOnly": true
+    },
+    {
+      "name": "get_repository",
+      "title": "Get Repository",
+      "description": "Get core metadata for a specific repository (use get_repository_details for branch statistics and refs)",
+      "readOnly": true
+    },
+    {
+      "name": "get_repository_details",
+      "title": "Get Repository Details",
+      "description": "Get detailed information about a repository including statistics and refs",
+      "readOnly": true
+    },
+    {
+      "name": "list_repositories",
+      "title": "List Repositories",
+      "description": "List repositories in a project",
+      "readOnly": true
+    },
+    {
+      "name": "get_file_content",
+      "title": "Get File Content",
+      "description": "Get content of a file or directory from a repository",
+      "readOnly": true
+    },
+    {
+      "name": "get_all_repositories_tree",
+      "title": "Get All Repositories Tree",
+      "description": "Display a hierarchical tree view of files and directories across multiple Azure DevOps repositories within a project, based on their default branches",
+      "readOnly": true
+    },
+    {
+      "name": "get_repository_tree",
+      "title": "Get Repository Tree",
+      "description": "Display a hierarchical tree view of files and directories within a single repository starting from an optional path",
+      "readOnly": true
+    },
+    {
+      "name": "create_branch",
+      "title": "Create Branch",
+      "description": "Create a new branch from an existing one"
+    },
+    {
+      "name": "create_commit",
+      "title": "Create Commit",
+      "description": "Create a commit on an existing branch with one change entry per file path (pass plain branch names without \"refs/heads/\"). Prefer search/replace (path, search, replace) for targeted edits. Use…"
+    },
+    {
+      "name": "list_commits",
+      "title": "List Commits",
+      "description": "List recent commits on a branch including file-level diff content for each commit",
+      "readOnly": true
+    },
+    {
+      "name": "list_branches",
+      "title": "List Branches",
+      "description": "List branches in a Git repository with optional prefix/substring filters, includeMyBranches, commit statuses, continuation-token pagination, and ahead/behind branch statistics",
+      "readOnly": true
+    },
+    {
+      "name": "list_my_branches",
+      "title": "List My Branches",
+      "description": "List branches created by the authenticated caller in one repository or across bounded project repositories",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_items",
+      "title": "List Work Items",
+      "description": "List work items in a project using WIQL or a saved query (use search_work_items for full-text search across projects)",
+      "readOnly": true
+    },
+    {
+      "name": "list_my_work_items",
+      "title": "List My Work Items",
+      "description": "List work items assigned to, created by, or recently accessed by the authenticated caller. Returns totalCount when the full result fits within the query window (and always in recent_activity mode)…",
+      "readOnly": true
+    },
+    {
+      "name": "get_work_item",
+      "title": "Get Work Item",
+      "description": "Get details of a specific work item",
+      "readOnly": true
+    },
+    {
+      "name": "get_work_item_type",
+      "title": "Get Work Item Type",
+      "description": "Get form layout and field metadata (visible, required, and hidden fields) for a work item type",
+      "readOnly": true
+    },
+    {
+      "name": "create_work_item",
+      "title": "Create Work Item",
+      "description": "Create a new work item"
+    },
+    {
+      "name": "update_work_item",
+      "title": "Update Work Item",
+      "description": "Update an existing work item"
+    },
+    {
+      "name": "manage_work_item_link",
+      "title": "Manage Work Item Link",
+      "description": "Add, remove, or update relationship links between work items"
+    },
+    {
+      "name": "get_work_item_comments",
+      "title": "Get Work Item Comments",
+      "description": "Get comments and discussion history for a specific work item",
+      "readOnly": true
+    },
+    {
+      "name": "add_work_item_comment",
+      "title": "Add Work Item Comment",
+      "description": "Add a comment to a specific work item. Supports Markdown or HTML formatting on Azure DevOps Services and gracefully falls back on older Azure DevOps Server instances."
+    },
+    {
+      "name": "get_work_item_revisions",
+      "title": "Get Work Item Revisions",
+      "description": "Get revision history for a work item, or fetch a single specific revision by revisionNumber",
+      "readOnly": true
+    },
+    {
+      "name": "create_work_item_attachment",
+      "title": "Create Work Item Attachment",
+      "description": "Upload a file and attach it to a work item. The file is read from the local filesystem, uploaded to Azure DevOps, and linked to the specified work item."
+    },
+    {
+      "name": "get_work_item_attachment",
+      "title": "Get Work Item Attachment",
+      "description": "Download an attachment from Azure DevOps and save it to the local filesystem. The attachment ID can be obtained from the work item relations."
+    },
+    {
+      "name": "delete_work_item_attachment",
+      "title": "Delete Work Item Attachment",
+      "description": "Delete an attachment from a work item. The attachment ID can be obtained from the work item relations."
+    },
+    {
+      "name": "get_work_items_batch",
+      "title": "Get Work Items Batch",
+      "description": "Fetch up to 200 work items by ID in one request, preserving the requested order and reporting IDs that were not found (missingIds). Supports fields, expand, asOf, and errorPolicy.",
+      "readOnly": true
+    },
+    {
+      "name": "list_work_items_for_artifact",
+      "title": "List Work Items For Artifact",
+      "description": "Find work items linked to Git artifacts (pull request, commit, branch) or raw vstfs:/// artifact URIs, optionally returning work item details",
+      "readOnly": true
+    },
+    {
+      "name": "get_saved_query",
+      "title": "Get Saved Query",
+      "description": "Get a saved work item query or folder by ID or path, list root query folders when query is omitted, and optionally execute the query to return matching work items",
+      "readOnly": true
+    },
+    {
+      "name": "update_work_items_batch",
+      "title": "Update Work Items Batch",
+      "description": "Update up to 50 work items in one call with bounded concurrency and per-item success or failure results. Supports the same fields and tag operations as update_work_item."
+    },
+    {
+      "name": "update_work_item_comment",
+      "title": "Update Work Item Comment",
+      "description": "Edit the text of an existing work item comment. Requires Azure DevOps Server 2020 or later. Markdown format requires Azure DevOps Services."
+    },
+    {
+      "name": "link_work_item_to_pr",
+      "title": "Link Work Item To PR",
+      "description": "Add or remove a link between a work item and a pull request. Repeating the same action is safe (already linked or not linked is reported without error)."
+    },
+    {
+      "name": "search_code",
+      "title": "Search Code",
+      "description": "Search for code across repositories in a project",
+      "readOnly": true
+    },
+    {
+      "name": "search_wiki",
+      "title": "Search Wiki",
+      "description": "Search for content across wiki pages in a project by keyword (use get_wiki_page when you know the exact page path)",
+      "readOnly": true
+    },
+    {
+      "name": "search_work_items",
+      "title": "Search Work Items",
+      "description": "Search for work items across projects using full-text search (use list_work_items for structured WIQL or saved queries in one project)",
+      "readOnly": true
+    },
+    {
+      "name": "create_pull_request",
+      "title": "Create Pull Request",
+      "description": "Create a new pull request, including reviewers, linked work items, and optional tags"
+    },
+    {
+      "name": "get_pull_request",
+      "title": "Get Pull Request",
+      "description": "Get a pull request by ID without requiring repositoryId (recommended on Azure DevOps Server where PR IDs are project-scoped)",
+      "readOnly": true
+    },
+    {
+      "name": "list_pull_requests",
+      "title": "List Pull Requests",
+      "description": "List pull requests in a repository",
+      "readOnly": true
+    },
+    {
+      "name": "list_my_pull_requests",
+      "title": "List My Pull Requests",
+      "description": "List pull requests authored by or assigned for review to the authenticated caller across a repository or entire project",
+      "readOnly": true
+    },
+    {
+      "name": "get_pull_request_comments",
+      "title": "Get Pull Request Comments",
+      "description": "Get comments from a specific pull request",
+      "readOnly": true
+    },
+    {
+      "name": "add_pull_request_comment",
+      "title": "Add Pull Request Comment",
+      "description": "Add a comment to a pull request (repositoryId is optional and derived from pullRequestId when omitted)"
+    },
+    {
+      "name": "update_pull_request",
+      "title": "Update Pull Request",
+      "description": "Update an existing pull request with new properties, manage reviewers and work items, and add or remove tags"
+    },
+    {
+      "name": "get_pull_request_changes",
+      "title": "Get Pull Request Changes",
+      "description": "Get the files changed in a pull request, their unified diffs, source/target branch names, and the status of policy evaluations",
+      "readOnly": true
+    },
+    {
+      "name": "get_pull_request_checks",
+      "title": "Get Pull Request Checks",
+      "description": "Summarize the latest status checks and policy evaluations for a pull request. - Surfaces pipeline and run identifiers so you can jump straight to the blocking validation. - Pair with pipeline tools…",
+      "readOnly": true
+    },
+    {
+      "name": "update_pull_request_thread_status",
+      "title": "Update Pull Request Thread Status",
+      "description": "Update the status of a comment thread in a pull request (repositoryId is optional and derived from pullRequestId when omitted)"
+    },
+    {
+      "name": "merge_pull_request",
+      "title": "Merge Pull Request",
+      "description": "Complete (merge) an active pull request immediately or enable/cancel auto-complete with merge strategy, source branch deletion, work item transitions, and policy bypass options. Derives repositoryId…"
+    },
+    {
+      "name": "vote_pull_request",
+      "title": "Vote Pull Request",
+      "description": "Cast or reset a reviewer vote on a pull request (10/approved, 5/approvedWithSuggestions, 0/noVote, -5/waitingForAuthor, -10/rejected). Auto-derives repositoryId and authenticated caller when omitted…"
+    },
+    {
+      "name": "manage_pull_request_reviewers",
+      "title": "Manage Pull Request Reviewers",
+      "description": "List, add, update (required/optional), or remove reviewers on a pull request. Resolves reviewer emails/names to Azure DevOps GUIDs across Azure DevOps Services and Azure DevOps Server and reports…"
+    },
+    {
+      "name": "list_prs_by_commits",
+      "title": "List PRs By Commits",
+      "description": "Find pull requests associated with one or more commit SHAs in a repository (supports lastMergeCommit and commit query modes)",
+      "readOnly": true
+    },
+    {
+      "name": "update_pull_request_comment",
+      "title": "Update Pull Request Comment",
+      "description": "Edit the markdown content of an existing pull request thread comment (repositoryId is optional and derived from pullRequestId when omitted)"
+    },
+    {
+      "name": "list_pipelines",
+      "title": "List Pipelines",
+      "description": "List pipelines in a project",
+      "readOnly": true
+    },
+    {
+      "name": "get_pipeline",
+      "title": "Get Pipeline",
+      "description": "Get details of a specific pipeline, identified by pipelineId or pipelineName",
+      "readOnly": true
+    },
+    {
+      "name": "list_pipeline_runs",
+      "title": "List Pipeline Runs",
+      "description": "List recent runs for a pipeline, identified by pipelineId or pipelineName",
+      "readOnly": true
+    },
+    {
+      "name": "list_my_pipeline_runs",
+      "title": "List My Pipeline Runs",
+      "description": "List recent pipeline runs requested for the authenticated caller across all pipelines in a project",
+      "readOnly": true
+    },
+    {
+      "name": "list_my_pending_approvals",
+      "title": "List My Pending Approvals",
+      "description": "List pipeline approvals assigned to the authenticated caller, ordered oldest-first (requires Azure DevOps Services or Server 2020+)",
+      "readOnly": true
+    },
+    {
+      "name": "get_pipeline_run",
+      "title": "Get Pipeline Run",
+      "description": "Get details and artifact summaries for a specific pipeline run. Set includeArtifactFiles to true to expand artifact file listings. The run can be identified by runId or by pipelineName (or…",
+      "readOnly": true
+    },
+    {
+      "name": "download_pipeline_artifact",
+      "title": "Download Pipeline Artifact",
+      "description": "Download a file from a pipeline run artifact and return its textual content. The run can be identified by runId or by pipelineName (or pipelineId) plus buildNumber.",
+      "readOnly": true
+    },
+    {
+      "name": "pipeline_timeline",
+      "title": "Pipeline Timeline",
+      "description": "Retrieve the timeline of stages and jobs for a pipeline run. Filter by state and result to reduce response size. Identify the run by runId or by pipelineName (or pipelineId) plus buildNumber.",
+      "readOnly": true
+    },
+    {
+      "name": "get_pipeline_log",
+      "title": "Get Pipeline Log",
+      "description": "Retrieve a specific pipeline log using the timeline log identifier. The run can be identified by runId or by pipelineName (or pipelineId) plus buildNumber.",
+      "readOnly": true
+    },
+    {
+      "name": "trigger_pipeline",
+      "title": "Trigger Pipeline",
+      "description": "Trigger a pipeline run. The pipeline can be identified by pipelineId or pipelineName."
+    },
+    {
+      "name": "get_build_test_results",
+      "title": "Get Build Test Results",
+      "description": "Retrieve test run summaries and test results (defaulting to failed/aborted/timeout/error tests with error messages and stack traces) for a pipeline run. The run can be identified by runId or by…",
+      "readOnly": true
+    },
+    {
+      "name": "retry_pipeline_stage",
+      "title": "Retry Pipeline Stage",
+      "description": "Retry, cancel, or run a specific stage in a pipeline run. Requires Azure DevOps Server 2020+ or Azure DevOps Services. The run can be identified by runId or by pipelineName (or pipelineId) plus…"
+    },
+    {
+      "name": "get_build_changes",
+      "title": "Get Build Changes",
+      "description": "List commits or source changes associated with a build (works across Azure DevOps Services and Server 2019-2022)",
+      "readOnly": true
+    },
+    {
+      "name": "list_pipeline_revisions",
+      "title": "List Pipeline Revisions",
+      "description": "List revision history for a pipeline or build definition (works across Azure DevOps Services and Server 2019-2022)",
+      "readOnly": true
+    },
+    {
+      "name": "create_pipeline",
+      "title": "Create Pipeline",
+      "description": "Create a new YAML pipeline (requires Azure DevOps Services or Server 2020+, and resolves Azure Repos Git names automatically)"
+    },
+    {
+      "name": "rename_pipeline",
+      "title": "Rename Pipeline",
+      "description": "Rename and/or move a pipeline or build definition to a new folder with an optional revision comment (works across Azure DevOps Services and Server 2019-2022)"
+    },
+    {
+      "name": "get_wikis",
+      "title": "Get Wikis",
+      "description": "Get details of wikis in a project",
+      "readOnly": true
+    },
+    {
+      "name": "get_wiki_page",
+      "title": "Get Wiki Page",
+      "description": "Get the content of a wiki page by path (use search_wiki to find pages by keyword or list_wiki_pages to browse page paths)",
+      "readOnly": true
+    },
+    {
+      "name": "create_wiki",
+      "title": "Create Wiki",
+      "description": "Create a new wiki in the project"
+    },
+    {
+      "name": "update_wiki_page",
+      "title": "Update Wiki Page",
+      "description": "Update content of a wiki page"
+    },
+    {
+      "name": "list_wiki_pages",
+      "title": "List Wiki Pages",
+      "description": "List pages within an Azure DevOps wiki as paginated slices returning items, count, hasMore, and continuationToken",
+      "readOnly": true
+    },
+    {
+      "name": "create_wiki_page",
+      "title": "Create Wiki Page",
+      "description": "Create a new page in a wiki. If the page already exists at the specified path, it will be updated."
+    },
+    {
+      "name": "list_test_plans",
+      "title": "List Test Plans",
+      "description": "List test plans in a project with optional owner/active filters and continuation token pagination",
+      "readOnly": true
+    },
+    {
+      "name": "get_test_plan",
+      "title": "Get Test Plan",
+      "description": "Get details of a specific test plan by ID (including its rootSuite ID)",
+      "readOnly": true
+    },
+    {
+      "name": "create_test_plan",
+      "title": "Create Test Plan",
+      "description": "Create a new test plan in a project (requires Basic + Test Plans license and Test Management write permission)"
+    },
+    {
+      "name": "list_test_suites",
+      "title": "List Test Suites",
+      "description": "List test suites in a test plan as a flat list or tree hierarchy with pagination",
+      "readOnly": true
+    },
+    {
+      "name": "get_test_suite",
+      "title": "Get Test Suite",
+      "description": "Get details of a specific test suite by plan ID and suite ID",
+      "readOnly": true
+    },
+    {
+      "name": "create_test_suite",
+      "title": "Create Test Suite",
+      "description": "Create a static, requirement-based, or query-based test suite under a test plan"
+    },
+    {
+      "name": "list_suite_test_cases",
+      "title": "List Suite Test Cases",
+      "description": "List test cases linked to a specific test suite with optional work item fields and pagination",
+      "readOnly": true
+    },
+    {
+      "name": "add_test_cases_to_suite",
+      "title": "Add Test Cases To Suite",
+      "description": "Attach one or more existing Test Case work items to a static or requirement-based test suite"
+    },
+    {
+      "name": "remove_test_cases_from_suite",
+      "title": "Remove Test Cases From Suite",
+      "description": "Remove test cases from a static test suite (detaches from suite without deleting the Test Case work items)"
+    },
+    {
+      "name": "create_test_case",
+      "title": "Create Test Case",
+      "description": "Create a Test Case work item with structured steps XML, optional TestedBy requirement link, and optional immediate attachment to a test suite"
+    },
+    {
+      "name": "update_test_case_steps",
+      "title": "Update Test Case Steps",
+      "description": "Update Microsoft.VSTS.TCM.Steps XML (replace or append with /rev concurrency check) and optional title, priority, or state on an existing Test Case work item"
+    },
+    {
+      "name": "list_iterations",
+      "title": "List Iterations",
+      "description": "List project iteration (sprint) classification nodes with both integer id and UUID identifier",
+      "readOnly": true
+    },
+    {
+      "name": "list_team_iterations",
+      "title": "List Team Iterations",
+      "description": "List configured sprint iterations for a team, optionally filtered by past, current, or future timeframe",
+      "readOnly": true
+    },
+    {
+      "name": "get_team_settings",
+      "title": "Get Team Settings",
+      "description": "Get sprint and board settings for a team, optionally including default and allowed area paths",
+      "readOnly": true
+    },
+    {
+      "name": "get_iteration_work_items",
+      "title": "Get Iteration Work Items",
+      "description": "Get work item relations assigned to a team iteration by iteration UUID, with optional batched work item detail hydration",
+      "readOnly": true
+    },
+    {
+      "name": "list_backlogs",
+      "title": "List Backlogs",
+      "description": "List the backlog levels (Epic, Feature, Story, Task) configured for a team, with IDs, ranks, colors, and allowed work item types",
+      "readOnly": true
+    },
+    {
+      "name": "get_backlog_work_items",
+      "title": "Get Backlog Work Items",
+      "description": "Get one page of ordered work item references for a team backlog level, with optional batched work item detail hydration",
+      "readOnly": true
+    },
+    {
+      "name": "get_my_capacity",
+      "title": "Get My Capacity",
+      "description": "Get the authenticated user's capacity (activities, days off, total hours per day) for a team iteration, defaulting to the team's current iteration",
+      "readOnly": true
+    },
+    {
+      "name": "get_team_capacity",
+      "title": "Get Team Capacity",
+      "description": "Get every team member capacity, total capacity per activity, and team days off for a team iteration by iteration UUID",
+      "readOnly": true
+    },
+    {
+      "name": "get_iteration_capacities",
+      "title": "Get Iteration Capacities",
+      "description": "Get aggregated capacity across all teams in a project for one iteration UUID",
+      "readOnly": true
+    },
+    {
+      "name": "reorder_backlog_work_items",
+      "title": "Reorder Backlog Work Items",
+      "description": "Reorder work items in a team backlog, or in a sprint backlog when iterationId is supplied, relative to previousId and nextId anchors"
+    },
+    {
+      "name": "update_team_capacity",
+      "title": "Update Team Capacity",
+      "description": "Replace activities and days off for a team member in a team iteration (defaults to the authenticated user)"
+    },
+    {
+      "name": "create_iteration",
+      "title": "Create Iteration",
+      "description": "Create a project iteration (sprint) node with an optional parent path and optional start and finish dates"
+    },
+    {
+      "name": "assign_iteration",
+      "title": "Assign Iteration",
+      "description": "Assign an existing project iteration UUID to a team so it appears in the team sprint list"
+    },
+    {
+      "name": "get_analytics_schema",
+      "title": "Get Analytics Schema",
+      "description": "Inspect Azure DevOps Analytics OData $metadata schema to list available entity sets or inspect exact properties, Custom_* fields, and navigation properties of a chosen entity set (supports Azure…",
+      "readOnly": true
+    },
+    {
+      "name": "query_analytics",
+      "title": "Query Analytics",
+      "description": "Execute guarded read-only Azure DevOps Analytics OData v4 queries and $apply aggregations across Work Tracking, Pipelines, and Test entities (supports Azure DevOps Services and Azure DevOps Server)…",
+      "readOnly": true
+    },
+    {
+      "name": "get_analytics_metrics",
+      "title": "Get Analytics Metrics",
+      "description": "Run curated Azure DevOps Analytics OData $apply metric presets (pipeline_pass_rate, pipeline_duration_percentiles, flaky_tests, failed_tests, work_item_cycle_time, work_item_counts). Note: Analytics…",
+      "readOnly": true
+    },
+    {
+      "name": "list_event_types",
+      "title": "List Event Types",
+      "description": "List all canonical Azure DevOps SEP-3415 event types with their supported delivery modes, filter schemas, and minimal payload schemas.",
+      "readOnly": true
+    },
+    {
+      "name": "poll_events",
+      "title": "Poll Events",
+      "description": "Poll buffered Azure DevOps events using SEP-3415 cursor semantics. Pass cursor: null (or omit cursor) to bootstrap at the current head, then supply the returned cursor on subsequent calls.",
+      "readOnly": true
+    }
+  ]
+}

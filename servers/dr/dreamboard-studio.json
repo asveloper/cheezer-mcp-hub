@@ -1,0 +1,12 @@
+{
+  "name": "Dreamboard Studio",
+  "description": "Design cards and board games, try them out in the browser and print them.",
+  "publisher": "Dreamboard",
+  "website": "https://dreamboard.games/",
+  "repository": "https://github.com/dreamboard-games/board-game-design-mcp",
+  "url": "https://api.dreamboard.games/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dreamboard Studio — Board Game & Card Game Design MCP. Board and card game design MCP: editable decks, print-and-play PDFs, and rules-enforced playtests."
+}

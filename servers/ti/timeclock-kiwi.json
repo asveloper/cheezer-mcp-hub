@@ -1,0 +1,11 @@
+{
+  "name": "Timeclock.Kiwi",
+  "description": "Timesheets, rosters, time off, jobs and kiosks in Timeclock.Kiwi. Risky changes are confirmed first.",
+  "publisher": "Timeclock.Kiwi",
+  "website": "https://timeclock.kiwi/ai",
+  "repository": "https://github.com/timeclock-kiwi/timeclock-kiwi-mcp",
+  "url": "https://timeclock.kiwi/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

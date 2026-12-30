@@ -1,0 +1,11 @@
+{
+  "name": "Handelsblatt",
+  "description": "Search articles of Handelsblatt, the German business paper. Asking questions needs a subscription.",
+  "publisher": "Handelsblatt",
+  "website": "https://handelsblatt.com/",
+  "url": "https://mcp.handelsblatt.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

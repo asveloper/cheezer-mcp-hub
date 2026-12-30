@@ -1,0 +1,11 @@
+{
+  "name": "JobMojito",
+  "description": "Run AI interviews, simulated personas and coaching sessions on JobMojito.",
+  "publisher": "JobMojito",
+  "website": "https://jobmojito.com/",
+  "repository": "https://github.com/JobMojito/mcp",
+  "url": "https://mcp.jobmojito.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

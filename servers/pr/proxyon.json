@@ -1,0 +1,10 @@
+{
+  "name": "Proxyon",
+  "description": "Look after the proxies that you rent from Proxyon, from homes and data centers.",
+  "publisher": "Proxyon",
+  "website": "https://proxyon.io/",
+  "url": "https://mcp.proxyon.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

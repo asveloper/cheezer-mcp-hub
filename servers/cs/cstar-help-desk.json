@@ -1,0 +1,11 @@
+{
+  "name": "cStar Help Desk",
+  "description": "Headless customer support: triage, search, reply to, and update tickets.",
+  "publisher": "cstar-help",
+  "website": "https://www.cstar.help/developers",
+  "repository": "https://github.com/cstar-help/cstar-ai",
+  "url": "https://www.cstar.help/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

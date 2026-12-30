@@ -1,0 +1,25 @@
+{
+  "name": "Proxies.sx",
+  "description": "Get residential and mobile proxies and follow stock and usage at Proxies.sx.",
+  "publisher": "Proxies.sx",
+  "website": "https://agents.proxies.sx/",
+  "repository": "https://github.com/bolivian-peru/proxies-sx-mcp-server",
+  "url": "https://api.proxies.sx/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Proxies.sx API key",
+      "hint": "API key from client.proxies.sx/account. Without it only the public tools are listed.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Residential and mobile proxies and Private modems for AI agents: proxy URLs, stock, rotation, top-up"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "DNSai",
+  "description": "Look up the DNS, WHOIS and email settings of any domain with DNSai.",
+  "publisher": "DNSai",
+  "website": "https://dnsai.com/api/",
+  "url": "https://mcp.dnsai.com/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "DNSai API key",
+      "hint": "It costs nothing and gives 100 lookups a day. Ask the server for one, it comes by email.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "DNSai Free DNS Tools. Free live DNS, SPF/DMARC/MX, DKIM and WHOIS lookups for any domain. No key needed to start."
+}

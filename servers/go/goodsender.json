@@ -1,0 +1,11 @@
+{
+  "name": "GoodSender",
+  "description": "Publish blog posts, send newsletters and emails.",
+  "publisher": "GoodSender",
+  "website": "https://goodsender.com/",
+  "repository": "https://github.com/good-sender/mcp",
+  "url": "https://mcp.goodsender.com/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

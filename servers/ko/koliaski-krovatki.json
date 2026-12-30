@@ -1,0 +1,12 @@
+{
+  "name": "Koliaski Krovatki",
+  "description": "Choose a stroller, crib or car seat and see which are in stock in Russia and for how much.",
+  "publisher": "Koliaski Krovatki",
+  "website": "https://www.koliaski-krovatki.ru/",
+  "repository": "https://github.com/vchernega/koliaski-krovatki-mcp",
+  "url": "https://www.koliaski-krovatki.ru/mcp/api.php",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Koliaski Krovatki — Stroller and crib finder. Find and compare strollers, cribs and car seats with current RUB prices and availability in Russia."
+}

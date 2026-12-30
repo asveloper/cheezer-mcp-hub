@@ -1,0 +1,10 @@
+{
+  "name": "play2go",
+  "description": "Rent game servers and virtual servers at play2go and manage them.",
+  "publisher": "play2go",
+  "website": "https://play2go.cloud/",
+  "url": "https://mcp.play2go.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

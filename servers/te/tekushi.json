@@ -1,0 +1,11 @@
+{
+  "name": "Tekushi",
+  "description": "Check whether a web address leads to a scam, a phishing page or a fake shop with Tekushi.",
+  "publisher": "Tekushi",
+  "website": "https://www.tekushi.com/",
+  "url": "https://mcp.tekushi.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tekushi. Check a URL before your agent clicks or pays: scam, phishing or fake shop, live or taken down."
+}

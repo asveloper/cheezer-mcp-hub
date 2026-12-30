@@ -1,0 +1,10 @@
+{
+  "name": "Cora",
+  "description": "Query customer data and prepare meetings with the accounts your team manages in Cora.",
+  "publisher": "Cora AI",
+  "website": "https://www.cora.ai/",
+  "url": "https://mcp.cora.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

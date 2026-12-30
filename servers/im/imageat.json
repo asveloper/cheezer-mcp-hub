@@ -1,0 +1,10 @@
+{
+  "name": "Imageat",
+  "description": "Generate and edit images and videos with imageat.",
+  "publisher": "incendies",
+  "repository": "https://github.com/incendies/imageat-skills",
+  "url": "https://mcp.imageat.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

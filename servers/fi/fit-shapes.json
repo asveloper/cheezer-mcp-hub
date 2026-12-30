@@ -1,0 +1,11 @@
+{
+  "name": "Fit Shapes",
+  "description": "Your Fit Shapes food log, targets, and weight trend, and logging food and weigh-ins when you ask.",
+  "publisher": "samsolomon",
+  "website": "https://fitshapes.com/docs/",
+  "repository": "https://github.com/samsolomon/fit-shapes-plugin",
+  "url": "https://mcp.fitshapes.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Infobip Message",
+  "description": "Send SMS, RCS, MMS and Viber messages through your Infobip account.",
+  "publisher": "Infobip",
+  "website": "https://infobip.com/",
+  "url": "https://mcp.infobip.com/message",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

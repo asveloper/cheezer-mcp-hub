@@ -1,0 +1,10 @@
+{
+  "name": "Base39",
+  "description": "Find companies in Brazil that are like your good customers with Base39.",
+  "publisher": "Base39",
+  "website": "https://base39.com.br/",
+  "url": "https://mcp.base39.com.br/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

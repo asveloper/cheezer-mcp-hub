@@ -1,0 +1,204 @@
+{
+  "name": "GEO SEO Kit",
+  "description": "36 checks of a page for search engines and AI answers, from titles and links to what buyers ask.",
+  "publisher": "ParaPro Services",
+  "repository": "https://github.com/ParaProServices/geo-seo-kit",
+  "category": "marketing",
+  "signIn": ["none"],
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "geo-seo-kit-mcp",
+      "version": "1.4.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "geo-seo-kit-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 3325952
+  },
+  "tools": [
+    {
+      "name": "aeo_audit_buyer_panel",
+      "description": "Validate dual-cohort buyer panels, score answers with 5-label loss taxonomy and action cards, or diff recursive reruns with z-test significance offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_web_credibility",
+      "description": "Score supplied static HTML for contact proof, citations, editorial policies, disclosures and accessibility.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_serp_ctr",
+      "description": "Estimate missed clicks and check snippet widths from supplied GSC rows and optional pages.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_conversion_readiness",
+      "description": "Check supplied static HTML for visible calls to action and conversion obstacles.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_cohort_retention",
+      "description": "Measure conversion, revenue per user and D7/D30 retention by acquisition engine.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_backlink_gap",
+      "description": "Analyze offline Bing Webmaster Tools competitor backlink-gap CSV exports to find referring domains linking to rivals but not your site.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_render",
+      "description": "Check raw server HTML for hidden answers and compare pricing across supplied pages, Markdown, llms.txt and JSON-LD offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_bing_ai",
+      "description": "Normalize offline Bing Webmaster Tools AI Performance CSV exports: grounding queries, cited pages, citations over time and Topics Portfolio.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_gsc_genai",
+      "description": "Analyze offline Search Console generative AI data and join AI citations with organic clicks to separate cited-but-unclicked pages from uncited pages.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_template_uniqueness",
+      "description": "Compare supplied landing pages offline and flag near-duplicate city, topic or other template pages by exact shingle similarity. A flag shows repeated wording, not proof of thin content.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_lint_html",
+      "description": "Check supplied HTML offline for SSR text, BLUF answers, JSON-LD, robots, risky claims, and optional llms.txt brand steering.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_lint_url",
+      "description": "Read a public HTTPS page subject to robots.txt and run HTML checks.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_check_brand_claims",
+      "description": "Compare one brand's HTML, plain text or parsed JSON-LD against facts and literal phrases.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_llm_accuracy",
+      "description": "Flag affirmative false claims, legal risks and missing or unlisted citations offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_check_source_freshness",
+      "description": "Read one public HTTPS source. Compare normalized SHA-256 and headers with a prior snapshot.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_score_brand_audit",
+      "description": "Score multi-run LLM brand answers offline for mention/recommendation/first-pick consensus, unbranded vs branded separation, open questions, pricing/fact drift, and offending cited URLs.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_mine_gsc_queries",
+      "description": "Filter exported Google Search Console query rows offline with conversational (7+ words) and question-prefix regexes.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_bot_logs",
+      "description": "Analyze Combined or JSONL server logs offline for 2026 AI crawlers, silent blocks, spoofed Chrome/58 or disguised-browser UAs, optional offline CIDR ip_ranges verification, RFC 9421 Signature-Agent…",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_attribute_ai_traffic",
+      "description": "Join AI-referred visits/leads/revenue with optional bot hit counts, citation rates, and self-reported dark-traffic survey reconciliation offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_link_graph",
+      "description": "Compute internal link-graph click depth, orphan pages, PageRank equity, and internal-link recommendations offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_join_gsc_ai",
+      "description": "Join Google Search Console query rows with AI prompt consensus offline to surface AI blindspots.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_diff_brand_audits",
+      "description": "Compare baseline vs current multi-run brand-audit prompt consensus offline to verify lift vs run-to-run noise.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_prioritize_findings",
+      "description": "Rank site-verifier findings, link-graph orphans, GSC blindspots, and zero-mention prompts into a Top-N action queue offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_check_md_parity",
+      "description": "Audit HTML Markdown heading/word parity, Vary: Accept, RFC 8288 Link, X-Robots-Tag, x-markdown-tokens, Content-Signal/Usage, and cookie bypass offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_schema",
+      "description": "Audit Schema.org JSON-LD syntax, required/recommended fields, @id graph integrity (duplicates, dangling refs, cycles), and noindex leakage offline.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_analyze_fanout",
+      "description": "Analyze exported AI search query fan-out traces (ChatGPT SSE, OpenAI Responses, Gemini Grounding, Claude Web Search, or normalized JSON) offline for query frequency, modifiers, pulled-vs-cited funnel…",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_freshness_integrity",
+      "description": "Audit QRG Section 9.4 (Dec 10, 2026) freshness integrity offline across sitemap and page JSON-LD datePublished/dateModified (uniform build dates, future dates, inverted dates, >30-day mismatch).",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_classify_gsc_delta",
+      "description": "Classify Google Search Console Compare Pages click deltas offline (scope=overall or scope=generativeAi with strict position-leak rejection and dimensionless AI share) into POSITION, DEMAND, CTR_AIO…",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_trace_wrong_claims",
+      "description": "Check LLM answers against canonical brand_facts and trace observed wrong claims back to the offline cited_pages that seeded them.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_compare_surfaces",
+      "description": "Compare automated API brand-audit snapshots against signed-in consumer-app or fanout snapshots offline on matching prompts.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_dead_cited_urls",
+      "description": "Audit AI-cited URLs offline against crawl_pages for 404/410/5xx dead links, 401/403/429 blocks, noindex directives, robots.txt blocks, canonical mismatches, and redirect chains.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_entity_profiles",
+      "description": "Audit external directory and social entity profiles offline against canonical brand specifications for consistency, drift, forbidden terms, and namesake confusion.",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_evaluate_publish_watch",
+      "description": "Evaluate post-publish HTML health (title, meta description, canonical, JSON-LD, ignoring SVG titles) and overall + generativeAi traffic regressions offline with strict GSC 3-day lag waiting_for_data…",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_compute_seo_scoreboard",
+      "description": "Compute offline multi-week non-brand linear growth curves, generativeAi search scoreboards (with AI_DATA_START 2026-05-18, position-leak data_error guard, dimensionless AI share, partial_window/stale…",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_audit_semantic_clusters",
+      "description": "Audit pages offline for semantic cannibalization (TF-IDF/BM25 or single/dual-model vectors), broken cluster internal-link gaps, category/site semantic outliers, H2/sentence-safe fan-out passage…",
+      "readOnly": true
+    },
+    {
+      "name": "aeo_summarize_visibility_history",
+      "description": "Summarize longitudinal visibility snapshots offline across GSC, Bing AI, AI bot logs, brand audits, and attribution: computes sorted series, latest-vs-previous and latest-vs-baseline deltas…",
+      "readOnly": true
+    }
+  ]
+}

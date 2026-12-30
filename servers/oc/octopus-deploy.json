@@ -1,0 +1,220 @@
+{
+  "name": "Octopus Deploy",
+  "description": "See projects, releases, deployments and their logs in Octopus Deploy, find out why one failed and start new ones.",
+  "publisher": "Octopus Deploy",
+  "website": "https://octopus.com/",
+  "repository": "https://github.com/OctopusDeploy/mcp-server",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "octopus_server_url",
+      "label": "Address of your Octopus",
+      "hint": "Such as https://example.octopus.app.",
+      "secret": false,
+      "in": "env",
+      "variable": "OCTOPUS_SERVER_URL"
+    },
+    {
+      "id": "octopus_api_key",
+      "label": "Octopus API key",
+      "hint": "In Octopus on your profile's page under My API Keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "OCTOPUS_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 103,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@octopusdeploy/mcp-server",
+      "version": "2.3.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 38899712
+  },
+  "tools": [
+    {
+      "name": "list_spaces",
+      "title": "List all spaces in an Octopus Deploy instance",
+      "description": "List all spaces in the Octopus Deploy instance. Spaces is the main organizational unit in Octopus Deploy, Spaces keep the different projects, infrastructure and tenants completely separate. Spaces…",
+      "readOnly": true
+    },
+    {
+      "name": "list_projects",
+      "title": "List all projects in an Octopus Deploy space",
+      "description": "This tool lists all projects in a given space. Projects let you manage software applications and services, each with their own deployment process, lifecycles, and variables. Projects are where you…",
+      "readOnly": true
+    },
+    {
+      "name": "list_environments",
+      "title": "List all environments in an Octopus Deploy space",
+      "description": "List environments in a space This tool lists all environments in a given space. The space name is required. Use this tool as early as possible to understand which environments are configured…",
+      "readOnly": true
+    },
+    {
+      "name": "list_deployments",
+      "title": "List deployments in an Octopus Deploy space",
+      "description": "List deployments in a space This tool lists deployments in a given space. The space name is required. When requesting latest deployment consider which deployment state the user is interested in…",
+      "readOnly": true
+    },
+    {
+      "name": "get_tenant_variables",
+      "title": "Get tenant variables from Octopus Deploy",
+      "description": "Get tenant variables by type This tool retrieves different types of tenant variables. Use variableType parameter to specify which type: - \"all\": Get all tenant variables - \"common\": Get common…",
+      "readOnly": true
+    },
+    {
+      "name": "get_missing_tenant_variables",
+      "title": "Get missing tenant variables from Octopus Deploy",
+      "description": "Get missing tenant variables This tool retrieves tenant variables that are missing values. Optionally filter by tenant, project, or environment.",
+      "readOnly": true
+    },
+    {
+      "name": "get_kubernetes_live_status",
+      "title": "Get Kubernetes live status from Octopus Deploy",
+      "description": "Get Kubernetes live status for a project and environment This tool retrieves the live status of Kubernetes resources for a specific project and environment. Optionally include a tenant ID for…",
+      "readOnly": true
+    },
+    {
+      "name": "get_deployment_process",
+      "title": "Get deployment process details from Octopus Deploy",
+      "description": "Get deployment process by ID This tool retrieves a deployment process by its ID. Each project has a deployment process attached, and releases/deployments can also have frozen processes attached.",
+      "readOnly": true
+    },
+    {
+      "name": "get_branches",
+      "title": "Get Git branches for a version-controlled project",
+      "description": "Get Git branches for a version-controlled project This tool retrieves Git branches for a specific project in a space. The space name and project ID are required. Optionally provide searchByName…",
+      "readOnly": true
+    },
+    {
+      "name": "get_current_user",
+      "title": "Get current user information",
+      "description": "Get information about the current authenticated user This tool retrieves information about the currently authenticated user from the Octopus Deploy API.",
+      "readOnly": true
+    },
+    {
+      "name": "get_variables",
+      "title": "Get variables for a Project from Octopus Deploy",
+      "description": "This tool gets all project and library variable set variables for a given project. Projects can contain variables (specific to a project), library variable sets (shared collections of variables…",
+      "readOnly": true
+    },
+    {
+      "name": "get_task_from_url",
+      "title": "Get task details from an Octopus Deploy URL",
+      "description": "Get task details from an Octopus Deploy task URL. Returns full task details including execution logs and state. This tool is a URL-to-ID resolver that returns the same body as the…",
+      "readOnly": true
+    },
+    {
+      "name": "get_deployment_from_url",
+      "title": "Get deployment details from an Octopus Deploy URL",
+      "description": "Get deployment details from an Octopus Deploy deployment URL. Returns comprehensive deployment information including the task ID needed to view execution logs. Accepts deployment URLs like…",
+      "readOnly": true
+    },
+    {
+      "name": "find_releases",
+      "title": "Find releases",
+      "description": "Find releases in an Octopus Deploy space. Three modes, picked by which arguments are supplied: - releaseId → fetch the summary for that release. - projectId → list releases for that project…",
+      "readOnly": true
+    },
+    {
+      "name": "find_runbooks",
+      "title": "Find runbooks in a project",
+      "description": "Find runbooks in an Octopus Deploy project. Two project kinds are supported: - DB-backed projects: address runbooks by 'runbookId' (e.g. 'Runbooks-123'). The summary includes…",
+      "readOnly": true
+    },
+    {
+      "name": "find_tenants",
+      "title": "Find tenants in an Octopus Deploy space",
+      "description": "Find tenants in a space - can retrieve a single tenant by ID or list all tenants This unified tool can either: - Get details for a specific tenant when tenantId is provided, including the projects…",
+      "readOnly": true
+    },
+    {
+      "name": "find_deployment_targets",
+      "title": "Find deployment targets in an Octopus Deploy space",
+      "description": "Find deployment targets (machines) in a space - can retrieve a single target by ID or list all targets This unified tool can either: - Get detailed information about a specific deployment target when…",
+      "readOnly": true
+    },
+    {
+      "name": "find_certificates",
+      "title": "Find certificates in an Octopus Deploy space",
+      "description": "Find certificates in a space - can retrieve a single certificate by ID or list all certificates This unified tool can either: - Get detailed information about a specific certificate when…",
+      "readOnly": true
+    },
+    {
+      "name": "find_accounts",
+      "title": "Find accounts in an Octopus Deploy space",
+      "description": "Find accounts in a space - can retrieve a single account by ID or list all accounts This unified tool can either: - Get detailed information about a specific account when accountId is provided - List…",
+      "readOnly": true
+    },
+    {
+      "name": "find_interruptions",
+      "title": "Find interruptions",
+      "description": "Find interruptions (manual interventions, guided failures, deployment approvals) in an Octopus Deploy space. Interruptions are the Octopus surface equivalent to pending approvals: a deployment or…",
+      "readOnly": true
+    },
+    {
+      "name": "find_events",
+      "title": "Search the Octopus audit log",
+      "description": "Search the Octopus Deploy audit log (also called the Events log) — every meaningful action recorded against a space: deployments, release creations, modifications, user logins, machine registrations…",
+      "readOnly": true
+    },
+    {
+      "name": "find_feature_toggles",
+      "title": "Find feature toggles",
+      "description": "List customer feature toggles in an Octopus Deploy project. Each summary includes per-environment state (isEnabled, rolloutPercentage, clientRolloutPercentage) so \"where is X turned on\" is answerable…",
+      "readOnly": true
+    },
+    {
+      "name": "update_feature_toggle",
+      "title": "Update a feature toggle",
+      "description": "Adjust an existing customer feature toggle in an Octopus Deploy project. Narrow surface — flip an environment on/off, change rollout percentages, or update the toggle-level description / default…"
+    },
+    {
+      "name": "create_release",
+      "title": "Create a new release in Octopus Deploy",
+      "description": "Create a new release for an Octopus Deploy project This tool creates a new release for a project. The space name and project name are required. All other parameters are optional and will use Octopus…"
+    },
+    {
+      "name": "deploy_release",
+      "title": "Deploy a release to environments in Octopus Deploy",
+      "description": "Deploy a release to one or more environments in Octopus Deploy This tool supports both tenanted and untenanted deployments: - Untenanted: Don't provide tenants or tenantTags. Can deploy to multiple…"
+    },
+    {
+      "name": "run_runbook",
+      "title": "Run a runbook in Octopus Deploy",
+      "description": "Run a runbook against one or more environments in Octopus Deploy. Runbooks execute operational processes (DB backups, smoke tests, environment refresh, etc.) against the specified environments. For…"
+    },
+    {
+      "name": "grep_task_log",
+      "title": "Grep an Octopus task activity log",
+      "description": "Search a server task's activity log with grep-style semantics. Returns only matching lines (with optional symmetric context windows). This is the canonical way to inspect task logs — there is no…",
+      "readOnly": true
+    },
+    {
+      "name": "grep_llms_txt",
+      "title": "Grep the Octopus API catalog (llms.txt)",
+      "description": "Search the Octopus API catalog at octopus://api/llms.txt with grep-style semantics. The catalog is large (~300+ KB) — call this rather than reading the resource body directly. llms.txt is structured…",
+      "readOnly": true
+    },
+    {
+      "name": "execute",
+      "title": "Execute an Octopus REST request (backstop)",
+      "description": "Reach Octopus REST endpoints not covered by the curated tools. Use this only after grep_llms_txt has shown you the right method and path. Method gating is hard-coded server-side, three tiers: - GET →…"
+    },
+    {
+      "name": "read_resource",
+      "title": "Read an Octopus resource by URI",
+      "description": "Universal fetch for any 'octopus://' URI returned by any other tool. Use this whenever you see fields like 'resourceUri' or 'taskResourceUri' in a response and need the full body. How to use: - Pass…",
+      "readOnly": true
+    }
+  ]
+}

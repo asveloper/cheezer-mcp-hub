@@ -1,0 +1,11 @@
+{
+  "name": "FirmenData",
+  "description": "Look up German, Austrian and Swiss companies: figures, shareholders, owners and history.",
+  "publisher": "FirmenData",
+  "website": "https://firmendata.com/",
+  "url": "https://mcp.firmendata.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FirmenData. German, Austrian and Swiss company register data: financials, shareholders, UBOs, history."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OutRay",
+  "description": "Make a program on your computer reachable from the web, keep its secrets and watch its uptime.",
+  "publisher": "OutRay",
+  "website": "https://outray.co/",
+  "url": "https://outray.co/api/mcp/openai",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "monitoring, observability"
+}

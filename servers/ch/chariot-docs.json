@@ -1,0 +1,10 @@
+{
+  "name": "Chariot Docs",
+  "description": "Look up how nonprofits can accept gifts from donor-advised funds through Chariot.",
+  "publisher": "Chariot",
+  "website": "https://givechariot.com/",
+  "url": "https://docs.givechariot.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

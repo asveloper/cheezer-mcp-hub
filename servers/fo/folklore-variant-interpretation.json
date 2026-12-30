@@ -1,0 +1,12 @@
+{
+  "name": "Folklore Variant Interpretation",
+  "description": "Classify genetic variants by ACMG rules and search the literature on them.",
+  "publisher": "Helena Bioinformatics",
+  "website": "https://folklore.helena.bio/",
+  "repository": "https://github.com/helena-bioinformatics/folklore-mcp",
+  "url": "https://api.helena.bio/folklore/v1/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Folklore Clinical Variant Interpretation MCP. Germline ACMG/AMP classification, genes, disease associations, literature and API-key case analysis."
+}

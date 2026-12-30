@@ -1,0 +1,11 @@
+{
+  "name": "UseMo",
+  "description": "Create talking-head videos, sales pitch batches, AI avatars, product photos, headshots, and ads.",
+  "publisher": "gaufire",
+  "website": "https://usemo.com/agents",
+  "repository": "https://github.com/gaufire/usemo-mcp",
+  "url": "https://api.usemo.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

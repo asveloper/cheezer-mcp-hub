@@ -1,0 +1,10 @@
+{
+  "name": "Designed",
+  "description": "Find design jobs, pay, mentors, free lessons, events and news from Designed.org, a nonprofit community for designers.",
+  "publisher": "Designed-Platform",
+  "repository": "https://github.com/Designed-Platform/designed-mcp",
+  "url": "https://api.designed.org/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

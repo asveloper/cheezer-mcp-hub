@@ -1,0 +1,10 @@
+{
+  "name": "Govreposcrape",
+  "description": "Search the source code that UK government bodies have published.",
+  "publisher": "tractorjuice",
+  "repository": "https://github.com/tractorjuice/arckit-gemini",
+  "url": "https://govreposcrape-api-1060386346356.us-central1.run.app/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 4
+}

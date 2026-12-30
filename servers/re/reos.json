@@ -1,0 +1,10 @@
+{
+  "name": "Reos",
+  "description": "Your company's customer context layer in Reos: what customers said across calls, tickets, reviews and interviews, with answers linked back to the source.",
+  "publisher": "Reos",
+  "repository": "https://github.com/reosai/reos-gemini-extension",
+  "url": "https://www.reos.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Conta Simples",
+  "description": "Keep track of company cards and spending at Conta Simples in Brazil.",
+  "publisher": "Conta Simples",
+  "website": "https://contasimples.com/",
+  "url": "https://mcp.contasimples.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

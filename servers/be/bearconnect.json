@@ -1,0 +1,10 @@
+{
+  "name": "Bearconnect",
+  "description": "Manage LinkedIn leads, campaigns, inbox and posts in Bearconnect.",
+  "publisher": "Bearconnect",
+  "repository": "https://github.com/Bear-connect/bearconnect-plugin",
+  "url": "https://mcp.bearconnect.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

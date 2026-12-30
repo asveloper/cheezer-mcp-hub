@@ -1,0 +1,11 @@
+{
+  "name": "Infolex",
+  "description": "Look up laws, court decisions and legal texts of Lithuania in the legal portal Infolex.",
+  "publisher": "Infolex",
+  "website": "https://infolex.lt/",
+  "url": "https://mcp.infolex.lt/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

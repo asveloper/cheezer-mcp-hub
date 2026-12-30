@@ -1,0 +1,10 @@
+{
+  "name": "Busqy",
+  "description": "Send offers with your partner links to your WhatsApp and Telegram groups with Busqy, from Brazil.",
+  "publisher": "Busqy",
+  "website": "https://busqy.app/",
+  "url": "https://mcp.busqy.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

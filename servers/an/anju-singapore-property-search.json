@@ -1,0 +1,11 @@
+{
+  "name": "ANJU Singapore Property Search",
+  "description": "Singapore property search on ANJU: HDB, condo, EC and landed homes to buy or rent, near MRT.",
+  "publisher": "steefpls",
+  "website": "https://anjuspace.com/",
+  "repository": "https://github.com/steefpls/anju-mcp",
+  "url": "https://anjuspace.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

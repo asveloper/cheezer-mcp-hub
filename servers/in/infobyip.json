@@ -1,0 +1,12 @@
+{
+  "name": "InfoByIP",
+  "description": "Find out why a website is down and look up IPs, DNS, domains and blacklists.",
+  "publisher": "InfoByIP",
+  "website": "https://www.infobyip.com/integrations.php",
+  "url": "https://api.infobyip.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "InfoByIP. Find out why a website is down; look up IPs, ASNs, DNS, domains, email records and blacklists."
+}

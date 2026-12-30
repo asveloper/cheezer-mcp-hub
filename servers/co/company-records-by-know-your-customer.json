@@ -1,0 +1,12 @@
+{
+  "name": "Company Records by Know Your Customer",
+  "description": "Find a company in the official registers of many countries, with its number and what a report costs.",
+  "publisher": "Know Your Customer",
+  "website": "https://records.knowyourcustomer.com/ai-assistants",
+  "url": "https://records.knowyourcustomer.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Company Records by Know Your Customer. Search official company registers by name. Returns registration number, status and report price."
+}

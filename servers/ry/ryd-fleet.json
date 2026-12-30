@@ -1,0 +1,11 @@
+{
+  "name": "ryd fleet",
+  "description": "See what your company cars spend on fuel, charging and washing in ryd fleet. It only reads.",
+  "publisher": "ryd",
+  "website": "https://ryd.one/",
+  "url": "https://mcp.ryd.one/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

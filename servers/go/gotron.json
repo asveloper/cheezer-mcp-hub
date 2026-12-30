@@ -1,0 +1,12 @@
+{
+  "name": "GoTRON",
+  "description": "Look up accounts, tokens and fees on the TRON blockchain and prepare transactions.",
+  "publisher": "GoTRON",
+  "website": "https://gotron.sh/",
+  "repository": "https://github.com/fbsobreira/gotron-mcp",
+  "url": "https://mcp.gotron.sh/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GoTRON MCP. TRON blockchain: accounts, TRC20 tokens, staking, contracts, resources and transaction builders"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "TradeDesk.dk",
+  "description": "Look up prices, news and ratings of Nordic, German and U.S. shares on the Danish site TradeDesk.",
+  "publisher": "TradeDesk",
+  "website": "https://tradedesk.dk/",
+  "url": "https://mcp.tradedesk.dk/",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true
+}

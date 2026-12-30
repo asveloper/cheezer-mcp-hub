@@ -1,0 +1,11 @@
+{
+  "name": "Termalin SSH",
+  "description": "Commands, files, databases and metrics on your servers. No SSH key goes to the AI.",
+  "publisher": "termalinapp",
+  "website": "https://termal.in/",
+  "repository": "https://github.com/termalinapp/termalin-plugin",
+  "url": "https://termal.in/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

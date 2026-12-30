@@ -1,0 +1,11 @@
+{
+  "name": "Screeningpass",
+  "description": "Search jobs and internships read on employers' own career sites, and find the recruiter contact.",
+  "publisher": "Screeningpass",
+  "website": "https://www.screeningpass.ai/",
+  "repository": "https://github.com/Screeningpass/screeningpass-mcp",
+  "url": "https://www.screeningpass.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

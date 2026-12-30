@@ -1,0 +1,11 @@
+{
+  "name": "Allius",
+  "description": "Hides names, emails and cards before an AI model sees them, then puts them back in the answer.",
+  "publisher": "secureaione-jpg",
+  "website": "https://allius.app/",
+  "repository": "https://github.com/secureaione-jpg/allius-agent-kit",
+  "url": "https://allius.app/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Chrome-Stats",
+  "description": "Look up installs, ratings and history of browser extensions and mobile apps.",
+  "publisher": "Chrome-Stats",
+  "website": "https://chrome-stats.com/",
+  "url": "https://chrome-stats.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Chrome-Stats. Extension and app analytics across Chrome, Edge, Firefox, Google Play, and the Apple App Store."
+}

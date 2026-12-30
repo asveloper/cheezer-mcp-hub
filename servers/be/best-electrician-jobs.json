@@ -1,0 +1,11 @@
+{
+  "name": "Best Electrician Jobs",
+  "description": "Employers manage electrician job posts and applicants on BestElectricianJobs.com.",
+  "publisher": "854Labs",
+  "website": "https://www.bestelectricianjobs.com/ai",
+  "repository": "https://github.com/854Labs/best-electrician-jobs",
+  "url": "https://www.bestelectricianjobs.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Asana",
+  "description": "Create and update tasks, projects and goals in Asana and see who does what.",
+  "publisher": "Asana",
+  "website": "https://asana.com/",
+  "url": "https://mcp.asana.com/v2/mcp",
+  "category": "productivity",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "project management, to-do lists, todo"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "nu:legal Lawyer Search",
+  "description": "Find lawyers in Germany in the official register of the bar.",
+  "publisher": "nu:legal",
+  "website": "https://recht.nulegal.eu/anwaelte",
+  "url": "https://recht.nulegal.eu/anwaelte/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Anwaltsuche DE. Lawyers in Germany from the official Bundesrechtsanwaltskammer register. Keyless, read-only."
+}

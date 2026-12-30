@@ -1,0 +1,11 @@
+{
+  "name": "Clannit by Nova (CIVAI)",
+  "description": "Create estate guest visit invites and read your Clannit notifications (including past invite codes and times).",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-bgpt-clannit-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-bgpt-clannit",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

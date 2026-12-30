@@ -1,0 +1,11 @@
+{
+  "name": "MergeLock",
+  "description": "Zero-LLM deterministic git diff integrity checks with Ed25519 Audit Vault receipts.",
+  "publisher": "dark-vector-cognition",
+  "website": "https://darkvectorcognition.ai/mergelock/",
+  "repository": "https://github.com/dark-vector-cognition/mergelock-plugin",
+  "url": "https://mergelock.darkvectorcognition.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Maskin",
+  "description": "Open-source workspace where AI agents do the work and humans set direction. Apache 2.0.",
+  "publisher": "sindre-ai",
+  "website": "https://maskin.io/",
+  "repository": "https://github.com/sindre-ai/maskin",
+  "url": "https://maskin.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "maskin_api_key",
+      "label": "Maskin API key",
+      "hint": "Your Maskin API key (starts with ank_). Find it in Maskin under Settings, MCP.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "maskin_workspace_id",
+      "label": "Maskin workspace ID",
+      "secret": false,
+      "optional": true,
+      "in": "header",
+      "header": "X-Workspace-Id",
+      "template": "{value}"
+    }
+  ],
+  "stars": 8
+}

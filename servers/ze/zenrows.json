@@ -1,0 +1,13 @@
+{
+  "name": "ZenRows",
+  "description": "Scrape protected websites and pull data from them with ZenRows.",
+  "publisher": "ZenRows",
+  "website": "https://zenrows.com/",
+  "repository": "https://github.com/ZenRows/zenrows-mcp",
+  "url": "https://mcp.zenrows.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Zenrows MCP server: Fetch, Extract, Batch, and Browser Sessions for AI agents"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Land Takeoffs",
+  "description": "Get the amounts of earth, pipes and paving from civil plans in PDF or DWG with Land Takeoffs.",
+  "publisher": "Land Takeoffs",
+  "website": "https://www.landtakeoffs.com/ai",
+  "repository": "https://github.com/landtakeoffs/land-takeoffs-mcp",
+  "url": "https://mcp.landtakeoffs.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Land Takeoffs. Sitework takeoffs from civil PDFs, DWG, LandXML: cut/fill, storm, sewer, water, paving quantities"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AllStays",
+  "description": "Find campgrounds, RV parks and truck stops for a road trip in the US on AllStays.",
+  "publisher": "AllStays",
+  "website": "https://allstays.com/",
+  "url": "https://mcp.allstays.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

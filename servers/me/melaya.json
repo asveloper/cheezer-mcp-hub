@@ -1,0 +1,11 @@
+{
+  "name": "Melaya",
+  "description": "Create and run any AI agents systems from 6k+ tools. Give your AI hands access to your Android.",
+  "publisher": "Melaya",
+  "website": "https://melaya.org/",
+  "repository": "https://github.com/melaya-labs/melaya-mcp",
+  "url": "https://api.melaya.org/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

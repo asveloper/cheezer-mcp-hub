@@ -1,0 +1,23 @@
+{
+  "name": "Cookiest",
+  "description": "Send boxes of warm Crumbl cookies to customers or friends, on the same day or later.",
+  "publisher": "Cookiest",
+  "website": "https://cookiestapi.com/",
+  "repository": "https://github.com/benbetterai-org/cookiest-mcp",
+  "url": "https://cookiestapi.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Cookiest API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Cookiest. Local delivery from the nearest Crumbl store, same-day or scheduled Mon through Sat, no markup."
+}

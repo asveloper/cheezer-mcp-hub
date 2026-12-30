@@ -1,0 +1,13 @@
+{
+  "name": "Windmill",
+  "description": "Run Windmill scripts and flows and manage jobs, schedules and variables.",
+  "publisher": "Windmill",
+  "website": "https://www.windmill.dev/",
+  "repository": "https://github.com/windmill-labs/windmill",
+  "url": "https://app.windmill.dev/api/mcp/gateway",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Windmill. Run Windmill scripts and flows and manage jobs, schedules, resources and variables."
+}

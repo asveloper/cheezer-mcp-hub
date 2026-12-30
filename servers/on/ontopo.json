@@ -1,0 +1,11 @@
+{
+  "name": "Ontopo",
+  "description": "Find restaurants, bars and cafes in Israel and book a table on Ontopo.",
+  "publisher": "Ontopo",
+  "website": "https://ontopo.com/",
+  "url": "https://mcp.ontopo.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

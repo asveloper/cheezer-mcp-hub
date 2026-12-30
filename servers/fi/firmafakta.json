@@ -1,0 +1,12 @@
+{
+  "name": "Firmafakta",
+  "description": "Look up any company in Sweden, or find companies there by trade, place and size.",
+  "publisher": "Firmafakta",
+  "website": "https://firmafakta.se/en/ai/",
+  "repository": "https://github.com/firmafakta/mcp",
+  "url": "https://mcp.firmafakta.se",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Firmafakta. Swedish company data: segment companies by industry, place and size, and look up any company."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Hosttime",
+  "description": "Look after your web hosting at Hosttime in Switzerland.",
+  "publisher": "Hosttime",
+  "website": "https://hosttime.ch/",
+  "url": "https://mcp.hosttime.ch/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

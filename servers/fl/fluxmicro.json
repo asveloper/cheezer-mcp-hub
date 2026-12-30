@@ -1,0 +1,10 @@
+{
+  "name": "FluxMicro",
+  "description": "Write offers and invoices and get your tax figures ready in FluxMicro, for freelancers in France.",
+  "publisher": "FluxMicro",
+  "website": "https://fluxmicro.fr/",
+  "url": "https://mcp.fluxmicro.fr/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

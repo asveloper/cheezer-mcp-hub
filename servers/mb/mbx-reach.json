@@ -1,0 +1,10 @@
+{
+  "name": "MBX Reach",
+  "description": "Email marketing: manage your MBX Reach contacts, lists and tags, and write campaign drafts you review and send in MBX Reach.",
+  "publisher": "MediaBoxEnt-Technologies",
+  "repository": "https://github.com/MediaBoxEnt-Technologies/mbx-reach-gemini-extension",
+  "url": "https://mbxreach.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

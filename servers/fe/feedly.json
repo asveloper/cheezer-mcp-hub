@@ -1,0 +1,11 @@
+{
+  "name": "Feedly Threat Intelligence",
+  "description": "Look up vulnerabilities, attacks and the groups behind them in Feedly Threat Intelligence.",
+  "publisher": "Feedly",
+  "website": "https://feedly.com/",
+  "url": "https://mcp.feedly.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

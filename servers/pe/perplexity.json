@@ -1,0 +1,11 @@
+{
+  "name": "Perplexity",
+  "description": "Search the web and get answers with their sources from Perplexity.",
+  "publisher": "Perplexity",
+  "website": "https://perplexity.ai/",
+  "url": "https://api.perplexity.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

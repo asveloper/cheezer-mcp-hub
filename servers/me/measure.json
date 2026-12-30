@@ -1,0 +1,12 @@
+{
+  "name": "Measure",
+  "description": "Find out why your mobile app crashes or runs slowly, from what Measure recorded.",
+  "publisher": "Measure",
+  "website": "https://measure.sh/",
+  "repository": "https://github.com/measure-sh/measure",
+  "url": "https://agent.measure.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Measure. Get to the root cause of mobile app crashes, errors & slow traces with Measure MCP"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SlipHaul",
+  "description": "Keep the papers of a trucking business: invoices, waiting time, claims, tolls and fuel tax.",
+  "publisher": "SlipHaul",
+  "website": "https://sliphaul.com/developers",
+  "url": "https://sliphaul.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SlipHaul. Pay-per-call freight paperwork for AI agents: invoices, detention, claims, carrier checks"
+}

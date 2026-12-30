@@ -1,0 +1,11 @@
+{
+  "name": "ECMWF",
+  "description": "Find weather charts and forecast data of the European weather centre.",
+  "publisher": "ECMWF",
+  "website": "https://ecmwf.int/",
+  "url": "https://mcp.ecmwf.int/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

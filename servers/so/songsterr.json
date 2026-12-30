@@ -1,0 +1,12 @@
+{
+  "name": "Songsterr",
+  "description": "Find guitar, bass and drum tabs, keep favorites and order a tab of a YouTube video on Songsterr.",
+  "publisher": "Songsterr",
+  "website": "https://www.songsterr.com/ai-assistants",
+  "url": "https://www.songsterr.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Songsterr. Search guitar, bass and drum tabs, keep your favorites, and order AI tabs from YouTube videos."
+}

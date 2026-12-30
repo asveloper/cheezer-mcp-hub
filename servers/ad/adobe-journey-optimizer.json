@@ -1,0 +1,11 @@
+{
+  "name": "Adobe Journey Optimizer",
+  "description": "Inspect journeys and campaigns in Adobe Journey Optimizer and find out why one does not deliver.",
+  "publisher": "Adobe",
+  "website": "https://adobe.com/",
+  "url": "https://ajo-mcp.adobe.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

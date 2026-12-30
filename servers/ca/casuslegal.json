@@ -1,0 +1,10 @@
+{
+  "name": "CasusLegal",
+  "description": "Search Russian and English court decisions and comments on the civil code in CasusLegal.",
+  "publisher": "CasusLegal",
+  "website": "https://casus.legal/",
+  "url": "https://mcp.casus.legal/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

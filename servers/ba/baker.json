@@ -1,0 +1,11 @@
+{
+  "name": "Baker",
+  "description": "Read company context and prepare paid-media work for review in Baker.",
+  "publisher": "koda-sl",
+  "website": "https://withbaker.com/",
+  "repository": "https://github.com/koda-sl/baker-agent-kit",
+  "url": "https://mcp.withbaker.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

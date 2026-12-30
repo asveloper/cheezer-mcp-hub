@@ -1,0 +1,22 @@
+{
+  "name": "Tweetsmash",
+  "description": "Search and sort the posts you saved on X and export them with Tweetsmash.",
+  "publisher": "Tweetsmash",
+  "website": "https://tweetsmash.com/",
+  "url": "https://mcp.tweetsmash.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Tweetsmash API token",
+      "hint": "At tweetsmash.com/integrations/api.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Search, label, and manage your X (Twitter) bookmarks from any MCP client via Tweetsmash"
+}

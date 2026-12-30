@@ -1,0 +1,11 @@
+{
+  "name": "DropTheHassle",
+  "description": "Your AI publishes your site: free HTTPS link, or a .com for €19 that goes live with no DNS.",
+  "publisher": "bosmdavid-gif",
+  "website": "https://dropthehassle.com/",
+  "repository": "https://github.com/bosmdavid-gif/dropthehassle-gemini",
+  "url": "https://dropthehassle.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

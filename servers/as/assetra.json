@@ -1,0 +1,12 @@
+{
+  "name": "Assetra",
+  "description": "Look up prices of graded trading cards and follow your collection.",
+  "publisher": "Assetra",
+  "website": "https://assetra.co/ai",
+  "repository": "https://github.com/Assetraco/agent-skills",
+  "url": "https://assetra.co/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Assetra: graded trading card prices & portfolio. PSA/BGS/CGC comps across 8 venues, batch pricing, cert lookup, live auctions & OAuth portfolio."
+}

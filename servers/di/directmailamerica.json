@@ -1,0 +1,11 @@
+{
+  "name": "DirectMailAmerica",
+  "description": "Quote, preview and approve U.S. letters and postcards; edit cover sheets and inspect mailing status.",
+  "publisher": "blockrushusa",
+  "website": "https://directmailamerica.com/agents",
+  "repository": "https://github.com/blockrushusa/directmailamerica-gemini",
+  "url": "https://directmailamerica.com/api/mcp-narrow",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

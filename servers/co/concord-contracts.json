@@ -1,0 +1,11 @@
+{
+  "name": "Concord Contracts",
+  "description": "Draft contracts, have them approved and signed and watch their renewals in Concord.",
+  "publisher": "Concord",
+  "website": "https://concord.app/",
+  "url": "https://mcp.concord.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

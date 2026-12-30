@@ -1,0 +1,10 @@
+{
+  "name": "Búho",
+  "description": "Compare prices of medicines at more than 30 pharmacies in Chile with Búho.",
+  "publisher": "Búho",
+  "website": "https://buhochile.com/",
+  "url": "https://mcp.buhochile.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

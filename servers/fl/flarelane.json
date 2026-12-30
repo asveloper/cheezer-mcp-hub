@@ -1,0 +1,10 @@
+{
+  "name": "FlareLane",
+  "description": "Look after the messages that your app or shop sends to customers in FlareLane.",
+  "publisher": "FlareLane",
+  "website": "https://flarelane.com/",
+  "url": "https://mcp.flarelane.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

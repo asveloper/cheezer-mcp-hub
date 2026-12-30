@@ -1,0 +1,11 @@
+{
+  "name": "BlooTrue",
+  "description": "List your BlooTrue review widgets, get their embed code and install steps, see where they are live.",
+  "publisher": "bloolab",
+  "website": "https://www.blootrue.com/docs/agents",
+  "repository": "https://github.com/bloolab/blootrue-mcp",
+  "url": "https://api.blootrue.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "OpenBudget",
+  "description": "Ask about your bank accounts, spending, budgets, debts and investments.",
+  "publisher": "OpenBudget",
+  "website": "https://openbudget.sh/",
+  "repository": "https://github.com/markets-ai/openbudget-mcp",
+  "url": "https://api.openbudget.sh/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenBudget MCP Server. Ask your AI about bank accounts, spending, budgets, debts, holdings, and investment activity."
+}

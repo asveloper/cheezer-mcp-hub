@@ -1,0 +1,24 @@
+{
+  "name": "PR-CY",
+  "description": "Check keywords, rankings and websites with the Russian SEO service PR-CY.",
+  "publisher": "PR-CY",
+  "repository": "https://github.com/costeels/pr-cy-mcp-docs",
+  "url": "https://mcp-server.pr-cy.ru",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PR-CY API key",
+      "hint": "Authenticate with your own PR-CY API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "PR-CY MCP. SEO tools for keywords, SERP, rankings, site audits, search analytics and content workflows.. SEO"
+}

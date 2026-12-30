@@ -1,0 +1,11 @@
+{
+  "name": "Rqeim",
+  "description": "Deploy, preview and diagnose the apps on your Rqeim account.",
+  "publisher": "Rqeim",
+  "website": "https://app.rqeim.com/",
+  "repository": "https://github.com/Rqeim/rqeim-mcp",
+  "url": "https://app.rqeim.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

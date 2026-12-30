@@ -1,0 +1,23 @@
+{
+  "name": "Zeroflow",
+  "description": "Read-only market data for Zero L1 and Open ATLAS: funding, open interest, and collateral flows.",
+  "publisher": "peakyragnar",
+  "website": "https://zeroflow.dev/",
+  "repository": "https://github.com/peakyragnar/zeroflow-mcp",
+  "url": "https://mcp.zeroflow.dev/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "zeroflow_api_key",
+      "label": "Zeroflow API key",
+      "hint": "Get a key at zeroflow.dev/console to query market data. The dataset schema is public.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

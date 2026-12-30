@@ -1,0 +1,10 @@
+{
+  "name": "OnDuty",
+  "description": "Look up the shifts, working hours and events of your staff in Austria in OnDuty. It only reads.",
+  "publisher": "OnDuty",
+  "website": "https://onduty.tech/",
+  "url": "https://mcp.onduty.tech/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

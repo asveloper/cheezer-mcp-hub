@@ -1,0 +1,10 @@
+{
+  "name": "OpenNISAR",
+  "description": "See how the ground moves at places on Earth, measured by the radar satellite NISAR.",
+  "publisher": "OpenNISAR",
+  "website": "https://opennisar.org/",
+  "url": "https://api.opennisar.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true
+}

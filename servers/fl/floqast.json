@@ -1,0 +1,10 @@
+{
+  "name": "FloQast",
+  "description": "Follow the tasks and checks of your company's month-end close in FloQast.",
+  "publisher": "FloQast",
+  "website": "https://floqast.app/",
+  "url": "https://mcp.floqast.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

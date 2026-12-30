@@ -1,0 +1,35 @@
+{
+  "name": "Pine Script by jpantsjoha",
+  "description": "Checks Pine Script v6 for TradingView and looks up the real signatures of its functions.",
+  "publisher": "jpantsjoha",
+  "repository": "https://github.com/jpantsjoha/pinescript-plugin",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 4,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "jpantsjoha/pinescript-plugin",
+      "commit": "ea15df51ac6bd741cc1110eb54c48c35a474a608",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "npm"
+      }
+    },
+    "command": "node",
+    "args": ["mcp/server.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 29245440
+  },
+  "tools": [
+    {
+      "name": "validate_pine_script",
+      "description": "Validate Pine Script v6 source and return structured diagnostics with line numbers. Runs the same three diagnostic sources as the VS Code extension, so the result matches what the user sees in their…"
+    },
+    {
+      "name": "lookup_pine_reference",
+      "description": "Return the real signature of a Pine Script v6 built-in — required and optional parameters, and every overload. Use this instead of recalling a signature: wrong parameter names are the most common…"
+    }
+  ]
+}

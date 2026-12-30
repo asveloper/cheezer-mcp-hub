@@ -1,0 +1,11 @@
+{
+  "name": "SuiteDash (Official)",
+  "description": "Official SuiteDash server: contacts, deals, projects, tasks, time, invoices, proposals and reports.",
+  "publisher": "SuiteDash",
+  "website": "https://suitedash.com/",
+  "repository": "https://github.com/suitedash/suitedash-mcp",
+  "url": "https://app.suitedash.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

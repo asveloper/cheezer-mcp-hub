@@ -1,0 +1,10 @@
+{
+  "name": "DPIP",
+  "description": "Look up earthquakes, weather and warnings of danger in Taiwan as they are reported.",
+  "publisher": "ExpTech",
+  "website": "https://exptech.dev/",
+  "url": "https://api.core.exptech.dev/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true
+}

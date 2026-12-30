@@ -1,0 +1,11 @@
+{
+  "name": "Slaide",
+  "description": "Create and change slide decks and documents and save them for PowerPoint and Word.",
+  "publisher": "Slaide",
+  "website": "https://www.slaide.de/ai-assistants",
+  "url": "https://app.slaide.de/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Presentations & Slides by Slaide. AI presentation maker: create, edit and export PowerPoint slide decks and documents from chat."
+}

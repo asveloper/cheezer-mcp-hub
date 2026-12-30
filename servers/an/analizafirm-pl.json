@@ -1,0 +1,23 @@
+{
+  "name": "AnalizaFirm.pl",
+  "description": "Look up Polish companies: yearly accounts, rating, insolvency and owners.",
+  "publisher": "AnalizaFirm.pl",
+  "website": "https://analizafirm.pl/",
+  "url": "https://analizafirm.pl/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AnalizaFirm.pl API key",
+      "hint": "AnalizaFirm.pl API key (af_...), get it at analizafirm.pl/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AnalizaFirm.pl - Polish companies (KRS). Polish companies from KRS: financial statements, A-E credit rating, insolvency, VAT, owners"
+}

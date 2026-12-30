@@ -1,0 +1,10 @@
+{
+  "name": "CourtAPI",
+  "description": "Look up cases and documents of the federal courts in the US with CourtAPI.",
+  "publisher": "CourtAPI",
+  "website": "https://courtapi.com/",
+  "url": "https://mcp.courtapi.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

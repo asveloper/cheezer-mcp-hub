@@ -1,0 +1,11 @@
+{
+  "name": "Base44",
+  "description": "Build and change web apps on Base44 by describing what they should do.",
+  "publisher": "Base44",
+  "website": "https://base44.com/",
+  "url": "https://app.base44.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

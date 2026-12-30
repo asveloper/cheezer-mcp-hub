@@ -1,0 +1,10 @@
+{
+  "name": "AWS IAM Data",
+  "description": "Look up the services, actions and resources behind permissions at AWS, updated every day.",
+  "publisher": "AWS IAM Data",
+  "website": "https://awsiamdata.com/",
+  "url": "https://mcp.awsiamdata.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rolepeach job search",
+  "description": "Search US jobs and internships; Peach writes each application from your résumé for you to approve.",
+  "publisher": "nuttallp",
+  "website": "https://rolepeach.com/",
+  "repository": "https://github.com/nuttallp/rolepeach-jobs",
+  "url": "https://rolepeach.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

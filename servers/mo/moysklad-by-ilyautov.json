@@ -1,0 +1,222 @@
+{
+  "name": "MoySklad by ilyautov",
+  "description": "Stock, goods, orders, documents and reports of a company in MoySklad.",
+  "publisher": "ilyautov",
+  "repository": "https://github.com/ilyautov/moysklad-mcp-ru",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "moysklad_token",
+      "label": "MoySklad access token",
+      "hint": "In MoySklad, under Settings, Users, Access tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "MOYSKLAD_TOKEN"
+    },
+    {
+      "id": "moysklad_allow_write",
+      "label": "Allow changes",
+      "hint": "1 lets it make, post and delete documents. Without it, it only reads.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "MOYSKLAD_ALLOW_WRITE"
+    }
+  ],
+  "stars": 3,
+  "excludeTools": ["ms_list_cabinets", "ms_add_cabinet", "ms_set_key", "ms_use_cabinet", "ms_remove_cabinet"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "moysklad-mcp-ru",
+      "version": "0.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "moysklad-mcp-ru",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 36757504
+  },
+  "tools": [
+    {
+      "name": "ms_check_auth",
+      "title": "MS check credentials",
+      "description": "Check whether the required credentials are present in the environment. Does NOT reveal secret values — only reports which variables are set. Returns JSON: {\"ready\": bool, \"missing\": [str]…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_list_sections",
+      "title": "MS list sections",
+      "description": "List API sections and how many catalog endpoints each contains.",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_section",
+      "title": "MS get section",
+      "description": "List all endpoints in one section. Args: section: section name (see ms_list_sections), e.g. \"statistics\". Returns JSON list of {operation_id, method, path, safety, summary}.",
+      "readOnly": true
+    },
+    {
+      "name": "ms_search_methods",
+      "title": "MS search methods",
+      "description": "Search the endpoint catalog by keyword (works in Russian and English). Args: query: free text, e.g. \"остатки\", \"stocks\", \"update price\". limit: max results (1-50). Returns JSON list of matching…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_map",
+      "title": "MS capabilities map",
+      "description": "The big picture: business entities this API covers and the go-to methods for each. Call with no args to see the whole map (\"you are here\"); pass entity=\"reviews\" (or stocks/prices/orders/…) to list…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_describe_method",
+      "title": "MS describe method",
+      "description": "Return the full catalog record for one endpoint: method, host, path, scope, safety level, pagination style, rate limit, params and doc URL.",
+      "readOnly": true
+    },
+    {
+      "name": "ms_call_method",
+      "title": "MS read catalog method",
+      "description": "Execute one READ endpoint from the catalog by operation_id. Target API: https://dev.moysklad.ru/doc/api/remap/1.2/. Reads only: nothing here changes data, so it runs without confirmation. To change…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_write_method",
+      "title": "MS write catalog method",
+      "description": "Execute one WRITE endpoint from the catalog: create or update data. Target API: https://dev.moysklad.ru/doc/api/remap/1.2/. Requires confirm_write=true; nothing is sent without it. Irreversible…"
+    },
+    {
+      "name": "ms_delete_method",
+      "title": "MS destructive catalog method",
+      "description": "Execute one DESTRUCTIVE endpoint: deletes or irreversibly changes data. Target API: https://dev.moysklad.ru/doc/api/remap/1.2/. Both confirm_write=true and i_understand_this_modifies_data=true are…"
+    },
+    {
+      "name": "ms_get_raw",
+      "title": "MS read raw path",
+      "description": "Read ANY endpoint by path, including ones missing from the catalog. Target API: https://dev.moysklad.ru/doc/api/remap/1.2/. Safe verbs only (GET, HEAD, OPTIONS). To change data use ms_write_raw, to…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_write_raw",
+      "title": "MS write raw path",
+      "description": "Create or update data at ANY path, including paths not in the catalog. Target API: https://dev.moysklad.ru/doc/api/remap/1.2/. POST, PUT and PATCH only; requires confirm_write=true. Args: method…"
+    },
+    {
+      "name": "ms_delete_raw",
+      "title": "MS destructive raw path",
+      "description": "Delete data at ANY path, including paths not in the catalog. Target API: https://dev.moysklad.ru/doc/api/remap/1.2/. DELETE only. Both confirm_write=true and i_understand_this_modifies_data=true are…"
+    },
+    {
+      "name": "ms_fetch_all",
+      "title": "MS fetch all pages",
+      "description": "Auto-paginate a read endpoint and return every row in one response. Handles offset, last_id, cursor (Ozon v4/v5), page and WB lastChangeDate styles. The array path is taken from the catalog…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_list_workflows",
+      "title": "MS list workflows",
+      "description": "List ready-made analytical workflows (recipes) for this marketplace. Returns JSON: [{name, category, when_to_use}]. Use {svc}_get_workflow to fetch the full step-by-step plan for one.",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_workflow",
+      "title": "MS get workflow",
+      "description": "Return the full plan for one workflow: ordered steps (each naming a catalog operation_id and why), interpretation guidance, and common mistakes to avoid. Args: name: workflow name (see…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_stock",
+      "title": "MoySklad current stock",
+      "description": "Current stock snapshot, grouped by product (fast /report/stock/all/current). Args: stock_type: quantity | freeStock | reserve | inTransit | stock. Default quantity. include_zero: include zero-stock…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_products",
+      "title": "MoySklad products (assortment)",
+      "description": "List products/services/bundles (assortment) with prices and stock. Args: limit: page size, max 1000. offset: pagination offset. filter: optional MoySklad filter expression (e.g. \"archived=false\")…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_orders",
+      "title": "MoySklad customer orders",
+      "description": "List customer orders. Document total is \"sum\" (kopecks in raw API). Args: limit: page size, max 1000. offset: pagination offset. filter: optional MoySklad filter (e.g. \"moment>=2026-06-01 00:00:00\")…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_profit",
+      "title": "MoySklad profitability by product",
+      "description": "Profitability by product (sale, cost, profit, margin). Money in kopecks. Args: moment_from / moment_to: period bounds \"YYYY-MM-DD HH:MM:SS\" (report needs them). limit/offset: pagination (rows under…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_money",
+      "title": "MoySklad cash balances by account",
+      "description": "Cash balances by account/cashbox (kopecks). For cashflow over time use ms_call_method('ms_get_report_money_plotseries', ...) from the map. Args: rubles: convert kopeck balances to rubles (default…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_turnover",
+      "title": "MoySklad turnover by product",
+      "description": "Turnover by product: opening/income/outcome/closing in qty and money (kopecks). Args: moment_from / moment_to: period bounds \"YYYY-MM-DD HH:MM:SS\" (required by the report). limit/offset: pagination…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_counterparties",
+      "title": "MoySklad counterparties",
+      "description": "Counterparties (customers and suppliers). Balance fields in kopecks. Args: limit/offset: pagination. filter: MoySklad filter (e.g. \"name~ООО\"). rubles: convert kopeck balance fields to rubles…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_stores",
+      "title": "MoySklad warehouses",
+      "description": "Warehouses/stores (small dictionary). No money fields. Returns JSON: {\"ok\": true, \"data\": {\"meta\", \"rows\": [ {name, id, ...} ]}}.",
+      "readOnly": true
+    },
+    {
+      "name": "ms_get_documents",
+      "title": "MoySklad role documents (read)",
+      "description": "List a role document by type. Document total in \"sum\" (kopecks). Args: doc_type: one of demand | supply | purchaseorder | invoiceout | invoicein | salesreturn | purchasereturn. limit/offset…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_ping",
+      "title": "MoySklad live auth check",
+      "description": "Live connectivity + auth check: GET assortment?limit=1. Returns {\"ok\": true, \"status\": 200, \"data\": {...}} when the token works, or the canonical error envelope (auth/forbidden/network/...)…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_build_purchaseorder",
+      "title": "MoySklad build purchase order (preview, no write)",
+      "description": "PREVIEW a purchase order: resolve names to refs and show the EXACT body ms_create_purchaseorder would send (money already kopecks). Performs READS to resolve names; sends NO write. Inspect the…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_create_purchaseorder",
+      "title": "MoySklad create purchase order (draft)",
+      "description": "Create a purchase order as a DRAFT (applicable=false — not posted, moves nothing). WRITE — requires confirm_write=true. Posting is separate (ms_post_document). Writes also require…"
+    },
+    {
+      "name": "ms_build_document",
+      "title": "MoySklad build a role document (preview, no write)",
+      "description": "PREVIEW any role document: resolve names to refs and show the EXACT body ms_create_document would send (money already kopecks). READS only; no write. Args: doc_type: one of demand | supply |…",
+      "readOnly": true
+    },
+    {
+      "name": "ms_create_document",
+      "title": "MoySklad create a role document (draft)",
+      "description": "Create ANY role document as a DRAFT (applicable=false — not posted, moves nothing). WRITE — requires confirm_write=true AND MOYSKLAD_ALLOW_WRITE=1. Posting is a separate destructive step…"
+    },
+    {
+      "name": "ms_post_document",
+      "title": "MoySklad post (провести) a document",
+      "description": "POST / провести a document: sets applicable=true, which MOVES STOCK AND MONEY in the books. DESTRUCTIVE — requires confirm_write=true AND i_understand_this_modifies_data=true. Separate from creation…"
+    },
+    {
+      "name": "ms_delete_document",
+      "title": "MoySklad delete a document",
+      "description": "DELETE a document — e.g. remove a test draft to clean up. DESTRUCTIVE — requires both confirmations. Args: doc_type: one of demand|supply|purchaseorder|invoiceout|invoicein|…"
+    }
+  ]
+}

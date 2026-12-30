@@ -1,0 +1,11 @@
+{
+  "name": "Mployer Advisor",
+  "description": "Compare employee benefits and look up insurance brokers for companies in the US with Mployer.",
+  "publisher": "Mployer",
+  "website": "https://mployeradvisor.com/",
+  "url": "https://mcp.mployeradvisor.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

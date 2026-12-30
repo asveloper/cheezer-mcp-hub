@@ -1,0 +1,11 @@
+{
+  "name": "FindBytes",
+  "description": "Search ads for homes, cars, used goods and jobs in 22 European countries with FindBytes. It only reads.",
+  "publisher": "FindBytes",
+  "website": "https://findbytes.ai/",
+  "url": "https://mcp.findbytes.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FindBytes. Search classified ads from European marketplaces: rentals, homes, vehicles, second-hand goods, jobs."
+}

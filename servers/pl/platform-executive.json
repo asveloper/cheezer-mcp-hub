@@ -1,0 +1,12 @@
+{
+  "name": "Platform Executive",
+  "description": "Read analyses of companies, cities and industries from Platform Executive.",
+  "publisher": "Platform Executive",
+  "website": "https://www.platformexecutive.com/data-api-strategic-intelligence/",
+  "url": "https://mcp.platformexecutive.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Platform Executive. Enterprise SWOT analyses, city strategic profiles, industry briefs, and 13-week Disruption Signals."
+}

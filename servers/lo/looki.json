@@ -1,0 +1,10 @@
+{
+  "name": "Looki",
+  "description": "Search and explore your Looki memories.",
+  "publisher": "Looki",
+  "repository": "https://github.com/looki-ai/looki-plugin",
+  "url": "https://open.looki.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 6
+}

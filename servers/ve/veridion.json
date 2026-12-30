@@ -1,0 +1,12 @@
+{
+  "name": "Veridion",
+  "description": "Look up companies with their size, places, products, parent firms and ESG figures in Veridion.",
+  "publisher": "Veridion",
+  "website": "https://veridion.com/",
+  "url": "https://data.veridion.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Veridion. Company matching, firmographics, corporate groups, locations, products and ESG data from Veridion."
+}

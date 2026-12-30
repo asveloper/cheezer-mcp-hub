@@ -1,0 +1,13 @@
+{
+  "name": "CoinMarketCap",
+  "description": "Look up crypto prices, rankings, exchange figures and on-chain data from CoinMarketCap.",
+  "publisher": "CoinMarketCap",
+  "website": "https://coinmarketcap.com/",
+  "url": "https://mcp.coinmarketcap.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["cmc", "coinmarketcap"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "CoinMarketCap. Official CoinMarketCap MCP server: real-time crypto prices, market cap, rankings and exchange data."
+}

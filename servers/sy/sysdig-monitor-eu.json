@@ -1,0 +1,11 @@
+{
+  "name": "Sysdig Monitor EU",
+  "description": "See how your cloud servers and containers are doing in Sysdig Monitor, region EU.",
+  "publisher": "Sysdig",
+  "website": "https://sysdig.com/",
+  "url": "https://eu1.app.sysdig.com/mcp/monitor",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

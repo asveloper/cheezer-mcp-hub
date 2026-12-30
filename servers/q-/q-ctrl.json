@@ -1,0 +1,11 @@
+{
+  "name": "Q-CTRL",
+  "description": "Work with the Q-CTRL software that helps you run programs on quantum computers.",
+  "publisher": "Q-CTRL",
+  "website": "https://q-ctrl.com/",
+  "url": "https://mcp.q-ctrl.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

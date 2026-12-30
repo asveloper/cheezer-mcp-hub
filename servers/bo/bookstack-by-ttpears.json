@@ -1,0 +1,275 @@
+{
+  "name": "BookStack by ttpears",
+  "description": "Search and read the books and pages of your BookStack wiki and, if you allow it, write them.",
+  "publisher": "ttpears",
+  "repository": "https://github.com/ttpears/bookstack-mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "bookstack_base_url",
+      "label": "Address of your BookStack",
+      "hint": "Such as https://wiki.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "BOOKSTACK_BASE_URL"
+    },
+    {
+      "id": "bookstack_token_id",
+      "label": "BookStack token ID",
+      "hint": "In BookStack, on your profile, under API Tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "BOOKSTACK_TOKEN_ID"
+    },
+    {
+      "id": "bookstack_token_secret",
+      "label": "BookStack token secret",
+      "hint": "Shown once, when the token is made.",
+      "secret": true,
+      "in": "env",
+      "variable": "BOOKSTACK_TOKEN_SECRET"
+    },
+    {
+      "id": "bookstack_enable_write",
+      "label": "Allow changes",
+      "hint": "Write true to let your agents change pages.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "BOOKSTACK_ENABLE_WRITE"
+    }
+  ],
+  "stars": 68,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "bookstack-mcp",
+      "version": "5.10.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "bookstack-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 33697792
+  },
+  "tools": [
+    {
+      "name": "search_content",
+      "description": "Search BookStack content. Supports advanced syntax like {type:page} or {book_id:5}. {created_by:X}/{updated_by:X}/{owned_by:X} take a user slug or 'me' — use find_users to resolve names to slugs.",
+      "readOnly": true
+    },
+    {
+      "name": "search_pages",
+      "description": "Search BookStack pages, optionally within a book. Same user-ID caveat as search_content.",
+      "readOnly": true
+    },
+    {
+      "name": "get_books",
+      "description": "List books with optional filter/sort.",
+      "readOnly": true
+    },
+    {
+      "name": "get_book",
+      "description": "Get a book.",
+      "readOnly": true
+    },
+    {
+      "name": "get_pages",
+      "description": "List pages with previews.",
+      "readOnly": true
+    },
+    {
+      "name": "get_page",
+      "description": "Get a page. Returns one format (default markdown); use offset/limit + content_next_offset to paginate large pages.",
+      "readOnly": true
+    },
+    {
+      "name": "get_chapters",
+      "description": "List chapters; optional book_id.",
+      "readOnly": true
+    },
+    {
+      "name": "get_chapter",
+      "description": "Get a chapter.",
+      "readOnly": true
+    },
+    {
+      "name": "export_page",
+      "description": "Export a page (PDF/ZIP return download URL).",
+      "readOnly": true
+    },
+    {
+      "name": "export_book",
+      "description": "Export a book.",
+      "readOnly": true
+    },
+    {
+      "name": "export_chapter",
+      "description": "Export a chapter.",
+      "readOnly": true
+    },
+    {
+      "name": "get_recent_changes",
+      "description": "List content updated in the last N days.",
+      "readOnly": true
+    },
+    {
+      "name": "get_shelves",
+      "description": "List shelves (book collections).",
+      "readOnly": true
+    },
+    {
+      "name": "get_shelf",
+      "description": "Get a shelf including its books.",
+      "readOnly": true
+    },
+    {
+      "name": "get_attachments",
+      "description": "List attachments (files and links).",
+      "readOnly": true
+    },
+    {
+      "name": "get_attachment",
+      "description": "Get an attachment with download_url.",
+      "readOnly": true
+    },
+    {
+      "name": "get_comments",
+      "description": "List comments (optional page_id). BookStack v25.11+.",
+      "readOnly": true
+    },
+    {
+      "name": "get_comment",
+      "description": "Get a comment. BookStack v25.11+.",
+      "readOnly": true
+    },
+    {
+      "name": "get_revisions",
+      "description": "List saved page revisions (optional page_id), without their content. Use sort '-id' for newest first. BookStack v26.12+.",
+      "readOnly": true
+    },
+    {
+      "name": "get_revision",
+      "description": "Get a page as it was at one revision. Takes the revision ID from get_revisions, not the page ID or revision_number. Use offset/limit + content_next_offset to paginate. BookStack v26.12+.",
+      "readOnly": true
+    },
+    {
+      "name": "get_revision_changes",
+      "description": "Get an HTML diff of what a revision changed from the one before it. previous_revision_id is null for the oldest revision. Use offset/limit + content_next_offset to paginate. BookStack v26.12+.",
+      "readOnly": true
+    },
+    {
+      "name": "find_users",
+      "description": "List users; filter by name/email/slug (partial match). Resolves names to user slugs for {created_by:X}/{updated_by:X}/{owned_by:X} search filters. Requires admin token.",
+      "readOnly": true
+    },
+    {
+      "name": "get_recycle_bin",
+      "description": "List recycle-bin items. Admin token required.",
+      "readOnly": true
+    },
+    {
+      "name": "list_images",
+      "description": "List gallery images, optionally filtered by their page ID.",
+      "readOnly": true
+    },
+    {
+      "name": "create_image",
+      "description": "Upload a gallery image from exactly one absolute file_path or HTTP(S) url. Server source policy applies. Returns hosted URL, thumbnails and HTML/Markdown content."
+    },
+    {
+      "name": "delete_image",
+      "description": "Delete a gallery image and its thumbnails. Existing page references may break."
+    },
+    {
+      "name": "create_book",
+      "description": "Create a new book in BookStack"
+    },
+    {
+      "name": "create_chapter",
+      "description": "Create a new chapter within a book"
+    },
+    {
+      "name": "update_book",
+      "description": "Update an existing book"
+    },
+    {
+      "name": "update_chapter",
+      "description": "Update an existing chapter. Pass book_id to move the chapter to a different book, or priority to reorder it within its book."
+    },
+    {
+      "name": "create_page",
+      "description": "Create a new page in BookStack. Pass include_content: false for a short receipt (id, revision_count, url and similar) when you do not need the saved content returned."
+    },
+    {
+      "name": "update_page",
+      "description": "Update an existing page. Pass book_id (and optionally chapter_id) to move the page to a different location, or priority to reorder it. To change one passage of a page, replace_in_page avoids…"
+    },
+    {
+      "name": "replace_in_page",
+      "description": "Edit part of a page without resending it: replaces the one exact occurrence of old_text in the page's stored source (its Markdown when the page has Markdown source, otherwise its stored HTML) and…"
+    },
+    {
+      "name": "create_shelf",
+      "description": "Create a new book shelf (collection)"
+    },
+    {
+      "name": "update_shelf",
+      "description": "Update an existing book shelf"
+    },
+    {
+      "name": "delete_shelf",
+      "description": "Delete a book shelf (collection)"
+    },
+    {
+      "name": "create_attachment",
+      "description": "Create a new link attachment to a page"
+    },
+    {
+      "name": "update_attachment",
+      "description": "Update an existing attachment"
+    },
+    {
+      "name": "delete_attachment",
+      "description": "Delete an attachment"
+    },
+    {
+      "name": "delete_book",
+      "description": "Delete a book. Goes to the recycle bin and can be restored from there."
+    },
+    {
+      "name": "delete_chapter",
+      "description": "Delete a chapter. Goes to the recycle bin and can be restored from there."
+    },
+    {
+      "name": "delete_page",
+      "description": "Delete a page. Goes to the recycle bin and can be restored from there."
+    },
+    {
+      "name": "create_comment",
+      "description": "Add a comment to a page. Pass the parent comment's local_id as parent_id to reply to it. Requires BookStack v25.11+."
+    },
+    {
+      "name": "update_comment",
+      "description": "Edit a comment's body or archive/unarchive it. Requires BookStack v25.11+."
+    },
+    {
+      "name": "delete_comment",
+      "description": "Delete a comment. Requires BookStack v25.11+."
+    },
+    {
+      "name": "restore_revision",
+      "description": "Restore a page to an earlier revision, replacing its current name and content. Takes the revision ID from get_revisions. Requires permission to update the page. BookStack v26.12+."
+    },
+    {
+      "name": "restore_deleted",
+      "description": "Restore a deleted item from the recycle bin. Use the deletion ID from get_recycle_bin (not the original entity ID). Requires admin permissions."
+    },
+    {
+      "name": "permanently_delete",
+      "description": "PERMANENTLY destroys a deleted item — this cannot be undone. Use the deletion ID from get_recycle_bin. Requires admin permissions."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "CAAC Go",
+  "description": "Train, test and install a chat helper for your website with CAAC Go.",
+  "publisher": "Crescendo Lab",
+  "website": "https://caacgo.cresclab.com/",
+  "url": "https://caacgo.cresclab.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CAAC Go. Train, test, install and review a website AI agent (CAAC Go) from any MCP client."
+}

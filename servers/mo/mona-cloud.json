@@ -1,0 +1,10 @@
+{
+  "name": "MONA Cloud",
+  "description": "Put your apps online and see your bills at MONA Cloud, a host in Vietnam.",
+  "publisher": "MONA",
+  "website": "https://monacloud.vn/",
+  "url": "https://mcp.monacloud.vn/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

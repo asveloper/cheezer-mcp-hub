@@ -1,0 +1,12 @@
+{
+  "name": "aloha.fyi",
+  "description": "Find tours, restaurants, events and the weather in Hawaii and plan a day there. It only reads.",
+  "publisher": "aloha.fyi",
+  "website": "https://aloha.fyi/",
+  "repository": "https://github.com/baphometnxg/aloha-fyi-mcp",
+  "url": "https://mcp.aloha.fyi/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "aloha.fyi Hawaii. Read-only Hawaii MCP: 2,500+ tours, 600+ restaurants, events, weather, day itineraries, 4 islands."
+}

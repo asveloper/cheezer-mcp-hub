@@ -1,0 +1,11 @@
+{
+  "name": "Great Question",
+  "description": "Run user research from any AI tool. Create studies, recruit participants, query insights.",
+  "publisher": "Great Question",
+  "website": "https://greatquestion.co/",
+  "repository": "https://github.com/GreatQuestion/mcp",
+  "url": "https://greatquestion.co/api/mcp/v1",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

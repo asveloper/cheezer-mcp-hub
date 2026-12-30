@@ -1,0 +1,11 @@
+{
+  "name": "ChinaMedsCheck",
+  "description": "Screen 38 medications against China Customs GACC rules, CAAC limits & airport desks.",
+  "publisher": "AbigailDavised",
+  "website": "https://chinamedscheck.com/",
+  "repository": "https://github.com/AbigailDavised/chinamedscheck-mcp",
+  "url": "https://chinamedscheck.com/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 0
+}

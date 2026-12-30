@@ -1,0 +1,11 @@
+{
+  "name": "Transistor",
+  "description": "Look after your podcast on Transistor: publish episodes and see how many people listen.",
+  "publisher": "Transistor",
+  "website": "https://transistor.fm/",
+  "url": "https://mcp.transistor.fm/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

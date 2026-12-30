@@ -1,0 +1,12 @@
+{
+  "name": "QED",
+  "description": "Search math theorems proved in Lean 4, with their exact statements and how they were checked.",
+  "publisher": "QED",
+  "website": "https://qedsquare.com/",
+  "repository": "https://github.com/stubbi/qed",
+  "url": "https://qedsquare.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "QED. Lean theorems verified by QED: exact statements, kernel verdicts, axioms and the signed log."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Aqar",
+  "description": "Search homes and land for sale or rent in Saudi Arabia on Aqar.",
+  "publisher": "Aqar",
+  "website": "https://aqar.fm/",
+  "url": "https://mcp.aqar.fm/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

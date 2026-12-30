@@ -1,0 +1,11 @@
+{
+  "name": "InXpress",
+  "description": "Work with your parcels and shipping prices at InXpress, which offers the rates of many carriers.",
+  "publisher": "InXpress",
+  "website": "https://inxpress.com/",
+  "url": "https://mcp.inxpress.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

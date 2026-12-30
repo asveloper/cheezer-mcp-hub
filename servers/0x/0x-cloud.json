@@ -1,0 +1,12 @@
+{
+  "name": "0x.cloud",
+  "description": "Order and run virtual servers in Warsaw at the host 0x.cloud and see exact prices first.",
+  "publisher": "0x.cloud",
+  "website": "https://0x.cloud/",
+  "repository": "https://github.com/0xcloudhosting/mcp",
+  "url": "https://0x.cloud/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "0x Cloud. Cloud VPS your AI agent buys and runs: exact prices, create servers, run commands, spend limits"
+}

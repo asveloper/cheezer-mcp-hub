@@ -1,0 +1,11 @@
+{
+  "name": "hotelink",
+  "description": "Ask about bookings, sales and work in your hotel in the data hotelink brings together.",
+  "publisher": "hotelink",
+  "website": "https://hotelink.ai/",
+  "url": "https://mcp.hotelink.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hotelink. Read-only hotel data (OAuth). Guide: https://mcp.hotelink.ai/llms.txt. Verify with list_datasets.. travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BoldTrail BackOffice",
+  "description": "Follow transactions, documents and commissions of your real estate brokerage in BoldTrail BackOffice.",
+  "publisher": "Inside Real Estate",
+  "website": "https://boldtrail.com/backoffice/",
+  "url": "https://my.brokermint.com/api/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

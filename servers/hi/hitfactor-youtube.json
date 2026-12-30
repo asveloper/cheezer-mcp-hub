@@ -1,0 +1,11 @@
+{
+  "name": "Hitfactor YouTube",
+  "description": "Research topics, plan titles, keep viewers and write scripts for YouTube videos.",
+  "publisher": "HitfactorApp",
+  "website": "https://hitfactorapp.com/",
+  "repository": "https://github.com/HitfactorApp/hitfactor-mcp",
+  "url": "https://hitfactorapp.com/api/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

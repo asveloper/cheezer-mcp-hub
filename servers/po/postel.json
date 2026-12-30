@@ -1,0 +1,12 @@
+{
+  "name": "Postel",
+  "description": "Write posts in your voice from what's going viral in your niche. Schedule to X, LinkedIn and more.",
+  "publisher": "robinfaraj",
+  "website": "https://www.postel.app/",
+  "repository": "https://github.com/robinfaraj/postel-mcp",
+  "url": "https://www.postel.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "aliases": ["postel"],
+  "stars": 0
+}

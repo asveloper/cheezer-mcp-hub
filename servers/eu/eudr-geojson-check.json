@@ -1,0 +1,11 @@
+{
+  "name": "EUDR GeoJSON Check",
+  "description": "Validate & auto-fix EUDR TRACES GeoJSON plots plus check Reg. 2026/2102 Annex I CN codes.",
+  "publisher": "NatanMyers",
+  "website": "https://apify.com/nathanmyers/eudr-geojson-compliance-validator",
+  "repository": "https://github.com/NatanMyers/apify-mcp-portfolio",
+  "url": "https://mcp.apify.com/?tools=nathanmyers/eudr-geojson-compliance-validator",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Nana",
+  "description": "Real shelf prices, deals and grocery carts at major chains in the US, Canada, the UK and France.",
+  "publisher": "eezly-group",
+  "website": "https://eezly.com/",
+  "repository": "https://github.com/eezly-group/nana-mcp",
+  "url": "https://api.eezly.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 6
+}

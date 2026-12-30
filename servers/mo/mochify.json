@@ -1,0 +1,12 @@
+{
+  "name": "Mochify",
+  "description": "Convert, shrink, resize and cut out pictures and make PDFs smaller with Mochify.",
+  "publisher": "Mochify",
+  "website": "https://mochify.app/",
+  "repository": "https://github.com/getmochify/mochify-cli",
+  "url": "https://mcp.mochify.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Mochify. Image and PDF toolkit: convert to AVIF/WebP/JXL, resize, crop, remove backgrounds, optimize PDFs."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OpenGrants",
+  "description": "Search more than 43,000 open grants and public contracts in OpenGrants.",
+  "publisher": "OpenGrants",
+  "website": "https://opengrants.io/",
+  "url": "https://mcp.opengrants.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

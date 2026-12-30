@@ -1,0 +1,11 @@
+{
+  "name": "VidGuy",
+  "description": "Create short-form videos and images, manage brands, and schedule social content with VidGuy.",
+  "publisher": "VidGuy",
+  "website": "https://www.vidguy.ai/",
+  "repository": "https://github.com/vidguy-ai/mcp",
+  "url": "https://www.vidguy.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

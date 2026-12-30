@@ -1,0 +1,11 @@
+{
+  "name": "QuietDiff",
+  "description": "Watch a price or plan on a competitor's web page and get an email when it changes.",
+  "publisher": "QuietDiff",
+  "website": "https://quietdiff.com/",
+  "url": "https://quietdiff.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QuietDiff. Watch chosen page fields. Alerts after a second fetch agrees."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kultranz",
+  "description": "Compare take-home pay, wages and what living costs between U.S. cities and states.",
+  "publisher": "Kultranz",
+  "website": "https://kultranz.com/pages/api-docs/",
+  "repository": "https://github.com/CodePhantom-1/kultranz-mcp",
+  "url": "https://api.kultranz.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Kultranz: US Salary, Tax & Cost of Living. US take-home pay, 2026 tax brackets, BLS wages by job and city, and cost of living across 50 metros."
+}

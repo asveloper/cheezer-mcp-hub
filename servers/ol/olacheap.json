@@ -1,0 +1,11 @@
+{
+  "name": "OlaCheap",
+  "description": "Manage authorized websites, deploys and OlaMail inboxes via OAuth. No payments or domain buying.",
+  "publisher": "dang13021993",
+  "website": "https://olacheap.com/",
+  "repository": "https://github.com/dang13021993/olacheap-plugin",
+  "url": "https://olacheap.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

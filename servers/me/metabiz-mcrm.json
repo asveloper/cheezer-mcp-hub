@@ -1,0 +1,10 @@
+{
+  "name": "metabiz mCRM",
+  "description": "Connect to metabiz mCRM for authorized member insights, segmentation and reviewed customer engagement.",
+  "publisher": "AdamLien",
+  "repository": "https://github.com/AdamLien/metabiz-mcrm-gemini-extension",
+  "url": "https://mcrm-mcp.metabiz.tw/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

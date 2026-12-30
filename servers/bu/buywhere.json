@@ -1,0 +1,23 @@
+{
+  "name": "BuyWhere",
+  "description": "Find a product in over 150,000 shops, compare prices and see who sends it to your country.",
+  "publisher": "BuyWhere",
+  "website": "https://buywhere.ai/",
+  "repository": "https://github.com/BuyWhere/buywhere-mcp",
+  "url": "https://api.buywhere.ai/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BuyWhere API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Agent-native product catalog: 300M+ products, 150,000+ stores, deliver_to ranking."
+}

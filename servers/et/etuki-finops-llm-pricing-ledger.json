@@ -1,0 +1,10 @@
+{
+  "name": "Etuki FinOps & LLM Pricing Ledger",
+  "description": "Signed LLM price ledger with source evidence: bill reconciliation, cache economics, cost routing.",
+  "publisher": "cooyun",
+  "repository": "https://github.com/cooyun/etuki-gate",
+  "url": "https://www.etuki.com/api/v1/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 5
+}

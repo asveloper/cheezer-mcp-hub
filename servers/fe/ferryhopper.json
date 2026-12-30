@@ -1,0 +1,11 @@
+{
+  "name": "Ferryhopper",
+  "description": "Find ferries by port and date, compare trips and prices and book them on Ferryhopper.",
+  "publisher": "Ferryhopper",
+  "website": "https://ferryhopper.com/",
+  "url": "https://mcp.ferryhopper.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

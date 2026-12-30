@@ -1,0 +1,11 @@
+{
+  "name": "Vultr",
+  "description": "See your servers, networks, databases and costs at the cloud host Vultr. It only reads.",
+  "publisher": "Vultr",
+  "website": "https://vultr.com/",
+  "url": "https://mcp.vultr.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

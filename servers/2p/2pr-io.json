@@ -1,0 +1,11 @@
+{
+  "name": "2pr.io",
+  "description": "Draft, schedule and publish LinkedIn posts, reply to comments and read analytics via 2pr.io.",
+  "publisher": "2pr.io",
+  "website": "https://2pr.io/",
+  "repository": "https://github.com/2pr-io/claude-plugin",
+  "url": "https://2pr.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

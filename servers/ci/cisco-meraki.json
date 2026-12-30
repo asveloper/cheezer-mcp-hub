@@ -1,0 +1,22 @@
+{
+  "name": "Cisco Meraki",
+  "description": "Ask about your Meraki networks and devices, with an API key from your dashboard. It only reads.",
+  "publisher": "Cisco",
+  "website": "https://meraki.cisco.com/",
+  "url": "https://mcp.meraki.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Meraki Dashboard API key",
+      "hint": "In the Meraki Dashboard under Organization, API & Webhooks. The key of an administrator who may only read is enough.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 7
+}

@@ -1,0 +1,21 @@
+{
+  "name": "IP2WHOIS",
+  "description": "Look up who registered a domain, when it runs out and which name servers it uses, with IP2WHOIS.",
+  "publisher": "IP2WHOIS",
+  "website": "https://www.ip2whois.com/",
+  "url": "https://mcp.ip2whois.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "IP2WHOIS API key",
+      "hint": "Register for free at ip2whois.com and copy the key from your dashboard.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

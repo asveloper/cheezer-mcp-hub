@@ -1,0 +1,11 @@
+{
+  "name": "OpenSanctions",
+  "description": "Check people and companies against sanctions lists and lists of politicians in OpenSanctions.",
+  "publisher": "OpenSanctions",
+  "website": "https://opensanctions.org/",
+  "url": "https://mcp.opensanctions.org/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

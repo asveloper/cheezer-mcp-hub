@@ -1,0 +1,11 @@
+{
+  "name": "RemoteHunt",
+  "description": "Search remote jobs and check whether one can hire you in the country you live in.",
+  "publisher": "RemoteHunt",
+  "website": "https://remotehunt.app/ai-chat",
+  "url": "https://remotehunt.app/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RemoteHunt. Search open remote jobs by role and the country you live in; check if a job can hire you."
+}

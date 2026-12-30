@@ -1,0 +1,11 @@
+{
+  "name": "Fixture CRM",
+  "description": "AI-native CRM: find new customers, read their history, and update deals, contacts, leads, and tasks.",
+  "publisher": "fixture-inc",
+  "website": "https://www.fixture.ai/",
+  "repository": "https://github.com/fixture-inc/claude-plugin",
+  "url": "https://api.fixture.app/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

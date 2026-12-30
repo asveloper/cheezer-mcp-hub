@@ -1,0 +1,10 @@
+{
+  "name": "GIV Online",
+  "description": "See your orders and bills at GIV Online, a print shop in Brazil. It only reads.",
+  "publisher": "GIV Online",
+  "website": "https://givonline.com.br/",
+  "url": "https://mcp.givonline.com.br/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rabatta",
+  "description": "Find discount codes for online shops in the Nordic countries and the rest of Europe on Rabatta.",
+  "publisher": "Rabatta",
+  "website": "https://rabatta.app/",
+  "url": "https://mcp.rabatta.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

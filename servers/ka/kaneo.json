@@ -1,0 +1,12 @@
+{
+  "name": "Kaneo",
+  "description": "Work with the projects and tasks of your team in Kaneo.",
+  "publisher": "Kaneo",
+  "website": "https://kaneo.app/",
+  "url": "https://cloud.kaneo.app/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "project management, to-do lists, todo"
+}

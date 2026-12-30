@@ -1,0 +1,11 @@
+{
+  "name": "Simple Muscle",
+  "description": "Save strength workout plans and review logged iPhone training with an authorized AI assistant.",
+  "publisher": "Simple Muscle",
+  "website": "https://simplemuscle.ai/",
+  "repository": "https://github.com/SimpleMuscle/simplemuscle-claude-plugin",
+  "url": "https://api.simplemuscle.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

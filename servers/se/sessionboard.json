@@ -1,0 +1,11 @@
+{
+  "name": "Sessionboard",
+  "description": "Look after speakers, talks and exhibitors of your conference in Sessionboard.",
+  "publisher": "Sessionboard",
+  "website": "https://sessionboard.com/",
+  "url": "https://mcp.sessionboard.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

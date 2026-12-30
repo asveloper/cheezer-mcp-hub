@@ -1,0 +1,11 @@
+{
+  "name": "Datasite",
+  "description": "Manage documents, users and activity in your Datasite deal room.",
+  "publisher": "Datasite",
+  "website": "https://www.datasite.com/",
+  "url": "https://mcp.global.datasite.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

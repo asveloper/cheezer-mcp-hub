@@ -1,0 +1,11 @@
+{
+  "name": "IC Markets",
+  "description": "Ask about your trading account at the broker IC Markets.",
+  "publisher": "IC Markets",
+  "website": "https://icmarkets.com/",
+  "url": "https://mcp.icmarkets.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

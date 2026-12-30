@@ -1,0 +1,11 @@
+{
+  "name": "Paytm Payments",
+  "description": "Create payment links and look up payments and refunds in Paytm, a payment service in India.",
+  "publisher": "Paytm",
+  "website": "https://www.paytmpayments.com/",
+  "url": "https://mcp.paytmpayments.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

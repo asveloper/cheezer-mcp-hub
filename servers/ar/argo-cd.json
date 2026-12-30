@@ -1,0 +1,108 @@
+{
+  "name": "Argo CD",
+  "description": "See the applications Argo CD deploys to Kubernetes, their state, events and logs, and sync or change them.",
+  "publisher": "Argo Project",
+  "website": "https://argoproj.github.io/",
+  "repository": "https://github.com/argoproj-labs/mcp-for-argocd",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "argocd_base_url",
+      "label": "Address of your Argo CD",
+      "hint": "Such as https://argocd.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "ARGOCD_BASE_URL"
+    },
+    {
+      "id": "argocd_api_token",
+      "label": "Argo CD token",
+      "hint": "Of an account with the right apiKey, in Argo CD under Settings, Accounts.",
+      "secret": true,
+      "in": "env",
+      "variable": "ARGOCD_API_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "stars": 627,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "argocd-mcp",
+      "version": "0.9.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "argocd-mcp",
+    "args": ["stdio"],
+    "env": {},
+    "lives": false,
+    "bytes": 29241344
+  },
+  "tools": [
+    {
+      "name": "list_applications",
+      "description": "list_applications returns list of applications"
+    },
+    {
+      "name": "list_clusters",
+      "description": "list_clusters returns list of clusters registered with ArgoCD"
+    },
+    {
+      "name": "get_application",
+      "description": "get_application returns application by application name. Optionally specify the application namespace to get applications from non-default namespaces."
+    },
+    {
+      "name": "get_appproject",
+      "description": "get_appproject returns an ArgoCD AppProject (project) by its name. AppProjects provide a logical grouping of applications and define allowed sources, destinations, cluster/repository whitelists, and…"
+    },
+    {
+      "name": "get_application_resource_tree",
+      "description": "get_application_resource_tree returns resource tree for application by application name. Optionally specify the application namespace to get resource tree from applications in non-default namespaces."
+    },
+    {
+      "name": "get_application_managed_resources",
+      "description": "get_application_managed_resources returns managed resources for application by application name with optional filtering. Use filters to avoid token limits with large applications. Examples…"
+    },
+    {
+      "name": "get_application_workload_logs",
+      "description": "get_application_workload_logs returns logs for application workload (Deployment, StatefulSet, Pod, etc.) by application name and resource ref and optionally container name"
+    },
+    {
+      "name": "get_application_events",
+      "description": "get_application_events returns events for application by application name. Optionally specify the application namespace to get events from applications in non-default namespaces."
+    },
+    {
+      "name": "get_resource_events",
+      "description": "get_resource_events returns events for a resource that is managed by an application"
+    },
+    {
+      "name": "get_resources",
+      "description": "get_resources return manifests for resources specified by resourceRefs. If resourceRefs is empty or not provided, fetches all resources managed by the application."
+    },
+    {
+      "name": "get_resource_actions",
+      "description": "get_resource_actions returns actions for a resource that is managed by an application"
+    },
+    {
+      "name": "create_application",
+      "description": "create_application creates a new ArgoCD application in the specified namespace. The application.metadata.namespace field determines where the Application resource will be created (e.g., \"argocd\"…"
+    },
+    {
+      "name": "update_application",
+      "description": "update_application updates application"
+    },
+    {
+      "name": "delete_application",
+      "description": "delete_application deletes application. Specify applicationNamespace if the application is in a non-default namespace to avoid permission errors."
+    },
+    {
+      "name": "sync_application",
+      "description": "sync_application syncs application. Specify applicationNamespace if the application is in a non-default namespace to avoid permission errors."
+    },
+    {
+      "name": "run_resource_action",
+      "description": "run_resource_action runs an action on a resource"
+    }
+  ]
+}

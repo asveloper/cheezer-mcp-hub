@@ -1,0 +1,11 @@
+{
+  "name": "BeYourCover",
+  "description": "Generate genre-aware, print-ready AI book covers (ebook, KDP wrap, audiobook) via BeYourCover.",
+  "publisher": "pabygon",
+  "website": "https://beyourcover.com/",
+  "repository": "https://github.com/pabygon/beyourcover-mcp",
+  "url": "https://beyourcover.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

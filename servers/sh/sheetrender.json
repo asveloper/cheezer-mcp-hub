@@ -1,0 +1,23 @@
+{
+  "name": "SheetRender",
+  "description": "Turn each row of a table into a PDF of its own, made from your template.",
+  "publisher": "SheetRender",
+  "website": "https://sheetrender.com/",
+  "repository": "https://github.com/sheetrender/sheetrender-mcp",
+  "url": "https://mcp.sheetrender.com/mcp",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SheetRender API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Render PDFs from templates and spreadsheet data via SheetRender, locally or at mcp.sheetrender.com"
+}

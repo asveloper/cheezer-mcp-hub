@@ -1,0 +1,23 @@
+{
+  "name": "Oi",
+  "description": "Access Oi Contexts, Workflows, Skills, Guardrails, Connections, and reporting tools.",
+  "publisher": "carhaix",
+  "website": "https://www.oioioi.ai/",
+  "repository": "https://github.com/carhaix/oi-gemini",
+  "url": "https://api.oioioi.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "oi_api_token",
+      "label": "Oi API token",
+      "hint": "Token for Oi access. Use an exported Oi organization API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

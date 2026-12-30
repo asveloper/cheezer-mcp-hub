@@ -1,0 +1,11 @@
+{
+  "name": "Korzy",
+  "description": "Look up land in the U.S.: parcels, zoning, flood zones, power lines and data centers.",
+  "publisher": "Korzy",
+  "website": "https://korzy.co/",
+  "url": "https://api.korzy.co/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Korzy. US parcel records plus utilities, power, grid, environmental and logistics data by address or point."
+}

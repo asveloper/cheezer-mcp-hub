@@ -1,0 +1,11 @@
+{
+  "name": "Wellness Project",
+  "description": "Connect your health, fitness, nutrition, sleep, and wearable data.",
+  "publisher": "turnnoblindeye",
+  "website": "https://wellnessproject.ai/",
+  "repository": "https://github.com/turnnoblindeye/wellness-project-mcp",
+  "url": "https://wellnessproject.ai/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 4
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DocuWriter.ai",
+  "description": "Get the documentation of your code written from the code itself and check it in DocuWriter.ai.",
+  "publisher": "DocuWriter.ai",
+  "website": "https://www.docuwriter.ai/",
+  "repository": "https://github.com/DocuWriter-ai/mcp-server",
+  "url": "https://app.docuwriter.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Generate and review codebase docs. 77 tools; scoped, credit-approved repository reviews."
+}

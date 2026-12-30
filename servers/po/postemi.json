@@ -1,0 +1,11 @@
+{
+  "name": "Postemi",
+  "description": "Write, preview and schedule social media posts to 37 platforms and apps, from Instagram to Bluesky.",
+  "publisher": "norbertlevente",
+  "website": "https://postemi.com/",
+  "repository": "https://github.com/norbertlevente/postemi-gemini",
+  "url": "https://mcp.postemi.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

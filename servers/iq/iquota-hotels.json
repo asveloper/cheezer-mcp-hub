@@ -1,0 +1,11 @@
+{
+  "name": "iQuota Hotels",
+  "description": "Search, quote and book independent hotels: official rates, live availability, pay at the hotel.",
+  "publisher": "iQuota",
+  "website": "https://iquota.io/ai",
+  "repository": "https://github.com/iquota/gemini-cli-extension",
+  "url": "https://iquota.io/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

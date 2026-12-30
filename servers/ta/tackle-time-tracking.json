@@ -1,0 +1,11 @@
+{
+  "name": "Tackle Time Tracking",
+  "description": "See where your working hours go, from the events in your calendar, and add hours by hand.",
+  "publisher": "TimeTackle",
+  "website": "https://timetackle.com/",
+  "url": "https://mcp.timetackle.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

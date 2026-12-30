@@ -1,0 +1,11 @@
+{
+  "name": "Extend Virtual Cards",
+  "description": "See the virtual credit cards of your company and what was paid with them in Extend.",
+  "publisher": "Extend",
+  "website": "https://paywithextend.com/",
+  "url": "https://mcp.paywithextend.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

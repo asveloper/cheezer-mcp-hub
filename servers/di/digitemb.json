@@ -1,0 +1,11 @@
+{
+  "name": "DigitEMB",
+  "description": "Order embroidery files, patches and stickers at DigitEMB and see your account.",
+  "publisher": "DigitEMB",
+  "website": "https://digitemb.com/",
+  "url": "https://mcp.digitemb.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

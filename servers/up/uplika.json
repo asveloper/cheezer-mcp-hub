@@ -1,0 +1,11 @@
+{
+  "name": "Uplika",
+  "description": "Your AI agent publishes to Threads, Instagram, YouTube and the other social channels you connect.",
+  "publisher": "Uplika",
+  "website": "https://uplika.com/",
+  "repository": "https://github.com/uplika/uplika-plugin",
+  "url": "https://api.uplika.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 20
+}

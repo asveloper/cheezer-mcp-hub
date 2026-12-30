@@ -1,0 +1,11 @@
+{
+  "name": "Tanqory Store",
+  "description": "Manage products, inventory, orders and themes in one Tanqory store with merchant-approved OAuth.",
+  "publisher": "Tanqory",
+  "website": "https://docs.tanqory.com/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "url": "https://mcp.tanqory.com",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

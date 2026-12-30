@@ -1,0 +1,12 @@
+{
+  "name": "VidNavigator",
+  "description": "Get what is said and shown in videos on YouTube, TikTok, Instagram and X as text.",
+  "publisher": "VidNavigator",
+  "website": "https://docs.vidnavigator.com/",
+  "repository": "https://github.com/vidnavigator/skills",
+  "url": "https://api.vidnavigator.com/mcp/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "VidNavigator. Transcripts, search and structured data from YouTube, TikTok, Instagram, X and other videos."
+}

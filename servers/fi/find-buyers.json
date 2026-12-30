@@ -1,0 +1,10 @@
+{
+  "name": "Find Buyers",
+  "description": "Find companies that would buy from you and write to them: a buyer profile, a cold email with two follow-ups, and a spam check that work with no account, plus PactMesh's search of what companies' own websites say.",
+  "publisher": "pactmesh-net",
+  "repository": "https://github.com/pactmesh-net/find-buyers",
+  "url": "https://app.pactmesh.net/mcp?src=find-buyers",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Secure Annex",
+  "description": "See which browser and other extensions your company uses and what risk they bring, in Secure Annex.",
+  "publisher": "Secure Annex",
+  "website": "https://secureannex.com/",
+  "url": "https://mcp.secureannex.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

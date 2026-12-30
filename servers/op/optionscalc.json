@@ -1,0 +1,10 @@
+{
+  "name": "OptionsCalc",
+  "description": "Work out the profit, loss and risk of an options strategy, with a payoff chart.",
+  "publisher": "OptionsCalc",
+  "website": "https://optionscalc.app/",
+  "url": "https://api.optionscalc.app/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true
+}

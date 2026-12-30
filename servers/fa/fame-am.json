@@ -1,0 +1,24 @@
+{
+  "name": "fame.am",
+  "description": "See which famous people are in the news today and why.",
+  "publisher": "fame.am",
+  "website": "https://fame.am/developers",
+  "repository": "https://github.com/sorezkilab/fame-mcp",
+  "url": "https://fame.am/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "fame.am API key",
+      "hint": "Raises the small free allowance to your plan's. Free keys at fame.am/developers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "fame.am. Who the world is reading about today, and why: rankings, risers and dated moments for famous people."
+}

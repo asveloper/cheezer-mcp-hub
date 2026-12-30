@@ -1,0 +1,13 @@
+{
+  "name": "AddCal",
+  "description": "Publish calendars and events that others can follow and answer with AddCal.",
+  "publisher": "AddCal",
+  "website": "https://addcal.co/",
+  "repository": "https://github.com/addcal/mcp",
+  "url": "https://addcal.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AddCal. Publish public calendars and events others subscribe to: RSVPs, feeds and add-to-calendar links."
+}

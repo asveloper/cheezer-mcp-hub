@@ -1,0 +1,11 @@
+{
+  "name": "Leashgate",
+  "description": "Firewall: check risky actions, approve rules, see what agents did.",
+  "publisher": "AMARealone",
+  "website": "https://leashgate.com/docs/integrations/",
+  "repository": "https://github.com/AMARealone/leashgate",
+  "url": "https://gw.leashgate.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

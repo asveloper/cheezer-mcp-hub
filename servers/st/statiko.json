@@ -1,0 +1,11 @@
+{
+  "name": "Statiko",
+  "description": "See what people talk about on Telegram and how channels are doing, in Statiko. It only reads.",
+  "publisher": "Statiko",
+  "website": "https://statiko.io/",
+  "url": "https://mcp.statiko.io/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Statiko — Telegram trends & channel analytics. Live Telegram data: trending topics, channel profiles & metrics, post history incl. edits/deletions."
+}

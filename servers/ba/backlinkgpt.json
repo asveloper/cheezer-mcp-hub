@@ -1,0 +1,13 @@
+{
+  "name": "BacklinkGPT",
+  "description": "Find websites that could link to yours, write to them and check whether the link is there.",
+  "publisher": "BacklinkGPT",
+  "website": "https://backlinkgpt.com/",
+  "repository": "https://github.com/fmd-labs/backlinkgpt-skills",
+  "url": "https://backlinkgpt.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BacklinkGPT. Research link prospects, manage outreach, verify backlinks and measure search performance."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pincushion",
+  "description": "Let others pin notes to the very spot in your app they mean, and repair it from the chat.",
+  "publisher": "Pincushion",
+  "website": "https://pincushion.io/",
+  "repository": "https://github.com/jcooley8/pincushion-plugin",
+  "url": "https://www.pincushion.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pincushion. Stakeholders pin feedback on your live app; your AI agent reads the pins via MCP and fixes them."
+}

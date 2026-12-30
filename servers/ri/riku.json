@@ -1,0 +1,11 @@
+{
+  "name": "Riku",
+  "description": "Look after the assistant that answers your customers on your website, in Telegram and LINE, in Riku.",
+  "publisher": "Riku",
+  "website": "https://riku.ai/",
+  "url": "https://mcp.riku.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

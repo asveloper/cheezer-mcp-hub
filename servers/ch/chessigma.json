@@ -1,0 +1,12 @@
+{
+  "name": "Chessigma",
+  "description": "Look up chess openings, analyze games and positions and solve the daily puzzle.",
+  "publisher": "Chessigma",
+  "website": "https://www.chessigma.com/",
+  "repository": "https://github.com/mehdi-bh/chessigma-mcp",
+  "url": "https://www.chessigma.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Chessigma. Chess opening guides and names, FEN and PGN checks, the daily chess puzzle and Elo estimates."
+}

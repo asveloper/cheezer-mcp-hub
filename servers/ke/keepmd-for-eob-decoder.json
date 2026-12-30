@@ -1,0 +1,11 @@
+{
+  "name": "KeepMD for EOB Decoder",
+  "description": "Explains medical bill and EOB codes, terms and math. From KeepMD, the family medical records app.",
+  "publisher": "keepmd-medical",
+  "website": "https://keepmd.org/",
+  "repository": "https://github.com/keepmd-medical/keepmd-mcp-eob-decoder",
+  "url": "https://mcp.keepmd.org/eob",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0
+}

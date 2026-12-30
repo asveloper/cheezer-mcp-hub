@@ -1,0 +1,11 @@
+{
+  "name": "FramingBlueprint",
+  "description": "Calculate stairs, rafters, deck joists and beams by the U.S. building code.",
+  "publisher": "FramingBlueprint",
+  "website": "https://framingblueprint.com/",
+  "url": "https://framingblueprint.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FramingBlueprint Carpentry & Deck Framing Calculators. Deterministic 2021 IRC & AWC DCA-6 carpentry and deck framing calculators (5 tools, no auth)."
+}

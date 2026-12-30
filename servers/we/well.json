@@ -1,0 +1,12 @@
+{
+  "name": "Well",
+  "description": "Look up the invoices, companies and contacts of your business that Well has gathered.",
+  "publisher": "Well",
+  "website": "https://docs.wellapp.ai/",
+  "repository": "https://github.com/WellApp-ai/well-mcp",
+  "url": "https://api.wellapp.ai/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Well. Connect your AI to your Well financial data - invoices, companies, contacts."
+}

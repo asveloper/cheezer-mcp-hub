@@ -1,0 +1,10 @@
+{
+  "name": "Slowo",
+  "description": "Read the texts and summaries of your meetings, calls and lectures in the Russian service Slowo.",
+  "publisher": "Slowo",
+  "website": "https://slowo.io/",
+  "url": "https://slowo.io/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

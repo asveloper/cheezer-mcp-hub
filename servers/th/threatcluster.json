@@ -1,0 +1,11 @@
+{
+  "name": "ThreatCluster",
+  "description": "Threat intel: incidents, IOCs, actors, CVEs with KEV/EPSS, leak sites, watches, alerts.",
+  "publisher": "Jam0k",
+  "website": "https://threatcluster.io/",
+  "repository": "https://github.com/Jam0k/Threat-Intelligence-MCP",
+  "url": "https://threatcluster.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 3
+}

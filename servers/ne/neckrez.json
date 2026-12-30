@@ -1,0 +1,11 @@
+{
+  "name": "Neckrez",
+  "description": "Rent and manage VPS, dedicated CPU, GPU and bare metal servers, paid in crypto. No KYC.",
+  "publisher": "Sauberr",
+  "website": "https://neckrez.tech/",
+  "repository": "https://github.com/Sauberr/neckrez-mcp",
+  "url": "https://neckrez.tech/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

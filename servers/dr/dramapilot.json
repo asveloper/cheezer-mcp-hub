@@ -1,0 +1,22 @@
+{
+  "name": "DramaPilot",
+  "description": "Make short dramas from one sentence: outline, scripts, images, storyboards, and finished episodes.",
+  "publisher": "ppwawaw",
+  "website": "https://dramapilot.com/",
+  "repository": "https://github.com/ppwawaw/dramapilot-mcp",
+  "url": "https://dramapilot.com/api/mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "dramapilot_api_key",
+      "label": "Drama Pilot API key",
+      "hint": "Your own DramaPilot API key (dp_live_...). Calls use your own DramaPilot credits.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CodSpeed",
+  "description": "See how fast your code runs in its tests and which change made it slower, in CodSpeed.",
+  "publisher": "CodSpeed",
+  "website": "https://codspeed.io/",
+  "url": "https://mcp.codspeed.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

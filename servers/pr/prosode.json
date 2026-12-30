@@ -1,0 +1,11 @@
+{
+  "name": "Prosode",
+  "description": "Train private writing-style models on 20-200 real samples and draft in your voice.",
+  "publisher": "jordan-gibbs",
+  "website": "https://prosode.dev/",
+  "repository": "https://github.com/jordan-gibbs/prosode",
+  "url": "https://prosode.dev/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 138
+}

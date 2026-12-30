@@ -1,0 +1,10 @@
+{
+  "name": "Deep Enrich",
+  "description": "Find work emails and phone numbers of people at the companies you want to sell to with Deep Enrich.",
+  "publisher": "Deep Enrich",
+  "website": "https://deepenrich.com/",
+  "url": "https://mcp.deepenrich.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

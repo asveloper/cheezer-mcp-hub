@@ -1,0 +1,12 @@
+{
+  "name": "Flare",
+  "description": "Look into errors and their stack traces in your Laravel and PHP apps with Flare.",
+  "publisher": "Flare",
+  "website": "https://flareapp.io/platform/ai",
+  "url": "https://flareapp.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Flare. Error tracking for Laravel and PHP apps. Let your agent fetch errors, stack traces and context.. monitoring, observability"
+}

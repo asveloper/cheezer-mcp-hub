@@ -1,0 +1,13 @@
+{
+  "name": "Urlbox",
+  "description": "Take screenshots, PDFs and videos of any website or get its text with Urlbox.",
+  "publisher": "Urlbox",
+  "website": "https://urlbox.com/",
+  "repository": "https://github.com/urlbox/screenshot-mcp-server",
+  "url": "https://api.urlbox.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Urlbox. Screenshots, PDFs, video, markdown and page data from any website, via Urlbox."
+}

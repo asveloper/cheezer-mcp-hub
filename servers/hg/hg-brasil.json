@@ -1,0 +1,10 @@
+{
+  "name": "HG Brasil",
+  "description": "Look up shares on the Brazilian stock exchange B3 through HG Brasil. It only reads.",
+  "publisher": "HG Brasil",
+  "website": "https://hgbrasil.com/",
+  "url": "https://mcp.hgbrasil.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

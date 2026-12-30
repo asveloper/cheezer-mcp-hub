@@ -1,0 +1,10 @@
+{
+  "name": "Personal AI CRM",
+  "description": "Search and update people, contact history, plans and events in a personal contact book, in Japanese.",
+  "publisher": "tennmoku71",
+  "repository": "https://github.com/tennmoku71/personal-ai-crm-plugins",
+  "url": "https://asia-northeast1-mini-robo-40ded.cloudfunctions.net/personalAiCrmMcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

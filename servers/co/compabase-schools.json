@@ -1,0 +1,12 @@
+{
+  "name": "Compabase Schools",
+  "description": "Find schools and kindergartens in Poland and compare how their pupils did in exams.",
+  "publisher": "Compabase",
+  "website": "https://compabase.com/",
+  "repository": "https://github.com/ContentWriterco/szkoly-mcp",
+  "url": "https://szkoly.compabase.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Polish schools and kindergartens with per-school eighth-grade exam and matura results"
+}

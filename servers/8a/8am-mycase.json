@@ -1,0 +1,11 @@
+{
+  "name": "8am MyCase",
+  "description": "Look up and update the matters, contacts, tasks, time entries and bills of your law practice in MyCase.",
+  "publisher": "8am",
+  "website": "https://8am.com/",
+  "url": "https://mcp.mycase.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

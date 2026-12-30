@@ -1,0 +1,31 @@
+{
+  "name": "MarkItDown",
+  "description": "Turn a PDF, Word, Excel or PowerPoint file or a web page into Markdown text.",
+  "publisher": "Microsoft",
+  "website": "https://www.microsoft.com/",
+  "repository": "https://github.com/microsoft/markitdown",
+  "category": "productivity",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 205242,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "markitdown-mcp",
+      "version": "0.0.1a9",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "markitdown-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 372879360
+  },
+  "tools": [
+    {
+      "name": "convert_to_markdown",
+      "description": "Convert a resource described by an http:, https:, file: or data: URI to markdown"
+    }
+  ]
+}

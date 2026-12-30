@@ -1,0 +1,149 @@
+{
+  "name": "InfluxDB 3",
+  "description": "Query the time series in an InfluxDB 3 database, write new ones and manage databases and tokens.",
+  "publisher": "InfluxData",
+  "website": "https://www.influxdata.com/",
+  "repository": "https://github.com/influxdata/influxdb3_mcp_server",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "influx_db_instance_url",
+      "label": "Address of your InfluxDB",
+      "hint": "Such as https://influxdb.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "INFLUX_DB_INSTANCE_URL"
+    },
+    {
+      "id": "influx_db_token",
+      "label": "InfluxDB token",
+      "secret": true,
+      "in": "env",
+      "variable": "INFLUX_DB_TOKEN"
+    },
+    {
+      "id": "influx_db_product_type",
+      "label": "Which InfluxDB 3",
+      "hint": "core, enterprise (also for InfluxDB 3 Cloud) or cloud-serverless.",
+      "secret": false,
+      "in": "env",
+      "variable": "INFLUX_DB_PRODUCT_TYPE"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 39,
+  "excludeTools": ["regenerate_operator_token"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@influxdata/influxdb3-mcp-server",
+      "version": "2.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "influxdb-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 54956032
+  },
+  "tools": [
+    {
+      "name": "load_database_context",
+      "description": "Check for and load custom database context if available. Always check this first as it can significantly speed up analysis and clarify data nuances. User-provided context is optional but when…"
+    },
+    {
+      "name": "get_help",
+      "description": "Get help and troubleshooting guidance for InfluxDB operations. Call without arguments."
+    },
+    {
+      "name": "write_line_protocol",
+      "description": "Write data to InfluxDB using line protocol format (all versions). Supports single records or batches. Line Protocol Syntax: measurement,tag1=value1,tag2=value2 field1=value1,field2=value2 timestamp…"
+    },
+    {
+      "name": "create_database",
+      "description": "Create a new database in InfluxDB. Database names must follow InfluxDB naming rules: alphanumeric characters, dashes (-), underscores (_), and forward slashes (/) are allowed. Must start with a…"
+    },
+    {
+      "name": "update_database",
+      "description": "Update database configuration for InfluxDB. For Cloud Dedicated/Clustered: modify maxTables, maxColumnsPerTable, and retentionPeriod. For Cloud Serverless: modify bucket name, description, and…"
+    },
+    {
+      "name": "delete_database",
+      "description": "Delete a database from InfluxDB. Use the exact database name as returned by the list_databases tool."
+    },
+    {
+      "name": "list_databases",
+      "description": "List databases visible to this credential. Visibility completeness and permissions to read individual databases remain unknown unless independently observed."
+    },
+    {
+      "name": "query_sql",
+      "description": "Run one bounded, read-only SQL query against an InfluxDB 3 database. Accepts database as an alias for db and query as an alias for q; differing pairs are rejected. Defaults to JSON output and returns…"
+    },
+    {
+      "name": "query_influxql",
+      "description": "Run one bounded, read-only InfluxQL query against an InfluxDB 3 database. Accepts database as an alias for db and query as an alias for q; differing pairs are rejected. Defaults to JSON output and…"
+    },
+    {
+      "name": "list_tables",
+      "description": "List tables, also called measurements, in an InfluxDB database."
+    },
+    {
+      "name": "describe_table",
+      "description": "Describe table schema using InfluxDB metadata. Unknown tag/field roles are returned as category=unknown instead of guessed. Use this before retrying SQL queries that fail on quoted wildcard or…"
+    },
+    {
+      "name": "investigate_database",
+      "description": "Discover tables and schemas in a database, optionally sampling recent rows from each table with bounded reads."
+    },
+    {
+      "name": "execute_query",
+      "description": "Deprecated since 2.0.0. Use query_sql for SQL queries. execute_query remains available for compatibility with existing clients. Execute a SQL query against an InfluxDB database (all versions)…"
+    },
+    {
+      "name": "get_measurements",
+      "description": "Get a list of all measurements (tables) in a database/bucket (all versions). Uses the InfluxDB information_schema.columns to discover tables."
+    },
+    {
+      "name": "get_measurement_schema",
+      "description": "Get the schema (column information) for a specific measurement/table (all versions). Shows column names, types, and categories (time/tag/field)."
+    },
+    {
+      "name": "create_admin_token",
+      "description": "Create a new InfluxDB named admin token with full administrative permissions (Core/Enterprise only). Named admin tokens can manage databases, users, and resource tokens, but cannot manage other admin…"
+    },
+    {
+      "name": "list_admin_tokens",
+      "description": "List all admin tokens (operator and named admin tokens) with optional filtering by token name (Core/Enterprise only). Named admin tokens have full administrative access including resource token…"
+    },
+    {
+      "name": "delete_token",
+      "description": "Delete an InfluxDB token by name (Core/Enterprise only)."
+    },
+    {
+      "name": "cloud_list_database_tokens",
+      "description": "List all database tokens for InfluxDB Cloud-Dedicated/Clustered cluster. Returns token information including permissions and creation dates."
+    },
+    {
+      "name": "cloud_get_database_token",
+      "description": "Get details of a specific database token by ID for InfluxDB Cloud-Dedicated/Clustered cluster."
+    },
+    {
+      "name": "cloud_create_database_token",
+      "description": "Create a new database token for InfluxDB Cloud-Dedicated/Clustered cluster. Specify exact permissions per database or create a no-access token. Permissions format: [{\"database\": \"db_name\", \"action\"…"
+    },
+    {
+      "name": "cloud_update_database_token",
+      "description": "Update an existing database token for InfluxDB Cloud-Dedicated/Clustered cluster. Can update description and/or permissions with precise control. Permissions format: [{\"database\": \"db_name\"…"
+    },
+    {
+      "name": "cloud_delete_database_token",
+      "description": "Delete a database token from InfluxDB Cloud-Dedicated/Clustered cluster. This action cannot be undone."
+    },
+    {
+      "name": "health_check",
+      "description": "Check health and ping separately. Any successful endpoint confirms health. A credential denied health access does not imply its permitted databases are unavailable. Client initialization alone does…"
+    }
+  ]
+}

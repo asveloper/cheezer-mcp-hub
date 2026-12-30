@@ -1,0 +1,12 @@
+{
+  "name": "MakeShop",
+  "description": "Look up the products, orders and customers of your MakeShop online shop in Japan.",
+  "publisher": "GMO MakeShop",
+  "website": "https://makeshop.jp/",
+  "url": "https://mcp.makeshop.jp/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "e-commerce, ecommerce, online store"
+}

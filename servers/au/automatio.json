@@ -1,0 +1,11 @@
+{
+  "name": "Automatio",
+  "description": "Web research, Reddit, X and YouTube data, a cloud browser and website publishing.",
+  "publisher": "automatio-co",
+  "website": "https://automatio.ai/",
+  "repository": "https://github.com/automatio-co/automatio-mcp",
+  "url": "https://automatio.ai/api/v1/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

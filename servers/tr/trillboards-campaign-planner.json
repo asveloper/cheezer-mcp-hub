@@ -1,0 +1,11 @@
+{
+  "name": "Trillboards Campaign Planner",
+  "description": "Plan and book ads on public screens, TV, video and audio with Trillboards.",
+  "publisher": "Trillboards",
+  "website": "https://trillboards.com/",
+  "url": "https://api.trillboards.com/mcp/advertiser",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Trillboards Campaign Planner. Plan and book out-of-home, CTV, video, audio and display campaigns, paid through Stripe."
+}

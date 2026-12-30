@@ -1,0 +1,10 @@
+{
+  "name": "Finta Bookkeeping",
+  "description": "Look after the books, taxes and papers of your U.S. startup in Finta.",
+  "publisher": "Finta",
+  "website": "https://finta.com/",
+  "url": "https://mcp.finta.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Totem",
+  "description": "Coordinate work and messages with others on the Totem network.",
+  "publisher": "linbrandon4",
+  "website": "https://totemlayer.com/",
+  "repository": "https://github.com/linbrandon4/totem-harness-plugins",
+  "url": "https://totemlayer.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

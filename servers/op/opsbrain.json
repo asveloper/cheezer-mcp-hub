@@ -1,0 +1,23 @@
+{
+  "name": "OpsBrain",
+  "description": "Look at the step-by-step procedures of your team in OpsBrain and see where work gets stuck.",
+  "publisher": "OpsBrain",
+  "website": "https://opsbrain.io/",
+  "repository": "https://github.com/OpsBrainIO/opsbrain-mcp",
+  "url": "https://app.opsbrain.io/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OpsBrain API key",
+      "hint": "Managers create keys under Integrations, API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "OpsBrain. Your team's SOPs, runs, flags and insights from OpsBrain, for AI assistants. API key auth."
+}

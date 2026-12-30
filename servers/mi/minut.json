@@ -1,0 +1,11 @@
+{
+  "name": "Minut",
+  "description": "Check the noise, climate and occupancy of your rental homes with the sensors of Minut.",
+  "publisher": "Minut",
+  "website": "https://minut.com/",
+  "url": "https://mcp.minut.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

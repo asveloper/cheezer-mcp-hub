@@ -1,0 +1,10 @@
+{
+  "name": "SellerPort",
+  "description": "See the sales, stock and ads of your Amazon or Noon shop in SellerPort.",
+  "publisher": "SellerPort",
+  "website": "https://sellerport.io/",
+  "url": "https://mcp.sellerport.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

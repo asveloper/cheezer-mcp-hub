@@ -1,0 +1,12 @@
+{
+  "name": "JuriBase",
+  "description": "Search 400,000 Brazilian court decisions and check citations.",
+  "publisher": "JuriBase",
+  "website": "https://busca.juribase.com.br/",
+  "repository": "https://github.com/andersongadelhaadv-cmyk/juri-verify",
+  "url": "https://busca.juribase.com.br/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "JuriBase. Busca e verifica jurisprudência brasileira real (+400 mil julgados) — anti-alucinação para IA."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "fAlpha",
+  "description": "Explainable model signals, drivers, news sentiment, SEC filings and macro data for US stocks.",
+  "publisher": "techbammoney",
+  "website": "https://falpha.ai/",
+  "repository": "https://github.com/techbammoney/falpha-agent-kit",
+  "url": "https://agent.falpha.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

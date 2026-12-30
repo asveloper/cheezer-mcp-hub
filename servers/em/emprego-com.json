@@ -1,0 +1,11 @@
+{
+  "name": "emprego.com",
+  "description": "Search jobs in many countries and languages on emprego.com.",
+  "publisher": "emprego.com",
+  "website": "https://emprego.com/",
+  "url": "https://emprego.com/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "emprego.com job search. Search live job openings in many countries and languages, and read a full job ad."
+}

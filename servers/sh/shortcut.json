@@ -1,0 +1,11 @@
+{
+  "name": "Shortcut",
+  "description": "Manage stories, epics, sprints and docs of a software team in Shortcut.",
+  "publisher": "Shortcut",
+  "website": "https://www.shortcut.com/",
+  "url": "https://mcp.shortcut.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MRR Calendar",
+  "description": "See the revenue of your software project day by day, from Stripe, in MRR Calendar.",
+  "publisher": "MRR Calendar",
+  "website": "https://mrrcalendar.com/",
+  "url": "https://mcp.mrrcalendar.com/",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MRR Calendar. Stripe revenue day by day (MRR, ARR, margin, goals); set up the account and share it in public"
+}

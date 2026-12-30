@@ -1,0 +1,12 @@
+{
+  "name": "USVI Newspapers",
+  "description": "Search newspapers of the U.S. Virgin Islands from 1865 to 2001, page by page. It only reads.",
+  "publisher": "USVI Public Records",
+  "website": "https://usvipublicrecords.com/",
+  "repository": "https://github.com/BrianLouden/usvi-mcp",
+  "url": "https://newspapers-mcp.usvipublicrecords.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "USVI Public Records: Newspapers. Search Virgin Islands newspapers page by page, 1865 to 2001, with the gaps in every run named."
+}

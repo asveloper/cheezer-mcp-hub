@@ -1,0 +1,11 @@
+{
+  "name": "URnetwork",
+  "description": "Web fetch by location. URnetwork's server reads each page and its cookies. Fetch ends at Bot launch.",
+  "publisher": "URnetwork",
+  "website": "https://ur.io/agents",
+  "repository": "https://github.com/urnetwork/mcp",
+  "url": "https://mcp.bringyour.com",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 2
+}

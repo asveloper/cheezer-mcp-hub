@@ -1,0 +1,11 @@
+{
+  "name": "metasearch.sh",
+  "description": "Web search and page reading: news, papers, people, patents and places, with sources and cost.",
+  "publisher": "paperfoot",
+  "website": "https://metasearch.sh/",
+  "repository": "https://github.com/paperfoot/search-cli",
+  "url": "https://metasearch.sh/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 62
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ubidots",
+  "description": "See the sensors and machines your company has online and their readings in Ubidots.",
+  "publisher": "Ubidots",
+  "website": "https://ubidots.com/",
+  "url": "https://mcp.ubidots.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

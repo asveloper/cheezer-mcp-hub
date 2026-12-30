@@ -1,0 +1,11 @@
+{
+  "name": "FX Replay",
+  "description": "Replay past markets bar by bar, test trading ideas and write indicators in FX Replay.",
+  "publisher": "FX Replay",
+  "website": "https://fxreplay.com/",
+  "url": "https://mcp.fxreplay.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Avalara Returns",
+  "description": "Look up your tax returns in Avalara and when each one is due.",
+  "publisher": "Avalara",
+  "website": "https://developer.avalara.com/",
+  "repository": "https://github.com/avadev/mcp",
+  "url": "https://mcp.avalara.com/returns",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Avalara Returns. Provides access to Avalara Global Returns API for tax returns, filing calendars, and compliance data"
+}

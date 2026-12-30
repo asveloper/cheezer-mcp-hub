@@ -1,0 +1,12 @@
+{
+  "name": "Spaces",
+  "description": "Read and answer your WhatsApp, Instagram, LinkedIn, Messenger and Telegram messages in one place.",
+  "publisher": "Spaces",
+  "website": "https://www.spacesos.com/docs/agents",
+  "repository": "https://github.com/spacesOS-com/spaces-mcp",
+  "url": "https://api.spacesos.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Spaces. Read and answer Instagram, WhatsApp, LinkedIn, Messenger and Telegram messages from any AI agent."
+}

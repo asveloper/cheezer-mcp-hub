@@ -1,0 +1,23 @@
+{
+  "name": "Agent Flights",
+  "description": "Cheap flights worldwide, with attributed booking links.",
+  "publisher": "lomiafrica",
+  "website": "https://lowest.flights/agents",
+  "repository": "https://github.com/lomiafrica/agent-flights-mcp",
+  "url": "https://lowest.flights/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "For an Agent Flights MCP key. Not needed while MCP is free.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

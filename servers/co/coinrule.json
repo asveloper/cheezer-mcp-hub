@@ -1,0 +1,13 @@
+{
+  "name": "Coinrule",
+  "description": "Build trading rules and follow your portfolio in Coinrule.",
+  "publisher": "Coinrule",
+  "website": "https://coinrule.com/",
+  "repository": "https://github.com/coinrule-com/coinrule-mcp",
+  "url": "https://cloud.coinrule.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Coinrule MCP. Trade, monitor portfolios, and build Coinrule strategies by chat."
+}

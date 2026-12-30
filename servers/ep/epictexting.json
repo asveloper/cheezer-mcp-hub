@@ -1,0 +1,11 @@
+{
+  "name": "EpicTexting",
+  "description": "Send SMS from your own Twilio number via chat: one message or personalised texts to a list.",
+  "publisher": "IndianAppGuy",
+  "website": "https://www.epictexting.app/",
+  "repository": "https://github.com/IndianAppGuy/epictexting-agent",
+  "url": "https://www.epictexting.app/api/mcp/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

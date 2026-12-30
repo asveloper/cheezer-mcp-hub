@@ -1,0 +1,12 @@
+{
+  "name": "DOTmed",
+  "description": "Find new and used medical equipment for sale on DOTmed.",
+  "publisher": "DOTmed",
+  "website": "https://dotmed.com/",
+  "url": "https://mcp.dotmed.com/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "medicine, healthcare"
+}

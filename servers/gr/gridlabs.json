@@ -1,0 +1,11 @@
+{
+  "name": "GridLabs",
+  "description": "Look up how much electricity and gas French towns use and compare energy tariffs.",
+  "publisher": "GridLabs",
+  "website": "https://www.gridlabs.fr/",
+  "url": "https://www.gridlabs.fr/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GridLabs. French energy data, electricity and gas consumption, tariff scenarios and public discovery tools."
+}

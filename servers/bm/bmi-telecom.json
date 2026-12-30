@@ -1,0 +1,10 @@
+{
+  "name": "BMI Telecom",
+  "description": "Look up the calls, recordings and numbers of your business phones at BMI Telecom.",
+  "publisher": "BMI Telecom",
+  "website": "https://bmi.io/",
+  "url": "https://mcp.bmi.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

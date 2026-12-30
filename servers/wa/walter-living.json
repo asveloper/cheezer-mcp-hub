@@ -1,0 +1,10 @@
+{
+  "name": "Walter Living",
+  "description": "Check what homes in the Netherlands are worth and sold for with Walter Living.",
+  "publisher": "Walter Living",
+  "website": "https://walterliving.com/",
+  "url": "https://mcp.walterliving.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

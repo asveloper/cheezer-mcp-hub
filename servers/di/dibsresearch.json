@@ -1,0 +1,11 @@
+{
+  "name": "dibsresearch",
+  "description": "Look up key figures and financial statements of companies with their sources in dibsresearch.",
+  "publisher": "dibsresearch",
+  "website": "https://dibsresearch.com/",
+  "url": "https://mcp.dibsresearch.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "dibsresearch. Company KPIs, financial statements and SEC filing text with sources, plus official economic series."
+}

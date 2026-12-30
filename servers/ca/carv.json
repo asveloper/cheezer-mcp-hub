@@ -1,0 +1,10 @@
+{
+  "name": "Carv",
+  "description": "Look back on your ski days and how well you ski, with the data of your Carv sensor.",
+  "publisher": "Carv",
+  "website": "https://carv.ai/",
+  "url": "https://mcp.carv.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

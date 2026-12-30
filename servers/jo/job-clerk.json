@@ -1,0 +1,11 @@
+{
+  "name": "Job Clerk",
+  "description": "Search and cite German physician jobs, medical courses, congresses and webinars with sources.",
+  "publisher": "ainergiz",
+  "website": "https://jobclerk.de/fuer-agenten",
+  "repository": "https://github.com/ainergiz/jobclerk-gemini-extension",
+  "url": "https://jobclerk.de/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

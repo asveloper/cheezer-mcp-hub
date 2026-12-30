@@ -1,0 +1,24 @@
+{
+  "name": "PDFops",
+  "description": "Fill, merge, split, stamp and protect PDF files and read their text and tables.",
+  "publisher": "PDFops",
+  "website": "https://pdfops.dev/",
+  "repository": "https://github.com/pdfops/pdfops-mcp",
+  "url": "https://pdfops.dev/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PDFops API key",
+      "hint": "Works without a key (keyless trial cap); a free key from pdfops.dev/pricing raises it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PDF tools for AI agents: fill, merge, edit, read text and tables, create, protect and invoice PDFs."
+}

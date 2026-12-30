@@ -1,0 +1,12 @@
+{
+  "name": "AdgeAI",
+  "description": "See what makes the ads of your rivals and your own work, and get buyer types and scripts from it.",
+  "publisher": "Adge",
+  "website": "https://adge.ai/",
+  "repository": "https://github.com/AdgeAi/adge-mcp-skills",
+  "url": "https://mcp.adge.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AdgeAI. Adge Nexus creative intelligence: competitor and own-brand ad insights, personas and scripts."
+}

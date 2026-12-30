@@ -1,0 +1,11 @@
+{
+  "name": "Nomado24",
+  "description": "Search over 13,000 remote and hybrid jobs in Germany and the EU on Nomado24.",
+  "publisher": "Nomado24",
+  "website": "https://www.nomado24.de/en/developers",
+  "url": "https://api.nomado24.de/api/public/v1/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Nomado24 Remote Jobs. Search 13,000+ remote/hybrid jobs in Germany/EU, open a posting, get market stats. Free, no auth."
+}

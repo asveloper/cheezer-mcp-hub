@@ -1,0 +1,11 @@
+{
+  "name": "Kavel Image Skill",
+  "description": "Discover Kavel's AI photo/video generators, get tuned prompts, and open the right tool on kavel.ai.",
+  "publisher": "CodeByJJ",
+  "website": "https://www.kavel.ai/",
+  "repository": "https://github.com/CodeByJJ/kavel-image-mcp-skill",
+  "url": "https://www.kavel.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

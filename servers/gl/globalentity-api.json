@@ -1,0 +1,11 @@
+{
+  "name": "GlobalEntity API",
+  "description": "Official company data from 66 business registers: search, VAT/EORI/LEI, UBO, sanctions.",
+  "publisher": "Intermediary-AS",
+  "website": "https://www.globalentityapi.com/",
+  "repository": "https://github.com/Intermediary-AS/globalentity-gemini",
+  "url": "https://www.globalentityapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

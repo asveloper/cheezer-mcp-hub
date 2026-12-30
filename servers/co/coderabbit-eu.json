@@ -1,0 +1,14 @@
+{
+  "name": "CodeRabbit EU",
+  "description": "Work with CodeRabbit's reviews, rules and reports on your code, for accounts in the EU.",
+  "publisher": "CodeRabbit",
+  "website": "https://coderabbit.ai/",
+  "repository": "https://github.com/coderabbitai/skills",
+  "url": "https://mcp.eu.coderabbit.ai/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 274,
+  "searchText": "CodeRabbit. Governance and control for agentic software development. Trust AI written code."
+}

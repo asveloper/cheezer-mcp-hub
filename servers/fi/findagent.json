@@ -1,0 +1,10 @@
+{
+  "name": "FindAgent",
+  "description": "Search the FindAgent store of AI agents and MCP servers from your assistant, read what each listing does, and manage your own FindAgent listings.",
+  "publisher": "team886",
+  "repository": "https://github.com/team886/findagent-mcp",
+  "url": "https://mcp.findagent.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

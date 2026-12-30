@@ -1,0 +1,11 @@
+{
+  "name": "Paid",
+  "description": "Set prices for your software and see costs and income for each customer in Paid.",
+  "publisher": "Paid",
+  "website": "https://paid.ai/",
+  "url": "https://mcp.paid.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

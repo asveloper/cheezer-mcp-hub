@@ -1,0 +1,12 @@
+{
+  "name": "Vexo",
+  "description": "Read analytics, recorded sessions and errors of your React Native and web apps in Vexo.",
+  "publisher": "Vexo",
+  "website": "https://docs.vexo.co/",
+  "repository": "https://github.com/vexotech/vexo-mcp-plugin",
+  "url": "https://api.vexo.co/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Vexo Analytics. Query Vexo analytics, session replays, and errors for your React Native, Expo, and web apps."
+}

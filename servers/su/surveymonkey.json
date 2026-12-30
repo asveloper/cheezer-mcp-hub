@@ -1,0 +1,11 @@
+{
+  "name": "SurveyMonkey",
+  "description": "Design surveys, collect answers and analyze the results in SurveyMonkey.",
+  "publisher": "SurveyMonkey",
+  "website": "https://www.surveymonkey.com/",
+  "url": "https://mcp.surveymonkey.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

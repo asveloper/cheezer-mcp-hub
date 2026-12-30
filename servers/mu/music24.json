@@ -1,0 +1,11 @@
+{
+  "name": "Music24",
+  "description": "Plan your music release with posts, smart links and figures in Music24.",
+  "publisher": "Music24",
+  "website": "https://music24.com/",
+  "url": "https://api.music24.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Music24. Run your music release: release kits, rollout plans, social posts, SmartLinks, pre-saves and stats."
+}

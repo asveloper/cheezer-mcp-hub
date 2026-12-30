@@ -1,0 +1,12 @@
+{
+  "name": "firmbase",
+  "description": "Look up Belgian companies: register, yearly accounts and official notices.",
+  "publisher": "firmbase",
+  "website": "https://firmbase.be/",
+  "repository": "https://github.com/firmbase-be/firmbase-plugin",
+  "url": "https://api.firmbase.be/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "firmbase. Belgian company data: the CBE register, NBB annual accounts and the Belgian Gazette."
+}

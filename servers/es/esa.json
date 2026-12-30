@@ -1,0 +1,11 @@
+{
+  "name": "esa",
+  "description": "Search, read and write the posts of your team in esa, a wiki from Japan.",
+  "publisher": "esa",
+  "website": "https://esa.io/",
+  "url": "https://mcp.esa.io/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

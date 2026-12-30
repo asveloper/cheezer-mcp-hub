@@ -1,0 +1,11 @@
+{
+  "name": "Ontra",
+  "description": "Query contracts, obligations and compliance tasks of a private fund in Ontra.",
+  "publisher": "Ontra",
+  "website": "https://www.ontra.ai/",
+  "url": "https://mcp.ontra.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

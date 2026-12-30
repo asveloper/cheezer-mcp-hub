@@ -1,0 +1,10 @@
+{
+  "name": "ORTEX",
+  "description": "See how many investors bet against a share, with options data and news, on ORTEX. It only reads.",
+  "publisher": "ORTEX",
+  "website": "https://ortex.com/",
+  "url": "https://mcp.ortex.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

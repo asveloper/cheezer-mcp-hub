@@ -1,0 +1,12 @@
+{
+  "name": "Owkin",
+  "description": "Ask questions on biology and get answers drawn from patient and research data at Owkin.",
+  "publisher": "Owkin",
+  "website": "https://www.owkin.com/",
+  "url": "https://mcp.k.owkin.com/mcp",
+  "category": "science",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "medicine, healthcare"
+}

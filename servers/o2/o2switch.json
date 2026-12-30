@@ -1,0 +1,10 @@
+{
+  "name": "O2Switch",
+  "description": "Connect to your O2Switch cPanel hosting — deploy sites, manage subdomains, HTTPS certificates, WordPress, and GitHub-triggered deploys. Every sensitive action requires your explicit confirmation.",
+  "publisher": "mrll-lucas",
+  "repository": "https://github.com/mrll-lucas/Plugins-O2Switch",
+  "url": "https://api-plugins.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

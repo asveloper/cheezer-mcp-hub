@@ -1,0 +1,11 @@
+{
+  "name": "Z-API Omni",
+  "description": "Manage channels, templates and flows of your Z-API Omni workspace.",
+  "publisher": "Z-API",
+  "website": "https://omni.z-api.io/",
+  "url": "https://mcp.omni.z-api.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Z-API Omni. Z-API Omni workspace via OAuth: channels, templates, flows, billing. Does not send messages."
+}

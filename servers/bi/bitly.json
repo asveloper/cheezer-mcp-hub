@@ -1,0 +1,12 @@
+{
+  "name": "Bitly",
+  "description": "Shorten links, make QR codes and see how often they are clicked.",
+  "publisher": "Bitly",
+  "website": "https://bitly.com/",
+  "url": "https://api-ssl.bitly.com/v4/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Bitly. Shorten links, generate QR codes, and track performance across your Bitly account."
+}

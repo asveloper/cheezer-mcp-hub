@@ -1,0 +1,11 @@
+{
+  "name": "Penneo",
+  "description": "Work with documents that people sign digitally in Penneo.",
+  "publisher": "Penneo",
+  "website": "https://penneo.com/",
+  "url": "https://mcp.penneo.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

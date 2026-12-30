@@ -1,0 +1,11 @@
+{
+  "name": "PostAll",
+  "description": "Schedule posts to TikTok, Instagram, Facebook, Threads, YouTube, X and more from your AI.",
+  "publisher": "solahidris",
+  "website": "https://postall.my/",
+  "repository": "https://github.com/solahidris/postall-agent",
+  "url": "https://postall.my/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

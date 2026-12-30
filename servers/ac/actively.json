@@ -1,0 +1,11 @@
+{
+  "name": "Actively",
+  "description": "Research companies and prepare how to write to them with the sales data in Actively.",
+  "publisher": "Taurus Labs",
+  "website": "https://www.actively.ai/",
+  "url": "https://api.actively.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

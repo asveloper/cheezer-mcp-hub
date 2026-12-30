@@ -1,0 +1,12 @@
+{
+  "name": "LaunchMyNFT",
+  "description": "Look up NFT collections on Solana, when their sale opens, what one costs and who may buy.",
+  "publisher": "LaunchMyNFT",
+  "repository": "https://github.com/LaunchMyNFT/api-mcp",
+  "url": "https://launchmynft.io/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LaunchMyNFT. Search NFT collections and check live Solana mint prices, schedules and eligibility. Read-only."
+}

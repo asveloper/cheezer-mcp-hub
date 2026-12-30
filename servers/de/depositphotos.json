@@ -1,0 +1,11 @@
+{
+  "name": "Depositphotos",
+  "description": "Search stock photos, videos, graphics and music on Depositphotos.",
+  "publisher": "Depositphotos",
+  "website": "https://depositphotos.com/",
+  "url": "https://search.mcp.depositphotos.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

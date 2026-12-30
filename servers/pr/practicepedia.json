@@ -1,0 +1,12 @@
+{
+  "name": "PracticePedia",
+  "description": "Search U.S. sources on tax, audit and accounting, each with a link to the original.",
+  "publisher": "PracticePedia",
+  "website": "https://practicepedia.ai/",
+  "repository": "https://github.com/nagax-k/practicepedia",
+  "url": "https://practicepedia.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PracticePedia. Free remote MCP server for US tax, audit and accounting: cited primary-source text."
+}

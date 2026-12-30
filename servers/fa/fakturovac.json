@@ -1,0 +1,10 @@
+{
+  "name": "Fakturovač",
+  "description": "Write invoices, send them and see which are paid in Fakturovač, made for the Czech Republic.",
+  "publisher": "Fakturovač",
+  "website": "https://fakturovac.cz/",
+  "url": "https://mcp.fakturovac.cz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

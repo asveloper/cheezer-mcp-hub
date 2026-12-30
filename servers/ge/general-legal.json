@@ -1,0 +1,11 @@
+{
+  "name": "General Legal",
+  "description": "Send a contract to a lawyer for review, answer their questions and get it back with changes.",
+  "publisher": "General Legal",
+  "website": "https://general.legal/",
+  "url": "https://mcp.general.legal/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

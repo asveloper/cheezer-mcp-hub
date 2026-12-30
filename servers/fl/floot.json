@@ -1,0 +1,12 @@
+{
+  "name": "Floot",
+  "description": "Describe a website or mobile app and have Floot build and host it.",
+  "publisher": "Floot",
+  "website": "https://floot.com/",
+  "url": "https://mcp.floot.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Build and publish full-stack web and mobile apps on Floot from any MCP client. Building is free."
+}

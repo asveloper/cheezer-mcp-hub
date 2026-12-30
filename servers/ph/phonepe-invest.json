@@ -1,0 +1,10 @@
+{
+  "name": "PhonePe Invest",
+  "description": "Work with your stocks and mutual funds at PhonePe Invest, a broker in India.",
+  "publisher": "PhonePe",
+  "website": "https://phonepeinvest.com/",
+  "url": "https://mcp.phonepeinvest.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

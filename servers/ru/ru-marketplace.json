@@ -1,0 +1,483 @@
+{
+  "name": "RU Marketplace",
+  "description": "Compare prices, stock and reviews of 28 Russian shops, from Wildberries and Ozon to pharmacies.",
+  "publisher": "Vladimir-Human",
+  "repository": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 269,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "ru-marketplace-mcp",
+      "version": "3.1.2",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "marketplace-mcp",
+    "args": [],
+    "env": {
+      "MARKETPLACE_SOURCES": "wildberries,ozon,yandex_market,detsky_mir,lamoda,regard,compday,bit28,mvideo,eldorado,priceru,youla,kns,nix,vkusvill,globus,magnit,auchan,metro,lavka,yandex_eda,uteka,zdravcity,eapteka,chitaigorod,domlenta,baucenter,maxidom,compare"
+    },
+    "lives": false,
+    "bytes": 392187904
+  },
+  "tools": [
+    {
+      "name": "marketplace_sources",
+      "title": "Which Marketplaces Are Loaded",
+      "description": "List which connectors this unified server actually mounted. Why this exists Connectors are imported defensively, so a missing dependency removes a marketplace instead of killing the server. That is…",
+      "readOnly": true
+    },
+    {
+      "name": "marketplace_health",
+      "title": "Transport Health Before a Fan-Out",
+      "description": "Report transport health from local state, spending no navigation. Answers, before a fan-out: is the scraping Chrome reachable (no autostart, nothing opened, nothing closed), which hosts are in…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_card",
+      "title": "WB Product Cards",
+      "description": "Fetch product card data from WB v4 API. Returns prices in rubles, brand, supplier, supplier_rating, review_rating, feedbacks count, total_quantity for up to 100 SKUs. price_rub is None when the SKU…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_root_info",
+      "title": "WB Root Info (imt_id)",
+      "description": "Fetch full card metadata from basket CDN. Returns imt_id (root_id) for review pool. All variants of one product share imt_id. Reviews indexed by imt_id, NOT by nmId. Full field list and error codes…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_reviews",
+      "title": "WB Reviews by imt_id",
+      "description": "Fetch reviews by imt_id (root_id from wb_root_info). All product variants share one review pool, indexed by imt_id NOT nmId. The WB feedbacks endpoint returns a fixed pool (~1000 most-recent reviews…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_questions",
+      "title": "WB Buyer Questions by imt_id",
+      "description": "Fetch buyer questions and seller answers by imt_id (root_id from wb_root_info). Answers this tool exists for: buyers ask what a listing omits — \"does it fit a 60cm opening\", \"is the cable included\"…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_search",
+      "title": "WB Catalog Search",
+      "description": "Search WB catalog by text query. Uses search.wb.ru v9 product data, with a warned legacy IDs/card fallback. WB_TRANSPORT=dom reads the rendered grid in the operator's Chrome region. zero matches…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_seller",
+      "title": "WB Seller Legal Info",
+      "description": "Look up the registered legal entity behind a WB seller. Answers \"who actually ships this?\" — the question a marketplace listing is worst at. Returns the registered name, tax ids (INN/KPP/OGRN) and…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_categories",
+      "title": "WB Catalog Categories",
+      "description": "Browse the Wildberries catalog tree. Use this to discover what exists before searching: wb_search needs a query string, but a shopper's question is often \"what categories of humidifiers are there?\"…",
+      "readOnly": true
+    },
+    {
+      "name": "wb_category_products",
+      "title": "WB Category Product Listing",
+      "description": "List the products in a catalog category, using the shard and query from wb_categories. This closes the loop wb_categories opens. That tool hands back WB's own shard and query selectors — the address…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_card",
+      "title": "Ozon Product Card",
+      "description": "Read an Ozon product card. Missing fields stay null. Full field list and error codes: guide://ozon/ozon_card.",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_reviews",
+      "title": "Ozon Product Reviews",
+      "description": "Fetch Ozon product review texts + star distribution via composer-api.bx. Tier-1 (curl_cffi) tried first, Tier-2 (Chrome CDP) fallback — same path as ozon_card. Returns review texts…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_search",
+      "title": "Ozon Catalog Search",
+      "description": "Search Ozon catalog. Tier-1 curl_cffi → Tier-2 CDP fallback. Returns sku/title/price/rating per item. Schema parses Nov 2026 tileGridDesktop-* widgets with mainState atom structure. zero parsed items…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_seller",
+      "title": "Ozon Seller",
+      "description": "Read an Ozon seller's public legal disclosure. Full field list and error codes: guide://ozon/ozon_seller.",
+      "readOnly": true
+    },
+    {
+      "name": "yandex_search",
+      "title": "Yandex Market Search",
+      "description": "Search Yandex Market and return products with both prices, ratings and sellers. Yandex Market aggregates many sellers per product, which makes it the best single source for \"what does this cost right…",
+      "readOnly": true
+    },
+    {
+      "name": "yandex_card",
+      "title": "Yandex Market Product Card",
+      "description": "Fetch full detail for a Yandex Market product: prices, rating breakdown, reviews. Two things here are hard to get anywhere else. The star distribution (rating_stars) shows whether a 4.8 average hides…",
+      "readOnly": true
+    },
+    {
+      "name": "detmir_card",
+      "title": "Detsky Mir Product Card",
+      "description": "Fetch price, rating, stock and seller for one Detsky Mir product. Covers the kids-and-baby category that the general marketplaces cover unevenly, and distinguishes Detsky Mir's own stock from…",
+      "readOnly": true
+    },
+    {
+      "name": "detmir_category",
+      "title": "Detsky Mir Category Listing",
+      "description": "List products in a Detsky Mir category, with the total match count. This is the reliable way to enumerate the catalog: unlike text search, it is a real JSON endpoint with proper pagination and an…",
+      "readOnly": true
+    },
+    {
+      "name": "detmir_categories",
+      "title": "Detsky Mir Catalog Categories",
+      "description": "Browse the Detsky Mir catalog tree and get the aliases detmir_category needs. This is the discovery step: Detsky Mir has no working text search (see the module docstring), so the way to find products…",
+      "readOnly": true
+    },
+    {
+      "name": "lamoda_search",
+      "title": "Lamoda Search",
+      "description": "Search Lamoda, rendered in the operator's Chrome (discovery is blocked tier 1). price_rub is None when the tile states no price — never 0; Lamoda exposes no ratings. Full field list and error codes…",
+      "readOnly": true
+    },
+    {
+      "name": "lamoda_card",
+      "title": "Lamoda Product Card",
+      "description": "Fetch a GraphQL card over HTTPS, falling back to an in-page Chrome POST. Full field list and error codes: guide://lamoda/lamoda_card.",
+      "readOnly": true
+    },
+    {
+      "name": "regard_search",
+      "title": "Regard Catalog Search",
+      "description": "Search Regard (regard.ru) PC hardware and electronics catalog via its public JSON API. Returns products with manufacturer part number (mpn), brand, current ruble price, struck-through promo old price…",
+      "readOnly": true
+    },
+    {
+      "name": "regard_card",
+      "title": "Regard Product Card",
+      "description": "Fetch full product detail from Regard (regard.ru): prices, stock, MPN, and technical specs. Accepts either a numeric Regard product id or a canonical regard.ru product URL; foreign hosts and…",
+      "readOnly": true
+    },
+    {
+      "name": "compday_search",
+      "title": "CompDay Search",
+      "description": "Search CompDay.ru (Moscow PC hardware retailer) over anonymous HTTPS. CompDay search tiles show ONLY the cash-payment discounted price (price_cash_rub); price_rub is always None on search rows. Call…",
+      "readOnly": true
+    },
+    {
+      "name": "compday_card",
+      "title": "CompDay Product Card",
+      "description": "Read one CompDay.ru product card with regular card price, cash price and specs. Reports price_rub (regular non-cash/card price, «Цена:») separately from price_cash_rub (cash-only discounted price…",
+      "readOnly": true
+    },
+    {
+      "name": "bit28_search",
+      "title": "28BIT Search",
+      "description": "Search 28BIT.ru (Moscow PC hardware discounter) over anonymous HTTPS. Returns retail prices (price_rub), struck-through compare prices (price_old_rub, 0 ₽ placeholders normalized to None), stock…",
+      "readOnly": true
+    },
+    {
+      "name": "bit28_card",
+      "title": "28BIT Product Card",
+      "description": "Read one 28BIT.ru product card with buy-panel pricing, stock, specs and reviews. Reads prices strictly from the visible buy panel so discontinued/out-of-stock cards report price_rub=None (never 0 and…",
+      "readOnly": true
+    },
+    {
+      "name": "mvideo_search",
+      "title": "M.Video Search",
+      "description": "Search the M.Video electronics catalog via its public BFF JSON API. price_rub is the regular price in rubles and is None when absent — never 0. M.Club bonus rubles stay separate in bonus_rubles and…",
+      "readOnly": true
+    },
+    {
+      "name": "mvideo_card",
+      "title": "M.Video Product Card",
+      "description": "Fetch one M.Video product card with regular price, old price, bonus rubles, stock flags and specs. price_rub and old_price_rub are None when absent — never 0. M.Club bonus rubles stay in…",
+      "readOnly": true
+    },
+    {
+      "name": "eldorado_search",
+      "title": "Eldorado Search",
+      "description": "Search the Eldorado electronics catalog via its public single-fetch search endpoint. Returns up to 60 matching offers from the initial search chunk. price_rub is the regular customer price and is…",
+      "readOnly": true
+    },
+    {
+      "name": "eldorado_card",
+      "title": "Eldorado Product Card",
+      "description": "Fetch one Eldorado product card with regular price, old price, bonus rubles, stock, specs and reviews. price_rub and old_price_rub are None when absent — never 0. M.Club bonus rubles stay in…",
+      "readOnly": true
+    },
+    {
+      "name": "priceru_search",
+      "title": "Price.ru Search",
+      "description": "Search Price.ru for aggregated multi-shop models and standalone store offers. Honest aggregator semantics: multi-shop model hits report min_price_rub.. max_price_rub and shop_count with…",
+      "readOnly": true
+    },
+    {
+      "name": "priceru_card",
+      "title": "Price.ru Product Card",
+      "description": "Read a Price.ru model card with concrete store offers or a standalone single-shop offer. For catalog models, fetches /v4/models/{id} and /v4/models/{id}/offers so price_rub and min_price_shop reflect…",
+      "readOnly": true
+    },
+    {
+      "name": "youla_search",
+      "title": "Youla Search",
+      "description": "Search Youla.ru classifieds listings via the public GraphQL catalog board. Search rows do NOT carry item condition (new vs used — condition_on_card): call youla_card before treating a classifieds hit…",
+      "readOnly": true
+    },
+    {
+      "name": "youla_card",
+      "title": "Youla Listing Card",
+      "description": "Read one Youla.ru classifieds listing card with condition, availability and deal terms. Reads condition (e.g. Б/у / Новое), derives availability strictly from Youla's own boolean flags (never from…",
+      "readOnly": true
+    },
+    {
+      "name": "kns_search",
+      "title": "KNS Product Search",
+      "description": "Search KNS (kns.ru), a Moscow PC hardware and electronics discounter. Returns products with everyday retail price (price_rub, including VAT as shown on KNS), conditional club price (club_price_rub…",
+      "readOnly": true
+    },
+    {
+      "name": "kns_card",
+      "title": "KNS Product Card",
+      "description": "Fetch full detail for one KNS product: retail/club prices, VAT note, stock, delivery, ratings. Read-only anonymous HTTPS read of https://www.kns.ru/product/ /. Input is strictly shape- and…",
+      "readOnly": true
+    },
+    {
+      "name": "nix_search",
+      "title": "NIX Product Search",
+      "description": "Search NIX (nix.ru), a Moscow PC hardware supermarket, via FastSearch. Each item separates price_rub (everyday Moscow retail «ЦЕНА» — quote and rank this one) from superprice_rub (conditional…",
+      "readOnly": true
+    },
+    {
+      "name": "nix_card",
+      "title": "NIX Product Card",
+      "description": "Fetch full detail for one NIX product: retail/superprice/corporate prices, stock, and hardware specs. Decodes NIX's windows-1251 product page anonymously over HTTPS. Input is strictly shape- and…",
+      "readOnly": true
+    },
+    {
+      "name": "vkusvill_search",
+      "title": "VkusVill Grocery Search",
+      "description": "Search VkusVill (vkusvill.ru) fresh groceries and supermarket catalog. Returns products with single-unit everyday retail price (price_rub per price_unit), conditional multi-buy price…",
+      "readOnly": true
+    },
+    {
+      "name": "vkusvill_card",
+      "title": "VkusVill Product Card",
+      "description": "Fetch full detail for one VkusVill product: prices, weight/unit rate, KBJU nutrition, composition, shelf life. Read-only anonymous HTTPS read of https://vkusvill.ru/goods/ /. Input is strictly shape…",
+      "readOnly": true
+    },
+    {
+      "name": "globus_search",
+      "title": "Globus Grocery Search",
+      "description": "Search Globus hypermarket groceries over anonymous HTTPS (default Moscow/MO online store). price_rub is always the everyday single-unit price without a loyalty card. «Мой Глобус» card discounts stay…",
+      "readOnly": true
+    },
+    {
+      "name": "globus_card",
+      "title": "Globus Product Card",
+      "description": "Read one Globus product card with brand, EAN, КБЖУ nutrition, specs and separated prices. price_rub is always the everyday single-unit price without a loyalty card (card_price_rub and…",
+      "readOnly": true
+    },
+    {
+      "name": "magnit_search",
+      "title": "Magnit Grocery Search",
+      "description": "Search Magnit (magnit.ru) grocery catalog via public webgate v2 JSON API. Strictly separates regular everyday prices (price_rub) from conditional «По карте» (Карта Магнит Плюс) prices…",
+      "readOnly": true
+    },
+    {
+      "name": "magnit_card",
+      "title": "Magnit Product Card",
+      "description": "Fetch full product details from Magnit: prices, weight/unit, nutrition, composition, stock. Input is strictly host- and shape-validated before any network request. Regular everyday price_rub stays…",
+      "readOnly": true
+    },
+    {
+      "name": "auchan_search",
+      "title": "Auchan Grocery Search",
+      "description": "Search Auchan (auchan.ru) grocery hypermarket catalog over anonymous HTTPS JSON. Returns regular non-card prices (price_rub), separate «Карта АШАН» loyalty-card prices (card_price_rub), separate…",
+      "readOnly": true
+    },
+    {
+      "name": "auchan_card",
+      "title": "Auchan Product Card",
+      "description": "Fetch full detail for one Auchan grocery product: prices, unit price, nutrition, specs, stock. Read-only anonymous HTTPS read of /v1/catalog/product-detail. Input is strictly shape- and…",
+      "readOnly": true
+    },
+    {
+      "name": "metro_search",
+      "title": "Metro Cash & Carry Search",
+      "description": "Search Metro Cash & Carry Russia (online.metro-cc.ru) over anonymous HTTPS GraphQL. Returns single-unit online prices (price_rub) strictly separated from bulk/wholesale quantity tiers…",
+      "readOnly": true
+    },
+    {
+      "name": "metro_card",
+      "title": "Metro Cash & Carry Product Card",
+      "description": "Fetch full detail for one Metro product: single-unit price, wholesale tiers, specs, barcodes, reviews. Read-only anonymous HTTPS GraphQL read. Input is strictly shape- and host-validated on…",
+      "readOnly": true
+    },
+    {
+      "name": "lavka_search",
+      "title": "Yandex Lavka Search",
+      "description": "Search Yandex Lavka (lavka.yandex.ru) grocery catalog over anonymous HTTPS. price_rub is strictly the regular everyday price and is None when absent, out of stock, or conditional-only — never 0…",
+      "readOnly": true
+    },
+    {
+      "name": "lavka_card",
+      "title": "Yandex Lavka Product Card",
+      "description": "Fetch one Yandex Lavka product card with everyday price, weight, ingredients and nutrition. price_rub is strictly the regular everyday price and is None when absent, out of stock, or conditional-only…",
+      "readOnly": true
+    },
+    {
+      "name": "yandex_eda_search",
+      "title": "Yandex Eda Retail Search",
+      "description": "Search Moscow retail grocery stores on Yandex Eda (eda.yandex.ru) over anonymous HTTPS. Filters strictly to retail grocery shops (business='shop', excluding restaurants). price_rub is the everyday…",
+      "readOnly": true
+    },
+    {
+      "name": "yandex_eda_card",
+      "title": "Yandex Eda Retail Product Card",
+      "description": "Fetch one Yandex Eda retail product card via Chrome CDP (/api/v2/menu/product). price_rub is the everyday ruble price (including unconditional store discounts) and is None when absent, out of stock…",
+      "readOnly": true
+    },
+    {
+      "name": "uteka_search",
+      "title": "Uteka Pharmacy Search",
+      "description": "Search Uteka (uteka.ru) for Russian pharmacy catalog prices across chains. Returns read-only catalog facts (dosage, release form, pack count, active substance, manufacturer, dispensing status and…",
+      "readOnly": true
+    },
+    {
+      "name": "uteka_card",
+      "title": "Uteka Product Card",
+      "description": "Read a Uteka product card with per-chain pharmacy quotes and catalog facts. Returns read-only catalog facts (dosage, release form, pack count, active substance, manufacturer, dispensing status and…",
+      "readOnly": true
+    },
+    {
+      "name": "zdravcity_search",
+      "title": "Zdravcity Pharmacy Search",
+      "description": "Search Zdravcity (zdravcity.ru) for Russian online pharmacy catalog prices. Returns read-only catalog facts (dosage, pack count, active substances, brand, stock and prices) — never medical advice or…",
+      "readOnly": true
+    },
+    {
+      "name": "zdravcity_card",
+      "title": "Zdravcity Product Card",
+      "description": "Read a Zdravcity product card with order/booking prices and catalog facts. Returns read-only catalog facts (dosage, pack count, active substances, manufacturer, country, dispensing status, stock and…",
+      "readOnly": true
+    },
+    {
+      "name": "eapteka_search",
+      "title": "EApteka Pharmacy Search",
+      "description": "Search EApteka (eapteka.ru) for Russian online pharmacy catalog prices. Returns read-only catalog facts (dosage, pack count, active substance, brand, manufacturer, dispensing status, stock and…",
+      "readOnly": true
+    },
+    {
+      "name": "eapteka_card",
+      "title": "EApteka Product Card",
+      "description": "Read an EApteka product card with everyday price and catalog facts. Returns read-only catalog facts (dosage, pack count, active substance, brand, manufacturer, dispensing status, shelf-life label…",
+      "readOnly": true
+    },
+    {
+      "name": "chitaigorod_search",
+      "title": "Chitai-gorod Book Search",
+      "description": "Search Chitai-gorod (chitai-gorod.ru) books and stationery via its public anonymous JSON API. Returns regular single-unit ruble prices (price_rub), struck promo old prices, authors, publisher…",
+      "readOnly": true
+    },
+    {
+      "name": "chitaigorod_card",
+      "title": "Chitai-gorod Product Card",
+      "description": "Fetch full book detail from Chitai-gorod (chitai-gorod.ru): ISBN, authors, publisher, binding, stock, and prices. Rejects foreign hosts and malformed inputs before any request is sent. price_rub…",
+      "readOnly": true
+    },
+    {
+      "name": "domlenta_search",
+      "title": "DOM Лента (ex-OBI) DIY Search",
+      "description": "Search DOM Лента / ex-OBI (new.domlenta.ru) DIY and home-improvement catalog via its public JSON API. Returns products with everyday ruble price_rub, selling unit (price_unit: 'шт.', 'уп.', 'м²')…",
+      "readOnly": true
+    },
+    {
+      "name": "domlenta_card",
+      "title": "DOM Лента (ex-OBI) Product Card",
+      "description": "Fetch full offer detail from DOM Лента / ex-OBI (new.domlenta.ru) by product_id or URL. Foreign hosts, non-standard ports, and malformed URLs are rejected before any request is sent. price_rub is…",
+      "readOnly": true
+    },
+    {
+      "name": "baucenter_search",
+      "title": "Baucenter DIY Search",
+      "description": "Search Baucenter (baucenter.ru) DIY & building materials catalog via Next.js SSR data. Returns everyday price_rub with explicit selling unit (price_unit: 'шт.', 'м²', 'упак.', 'л') plus separate…",
+      "readOnly": true
+    },
+    {
+      "name": "baucenter_card",
+      "title": "Baucenter Product Card",
+      "description": "Fetch full product detail from Baucenter (baucenter.ru): live dual-unit price, stock, and specs. Rejects foreign hosts, non-standard ports, and malformed URLs before any request is sent. Combines…",
+      "readOnly": true
+    },
+    {
+      "name": "maxidom_search",
+      "title": "Maxidom DIY Search",
+      "description": "Search Maxidom (www.maxidom.ru) DIY & home improvement catalog over anonymous HTTPS. Returns everyday price_rub with explicit selling unit (price_unit: 'шт.', 'уп.', 'м²', 'м.п.'), optional…",
+      "readOnly": true
+    },
+    {
+      "name": "maxidom_card",
+      "title": "Maxidom Product Card",
+      "description": "Fetch full product card detail from Maxidom (www.maxidom.ru): price, unit, stock, MPN, and specs. Rejects foreign hosts, non-standard ports, and malformed URLs before any request is sent. price_rub…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_prices",
+      "title": "Compare Prices Across Russian Marketplaces",
+      "description": "Price one product across every configured Russian marketplace at once. Queries each marketplace concurrently and returns a single list ranked by price, plus a per-source report of what answered and…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_basket",
+      "title": "Compare a Multi-Item Shopping Basket",
+      "description": "Compare a 2..15-item shopping list across marketplaces: single-store totals vs optimal split basket. Runs each item through compare_prices with bounded concurrency, computes comparable per-store…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_from_url",
+      "title": "Compare Product From URL",
+      "description": "Inspect a marketplace product URL and find cheaper comparable offers across other stores. Full field list and error codes: guide://compare/compare_from_url.",
+      "readOnly": true
+    },
+    {
+      "name": "compare_price_history",
+      "title": "Query Local Price History",
+      "description": "Read opt-in local SQLite price history and flag factual fake-discount anomalies. Full field list and error codes: guide://compare/compare_price_history.",
+      "readOnly": true
+    },
+    {
+      "name": "compare_review_signals",
+      "title": "Analyze Review Signals",
+      "description": "Compute pure statistical review anomalies (date bursts, duplicates, short 5-star share, skew, defect counts). Full field list and error codes: guide://compare/compare_review_signals.",
+      "readOnly": true
+    },
+    {
+      "name": "compare_watchlist",
+      "title": "Manage Local Price Watchlist",
+      "description": "Manage opt-in local SQLite price-drop watches (list/add/remove/evaluate; zero writes when unset). Full field list and error codes: guide://compare/compare_watchlist.",
+      "readOnly": true
+    },
+    {
+      "name": "compare_verify_offer",
+      "title": "Verify Compared Offer",
+      "description": "Verify one compared offer through its marketplace card tool. This is the cheap compare-server follow-up: it lets an agent confirm the raw search price, stock and seller without enabling the full…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_sources",
+      "title": "List Available Marketplaces",
+      "description": "Report which marketplaces this installation can actually query. Call this first when a comparison comes back partial: it distinguishes \"the connector isn't installed\" from \"the marketplace refused…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_browser_snapshot",
+      "title": "View a Retained Marketplace Page",
+      "description": "Return a retained page's viewport as an MCP image for the client's native vision. Requires an unexpired same-session handoff. Captures only that owned page; does not navigate, extend expiry, solve a…",
+      "readOnly": true
+    }
+  ]
+}

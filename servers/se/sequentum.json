@@ -1,0 +1,12 @@
+{
+  "name": "Sequentum",
+  "description": "Run and look after jobs that collect data from websites in Sequentum Cloud.",
+  "publisher": "Sequentum",
+  "website": "https://sequentum.com/",
+  "repository": "https://github.com/Sequentum/sequentum-mcp",
+  "url": "https://mcp.sequentum.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Turn the web into structured, reliable, actionable enterprise data for AI Agents"
+}

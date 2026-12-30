@@ -1,0 +1,11 @@
+{
+  "name": "Bevel",
+  "description": "Ask about the health data from your watch and blood tests in Bevel. It only reads.",
+  "publisher": "Bevel",
+  "website": "https://bevel.health/",
+  "url": "https://mcp.bevel.health/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

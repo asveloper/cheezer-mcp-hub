@@ -1,0 +1,23 @@
+{
+  "name": "Hirist Jobs Scraper & API",
+  "description": "Search IT jobs in India on Hirist by skill and experience.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/hirist-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/hirist-jobs-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/hirist-jobs-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

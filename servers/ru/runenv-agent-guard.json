@@ -1,0 +1,11 @@
+{
+  "name": "RunEnv Agent Guard",
+  "description": "Governed GitHub, Kubernetes, and non-prod PostgreSQL rotations without exposing secrets.",
+  "publisher": "Jambo-company",
+  "website": "https://runenv.dev/",
+  "repository": "https://github.com/Jambo-company/runenv-agent-guard",
+  "url": "https://runenv.dev/api/mcp/agent-guard/v3",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

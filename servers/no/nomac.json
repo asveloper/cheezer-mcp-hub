@@ -1,0 +1,11 @@
+{
+  "name": "NoMac",
+  "description": "Start a Mac in the cloud with Xcode, build and test your iOS app there, then delete it.",
+  "publisher": "NoMac",
+  "website": "https://nomac.app/",
+  "url": "https://mcp.nomac.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NoMac. Cloud iPhones and Macs with Xcode for AI agents: build, run and test iOS apps, use the screen."
+}

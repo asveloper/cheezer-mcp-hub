@@ -1,0 +1,11 @@
+{
+  "name": "ProxyScrape",
+  "description": "Get free proxies from ProxyScrape's live list, by protocol, country and anonymity.",
+  "publisher": "ProxyScrape",
+  "website": "https://proxyscrape.com/",
+  "url": "https://mcp.proxyscrape.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

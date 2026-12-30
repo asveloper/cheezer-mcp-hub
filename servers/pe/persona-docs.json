@@ -1,0 +1,11 @@
+{
+  "name": "Persona Docs",
+  "description": "Look up how to check the identity of your users with Persona.",
+  "publisher": "Persona",
+  "website": "https://withpersona.com/",
+  "url": "https://docs.withpersona.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

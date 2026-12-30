@@ -1,0 +1,11 @@
+{
+  "name": "Cortellis Regulatory Intelligence",
+  "description": "Find answers on drug and device regulations by country in Clarivate's Cortellis data.",
+  "publisher": "Clarivate",
+  "website": "https://clarivate.com/",
+  "url": "https://api.clarivate.com/lifesciences/mcp-regulatory/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

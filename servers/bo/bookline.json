@@ -1,0 +1,11 @@
+{
+  "name": "Bookline",
+  "description": "Work with the phone service that takes bookings for your restaurant or hotel, by Bookline.",
+  "publisher": "Bookline",
+  "website": "https://bookline.ai/",
+  "url": "https://mcp.bookline.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

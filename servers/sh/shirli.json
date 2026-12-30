@@ -1,0 +1,11 @@
+{
+  "name": "Shirli",
+  "description": "Your business's calls and leads, and an AI that phones offices in Israel for you.",
+  "publisher": "YanivBer1",
+  "website": "https://shirli.berma.ai/en/integrations/assistants",
+  "repository": "https://github.com/YanivBer1/shirli-plugin",
+  "url": "https://shirli.berma.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

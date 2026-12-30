@@ -1,0 +1,11 @@
+{
+  "name": "Energy Aspects",
+  "description": "Search Energy Aspects' research, forecasts and data on energy markets.",
+  "publisher": "Energy Aspects",
+  "website": "https://www.energyaspects.com/",
+  "url": "https://mcp.energyaspects.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

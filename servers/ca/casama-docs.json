@@ -1,0 +1,11 @@
+{
+  "name": "Casama Docs",
+  "description": "Search Casama's docs and API reference, no sign-in. Optional: drive your Casama AI bots.",
+  "publisher": "casama-ai",
+  "website": "https://docs.casama.ai/",
+  "repository": "https://github.com/casama-ai/casama-gemini",
+  "url": "https://api.casama.ai/mcp/docs",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Flaghand",
+  "description": "Draft, check and schedule future social posts. Agents never approve or post immediately; owner approval uses a passkey.",
+  "publisher": "Flaghand",
+  "repository": "https://github.com/flaghand/flaghand",
+  "url": "https://app.flaghand.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

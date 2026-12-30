@@ -1,0 +1,23 @@
+{
+  "name": "constant-k",
+  "description": "Read the Solana blockchain and send signed transactions through constant-k's nodes.",
+  "publisher": "constant-k",
+  "website": "https://docs.constant-k.com/",
+  "url": "https://mcp.constant-k.com/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "constant-k API key",
+      "hint": "Your constant-k API key. Needed for Solana reads and for the tools that change an account. Docs search and list_plans work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "constant-k Private Solana RPC. Solana RPC for AI agents: read the chain, search the docs, open an account and pay in USDC."
+}

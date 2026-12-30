@@ -1,0 +1,12 @@
+{
+  "name": "Fine Print",
+  "description": "See how NBA teams and players do when somebody is out, on Fine Print. It only reads.",
+  "publisher": "Fine Print Analytics",
+  "website": "https://fineprintanalytics.com/",
+  "repository": "https://github.com/FinePrintAnalytics/mcp-server-fine-print",
+  "url": "https://mcp.fineprintanalytics.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Free NBA injury and rotation data: who gets minutes when a player is out, tonight's minutes"
+}

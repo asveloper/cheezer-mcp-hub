@@ -1,0 +1,11 @@
+{
+  "name": "Recurly",
+  "description": "Look after the subscriptions, customers and invoices of your business in Recurly.",
+  "publisher": "Recurly",
+  "website": "https://recurly.com/",
+  "url": "https://mcp.recurly.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

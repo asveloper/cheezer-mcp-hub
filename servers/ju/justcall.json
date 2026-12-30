@@ -1,0 +1,13 @@
+{
+  "name": "JustCall",
+  "description": "Make phone calls and send text messages through your JustCall account.",
+  "publisher": "JustCall",
+  "website": "https://justcall.io/",
+  "repository": "https://github.com/saaslabsco/justcall-mcp-server",
+  "url": "https://mcp.justcall.host/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "JustCall MCP Server. JustCall MCP Server enables LLMs and AI agents to make voice calls and send SMS via JustCall APIs."
+}

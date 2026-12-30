@@ -1,0 +1,23 @@
+{
+  "name": "Jobs Data Intelligence",
+  "description": "Search jobs on Greenhouse, Ashby, Workday, Wellfound and others and prepare a move abroad.",
+  "publisher": "benthepythondev00",
+  "website": "https://mcpize.com/",
+  "repository": "https://github.com/benthepythondev00/jobs-data-intelligence",
+  "url": "https://jobs-data-intelligence.mcpize.run/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "mcpize_api_key",
+      "label": "MCPize API key",
+      "hint": "Your key for Jobs Data Intelligence. Subscribe on MCPize (Free plan available) and copy the key from the server page.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

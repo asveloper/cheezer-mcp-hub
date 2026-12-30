@@ -1,0 +1,24 @@
+{
+  "name": "Boxicons",
+  "description": "Search Boxicons and get an icon's code for React, Vue, Svelte or plain pages.",
+  "publisher": "Boxicons",
+  "website": "https://boxicons.com/",
+  "url": "https://mcp.boxicons.com/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Boxicons API key",
+      "hint": "With a Boxicons Pro or Team API key, for Boxes and Pro render tools. Free tools need no key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Boxicons. Search Boxicons and get paste-ready icon code for React, Vue, Svelte, JS and the icon font."
+}

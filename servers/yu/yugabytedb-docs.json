@@ -1,0 +1,11 @@
+{
+  "name": "YugabyteDB Docs",
+  "description": "Get answers from the docs of YugabyteDB, a database that runs on many computers at once.",
+  "publisher": "Yugabyte",
+  "website": "https://www.yugabyte.com/",
+  "url": "https://yugabyte.mcp.kapa.ai/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OwlMem",
+  "description": "Shared memory and teamwork: knowledge base, memory, tasks, code maps, encrypted vault.",
+  "publisher": "OwlMem",
+  "website": "https://owlmem.com/docs",
+  "repository": "https://github.com/owlmemhq/owlmem-gemini",
+  "url": "https://mcp.owlmem.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

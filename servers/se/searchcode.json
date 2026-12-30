@@ -1,0 +1,12 @@
+{
+  "name": "searchcode",
+  "description": "Search, read and check the code of any public git repository.",
+  "publisher": "searchcode",
+  "website": "https://searchcode.com/",
+  "url": "https://api.searchcode.com/v1/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "searchcode. Code intelligence for LLMs. Analyze, search, and retrieve code from any public git repository."
+}

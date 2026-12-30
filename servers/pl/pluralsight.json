@@ -1,0 +1,11 @@
+{
+  "name": "Pluralsight",
+  "description": "Find courses and labs on Pluralsight that teach what you want to learn.",
+  "publisher": "Pluralsight",
+  "website": "https://pluralsight.com/",
+  "url": "https://mcp.pluralsight.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

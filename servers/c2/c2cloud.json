@@ -1,0 +1,10 @@
+{
+  "name": "C2Cloud",
+  "description": "Work with the websites you host at C2Cloud in Belgium and the Netherlands.",
+  "publisher": "C2Cloud",
+  "website": "https://c2cloud.be/",
+  "url": "https://mcp.c2cloud.be/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

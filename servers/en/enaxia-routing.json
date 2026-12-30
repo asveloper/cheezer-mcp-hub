@@ -1,0 +1,11 @@
+{
+  "name": "Enaxia Routing",
+  "description": "Plan delivery routes for vans in the UAE. Public beta. Map data OpenStreetMap contributors (ODbL).",
+  "publisher": "Enaxia",
+  "website": "https://enaxia.com/docs/",
+  "repository": "https://github.com/enaxia/angelos-routing",
+  "url": "https://mcp.enaxia.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rivet",
+  "description": "Run the parts of your app that must remember things, such as chats and games, in Rivet Cloud.",
+  "publisher": "Rivet",
+  "website": "https://rivet.dev/docs",
+  "url": "https://mcp.rivet.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Rivet. Manage Rivet Cloud namespaces and actors, run Code Mode, and open the Rivet Actor Inspector."
+}

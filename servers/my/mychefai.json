@@ -1,0 +1,11 @@
+{
+  "name": "MyChefAI",
+  "description": "Save recipes, also from cooking videos, plan your meals for the week and keep a shopping list.",
+  "publisher": "MyChefAI",
+  "website": "https://mychefai.com/",
+  "url": "https://mychefai.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MyChefAI. Save recipes, plan weekly meals, extract cooking videos, and sync grocery lists with MyChefAI."
+}

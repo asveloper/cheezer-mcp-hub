@@ -1,0 +1,12 @@
+{
+  "name": "VibeDeploy",
+  "description": "Put websites and apps online on hosting in Belgium with VibeDeploy.",
+  "publisher": "VibeDeploy",
+  "website": "https://vibedeploy.be/",
+  "repository": "https://github.com/thomasbillen-netizen/vibedeploy-mcp",
+  "url": "https://mcp.vibedeploy.be/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "VibeDeploy. Deploy AI-built sites and apps to EU hosting from your AI agent. OAuth sign-in, 2-day free trial."
+}

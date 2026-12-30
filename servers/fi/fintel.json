@@ -1,0 +1,10 @@
+{
+  "name": "Fintel",
+  "description": "Research stocks, funds, public manager portfolios, options and markets with 34 Fintel skills. Search SEC filings across companies with partial coverage.",
+  "publisher": "FintelVentures",
+  "repository": "https://github.com/FintelVentures/fintel-gemini",
+  "url": "https://mcp.fintel.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

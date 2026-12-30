@@ -1,0 +1,12 @@
+{
+  "name": "Webex Meetings",
+  "description": "Schedule Webex meetings and read their summaries and transcripts.",
+  "publisher": "Cisco",
+  "website": "https://www.cisco.com/",
+  "url": "https://mcp.webexapis.com/mcp/webex-meeting",
+  "category": "communication",
+  "signIn": ["own_app"],
+  "access": "company_admin",
+  "reviewed": true,
+  "known": 7
+}

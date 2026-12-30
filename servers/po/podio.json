@@ -1,0 +1,12 @@
+{
+  "name": "Podio",
+  "description": "Work with the tasks, projects and records of your team in Podio.",
+  "publisher": "Podio",
+  "website": "https://podio.com/",
+  "url": "https://mcp.podio.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "project management, to-do lists, todo"
+}

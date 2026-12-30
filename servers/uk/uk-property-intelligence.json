@@ -1,0 +1,10 @@
+{
+  "name": "UK Property Intelligence",
+  "description": "Look up sold prices, energy ratings, council tax and planning for any address in the UK.",
+  "publisher": "UK Property Intelligence",
+  "website": "https://ukpropertyintelligence.com/",
+  "url": "https://mcp.ukpropertyintelligence.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

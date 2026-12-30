@@ -1,0 +1,11 @@
+{
+  "name": "Clarify",
+  "description": "Query your Clarify CRM, create records and follow up on deals.",
+  "publisher": "Clarify",
+  "website": "https://www.clarify.ai/",
+  "url": "https://api.clarify.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

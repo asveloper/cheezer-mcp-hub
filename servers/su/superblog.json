@@ -1,0 +1,12 @@
+{
+  "name": "Superblog",
+  "description": "Write posts for your Superblog blog, set when they go online and change the site.",
+  "publisher": "Superblog",
+  "website": "https://superblog.ai/",
+  "url": "https://write.superblog.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Superblog. Write, schedule and publish blog posts, manage site settings and deploy your Superblog blog."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ghostfolio",
+  "description": "Keep track of your cash, stocks, funds and crypto in Ghostfolio, an open source app.",
+  "publisher": "Ghostfolio",
+  "website": "https://ghostfol.io/",
+  "url": "https://ghostfol.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

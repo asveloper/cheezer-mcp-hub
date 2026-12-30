@@ -1,0 +1,174 @@
+{
+  "name": "Bitbucket Data Center by b1ff",
+  "description": "Read and change repositories, pull requests and comments on your own Bitbucket Server or Data Center.",
+  "publisher": "b1ff",
+  "repository": "https://github.com/b1ff/atlassian-dc-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "bitbucket_host",
+      "label": "Your Bitbucket",
+      "hint": "Without https, such as bitbucket.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "BITBUCKET_HOST"
+    },
+    {
+      "id": "bitbucket_api_token",
+      "label": "HTTP access token",
+      "hint": "In Bitbucket under Manage account, HTTP access tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "BITBUCKET_API_TOKEN"
+    }
+  ],
+  "stars": 114,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@atlassian-dc-mcp/bitbucket",
+      "version": "0.49.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "bitbucket",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 42405888
+  },
+  "tools": [
+    {
+      "name": "bitbucket_getProjects",
+      "description": "Get a list of Bitbucket projects",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getProject",
+      "description": "Get a specific Bitbucket project by key",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getRepositories",
+      "description": "Get repositories for a Bitbucket project",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getRepository",
+      "description": "Get a specific Bitbucket repository",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getFileContent",
+      "description": "Get the raw content of a file in a Bitbucket repository, at a branch, tag or commit. Use this to read a complete source file without cloning the repository. 'at' defaults to the repository's default…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_browseRepository",
+      "description": "Browse a Bitbucket repository at a branch, tag or commit using structured, paginated responses. Omit 'path' to list the repository root. Directory pagination is under 'children'; file pagination is…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_createBranch",
+      "description": "Create a branch in a Bitbucket repository, forked from a branch, tag or commit. Use this before bitbucket_createPullRequest when the source branch does not exist yet. The response contains the new…"
+    },
+    {
+      "name": "bitbucket_getCommits",
+      "description": "Get commits for a Bitbucket repository",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getPullRequests",
+      "description": "Get pull requests for a Bitbucket repository",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getPullRequest",
+      "description": "Get a specific pull request by ID. Returns full details including title, description, reviewers, participants, author, source/target branches, current state, and version (needed for…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getPR_CommentsAndAction",
+      "description": "Get comments for a Bitbucket pull request and other actions, like approvals",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getPullRequestChanges",
+      "description": "Get the changes for a Bitbucket pull request",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getUser",
+      "description": "Get a Bitbucket user by their slug, or search for users by name/email to discover their slug. Use this to resolve userSlug for bitbucket_submitPullRequestReview when it is not already known from a…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_postPullRequestComment",
+      "description": "Post a comment to a Bitbucket pull request. Use pending: true to create a draft comment that is only visible to you until you call bitbucket_submitPullRequestReview. NOTE: pending only works when…"
+    },
+    {
+      "name": "bitbucket_updatePullRequestComment",
+      "description": "Update an existing pull request comment. Use to edit text, change severity, change task state, or resolve/reopen the comment thread. On a BLOCKER (task) comment, state: 'RESOLVED' ticks the task…"
+    },
+    {
+      "name": "bitbucket_reactToPullRequestComment",
+      "description": "Add or remove an emoji reaction (e.g. thumbs up) on a pull request comment, as the authenticated user. Use it to acknowledge a comment without posting a reply."
+    },
+    {
+      "name": "bitbucket_submitPullRequestReview",
+      "description": "Submit a pull request review, publishing all pending (draft) comments and setting the reviewer's verdict. This is equivalent to clicking 'Submit Review' in the Bitbucket UI. Use after posting…"
+    },
+    {
+      "name": "bitbucket_getPullRequestDiff",
+      "description": "Get text diff for a specific file in a Bitbucket pull request. Returns plain text diff format. Note: Before getting diff, use getPullRequestChanges to understand what files were changed in the PR",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getBranchDiff",
+      "description": "Get the diff between two branches, tags or commits — including branches that have no pull request yet. Returns the same comparison as the Bitbucket 'compare' view: changes reachable from sourceBranch…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_createPullRequest",
+      "description": "Create a new pull request in a Bitbucket repository. Supports fork-based pull requests by passing fromProjectKey/fromRepositorySlug when the source repository differs from the destination…"
+    },
+    {
+      "name": "bitbucket_updatePullRequest",
+      "description": "Update the title, description, reviewers, destination branch or draft status of an existing pull request. IMPORTANT: You MUST first call bitbucket_getPullRequest to get the current 'version' number…"
+    },
+    {
+      "name": "bitbucket_canMergePullRequest",
+      "description": "Check whether a pull request can be merged. Read-only: returns canMerge, whether the pull request is conflicted, and any merge-check vetoes (e.g. missing approvals, unresolved tasks, failed builds)…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getPullRequestBuilds",
+      "description": "Get the CI/CD build statuses of a pull request — the builds, jobs or pipelines that any CI server integrated with Bitbucket (Jenkins, Bamboo, TeamCity or any other tool posting build statuses)…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_reopenPullRequest",
+      "description": "Reopen a declined pull request, restoring it to OPEN. IMPORTANT: you MUST first call bitbucket_getPullRequest to get the current 'version' — it is required for optimistic locking and a stale version…"
+    },
+    {
+      "name": "bitbucket_getRequiredReviewers",
+      "description": "Get required reviewers for pull request creation. Returns a set of users who are required reviewers for pull requests created from the given source repository and ref to the given target ref in this…",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getInboxPullRequests",
+      "description": "Get pull requests from the authenticated user's inbox that need their review. Returns PRs across all repositories where the user is a reviewer.",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_getDashboardPullRequests",
+      "description": "Get pull requests from the Bitbucket dashboard across all repositories. Useful for finding all PRs where you are the author, reviewer, or participant without specifying a project or repository.",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket_searchCode",
+      "description": "Search code across Bitbucket. Scope and filter inside the query text with modifiers like 'project: ', 'repo: / ', 'path: ', 'lang: ' and 'ext: ', separated from the search term by a space (e.g…",
+      "readOnly": true
+    }
+  ]
+}

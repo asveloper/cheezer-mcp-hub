@@ -1,0 +1,12 @@
+{
+  "name": "BuddyGeo",
+  "description": "Turn addresses into coordinates and back, repair messy ones and plan routes.",
+  "publisher": "BuddyGeo",
+  "website": "https://www.buddygeo.com/",
+  "repository": "https://github.com/BuddyGeo/buddygeo-mcp",
+  "url": "https://www.buddygeo.com/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BuddyGeo Maps, Geocoding & AI Address Repair. Verified OSM geocoding, AI messy-address repair, Valhalla routes, isochrones & nearby places."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PocketBase Cloud",
+  "description": "Build, preview and ship PocketBase apps on PocketBase Cloud: instances, data, deploys and logs.",
+  "publisher": "PocketBase Cloud",
+  "website": "https://mcp.pocketbasecloud.com/",
+  "repository": "https://github.com/pocketbasecloud/mcp",
+  "url": "https://mcp.pocketbasecloud.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 4
+}

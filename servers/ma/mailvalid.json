@@ -1,0 +1,10 @@
+{
+  "name": "MailValid",
+  "description": "Verify email addresses before you send: syntax, MX, SMTP mailbox, catch-all, disposable and role checks for one address or a whole list.",
+  "publisher": "sachinbapure",
+  "repository": "https://github.com/sachinbapure/mailvalid-plugin",
+  "url": "https://mailvalid.io/chatgpt/mcp/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

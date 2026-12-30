@@ -1,0 +1,12 @@
+{
+  "name": "Anteroom",
+  "description": "Look up layoffs at U.S. tech companies from official filings and see who is hiring.",
+  "publisher": "Anteroom",
+  "website": "https://anteroom.io/layoffs",
+  "repository": "https://github.com/orthus-studio/anteroom-mcp",
+  "url": "https://anteroom.io/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Anteroom Tech Layoffs & Hiring. Free read-only US WARN Act tech layoff filings, monthly hiring velocity, and company profiles."
+}

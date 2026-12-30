@@ -1,0 +1,11 @@
+{
+  "name": "Marefa",
+  "description": "Search and read Marefa, a free encyclopedia in Arabic.",
+  "publisher": "Marefa",
+  "website": "https://marefa.org/",
+  "url": "https://mcp.marefa.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

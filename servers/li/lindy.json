@@ -1,0 +1,11 @@
+{
+  "name": "Lindy",
+  "description": "Give tasks to your Lindy assistants, which work in your mail, calendar and other apps.",
+  "publisher": "Lindy",
+  "website": "https://lindy.ai/",
+  "url": "https://api.lindy.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

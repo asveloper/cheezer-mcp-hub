@@ -1,0 +1,11 @@
+{
+  "name": "Growth Radar",
+  "description": "Find what to fix on a site, check if changes worked, see how AI reads it. Free audit, no account.",
+  "publisher": "Growth Radar",
+  "website": "https://growthradar.app/",
+  "repository": "https://github.com/growthradarapp/growth-radar-mcp",
+  "url": "https://growthradar.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

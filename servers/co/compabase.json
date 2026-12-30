@@ -1,0 +1,10 @@
+{
+  "name": "Compabase",
+  "description": "Polish company data: 3M+ companies from KRS and CEIDG with financial statements, owners, public tenders and risk checks.",
+  "publisher": "ContentWriterco",
+  "repository": "https://github.com/ContentWriterco/Compabase-MCP",
+  "url": "https://compabase.com/api/mcp/connect",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 5
+}

@@ -1,0 +1,139 @@
+{
+  "name": "IPGeolocation.io",
+  "description": "Look up where an IP address is, its company, network and time zone, and whether it is a VPN, a proxy or a threat.",
+  "publisher": "IPGeolocation.io",
+  "website": "https://ipgeolocation.io/",
+  "repository": "https://github.com/IPGeolocation/ipgeolocation-gemini-extension",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "ipgeolocation_api_key",
+      "label": "IPGeolocation API key",
+      "hint": "At app.ipgeolocation.io, on your dashboard. A free key gives place, time zone and currency, the rest needs a paid plan.",
+      "secret": true,
+      "in": "env",
+      "variable": "IPGEOLOCATION_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "ipgeolocation-io-mcp",
+      "version": "2.0.3",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ipgeolocation-io-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 28860416
+  },
+  "tools": [
+    {
+      "name": "lookup_ip",
+      "title": "IP Geolocation Lookup",
+      "description": "Read-only unified IP lookup via GET /v3/ipgeo. Base IP data costs 1 credit; security adds 2 and abuse adds 1. Selecting only security costs 2, only abuse costs 1, and security plus abuse without base…",
+      "readOnly": true
+    },
+    {
+      "name": "bulk_lookup_ip",
+      "title": "Bulk IP Geolocation",
+      "description": "Read-only bulk IP lookup via POST /v3/ipgeo-bulk. Documented as paid-only; the upstream API determines plan access. Base IP data costs 1 credit per valid IP; security adds 2 and abuse adds 1…",
+      "readOnly": true
+    },
+    {
+      "name": "get_my_ip",
+      "title": "Get My IP Address",
+      "description": "Returns the public IP address of the machine running this MCP server via GET /v3/getip. Takes no input parameters and requires no API key, account, or credits. Text content contains the IP address…",
+      "readOnly": true
+    },
+    {
+      "name": "lookup_company",
+      "title": "Company/Organization Lookup",
+      "description": "Read-only ownership lookup via GET /v3/ipgeo. Company details require a paid plan; free plans return basic ASN ownership only. Cost: 1 credit. This response is limited to company and ASN ownership…",
+      "readOnly": true
+    },
+    {
+      "name": "lookup_currency",
+      "title": "Currency and Country Metadata",
+      "description": "Read-only currency and country metadata lookup via GET /v3/ipgeo. Works on free and paid plans. Cost: 1 credit per successful lookup. Returns { currency, country_metadata }: currency code/name/symbol…",
+      "readOnly": true
+    },
+    {
+      "name": "lookup_network",
+      "title": "Network/Routing Info",
+      "description": "Read-only network lookup via GET /v3/ipgeo. Network details require a paid plan. Cost: 1 credit. Returns { network } with route CIDR prefix, connection_type, and is_anycast. If the API omits network…",
+      "readOnly": true
+    },
+    {
+      "name": "check_security",
+      "title": "VPN/Proxy/Threat Detection",
+      "description": "Read-only security lookup via GET /v3/security. Paid only. Cost: 2 credits. This endpoint is dedicated to security and threat data; lookup_ip with include=security provides security data together…",
+      "readOnly": true
+    },
+    {
+      "name": "bulk_security_check",
+      "title": "Bulk Security Check",
+      "description": "Read-only bulk security lookup via POST /v3/security-bulk. Paid only. Cost: 2 credits per valid IP. This MCP server accepts up to 250 IPs; private, bogon, and malformed IPs are not billed. Larger…",
+      "readOnly": true
+    },
+    {
+      "name": "get_timezone",
+      "title": "Timezone Lookup",
+      "description": "Read-only timezone lookup via GET /v3/timezone. Works on free and paid plans. Cost: 1 credit. This endpoint provides current local time and metadata for one place, IP, airport, UN/LOCODE, or IANA…",
+      "readOnly": true
+    },
+    {
+      "name": "convert_timezone",
+      "title": "Timezone Conversion",
+      "description": "Read-only time conversion via GET /v3/timezone/convert. Works on free and paid plans. Cost: 1 credit. The conversion requires one source selector and one destination selector; get_timezone provides a…",
+      "readOnly": true
+    },
+    {
+      "name": "get_astronomy",
+      "title": "Astronomy Data",
+      "description": "Read-only single-date astronomy lookup via GET /v3/astronomy. Works on free and paid plans. Cost: 1 credit. This endpoint covers one date or real-time sun/moon position; get_astronomy_time_series…",
+      "readOnly": true
+    },
+    {
+      "name": "get_astronomy_time_series",
+      "title": "Astronomy Time Series",
+      "description": "Read-only daily astronomy series via GET /v3/astronomy/timeSeries. Works on free and paid plans. Cost: 1 credit per request. This endpoint covers date ranges up to 90 days; get_astronomy provides…",
+      "readOnly": true
+    },
+    {
+      "name": "lookup_asn",
+      "title": "ASN Details",
+      "description": "Read-only ASN enrichment via GET /v3/asn. Paid only. Cost: 1 credit. Queries accept asn or ip, with asn taking priority. The response covers ASN relationships, route prefixes, allocation details, and…",
+      "readOnly": true
+    },
+    {
+      "name": "get_abuse_contact",
+      "title": "Abuse Contact Lookup",
+      "description": "Read-only abuse contact lookup via GET /v3/abuse. Paid only. Cost: 1 credit. This endpoint is dedicated to abuse contact data; lookup_ip with include=abuse provides abuse data together with location…",
+      "readOnly": true
+    },
+    {
+      "name": "parse_user_agent",
+      "title": "User-Agent Parser",
+      "description": "Read-only custom user-agent parsing via POST /v3/user-agent. Paid only for POST payload parsing. Cost: 1 credit per successful string. Parses only the explicit uaString value; it cannot read caller…",
+      "readOnly": true
+    },
+    {
+      "name": "bulk_parse_user_agent",
+      "title": "Bulk User-Agent Parser",
+      "description": "Read-only bulk user-agent parsing via POST /v3/user-agent-bulk. Paid only. Cost: 1 credit per successful string. This MCP server accepts up to 250 explicit user-agent strings. Larger batches are…",
+      "readOnly": true
+    },
+    {
+      "name": "get_cached_result",
+      "title": "Read Cached Result Page",
+      "description": "Returns one page of a previously returned result using page.cursor or page.next_cursor. Costs 0 credits and never calls any upstream API, including on failure. The json_fragment strings concatenate…",
+      "readOnly": true
+    }
+  ]
+}

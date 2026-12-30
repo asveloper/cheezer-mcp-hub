@@ -1,0 +1,12 @@
+{
+  "name": "CookieRisk",
+  "description": "See which cookies and trackers a website starts before its visitors have agreed to them.",
+  "publisher": "CookieRisk",
+  "website": "https://cookierisk.eu/",
+  "repository": "https://github.com/whitesearch/cookierisk-quickscan",
+  "url": "https://cookierisk.eu/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "CookieRisk Quickscan. Scan a public homepage for cookies and tracking observed before consent interaction."
+}

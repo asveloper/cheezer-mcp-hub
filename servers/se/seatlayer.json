@@ -1,0 +1,11 @@
+{
+  "name": "SeatLayer",
+  "description": "Draw seating plans, sell the seats and check tickets at the door with SeatLayer.",
+  "publisher": "SeatLayer",
+  "website": "https://docs.seatlayer.io/",
+  "url": "https://mcp.seatlayer.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SeatLayer. Build seating charts and run reserved-seat events: sections, prices, blocked seats and sales reports"
+}

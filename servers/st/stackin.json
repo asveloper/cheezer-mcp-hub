@@ -1,0 +1,11 @@
+{
+  "name": "Stackin",
+  "description": "Issue and manage Brazilian fiscal documents: NF-e for goods, NFS-e for services.",
+  "publisher": "Stackin",
+  "website": "https://docs.stackin.io/",
+  "repository": "https://github.com/stackin-io/stackin-mcp-plugin",
+  "url": "https://mcp.stackin.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

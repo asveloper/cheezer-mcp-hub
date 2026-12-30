@@ -1,0 +1,10 @@
+{
+  "name": "GapFiller",
+  "description": "Look through your lessons and teaching material in GapFiller. It only reads.",
+  "publisher": "GapFiller",
+  "website": "https://gapfiller.app/",
+  "url": "https://mcp.gapfiller.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

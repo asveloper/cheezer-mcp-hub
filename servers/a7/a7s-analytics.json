@@ -1,0 +1,13 @@
+{
+  "name": "A7s Analytics",
+  "description": "Follow your website's visitors, AI crawlers, revenue and search results in A7s.",
+  "publisher": "A7s",
+  "website": "https://a7s.ai/",
+  "repository": "https://github.com/A7s-AI/a7s",
+  "url": "https://a7s.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["a7s"],
+  "reviewed": true,
+  "searchText": "A7s Analytics. Remote MCP server for web analytics, AI crawler tracking, revenue attribution, and SEO."
+}

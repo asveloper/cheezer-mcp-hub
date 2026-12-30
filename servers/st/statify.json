@@ -1,0 +1,11 @@
+{
+  "name": "Statify",
+  "description": "App Store, Google Play and Microsoft Store analytics and reviews, every number quality-labelled.",
+  "publisher": "DevinoSolutions",
+  "website": "https://statify.now/docs",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.statify.now/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

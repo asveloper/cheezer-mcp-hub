@@ -1,0 +1,12 @@
+{
+  "name": "Dragonfly Cloud",
+  "description": "Run your Dragonfly Cloud data stores: create them, back them up, connect and watch them.",
+  "publisher": "DragonflyDB",
+  "website": "https://www.dragonflydb.io/",
+  "url": "https://api.dragonflydb.cloud/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Dragonfly Cloud. Manage Dragonfly Cloud datastores, backups, networks, connections and metrics."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tossithere",
+  "description": "Publish HTML as a link people comment on, then read every comment back with the markup it points at.",
+  "publisher": "kush-daga",
+  "website": "https://tossithere.com/",
+  "repository": "https://github.com/kush-daga/tossithere-plugin",
+  "url": "https://tossithere.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

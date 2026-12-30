@@ -1,0 +1,11 @@
+{
+  "name": "Homejourney",
+  "description": "Search and compare homes in Singapore with price trends and past sales on Homejourney.",
+  "publisher": "Homejourney",
+  "website": "https://www.homejourney.sg/",
+  "url": "https://ai-apps.homejourney.sg/mcp/public",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Homejourney Singapore property listings. Search, read and compare Singapore property listings and book home services, with no account."
+}

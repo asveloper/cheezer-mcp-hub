@@ -1,0 +1,11 @@
+{
+  "name": "Memberstack",
+  "description": "Look after the members, paid plans and protected pages of your website in Memberstack.",
+  "publisher": "Memberstack",
+  "website": "https://memberstack.com/",
+  "url": "https://mcp.memberstack.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

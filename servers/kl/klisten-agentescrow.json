@@ -1,0 +1,22 @@
+{
+  "name": "Klisten AgentEscrow",
+  "description": "Read contract drafts for work between agents. No money is held.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-agentescrow-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/agentescrow",
+  "category": "business",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_agentescrow_api_key",
+      "label": "Agent Escrow API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["agentescrow_draft_get"]
+}

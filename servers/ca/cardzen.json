@@ -1,0 +1,10 @@
+{
+  "name": "Cardzen",
+  "description": "Find the credit card that gives you most for what you buy with Cardzen.",
+  "publisher": "Cardzen",
+  "website": "https://cardzen.ai/",
+  "url": "https://mcp.cardzen.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

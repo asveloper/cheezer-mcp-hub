@@ -1,0 +1,11 @@
+{
+  "name": "DeployVera",
+  "description": "See, deploy and debug your existing DeployVera projects from coding agents.",
+  "publisher": "DeployVera",
+  "website": "https://deployvera.com/",
+  "repository": "https://github.com/deployvera/deployvera-mcp",
+  "url": "https://mcp.deployvera.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

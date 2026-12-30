@@ -1,0 +1,11 @@
+{
+  "name": "Server4Agent",
+  "description": "Build and deploy apps, hosting each one at a live URL.",
+  "publisher": "Server4Agent",
+  "website": "https://www.server4agent.com/",
+  "repository": "https://github.com/Server4Agent/server4agent-mcp",
+  "url": "https://mcp.server4agent.com",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

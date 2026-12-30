@@ -1,0 +1,10 @@
+{
+  "name": "Dilution",
+  "description": "Primary-source SEC EDGAR XBRL stock-based compensation, multi-class cover share counts, and 6-state Form 424B5/S-3 ATM shelf capacity across 3,598 US operating companies.",
+  "publisher": "withgovernance",
+  "repository": "https://github.com/withgovernance/dilution-ledger-mcp",
+  "url": "https://dilutionledger.com/api/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0
+}

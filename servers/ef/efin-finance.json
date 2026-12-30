@@ -1,0 +1,10 @@
+{
+  "name": "efin.finance",
+  "description": "See prices, news and analyses of Thai shares, funds and crypto in efin.finance.",
+  "publisher": "efin",
+  "website": "https://efin.finance/",
+  "url": "https://mcp.efin.finance/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

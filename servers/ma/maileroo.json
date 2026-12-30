@@ -1,0 +1,12 @@
+{
+  "name": "Maileroo",
+  "description": "Send email, search delivery logs and manage domains in Maileroo.",
+  "publisher": "Maileroo",
+  "website": "https://maileroo.com/",
+  "url": "https://api.maileroo.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Maileroo. Send email, search delivery logs, and manage domains and your Maileroo account."
+}

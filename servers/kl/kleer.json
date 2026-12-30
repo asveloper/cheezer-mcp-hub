@@ -1,0 +1,10 @@
+{
+  "name": "Kleer",
+  "description": "Look after the books and pay of your company in Kleer, a service from Sweden.",
+  "publisher": "Kleer",
+  "website": "https://kleer.se/",
+  "url": "https://mcp.kleer.se/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

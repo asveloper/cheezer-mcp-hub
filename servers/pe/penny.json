@@ -1,0 +1,11 @@
+{
+  "name": "Penny",
+  "description": "Keep memories and notes you own and use them in any AI app.",
+  "publisher": "HelperLabs",
+  "website": "https://mypenny.ai/",
+  "repository": "https://github.com/HelperLabs/penny-gemini",
+  "url": "https://app.mypenny.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

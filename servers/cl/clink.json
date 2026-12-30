@@ -1,0 +1,11 @@
+{
+  "name": "Clink",
+  "description": "Clink: discover products, check orders, and pay within explicit purchase authorizations.",
+  "publisher": "clinkpay",
+  "website": "https://clink.ai/",
+  "repository": "https://github.com/clinkpay/agent-pay-plugin",
+  "url": "https://api.clink.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

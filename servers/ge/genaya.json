@@ -1,0 +1,11 @@
+{
+  "name": "Genaya",
+  "description": "Run a service business from your assistant: appointments, clients, invoices, calls and tasks.",
+  "publisher": "Genaya",
+  "website": "https://developer.genaya.com/",
+  "repository": "https://github.com/genaya-app/genaya-claude-plugins",
+  "url": "https://api.genaya.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

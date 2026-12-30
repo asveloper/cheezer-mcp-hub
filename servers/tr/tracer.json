@@ -1,0 +1,21 @@
+{
+  "name": "Tracer",
+  "description": "Find out why your app or website crashes and read its logs, in the Russian service Tracer.",
+  "publisher": "OK.Tech",
+  "website": "https://apptracer.ru/",
+  "url": "https://mcp.apptracer.ru/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Tracer personal token",
+      "hint": "In Tracer under Настройки, Личные, Персональные токены (Settings, Personal, Personal tokens).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

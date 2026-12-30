@@ -1,0 +1,11 @@
+{
+  "name": "Huntress",
+  "description": "Look into the security alerts and protected computers of your company in Huntress.",
+  "publisher": "Huntress",
+  "website": "https://huntress.io/",
+  "url": "https://mcp.huntress.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

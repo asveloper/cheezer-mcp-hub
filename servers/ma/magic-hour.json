@@ -1,0 +1,23 @@
+{
+  "name": "Magic Hour",
+  "description": "Generate and edit video and images, swap faces, sync lips, and create speech or music.",
+  "publisher": "Magic Hour",
+  "website": "https://magichour.ai/",
+  "repository": "https://github.com/magichourhq/skills",
+  "url": "https://mcp.magichour.ai/",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "magic_hour_api_key",
+      "label": "Magic Hour API key",
+      "hint": "Create an API key at magichour.ai/developer. Media generation uses account credits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 22
+}

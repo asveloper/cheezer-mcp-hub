@@ -1,0 +1,11 @@
+{
+  "name": "RealtyFeed",
+  "description": "Work with the property listing data of US listing services (MLS) in RealtyFeed.",
+  "publisher": "RealtyFeed",
+  "website": "https://realtyfeed.com/",
+  "url": "https://mcp.realtyfeed.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

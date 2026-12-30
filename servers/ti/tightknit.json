@@ -1,0 +1,10 @@
+{
+  "name": "Tightknit",
+  "description": "Look after the members, events and posts of your Slack community in Tightknit.",
+  "publisher": "Tightknit",
+  "website": "https://tightknit.ai/",
+  "url": "https://mcp.tightknit.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

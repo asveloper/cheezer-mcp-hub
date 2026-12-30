@@ -1,0 +1,11 @@
+{
+  "name": "Quiet Robot Sandboxes",
+  "description": "Firecracker microVM sandboxes: run code, pause, snapshot, rewind, share previews.",
+  "publisher": "Quiet",
+  "website": "https://www.quietrobot.ai/sandboxes",
+  "repository": "https://github.com/Quiet-Robot/sandboxes-sdk",
+  "url": "https://api.quietrobot.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

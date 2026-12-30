@@ -1,0 +1,10 @@
+{
+  "name": "Flyntlok",
+  "description": "Look up the parts, repairs, rentals and customers of your machine dealership in Flyntlok.",
+  "publisher": "Flyntlok",
+  "website": "https://flyntlok.com/",
+  "url": "https://mcp.flyntlok.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

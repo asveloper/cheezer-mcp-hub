@@ -1,0 +1,11 @@
+{
+  "name": "Oryah Mail",
+  "description": "Governed email: Gmail, M365 and IMAP; per-mailbox permissions, send allowlist, audit log.",
+  "publisher": "Infinihash",
+  "website": "https://mail.infinihash.com/",
+  "repository": "https://github.com/Infinihash/oryah-mail-mcp",
+  "url": "https://mail-mcp.infinihash.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

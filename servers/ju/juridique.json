@@ -1,0 +1,10 @@
+{
+  "name": "Juridique",
+  "description": "Look up French laws, court decisions and company records from the official sources. It only reads.",
+  "publisher": "MCP Juridique",
+  "website": "https://mcp-juridique.fr/",
+  "url": "https://mcp-juridique.fr/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

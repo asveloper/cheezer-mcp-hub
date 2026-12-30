@@ -1,0 +1,10 @@
+{
+  "name": "BotSpot",
+  "description": "AI agents backtest, paper trade and live trade via your broker. Free to connect; OAuth.",
+  "publisher": "Lumiwealth",
+  "repository": "https://github.com/Lumiwealth/botspot-mcp",
+  "url": "https://mcp.botspot.trade/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

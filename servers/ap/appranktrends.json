@@ -1,0 +1,22 @@
+{
+  "name": "AppRankTrends",
+  "description": "Follow how apps do in the App Store and Google Play: ranks, keywords, growth, new and gone apps.",
+  "publisher": "AppRankTrends",
+  "website": "https://appranktrends.com/",
+  "url": "https://appranktrends.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AppRankTrends API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Google Play and App Store data for AI: charts, keywords, new and removed apps, growth.. SEO"
+}

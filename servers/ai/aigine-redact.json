@@ -1,0 +1,11 @@
+{
+  "name": "Aigine Redact",
+  "description": "Mask personal data & trade secrets before AI: 98.3% precision, 93.2% recall. EU, zero retention.",
+  "publisher": "Aigine",
+  "website": "https://aigine.se/en",
+  "repository": "https://github.com/Aigine/aigine-redact",
+  "url": "https://redact.aigine.se/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

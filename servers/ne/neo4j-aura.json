@@ -1,0 +1,110 @@
+{
+  "name": "Neo4j Aura",
+  "description": "Create, resize, pause and look after the database instances in your Neo4j Aura account.",
+  "publisher": "Neo4j",
+  "website": "https://neo4j.com/",
+  "repository": "https://github.com/neo4j-contrib/mcp-neo4j",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "neo4j_aura_client_id",
+      "label": "Aura API client ID",
+      "hint": "At console.neo4j.io, under Account Settings, Client credentials, Aura API.",
+      "secret": false,
+      "in": "env",
+      "variable": "NEO4J_AURA_CLIENT_ID"
+    },
+    {
+      "id": "neo4j_aura_client_secret",
+      "label": "Aura API client secret",
+      "hint": "Shown once, when the credentials are made.",
+      "secret": true,
+      "in": "env",
+      "variable": "NEO4J_AURA_CLIENT_SECRET"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "stars": 1000,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-neo4j-aura-manager",
+      "version": "0.4.8",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-neo4j-aura-manager",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 100712448
+  },
+  "tools": [
+    {
+      "name": "list_instances",
+      "title": "List Instances",
+      "description": "List all Neo4j Aura database instances.",
+      "readOnly": true
+    },
+    {
+      "name": "get_instance_details",
+      "title": "Get Instance Details",
+      "description": "Get details for one or more Neo4j Aura instances by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "get_instance_by_name",
+      "title": "Get Instance by Name",
+      "description": "Find a Neo4j Aura instance by name and returns the details including the id.",
+      "readOnly": true
+    },
+    {
+      "name": "create_instance",
+      "title": "Create Instance",
+      "description": "Create a new Neo4j Aura database instance."
+    },
+    {
+      "name": "update_instance_name",
+      "title": "Update Instance Name",
+      "description": "Update the name of a Neo4j Aura instance."
+    },
+    {
+      "name": "update_instance_memory",
+      "title": "Update Instance Memory",
+      "description": "Update the memory allocation of a Neo4j Aura instance."
+    },
+    {
+      "name": "update_instance_vector_optimization",
+      "title": "Update Instance Vector Optimization",
+      "description": "Update the vector optimization setting of a Neo4j Aura instance."
+    },
+    {
+      "name": "pause_instance",
+      "title": "Pause Instance",
+      "description": "Pause a Neo4j Aura database instance."
+    },
+    {
+      "name": "resume_instance",
+      "title": "Resume Instance",
+      "description": "Resume a paused Neo4j Aura database instance."
+    },
+    {
+      "name": "list_tenants",
+      "title": "List Tenants",
+      "description": "List all Neo4j Aura tenants/projects.",
+      "readOnly": true
+    },
+    {
+      "name": "get_tenant_details",
+      "title": "Get Tenant Details",
+      "description": "Get details for a specific Neo4j Aura tenant/project.",
+      "readOnly": true
+    },
+    {
+      "name": "delete_instance",
+      "title": "Delete Instance",
+      "description": "Delete a Neo4j Aura database instance."
+    }
+  ]
+}

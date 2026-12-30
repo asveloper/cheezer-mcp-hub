@@ -1,0 +1,23 @@
+{
+  "name": "Onion",
+  "description": "Structured data from public web pages, bot-protected ones too: a URL and a plain-language ask.",
+  "publisher": "HostwerkFZE",
+  "website": "https://onion4.ai/",
+  "repository": "https://github.com/HostwerkFZE/onion-plugins",
+  "url": "https://mcp.onion4.ai/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Runs requests on your plan; without it you get the free anonymous tier.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

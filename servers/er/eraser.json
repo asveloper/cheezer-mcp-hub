@@ -1,0 +1,12 @@
+{
+  "name": "Eraser",
+  "description": "Create and update architecture diagrams and technical docs in Eraser.",
+  "publisher": "Eraser",
+  "website": "https://eraser.io/",
+  "url": "https://app.eraser.io/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Generate, edit, and manage Eraser diagrams and docs with AI."
+}

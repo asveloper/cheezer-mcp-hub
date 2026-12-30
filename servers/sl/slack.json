@@ -1,0 +1,11 @@
+{
+  "name": "Slack",
+  "description": "Search messages and files, send messages and create canvases in Slack.",
+  "publisher": "Slack",
+  "website": "https://slack.com/",
+  "url": "https://mcp.slack.com/mcp",
+  "category": "communication",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

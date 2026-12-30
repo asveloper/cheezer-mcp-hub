@@ -1,0 +1,12 @@
+{
+  "name": "PDFShift",
+  "description": "Turn a web page or HTML into a PDF or a picture and keep templates for it in PDFShift.",
+  "publisher": "PDFShift",
+  "website": "https://pdfshift.io/",
+  "url": "https://api.pdfshift.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PDFShift. A remote MCP server to convert HTML documents (URL or raw source) to PDF or screenshots"
+}

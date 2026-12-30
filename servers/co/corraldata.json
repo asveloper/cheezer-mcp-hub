@@ -1,0 +1,10 @@
+{
+  "name": "CorralData",
+  "description": "Query your business data and build dashboards and boards in CorralData.",
+  "publisher": "CorralData",
+  "website": "https://corraldata.com/",
+  "url": "https://mcp.corraldata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

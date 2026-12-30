@@ -1,0 +1,12 @@
+{
+  "name": "Moneybird",
+  "description": "Send invoices and do the bookkeeping of a Dutch business in Moneybird.",
+  "publisher": "Moneybird",
+  "website": "https://moneybird.com/",
+  "url": "https://moneybird.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "accounting, bookkeeping"
+}

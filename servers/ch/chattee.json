@@ -1,0 +1,11 @@
+{
+  "name": "Chattee",
+  "description": "Create, change, deploy and publish full web apps on Chattee.",
+  "publisher": "Chattee",
+  "website": "https://chattee.ai/",
+  "repository": "https://github.com/Chattee-AI/plugins",
+  "url": "https://chattee.ai/mcp/connect",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 5
+}

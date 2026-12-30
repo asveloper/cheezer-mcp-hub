@@ -1,0 +1,26 @@
+{
+  "name": "Paragon Boxing & BJJ Gear Advisor",
+  "description": "Boxing and BJJ equipment research, dated guidance and source evidence; explicit-intent cart handoff.",
+  "publisher": "paragonelitefight",
+  "website": "https://paragonelitefight.com/pages/ai-agent-gateway",
+  "repository": "https://github.com/paragonelitefight/paragon-equipment-research",
+  "url": "https://paragonelitefight.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "paragon_get_guide_links",
+    "paragon_compare_products",
+    "paragon_glove_size",
+    "paragon_gi_size",
+    "paragon_glove_rules",
+    "verify_merchant_identity",
+    "paragon_search_products",
+    "paragon_get_product_dossier",
+    "paragon_get_store_knowledge",
+    "paragon_get_integration_status",
+    "paragon_get_published_evidence",
+    "paragon_ask_cornerman"
+  ],
+  "excludeTools": ["paragon_prepare_purchase", "paragon_create_cart"]
+}

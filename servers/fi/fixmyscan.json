@@ -1,0 +1,11 @@
+{
+  "name": "FixMyScan",
+  "description": "Turn scanned books into clean PDFs you can search and read on a Kindle with FixMyScan.",
+  "publisher": "FixMyScan",
+  "website": "https://fixmyscan.com/ai",
+  "url": "https://mcp.fixmyscan.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FixMyScan. Turn scanned book PDFs and DjVu files into clean, searchable PDFs for Kindle and e-readers."
+}

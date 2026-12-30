@@ -1,0 +1,31 @@
+{
+  "name": "Redis Cloud",
+  "description": "Manage subscriptions, databases and backups in Redis Cloud.",
+  "publisher": "Redis",
+  "website": "https://redis.io/",
+  "url": "https://cloud.mcp.redis.io/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "account_key",
+      "label": "Redis Cloud account key",
+      "hint": "In the Redis Cloud console under Access Management, API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    },
+    {
+      "id": "user_key",
+      "label": "Redis Cloud user key",
+      "hint": "On the same page, under User keys.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-secret-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 7
+}

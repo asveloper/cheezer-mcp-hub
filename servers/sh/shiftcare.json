@@ -1,0 +1,11 @@
+{
+  "name": "ShiftCare",
+  "description": "Look up the shifts, clients and care notes of your care service in ShiftCare.",
+  "publisher": "ShiftCare",
+  "website": "https://shiftcare.com/",
+  "url": "https://mcp.shiftcare.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

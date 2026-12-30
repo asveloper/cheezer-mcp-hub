@@ -1,0 +1,12 @@
+{
+  "name": "Reservations.com",
+  "description": "Find and book hotels, flights, cruises and event tickets on Reservations.com.",
+  "publisher": "Reservations.com",
+  "website": "https://reservations.com/",
+  "url": "https://mcp.reservations.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

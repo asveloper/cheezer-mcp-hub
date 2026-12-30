@@ -1,0 +1,11 @@
+{
+  "name": "Sitelas",
+  "description": "Build a real website from a chat — then run it: read messages, check traffic, publish changes.",
+  "publisher": "Sitelas",
+  "website": "https://sitelas.com/",
+  "repository": "https://github.com/sitelas-hq/sitelas-gemini-extension",
+  "url": "https://sitelas.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Sellentt",
+  "description": "See the orders, customers and sales figures of your firm in Sellentt, from Brazil.",
+  "publisher": "Sellentt",
+  "website": "https://sellentt.com.br/",
+  "url": "https://mcp.sellentt.com.br/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

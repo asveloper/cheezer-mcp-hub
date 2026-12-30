@@ -1,0 +1,11 @@
+{
+  "name": "Pubbias",
+  "description": "Audit unpublished NIH ClinicalTrials.gov denominators, reverse-verify DOIs/PMIDs & survival scores.",
+  "publisher": "Pubbias",
+  "website": "https://pubbias.com/",
+  "repository": "https://github.com/pubbias/pubbias-agent-starter",
+  "url": "https://pubbias.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0
+}

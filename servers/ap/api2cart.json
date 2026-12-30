@@ -1,0 +1,23 @@
+{
+  "name": "API2Cart",
+  "description": "Work with the goods, orders and buyers of shops on over 70 platforms through API2Cart.",
+  "publisher": "API2Cart",
+  "website": "https://api2cart.com/",
+  "url": "https://mcp.api2cart.com/",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API2Cart API key",
+      "hint": "Token generated in the API2Cart dashboard under Settings → MCP.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Unified MCP server for 70+ eCommerce platforms: products, orders, customers, and more."
+}

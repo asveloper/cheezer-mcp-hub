@@ -1,0 +1,12 @@
+{
+  "name": "Evermail",
+  "description": "Search old mail archives you uploaded to Evermail, such as PST, OST or MBOX files.",
+  "publisher": "Evermail",
+  "website": "https://www.evermail.ai/",
+  "repository": "https://github.com/kallehiitola/evermail-mcp",
+  "url": "https://mcp.evermail.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Evermail. Search, read and export your uploaded PST, OST, MBOX, EML and Google Takeout email archives."
+}

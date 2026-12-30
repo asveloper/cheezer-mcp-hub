@@ -1,0 +1,11 @@
+{
+  "name": "mave",
+  "description": "Publish podcast episodes on the Russian platform mave and see how many people listen.",
+  "publisher": "mave",
+  "website": "https://mave.digital/",
+  "url": "https://mcp.mave.digital/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

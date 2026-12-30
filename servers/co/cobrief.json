@@ -1,0 +1,10 @@
+{
+  "name": "Cobrief",
+  "description": "Find public tenders, check whether they fit your company and work on the bid in Cobrief.",
+  "publisher": "Cobrief",
+  "website": "https://cobrief.com/",
+  "url": "https://mcp.cobrief.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

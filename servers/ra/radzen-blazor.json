@@ -1,0 +1,23 @@
+{
+  "name": "Radzen Blazor",
+  "description": "Get docs, code samples and templates for over 100 Radzen parts for Blazor apps.",
+  "publisher": "Radzen",
+  "website": "https://radzen.com/",
+  "url": "https://app.radzen.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Radzen Blazor API key",
+      "hint": "Radzen Blazor MCP key.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Radzen-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Radzen Blazor MCP. AI coding assistant for Radzen Blazor — docs, APIs, code samples, and templates for 100+ components."
+}

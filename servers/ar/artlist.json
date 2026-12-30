@@ -1,0 +1,11 @@
+{
+  "name": "Artlist",
+  "description": "Find licensed music and sound effects on Artlist and make images, videos and voice-overs.",
+  "publisher": "Artlist",
+  "website": "https://artlist.io/",
+  "url": "https://mcp.artlist.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

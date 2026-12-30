@@ -1,0 +1,11 @@
+{
+  "name": "ThriveDesk",
+  "description": "Search, reply, tag, assign and report on ThriveDesk help desk conversations.",
+  "publisher": "ThriveDesk",
+  "website": "https://www.thrivedesk.com/",
+  "repository": "https://github.com/thrivedesk/thrivedesk-mcp",
+  "url": "https://mcp.thrivedesk.com",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

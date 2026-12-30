@@ -1,0 +1,11 @@
+{
+  "name": "Ideogram API Docs",
+  "description": "Look up how to make and edit pictures that hold text with Ideogram.",
+  "publisher": "Ideogram",
+  "website": "https://ideogram.ai/",
+  "url": "https://developer.ideogram.ai/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

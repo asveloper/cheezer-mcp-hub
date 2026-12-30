@@ -1,0 +1,10 @@
+{
+  "name": "WiFi Solver",
+  "description": "See your simulations and find a good place for your Wi-Fi router in WiFi Solver. It only reads.",
+  "publisher": "WiFi Solver",
+  "website": "https://wifi-solver.com/",
+  "url": "https://mcp.wifi-solver.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

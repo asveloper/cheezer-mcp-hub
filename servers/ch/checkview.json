@@ -1,0 +1,11 @@
+{
+  "name": "CheckView",
+  "description": "Test the forms and the checkout of your WordPress website with CheckView.",
+  "publisher": "CheckView",
+  "website": "https://checkview.io/",
+  "url": "https://mcp.checkview.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CheckView. Automated WordPress form and WooCommerce checkout testing: create, run and debug test flows."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "tilaa Business",
+  "description": "Find trains, plan public transport journeys and check stops, transfers and live departure times.",
+  "publisher": "heytilaa",
+  "website": "https://tilaa.app/business",
+  "repository": "https://github.com/heytilaa/tilaa-business-mcp",
+  "url": "https://tilaa.app/business/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,74 @@
+{
+  "name": "YouTube by ZubeidHendricks",
+  "description": "Search YouTube's videos, channels and playlists and read their figures and descriptions.",
+  "publisher": "Zubeid Hendricks",
+  "repository": "https://github.com/ZubeidHendricks/youtube-mcp-server",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "youtube_api_key",
+      "label": "YouTube API key",
+      "hint": "At console.cloud.google.com, with the YouTube Data API v3 switched on.",
+      "secret": true,
+      "in": "env",
+      "variable": "YOUTUBE_API_KEY"
+    }
+  ],
+  "stars": 638,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "zubeid-youtube-mcp-server",
+      "version": "1.0.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "zubeid-youtube-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 260481024
+  },
+  "tools": [
+    {
+      "name": "videos_getVideo",
+      "description": "Get detailed information about a YouTube video"
+    },
+    {
+      "name": "videos_searchVideos",
+      "description": "Search for videos on YouTube"
+    },
+    {
+      "name": "transcripts_getTranscript",
+      "description": "Get the transcript of a YouTube video"
+    },
+    {
+      "name": "channels_getChannel",
+      "description": "Get information about a YouTube channel"
+    },
+    {
+      "name": "channels_getChannels",
+      "description": "Get information about multiple YouTube channels"
+    },
+    {
+      "name": "channels_searchChannels",
+      "description": "Search for YouTube channels by handle, name, or query"
+    },
+    {
+      "name": "channels_findCreators",
+      "description": "Find creator channels from video mentions with subscriber band and recent activity filters in one call"
+    },
+    {
+      "name": "channels_listVideos",
+      "description": "Get videos from a specific channel"
+    },
+    {
+      "name": "playlists_getPlaylist",
+      "description": "Get information about a YouTube playlist"
+    },
+    {
+      "name": "playlists_getPlaylistItems",
+      "description": "Get videos in a YouTube playlist"
+    }
+  ]
+}

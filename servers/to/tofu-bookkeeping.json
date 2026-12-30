@@ -1,0 +1,10 @@
+{
+  "name": "Tofu Bookkeeping",
+  "description": "Read your clients' bills, receipts and bank statements into Xero or QuickBooks with Tofu.",
+  "publisher": "Tofu",
+  "website": "https://gotofu.com/",
+  "url": "https://mcp.gotofu.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DeepSource",
+  "description": "See the security and quality problems that DeepSource finds in your code.",
+  "publisher": "DeepSource",
+  "website": "https://deepsource.com/",
+  "url": "https://mcp.deepsource.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

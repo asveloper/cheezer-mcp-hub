@@ -1,0 +1,10 @@
+{
+  "name": "ScanPower",
+  "description": "Label, pack and ship goods to the warehouses of Amazon and Walmart with ScanPower.",
+  "publisher": "ScanPower",
+  "website": "https://scanpower.com/",
+  "url": "https://mcp3.scanpower.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Enterpret",
+  "description": "Ask what customers complain about or wish for, from tickets, calls and reviews in Enterpret.",
+  "publisher": "Enterpret",
+  "website": "https://enterpret.com/",
+  "url": "https://wisdom-api.enterpret.com/server/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

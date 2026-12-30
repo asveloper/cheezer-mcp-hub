@@ -1,0 +1,11 @@
+{
+  "name": "HARD",
+  "description": "Check whether a message is a scam or a company was breached, and get your data off brokers' lists.",
+  "publisher": "HARD",
+  "website": "https://hard.fyi/",
+  "url": "https://api.hard.fyi/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "HARD. Check scams, company breaches, app safety and updates, claim settlements and get off data brokers."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wowza Developer Docs",
+  "description": "Look up how to stream live and recorded video with the software of Wowza.",
+  "publisher": "Wowza",
+  "website": "https://wowza.com/",
+  "url": "https://developer.wowza.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

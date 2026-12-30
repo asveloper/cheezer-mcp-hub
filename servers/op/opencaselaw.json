@@ -1,0 +1,12 @@
+{
+  "name": "OpenCaseLaw",
+  "description": "Search over a million Swiss court decisions with laws, comments and who cites whom.",
+  "publisher": "OpenCaseLaw",
+  "website": "https://opencaselaw.ch/",
+  "repository": "https://github.com/jonashertner/opencaselaw",
+  "url": "https://mcp.opencaselaw.ch",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OpenCaseLaw — Swiss Caselaw, Statutes & Doctrine. 1M+ Swiss court decisions, statutes & doctrine with citation graph (DE/FR/IT). CC0, free, 45 tools."
+}

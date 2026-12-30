@@ -1,0 +1,11 @@
+{
+  "name": "BUFI Financial Workspace",
+  "description": "BUFI workspaces, custom widgets, and human-approved invoice and reimbursement drafts via OAuth.",
+  "publisher": "BuFi007",
+  "website": "https://bufi.tech/",
+  "repository": "https://github.com/BuFi007/bufi-gemini-extension",
+  "url": "https://mcp.bufi.tech/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

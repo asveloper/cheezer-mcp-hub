@@ -1,0 +1,11 @@
+{
+  "name": "nCino",
+  "description": "Manage how your bank's software nCino is set up and find out why something does not work.",
+  "publisher": "nCino",
+  "website": "https://www.ncino.com/",
+  "url": "https://mcp.ncino.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

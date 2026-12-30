@@ -1,0 +1,12 @@
+{
+  "name": "BlitzReels",
+  "description": "Cut short upright videos in BlitzReels, add captions and put them on your channels.",
+  "publisher": "BlitzReels",
+  "website": "https://blitzreels.com/agents",
+  "url": "https://blitzreels.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BlitzReels Video Editor. Create, edit, reframe, caption, organize, generate, and export short-form videos with BlitzReels."
+}

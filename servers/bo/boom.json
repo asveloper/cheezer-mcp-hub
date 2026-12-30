@@ -1,0 +1,11 @@
+{
+  "name": "Boom",
+  "description": "Ask about renters, apartment showings and rental applications in Boom.",
+  "publisher": "Boom",
+  "website": "https://boompay.app/",
+  "url": "https://mcp.boompay.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

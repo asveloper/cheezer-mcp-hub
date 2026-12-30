@@ -1,0 +1,11 @@
+{
+  "name": "EarthCam",
+  "description": "See your building sites through the cameras of EarthCam. It only reads.",
+  "publisher": "EarthCam",
+  "website": "https://earthcam.net/",
+  "url": "https://mcp.earthcam.net/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

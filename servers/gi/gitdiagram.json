@@ -1,0 +1,13 @@
+{
+  "name": "GitDiagram",
+  "description": "Get an architecture diagram of any public GitHub repository, with an explanation.",
+  "publisher": "Ahmed Khaleel",
+  "repository": "https://github.com/ahmedkhaleel2004/gitdiagram",
+  "url": "https://gitdiagram.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 20831,
+  "searchText": "GitDiagram. Architecture diagrams, explanations and Mermaid source for public GitHub repositories."
+}

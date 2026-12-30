@@ -1,0 +1,11 @@
+{
+  "name": "uNotes",
+  "description": "Search university course materials, your flashcards, quizzes, streak and quota. All tools read-only.",
+  "publisher": "DevinoSolutions",
+  "website": "https://unotes.net/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://unotes.net/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ChopCal",
+  "description": "Calorie and macro ranges for dishes from ChopCal, plus your food diary after sign-in. Estimate only.",
+  "publisher": "ChopCal",
+  "website": "https://chopcal.com/",
+  "repository": "https://github.com/chopcal/claude-plugins",
+  "url": "https://chopcal.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

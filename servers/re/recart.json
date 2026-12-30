@@ -1,0 +1,23 @@
+{
+  "name": "Recart",
+  "description": "See how the popups and text messages of your online shop do in Recart. It only reads.",
+  "publisher": "Recart",
+  "website": "https://recart.com/",
+  "url": "https://mcp.recart.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Recart API key",
+      "hint": "In Recart under Settings, API & MCP, Create new key.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Recart-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e-commerce, ecommerce, online store"
+}

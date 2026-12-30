@@ -1,0 +1,11 @@
+{
+  "name": "AgenticGeoMate",
+  "description": "Australian geoscience data: reports, drillholes, geochemistry, WA prospectivity and SQL.",
+  "publisher": "PascalSun",
+  "website": "https://geo.nlp-tlp.org/docs#agents",
+  "repository": "https://github.com/PascalSun/agenticgeomate-gemini",
+  "url": "https://geomate.nlp-tlp.org/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

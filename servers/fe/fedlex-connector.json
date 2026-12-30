@@ -1,0 +1,12 @@
+{
+  "name": "Fedlex Connector",
+  "description": "Search the federal laws of Switzerland in German, French and Italian and read their articles.",
+  "publisher": "Fedlex Connector",
+  "website": "https://fedlex-connector.ch/",
+  "repository": "https://github.com/JayTheSkier/fedlex-connector",
+  "url": "https://mcp.fedlex-connector.ch/",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Fedlex Connector. Search Swiss federal legislation: laws, articles, amendments via the Fedlex SPARQL endpoint."
+}

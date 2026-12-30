@@ -1,0 +1,11 @@
+{
+  "name": "General Translation",
+  "description": "Translate your app, docs and files, keep glossaries and publish the results.",
+  "publisher": "General Translation",
+  "website": "https://generaltranslation.com/en-US/home",
+  "url": "https://api.gtx.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

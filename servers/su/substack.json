@@ -1,0 +1,11 @@
+{
+  "name": "Substack",
+  "description": "See the subscribers, income and readers of your Substack newsletter. Only for its bestsellers.",
+  "publisher": "Substack",
+  "website": "https://substack.com/",
+  "url": "https://mcp.substack.com/api/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

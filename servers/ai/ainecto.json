@@ -1,0 +1,11 @@
+{
+  "name": "AiNecto",
+  "description": "Shared project memory for people and AI agents: documents, ERD, diagrams, boards, design mockups.",
+  "publisher": "codelives",
+  "website": "https://ainecto.com/en/",
+  "repository": "https://github.com/codelives/ainecto-plugin",
+  "url": "https://ainecto.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

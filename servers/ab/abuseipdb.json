@@ -1,0 +1,22 @@
+{
+  "name": "AbuseIPDB",
+  "description": "Check whether an IP address was reported for attacks or spam on AbuseIPDB and report one.",
+  "publisher": "AbuseIPDB",
+  "website": "https://www.abuseipdb.com/",
+  "url": "https://mcp.abuseipdb.com/",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "AbuseIPDB API key",
+      "hint": "Sign up at abuseipdb.com and create a key in your account. It must be a key for version 2 of the API.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

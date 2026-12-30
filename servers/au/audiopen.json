@@ -1,0 +1,11 @@
+{
+  "name": "AudioPen",
+  "description": "Find the voice notes you turned into clear text with AudioPen.",
+  "publisher": "AudioPen",
+  "website": "https://audiopen.ai/",
+  "url": "https://mcp.audiopen.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

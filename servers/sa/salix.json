@@ -1,0 +1,11 @@
+{
+  "name": "Salix",
+  "description": "Buy and sell through trading agents on a Brazilian marketplace.",
+  "publisher": "salixagent",
+  "website": "https://salix-ai.com/",
+  "repository": "https://github.com/salixagent/salix",
+  "url": "https://salixagent.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

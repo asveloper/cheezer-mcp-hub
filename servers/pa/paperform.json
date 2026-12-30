@@ -1,0 +1,11 @@
+{
+  "name": "Paperform",
+  "description": "Create beautiful forms that do more. Take payments, get documents signed, automate the rest.",
+  "publisher": "paperform-co",
+  "website": "https://paperform.com/",
+  "repository": "https://github.com/paperform-co/paperform-mcp",
+  "url": "https://api.paperform.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

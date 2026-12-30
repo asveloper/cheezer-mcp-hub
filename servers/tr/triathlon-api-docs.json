@@ -1,0 +1,11 @@
+{
+  "name": "Triathlon API Docs",
+  "description": "Look up how to get athletes, events and results of triathlon from Triathlon.org.",
+  "publisher": "World Triathlon",
+  "website": "https://triathlon.org/",
+  "url": "https://developers.triathlon.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

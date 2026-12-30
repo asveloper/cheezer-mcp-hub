@@ -1,0 +1,11 @@
+{
+  "name": "Limurse",
+  "description": "Find creators, save and compare shortlists, and open a booking to confirm on Limurse.",
+  "publisher": "Limurse",
+  "website": "https://limurse.ai/",
+  "repository": "https://github.com/Limurse/limurse-gemini-extension",
+  "url": "https://api.limurse.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

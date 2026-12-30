@@ -1,0 +1,23 @@
+{
+  "name": "Adaption",
+  "description": "Import, clean, translate and generate datasets in Adaption, then start training runs and follow them.",
+  "publisher": "Adaption Labs",
+  "website": "https://adaptionlabs.ai/",
+  "url": "https://api.prod.adaptionlabs.ai/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Adaption API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Adaption. Import, adapt and evaluate datasets, invent new ones, and run AutoScientist training on Adaption."
+}

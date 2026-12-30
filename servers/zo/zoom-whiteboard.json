@@ -1,0 +1,12 @@
+{
+  "name": "Zoom Whiteboard",
+  "description": "Create whiteboards and diagrams in Zoom and find the ones you have.",
+  "publisher": "Zoom",
+  "website": "https://zoom.com/",
+  "url": "https://mcp.zoom.us/mcp/whiteboard/streamable",
+  "category": "design",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Zoom Whiteboard server for creating boards and diagrams and locating existing boards."
+}

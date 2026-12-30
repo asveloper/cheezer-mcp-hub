@@ -1,0 +1,11 @@
+{
+  "name": "Cherry Blossom",
+  "description": "Design PCBs: find parts, draw the schematic, lay out, route and check the board, export Gerbers.",
+  "publisher": "Cherry Blossom",
+  "website": "https://www.trycherryblossom.com/",
+  "repository": "https://github.com/cherryblossomhq/skills",
+  "url": "https://www.trycherryblossom.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

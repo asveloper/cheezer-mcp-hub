@@ -1,0 +1,12 @@
+{
+  "name": "Fundz",
+  "description": "Find U.S. companies with new funding, management changes and hiring.",
+  "publisher": "Fundz",
+  "website": "https://www.fundz.net/",
+  "url": "https://mcp-app.fundz.net",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Fundz. Funding rounds, SEC Form D raises, executive moves, acquisitions and hiring on US companies."
+}

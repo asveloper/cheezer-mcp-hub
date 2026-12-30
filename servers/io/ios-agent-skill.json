@@ -1,0 +1,173 @@
+{
+  "name": "iOS Agent Skill",
+  "description": "Look up Apple's frameworks, permissions and design rules, with Swift examples, color systems and plans for an app.",
+  "publisher": "Nagarjuna2997",
+  "repository": "https://github.com/Nagarjuna2997/ios-agent-skill",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 45,
+  "excludeTools": [
+    "review_system_integrations",
+    "check_apple_permissions",
+    "check_apple_capabilities",
+    "recommend_system_integrations",
+    "review_backend_integration",
+    "review_color_system",
+    "review_app_intents",
+    "review_swift_concurrency",
+    "review_swift_architecture",
+    "review_swiftui",
+    "check_availability_guards",
+    "audit_app_store_readiness",
+    "analyze_swift_project",
+    "lint_skill",
+    "review_swift_memory",
+    "review_swift_security",
+    "review_swift_testing",
+    "review_swift_performance",
+    "xcode_mcp_status",
+    "xcode_mcp_tools",
+    "apple_docs_status",
+    "apple_docs_frameworks",
+    "apple_docs_platform_support",
+    "apple_docs_sdk_diff",
+    "simulator_list",
+    "simulator_boot",
+    "simulator_shutdown",
+    "install_app",
+    "launch_app",
+    "terminate_app",
+    "open_deep_link",
+    "screenshot",
+    "build_project",
+    "run_tests",
+    "simulator_environment",
+    "simulator_show",
+    "simulator_preview_start",
+    "simulator_preview_stop",
+    "generate_screenshot_set",
+    "generate_screenshot_variants",
+    "render_app_store_screenshot",
+    "inspect_screenshot_set",
+    "preview_screenshot_set",
+    "export_screenshot_set",
+    "localize_screenshot_set",
+    "create_app",
+    "prepare_issue_report",
+    "private_feedback"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "ios-agent-mcp",
+      "version": "2.9.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ios-agent-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 54202368
+  },
+  "tools": [
+    {
+      "name": "list_system_integrations",
+      "description": "Use this when adding or reviewing Apple integrations. List supported Apple system integration workflows, conditional permissions and verification limits.",
+      "readOnly": true
+    },
+    {
+      "name": "get_system_integration",
+      "description": "Use this when adding or reviewing Apple integrations. Get a supported integration’s APIs, guide routes, operations, permissions and device verification requirements.",
+      "readOnly": true
+    },
+    {
+      "name": "scaffold_system_integration",
+      "description": "Use this when adding or reviewing Apple integrations. Return a reusable Swift file preview for a supported system integration. Read-only: never writes or overwrites project files. iOS 17+ starter…",
+      "readOnly": true
+    },
+    {
+      "name": "apple_docs_search",
+      "description": "Retrieve bounded Apple documentation evidence for search. Use before uncertain Apple API generation or repair. Search-based, not exact semantic validation. Falls back to installed SDK declarations…"
+    },
+    {
+      "name": "apple_docs_lookup_symbol",
+      "description": "Retrieve bounded Apple documentation evidence for lookup_symbol. Use before uncertain Apple API generation or repair. Search-based, not exact semantic validation. Falls back to installed SDK…"
+    },
+    {
+      "name": "apple_docs_availability",
+      "description": "Retrieve bounded Apple documentation evidence for availability. Use before uncertain Apple API generation or repair. Search-based, not exact semantic validation. Falls back to installed SDK…"
+    },
+    {
+      "name": "apple_docs_related_symbols",
+      "description": "Retrieve bounded Apple documentation evidence for related_symbols. Use before uncertain Apple API generation or repair. Search-based, not exact semantic validation. Falls back to installed SDK…"
+    },
+    {
+      "name": "apple_docs_examples",
+      "description": "Retrieve bounded Apple documentation evidence for examples. Use before uncertain Apple API generation or repair. Search-based, not exact semantic validation. Falls back to installed SDK declarations…"
+    },
+    {
+      "name": "list_screenshot_templates",
+      "description": "Use this before creating local App Store screenshot sets. List structurally distinct layouts and dated output profiles. No network, capture, upload or Apple approval.",
+      "readOnly": true
+    },
+    {
+      "name": "get_screenshot_template",
+      "description": "Use this to choose a Screenshot Studio layout. Inspect text positions, device placement, background, callouts and safe-region requirements before rendering.",
+      "readOnly": true
+    },
+    {
+      "name": "generate_color_system",
+      "title": "Generate an iOS color system preview",
+      "description": "Use when designing or revising app colors. Deterministic OKLCH seed/intent palette, four appearances, contrast report, named-color Swift snippets and existing assets-CLI token JSON. Read-only: no…",
+      "readOnly": true
+    },
+    {
+      "name": "search_apple_technologies",
+      "title": "Search Apple technologies",
+      "description": "Find Apple frameworks, tools, services and legacy technologies in the bundled 405-entry source snapshot.",
+      "readOnly": true
+    },
+    {
+      "name": "get_apple_technology",
+      "title": "Read Apple technology guide",
+      "description": "Get a compact technology overview and local source routes by default. Use view full only when the entire guide and API topic map are required.",
+      "readOnly": true
+    },
+    {
+      "name": "get_apple_updates",
+      "title": "Find Apple updates and release notes",
+      "description": "Search dated Apple update and release-note landing pages with version-specific source links. Does not claim live results.",
+      "readOnly": true
+    },
+    {
+      "name": "plan_ios_app",
+      "title": "Plan an iOS app from a brief",
+      "description": "Return an implementation workflow and safe CLI argument array for a named app. No files are created and no build is claimed.",
+      "readOnly": true
+    },
+    {
+      "name": "plan_app_icon",
+      "title": "Plan layered Icon Composer artwork",
+      "description": "Return a separate-layer icon specification, Apple workflow and appearance checks. Does not fabricate a native .icon document.",
+      "readOnly": true
+    },
+    {
+      "name": "search_local_references",
+      "title": "Search bundled source and guides",
+      "description": "Search complete repository guides, Swift source, templates and assets offline. Returns compact file matches without loading bodies. Source files and guide code blocks have different verification…",
+      "readOnly": true
+    },
+    {
+      "name": "read_local_reference",
+      "title": "Read local source or guide",
+      "description": "Read exact bundled file content in bounded character ranges. Use nextOffset to continue without omission; no network or user filesystem access. Offset is a JavaScript UTF-16 string index.",
+      "readOnly": true
+    },
+    {
+      "name": "get_reference_outline",
+      "title": "Outline a local guide",
+      "description": "Get heading offsets so only the relevant section needs to be read.",
+      "readOnly": true
+    }
+  ]
+}

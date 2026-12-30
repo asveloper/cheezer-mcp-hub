@@ -1,0 +1,10 @@
+{
+  "name": "Foundational",
+  "description": "See which data and reports a change in the code would break before you merge it, in Foundational.",
+  "publisher": "Foundational",
+  "website": "https://foundational.io/",
+  "url": "https://mcp.foundational.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

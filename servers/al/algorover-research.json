@@ -1,0 +1,10 @@
+{
+  "name": "AlgoRover Research",
+  "description": "Discover trading strategies, run historical backtests, and inspect research reports.",
+  "publisher": "AlgoRover",
+  "repository": "https://github.com/algorover/algorover-research-gemini",
+  "url": "https://research.algorover.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

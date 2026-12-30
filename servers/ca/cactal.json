@@ -1,0 +1,11 @@
+{
+  "name": "Cactal",
+  "description": "Build a website by describing it, connect your own domain and publish it with Cactal.",
+  "publisher": "Cactal",
+  "website": "https://cactal.ai/",
+  "url": "https://api.cactal.ai/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Cactal. The website platform for AI agents. One API to build, host, and operate real websites."
+}

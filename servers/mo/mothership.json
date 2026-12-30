@@ -1,0 +1,12 @@
+{
+  "name": "Mothership",
+  "description": "Get quotes for truck freight and track shipments with Mothership.",
+  "publisher": "Mothership",
+  "website": "https://www.mothership.com/",
+  "repository": "https://github.com/mothership/agent-plugins",
+  "url": "https://mcp.mothership.com",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Mothership. Mothership LTL, FTL & Local Freight: get quotes and track shipments."
+}

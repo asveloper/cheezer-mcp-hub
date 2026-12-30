@@ -1,0 +1,10 @@
+{
+  "name": "LokalBot",
+  "description": "Search the notes and transcripts that LokalBot made of your meetings. It only reads.",
+  "publisher": "LokalBot",
+  "website": "https://lokalbot.com/",
+  "url": "https://mcp.lokalbot.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

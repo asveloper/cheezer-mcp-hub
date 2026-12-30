@@ -1,0 +1,11 @@
+{
+  "name": "SentryDock",
+  "description": "Delegate standing watches over companies and topics. Get signed webhook alerts. OAuth/API.",
+  "publisher": "Humanleap",
+  "website": "https://www.sentrydock.com/agents",
+  "repository": "https://github.com/Humanleap/sentrydock-agent-plugin",
+  "url": "https://www.sentrydock.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

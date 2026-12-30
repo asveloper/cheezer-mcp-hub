@@ -1,0 +1,11 @@
+{
+  "name": "OpenBnB for Airbnb",
+  "description": "Search homes on Airbnb with their prices, rules and location.",
+  "publisher": "OpenBnB",
+  "website": "https://openbnb.ai/",
+  "url": "https://mcp.openbnb.ai/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenBnB. Search Vacation Rentals (Airbnb, etc.) and plan trips with Google Maps: distances, places, comps."
+}

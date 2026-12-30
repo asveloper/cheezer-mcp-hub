@@ -1,0 +1,12 @@
+{
+  "name": "Kustom",
+  "description": "Look up the orders and payments in your shop's Kustom checkout, formerly Klarna Checkout.",
+  "publisher": "Kustom",
+  "website": "https://kustom.co/",
+  "url": "https://mcp.kustom.co/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e-commerce, ecommerce, online store"
+}

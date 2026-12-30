@@ -1,0 +1,10 @@
+{
+  "name": "SIGA Pregão",
+  "description": "Find public tenders in Brazil, follow your rivals and plan your bids in SIGA Pregão.",
+  "publisher": "SIGA Pregão",
+  "website": "https://sigapregao.com.br/",
+  "url": "https://mcp.sigapregao.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

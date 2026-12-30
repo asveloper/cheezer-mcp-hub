@@ -1,0 +1,12 @@
+{
+  "name": "ProxyEmpire",
+  "description": "Check proxy use, make lists of proxies by country and manage sub-users in ProxyEmpire.",
+  "publisher": "ProxyEmpire",
+  "website": "https://panel.proxyempire.io/docs",
+  "url": "https://panel.proxyempire.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "ProxyEmpire. Check proxy balances, generate geo-targeted proxy lists, diagnose 407s, and manage sub-users."
+}

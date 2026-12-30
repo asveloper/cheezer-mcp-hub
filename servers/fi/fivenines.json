@@ -1,0 +1,13 @@
+{
+  "name": "Fivenines",
+  "description": "Watch servers, websites, scheduled jobs and incidents with Fivenines.",
+  "publisher": "Fivenines",
+  "website": "https://fivenines.io/",
+  "repository": "https://github.com/Five-Nines-io/fivenines_mcp",
+  "url": "https://fivenines.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Fivenines. Infrastructure monitoring: servers, uptime, cron, incidents. OAuth, read or read+act, EU-hosted.. monitoring, observability"
+}

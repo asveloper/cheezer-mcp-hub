@@ -1,0 +1,11 @@
+{
+  "name": "Aderlo Cloud",
+  "description": "Manage your Aderlo hosting: files, DNS, databases and WordPress commands.",
+  "publisher": "Aderlo",
+  "website": "https://aderlo.cloud/",
+  "url": "https://aderlo.cloud/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Aderlo Cloud. Manage Aderlo Cloud hosting: files, DNS, MySQL/PostgreSQL databases and WP-CLI over OAuth scopes."
+}

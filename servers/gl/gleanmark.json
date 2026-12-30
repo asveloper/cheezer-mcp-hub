@@ -1,0 +1,11 @@
+{
+  "name": "GleanMark",
+  "description": "Search U.S. trademarks, check a new name for conflicts and read office actions.",
+  "publisher": "GleanMark",
+  "website": "https://gleanmark.com/",
+  "url": "https://gleanmark.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "GleanMark USPTO Trademark Search. USPTO trademark data: 14M+ marks, owners, Office Actions, TTAB cases. Public tools need no account."
+}

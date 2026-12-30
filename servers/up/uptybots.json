@@ -1,0 +1,11 @@
+{
+  "name": "UptyBots",
+  "description": "Watch websites, APIs, certificates and domains and see when they were down in UptyBots.",
+  "publisher": "UptyBots",
+  "website": "https://uptybots.com/",
+  "url": "https://mcp.uptybots.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "UptyBots. Uptime monitoring: create and manage HTTP, API, SSL, ping, port and domain checks"
+}

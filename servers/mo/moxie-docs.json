@@ -1,0 +1,12 @@
+{
+  "name": "Moxie Docs",
+  "description": "Keep the docs of your GitHub projects in step with the code and see what is missing.",
+  "publisher": "Moxie Docs",
+  "website": "https://moxiedocs.com/",
+  "repository": "https://github.com/Jackalope-Dev/Moxie-Docs-MCP",
+  "url": "https://moxiedocs.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Moxie Docs. Living docs and MCP context for GitHub repos — conventions, gaps, and source-cited pages on merge."
+}

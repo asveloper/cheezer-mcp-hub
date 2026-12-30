@@ -1,0 +1,22 @@
+{
+  "name": "Polish Public Tenders",
+  "description": "Polish public procurement: BZP and TED tenders, awards, buyers and contractors.",
+  "publisher": "ContentWriterco",
+  "website": "https://compabase.com/public-tenders",
+  "repository": "https://github.com/ContentWriterco/Polish-Public-Tenders-MCP",
+  "url": "https://compabase.com/api/mcp/tenders",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "compabase_mcp",
+      "label": "Compabase MCP key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

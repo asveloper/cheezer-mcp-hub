@@ -1,0 +1,11 @@
+{
+  "name": "Bowmark",
+  "description": "Get LinkedIn jobs, Amazon prices, YouTube transcripts, Reddit threads and other web data.",
+  "publisher": "Bowmark",
+  "repository": "https://github.com/bowmark-ai/plugin",
+  "url": "https://api.bowmark.ai/mcp/gemini-extension/r/plugin-gemini",
+  "category": "search",
+  "signIn": ["oauth"],
+  "aliases": ["bowmark"],
+  "stars": 1
+}

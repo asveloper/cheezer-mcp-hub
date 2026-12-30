@@ -1,0 +1,12 @@
+{
+  "name": "parcelLab Order Status",
+  "description": "Check the status of an order, register a return and follow a claim through parcelLab.",
+  "publisher": "parcelLab",
+  "website": "https://parcellab.com/agentic-ai-post-purchase/",
+  "url": "https://agents.parcellab.com/mcp/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "parcelLab Order Status and Returns. Look up parcelLab order status, guide return registration, and manage shipment claims."
+}

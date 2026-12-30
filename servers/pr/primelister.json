@@ -1,0 +1,11 @@
+{
+  "name": "PrimeLister",
+  "description": "Add draft items to PrimeLister to sell them on several marketplaces.",
+  "publisher": "PrimeLister",
+  "website": "https://www.primelister.com/",
+  "url": "https://mcp.primelister.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PrimeLister. Create draft inventory items in PrimeLister from chat for reselling and crosslisting."
+}

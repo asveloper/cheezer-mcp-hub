@@ -1,0 +1,11 @@
+{
+  "name": "Simple Photo Gallery",
+  "description": "Organize photos and videos into galleries, choose a cover, and share with the audience you select.",
+  "publisher": "Simple Photo Gallery",
+  "website": "https://simple.photo/",
+  "repository": "https://github.com/SimplePhotoGallery/mcp-plugin",
+  "url": "https://app.simple.photo/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

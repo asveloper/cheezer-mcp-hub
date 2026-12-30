@@ -1,0 +1,10 @@
+{
+  "name": "Kalent",
+  "description": "AI talent sourcing: search, qualify, enrich, and outreach.",
+  "publisher": "Candide-AI",
+  "repository": "https://github.com/Candide-AI/kalent-plugin",
+  "url": "https://app.kalent.ai/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

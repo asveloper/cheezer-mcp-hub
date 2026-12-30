@@ -1,0 +1,11 @@
+{
+  "name": "Bitrefill",
+  "description": "Buy gift cards and phone credit with Bitcoin and other crypto at Bitrefill.",
+  "publisher": "Bitrefill",
+  "website": "https://bitrefill.com/",
+  "url": "https://api.bitrefill.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

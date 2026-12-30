@@ -1,0 +1,12 @@
+{
+  "name": "Factorial",
+  "description": "Look up the employees, time off and documents of your company in Factorial.",
+  "publisher": "Factorial",
+  "website": "https://factorialhr.com/",
+  "url": "https://mcp.factorialhr.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "HR, human resources"
+}

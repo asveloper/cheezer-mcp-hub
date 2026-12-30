@@ -1,0 +1,11 @@
+{
+  "name": "CodeWords",
+  "description": "Automate work by describing it in CodeWords and run it on a schedule or a trigger.",
+  "publisher": "Agemo",
+  "website": "https://codewords.ai/",
+  "url": "https://runtime.codewords.ai/run/devx_mcp/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

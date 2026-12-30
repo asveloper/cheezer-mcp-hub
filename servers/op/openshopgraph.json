@@ -1,0 +1,22 @@
+{
+  "name": "OpenShopGraph",
+  "description": "Check what an online shop says about returns, shipping and payment before you buy there.",
+  "publisher": "OpenShopGraph",
+  "website": "https://openshopgraph.com/",
+  "url": "https://api.openshopgraph.com/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OpenShopGraph API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "OpenShopGraph. Source-dated facts on online shops: returns, shipping, payment. Coupons with checkout test.. e-commerce, ecommerce, online store"
+}

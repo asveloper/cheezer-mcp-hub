@@ -1,0 +1,11 @@
+{
+  "name": "Kadoa",
+  "description": "Collect data from websites and keep it up to date for your team with Kadoa.",
+  "publisher": "Kadoa",
+  "website": "https://kadoa.com/",
+  "url": "https://mcp.kadoa.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

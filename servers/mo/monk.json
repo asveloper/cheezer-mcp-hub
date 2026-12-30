@@ -1,0 +1,11 @@
+{
+  "name": "Monk",
+  "description": "Follow open invoices, payments and collections in the Monk receivables system.",
+  "publisher": "Monk",
+  "website": "https://monk.com/",
+  "url": "https://app.monk.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

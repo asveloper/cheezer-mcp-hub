@@ -1,0 +1,21 @@
+{
+  "name": "Affilitizer",
+  "description": "Find the affiliate programs and networks of any online shop in Affilitizer.",
+  "publisher": "Affilitizer",
+  "website": "https://www.affilitizer.com/",
+  "url": "https://www.affilitizer.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Affilitizer API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Affilitizer. Look up affiliate programs and networks for any shop domain from the Affilitizer directory.. e-commerce, ecommerce, online store"
+}

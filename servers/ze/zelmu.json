@@ -1,0 +1,22 @@
+{
+  "name": "Zelmu",
+  "description": "Open-source India (RBI, SEBI, FIU, DPDP) & UAE (CBUAE, VARA) compliance.",
+  "publisher": "THEabhikmaitra",
+  "website": "https://zelmu.com/",
+  "repository": "https://github.com/THEabhikmaitra/zelmu-mcp",
+  "url": "https://reg-api.zelmu.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "zelmu_api_key",
+      "label": "Zelmu API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,241 @@
+{
+  "name": "Argo CD by vish288",
+  "description": "See the state of your Argo CD apps, compare them with Git, and sync or roll them back.",
+  "publisher": "vish288",
+  "repository": "https://github.com/vish288/mcp-argocd",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "argocd_url",
+      "label": "Address of your Argo CD",
+      "hint": "Such as https://argocd.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "ARGOCD_URL"
+    },
+    {
+      "id": "argocd_token",
+      "label": "Argo CD token",
+      "hint": "In Argo CD, under Settings, Accounts, for an account with the right apiKey, or from a project role.",
+      "secret": true,
+      "in": "env",
+      "variable": "ARGOCD_TOKEN"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": [
+    "argocd_create_application",
+    "argocd_patch_application",
+    "argocd_delete_application",
+    "argocd_delete_resource"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-argocd",
+      "version": "0.10.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-argocd",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 69652480
+  },
+  "tools": [
+    {
+      "name": "argocd_list_applications",
+      "title": "Argocd List Applications",
+      "description": "List applications with slim rows (name, project, sync/health, source, destination, policy). Filters sync_status, health_status, destination, and name_prefix client-side; the Argo CD list endpoint has…",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_application",
+      "title": "Argocd Get Application",
+      "description": "Get one application: spec, sync/health, conditions, operation, summary, resource counts. refresh=hard forces reconciliation and re-fetches target manifests from the repo server.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_resource_tree",
+      "title": "Argocd Get Resource Tree",
+      "description": "Get the live resource tree as slim nodes (kind, name, health, images, parent). Drops networkingInfo, uid, and resourceVersion. Filters by kind and health client-side.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_managed_resources",
+      "title": "Argocd Get Managed Resources",
+      "description": "Get managed resources with their live-vs-desired diffs (truncated by default). include_states adds the parsed target, normalized-live, and predicted-live manifests with managedFields stripped.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_resource",
+      "title": "Argocd Get Resource",
+      "description": "Get a single managed resource's live manifest, with managedFields and the last-applied annotation removed.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_manifests",
+      "title": "Argocd Get Manifests",
+      "description": "Get the rendered desired manifests for a revision, parsed into objects and paged.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_application_events",
+      "title": "Argocd Get Application Events",
+      "description": "Get Kubernetes events for an application, newest first, with messages capped at 500 chars.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_pod_logs",
+      "title": "Argocd Get Pod Logs",
+      "description": "Get container logs (never follows). Returns lines with pod and timestamp, the pods seen, and a shown_lines count; stops at the stream's last marker.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_application_history",
+      "title": "Argocd Get Application History",
+      "description": "Get deployment history (newest first) with revision, who deployed it, and the source.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_revision_metadata",
+      "title": "Argocd Get Revision Metadata",
+      "description": "Get commit metadata for a revision: author, date, message, tags, signature info.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_operation",
+      "title": "Argocd Get Operation",
+      "description": "Get the current or last sync operation: phase, who started it, and per-status result counts. Returns {\"phase\": null} when no operation has run.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_wait_for_operation",
+      "title": "Argocd Wait For Operation",
+      "description": "Poll an application until its operation reaches a terminal phase, disappears, or times out. Never errors on timeout; returns timed_out=true with the latest operation, sync, and health.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_sync_windows",
+      "title": "Argocd Get Sync Windows",
+      "description": "Get sync windows for an application: whether it can sync now, plus active and assigned windows.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_list_resource_actions",
+      "title": "Argocd List Resource Actions",
+      "description": "List the custom resource actions available on a resource (e.g. restart, pause).",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_sync_application",
+      "title": "Argocd Sync Application",
+      "description": "Sync an application. destructive because prune and force can delete or recreate resources. Returns the started operation; with wait=True, the final one. revision override needs the applications…"
+    },
+    {
+      "name": "argocd_rollback_application",
+      "title": "Argocd Rollback Application",
+      "description": "Roll back to a prior deployment history entry. destructive. Argo CD refuses a rollback while auto-sync is on, so this pre-reads the app and returns an actionable error first. A rollback re-applies an…"
+    },
+    {
+      "name": "argocd_terminate_operation",
+      "title": "Argocd Terminate Operation",
+      "description": "Terminate the running sync operation. Use to unstick a sync hanging in Running."
+    },
+    {
+      "name": "argocd_run_resource_action",
+      "title": "Argocd Run Resource Action",
+      "description": "Run a custom resource action (restart a Deployment, pause a Rollout). destructive."
+    },
+    {
+      "name": "argocd_list_applicationsets",
+      "title": "Argocd List Applicationsets",
+      "description": "List ApplicationSets with slim rows (generators present, strategy, health, conditions).",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_applicationset",
+      "title": "Argocd Get Applicationset",
+      "description": "Get one ApplicationSet: generators, strategy, and the status of the apps it generates.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_generate_applicationset",
+      "title": "Argocd Generate Applicationset",
+      "description": "Dry-run the generators: preview the applications an ApplicationSet would produce. Creates nothing. The manifest must be JSON.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_list_projects",
+      "title": "Argocd List Projects",
+      "description": "List projects with slim rows (repo/destination counts, role names, sync-window count).",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_project",
+      "title": "Argocd Get Project",
+      "description": "Get a project: allowed repos, destinations, resource whitelists/blacklists, and roles. Role token values (jwtTokens) are never returned; only a token count.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_list_clusters",
+      "title": "Argocd List Clusters",
+      "description": "List clusters with slim rows (connection state, server version, app and cache counts). The cluster credential config is never returned.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_cluster",
+      "title": "Argocd Get Cluster",
+      "description": "Get one cluster by name or server URL. The credential config is always removed, even with full=True.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_invalidate_cluster_cache",
+      "title": "Argocd Invalidate Cluster Cache",
+      "description": "Invalidate a cluster's cached resources — the standard fix for phantom OutOfSync or Unknown health. Removes nothing real."
+    },
+    {
+      "name": "argocd_list_repositories",
+      "title": "Argocd List Repositories",
+      "description": "List repositories with slim rows and connection state. Credentials are never returned; has_credentials reports whether any are configured.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_repository_refs",
+      "title": "Argocd Get Repository Refs",
+      "description": "Get a repository's branches and tags, each paged separately with its own counts.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_list_repository_apps",
+      "title": "Argocd List Repository Apps",
+      "description": "List the application paths (and their config type) discoverable in a repository.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_version",
+      "title": "Argocd Get Version",
+      "description": "Get the Argo CD server version and its bundled tool versions. The connectivity probe.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_userinfo",
+      "title": "Argocd Get Userinfo",
+      "description": "Get the authenticated identity: username, groups, whether logged in, and the token issuer.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_can_i",
+      "title": "Argocd Can I",
+      "description": "Check whether the current account may perform resource/action on a subresource. Returns {allowed: bool, ...}; the API answers the string yes/no.",
+      "readOnly": true
+    },
+    {
+      "name": "argocd_get_settings",
+      "title": "Argocd Get Settings",
+      "description": "Get server settings: URL, enabled features, tracking method, and plugin names. Drops OIDC/Dex config and UI banner fields in the slim view.",
+      "readOnly": true
+    }
+  ]
+}

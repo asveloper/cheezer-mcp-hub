@@ -1,0 +1,11 @@
+{
+  "name": "VNTR",
+  "description": "Work with your contacts, events and deals in VNTR, a network of private investors.",
+  "publisher": "VNTR",
+  "website": "https://vntr.vc/",
+  "url": "https://mcp.vntr.vc/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CRM"
+}

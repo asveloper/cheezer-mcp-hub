@@ -1,0 +1,23 @@
+{
+  "name": "Context Retrieval API",
+  "description": "Fetch public web pages live and get clean Markdown, text or HTML.",
+  "publisher": "contextretrieval-net",
+  "website": "https://contextretrieval.net/",
+  "repository": "https://github.com/contextretrieval-net/cli",
+  "url": "https://contextretrieval.net/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "contextretrieval_api_key",
+      "label": "API key",
+      "hint": "Your Context Retrieval API key, from contextretrieval.net.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

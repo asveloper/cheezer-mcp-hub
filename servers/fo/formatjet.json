@@ -1,0 +1,22 @@
+{
+  "name": "FormatJet",
+  "description": "Convert pictures, PDFs, Office files, audio and video into other formats with FormatJet.",
+  "publisher": "FormatJet",
+  "website": "https://formatjet.com/",
+  "url": "https://mcp.formatjet.com/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "FormatJet API key",
+      "hint": "In your FormatJet account.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "FormatJet. Convert images, PDFs, Office files, audio and video, and turn documents into Markdown."
+}

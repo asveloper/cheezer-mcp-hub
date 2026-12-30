@@ -1,0 +1,10 @@
+{
+  "name": "AtlasBurn",
+  "description": "Ask your AI cost, runway, and guardrails from your real AtlasBurn data — read-only.",
+  "publisher": "AtlasBurn",
+  "repository": "https://github.com/AtlasBurn/atlasburn-mcp",
+  "url": "https://app.atlasburn.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

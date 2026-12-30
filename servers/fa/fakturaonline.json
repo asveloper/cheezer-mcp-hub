@@ -1,0 +1,10 @@
+{
+  "name": "FakturaOnline",
+  "description": "Work with the invoices of your business in FakturaOnline, from the Czech Republic.",
+  "publisher": "FakturaOnline",
+  "website": "https://fakturaonline.cz/",
+  "url": "https://mcp.fakturaonline.cz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

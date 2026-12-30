@@ -1,0 +1,12 @@
+{
+  "name": "Swiftedge",
+  "description": "See live order books, large trades and liquidations for Bitcoin, gold and stock indexes.",
+  "publisher": "Swiftedge",
+  "website": "https://swiftedge.uk/developers",
+  "repository": "https://github.com/nicklasandersson91-png/orderflow-mcp",
+  "url": "https://swiftedge.uk/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Swiftedge order flow. Free live order flow for BTC, gold, US 500 and more: order book, CVD, liquidations, funding."
+}

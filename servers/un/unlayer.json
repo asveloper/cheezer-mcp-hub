@@ -1,0 +1,12 @@
+{
+  "name": "Unlayer",
+  "description": "Make email, page and document templates and edit them by eye with Unlayer.",
+  "publisher": "Unlayer",
+  "website": "https://docs.unlayer.com/",
+  "url": "https://api.unlayer.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Unlayer: Email, Page & Document Templates for Developers. Generate email, page & PDF document templates as React code (Unlayer Elements) or AI; edit visually."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Embarko",
+  "description": "A shared workspace to publish, use and improve anything built with AI.",
+  "publisher": "walkover-mcp",
+  "website": "https://embarko.ai/",
+  "repository": "https://github.com/walkover-mcp/embarko",
+  "url": "https://mcp.embarko.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

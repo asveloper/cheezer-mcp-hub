@@ -1,0 +1,11 @@
+{
+  "name": "Elestio",
+  "description": "Run open source programs on cloud servers through Elestio and see what they cost.",
+  "publisher": "Elestio",
+  "website": "https://elest.io/",
+  "url": "https://mcp.elest.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

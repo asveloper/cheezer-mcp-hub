@@ -1,0 +1,11 @@
+{
+  "name": "Morningstar Credit Analytics",
+  "description": "Analyze structured credit such as mortgage bonds and commercial real estate loans.",
+  "publisher": "Morningstar",
+  "website": "https://credit.morningstar.com/",
+  "url": "https://mcp.analytics.credit.morningstar.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

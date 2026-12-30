@@ -1,0 +1,11 @@
+{
+  "name": "Israel Tenders & Company Check",
+  "description": "Monitor Israel tenders & exemptions and verify companies (ח.פ.), Amutot & contractors KYB.",
+  "publisher": "NatanMyers",
+  "website": "https://apify.com/nathanmyers/israel-gov-tenders-api",
+  "repository": "https://github.com/NatanMyers/apify-mcp-portfolio",
+  "url": "https://mcp.apify.com/?tools=nathanmyers/israel-gov-tenders-api,nathanmyers/israel-companies-kyb-api",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

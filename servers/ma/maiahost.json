@@ -1,0 +1,10 @@
+{
+  "name": "MaiaHost",
+  "description": "Look after your websites, WordPress, DNS and email at the web host MaiaHost.",
+  "publisher": "MaiaHost",
+  "website": "https://maiahost.com/",
+  "url": "https://mcp.maiahost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

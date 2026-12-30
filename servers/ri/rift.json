@@ -1,0 +1,11 @@
+{
+  "name": "Rift",
+  "description": "Compare flights and prices, look for deals and book a flight with Rift.",
+  "publisher": "Rift",
+  "website": "https://rift.co/",
+  "url": "https://mcp.rift.co/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

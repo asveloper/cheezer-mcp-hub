@@ -1,0 +1,10 @@
+{
+  "name": "Mad Dog Equity Data",
+  "description": "Equity research data by ticker with its sources: fundamentals, prices, financial statements with consistency checks, analyst estimates, revenue segments, SEC filings and earnings call transcripts.",
+  "publisher": "Flow-Mind-Inc",
+  "repository": "https://github.com/Flow-Mind-Inc/equity-data-mcp",
+  "url": "https://api.mdalpha.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

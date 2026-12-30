@@ -1,0 +1,10 @@
+{
+  "name": "Driftnet",
+  "description": "Search the links you saved in the Driftnet iPhone app and save new ones.",
+  "publisher": "KevinChu1110",
+  "repository": "https://github.com/KevinChu1110/driftnet-gemini-extension",
+  "url": "https://api.driftnetapp.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

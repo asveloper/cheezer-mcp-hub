@@ -1,0 +1,11 @@
+{
+  "name": "Stop Forum Spam",
+  "description": "Check whether an IP address, email or username is known for spam in forums.",
+  "publisher": "Stop Forum Spam",
+  "website": "https://stopforumspam.com/",
+  "url": "https://mcp.stopforumspam.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

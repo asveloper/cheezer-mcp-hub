@@ -1,0 +1,12 @@
+{
+  "name": "Bosco Labs",
+  "description": "Look up who is behind a company by its LEI number or in the U.S. SEC register.",
+  "publisher": "Bosco Labs",
+  "website": "https://boscolabs.dev/",
+  "repository": "https://github.com/Bosco-Labs/bosco-labs-data",
+  "url": "https://api.boscolabs.dev/mcp/free",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Bosco Labs: official records for AI agents. Sanctions, KYB company checks, SEC EDGAR, EU law and more from official sources, each row sourced"
+}

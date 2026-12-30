@@ -1,0 +1,10 @@
+{
+  "name": "Chipax",
+  "description": "Match bank entries with bills and follow the cash of your company in Chipax, from Chile.",
+  "publisher": "Chipax",
+  "website": "https://chipax.com/",
+  "url": "https://mcp.chipax.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

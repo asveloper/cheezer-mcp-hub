@@ -1,0 +1,11 @@
+{
+  "name": "Open Document Alliance PDF Tools",
+  "description": "Read, search and fill in PDF forms and put a signature in the right place.",
+  "publisher": "Open Document Alliance",
+  "website": "https://opendocuments.ai/",
+  "url": "https://mcp.opendocuments.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "e-signature, electronic signature"
+}

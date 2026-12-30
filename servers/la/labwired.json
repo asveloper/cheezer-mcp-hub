@@ -1,0 +1,12 @@
+{
+  "name": "LabWired",
+  "description": "Design an electronic device: circuit, program, circuit board and case, tested before you build it.",
+  "publisher": "LabWired",
+  "website": "https://labwired.com/",
+  "repository": "https://github.com/w1ne/labwired-core",
+  "url": "https://api.labwired.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "LabWired. Build real hardware with your AI agent: circuit, firmware, PCB and 3D case, verified."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Litescrape",
+  "description": "Get search results of Google, Bing and DuckDuckGo and places from Google Maps with Litescrape.",
+  "publisher": "Litescrape",
+  "website": "https://litescrape.com/",
+  "repository": "https://github.com/litescrape/litescrape-mcp-server",
+  "url": "https://mcp.litescrape.com/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Litescrape API key",
+      "hint": "Without it the same free daily allowance applies.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Litescrape. Google, Bing, DuckDuckGo and Google Maps search results, free without an API key."
+}

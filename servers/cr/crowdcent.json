@@ -1,0 +1,23 @@
+{
+  "name": "CrowdCent",
+  "description": "Enter contests for models that predict the markets and get the data for them on CrowdCent.",
+  "publisher": "CrowdCent",
+  "website": "https://crowdcent.com/",
+  "repository": "https://github.com/crowdcent/crowdcent-challenge",
+  "url": "https://mcp.crowdcent.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CrowdCent API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CrowdCent Challenge. AI agents build, backtest and run ML prediction models: market data, cloud GPUs, live trading."
+}

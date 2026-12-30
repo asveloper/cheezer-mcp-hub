@@ -1,0 +1,23 @@
+{
+  "name": "Premier Letters",
+  "description": "Send letters and cards that a machine writes with a real pen and that go out by mail.",
+  "publisher": "Premier Letters",
+  "website": "https://www.premierletters.com/developers",
+  "url": "https://www.premierletters.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Premier Letters API key",
+      "hint": "For get_pricing, list_handwriting_styles and verify_address.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Premier Letters. Send real pen-written letters, cards and postcards: quote, preview, order and track by mail."
+}

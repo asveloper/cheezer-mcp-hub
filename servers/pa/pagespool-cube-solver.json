@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Cube Solver",
+  "description": "Puzzle cube solver: from the colors of a mixed 3x3 cube to the turns that solve it, step by step.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/dikcube/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 2
+}

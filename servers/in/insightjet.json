@@ -1,0 +1,24 @@
+{
+  "name": "InsightJet",
+  "description": "Have InsightJet look for faults in your web app, test it and check that a repair worked.",
+  "publisher": "InsightJet",
+  "website": "https://insightjet.ai/",
+  "repository": "https://github.com/InsightJet/insightjet-mcp",
+  "url": "https://insightjet.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "InsightJet API key",
+      "hint": "From Settings → Integrations → AI assistants (MCP). Leave it out to sign in through the browser instead.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "InsightJet. Find UI bugs, verify fixes and run tests on your web app from your AI coding agent."
+}

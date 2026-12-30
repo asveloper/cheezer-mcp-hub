@@ -1,0 +1,11 @@
+{
+  "name": "Schematic",
+  "description": "Look after the plans, limits and usage of your software's customers in Schematic.",
+  "publisher": "Schematic",
+  "website": "https://schematichq.com/",
+  "url": "https://api.schematichq.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

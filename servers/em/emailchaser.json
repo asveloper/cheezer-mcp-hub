@@ -1,0 +1,24 @@
+{
+  "name": "Emailchaser",
+  "description": "Find leads, send them cold emails step by step and read what they answer in Emailchaser.",
+  "publisher": "Emailchaser",
+  "website": "https://www.emailchaser.com/",
+  "url": "https://app.emailchaser.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Emailchaser API key",
+      "hint": "Token using an Emailchaser API key, created in the app under API & MCP.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Emailchaser. Run cold email outbound from an AI agent: campaigns, leads, replies, sender accounts, autopilot."
+}

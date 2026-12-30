@@ -1,0 +1,13 @@
+{
+  "name": "Mapbox DevKit",
+  "description": "Build maps for your app with Mapbox's developer tools and its documentation at hand.",
+  "publisher": "Mapbox",
+  "website": "https://mapbox.com/",
+  "repository": "https://github.com/mapbox/mcp-server",
+  "url": "https://mcp-devkit.mapbox.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Provides AI assistants with direct access to Mapbox developer APIs and documentation."
+}

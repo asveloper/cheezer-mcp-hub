@@ -1,0 +1,11 @@
+{
+  "name": "Hexlet",
+  "description": "Follow your courses in Python, JavaScript, Java and other programming topics on Hexlet.",
+  "publisher": "Hexlet",
+  "website": "https://hexlet.io/",
+  "url": "https://mcp.hexlet.io/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

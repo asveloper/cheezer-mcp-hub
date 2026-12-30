@@ -1,0 +1,11 @@
+{
+  "name": "RealAI",
+  "description": "Look up rents, empty flats, property records and people figures for U.S. cities in RealAI.",
+  "publisher": "RealAI",
+  "website": "https://realai.com/",
+  "url": "https://mcp.realai.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RealAI. US real estate data: multifamily rents and occupancy, property records, demographics and migration."
+}

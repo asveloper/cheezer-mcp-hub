@@ -1,0 +1,22 @@
+{
+  "name": "Roosterplaats",
+  "description": "Read rosters, free times, hours worked and leave of your staff in the Dutch Roosterplaats.",
+  "publisher": "Roosterplaats",
+  "website": "https://roosterplaats.nl/",
+  "url": "https://roosterplaats.nl/api/v1/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Roosterplaats API key",
+      "hint": "Instellingen API-toegang>. The caller's IP must be on the account's whitelist.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Roosterplaats. Read rosters, employees, availability, worked hours and leave from Roosterplaats (Dutch rostering)."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "VASTlint",
+  "description": "Validate VAST, VMAP and DAAST with 247 rules, including VAST 4.4.1 inline SIMID HTML checks.",
+  "publisher": "aleksUIX",
+  "repository": "https://github.com/aleksUIX/vastlint-tools",
+  "url": "https://vastlint.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

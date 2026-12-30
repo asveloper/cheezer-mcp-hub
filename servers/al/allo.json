@@ -1,0 +1,11 @@
+{
+  "name": "Allo",
+  "description": "Send texts, read call transcripts and update contacts in your Allo business phone.",
+  "publisher": "The Mobile-First Company",
+  "website": "https://www.withallo.com/",
+  "url": "https://mcp.withallo.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

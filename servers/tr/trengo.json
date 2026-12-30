@@ -1,0 +1,11 @@
+{
+  "name": "Trengo",
+  "description": "Work with the messages your support team gets from all channels in Trengo.",
+  "publisher": "Trengo",
+  "website": "https://trengo.com/",
+  "url": "https://mcp.trengo.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

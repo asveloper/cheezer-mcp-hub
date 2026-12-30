@@ -1,0 +1,11 @@
+{
+  "name": "Dock Slides",
+  "description": "Edit slides from PowerPoint, Keynote or PDF files in Dock and export them as PowerPoint.",
+  "publisher": "GNTC",
+  "website": "https://dock.space/agents",
+  "url": "https://app.dock.space/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Dock. Dock (dock.space) is GNTC's AI presentation editor for PowerPoint, Keynote and PDF."
+}

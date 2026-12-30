@@ -1,0 +1,11 @@
+{
+  "name": "SIT Connect",
+  "description": "Find degree programs, universities, fees and scholarships for studying abroad.",
+  "publisher": "SIT Connect",
+  "website": "https://app.sitconnect.net/sit-connect/overview.html",
+  "url": "https://app.sitconnect.net/api/mcp/student",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SIT Connect (sitconnect.net). sitconnect.net: find programs, universities, fees and scholarships to study abroad."
+}

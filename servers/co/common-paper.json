@@ -1,0 +1,11 @@
+{
+  "name": "Common Paper",
+  "description": "Create, send, negotiate, sign, and track contracts with Common Paper.",
+  "publisher": "Common Paper",
+  "website": "https://commonpaper.com/",
+  "repository": "https://github.com/CommonPaper/ai-plugin",
+  "url": "https://mcp.commonpaper.com/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

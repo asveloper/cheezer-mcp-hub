@@ -1,0 +1,11 @@
+{
+  "name": "Algomo",
+  "description": "Set up and run Algomo's AI customer service and sales agent.",
+  "publisher": "Algomo",
+  "website": "https://www.algomo.com/",
+  "repository": "https://github.com/algomo/mcp",
+  "url": "https://mcp.algomo.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

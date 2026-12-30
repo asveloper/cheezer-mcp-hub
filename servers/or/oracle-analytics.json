@@ -1,0 +1,19 @@
+{
+  "name": "Oracle Analytics",
+  "description": "Query the datasets, reports and dashboards in your Oracle Analytics Cloud.",
+  "publisher": "Oracle",
+  "url": "https://{instance}.analytics.ocp.oraclecloud.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "own_app"],
+  "fields": [
+    {
+      "id": "instance",
+      "label": "Oracle Analytics instance",
+      "hint": "The first part of your Oracle Analytics Cloud address, before analytics.ocp.oraclecloud.com.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

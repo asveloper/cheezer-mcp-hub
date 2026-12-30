@@ -1,0 +1,11 @@
+{
+  "name": "SeatWiFi",
+  "description": "Check with SeatWiFi whether a flight has Wi-Fi, how fast it is and if it is free.",
+  "publisher": "SeatWiFi",
+  "website": "https://seatwifi.com/for-developers",
+  "url": "https://mcp.seatwifi.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SeatWiFi. In-flight WiFi: provider by flight, airline or tail, measured speeds, Starlink rollout.. travel, booking, trips"
+}

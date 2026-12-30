@@ -1,0 +1,12 @@
+{
+  "name": "Made Glow Consumer",
+  "description": "Find beauty professionals in Florida, compare menu prices and open Made Glow to finish booking.",
+  "publisher": "Made",
+  "website": "https://madeglow.com/",
+  "repository": "https://github.com/MadeGlow/agent-kit",
+  "url": "https://api.madeglow.com/mcp/consumer",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["search_pros", "get_pro", "get_availability", "start_booking"]
+}

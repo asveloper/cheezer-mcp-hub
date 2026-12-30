@@ -1,0 +1,11 @@
+{
+  "name": "hCaptcha",
+  "description": "Work with your hCaptcha account, which keeps bots away from your websites and apps.",
+  "publisher": "hCaptcha",
+  "website": "https://hcaptcha.com/",
+  "url": "https://mcp.hcaptcha.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

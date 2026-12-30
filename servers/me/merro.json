@@ -1,0 +1,11 @@
+{
+  "name": "Merro",
+  "description": "Build and manage your Merro store from an AI assistant: pages, products, courses and settings.",
+  "publisher": "Merro",
+  "website": "https://merro.link/help/connect-an-ai-assistant",
+  "repository": "https://github.com/merrohq/ai",
+  "url": "https://mcp.merro.link/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

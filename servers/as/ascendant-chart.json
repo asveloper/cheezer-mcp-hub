@@ -1,0 +1,11 @@
+{
+  "name": "Ascendant Chart",
+  "description": "Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography.",
+  "publisher": "solcarty",
+  "website": "https://ascendantchart.com/connect",
+  "repository": "https://github.com/solcarty/ascendantchart",
+  "url": "https://ascendantchart.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

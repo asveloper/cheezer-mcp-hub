@@ -1,0 +1,12 @@
+{
+  "name": "PepTalk Speaker Finder",
+  "description": "Find a speaker for your event among those of the agency PepTalk and compare them.",
+  "publisher": "PepTalk",
+  "website": "https://getapeptalk.com/",
+  "url": "https://mcp-connector-openai.getapeptalk.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PepTalk Speaker Finder. Research keynote and event speakers in PepTalk's public catalogue and compare their public profiles."
+}

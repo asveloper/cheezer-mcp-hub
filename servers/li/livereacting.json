@@ -1,0 +1,23 @@
+{
+  "name": "LiveReacting",
+  "description": "Run a 24/7 live stream of pre-recorded videos, or live stream a recorded video at a set time.",
+  "publisher": "LiveReacting",
+  "website": "https://www.livereacting.com/",
+  "repository": "https://github.com/LiveReacting/livereacting-mcp",
+  "url": "https://mcp.livereacting.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "livereacting_api_key",
+      "label": "Live Reacting API key",
+      "hint": "Starts with lr_. Create one at studio.livereacting.com/developer (every plan includes API access).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

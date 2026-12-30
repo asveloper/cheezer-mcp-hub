@@ -1,0 +1,11 @@
+{
+  "name": "Sent.dm",
+  "description": "Send customer messages by SMS, WhatsApp and RCS and manage templates and contacts.",
+  "publisher": "Sent",
+  "website": "https://www.sent.dm/",
+  "url": "https://mcp.sent.dm/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

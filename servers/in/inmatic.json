@@ -1,0 +1,10 @@
+{
+  "name": "Inmatic",
+  "description": "Work with the invoices, delivery notes and approvals of an accounting office in Inmatic from Spain.",
+  "publisher": "Inmatic",
+  "website": "https://inmatic.ai/",
+  "url": "https://mcp.inmatic.ai/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

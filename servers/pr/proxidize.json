@@ -1,0 +1,11 @@
+{
+  "name": "Proxidize",
+  "description": "Look after the mobile and residential proxies you rent from Proxidize.",
+  "publisher": "Proxidize",
+  "website": "https://proxidize.com/",
+  "url": "https://mcp.proxidize.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

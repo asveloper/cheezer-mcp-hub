@@ -1,0 +1,11 @@
+{
+  "name": "Suno",
+  "description": "Make songs from a description or from your own lyrics with Suno.",
+  "publisher": "Suno",
+  "website": "https://suno.com/",
+  "url": "https://api.suno.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

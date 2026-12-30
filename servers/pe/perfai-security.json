@@ -1,0 +1,11 @@
+{
+  "name": "Perfai Security",
+  "description": "Test whether strangers could reach data in your app and look up what was found, with Perfai.",
+  "publisher": "Perfai",
+  "website": "https://perfai.ai/",
+  "url": "https://mcp.perfai.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

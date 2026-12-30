@@ -1,0 +1,24 @@
+{
+  "name": "EzStat",
+  "description": "Record counters and values, read statistics and get alerts when a number moves too far.",
+  "publisher": "EzStat",
+  "website": "https://ezstat.dev/",
+  "repository": "https://github.com/clira-dev/ezstat-gemini-extension",
+  "url": "https://mcp.ezstat.dev",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "EzStat API key",
+      "hint": "At ezstat.dev, under Settings.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Track and query EzStat metrics from Claude, Cursor, or any MCP agent. StatHat-compatible."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Newsfilter",
+  "description": "Look up press releases, filings and other fresh news about listed companies on Newsfilter.",
+  "publisher": "Newsfilter",
+  "website": "https://newsfilter.io/",
+  "url": "https://mcp.newsfilter.io/",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Newsfilter API key",
+      "hint": "Create one in your profile at newsfilter.io. The free plan has it too.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

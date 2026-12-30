@@ -1,0 +1,11 @@
+{
+  "name": "FactSet",
+  "description": "Query FactSet's company financials, prices, estimates, ownership and other market data.",
+  "publisher": "FactSet Research Systems",
+  "website": "https://www.factset.com/",
+  "url": "https://mcp.factset.com/content/v1",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

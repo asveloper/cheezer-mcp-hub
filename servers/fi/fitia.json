@@ -1,0 +1,11 @@
+{
+  "name": "Fitia",
+  "description": "Track your meals and calories and see your diet plan in Fitia.",
+  "publisher": "Fitia",
+  "website": "https://fitia.app/",
+  "url": "https://mcp.fitia.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

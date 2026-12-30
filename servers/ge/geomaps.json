@@ -1,0 +1,11 @@
+{
+  "name": "GeoMaps",
+  "description": "See your customers on a map, plan routes between them and divide areas among your sales team.",
+  "publisher": "GeoMaps",
+  "website": "https://geomaps.co/",
+  "url": "https://api.geomaps.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GeoMaps. Your CRM and spreadsheet records on a map: search nearby, plan routes, draw territories, print maps."
+}

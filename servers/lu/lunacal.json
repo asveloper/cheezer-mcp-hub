@@ -1,0 +1,13 @@
+{
+  "name": "Lunacal",
+  "description": "Set up booking pages in Lunacal, see when you are free and plan meetings.",
+  "publisher": "Lunacal",
+  "website": "https://lunacal.ai/",
+  "repository": "https://github.com/Lunacal/lunacal-mcp-new",
+  "url": "https://mcp.lunacal.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Lunacal. Schedule meetings, manage event types, and check availability through Lunacal's scheduling platform."
+}

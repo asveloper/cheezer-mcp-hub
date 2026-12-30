@@ -1,0 +1,12 @@
+{
+  "name": "MealPrepFinder",
+  "description": "Compare meal delivery services in the U.S. by what a meal really costs with all fees.",
+  "publisher": "MealPrepFinder",
+  "website": "https://mealprepfinder.com/",
+  "repository": "https://github.com/TommyTurboTech/mealprepfinder-open-data",
+  "url": "https://mealprepfinder.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MealPrepFinder - Meal Delivery True Cost Index. Read-only US meal delivery True Cost per meal (fees in), cook-vs-buy math, and 649 services."
+}

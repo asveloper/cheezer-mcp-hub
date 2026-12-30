@@ -1,0 +1,10 @@
+{
+  "name": "Growi",
+  "description": "Ask about your creator campaigns, sales, posts and payouts in Growi, and make changes you approve.",
+  "publisher": "Growi",
+  "repository": "https://github.com/Growi-Inc/growi-plugin",
+  "url": "https://api.growi.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

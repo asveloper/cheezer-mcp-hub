@@ -1,0 +1,11 @@
+{
+  "name": "Braze",
+  "description": "Ask about campaigns, journeys and customer segments in your Braze account.",
+  "publisher": "Braze",
+  "website": "https://braze.com/",
+  "url": "https://mcp.braze.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

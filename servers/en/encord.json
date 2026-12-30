@@ -1,0 +1,11 @@
+{
+  "name": "Encord",
+  "description": "Manage and label images, videos and other training data for your models in Encord.",
+  "publisher": "Encord",
+  "website": "https://encord.com/",
+  "url": "https://mcp.encord.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

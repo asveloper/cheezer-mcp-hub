@@ -1,0 +1,11 @@
+{
+  "name": "SkyWatch",
+  "description": "Find, order and look after satellite, plane and drone pictures of a place with SkyWatch.",
+  "publisher": "SkyWatch",
+  "website": "https://skywatch.com/",
+  "url": "https://mcp.skywatch.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

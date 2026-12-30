@@ -1,0 +1,11 @@
+{
+  "name": "AUTONOMAD",
+  "description": "Find flights, hotels, tours and restaurants, book them in one payment and change them later.",
+  "publisher": "AUTONOMAD",
+  "website": "https://www.autonomad.ai/",
+  "url": "https://mcp.autonomad.ai/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Flights and hotels booked in one checkout; tours, events and dining to plan; group trips.. travel, booking, trips"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Open.Video",
+  "description": "Publish videos and manage your channel and its income on Open.Video.",
+  "publisher": "Open.Video",
+  "website": "https://open.video/",
+  "repository": "https://github.com/ezoic/open-video-mcp",
+  "url": "https://mcp.open.video/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Open Video. AI-powered video publishing, channel management, and monetization via open.video"
+}

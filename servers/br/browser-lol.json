@@ -1,0 +1,11 @@
+{
+  "name": "Browser.lol",
+  "description": "A real cloud browser: human-like input, a live view to watch and take over.",
+  "publisher": "BrowserProject",
+  "website": "https://browser.lol/",
+  "repository": "https://github.com/BrowserProject/browserlol-mcp",
+  "url": "https://api.browser.lol/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

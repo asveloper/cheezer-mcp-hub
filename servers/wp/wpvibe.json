@@ -1,0 +1,10 @@
+{
+  "name": "WPVibe",
+  "description": "Manage your WordPress site: pages, posts, themes and plugins.",
+  "publisher": "seedprod",
+  "repository": "https://github.com/seedprod/wpvibe-integrations",
+  "url": "https://mcp.wpvibe.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

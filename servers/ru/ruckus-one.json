@@ -1,0 +1,10 @@
+{
+  "name": "RUCKUS One",
+  "description": "Look into the Wi-Fi, switches and users of your company's network in RUCKUS One.",
+  "publisher": "RUCKUS Networks",
+  "website": "https://ruckus.cloud/",
+  "url": "https://mcp.ruckus.cloud/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

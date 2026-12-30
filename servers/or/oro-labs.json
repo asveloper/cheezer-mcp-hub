@@ -1,0 +1,11 @@
+{
+  "name": "ORO Labs",
+  "description": "Handle what your company buys and its suppliers in ORO.",
+  "publisher": "ORO Labs",
+  "website": "https://orolabs.ai/",
+  "url": "https://mcp.orolabs.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Superlurk",
+  "description": "Search posts, comments and trends on 35 social networks with Superlurk.",
+  "publisher": "Superlurk",
+  "website": "https://superlurk.com/integrations",
+  "url": "https://mcp.superlurk.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Superlurk. Search public posts, profiles, comments and trends on 35 social networks."
+}

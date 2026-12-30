@@ -1,0 +1,21 @@
+{
+  "name": "AwardClaw",
+  "description": "Find business and first class seats you can book with miles, and get news and alerts on them.",
+  "publisher": "AwardClaw",
+  "website": "https://www.awardclaw.com/agents",
+  "url": "https://www.awardclaw.com/api/mcp",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AwardClaw API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AwardClaw Award Travel. Business and first class award seat alerts, saver availability search, trip watches and points news."
+}

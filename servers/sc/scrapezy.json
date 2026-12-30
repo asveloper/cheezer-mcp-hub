@@ -1,0 +1,10 @@
+{
+  "name": "Scrapezy",
+  "description": "Bring data from public websites into Google Sheets, CSV or JSON with Scrapezy.",
+  "publisher": "Scrapezy",
+  "website": "https://scrapezy.com/",
+  "url": "https://mcp.scrapezy.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

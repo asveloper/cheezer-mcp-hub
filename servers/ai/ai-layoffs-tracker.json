@@ -1,0 +1,13 @@
+{
+  "name": "AI Layoffs Tracker",
+  "description": "Look up layoffs in the U.S. by company and state, also those announced for later.",
+  "publisher": "ailayoffs.org",
+  "website": "https://ailayoffs.org/",
+  "repository": "https://github.com/founden-bot/us-warn-layoffs-api",
+  "url": "https://ailayoffs.org/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "AI Layoffs. US layoff notices (44 states + DC): ahead, by company or job title, with the employer's 401(k)"
+}

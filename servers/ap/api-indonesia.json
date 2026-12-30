@@ -1,0 +1,11 @@
+{
+  "name": "API Indonesia",
+  "description": "Indonesian public data: regions, postal codes, holidays, prayer times, BMKG, schools, wages.",
+  "publisher": "khmuhtadin",
+  "website": "https://apiindonesia.id/",
+  "repository": "https://github.com/khmuhtadin/api-indonesia-examples",
+  "url": "https://mcp.apiindonesia.id/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

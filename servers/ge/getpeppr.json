@@ -1,0 +1,12 @@
+{
+  "name": "getpeppr",
+  "description": "Look up who can get e-invoices through Peppol, check an invoice and send a test one.",
+  "publisher": "getpeppr",
+  "website": "https://getpeppr.dev/",
+  "repository": "https://github.com/zerolooplabs/getpeppr-mcp",
+  "url": "https://api.getpeppr.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "getpeppr. Peppol e-invoicing: look up participants, validate invoices, and send sandbox test invoices."
+}

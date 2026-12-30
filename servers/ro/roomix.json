@@ -1,0 +1,11 @@
+{
+  "name": "Roomix",
+  "description": "Search homes to rent or buy in Argentina on Roomix, see photos and save your searches.",
+  "publisher": "Roomix",
+  "website": "https://roomix.ai/",
+  "url": "https://roomix.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "real estate, property"
+}

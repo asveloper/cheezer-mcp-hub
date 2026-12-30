@@ -1,0 +1,12 @@
+{
+  "name": "Billit",
+  "description": "Work with the invoices and bills of your company in Billit, from Belgium.",
+  "publisher": "Billit",
+  "website": "https://billit.eu/",
+  "url": "https://mcp.my.billit.eu/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "accounting, bookkeeping"
+}

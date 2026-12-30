@@ -1,0 +1,12 @@
+{
+  "name": "FileSpin",
+  "description": "Search, upload, edit and share the images, videos and documents you keep in FileSpin.",
+  "publisher": "FileSpin",
+  "website": "https://developers.filespin.io/",
+  "repository": "https://github.com/FileSpin-io/filespin-agent-plugin",
+  "url": "https://mcp.filespin.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FileSpin. Search, upload, edit, transform and share images, videos and documents in FileSpin DAM."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sortance",
+  "description": "Email validation for signups: disposable, no-MX, fake and role addresses, plus block/allow rules.",
+  "publisher": "wilsonbright",
+  "website": "https://sortance.com/",
+  "repository": "https://github.com/wilsonbright/sortance-mcp",
+  "url": "https://api.sortance.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

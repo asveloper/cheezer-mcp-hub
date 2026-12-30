@@ -1,0 +1,10 @@
+{
+  "name": "SCNX",
+  "description": "Set up your own Discord bot, its commands and its websites in SCNX.",
+  "publisher": "SCNX",
+  "website": "https://scnx.app/",
+  "url": "https://mcp.scnx.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

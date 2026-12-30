@@ -1,0 +1,12 @@
+{
+  "name": "Anyseats",
+  "description": "Look for tickets to football, concerts and sports and see the full price with all fees.",
+  "publisher": "Anyseats",
+  "website": "https://anyseats.net/",
+  "url": "https://anyseats.net/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Anyseats: Live Football, Concert & Sports Tickets. Search live football, World Cup 2030 & concert tickets with all-in prices and delivery estimates."
+}

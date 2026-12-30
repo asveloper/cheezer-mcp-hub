@@ -1,0 +1,12 @@
+{
+  "name": "Everloot",
+  "description": "Look up World of Warcraft drops, vendors, quests and talents.",
+  "publisher": "Everloot",
+  "website": "https://everloot.app/connect",
+  "repository": "https://github.com/Everloot/everloot",
+  "url": "https://everloot.app/mcp/public",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Everloot: WoW Forever data. World of Warcraft: Forever lore and player-observed drops, vendors, quests, professions and talents."
+}

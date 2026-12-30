@@ -1,0 +1,10 @@
+{
+  "name": "Rig",
+  "description": "Local runtime context for AI coding agents. Cloud for project status, health, ports, and gated start/stop/restart.",
+  "publisher": "Rig-local",
+  "repository": "https://github.com/Rig-local/rig-plugin",
+  "url": "https://api.userig.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

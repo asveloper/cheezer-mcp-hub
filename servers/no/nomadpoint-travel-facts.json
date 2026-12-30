@@ -1,0 +1,11 @@
+{
+  "name": "Nomadpoint Travel Facts",
+  "description": "No-auth: save a planned trip as a claimable itinerary, visa rules per passport, Schengen 90/180.",
+  "publisher": "eladkishon",
+  "website": "https://nomadpoint.app/schengen-calculator",
+  "repository": "https://github.com/eladkishon/nomadpoint-skills",
+  "url": "https://nomadpoint.app/mcp-public",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Candessa",
+  "description": "Search the papers and talks of 73 central banks in the data of Candessa.",
+  "publisher": "Candessa",
+  "website": "https://insig.ai/",
+  "url": "https://cb-mcp.insig.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

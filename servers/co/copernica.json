@@ -1,0 +1,11 @@
+{
+  "name": "Copernica",
+  "description": "Work with email campaigns and contacts in the Dutch marketing software Copernica.",
+  "publisher": "Copernica",
+  "website": "https://copernica.net/",
+  "url": "https://mcp.copernica.net/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "email marketing, newsletters, mailing"
+}

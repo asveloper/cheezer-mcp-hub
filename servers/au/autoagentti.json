@@ -1,0 +1,10 @@
+{
+  "name": "Autoagentti",
+  "description": "Search used cars in Finland on Autoagentti, write to dealers and get a price for your own car.",
+  "publisher": "Autoagentti",
+  "website": "https://autoagentti.fi/",
+  "url": "https://mcp.autoagentti.fi/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

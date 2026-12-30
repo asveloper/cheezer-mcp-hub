@@ -1,0 +1,37 @@
+{
+  "name": "Link Check Lite",
+  "description": "Check links for errors, redirects and how long they take to answer.",
+  "publisher": "Tidy Byte Tools",
+  "repository": "https://github.com/tidybytetools/link-check-lite",
+  "category": "marketing",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "link-check-lite",
+      "version": "1.3.1",
+      "before": "2026-12-30T00:00:00.000Z",
+      "extras": ["mcp"]
+    },
+    "command": "link-check-lite-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 33095680
+  },
+  "tools": [
+    {
+      "name": "check_links",
+      "title": "Check links",
+      "description": "Check web links and follow their redirects. Use this when you have a list of URLs and need to know which ones work, which are broken (404, 500, timeouts, bad hosts) and where redirects end up, for…",
+      "readOnly": true
+    },
+    {
+      "name": "check_status",
+      "title": "Check URL status",
+      "description": "Check the HTTP status code, redirect target and response time of each URL. Use this when you need a compact status report: the status code, where a redirect ends, and how many milliseconds each URL…",
+      "readOnly": true
+    }
+  ]
+}

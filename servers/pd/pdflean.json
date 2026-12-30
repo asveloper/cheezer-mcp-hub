@@ -1,0 +1,11 @@
+{
+  "name": "PDFLean",
+  "description": "Merge, split, shrink, sign and black out PDF files and read the text of scans in PDFLean.",
+  "publisher": "PDFLean",
+  "website": "https://pdflean.com/",
+  "url": "https://mcp.pdflean.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PDFLean. PDF tools for AI agents: validate, extract, merge, split, compress, OCR, sign and redact."
+}

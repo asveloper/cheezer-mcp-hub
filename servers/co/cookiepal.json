@@ -1,0 +1,11 @@
+{
+  "name": "CookiePal",
+  "description": "Manage the cookie banner and cookie scans of your websites in CookiePal.",
+  "publisher": "CookiePal",
+  "website": "https://cookiepal.io/ai",
+  "url": "https://mcp.cookiepal.io/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "CookiePal. Manage your CookiePal cookie banner: domains, the banner tag and style, and cookie scan reports."
+}

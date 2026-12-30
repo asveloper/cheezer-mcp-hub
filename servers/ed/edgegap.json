@@ -1,0 +1,13 @@
+{
+  "name": "Edgegap",
+  "description": "Deploy and run servers for multiplayer games worldwide on Edgegap.",
+  "publisher": "Edgegap",
+  "website": "https://edgegap.com/",
+  "repository": "https://github.com/edgegap/llm-mcp-server",
+  "url": "https://mcp.edgegap.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Edgegap. Deploy and operate multiplayer game servers on Edgegap's global edge network."
+}

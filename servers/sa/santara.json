@@ -1,0 +1,11 @@
+{
+  "name": "Santara",
+  "description": "Look after the bookings, prices and guests of your holiday homes in Santara.",
+  "publisher": "Santara",
+  "website": "https://santara.ai/",
+  "url": "https://mcp.santara.ai/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

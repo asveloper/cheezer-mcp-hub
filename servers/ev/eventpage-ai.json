@@ -1,0 +1,11 @@
+{
+  "name": "eventpage.ai",
+  "description": "Create event pages, guest lists and tickets in eventpage.ai, hosted in the EU.",
+  "publisher": "eventpage.ai",
+  "website": "https://eventpage.ai/",
+  "url": "https://mcp.eventpage.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "eventpage. AI-native event infrastructure: events, guest lists, RSVPs, tickets and agendas via OAuth."
+}

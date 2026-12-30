@@ -1,0 +1,11 @@
+{
+  "name": "ExpenseIn",
+  "description": "Hand in expenses, look them up and approve those of your team in ExpenseIn.",
+  "publisher": "ExpenseIn",
+  "website": "https://expensein.com/",
+  "url": "https://mcp.expensein.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "accounting, bookkeeping"
+}

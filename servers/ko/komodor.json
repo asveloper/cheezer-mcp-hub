@@ -1,0 +1,11 @@
+{
+  "name": "Komodor",
+  "description": "Find out what went wrong in your Kubernetes clusters and other live systems with Komodor.",
+  "publisher": "Komodor",
+  "website": "https://komodor.com/",
+  "url": "https://mcp.komodor.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

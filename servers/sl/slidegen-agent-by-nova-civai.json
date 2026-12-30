@@ -1,0 +1,11 @@
+{
+  "name": "Slidegen Agent by Nova (CIVAI)",
+  "description": "Make slides and pictures for a presentation.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/slidegen-agent",
+  "repository": "https://github.com/civai-technologies/slidegen-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/slidegen-agent",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

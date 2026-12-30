@@ -1,0 +1,12 @@
+{
+  "name": "Zoho WorkDrive",
+  "description": "Search, organize and share files and folders in Zoho WorkDrive.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://workdrive.zohomcp.com/mcp/message",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "cloud storage, file sharing"
+}

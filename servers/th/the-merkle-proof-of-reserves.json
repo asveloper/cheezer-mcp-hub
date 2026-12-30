@@ -1,0 +1,13 @@
+{
+  "name": "The Merkle Proof of Reserves",
+  "description": "Check the proofs by which crypto exchanges show that they hold their customers' coins.",
+  "publisher": "The Merkle",
+  "website": "https://themerkle.com/tools/merkle-proof-of-reserves",
+  "repository": "https://github.com/marginsystems/merkle-proof-of-reserves-mcp",
+  "url": "https://themerkle.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Merkle Proofs and Proof of Reserves by The Merkle. Build and check Merkle proofs, prove a Bitcoin payment, see what exchange proofs of reserves show."
+}

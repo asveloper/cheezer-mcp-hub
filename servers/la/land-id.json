@@ -1,0 +1,11 @@
+{
+  "name": "Land id",
+  "description": "Make maps of land in the U.S. with property lines and show them as tours in Land id.",
+  "publisher": "Land id",
+  "website": "https://id.land/",
+  "url": "https://mcp.id.land/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

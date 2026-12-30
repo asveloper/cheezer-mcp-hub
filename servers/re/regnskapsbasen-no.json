@@ -1,0 +1,11 @@
+{
+  "name": "Regnskapsbasen.no",
+  "description": "Look up Norwegian companies: accounts, roles, shareholders and owners.",
+  "publisher": "Regnskapsbasen.no",
+  "website": "https://regnskapsbasen.no/api-dokumentasjon#oppsett",
+  "url": "https://regnskapsbasen.no/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Regnskapsbasen.no. Norwegian company data: accounts, roles, shareholders, ownership and e-invoice status."
+}

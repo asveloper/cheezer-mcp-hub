@@ -1,0 +1,11 @@
+{
+  "name": "BandLab",
+  "description": "See the music you release to streaming services through BandLab. It only reads.",
+  "publisher": "BandLab",
+  "website": "https://bandlab.com/",
+  "url": "https://mcp.bandlab.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

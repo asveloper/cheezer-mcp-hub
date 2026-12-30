@@ -1,0 +1,12 @@
+{
+  "name": "ReleasePad",
+  "description": "Tell users what is new in your product with ReleasePad: write it, plan it and see who reads it.",
+  "publisher": "ReleasePad",
+  "website": "https://www.releasepad.io/",
+  "repository": "https://github.com/felixmacx/releasepad-mcp-server",
+  "url": "https://pro.releasepad.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ReleasePad. Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client."
+}

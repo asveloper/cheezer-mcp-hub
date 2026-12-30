@@ -1,0 +1,11 @@
+{
+  "name": "PhotoPrintAgent Narrow",
+  "description": "Browse photo prints, estimate delivery prices, prepare uploads and track orders with scoped OAuth.",
+  "publisher": "blockrushusa",
+  "website": "https://photoprintagent.com/agents",
+  "repository": "https://github.com/blockrushusa/photoprintagent-mcp",
+  "url": "https://photoprintagent.com/mcp-narrow",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

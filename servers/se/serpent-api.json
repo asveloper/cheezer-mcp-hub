@@ -1,0 +1,23 @@
+{
+  "name": "Serpent API",
+  "description": "Get search results from Google and Bing and data from Amazon, LinkedIn, TikTok and maps.",
+  "publisher": "Serpent",
+  "website": "https://apiserpent.com/",
+  "repository": "https://github.com/apiserpent/apiserpent-mcp",
+  "url": "https://api.apiserpent.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Serpent API API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Serpent API. Search engine results and web data for AI agents, as structured JSON. One tool per Serpent API."
+}

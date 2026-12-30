@@ -1,0 +1,10 @@
+{
+  "name": "Millentic",
+  "description": "Query business data and build dashboards, automations and internal apps in Millentic.",
+  "publisher": "Millentic",
+  "website": "https://www.millentic.com/",
+  "url": "https://mcp.millentic.com",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

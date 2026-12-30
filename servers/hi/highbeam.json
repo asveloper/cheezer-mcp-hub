@@ -1,0 +1,11 @@
+{
+  "name": "Highbeam",
+  "description": "See the bank accounts, cards and cash flow of your brand in Highbeam, used in the US.",
+  "publisher": "Highbeam",
+  "website": "https://highbeam.com/",
+  "url": "https://mcp.highbeam.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

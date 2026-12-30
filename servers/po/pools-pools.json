@@ -1,0 +1,12 @@
+{
+  "name": "Pools",
+  "description": "Find public events by name, place and time and put your own events on Pools.",
+  "publisher": "Pools",
+  "website": "https://pools.events/ai/",
+  "url": "https://pools.events/mcp/",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Pools. Find public events, manage organizer listings, view reports and curate community pools."
+}

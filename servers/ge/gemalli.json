@@ -1,0 +1,12 @@
+{
+  "name": "Gemalli",
+  "description": "Find manufacturers and products for foreign trade and look up customs codes and sanctions.",
+  "publisher": "Gemalli",
+  "website": "https://gemalli.com/en/developers",
+  "repository": "https://github.com/GEMALLI-ORG/gemalli.com_prod",
+  "url": "https://gemalli.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Gemalli B2B Trade. Global B2B trade: verified manufacturers, product search, sanctions screening, HS codes."
+}

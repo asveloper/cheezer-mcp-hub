@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Markitdown",
+  "description": "Turn PDF files into Markdown text.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/markitdown/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

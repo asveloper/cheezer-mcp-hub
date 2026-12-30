@@ -1,0 +1,12 @@
+{
+  "name": "Todoist Automations",
+  "description": "Set up automations for your tasks in Todoist, start them and repair those that fail.",
+  "publisher": "Doist",
+  "website": "https://www.todoist.com/automations",
+  "url": "https://ai.todoist.net/mcp/automations",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Todoist Automations. Official Automations MCP server. Build, run and fix Todoist automations. Hosted, no API key needed."
+}

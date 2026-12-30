@@ -1,0 +1,21 @@
+{
+  "name": "Ostorlab",
+  "description": "Look at the scans, security holes and tickets of your apps in Ostorlab and act on them.",
+  "publisher": "Ostorlab",
+  "website": "https://www.ostorlab.co/",
+  "url": "https://api.ostorlab.co/apis/mcp/{api_key}/",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Ostorlab API key",
+      "hint": "At report.ostorlab.co, under Integrations/API, API Keys. Its role sets what can be done.",
+      "secret": true,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Ostorlab. Query and act on your Ostorlab scans, vulnerabilities, tickets and assets."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cloudflare Observability",
+  "description": "Search the logs and errors of your Cloudflare Workers.",
+  "publisher": "Cloudflare",
+  "repository": "https://github.com/777genius/universal-plugins-for-ai-agents",
+  "url": "https://observability.mcp.cloudflare.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 6
+}

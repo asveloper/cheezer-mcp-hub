@@ -1,0 +1,11 @@
+{
+  "name": "WikiDrive",
+  "description": "Confirm chats, upload original files, and download room attachments.",
+  "publisher": "WikiDrive",
+  "website": "https://wikidrive.app/en-global",
+  "repository": "https://github.com/wikidrive-app/wikidrive-gemini-extension",
+  "url": "https://wikidrive.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

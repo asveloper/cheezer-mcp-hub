@@ -1,0 +1,10 @@
+{
+  "name": "Settle Up",
+  "description": "Keep track of what a group spends together and who owes whom in Settle Up.",
+  "publisher": "Settle Up",
+  "website": "https://settleup.app/",
+  "url": "https://mcp.settleup.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

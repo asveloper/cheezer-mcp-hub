@@ -1,0 +1,11 @@
+{
+  "name": "CoreDash",
+  "description": "Core Web Vitals from real users: check any site in CrUX, add yours, find what to fix first.",
+  "publisher": "corewebvitals",
+  "website": "https://www.coredash.app/",
+  "repository": "https://github.com/corewebvitals/coredash-mcp",
+  "url": "https://app.coredash.app/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

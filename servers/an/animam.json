@@ -1,0 +1,12 @@
+{
+  "name": "Animam",
+  "description": "Set up the chat helper of your website and see what visitors ask in Animam.",
+  "publisher": "Animam",
+  "website": "https://animam.ai/",
+  "repository": "https://github.com/wellknownmcp/animam-ai",
+  "url": "https://mcp.animam.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Animam Agent Platform. Configure & analyze AI chatbots: personas, corpus, tools, digests, multi-bot. OAuth 2.1."
+}

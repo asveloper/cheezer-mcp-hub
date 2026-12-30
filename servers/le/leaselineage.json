@@ -1,0 +1,11 @@
+{
+  "name": "LeaseLineage",
+  "description": "Read-only CRE prospects, listings, campaigns, reporting, broker search, and resources.",
+  "publisher": "kyl3kan3",
+  "website": "https://leaselineage.com/",
+  "repository": "https://github.com/kyl3kan3/leaselineage-mcp",
+  "url": "https://leaselineage.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,24 @@
+{
+  "name": "PulpMiner",
+  "description": "Turn a public web page into data that your app can read again and again, with PulpMiner.",
+  "publisher": "PulpMiner",
+  "website": "https://www.pulpminer.com/",
+  "repository": "https://github.com/pulpminercom/pulpminer-mcp",
+  "url": "https://mcp.pulpminer.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PulpMiner API key",
+      "hint": "Your PulpMiner API key as a token: (PulpMiner dashboard API Keys).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PulpMiner. Turn any public webpage into JSON with AI, save it as a live JSON API, and call it from your agent."
+}

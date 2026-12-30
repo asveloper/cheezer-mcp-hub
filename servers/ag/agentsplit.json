@@ -1,0 +1,12 @@
+{
+  "name": "AgentSplit",
+  "description": "Share costs in a group and see who owes whom how much, in several currencies.",
+  "publisher": "AgentSplit",
+  "website": "https://agentsplit.net/",
+  "repository": "https://github.com/freeman-jiang/agentsplit",
+  "url": "https://agentsplit.net/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AgentSplit. Split expenses using your agent. Free, open-source group ledger with multi-currency balances."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Qrblox",
+  "description": "Make QR codes, audio codes and menus and see how often they are scanned in Qrblox.",
+  "publisher": "Terahertz",
+  "website": "https://docs.qrblox.com/",
+  "repository": "https://github.com/Terahertz-Inc/qrblox-mcp",
+  "url": "https://api.qrblox.com/mcp/v1",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Qrblox API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Qrblox. Create and track QR codes, audio codes, menus, and scan analytics for a Qrblox merchant."
+}

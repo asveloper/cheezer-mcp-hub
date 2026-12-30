@@ -1,0 +1,10 @@
+{
+  "name": "Skapi",
+  "description": "Work on the sign-in, database, files and hosting of your web app at Skapi.",
+  "publisher": "Skapi",
+  "website": "https://skapi.com/",
+  "url": "https://mcp.skapi.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

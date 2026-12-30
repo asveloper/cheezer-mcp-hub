@@ -1,0 +1,11 @@
+{
+  "name": "OneHaus",
+  "description": "Share chores, calendars and shopping lists with your household in OneHaus.",
+  "publisher": "OneHaus",
+  "website": "https://onehaus.app/",
+  "url": "https://mcp.onehaus.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OneHaus household tools: tasks, calendar, contacts, pets, vehicles, documents and more."
+}

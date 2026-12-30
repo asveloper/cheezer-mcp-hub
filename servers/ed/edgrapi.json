@@ -1,0 +1,12 @@
+{
+  "name": "Edgrapi",
+  "description": "Look up company filings, public contracts and grants from U.S. government sources.",
+  "publisher": "Edgrapi",
+  "website": "https://edgrapi.com/",
+  "repository": "https://github.com/paperandbeyond23-gif/edgrapi-skills",
+  "url": "https://api.edgrapi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "US government + SEC data as clean JSON: SAM.gov, USAspending, Grants.gov, Congress, SEC filings."
+}

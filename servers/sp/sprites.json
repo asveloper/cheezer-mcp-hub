@@ -1,0 +1,12 @@
+{
+  "name": "Sprites",
+  "description": "Create and manage cloud sandboxes with commands, services and checkpoints.",
+  "publisher": "Fly.io",
+  "website": "https://fly.io/sprites",
+  "url": "https://sprites.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Sprites MCP Server. Manage Sprites: sandboxed compute environments with exec, services, and checkpoints."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Wasmer",
+  "description": "Deploy apps to Wasmer Edge, read their logs and manage domains.",
+  "publisher": "Wasmer",
+  "website": "https://wasmer.io/",
+  "url": "https://mcp.wasmer.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Wasmer API key",
+      "hint": "Wasmer access token from dashboard.wasmer.io/me/access-tokens.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Wasmer. Deploy apps to Wasmer Edge, read their logs, and manage domains and environment variables."
+}

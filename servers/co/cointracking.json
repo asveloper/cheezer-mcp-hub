@@ -1,0 +1,11 @@
+{
+  "name": "CoinTracking",
+  "description": "See your crypto portfolio, gains and tax reports in CoinTracking. It only reads.",
+  "publisher": "CoinTracking",
+  "website": "https://cointracking.info/",
+  "url": "https://mcp.cointracking.info/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

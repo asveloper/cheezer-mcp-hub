@@ -1,0 +1,11 @@
+{
+  "name": "OpenAgreements",
+  "description": "Find free contract templates and fill them in.",
+  "publisher": "OpenAgreements",
+  "website": "https://openagreements.org/",
+  "url": "https://openagreements.org/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Open Agreements. Fill standard legal agreement templates (NDAs, SAFEs, NVCA docs, employment) as DOCX files."
+}

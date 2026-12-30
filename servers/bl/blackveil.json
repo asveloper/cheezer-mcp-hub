@@ -1,0 +1,12 @@
+{
+  "name": "BlackVeil",
+  "description": "Check how well a domain is guarded against fake emails, by SPF, DMARC and DNSSEC, with BlackVeil.",
+  "publisher": "BlackVeil",
+  "website": "https://www.blackveilsecurity.com/dns",
+  "repository": "https://github.com/MadaBurns/bv-mcp",
+  "url": "https://dns-mcp.blackveilsecurity.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "BlackVeil DNS & Email Security Scanner. DNS and email security scanner with 83 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits."
+}

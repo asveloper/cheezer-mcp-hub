@@ -1,0 +1,13 @@
+{
+  "name": "ME-QR",
+  "description": "Create, change and manage QR codes on ME-QR.",
+  "publisher": "ME-QR",
+  "website": "https://me-qr.com/",
+  "repository": "https://github.com/me-qr/me-qr-mcp-server",
+  "url": "https://mcp.me-qr.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "ME-QR MCP Server. Create and manage QR codes on me-qr.com from AI clients like Claude and ChatGPT."
+}

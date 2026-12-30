@@ -1,0 +1,11 @@
+{
+  "name": "PartGenie",
+  "description": "Find electronic parts, check a parts list for risks and ask what production costs.",
+  "publisher": "PartGenie",
+  "website": "https://www.partgenie.ai/connect",
+  "url": "https://api.partgenie.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PartGenie. Source electronic parts, check BOM risks, explore open hardware and request manufacturing quotes."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zoom",
+  "description": "Search and summarize meetings, recordings and documents across Zoom.",
+  "publisher": "Zoom",
+  "website": "https://zoom.com/",
+  "url": "https://mcp.zoom.us/mcp/zoom/streamable",
+  "category": "communication",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Zoom Workspace MCP Server. Zoom server for meetings, recordings, docs, AI search, and workflow automation."
+}

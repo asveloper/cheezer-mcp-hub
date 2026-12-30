@@ -1,0 +1,11 @@
+{
+  "name": "LONA",
+  "description": "Test your trading strategy on the past prices of more than 80,000 symbols with LONA.",
+  "publisher": "LONA",
+  "website": "https://www.lona.agency/",
+  "url": "https://mcp.lona.agency/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Backtest, optimize and walk-forward test trading strategies from AI agents on 80,000+ symbols"
+}

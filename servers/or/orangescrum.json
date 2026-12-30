@@ -1,0 +1,13 @@
+{
+  "name": "Orangescrum",
+  "description": "Plan projects and sprints in Orangescrum and keep an eye on tests, releases and risks.",
+  "publisher": "Orangescrum",
+  "website": "https://helpdesk.orangescrum.com/",
+  "repository": "https://github.com/Orangescrum/orangescrum-mcp-server",
+  "url": "https://mcp.orangescrum.com/mcp/partner",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Orangescrum MCP Server. Manage Orangescrum projects, tasks, users, sprints, test cases, releases, and risks from AI tools."
+}

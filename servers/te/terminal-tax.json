@@ -1,0 +1,11 @@
+{
+  "name": "Terminal Tax",
+  "description": "Tax software: your AI agent sends the facts, we calculate and e-file; you review and sign.",
+  "publisher": "Terminal Tax",
+  "website": "https://terminal.tax/integrations",
+  "repository": "https://github.com/terminaltax/terminal-tax-mcp-server",
+  "url": "https://mcp.terminal.tax/v1/hosted-mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 2
+}

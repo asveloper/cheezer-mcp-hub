@@ -1,0 +1,13 @@
+{
+  "name": "SimpleBackups",
+  "description": "Look after the backups of your servers, databases and files in SimpleBackups.",
+  "publisher": "SimpleBackups",
+  "website": "https://simplebackups.com/",
+  "repository": "https://github.com/UnionLab/simplebackups-mcp",
+  "url": "https://mcp.simplebackups.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SimpleBackups. Manage, check, investigate and automate server, database and storage backups from your AI assistant."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tallyhand",
+  "description": "Track your working hours and write invoices from them in Tallyhand, a free app.",
+  "publisher": "Tallyhand",
+  "website": "https://tallyhand.xyz/",
+  "url": "https://tallyhand.xyz/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

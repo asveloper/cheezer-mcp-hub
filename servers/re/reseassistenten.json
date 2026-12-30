@@ -1,0 +1,10 @@
+{
+  "name": "ReseAssistenten",
+  "description": "Trip planning, SAS award flights and EuroBonus. Skills to plan SAS award trips, run Resekontroll, coach your EuroBonus status, add bookings to your trips and watch for award seats.",
+  "publisher": "ReseAssistenten",
+  "repository": "https://github.com/ReseAssistenten/gemini-extension",
+  "url": "https://reseassistenten.se/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

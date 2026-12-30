@@ -1,0 +1,21 @@
+{
+  "name": "ServerExpress",
+  "description": "Set up and manage virtual and dedicated servers at ServerExpress.",
+  "publisher": "ServerExpress",
+  "website": "https://server.express/docs/agents",
+  "url": "https://my.server.express/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ServerExpress API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ServerExpress. Deploy and manage VPS and dedicated servers on ServerExpress from your agent."
+}

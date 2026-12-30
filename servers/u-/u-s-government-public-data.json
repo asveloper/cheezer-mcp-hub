@@ -1,0 +1,12 @@
+{
+  "name": "U.S. Government Public Data",
+  "description": "Look up U.S. government figures from over 40 sources, such as GDP, income and trade.",
+  "publisher": "us-public-data.org",
+  "website": "https://docs.us-public-data.org/",
+  "repository": "https://github.com/arvindrk/us-gov-public-data",
+  "url": "https://mcp.us-public-data.org/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "U.S. Government Public Data. Free hosted MCP server for 40+ U.S. government data APIs. No install, no keys."
+}

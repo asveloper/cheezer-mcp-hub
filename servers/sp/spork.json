@@ -1,0 +1,11 @@
+{
+  "name": "Spork",
+  "description": "Use eight small web and media tools in one place.",
+  "publisher": "spork-run",
+  "website": "https://spork.run/",
+  "repository": "https://github.com/spork-run/spork-plugin",
+  "url": "https://mcp.spork.run/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

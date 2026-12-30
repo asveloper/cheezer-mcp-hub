@@ -1,0 +1,10 @@
+{
+  "name": "Legalcloud",
+  "description": "Count the deadlines of court cases in Brazil with Legalcloud.",
+  "publisher": "Legalcloud",
+  "website": "https://legalcloud.com.br/",
+  "url": "https://mcp.legalcloud.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

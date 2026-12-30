@@ -1,0 +1,10 @@
+{
+  "name": "Diet Mate",
+  "description": "Look back at your meals, goals and recipes in the app Diet Mate. It only reads.",
+  "publisher": "Diet Mate",
+  "website": "https://dietmate.app/",
+  "url": "https://mcp.dietmate.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

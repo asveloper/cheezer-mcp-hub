@@ -1,0 +1,11 @@
+{
+  "name": "Counsel Stack",
+  "description": "Check whether the court cases and laws named in a U.S. legal text are real, with Counsel Stack.",
+  "publisher": "Counsel Stack",
+  "website": "https://counselstack.com/",
+  "url": "https://mcp.counselstack.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AcidPeak",
+  "description": "Look up security holes, known attacks, fixes and affected products. It only reads.",
+  "publisher": "AcidPeak",
+  "website": "https://www.acidpeak.com/",
+  "url": "https://www.acidpeak.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "AcidPeak. Read-only vulnerability intelligence: CVEs, exploitation evidence, fixes and product matches."
+}

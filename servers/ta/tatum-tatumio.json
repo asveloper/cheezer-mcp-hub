@@ -1,0 +1,90 @@
+{
+  "name": "Tatum",
+  "description": "Read blocks, balances, NFTs and prices on more than 130 blockchains and call their nodes through Tatum.",
+  "publisher": "Tatum",
+  "website": "https://tatum.io/",
+  "repository": "https://github.com/tatumio/blockchain-mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "tatum_api_key",
+      "label": "Tatum API key",
+      "hint": "Free at dashboard.tatum.io.",
+      "secret": true,
+      "in": "env",
+      "variable": "TATUM_API_KEY"
+    }
+  ],
+  "aliases": ["tatum"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 15,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@tatumio/blockchain-mcp",
+      "version": "1.0.5",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "blockchain-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 13090816
+  },
+  "tools": [
+    {
+      "name": "gateway_get_supported_chains",
+      "description": "[gateway] Get a list of all supported blockchain networks available through Tatum's RPC gateways"
+    },
+    {
+      "name": "gateway_get_supported_methods",
+      "description": "[gateway] Get supported RPC methods for a specific blockchain chain"
+    },
+    {
+      "name": "gateway_execute_rpc",
+      "description": "[gateway] Execute blockchain RPC calls through Tatum's gateway infrastructure. Supports both JSON-RPC and REST API calls depending on the blockchain. For JSON-RPC methods, use simple method names…"
+    },
+    {
+      "name": "get_metadata",
+      "description": "[data] Fetch metadata of NFTs or multitokens by token address and IDs."
+    },
+    {
+      "name": "get_wallet_balance_by_time",
+      "description": "[data] Get native wallet balances at specific time or block."
+    },
+    {
+      "name": "get_wallet_portfolio",
+      "description": "[data] Get detailed portfolio of native, fungible, and NFT tokens for a wallet."
+    },
+    {
+      "name": "get_owners",
+      "description": "[data] Get all addresses owning a specific NFT, multitoken, or ERC-20."
+    },
+    {
+      "name": "check_owner",
+      "description": "[data] Check if a wallet owns a specific token or NFT."
+    },
+    {
+      "name": "get_transaction_history",
+      "description": "[data] Get all transactions for a wallet with optional filters."
+    },
+    {
+      "name": "get_block_by_time",
+      "description": "[data] Get block number closest to a given time or timestamp."
+    },
+    {
+      "name": "get_tokens",
+      "description": "[data] Get metadata for any token, including NFTs and multitokens."
+    },
+    {
+      "name": "check_malicious_address",
+      "description": "[data] Check if a blockchain address is flagged as malicious."
+    },
+    {
+      "name": "get_exchange_rate",
+      "description": "[data] Get current exchange rate for a specific cryptocurrency symbol."
+    }
+  ]
+}

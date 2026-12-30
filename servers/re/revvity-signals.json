@@ -1,0 +1,18 @@
+{
+  "name": "Revvity Signals",
+  "description": "Search experiments, compounds and assay results in Revvity Signals.",
+  "publisher": "Revvity Signals",
+  "url": "https://{tenant}.revvitycloud.com/signals-ai-connector/mcp",
+  "category": "science",
+  "signIn": ["oauth", "own_app"],
+  "fields": [
+    {
+      "id": "tenant",
+      "label": "Signals address",
+      "hint": "The first part of the address you open Signals at, before revvitycloud.com.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true
+}

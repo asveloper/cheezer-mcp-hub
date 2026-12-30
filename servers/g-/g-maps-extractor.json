@@ -1,0 +1,25 @@
+{
+  "name": "G Maps Extractor",
+  "description": "Get the businesses of an area from Google Maps, with what people say and pictures.",
+  "publisher": "G Maps Extractor",
+  "website": "https://gmapsextractor.com/",
+  "repository": "https://github.com/GMapsExtractor/Google-Maps-Scraper-MCP-server",
+  "url": "https://cloud.gmapsextractor.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "G Maps Extractor API key",
+      "hint": "G Maps Extractor API key in the.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Google Maps Scraper. Live Google Maps business search, review, and photo data for AI agents over MCP."
+}

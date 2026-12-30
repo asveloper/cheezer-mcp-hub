@@ -1,0 +1,12 @@
+{
+  "name": "Georgian Public Data",
+  "description": "Look up cinema programs, fuel prices, air quality and holidays in the country of Georgia.",
+  "publisher": "abgeo.cloud",
+  "website": "https://geo-mcp.abgeo.cloud/",
+  "repository": "https://github.com/abgeo/georgia-mcp",
+  "url": "https://geo-mcp.abgeo.cloud/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Georgia MCP. An MCP server for Georgian public data, read from the organizations that publish it."
+}

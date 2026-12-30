@@ -1,0 +1,11 @@
+{
+  "name": "Canny",
+  "description": "Manage feature requests, companies and changelog entries in Canny.",
+  "publisher": "Canny",
+  "website": "https://canny.io/",
+  "url": "https://api.canny.io/api/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

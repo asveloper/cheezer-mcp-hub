@@ -1,0 +1,10 @@
+{
+  "name": "Zacks Data",
+  "description": "Look up Zacks' earnings estimates, ratings and financials for stocks.",
+  "publisher": "Zacks",
+  "website": "https://ai.zacksdata.com/",
+  "url": "https://mcp.zacksdata.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

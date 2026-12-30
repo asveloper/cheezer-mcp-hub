@@ -1,0 +1,24 @@
+{
+  "name": "DMARKOFF",
+  "description": "See who sends email in the name of your domains and which checks fail, in DMARKOFF.",
+  "publisher": "DMARKOFF",
+  "website": "https://dmarkoff.com/",
+  "repository": "https://github.com/dmarcoff/mcp",
+  "url": "https://mcp.dmarkoff.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DMARKOFF API key",
+      "hint": "DMARKOFF API key in the. Get yours at app.dmarkoff.com/account/mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "DMARKOFF — DMARC, SPF & DKIM Analytics. DMARC analytics for AI assistants: SPF/DKIM, compliance, anomalies, p=reject readiness, onboarding."
+}

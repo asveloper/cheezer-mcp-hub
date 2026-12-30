@@ -1,0 +1,11 @@
+{
+  "name": "Tracecat",
+  "description": "Build security workflows and manage the cases of your security team in Tracecat.",
+  "publisher": "Tracecat",
+  "website": "https://tracecat.com/",
+  "url": "https://platform.tracecat.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

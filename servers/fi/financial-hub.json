@@ -1,0 +1,10 @@
+{
+  "name": "Financial Hub",
+  "description": "Compare shares, funds and indexes and study portfolios in Financial Hub, in Spanish.",
+  "publisher": "Financial Hub",
+  "website": "https://financial-hub.es/",
+  "url": "https://mcp.financial-hub.es/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

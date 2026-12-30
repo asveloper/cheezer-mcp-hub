@@ -1,0 +1,10 @@
+{
+  "name": "LUCH",
+  "description": "Let an agent work on a chosen server, its files and a browser session.",
+  "publisher": "lenar2",
+  "repository": "https://github.com/lenar2/luch-gemini",
+  "url": "https://luch.lenarsalimov.ru/luch/core/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

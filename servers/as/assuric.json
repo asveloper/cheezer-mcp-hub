@@ -1,0 +1,10 @@
+{
+  "name": "Assuric",
+  "description": "Follow the rules for software in health care and keep the evidence in Assuric.",
+  "publisher": "Assuric",
+  "website": "https://assuric.com/",
+  "url": "https://mcp.assuric.com/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

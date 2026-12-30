@@ -1,0 +1,10 @@
+{
+  "name": "All Peril Maps",
+  "description": "50-state V3 multi-sensor hail (0.75\"+), wind & tornado 10-year Date-of-Loss property chronology and swath maps.",
+  "publisher": "HalMaor",
+  "repository": "https://github.com/HalMaor/allperilmaps-gemini-cli",
+  "url": "https://app.allhailmaps.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

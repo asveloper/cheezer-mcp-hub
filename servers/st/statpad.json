@@ -1,0 +1,12 @@
+{
+  "name": "Statpad",
+  "description": "Look up live scores and box scores of the NFL, NBA, MLB, NHL, college sports and soccer.",
+  "publisher": "Statpad",
+  "website": "https://statpad.dev/docs",
+  "repository": "https://github.com/statpad-dev/statpad-mcp",
+  "url": "https://mcp.statpad.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Statpad. Live scores for the NFL, NBA, WNBA, MLB, NHL, NCAA football and basketball, and ten soccer leagues."
+}

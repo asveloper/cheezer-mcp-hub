@@ -1,0 +1,13 @@
+{
+  "name": "Tembrica Document Tools",
+  "description": "Merge, split, sign and shrink PDF files, read scans and turn a PDF into Word or Excel.",
+  "publisher": "Tembrica",
+  "website": "https://tembrica.com/docs/api",
+  "repository": "https://github.com/tembrica/tembrica-mcp",
+  "url": "https://tembrica.com/mcp/documents",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Tembrica Document Tools. Merge, split, compress, sign, redact PDF; PDF to Word and Excel; OCR; translate documents."
+}

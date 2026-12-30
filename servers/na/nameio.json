@@ -1,0 +1,12 @@
+{
+  "name": "NameIO",
+  "description": "See where AI assistants name a competitor instead of your store, and draft page fixes.",
+  "publisher": "ludditenoti-maker",
+  "website": "https://getnameio.com/",
+  "repository": "https://github.com/ludditenoti-maker/nameio-plugin",
+  "url": "https://app.getnameio.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["nameio"],
+  "stars": 0
+}

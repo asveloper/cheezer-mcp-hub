@@ -1,0 +1,12 @@
+{
+  "name": "EveryNurseJob",
+  "description": "Search open nursing and healthcare jobs in the U.S. from the websites of employers.",
+  "publisher": "EveryNurseJob",
+  "website": "https://everynursejob.com/api-docs/",
+  "repository": "https://github.com/Udbhav8/everynursejob-mcp",
+  "url": "https://everynursejob.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "EveryNurseJob. Search 360K+ open US nursing and healthcare jobs read from employers' own careers sites."
+}

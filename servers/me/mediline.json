@@ -1,0 +1,10 @@
+{
+  "name": "MediLine",
+  "description": "Read and write messages of your care team in MediLine, a chat for health care in Japan.",
+  "publisher": "Share Medical",
+  "website": "https://mediline.jp/",
+  "url": "https://mcp.mediline.jp/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

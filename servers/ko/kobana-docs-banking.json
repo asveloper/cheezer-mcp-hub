@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Docs Banking",
+  "description": "Public, read-only search of the Kobana Banking Gateway documentation. No sign-in.",
+  "publisher": "universokobana",
+  "website": "https://docs.banking.kobana.com.br/en",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://docs.banking.kobana.com.br/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

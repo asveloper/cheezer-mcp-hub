@@ -1,0 +1,12 @@
+{
+  "name": "AppTierList",
+  "description": "Find good iPhone apps for a purpose, ranked by ratings and App Store search, and compare them.",
+  "publisher": "AppTierList",
+  "website": "https://apptierlist.com/agents/",
+  "repository": "https://github.com/apptierlist/mcp",
+  "url": "https://apptierlist.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "AppTierList. Ranked iPhone app lists by use case (S to F) from public App Store data. Read-only, no key."
+}

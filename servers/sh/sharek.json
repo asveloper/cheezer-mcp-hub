@@ -1,0 +1,11 @@
+{
+  "name": "Sharek",
+  "description": "Schedule and publish social media posts through Sharek.",
+  "publisher": "Sharek",
+  "website": "https://sharek.app/",
+  "repository": "https://github.com/sharekhq/sharek-mcp",
+  "url": "https://dash.sharek.app/mcp-oauth-dynamic",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

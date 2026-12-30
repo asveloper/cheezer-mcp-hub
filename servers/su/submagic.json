@@ -1,0 +1,11 @@
+{
+  "name": "Submagic",
+  "description": "Iris, the AI video editor, edits your raw video in any style. Plus captions, clips and publishing.",
+  "publisher": "Turbo-magic",
+  "website": "https://docs.submagic.co/",
+  "repository": "https://github.com/Turbo-magic/submagic-claude-plugin",
+  "url": "https://api.submagic.co/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

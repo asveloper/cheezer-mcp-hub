@@ -1,0 +1,11 @@
+{
+  "name": "Skylit",
+  "description": "Options flow, volatility, dealer positioning (GEX) and dark pool data for AI trading agents.",
+  "publisher": "Skylit",
+  "website": "https://www.skylit.ai/",
+  "repository": "https://github.com/SkylitAI/skylit-mcp",
+  "url": "https://mcp.skylit.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 6
+}

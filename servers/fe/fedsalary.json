@@ -1,0 +1,11 @@
+{
+  "name": "FedSalary",
+  "description": "Look up official pay in the U.S. by job and place and compare job offers.",
+  "publisher": "FedSalary",
+  "website": "https://fedsalary.com/connect/",
+  "url": "https://fedsalary.com/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FedSalary: official pay data. Official pay statistics for any job and place, offer checks and two-offer comparisons."
+}

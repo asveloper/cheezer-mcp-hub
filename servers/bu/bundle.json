@@ -1,0 +1,11 @@
+{
+  "name": "Bundle",
+  "description": "Read and work with your Bundle workspace: channels, pages, tasks, calendar and mail.",
+  "publisher": "BigSmallXYZ",
+  "website": "https://bundle.direct/",
+  "repository": "https://github.com/BigSmallXYZ/bundle-mcp",
+  "url": "https://app.bundle.direct/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

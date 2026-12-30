@@ -1,0 +1,13 @@
+{
+  "name": "Gleap",
+  "description": "Manage tickets, contacts, help articles and support figures in Gleap.",
+  "publisher": "Gleap",
+  "website": "https://www.gleap.ai/",
+  "repository": "https://github.com/GleapSDK/MCP-server",
+  "url": "https://mcp.gleap.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Gleap. Gleap's official MCP server: tickets, contacts, CRM, help center and support stats. OAuth sign-in.. helpdesk, help desk, customer support"
+}

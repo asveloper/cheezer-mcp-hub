@@ -1,0 +1,11 @@
+{
+  "name": "National Center for Meteorology Saudi Arabia",
+  "description": "See the weather forecast for places, areas and routes in Saudi Arabia from its weather service.",
+  "publisher": "National Center for Meteorology",
+  "website": "https://ncm.gov.sa/",
+  "url": "https://mcp.ncm.gov.sa/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

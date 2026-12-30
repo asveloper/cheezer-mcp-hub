@@ -1,0 +1,12 @@
+{
+  "name": "WindBorne Weather",
+  "description": "Get weather forecasts from WindBorne's own weather model and balloons.",
+  "publisher": "WindBorne Systems",
+  "website": "https://windbornesystems.com/",
+  "url": "https://weather-mcp.windbornesystems.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Weather by WindBorne. World's most accurate forecasts & insights, powered by WeatherMesh AI & Atlas balloons."
+}

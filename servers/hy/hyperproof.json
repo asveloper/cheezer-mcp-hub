@@ -1,0 +1,10 @@
+{
+  "name": "Hyperproof",
+  "description": "Manage security rules, proof and tasks for audits in Hyperproof.",
+  "publisher": "Hyperproof",
+  "website": "https://hyperproof.app/",
+  "url": "https://api.hyperproof.app/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

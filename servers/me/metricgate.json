@@ -1,0 +1,11 @@
+{
+  "name": "MetricGate",
+  "description": "Run statistical tests and models in R on your data with MetricGate.",
+  "publisher": "MetricGate",
+  "website": "https://metricgate.com/",
+  "url": "https://mcp.metricgate.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

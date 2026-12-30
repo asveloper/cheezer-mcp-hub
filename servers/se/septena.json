@@ -1,0 +1,11 @@
+{
+  "name": "Septena",
+  "description": "Tasks for you and your AI agents. Agents work your tasks; you accept the finished work.",
+  "publisher": "Septena",
+  "website": "https://septena.app/agents",
+  "repository": "https://github.com/septena/mcp",
+  "url": "https://api.septena.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

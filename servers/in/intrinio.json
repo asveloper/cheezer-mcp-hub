@@ -1,0 +1,12 @@
+{
+  "name": "Intrinio",
+  "description": "Look up U.S. stock prices, options and company figures from Intrinio.",
+  "publisher": "Intrinio",
+  "website": "https://intrinio.com/",
+  "url": "https://intrinio-mcp.intrinio.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Intrinio. Official Intrinio MCP server. US stock prices, options and fundamentals for AI agents."
+}

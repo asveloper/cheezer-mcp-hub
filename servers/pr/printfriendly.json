@@ -1,0 +1,22 @@
+{
+  "name": "PrintFriendly",
+  "description": "Read clean web pages and create PDF, Word and Markdown documents with a PrintFriendly API key.",
+  "publisher": "PrintFriendly",
+  "website": "https://www.printfriendly.com/",
+  "repository": "https://github.com/printfriendly/printfriendly-mcp",
+  "url": "https://mcp.printfriendly.com",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "printfriendly_api_key",
+      "label": "Print Friendly API key",
+      "hint": "Your PrintFriendly API key. Get a key at printfriendly.com/me/api-key (every plan starts with a 14-day free trial)",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

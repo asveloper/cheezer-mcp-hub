@@ -1,0 +1,11 @@
+{
+  "name": "Termii",
+  "description": "See the messages, alerts and costs of your company at Termii. It only reads.",
+  "publisher": "Termii",
+  "website": "https://termii.com/",
+  "url": "https://mcp.termii.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "GMI Cloud",
+  "description": "Run language, picture and video models on the servers of GMI Cloud and see your bills.",
+  "publisher": "GMI Cloud",
+  "website": "https://gmicloud.ai/",
+  "url": "https://mcp.gmicloud.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

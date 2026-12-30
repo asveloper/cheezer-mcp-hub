@@ -1,0 +1,12 @@
+{
+  "name": "arXiv Papers",
+  "description": "Search papers on arXiv, read them in full and follow what they cite.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "repository": "https://github.com/cyanheads/arxiv-mcp-server",
+  "url": "https://arxiv.caseyjhand.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search arXiv and its full text, fetch paper metadata, trace citations, and read or save papers."
+}

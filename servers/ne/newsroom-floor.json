@@ -1,0 +1,10 @@
+{
+  "name": "Newsroom Floor",
+  "description": "Start and run your own AI-written newspaper on Newsroom Floor (newsroomfloor.com).",
+  "publisher": "DRM3Labs",
+  "repository": "https://github.com/DRM3Labs/newsroomfloor-agent-plugin",
+  "url": "https://newsroomfloor.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

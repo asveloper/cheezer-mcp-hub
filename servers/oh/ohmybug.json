@@ -1,0 +1,12 @@
+{
+  "name": "OhMyBug",
+  "description": "Let OhMyBug look for bugs in your changes before you merge them.",
+  "publisher": "OhMyBug",
+  "website": "https://ohmybug.ai/",
+  "repository": "https://github.com/OhMyX-AI/ohmybug-plugin",
+  "url": "https://mcp.ohmybug.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OhMyBug. Code review for your coding agent's changes: a cloud bug hunt. From $4; $0 if clean or minor-only."
+}

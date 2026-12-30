@@ -1,0 +1,11 @@
+{
+  "name": "UpTrust",
+  "description": "Read talks and find people you can trust in the social network UpTrust.",
+  "publisher": "UpTrust",
+  "website": "https://uptrusting.com/",
+  "url": "https://mcp.uptrusting.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "UpTrust. Who to trust among people: your trust graph, perspectives, bridges and introductions for your agent"
+}

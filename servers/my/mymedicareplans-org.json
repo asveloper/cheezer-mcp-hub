@@ -1,0 +1,11 @@
+{
+  "name": "MyMedicarePlans.org",
+  "description": "Look up Medicare plans in the U.S. by county, with their star ratings and how many joined.",
+  "publisher": "MyMedicarePlans.org",
+  "website": "https://mymedicareplans.org/newsroom/connect/",
+  "url": "https://mymedicareplans.org/api/mcp.php",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MyMedicarePlans.org Medicare data. Sourced Medicare numbers by state and county: plans, Star Ratings, enrollment share, Part D."
+}

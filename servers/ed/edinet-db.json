@@ -1,0 +1,13 @@
+{
+  "name": "EDINET DB",
+  "description": "Read figures, filings and investor papers of listed Japanese companies from EDINET.",
+  "publisher": "EDINET DB",
+  "website": "https://edinetdb.jp/",
+  "repository": "https://github.com/edinetdb/edinet-db-mcp",
+  "url": "https://edinetdb.jp/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "EDINET DB. Japanese listed-company financials, filings and IR documents from EDINET. Independent service."
+}

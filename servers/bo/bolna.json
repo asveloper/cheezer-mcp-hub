@@ -1,0 +1,12 @@
+{
+  "name": "Bolna",
+  "description": "Set up phone assistants in Bolna and look up their calls, numbers and transcripts.",
+  "publisher": "Bolna",
+  "website": "https://bolna.ai/",
+  "url": "https://mcp.bolna.ai/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Remote MCP server for Bolna Voice AI: manage agents, calls, batches, phone numbers and workflows."
+}

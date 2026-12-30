@@ -1,0 +1,11 @@
+{
+  "name": "ServerPrism",
+  "description": "Price, order and manage Minecraft servers, other games and AI agent boxes. Pay in your browser.",
+  "publisher": "ServerPrism",
+  "website": "https://serverprism.com/",
+  "repository": "https://github.com/ServerPrism/gemini-extension",
+  "url": "https://serverprism.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

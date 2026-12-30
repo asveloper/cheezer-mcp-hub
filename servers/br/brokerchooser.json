@@ -1,0 +1,12 @@
+{
+  "name": "BrokerChooser",
+  "description": "Check whether a broker is regulated and open to people in your country.",
+  "publisher": "BrokerChooser",
+  "website": "https://brokerchooser.com/",
+  "url": "https://mcp.brokerchooser.com/servers/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "MCP server offering regulator-sourced legitimacy checks on investment entities by name or URL."
+}

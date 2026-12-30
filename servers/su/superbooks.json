@@ -1,0 +1,11 @@
+{
+  "name": "SuperBooks",
+  "description": "Manage transactions, invoices, customers and time of a small business in SuperBooks.",
+  "publisher": "SuperBooks",
+  "website": "https://devino.ca/",
+  "url": "https://app.superbooks.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SuperBooks. Financial OS for small businesses: transactions, invoices, customers, time tracking and reports."
+}

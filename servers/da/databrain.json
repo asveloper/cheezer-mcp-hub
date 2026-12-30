@@ -1,0 +1,12 @@
+{
+  "name": "Databrain",
+  "description": "Ask about your company's data and build charts and dashboards in Databrain.",
+  "publisher": "Databrain",
+  "website": "https://www.usedatabrain.com/",
+  "repository": "https://github.com/databrainhq/mcp-server",
+  "url": "https://mcp.usedatabrain.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Databrain. Query, build and embed Databrain dashboards and metrics from your AI assistant."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Meteostat",
+  "description": "Look up past weather and climate at thousands of weather stations around the world.",
+  "publisher": "Meteostat",
+  "website": "https://meteostat.net/",
+  "url": "https://api.meteostat.net/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

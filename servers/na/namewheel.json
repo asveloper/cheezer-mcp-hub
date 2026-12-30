@@ -1,0 +1,12 @@
+{
+  "name": "NameWheel",
+  "description": "Pick random names, split people into teams and run fair draws with NameWheel.",
+  "publisher": "NameWheel",
+  "website": "https://namewheel.org/",
+  "repository": "https://github.com/namewheel/mcp",
+  "url": "https://mcp.namewheel.org/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "NameWheel. Fair random picks with the wheel in your chat: pick names, split teams, run certified draws."
+}

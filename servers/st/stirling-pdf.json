@@ -1,0 +1,11 @@
+{
+  "name": "Stirling PDF",
+  "description": "Work with your PDF files in Stirling PDF, a free and private PDF editor.",
+  "publisher": "Stirling PDF",
+  "website": "https://stirling.com/",
+  "url": "https://api.stirling.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

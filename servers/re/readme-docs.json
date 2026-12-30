@@ -1,0 +1,11 @@
+{
+  "name": "ReadMe Docs",
+  "description": "Search the docs and API of ReadMe, a service for putting API docs online.",
+  "publisher": "ReadMe",
+  "website": "https://readme.com/",
+  "url": "https://docs.readme.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

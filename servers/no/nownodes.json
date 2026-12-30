@@ -1,0 +1,11 @@
+{
+  "name": "NOWNodes",
+  "description": "Ask the nodes of more than 150 blockchains for data through NOWNodes.",
+  "publisher": "NOWNodes",
+  "website": "https://nownodes.io/",
+  "url": "https://mcp.nownodes.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

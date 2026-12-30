@@ -1,0 +1,23 @@
+{
+  "name": "Soldgraph",
+  "description": "eBay, Poshmark and Mercari sold listings, plus Vinted, Depop, Whatnot and OfferUp live listings.",
+  "publisher": "Soldgraph",
+  "website": "https://soldgraph.com/",
+  "repository": "https://github.com/soldgraph/soldgraph-agent",
+  "url": "https://api.soldgraph.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "soldgraph_key",
+      "label": "Soldgraph API key",
+      "hint": "Your Soldgraph API key (starts with sg_). Get one free at soldgraph.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

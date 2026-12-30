@@ -1,0 +1,11 @@
+{
+  "name": "N0brains",
+  "description": "Crypto trade checks, signals with a public record, positioning, levels and macro. Places no orders.",
+  "publisher": "N0brains",
+  "website": "https://n0brains.com/agents/",
+  "repository": "https://github.com/n0brains-org/n0brains-mcp",
+  "url": "https://api.n0brains.com/mcp/",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

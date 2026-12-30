@@ -1,0 +1,11 @@
+{
+  "name": "Fragplace",
+  "description": "Search perfumes by name, note or mood and keep your Fragplace diary.",
+  "publisher": "Fragplace",
+  "website": "https://fragplace.com/",
+  "url": "https://api.fragplace.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Fragplace. Search fragrances by name, note or mood; see ratings, similar scents and your Fragplace diary."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LEGAION",
+  "description": "Ask about your contracts, see their deadlines and get changes proposed in LEGAION.",
+  "publisher": "LEGAION",
+  "website": "https://legaion.com/",
+  "url": "https://mcp.legaion.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LEGAION Verifier. Checks legal citations against the official register they should come from, and records it."
+}

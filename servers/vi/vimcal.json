@@ -1,0 +1,11 @@
+{
+  "name": "Vimcal",
+  "description": "See and plan your meetings in the calendar app Vimcal.",
+  "publisher": "Vimcal",
+  "website": "https://vimcal.com/",
+  "url": "https://mcp.vimcal.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Shamela Library",
+  "description": "Search and read thousands of Arabic books on Islam, language and history.",
+  "publisher": "Shamela",
+  "website": "https://shamela.ws/",
+  "url": "https://mcp.shamela.ws/",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Curriculo",
+  "description": "Work with the open jobs and applicants of your small team in the hiring tool Curriculo.",
+  "publisher": "Curriculo",
+  "website": "https://curriculo.me/",
+  "url": "https://mcp.curriculo.me/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

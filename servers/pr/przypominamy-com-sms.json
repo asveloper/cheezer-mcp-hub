@@ -1,0 +1,22 @@
+{
+  "name": "Przypominamy.com SMS",
+  "description": "Polish SMS, MMS and voice. Preview appointment reminders, schedule sends and check delivery.",
+  "publisher": "pawelmamcarz",
+  "website": "https://przypominamy.com/",
+  "repository": "https://github.com/pawelmamcarz/przypominamy-mcp",
+  "url": "https://mcp.przypominamy.com/mcp",
+  "category": "communication",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "przypominamy_api_key",
+      "label": "Przypominamy API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

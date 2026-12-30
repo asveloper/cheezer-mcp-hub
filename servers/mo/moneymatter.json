@@ -1,0 +1,12 @@
+{
+  "name": "MoneyMatter",
+  "description": "Track accounts, spending, budgets and investments in MoneyMatter, an open budget app.",
+  "publisher": "MoneyMatter",
+  "website": "https://moneymatter.app/",
+  "repository": "https://github.com/letehaha/moneymatter",
+  "url": "https://mcp.moneymatter.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MoneyMatter. Personal finance tracker: accounts, transactions, budgets, investments and analytics over OAuth."
+}

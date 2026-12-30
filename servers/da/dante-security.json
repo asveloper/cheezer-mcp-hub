@@ -1,0 +1,10 @@
+{
+  "name": "Dante Security",
+  "description": "See which automatic helpers work in your company, who answers for each and what they changed.",
+  "publisher": "Dante Security",
+  "website": "https://dantesecurity.ai/",
+  "url": "https://mcp.dantesecurity.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

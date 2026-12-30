@@ -1,0 +1,11 @@
+{
+  "name": "BallotData",
+  "description": "Look up who endorses whom in U.S. elections, state by state, in BallotData. It only reads.",
+  "publisher": "BallotData",
+  "website": "https://ballotdata.ai/",
+  "url": "https://mcp.ballotdata.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BallotData. The only source of AI-optimized U.S. endorsement and election data. Needs a BallotData API key."
+}

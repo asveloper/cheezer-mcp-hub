@@ -1,0 +1,12 @@
+{
+  "name": "Kanera",
+  "description": "Manage boards, cards, notes and reports of your projects in Kanera.",
+  "publisher": "Kanera",
+  "website": "https://www.kanera.app/",
+  "repository": "https://github.com/happendev/Kanera",
+  "url": "https://mcp.kanera.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kanera. Manage Kanera boards, cards, dependencies, checklists, notes, automations, and reports."
+}

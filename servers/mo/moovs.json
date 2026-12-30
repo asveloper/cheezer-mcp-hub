@@ -1,0 +1,11 @@
+{
+  "name": "Moovs",
+  "description": "Look up the trips, drivers and customers of your limousine service in Moovs.",
+  "publisher": "Moovs",
+  "website": "https://moovs.app/",
+  "url": "https://mcp.moovs.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

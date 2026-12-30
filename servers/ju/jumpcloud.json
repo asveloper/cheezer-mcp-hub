@@ -1,0 +1,12 @@
+{
+  "name": "JumpCloud",
+  "description": "Manage your company's users, devices, groups and access in JumpCloud.",
+  "publisher": "JumpCloud",
+  "website": "https://jumpcloud.com/",
+  "url": "https://mcp.jumpcloud.com/v1",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "An MCP server that provides an API to LLMs to manage their JumpCloud resources."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AppGoat",
+  "description": "Look up apps in the App Store and Google Play: ranks, reviews, keywords and competitors.",
+  "publisher": "AppGoat",
+  "website": "https://appgoat.ai/",
+  "url": "https://api.appgoat.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "AppGoat. App Store and Google Play data: apps, reviews, keywords, charts, competitors, ASO playbooks.. SEO"
+}

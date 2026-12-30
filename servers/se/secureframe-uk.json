@@ -1,0 +1,11 @@
+{
+  "name": "Secureframe UK",
+  "description": "See which security rules your company still has to meet in Secureframe, for accounts in the UK.",
+  "publisher": "Secureframe",
+  "website": "https://secureframe.com/",
+  "url": "https://mcp-uk.secureframe.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

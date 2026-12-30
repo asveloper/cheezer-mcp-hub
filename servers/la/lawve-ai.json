@@ -1,0 +1,10 @@
+{
+  "name": "Lawve AI",
+  "description": "Find skills written by lawyers for legal work such as contract review.",
+  "publisher": "Lawve AI",
+  "website": "https://lawve.ai/",
+  "url": "https://mcp.lawve.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

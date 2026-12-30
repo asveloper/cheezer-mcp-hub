@@ -1,0 +1,10 @@
+{
+  "name": "Vesta",
+  "description": "Vesta, the AI real estate CRM: properties, contacts, leads, visits, rentals and invoices of your agency.",
+  "publisher": "javierez",
+  "repository": "https://github.com/javierez/vesta-gemini",
+  "url": "https://www.vesta-crm.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

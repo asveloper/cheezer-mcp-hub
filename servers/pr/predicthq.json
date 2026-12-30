@@ -1,0 +1,12 @@
+{
+  "name": "PredictHQ",
+  "description": "See which events near your shops, hotels or restaurants will bring more or fewer customers.",
+  "publisher": "PredictHQ",
+  "website": "https://predicthq.com/",
+  "url": "https://mcp.predicthq.com/v1/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e-commerce, ecommerce, online store. travel, booking, trips"
+}

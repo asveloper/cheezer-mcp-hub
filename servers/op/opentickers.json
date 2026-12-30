@@ -1,0 +1,21 @@
+{
+  "name": "OpenTickers",
+  "description": "Central bank exchange rates and financial indicators via the OpenTickers API.",
+  "publisher": "OpenTickers",
+  "website": "https://opentickers.com/",
+  "repository": "https://github.com/OpenTickers/opentickers-mcp",
+  "url": "https://mcp.opentickers.com/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "opentickers_api_key",
+      "label": "Open Tickers API Key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

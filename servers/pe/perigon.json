@@ -1,0 +1,13 @@
+{
+  "name": "Perigon",
+  "description": "Search the news and the firms, journalists and events in it through Perigon.",
+  "publisher": "Perigon",
+  "website": "https://perigon.io/",
+  "repository": "https://github.com/goperigon/perigon-mcp-server",
+  "url": "https://mcp.perigon.io/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Perigon. Official Perigon news API: articles, stories, companies, journalists, monitors, and stats."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SmithGuard",
+  "description": "Check public software packages for known gaps and malware and read security bulletins.",
+  "publisher": "SmithGuard",
+  "website": "https://smithguard.io/",
+  "url": "https://api.smithguard.io/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Manusights",
+  "description": "Check if references exist or were retracted, look up journal AI policies, and preview manuscripts.",
+  "publisher": "Manusights",
+  "website": "https://manusights.com/",
+  "repository": "https://github.com/Manusights/manusights-mcp",
+  "url": "https://manusights.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": ["check_references", "get_journal_ai_policy"]
+}

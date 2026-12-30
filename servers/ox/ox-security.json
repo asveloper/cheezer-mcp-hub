@@ -1,0 +1,11 @@
+{
+  "name": "OX Security",
+  "description": "Look into security issues, software parts and pipelines of your apps in OX Security.",
+  "publisher": "OX Security",
+  "website": "https://ox.security/",
+  "url": "https://mcp.app.ox.security/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

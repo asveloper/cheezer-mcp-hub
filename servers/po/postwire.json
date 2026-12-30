@@ -1,0 +1,11 @@
+{
+  "name": "PostWire",
+  "description": "Writes a native post per network from one idea and publishes it: TikTok, Instagram, YouTube & more.",
+  "publisher": "Perufitlife",
+  "website": "https://postwire.io/",
+  "repository": "https://github.com/Perufitlife/postwire-mcp",
+  "url": "https://postwire.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

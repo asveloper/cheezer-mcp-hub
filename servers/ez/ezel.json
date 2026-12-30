@@ -1,0 +1,12 @@
+{
+  "name": "Ezel",
+  "description": "Search U.S. case law and ask legal questions on your documents with Ezel.",
+  "publisher": "Ezel",
+  "website": "https://ezel.ai/",
+  "url": "https://app.ezel.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Search U.S. case law, fetch opinions, and ask matter-aware legal questions over your documents."
+}

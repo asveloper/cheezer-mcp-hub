@@ -1,0 +1,11 @@
+{
+  "name": "OneIQ",
+  "description": "Ask about the servers and storage in your company's data centers with OneIQ. It only reads.",
+  "publisher": "OneIQ",
+  "website": "https://oneiq.com/",
+  "url": "https://mcp.oneiq.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OneIQ. Infrastructure context for any AI: VMware, Nutanix, Kubernetes and cloud. Read-only, off production."
+}

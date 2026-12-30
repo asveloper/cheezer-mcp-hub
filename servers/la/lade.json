@@ -1,0 +1,10 @@
+{
+  "name": "LADE",
+  "description": "Look after the charging stations for electric cars of your company in LADE, from Germany.",
+  "publisher": "LADE",
+  "website": "https://lade.de/",
+  "url": "https://mcp.lade.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

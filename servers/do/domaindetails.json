@@ -1,0 +1,11 @@
+{
+  "name": "DomainDetails",
+  "description": "Domain lookup (RDAP/WHOIS), name ideas, bulk availability, pricing, aftermarket listings and DNS.",
+  "publisher": "simplebytes-com",
+  "website": "https://domaindetails.com/",
+  "repository": "https://github.com/simplebytes-com/domaindetails-mcp",
+  "url": "https://mcp.domaindetails.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1
+}

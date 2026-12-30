@@ -1,0 +1,12 @@
+{
+  "name": "Niche",
+  "description": "Read short briefings on the field you follow, with news and their sources, from Niche.",
+  "publisher": "Niche",
+  "website": "https://nicheangle.com/",
+  "repository": "https://github.com/sailquery/niche-mcp",
+  "url": "https://api.nicheangle.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Niche: Your niche, followed for you. Read niche briefings, research news, and explore sourced story angles with your assistant."
+}

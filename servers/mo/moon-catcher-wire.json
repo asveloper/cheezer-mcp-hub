@@ -1,0 +1,11 @@
+{
+  "name": "Moon Catcher Wire",
+  "description": "Read crypto news ranked by how much it moves the market, and search it by topic.",
+  "publisher": "Moon Catcher Wire",
+  "website": "https://www.mooncatcherwire.com/agents/",
+  "url": "https://mooncatcherwire.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Mooncatcher Wire. Free crypto news for agents: top stories by market impact, search, topics, AI digest."
+}

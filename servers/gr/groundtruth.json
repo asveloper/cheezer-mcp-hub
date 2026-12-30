@@ -1,0 +1,11 @@
+{
+  "name": "GroundTruth",
+  "description": "Look up polluted sites, drinking water and internet access near a place in the U.S.",
+  "publisher": "AgentLookups",
+  "website": "https://env.agentlookups.ai/",
+  "url": "https://env.agentlookups.ai/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GroundTruth - Environmental Records. Federal environmental records near any US location, with dates and provenance; never a safety score."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Santiment",
+  "description": "Follow the mood, trends and on-chain data of crypto markets with Santiment.",
+  "publisher": "Santiment",
+  "website": "https://academy.santiment.net/",
+  "url": "https://api.santiment.net/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Santiment. Crypto market intelligence: social sentiment, on-chain, trending narratives & analyst insights."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Synthesize Bio",
+  "description": "Generate and compare simulated human gene expression data for drug research.",
+  "publisher": "Synthesize Bio",
+  "website": "https://www.synthesize.bio/",
+  "url": "https://app.synthesize.bio/api/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

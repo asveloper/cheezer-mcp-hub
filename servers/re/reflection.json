@@ -1,0 +1,11 @@
+{
+  "name": "Reflection",
+  "description": "Read and write entries in your private journal in the app Reflection.",
+  "publisher": "Reflection",
+  "website": "https://reflection.app/",
+  "url": "https://mcp.reflection.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Callstay",
+  "description": "Search hotels worldwide with live prices of their rooms on Callstay.",
+  "publisher": "Callstay",
+  "website": "https://callstay.com/",
+  "url": "https://callstay.com/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Callstay Hotels. Live hotel rates worldwide: search stays, property detail, all-in room prices, human phone desk.. travel, booking, trips"
+}

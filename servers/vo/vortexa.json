@@ -1,0 +1,11 @@
+{
+  "name": "Vortexa",
+  "description": "Follow oil and gas cargoes and tankers around the world in the data of Vortexa.",
+  "publisher": "Vortexa",
+  "website": "https://vortexa.com/",
+  "url": "https://mcp.vortexa.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

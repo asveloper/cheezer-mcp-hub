@@ -1,0 +1,12 @@
+{
+  "name": "Recharge",
+  "description": "Ask about the subscriptions, revenue and customers of your store in Recharge. It only reads.",
+  "publisher": "Recharge",
+  "website": "https://support.getrecharge.com/",
+  "url": "https://mcp.rechargeapps.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Recharge Merchant MCP. Read-only Recharge store analytics: metrics, dimensions, and governed queries in plain language.. e-commerce, ecommerce, online store"
+}

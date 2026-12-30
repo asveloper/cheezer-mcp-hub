@@ -1,0 +1,10 @@
+{
+  "name": "MyChatBot",
+  "description": "Build and run an agent that answers customers and sells for your business.",
+  "publisher": "MyChatBot",
+  "website": "https://mychatbot.app/",
+  "url": "https://connector.mychatbot.app/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

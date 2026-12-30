@@ -1,0 +1,11 @@
+{
+  "name": "Flowtly",
+  "description": "Look after projects, hours, contracts and invoices of your company in Flowtly.",
+  "publisher": "Flowtly",
+  "website": "https://mcp.flowtly.eu/docs",
+  "url": "https://mcp.flowtly.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Connect MCP clients to Flowtly: read your data and take a curated set of actions."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OpenJobs",
+  "description": "Search open jobs from company career pages, match them to you and check a job offer.",
+  "publisher": "newopenjob.com",
+  "website": "https://newopenjob.com/",
+  "url": "https://newopenjob.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OpenJobs. Search open jobs read directly from company careers pages. Free, read-only, no auth."
+}

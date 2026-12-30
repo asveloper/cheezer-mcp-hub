@@ -1,0 +1,13 @@
+{
+  "name": "MarketCheck AI Desk",
+  "description": "Find out what a used car is worth and get a report on its market. Paid by report.",
+  "publisher": "MarketCheck",
+  "website": "https://ai.marketcheck.com/",
+  "repository": "https://github.com/MarketcheckHub/marketcheck-ai-reports",
+  "url": "https://ai.marketcheck.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MarketCheck AI Desk. Vehicle valuations and market reports in Claude or ChatGPT. Pay per report, no subscription."
+}

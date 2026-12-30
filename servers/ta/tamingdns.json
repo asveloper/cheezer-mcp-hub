@@ -1,0 +1,12 @@
+{
+  "name": "TamingDNS",
+  "description": "Check whether the email settings of your domain are right and find out why a message came back.",
+  "publisher": "TamingDNS",
+  "website": "https://tamingdns.com/",
+  "repository": "https://github.com/PaulOgier/tamingdns-mcp",
+  "url": "https://tamingdns.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TamingDNS. Check SPF, DKIM, DMARC, MX, MTA-STS, TLS-RPT, BIMI, DANE, DNSSEC and TXT; read headers and bounces."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dravr",
+  "description": "See an athlete's training, recovery and plan in Dravr, an app for sports coaches.",
+  "publisher": "Dravr",
+  "website": "https://dravr.ai/",
+  "url": "https://mcp.dravr.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Dravr. An athlete's training, recovery and plan data from Dravr, read with their consent."
+}

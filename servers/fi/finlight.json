@@ -1,0 +1,11 @@
+{
+  "name": "finlight",
+  "description": "Search news on companies and markets by share, exchange or event with finlight.",
+  "publisher": "finlight",
+  "website": "https://finlight.me/",
+  "url": "https://mcp.finlight.me/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "finlight Financial News. Real-time financial news for AI agents: search by ticker and source, with sentiment and entities."
+}

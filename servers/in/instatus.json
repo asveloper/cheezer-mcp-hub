@@ -1,0 +1,12 @@
+{
+  "name": "Instatus",
+  "description": "Run status pages, incidents, monitors and on-call plans in Instatus.",
+  "publisher": "Instatus",
+  "website": "https://instatus.com/",
+  "url": "https://mcp.instatus.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Instatus. Status pages, incidents, monitors, uptime, maintenance and on-call on Instatus.. monitoring, observability"
+}

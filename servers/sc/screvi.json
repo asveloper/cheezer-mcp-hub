@@ -1,0 +1,11 @@
+{
+  "name": "Screvi",
+  "description": "Find the lines you marked, the articles you saved and your notes in Screvi, and sort them.",
+  "publisher": "Screvi",
+  "website": "https://screvi.com/",
+  "url": "https://api.screvi.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Screvi. Search and organize your reading library of highlights, saved articles, notes and tags."
+}

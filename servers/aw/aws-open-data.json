@@ -1,0 +1,79 @@
+{
+  "name": "AWS Open Data",
+  "description": "Find public data sets in Amazon's registry of open data, see what is in them and look at samples.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.roda-mcp-server",
+      "version": "0.1.9",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.roda-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 103432192
+  },
+  "tools": [
+    {
+      "name": "search_datasets",
+      "title": "Search Datasets",
+      "description": "Search RODA datasets by keyword with optional filters. Combines free-text search with structured filtering. Use the query parameter for general searches, and add filters to narrow results."
+    },
+    {
+      "name": "list_datasets",
+      "title": "List Datasets",
+      "description": "List RODA datasets with optional tag filtering."
+    },
+    {
+      "name": "get_dataset_details",
+      "title": "Get Dataset Details",
+      "description": "Get detailed information about a specific dataset."
+    },
+    {
+      "name": "discover_by_organization",
+      "title": "Discover By Organization",
+      "description": "Discover datasets managed by a specific organization."
+    },
+    {
+      "name": "discover_by_license",
+      "title": "Discover By License",
+      "description": "Discover datasets by license type."
+    },
+    {
+      "name": "find_related_datasets",
+      "title": "Find Related Datasets",
+      "description": "Find datasets related to a specific dataset based on shared tags."
+    },
+    {
+      "name": "get_knowledge_base_stats",
+      "title": "Get Knowledge Base Stats",
+      "description": "Get statistics about the RODA knowledge base."
+    },
+    {
+      "name": "preview_dataset",
+      "title": "Preview Dataset",
+      "description": "Show the S3 bucket structure for a public dataset (no AWS account required). Returns up to 10 objects from the dataset's S3 bucket (in S3's default lexicographic key order). Note: these are NOT…"
+    },
+    {
+      "name": "sample_dataset",
+      "title": "Sample Dataset",
+      "description": "Read a sample of a specific file from a public dataset's S3 bucket. Downloads up to 100KB of raw bytes using anonymous access (no AWS account required). For text files, the displayed content is…"
+    },
+    {
+      "name": "search_stac_endpoints",
+      "title": "Search Stac Endpoints",
+      "description": "Search for STAC (SpatioTemporal Asset Catalog) endpoints across all datasets. Scans dataset Resources (Explore links, descriptions), DataAtWork (Tools & Applications, Tutorials), and Tags to find…"
+    }
+  ]
+}

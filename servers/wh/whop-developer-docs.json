@@ -1,0 +1,11 @@
+{
+  "name": "Whop Developer Docs",
+  "description": "Look up how to take payments, pay people out and embed chats with the API of Whop.",
+  "publisher": "Whop",
+  "website": "https://whop.com/",
+  "url": "https://docs.whop.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

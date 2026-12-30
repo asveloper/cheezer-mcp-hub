@@ -1,0 +1,11 @@
+{
+  "name": "ArbitrageOne",
+  "description": "See the purchases, stock and returns of your Amazon shop in ArbitrageOne. It only reads.",
+  "publisher": "ArbitrageOne",
+  "website": "https://arbitrageone.de/",
+  "url": "https://mcp.arbitrageone.de/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

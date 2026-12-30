@@ -1,0 +1,11 @@
+{
+  "name": "Doma",
+  "description": "Look up internet domains, their prices and DNS records and trade them as tokens on Doma.",
+  "publisher": "Doma",
+  "website": "https://doma.xyz/",
+  "url": "https://mcp.doma.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

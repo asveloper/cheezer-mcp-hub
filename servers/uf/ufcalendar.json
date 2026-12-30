@@ -1,0 +1,12 @@
+{
+  "name": "UFCalendar",
+  "description": "Look up MMA fights: events, results, stats and rankings of the UFC and others.",
+  "publisher": "UFCalendar",
+  "website": "https://www.ufcalendar.com/developers/agents",
+  "repository": "https://github.com/UFCalendar/fight-api-skill",
+  "url": "https://api.ufcalendar.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "UFCalendar Fight API — MMA MCP server. MMA MCP: UFC, PFL, BKFC, RIZIN, OKTAGON results, stats, rankings, scorecards. Free plan, no card."
+}

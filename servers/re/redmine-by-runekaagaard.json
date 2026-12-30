@@ -1,0 +1,59 @@
+{
+  "name": "Redmine by runekaagaard",
+  "description": "Read and change the issues, projects, wiki pages and hours of a Redmine.",
+  "publisher": "runekaagaard",
+  "repository": "https://github.com/runekaagaard/mcp-redmine",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "redmine_url",
+      "label": "Address of your Redmine",
+      "hint": "Such as https://redmine.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "REDMINE_URL"
+    },
+    {
+      "id": "redmine_api_key",
+      "label": "Redmine API key",
+      "hint": "In Redmine under My account, API access key.",
+      "secret": true,
+      "in": "env",
+      "variable": "REDMINE_API_KEY"
+    }
+  ],
+  "stars": 264,
+  "excludeTools": ["redmine_upload", "redmine_download"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-redmine",
+      "version": "2026.10.15.204909",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-redmine",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 50663424
+  },
+  "tools": [
+    {
+      "name": "redmine_request",
+      "description": "Make a request to the Redmine API Args: path: API endpoint path (e.g. '/issues.json') method: HTTP method to use (default: 'get') data: Dictionary for request body (for POST/PUT) params: Dictionary…"
+    },
+    {
+      "name": "redmine_paths_list",
+      "description": "Return a list of available API paths from OpenAPI spec Retrieves all endpoint paths defined in the Redmine OpenAPI specification. Remember that you can use the redmine_paths_info tool to get the full…"
+    },
+    {
+      "name": "redmine_paths_info",
+      "description": "Get full path information for given path templates Args: path_templates: List of path templates (e.g. ['/issues.json', '/projects.json']) Returns: str: YAML string containing API specifications for…"
+    },
+    {
+      "name": "redmine_attachment_image",
+      "description": "Fetch an image attachment (e.g. an inline screenshot like !screenshot.png!) and return it as viewable image content. Use redmine_request on '/issues/{id}.json' with params {'include': 'attachments'}…"
+    }
+  ]
+}

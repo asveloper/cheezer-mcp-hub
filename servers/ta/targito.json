@@ -1,0 +1,10 @@
+{
+  "name": "Targito",
+  "description": "Look up your customers and the campaigns you send them in Targito, used by Czech shops.",
+  "publisher": "Targito",
+  "website": "https://targito.com/",
+  "url": "https://mcp.targito.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

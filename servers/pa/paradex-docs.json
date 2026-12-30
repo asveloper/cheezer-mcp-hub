@@ -1,0 +1,10 @@
+{
+  "name": "Paradex Docs",
+  "description": "Look up how to trade perpetual contracts and options on the exchange Paradex.",
+  "publisher": "Paradex",
+  "website": "https://paradex.trade/",
+  "url": "https://docs.paradex.trade/_mcp/server",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

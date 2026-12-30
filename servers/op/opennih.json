@@ -1,0 +1,11 @@
+{
+  "name": "OpenNIH",
+  "description": "Search U.S. medical research grants of the NIH since 1985 and compare institutions and topics.",
+  "publisher": "OpenNIH",
+  "website": "https://opennih.org/",
+  "url": "https://mcp.opennih.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Entity-resolved NIH grant corpus (FY1985-2026) via 14 read-only, provenance-carrying MCP tools.. medicine, healthcare"
+}

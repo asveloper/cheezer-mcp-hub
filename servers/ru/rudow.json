@@ -1,0 +1,12 @@
+{
+  "name": "Rudow",
+  "description": "Search the logs, metrics and incidents of your app in Rudow by asking in plain words.",
+  "publisher": "Rudow",
+  "website": "https://rudow.ai/",
+  "repository": "https://github.com/prenzio/rudow-mcp-server",
+  "url": "https://mcp.rudow.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rudow. Query your app's logs, metrics and incidents, and set Rudow up, from your AI assistant.. monitoring, observability"
+}

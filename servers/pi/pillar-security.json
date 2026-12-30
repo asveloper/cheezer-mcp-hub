@@ -1,0 +1,11 @@
+{
+  "name": "Pillar Security",
+  "description": "Find and secure the language models and bots your company uses with Pillar Security.",
+  "publisher": "Pillar Security",
+  "website": "https://pillar.security/",
+  "url": "https://mcp.pillar.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

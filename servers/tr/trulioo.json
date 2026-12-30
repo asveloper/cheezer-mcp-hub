@@ -1,0 +1,11 @@
+{
+  "name": "Trulioo",
+  "description": "Check the identity of people and companies in many countries with Trulioo.",
+  "publisher": "Trulioo",
+  "website": "https://trulioo.com/",
+  "url": "https://mcp.trulioo.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

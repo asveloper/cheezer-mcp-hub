@@ -1,0 +1,11 @@
+{
+  "name": "Qex",
+  "description": "Create QR codes whose link you can change after printing, and read their scan analytics.",
+  "publisher": "BiciP",
+  "website": "https://qexqr.com/ai",
+  "repository": "https://github.com/BiciP/qex-gemini-extension",
+  "url": "https://qexqr.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

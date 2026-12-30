@@ -1,0 +1,12 @@
+{
+  "name": "Helio.AI",
+  "description": "See the applicants and open jobs of your company in Helio. It only reads.",
+  "publisher": "Helio.AI",
+  "website": "https://helio-ai.com/",
+  "url": "https://mcp.helio-ai.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "recruiting, hiring, careers"
+}

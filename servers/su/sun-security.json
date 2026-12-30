@@ -1,0 +1,10 @@
+{
+  "name": "Sun Security",
+  "description": "See what the automated assistants in your company do and keep them to their task in Sun Security.",
+  "publisher": "Sun Security",
+  "website": "https://sun.security/",
+  "url": "https://mcp.sun.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

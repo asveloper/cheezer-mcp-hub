@@ -1,0 +1,12 @@
+{
+  "name": "Staygreen",
+  "description": "Know when your app goes down and show its users what is going on with a status page.",
+  "publisher": "Staygreen",
+  "website": "https://staygreen.io/",
+  "repository": "https://github.com/phuryn/staygreen",
+  "url": "https://staygreen.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Staygreen. Uptime monitoring and status pages for the apps you build: status, incidents, setup.. monitoring, observability"
+}

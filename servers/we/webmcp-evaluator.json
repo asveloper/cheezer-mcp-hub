@@ -1,0 +1,11 @@
+{
+  "name": "WebMCP Evaluator",
+  "description": "Check how ready a public web page is for AI agents and get a list of fixes.",
+  "publisher": "Sun Business Group",
+  "website": "https://www.sunbusinessgroup.com/",
+  "url": "https://mcp.webmcp-eval.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WebMCP Eval. Evaluate one public URL for WebMCP readiness: intent, tools observed, recommended, do-not-expose."
+}

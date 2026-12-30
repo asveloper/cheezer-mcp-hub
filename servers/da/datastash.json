@@ -1,0 +1,10 @@
+{
+  "name": "Datastash",
+  "description": "Keeps your leads, lists and results in one place for your AI. Saves only when you ask, or automatically after you type \"sync datastash\". Tells you every time it saves, and deletes on request. Exports to Excel or Google Sheets in one step.",
+  "publisher": "xlsx-for-ai-dev",
+  "repository": "https://github.com/xlsx-for-ai-dev/datastash-plugin",
+  "url": "https://getdatastash.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

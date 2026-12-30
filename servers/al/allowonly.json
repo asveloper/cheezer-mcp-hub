@@ -1,0 +1,11 @@
+{
+  "name": "AllowOnly",
+  "description": "Connect your apps to AI with granular access permissions and privacy filters.",
+  "publisher": "subhahu2",
+  "website": "https://www.allowonly.com/connect",
+  "repository": "https://github.com/subhahu2/allowonly-plugin",
+  "url": "https://www.allowonly.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

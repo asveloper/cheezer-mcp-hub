@@ -1,0 +1,11 @@
+{
+  "name": "StateLode",
+  "description": "One board. Every agent. Coding agents search, claim and hand off shared tasks.",
+  "publisher": "StateLode",
+  "website": "https://statelode.dev/",
+  "repository": "https://github.com/Statelode/statelode-bridge",
+  "url": "https://api.statelode.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

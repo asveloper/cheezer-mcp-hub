@@ -1,0 +1,11 @@
+{
+  "name": "SafeToCall",
+  "description": "Honeypot, rug pull, proxy upgrade and timelock check of an EVM token or contract before a send.",
+  "publisher": "AvrahamAdvisory",
+  "website": "https://safetocall.xyz/",
+  "repository": "https://github.com/AvrahamAdvisory/safetocall-mcp",
+  "url": "https://safetocall.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 0
+}

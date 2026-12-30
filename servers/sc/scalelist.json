@@ -1,0 +1,13 @@
+{
+  "name": "Scalelist",
+  "description": "Get the checked work emails and mobile numbers of business contacts from Scalelist.",
+  "publisher": "Scalelist",
+  "website": "https://scalelist.com/",
+  "repository": "https://github.com/Scalelist-Dev/scalelist-mcp-server",
+  "url": "https://mcp.scalelist.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Scalelist. Find B2B leads with verified work emails and mobile numbers from your AI assistant."
+}

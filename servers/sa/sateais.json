@@ -1,0 +1,12 @@
+{
+  "name": "SateAIs",
+  "description": "Find ships, oil slicks and changed buildings in radar pictures taken from space.",
+  "publisher": "Space Shift",
+  "website": "https://docs.spcsft.com/",
+  "url": "https://mcp.spcsft.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SateAIs. Satellite SAR analysis: ship, oil slick, building change, and time-series change detection"
+}

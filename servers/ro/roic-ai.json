@@ -1,0 +1,12 @@
+{
+  "name": "ROIC.AI",
+  "description": "Get statements, ratios, prices and earnings calls of public companies from ROIC.AI.",
+  "publisher": "ROIC.AI",
+  "website": "https://roic.ai/",
+  "url": "https://mcp.roic.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "ROIC.AI Financial Data. ROIC.AI financial data: statements, ratios, prices, and earnings transcripts for public companies."
+}

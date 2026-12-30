@@ -1,0 +1,11 @@
+{
+  "name": "GREEN-API for WhatsApp Business",
+  "description": "Send and answer messages through the official WhatsApp Business service with GREEN-API.",
+  "publisher": "GREEN-API",
+  "website": "https://green-api.com/",
+  "url": "https://mcp-waba.green-api.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

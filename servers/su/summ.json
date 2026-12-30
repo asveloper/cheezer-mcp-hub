@@ -1,0 +1,12 @@
+{
+  "name": "Summ",
+  "description": "Review crypto transactions, fix gaps and check tax reports in Summ.",
+  "publisher": "Summ",
+  "website": "https://summ.com/",
+  "url": "https://mcp.summ.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Summ. Crypto tax software for every wallet and exchange: reconcile transactions and see your tax position."
+}

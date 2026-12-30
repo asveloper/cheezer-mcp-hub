@@ -1,0 +1,11 @@
+{
+  "name": "6sense",
+  "description": "Look up in 6sense which companies show interest in what you sell.",
+  "publisher": "6sense",
+  "website": "https://6sense.com/",
+  "url": "https://api.6sense.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

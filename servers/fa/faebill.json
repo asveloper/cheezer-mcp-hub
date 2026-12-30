@@ -1,0 +1,11 @@
+{
+  "name": "FaeBill",
+  "description": "Check, read and write German e-invoices (ZUGFeRD and XRechnung) with FaeBill.",
+  "publisher": "FaeBill",
+  "website": "https://faebill.com/",
+  "url": "https://mcp.faebill.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FaeBill E-Rechnung. Validate, read and explain ZUGFeRD/XRechnung e-invoices; issue invoices via a FaeBill account."
+}

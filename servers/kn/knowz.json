@@ -1,0 +1,10 @@
+{
+  "name": "Knowz",
+  "description": "Search, ask, browse, and save to your Knowz knowledge vaults.",
+  "publisher": "Knowz",
+  "repository": "https://github.com/knowz-io/gemini-knowz-extension",
+  "url": "https://mcp.knowz.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

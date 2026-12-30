@@ -1,0 +1,12 @@
+{
+  "name": "1099Policy",
+  "description": "Check the insurance of the contractors you work with in the U.S. and get prices for new cover.",
+  "publisher": "1099Policy",
+  "website": "https://www.1099policy.com/",
+  "repository": "https://github.com/1099policy/mcp-server",
+  "url": "https://mcp.1099policy.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "1099Policy. Verify, quote and track contractor insurance in your 1099Policy account."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "LeakRadar",
+  "description": "Check whether accounts of your company appear in leaked data, at LeakRadar.",
+  "publisher": "LeakRadar",
+  "website": "https://leakradar.io/",
+  "url": "https://mcp.leakradar.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

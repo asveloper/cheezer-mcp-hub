@@ -1,0 +1,10 @@
+{
+  "name": "Wakeport",
+  "description": "Inspect connected Wakeport account status, notification events, and auth challenge metadata. Built by Moosh Works (.",
+  "publisher": "mooshee",
+  "repository": "https://github.com/mooshee/wakeport-mcp",
+  "url": "https://mcp.wakeport.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

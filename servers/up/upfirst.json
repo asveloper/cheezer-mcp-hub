@@ -1,0 +1,10 @@
+{
+  "name": "Upfirst",
+  "description": "Run your Upfirst AI receptionist. Review calls and transcripts, and update greetings, knowledge, skills, and custom actions.",
+  "publisher": "Upfirst",
+  "repository": "https://github.com/upfirst/upfirst-mcp",
+  "url": "https://mcp.upfirst.ai",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

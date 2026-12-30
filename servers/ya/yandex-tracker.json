@@ -1,0 +1,42 @@
+{
+  "name": "Yandex Tracker",
+  "description": "Find, create and update tasks and read their comments and history in Yandex Tracker.",
+  "publisher": "Yandex",
+  "website": "https://yandex.net/",
+  "url": "https://mcp.tracker.yandex.net/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "token",
+      "label": "Yandex OAuth token",
+      "hint": "Made on oauth.yandex.ru for an app that may read or change Tracker.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "OAuth {value}"
+    },
+    {
+      "id": "org_id",
+      "label": "Organization ID (Yandex 360)",
+      "hint": "In Tracker under Administration, Organizations. For a card named Yandex 360 for Business.",
+      "secret": false,
+      "optional": true,
+      "in": "header",
+      "header": "X-Org-ID",
+      "template": "{value}"
+    },
+    {
+      "id": "cloud_org_id",
+      "label": "Organization ID (Yandex Cloud)",
+      "hint": "The same place, for a card named Yandex Cloud Organization. Fill in only one of the two IDs.",
+      "secret": false,
+      "optional": true,
+      "in": "header",
+      "header": "X-Cloud-Org-ID",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

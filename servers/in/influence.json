@@ -1,0 +1,23 @@
+{
+  "name": "Influence",
+  "description": "Plan social campaigns, draft and review posts, schedule approved publishing, and read Insights.",
+  "publisher": "influence-so",
+  "website": "https://influence.so/",
+  "repository": "https://github.com/influence-so/influence-mcp",
+  "url": "https://influence.so/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "influence_mcp_token",
+      "label": "Influence API key",
+      "hint": "Create an expiring scoped key in Influence Settings → Developer, with only the permissions needed for your workflow.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

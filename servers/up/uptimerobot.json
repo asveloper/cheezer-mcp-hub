@@ -1,0 +1,13 @@
+{
+  "name": "UptimeRobot",
+  "description": "Watch websites, APIs and servers, look into incidents and read uptime figures in UptimeRobot.",
+  "publisher": "UptimeRobot",
+  "website": "https://uptimerobot.com/",
+  "repository": "https://github.com/uptimerobot/ai",
+  "url": "https://mcp.uptimerobot.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "UptimeRobot. Monitor websites, APIs, and servers: create monitors, triage incidents, and query uptime stats.. monitoring, observability"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Startwave",
+  "description": "Find people and companies, write the emails, launch campaigns and read the replies from your tool.",
+  "publisher": "Startwave",
+  "website": "https://startwave.io/products/tools/",
+  "repository": "https://github.com/startwave/startwave-plugin",
+  "url": "https://api.startwave.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

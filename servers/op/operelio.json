@@ -1,0 +1,11 @@
+{
+  "name": "Operelio",
+  "description": "AI RevOps agent: clean, route and push leads into HubSpot, Salesforce and Pipedrive.",
+  "publisher": "Operelio",
+  "website": "https://operelio.com/",
+  "repository": "https://github.com/Operelio/operelio-mcp",
+  "url": "https://operelio.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

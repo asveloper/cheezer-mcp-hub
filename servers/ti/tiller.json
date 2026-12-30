@@ -1,0 +1,11 @@
+{
+  "name": "Tiller",
+  "description": "Ask about the bank transactions, balances and budgets in your Tiller spreadsheet.",
+  "publisher": "Tiller",
+  "website": "https://tiller.com/",
+  "url": "https://ai-tools.tillermoney.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

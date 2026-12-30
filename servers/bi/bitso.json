@@ -1,0 +1,11 @@
+{
+  "name": "Bitso",
+  "description": "See your balances and orders at Bitso, a crypto exchange in Latin America.",
+  "publisher": "Bitso",
+  "website": "https://bitso.com/",
+  "url": "https://mcp.bitso.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

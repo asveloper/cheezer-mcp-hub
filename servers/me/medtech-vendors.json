@@ -1,0 +1,11 @@
+{
+  "name": "Medtech Vendors",
+  "description": "Find companies that design, test or build medical devices on Medtech Vendors.",
+  "publisher": "Medtech Vendors",
+  "website": "https://medtechvendors.com/",
+  "url": "https://mcp.medtechvendors.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

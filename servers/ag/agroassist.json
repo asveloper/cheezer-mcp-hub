@@ -1,0 +1,10 @@
+{
+  "name": "AgroAssist",
+  "description": "Work with the data of your farm on the platform AgroAssist from Russia.",
+  "publisher": "AgroAssist",
+  "website": "https://agroassist.ru/",
+  "url": "https://mcp.agroassist.ru/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

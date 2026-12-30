@@ -1,0 +1,10 @@
+{
+  "name": "SommelierX",
+  "description": "Find the wine that goes with a dish or a recipe, or the dish that goes with a wine.",
+  "publisher": "SommelierX",
+  "website": "https://sommelierx.com/",
+  "url": "https://api.sommelierx.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true
+}

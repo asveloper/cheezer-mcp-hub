@@ -1,0 +1,11 @@
+{
+  "name": "Wise",
+  "description": "See balances, payments and exchange rates in your Wise account. It cannot move your money.",
+  "publisher": "Wise",
+  "website": "https://wise.com/",
+  "url": "https://mcp.wise.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

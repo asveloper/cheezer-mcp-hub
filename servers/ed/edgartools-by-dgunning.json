@@ -1,0 +1,105 @@
+{
+  "name": "EdgarTools by dgunning",
+  "description": "Read what US companies file with the SEC: annual and quarterly reports, financial statements, insider trades and fund holdings.",
+  "publisher": "Dwight Gunning",
+  "repository": "https://github.com/dgunning/edgartools",
+  "category": "finance",
+  "signIn": ["none"],
+  "fields": [
+    {
+      "id": "edgar_identity",
+      "label": "Your name and email",
+      "hint": "The SEC asks every program for them, such as Jane Doe jane@example.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "EDGAR_IDENTITY"
+    }
+  ],
+  "stars": 3123,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "edgartools",
+      "version": "6.8.0",
+      "before": "2026-12-30T00:00:00.000Z",
+      "extras": ["ai"]
+    },
+    "command": "edgartools-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 393908224
+  },
+  "tools": [
+    {
+      "name": "edgar_company",
+      "description": "Use this as the starting point for any company-level question. Returns profile, financials, recent filings, and ownership data in one call. Control what's included with the 'include' parameter…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_search",
+      "description": "Use this to find companies by name or list filings by form type and company. This searches metadata (names, form types, dates) — not filing text content. For full-text content search, use…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_filing",
+      "description": "Use this to examine any SEC filing. Returns structured context: what the filing is, key data, and available next steps. If the filing has a typed data object (10-K, 10-Q, 8-K, Form 4, 13F, DEF 14A…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_read",
+      "description": "Use this to read the text content of specific sections from a filing. Extracts narrative content like risk factors, MD&A, business descriptions, financial tables, and event items. Use edgar_filing…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_compare",
+      "description": "Use this to compare companies side-by-side on financial metrics, or analyze an industry sector with automatic peer selection. Examples: - Compare companies: identifiers=[\"AAPL\", \"MSFT\", \"GOOGL\"]…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_ownership",
+      "description": "Use this for insider trading activity (Form 4) or institutional fund portfolios (13F). For companies, use analysis_type=\"insiders\". For funds/institutions, use analysis_type=\"fund_portfolio\" with the…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_monitor",
+      "description": "Use this to see what was just filed with the SEC. Returns the latest filings from today's live feed, updated every few minutes. Filter by form type to track specific events. Examples: - All latest…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_trends",
+      "description": "Use this for financial trend analysis over time. Returns XBRL-sourced time series with growth rates for revenue, income, EPS, and other metrics across multiple periods. Examples: - Revenue trend…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_screen",
+      "description": "Use this to discover or screen companies by industry, exchange, or state. Returns matching companies from SEC reference data — instant results, no API calls. Combine filters to narrow results…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_text_search",
+      "description": "Use this to find filings that mention specific topics, products, risks, or events. Searches the actual text content of all SEC filings via EDGAR's full-text search index (EFTS). Different from…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_fund",
+      "description": "Use this for mutual fund, ETF, BDC, and money market fund analysis. Supports fund lookup, portfolio holdings, money market yields, and BDC investments. Actions: lookup (find fund by ticker/CIK)…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_proxy",
+      "description": "Use this for CEO compensation, executive pay, and corporate governance questions. Extracts compensation tables, pay-vs-performance metrics, and governance data from DEF 14A proxy statements…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_notes",
+      "description": "Drill into the notes and disclosures behind financial statement numbers. Use this when you need to explain WHY a number is what it is — debt terms, revenue recognition policies, lease schedules…",
+      "readOnly": true
+    },
+    {
+      "name": "edgar_breakdown",
+      "description": "Break down revenue in the latest 10-K by segment, geography, product or industry. Returns all years in that filing by default, with row roles and reconciliation to consolidated revenue for each year…",
+      "readOnly": true
+    }
+  ]
+}

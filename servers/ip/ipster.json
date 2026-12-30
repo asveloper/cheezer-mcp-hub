@@ -1,0 +1,10 @@
+{
+  "name": "Ipster",
+  "description": "See the calls your phone assistant took in Ipster, from the Netherlands. It only reads.",
+  "publisher": "Ipster",
+  "website": "https://ipster.ai/",
+  "url": "https://mcp.ipster.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

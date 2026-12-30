@@ -1,0 +1,12 @@
+{
+  "name": "Freedom Travel",
+  "description": "Search and book flights, hotels, package tours and train tickets in Kazakhstan.",
+  "publisher": "Freedom Travel",
+  "website": "https://api.freedom-travel.kz/",
+  "url": "https://api.freedom-travel.kz/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Freedom Travel. Search and book flights, hotels, package tours and train tickets in Kazakhstan, right in the chat.. travel, booking, trips"
+}

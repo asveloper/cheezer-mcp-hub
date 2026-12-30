@@ -1,0 +1,12 @@
+{
+  "name": "GeneBe",
+  "description": "Look up human genetic variants, their effects and how they are classed. For research only.",
+  "publisher": "GeneBe",
+  "website": "https://genebe.net/",
+  "repository": "https://github.com/genebe-net/genebe-mcp",
+  "url": "https://mcp.genebe.net/v1/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GeneBe. Annotate and classify human genetic variants with GeneBe (ACMG, gnomAD, ClinVar). Research use only."
+}

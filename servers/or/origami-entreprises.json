@@ -1,0 +1,11 @@
+{
+  "name": "Origami Entreprises",
+  "description": "Look up 28 million French companies, their leaders, accounts and notices in Origami.",
+  "publisher": "Origami Entreprises",
+  "website": "https://origami-entreprises.fr/",
+  "url": "https://mcp.origami-entreprises.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Origami Entreprises. French company data: financials, dirigeants, BODACC, INPI filings, PEP checks, alerts."
+}

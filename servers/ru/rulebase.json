@@ -1,0 +1,11 @@
+{
+  "name": "Rulebase",
+  "description": "Look up talks with customers and how well they were handled, in Rulebase. It only reads.",
+  "publisher": "Rulebase",
+  "website": "https://rulebase.co/",
+  "url": "https://mcp.rulebase.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rulebase. CX ops: read conversations, calls and QA evaluations from Zendesk, Freshdesk, Five9 and more."
+}

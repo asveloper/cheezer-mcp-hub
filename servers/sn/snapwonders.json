@@ -1,0 +1,23 @@
+{
+  "name": "snapWONDERS",
+  "description": "Hide files in pictures, find hidden content, examine media files and convert them.",
+  "publisher": "snapWONDERS",
+  "website": "https://snapwonders.com/",
+  "url": "https://snapwonders.com/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "snapWONDERS API key",
+      "hint": "SnapWONDERS API key (free tier available; not required for the no-auth discovery tools: status, vaultify_get_started, snapwonders_get_started)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "snapWONDERS Vaultify. Hosted snapWONDERS MCP: hide files in images, reveal hidden content, analyse media, convert formats"
+}

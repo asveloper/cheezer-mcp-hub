@@ -1,0 +1,12 @@
+{
+  "name": "Thena",
+  "description": "Work with customer requests that reach your team by Slack, email and chat in Thena.",
+  "publisher": "Thena",
+  "website": "https://thena.ai/",
+  "url": "https://mcp.thena.ai/sse",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "helpdesk, help desk, customer support"
+}

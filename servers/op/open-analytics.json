@@ -1,0 +1,10 @@
+{
+  "name": "Open Analytics",
+  "description": "See who visits your website, where people leave and what brings in money, in Open Analytics.",
+  "publisher": "Open Analytics",
+  "website": "https://getopen.so/",
+  "url": "https://api.getopen.so/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

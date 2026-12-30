@@ -1,0 +1,645 @@
+{
+  "name": "Mailtrap",
+  "description": "Send mail through Mailtrap or into its test inbox, look at what arrived and manage templates and domains.",
+  "publisher": "Mailtrap",
+  "website": "https://mailtrap.io/",
+  "repository": "https://github.com/mailtrap/mailtrap-mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "mailtrap_api_token",
+      "label": "Mailtrap API token",
+      "hint": "At mailtrap.io under Settings, API Tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "MAILTRAP_API_TOKEN"
+    },
+    {
+      "id": "mailtrap_account_id",
+      "label": "Account ID",
+      "hint": "At mailtrap.io under Settings, Account.",
+      "secret": false,
+      "in": "env",
+      "variable": "MAILTRAP_ACCOUNT_ID"
+    },
+    {
+      "id": "default_from_email",
+      "label": "Sender address",
+      "hint": "At a domain Mailtrap has confirmed.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "DEFAULT_FROM_EMAIL"
+    },
+    {
+      "id": "mailtrap_sandbox_id",
+      "label": "Sandbox ID",
+      "hint": "Only for the test inbox, from its address.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "MAILTRAP_SANDBOX_ID"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 67,
+  "excludeTools": ["list-sub-accounts", "create-sub-account", "delete-sub-account"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "mcp-mailtrap",
+      "version": "0.14.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-mailtrap",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 36847616
+  },
+  "tools": [
+    {
+      "name": "send-email",
+      "description": "Send an email to your recipient email address using Mailtrap Email API. You can send emails to multiple recipients at once."
+    },
+    {
+      "name": "batch-send-transactional-email",
+      "description": "Send a batch of transactional emails in one Mailtrap API call. Shared fields go on base; per-recipient overrides go in requests[]. Each request must include to."
+    },
+    {
+      "name": "batch-send-bulk-email",
+      "description": "Send a batch of bulk emails (Mailtrap bulk-stream API) in one call. Shared fields go on base; per-recipient overrides go in requests[]. Each request must include at least one of to/cc/bcc."
+    },
+    {
+      "name": "create-template",
+      "description": "Create a new email template"
+    },
+    {
+      "name": "list-templates",
+      "description": "List the account's email templates with page-token pagination (token, per_page). Pages are offsets over the newest-first list, so after deleting templates list again from token 1 instead of…",
+      "readOnly": true
+    },
+    {
+      "name": "get-template",
+      "description": "Get a single email template by ID, including subject, category, and HTML/text body.",
+      "readOnly": true
+    },
+    {
+      "name": "update-template",
+      "description": "Update an existing email template"
+    },
+    {
+      "name": "delete-template",
+      "description": "Delete an existing email template"
+    },
+    {
+      "name": "send-sandbox-email",
+      "description": "Send an email in sandbox mode to a sandbox without delivering to your recipients"
+    },
+    {
+      "name": "batch-send-sandbox-email",
+      "description": "Send a batch of emails in sandbox mode to a sandbox in one Mailtrap API call. Shared fields go on base; per-recipient overrides go in requests[]. Requires sandbox_id or the MAILTRAP_SANDBOX_ID env…"
+    },
+    {
+      "name": "get-sandbox-messages",
+      "description": "Get list of messages from a sandbox",
+      "readOnly": true
+    },
+    {
+      "name": "show-sandbox-email-message",
+      "description": "Show sandbox email message details and content from a sandbox. Optionally include spam report (SpamAssassin score) and HTML analysis (client compatibility) for email testing workflows.",
+      "readOnly": true
+    },
+    {
+      "name": "list-sandbox-projects",
+      "description": "List all sandbox projects and their sandboxes in your Mailtrap account",
+      "readOnly": true
+    },
+    {
+      "name": "create-sandbox-project",
+      "description": "Create a new sandbox project to group sandboxes"
+    },
+    {
+      "name": "get-sandbox-project",
+      "description": "Get a sandbox project by ID, including its sandboxes and email counts",
+      "readOnly": true
+    },
+    {
+      "name": "update-sandbox-project",
+      "description": "Rename an existing sandbox project"
+    },
+    {
+      "name": "delete-sandbox-project",
+      "description": "Delete a sandbox project and all its sandboxes"
+    },
+    {
+      "name": "create-sandbox",
+      "description": "Create a new sandbox within a project. Returns SMTP credentials for the new sandbox."
+    },
+    {
+      "name": "get-sandbox",
+      "description": "Get sandbox details including SMTP credentials, email counts, and status",
+      "readOnly": true
+    },
+    {
+      "name": "update-sandbox",
+      "description": "Update a sandbox name or email username"
+    },
+    {
+      "name": "delete-sandbox",
+      "description": "Delete a sandbox and all its messages"
+    },
+    {
+      "name": "clean-sandbox",
+      "description": "Delete all messages from a sandbox without deleting the sandbox itself"
+    },
+    {
+      "name": "list-sandboxes",
+      "description": "List all sandboxes accessible to the API token across projects",
+      "readOnly": true
+    },
+    {
+      "name": "mark-sandbox-as-read",
+      "description": "Mark all messages in a sandbox as read"
+    },
+    {
+      "name": "reset-sandbox-credentials",
+      "description": "Reset the SMTP credentials for a sandbox"
+    },
+    {
+      "name": "enable-sandbox-email-address",
+      "description": "Enable the receive-by-email address for a sandbox"
+    },
+    {
+      "name": "reset-sandbox-email-address",
+      "description": "Generate a new receive-by-email address for a sandbox"
+    },
+    {
+      "name": "forward-sandbox-message",
+      "description": "Forward a sandbox message to an email address (counts against your monthly forwarding quota)"
+    },
+    {
+      "name": "update-sandbox-message",
+      "description": "Mark a sandbox message as read or unread"
+    },
+    {
+      "name": "delete-sandbox-message",
+      "description": "Delete a single sandbox message"
+    },
+    {
+      "name": "get-sandbox-message-spam-score",
+      "description": "Get the SpamAssassin spam report for a sandbox message (score, rules, report).",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-message-html-analysis",
+      "description": "Get HTML analysis for a sandbox message (client compatibility, problematic elements).",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-message-headers",
+      "description": "Get the parsed mail headers for a sandbox message.",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-message-html",
+      "description": "Get the rendered HTML body of a sandbox message.",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-message-text",
+      "description": "Get the plain-text body of a sandbox message.",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-message-raw",
+      "description": "Get the raw message (MIME-formatted) for a sandbox message.",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-message-eml",
+      "description": "Get a sandbox message as an EML file payload.",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-message-html-source",
+      "description": "Get the unrendered HTML source of a sandbox message.",
+      "readOnly": true
+    },
+    {
+      "name": "list-sandbox-attachments",
+      "description": "List all attachments on a sandbox message.",
+      "readOnly": true
+    },
+    {
+      "name": "get-sandbox-attachment",
+      "description": "Get the metadata and download URL for a single sandbox attachment.",
+      "readOnly": true
+    },
+    {
+      "name": "get-sending-stats",
+      "description": "Get email sending statistics (delivery, bounce, open, click, spam rates) for a date range. Optionally break down by domain, category, email service provider, or date. Covers Email API/SMTP traffic…",
+      "readOnly": true
+    },
+    {
+      "name": "get-marketing-stats",
+      "description": "Get aggregated Email Marketing statistics (sent, delivery, bounce, open, click, spam and unsubscription counts and rates) across campaigns and/or automations for a date range; optionally filter by…",
+      "readOnly": true
+    },
+    {
+      "name": "list-email-logs",
+      "description": "List sent email logs (delivery history) with optional pagination and filters; use to debug delivery issues.",
+      "readOnly": true
+    },
+    {
+      "name": "get-email-log-message",
+      "description": "Get a single email log message by ID (UUID) to inspect delivery status and event history.",
+      "readOnly": true
+    },
+    {
+      "name": "list-domains",
+      "description": "List domains and their DNS verification status",
+      "readOnly": true
+    },
+    {
+      "name": "get-domain",
+      "description": "Get a domain by ID and its verification status. Optionally include DNS setup instructions via include_setup_instructions.",
+      "readOnly": true
+    },
+    {
+      "name": "create-domain",
+      "description": "Create a new domain"
+    },
+    {
+      "name": "update-domain",
+      "description": "Update a domain's tracking and inbound settings."
+    },
+    {
+      "name": "delete-domain",
+      "description": "Delete a domain"
+    },
+    {
+      "name": "send-domain-setup-instructions",
+      "description": "Email DNS setup instructions for a domain to a given address."
+    },
+    {
+      "name": "get-company-info",
+      "description": "Get the company info of a domain, used for domain compliance verification.",
+      "readOnly": true
+    },
+    {
+      "name": "create-company-info",
+      "description": "Set the company info of a domain, required for domain compliance verification."
+    },
+    {
+      "name": "update-company-info",
+      "description": "Update the company info of a domain."
+    },
+    {
+      "name": "list-suppressions",
+      "description": "List or search suppressions. Optionally filter by email, and with include_topic_unsubscriptions also list contacts who unsubscribed from a subscription topic. Returns up to 1000 suppressions per call.",
+      "readOnly": true
+    },
+    {
+      "name": "create-suppression",
+      "description": "Add an email address to the account's suppression list, so Mailtrap stops delivering to it."
+    },
+    {
+      "name": "delete-suppression",
+      "description": "Delete a suppression by ID. Mailtrap will resume delivery to this email unless it gets suppressed again."
+    },
+    {
+      "name": "list-tracking-opt-outs",
+      "description": "List email addresses excluded from open and click tracking. Returns up to 1000 records per call.",
+      "readOnly": true
+    },
+    {
+      "name": "create-tracking-opt-out",
+      "description": "Exclude an email address from open and click tracking for a domain."
+    },
+    {
+      "name": "delete-tracking-opt-out",
+      "description": "Remove an email address from the tracking opt-out list, so open and click tracking applies to it again."
+    },
+    {
+      "name": "list-webhooks",
+      "description": "List all webhooks for the account.",
+      "readOnly": true
+    },
+    {
+      "name": "get-webhook",
+      "description": "Get a single webhook by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "create-webhook",
+      "description": "Create a webhook. webhook_type may be email_sending, campaigns, audit_log, or inbound_receiving; email_sending and campaigns need event_types; for inbound_receiving, inbound_inbox_id is optional…"
+    },
+    {
+      "name": "update-webhook",
+      "description": "Update a webhook's mutable fields (url, active, payload_format, event_types, inbound_inbox_id). webhook_type, sending_stream, and domain_id cannot be changed after creation."
+    },
+    {
+      "name": "delete-webhook",
+      "description": "Permanently delete a webhook by ID. Returns the deleted webhook record."
+    },
+    {
+      "name": "get-contact",
+      "description": "Get a contact by ID or email address. Returns the full contact record including list memberships, status, custom fields, and subscription_topics (its topic preferences per domain; absent without…",
+      "readOnly": true
+    },
+    {
+      "name": "create-contact",
+      "description": "Create a new contact. Requires email; optionally accepts custom fields, list_ids to subscribe to, unsubscribed to start in unsubscribed status, and subscription_topics preferences."
+    },
+    {
+      "name": "update-contact",
+      "description": "Update a contact (identified by ID or email). list_ids replaces the membership set; list_ids_included/list_ids_excluded add/remove without disturbing the rest. subscription_topics sets the given…"
+    },
+    {
+      "name": "delete-contact",
+      "description": "Permanently delete a contact by ID or email. Returns the deleted contact record when available."
+    },
+    {
+      "name": "create-contact-event",
+      "description": "Record a contact event (by name + arbitrary params) against a contact ID or email. Used to trigger automations."
+    },
+    {
+      "name": "list-contact-lists",
+      "description": "List all contact lists for the account. Optionally filter by name with search (case-insensitive match).",
+      "readOnly": true
+    },
+    {
+      "name": "get-contact-list",
+      "description": "Get a contact list by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "create-contact-list",
+      "description": "Create a new contact list."
+    },
+    {
+      "name": "update-contact-list",
+      "description": "Rename an existing contact list."
+    },
+    {
+      "name": "delete-contact-list",
+      "description": "Permanently delete a contact list by ID."
+    },
+    {
+      "name": "list-contact-fields",
+      "description": "List all contact field definitions for the account.",
+      "readOnly": true
+    },
+    {
+      "name": "get-contact-field",
+      "description": "Get a contact field definition by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "create-contact-field",
+      "description": "Create a new contact field definition. merge_tag must be unique and is used in template variables."
+    },
+    {
+      "name": "update-contact-field",
+      "description": "Update a contact field definition. Any combination of name, merge_tag, or data_type can be changed."
+    },
+    {
+      "name": "delete-contact-field",
+      "description": "Permanently delete a contact field definition by ID."
+    },
+    {
+      "name": "create-contact-import",
+      "description": "Bulk import contacts. Returns an import job record; poll status via get-contact-import."
+    },
+    {
+      "name": "get-contact-import",
+      "description": "Get the status of a contact import job, including created/updated/over-limit counts.",
+      "readOnly": true
+    },
+    {
+      "name": "create-contact-export",
+      "description": "Export contacts matching a set of AND-combined filters. Returns an export job; poll status with get-contact-export to retrieve the download URL."
+    },
+    {
+      "name": "get-contact-export",
+      "description": "Get the status of a contact export job. Once status is finished, the url field holds the download link.",
+      "readOnly": true
+    },
+    {
+      "name": "list-email-campaigns",
+      "description": "List the account's email campaigns, newest first, with page-token pagination (token, per_page). Optionally filter by name with search.",
+      "readOnly": true
+    },
+    {
+      "name": "get-email-campaign",
+      "description": "Get an email campaign by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "create-email-campaign",
+      "description": "Create a new email campaign in the draft state; requires name, domain_id, from_local_part, and a template_attributes.subject."
+    },
+    {
+      "name": "update-email-campaign",
+      "description": "Update a draft email campaign; only the provided fields change, and campaigns in any other state cannot be updated."
+    },
+    {
+      "name": "delete-email-campaign",
+      "description": "Delete an email campaign by ID; only a campaign in the draft state can be deleted."
+    },
+    {
+      "name": "start-email-campaign",
+      "description": "Start sending a draft email campaign immediately; only draft campaigns can be started."
+    },
+    {
+      "name": "schedule-email-campaign",
+      "description": "Schedule a draft email campaign to start sending at datetime (ISO 8601, must be in the future and no more than 1 month ahead); only draft campaigns can be scheduled."
+    },
+    {
+      "name": "cancel-email-campaign",
+      "description": "Cancel a scheduled email campaign, returning it to draft; only scheduled campaigns can be cancelled."
+    },
+    {
+      "name": "terminate-email-campaign",
+      "description": "Terminate an email campaign that is currently sending (started, queued, or paused), aborting the in-flight send."
+    },
+    {
+      "name": "reset-email-campaign",
+      "description": "Reset a scheduled email campaign back to draft; only scheduled campaigns can be reset."
+    },
+    {
+      "name": "get-email-campaign-stats",
+      "description": "Get aggregated performance statistics for an email campaign; optionally narrow the window with start_date/end_date (YYYY-MM-DD).",
+      "readOnly": true
+    },
+    {
+      "name": "list-subscription-topics",
+      "description": "List the account's subscription topics, with page-token pagination (token, per_page). Deleted topics are left out. A topic with domain_id: null covers every domain. Needs Subscription Topics on the…",
+      "readOnly": true
+    },
+    {
+      "name": "get-subscription-topic",
+      "description": "Get a subscription topic by ID. A deleted topic is returned too, with deleted_at set. A topic with domain_id: null covers every domain. Needs Subscription Topics on the account (a 403 otherwise).",
+      "readOnly": true
+    },
+    {
+      "name": "list-accounts",
+      "description": "List Mailtrap accounts accessible to the API token, with each account's access levels.",
+      "readOnly": true
+    },
+    {
+      "name": "get-billing-usage",
+      "description": "Get the current billing cycle usage for the account (sending and testing plans, limits, and current counts).",
+      "readOnly": true
+    },
+    {
+      "name": "list-account-accesses",
+      "description": "List account accesses (users, invites, API tokens) for the account. Optionally scope by domain UUIDs, sandbox IDs, or project IDs. Requires account admin/owner permissions.",
+      "readOnly": true
+    },
+    {
+      "name": "remove-account-access",
+      "description": "Remove an account access by ID. For User specifiers this revokes permissions; for Invite or ApiToken specifiers it removes the specifier itself. Requires admin/owner."
+    },
+    {
+      "name": "get-permission-resources",
+      "description": "Get all resources (sandboxes, projects, domains, billing, account) to which the API token has admin access, nested by hierarchy.",
+      "readOnly": true
+    },
+    {
+      "name": "bulk-update-permissions",
+      "description": "Bulk create, update, or destroy permissions for an account access. Existing (resource_type, resource_id) pairs are updated; new ones are created. Set destroy: true to remove."
+    },
+    {
+      "name": "list-api-tokens",
+      "description": "List all API tokens for the account.",
+      "readOnly": true
+    },
+    {
+      "name": "create-api-token",
+      "description": "Create a new API token. The response includes the secret token value — this is the only time the full token is returned, so store it immediately."
+    },
+    {
+      "name": "get-api-token",
+      "description": "Get an API token by ID. The secret token value is NOT returned here — only the metadata (name, last 4 digits, resources).",
+      "readOnly": true
+    },
+    {
+      "name": "reset-api-token",
+      "description": "Reset (rotate) an API token by ID. The response includes the new secret token value — returned only on this call, so store it immediately. The previous token is invalidated."
+    },
+    {
+      "name": "delete-api-token",
+      "description": "Permanently delete an API token by ID. The token can no longer authenticate after deletion."
+    },
+    {
+      "name": "list-inbound-folders",
+      "description": "List all inbound folders in the account.",
+      "readOnly": true
+    },
+    {
+      "name": "get-inbound-folder",
+      "description": "Get a single inbound folder by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "create-inbound-folder",
+      "description": "Create a new inbound folder."
+    },
+    {
+      "name": "update-inbound-folder",
+      "description": "Rename an inbound folder."
+    },
+    {
+      "name": "delete-inbound-folder",
+      "description": "Permanently delete an inbound folder along with all of its inboxes."
+    },
+    {
+      "name": "list-inbound-inboxes",
+      "description": "List all inboxes in an inbound folder.",
+      "readOnly": true
+    },
+    {
+      "name": "get-inbound-inbox",
+      "description": "Get a single inbound inbox by ID.",
+      "readOnly": true
+    },
+    {
+      "name": "create-inbound-inbox",
+      "description": "Create a new inbound inbox in a folder. Omit domain_id for a Mailtrap-hosted inbox; pass it for a custom-domain (catch-all) inbox."
+    },
+    {
+      "name": "update-inbound-inbox",
+      "description": "Rename an inbound inbox."
+    },
+    {
+      "name": "delete-inbound-inbox",
+      "description": "Permanently delete an inbound inbox."
+    },
+    {
+      "name": "list-inbound-messages",
+      "description": "List received messages in an inbound inbox (paginated). Pass last_id from a previous response to fetch the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "get-inbound-message",
+      "description": "Get a single inbound message with its full body and attachment download URLs.",
+      "readOnly": true
+    },
+    {
+      "name": "delete-inbound-message",
+      "description": "Permanently delete an inbound message."
+    },
+    {
+      "name": "reply-to-inbound-message",
+      "description": "Reply to an inbound message (sends to the original sender). Sends a real email."
+    },
+    {
+      "name": "reply-all-to-inbound-message",
+      "description": "Reply to an inbound message and copy the original's other recipients. Sends a real email."
+    },
+    {
+      "name": "forward-inbound-message",
+      "description": "Forward an inbound message to new recipients (at least one to is required). Sends a real email."
+    },
+    {
+      "name": "list-inbound-threads",
+      "description": "List conversation threads in an inbound inbox (paginated), optionally filtered by search (subject or from/to/cc/bcc address). Pass last_id from a previous response to fetch the next page.",
+      "readOnly": true
+    },
+    {
+      "name": "get-inbound-thread",
+      "description": "Get a single inbound thread with its messages embedded (oldest first).",
+      "readOnly": true
+    },
+    {
+      "name": "delete-inbound-thread",
+      "description": "Permanently delete an inbound thread."
+    },
+    {
+      "name": "list-inbound-forward-rules",
+      "description": "List the forward rules of an inbound inbox. Forward rules automatically forward copies of received messages to other addresses.",
+      "readOnly": true
+    },
+    {
+      "name": "get-inbound-forward-rule",
+      "description": "Get a single inbound forward rule by ID, with its conditions and destinations.",
+      "readOnly": true
+    },
+    {
+      "name": "create-inbound-forward-rule",
+      "description": "Create a forward rule on an inbound inbox. Received messages matching all conditions (none = every message) are forwarded to the destinations."
+    },
+    {
+      "name": "update-inbound-forward-rule",
+      "description": "Update an inbound forward rule. Only the provided fields change; a provided conditions or destinations array replaces the whole set ([] clears it)."
+    },
+    {
+      "name": "delete-inbound-forward-rule",
+      "description": "Permanently delete an inbound forward rule."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tuist",
+  "description": "Build, test and cache insights for Xcode, Gradle, Bazel, Cargo and Mix projects, for coding agents.",
+  "publisher": "Tuist",
+  "website": "https://tuist.dev/",
+  "repository": "https://github.com/tuist/agent-plugin",
+  "url": "https://tuist.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

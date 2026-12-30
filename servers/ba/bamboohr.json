@@ -1,0 +1,12 @@
+{
+  "name": "BambooHR",
+  "description": "Look up employees, check time off, run reports and manage goals and hiring in BambooHR.",
+  "publisher": "BambooHR",
+  "website": "https://www.bamboohr.com/",
+  "url": "https://mcp.bamboohr.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "HR, human resources"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Shippo",
+  "description": "Compare rates of USPS, UPS, FedEx, DHL and others, buy labels and check addresses.",
+  "publisher": "Shippo",
+  "website": "https://shippo.com/",
+  "url": "https://mcp.shippo.com",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Shippo. Multi-carrier shipping for AI agents: compare rates, buy labels, track packages, validate addresses"
+}

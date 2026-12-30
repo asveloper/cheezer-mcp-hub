@@ -1,0 +1,11 @@
+{
+  "name": "Insurance Insider",
+  "description": "Read news and analysis on insurers in London and the US from Insurance Insider.",
+  "publisher": "Insurance Insider",
+  "website": "https://insuranceinsider.com/",
+  "url": "https://mcp.insuranceinsider.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

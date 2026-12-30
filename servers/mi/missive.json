@@ -1,0 +1,11 @@
+{
+  "name": "Missive",
+  "description": "Work with the emails, shared inboxes and contacts of your team in Missive.",
+  "publisher": "Missive",
+  "website": "https://missiveapp.com/",
+  "url": "https://mcp.missiveapp.com/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

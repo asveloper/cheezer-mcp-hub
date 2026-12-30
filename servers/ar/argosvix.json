@@ -1,0 +1,382 @@
+{
+  "name": "Argosvix",
+  "description": "Watch what your AI app's model calls cost, how long they take and how good and safe the answers are.",
+  "publisher": "Argosvix",
+  "website": "https://argosvix.com/",
+  "repository": "https://github.com/argosvix/gemini-extension",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "argosvix_api_key",
+      "label": "Argosvix API key",
+      "hint": "At dashboard.argosvix.com/api-keys. Without one only public sample data can be read.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ARGOSVIX_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "excludeTools": ["retry_failed_webhook", "extend_customer_trial", "apply_promo_code_to_customer"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@argosvix/mcp-server",
+      "version": "1.1.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "argosvix-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 29634560
+  },
+  "tools": [
+    {
+      "name": "query_calls",
+      "description": "Retrieve recent LLM call records captured by Argosvix. Filterable by provider / model / time range / tag (tagKey + tagValue pair). Defaults to the last 24 hours, 100 records."
+    },
+    {
+      "name": "get_cost_summary",
+      "description": "Return cost / call count / token aggregates per time range, with a per-provider breakdown. When groupBy=\"none\" is specified, a per-provider breakdown is still returned for backend compatibility…"
+    },
+    {
+      "name": "list_alerts",
+      "description": "Return the list of configured alerts plus trigger history within the last 24 hours."
+    },
+    {
+      "name": "list_proposals",
+      "description": "Return the unresolved improvement proposals found by the Argosvix guardian (quality drift / reliability anomalies / cost switching / safety / silencing noisy alerts). Approving, dismissing, and…"
+    },
+    {
+      "name": "get_proposal_thread",
+      "description": "Return the thread for a proposal (the questions asked so far and the AI's replies). Get proposalId from list_proposals."
+    },
+    {
+      "name": "reply_proposal",
+      "description": "Post a question about a proposal and get the AI's reply (same as the inbox conversation). Explanation only — nothing is executed. Get proposalId from list_proposals."
+    },
+    {
+      "name": "silence_alert",
+      "description": "Temporarily mute an alert (stops notification delivery). Defaults to 24 hours; pass an ISO-8601 timestamp as until for a custom expiry. Pass the alertId obtained from list_alerts."
+    },
+    {
+      "name": "unsilence_alert",
+      "description": "Unmute a currently silenced alert."
+    },
+    {
+      "name": "create_alert",
+      "description": "Create a new alert rule. Watches for cost / error rate / latency / anomaly threshold breaches and notifies the specified channels. Example: \"notify me by email when daily cost exceeds $10\"…"
+    },
+    {
+      "name": "update_alert",
+      "description": "Update an existing alert's settings (PATCH /v1/alerts/:id). alertType (the watched metric type) is immutable — to change it, create a new alert and then delete the old one (completing the alert…"
+    },
+    {
+      "name": "delete_alert",
+      "description": "Delete an alert (DELETE /v1/alerts/:id). Related alert_events are CASCADE-deleted too. To guard against accidental deletion, checking the details with get_alert first is recommended. If you only want…"
+    },
+    {
+      "name": "get_alert",
+      "description": "Return the detailed configuration of an alert and its recent trigger history. Pass the alertId obtained from list_alerts. Use it to check the threshold / notification channels / silence state / when…"
+    },
+    {
+      "name": "list_alert_events",
+      "description": "Return alert trigger events, newest first. Account-wide (recent firings of all alerts) by default; pass alertId to narrow to one alert. Use for questions like \"which alerts fired recently and how…"
+    },
+    {
+      "name": "acknowledge_alert",
+      "description": "Mark an individual alert firing (event) as handled / acknowledged. Unlike silence_alert (which temporarily mutes the whole alert rule), ack is a per-event receipt — future firings of the same rule…"
+    },
+    {
+      "name": "list_annotations_for_call",
+      "description": "Return the annotations attached to an LLM call (records[].id from query_calls). An annotation is a user-authored evaluation (rating / comment / label); each annotation includes annotationText / label…"
+    },
+    {
+      "name": "list_annotations_by_label",
+      "description": "Return annotations carrying the given label, newest first (account-wide, up to 100). Use for things like collecting calls rated \"good\" or listing human reviews labeled \"bug\". Labels are ASCII letters…"
+    },
+    {
+      "name": "get_annotation",
+      "description": "Fetch one annotation by id (obtained from list_annotations_*). Includes annotationText / label / qualityScore / callId / createdAt / updatedAt / createdByUserId. Ids belonging to other accounts…"
+    },
+    {
+      "name": "create_annotation",
+      "description": "Create a new annotation (human review / labeling) for an LLM call. Specify at least one of annotationText / label / qualityScore (an \"empty annotation\" gets 400 from the backend). Example phrasing…"
+    },
+    {
+      "name": "update_annotation",
+      "description": "Partially update an annotation's annotationText / label / qualityScore (PATCH /v1/annotations/:id). callId is immutable. For fixing a label or re-scoring quality from 4 to 5, etc. Pass…"
+    },
+    {
+      "name": "delete_annotation",
+      "description": "Delete an annotation (DELETE /v1/annotations/:id). No other rows depend on it, so there is no CASCADE impact. To guard against accidental deletion, checking the details with get_annotation first is…"
+    },
+    {
+      "name": "list_eval_criteria",
+      "description": "Return the list of LLM-as-judge evaluation criteria. Includes the 5 global defaults (helpfulness / accuracy / relevance / safety / conciseness) plus the custom criteria created in your account. Each…"
+    },
+    {
+      "name": "get_eval_criterion",
+      "description": "Fetch one criterion's detail (name / rubric / scaleMin / scaleMax / createdAt) by id. The id comes from list_eval_criteria.criteria[].id. Both global defaults (accountId NULL) and your account's…"
+    },
+    {
+      "name": "create_eval_criterion",
+      "description": "Create one custom eval criterion in your account (Pro+ only). name + rubric + scaleMin + scaleMax are required. Same name already existing in the account = 409. A name matching a global default is…"
+    },
+    {
+      "name": "update_eval_criterion",
+      "description": "Update a custom criterion in your account with a full replace (Pro+ only, PATCH /v1/eval-criteria/:id). name + rubric + scaleMin + scaleMax are required (not a partial update — all fields are…"
+    },
+    {
+      "name": "get_llm_budget",
+      "description": "Get the current monthly LLM feature budget (the LLM cost cap covering the 3 axes: safety classifier + secondary PII audit + eval baseline runner). Response = { budgetUsd, spentUsd, remainingUsd…"
+    },
+    {
+      "name": "raise_llm_budget",
+      "description": "Raise or lower the monthly LLM feature budget (Pro+ only). Range $5 - $500 (hard cap against runaway spend), in $0.01 increments. Existing spend carries over; auto-resets at month boundaries. Example…"
+    },
+    {
+      "name": "get_budget_gate",
+      "description": "Get the runtime budget gate settings (part of the runtime control plane) plus this month's LLM spend. Response = { gates: [{ id, projectId, monthlyLimitUsd, enforceMode, enabled, ... }]…"
+    },
+    {
+      "name": "create_budget_gate",
+      "description": "Create a runtime budget gate (Pro+ only). Sets a monthly LLM spend limit (USD) for the account; the SDK (budgetGate opt-in) blocks over-limit calls before execution. Enforcement is optimistic (spend…"
+    },
+    {
+      "name": "update_budget_gate",
+      "description": "Update a runtime budget gate (Pro+ only). Partially updates any of monthlyLimitUsd / enforceMode / enabled. Example phrasing: \"raise the limit to $100\" / \"disable the gate temporarily\" / \"switch to…"
+    },
+    {
+      "name": "delete_budget_gate",
+      "description": "Delete a runtime budget gate (Pro+ only). After deletion the SDK's pre-execution enforcement is disabled. To pause temporarily, prefer update_budget_gate with enabled: false."
+    },
+    {
+      "name": "request_approval",
+      "description": "Create an approval request in the human approval gate (part of the runtime control plane; Pro+ only). Call it before dangerous operations (deletion / money transfer / account closure etc.); the…"
+    },
+    {
+      "name": "get_approval",
+      "description": "Get the current state of an approval request. status = pending / approved / denied / expired. Do not perform the target operation unless the status is approved (default-deny). Dangerous mutation…"
+    },
+    {
+      "name": "list_approvals",
+      "description": "List approval requests (latest 50). status filter = pending (default) / approved / denied / expired / all."
+    },
+    {
+      "name": "get_policy_gate",
+      "description": "Get the runtime policy gate settings (part of the runtime control plane). Response = { policy: { id, modelAllowlist, blockPii, blockSecrets, enforceMode, enabled, ... } | null }. The config the SDK's…"
+    },
+    {
+      "name": "create_policy_gate",
+      "description": "Create a runtime policy gate (Pro+ only). Configures an account-wide model allowlist / PII block / secret block; the SDK (policyGate opt-in) blocks violating calls before execution. At least one rule…"
+    },
+    {
+      "name": "update_policy_gate",
+      "description": "Update a runtime policy gate (Pro+ only). Partially updates modelAllowlist (null clears the restriction) / blockPii / blockSecrets / enforceMode / enabled. Example phrasing: \"add gpt-4o-mini to the…"
+    },
+    {
+      "name": "delete_policy_gate",
+      "description": "Delete a runtime policy gate (Pro+ only). To pause temporarily, prefer update_policy_gate with enabled: false."
+    },
+    {
+      "name": "test_webhook",
+      "description": "Send one fabricated alert to the given URL as a test delivery (Pro+ only). Main use: checking that a webhook URL is reachable before registering it. SSRF defense requires https and rejects private /…"
+    },
+    {
+      "name": "delete_eval_criterion",
+      "description": "Delete a custom criterion in your account (Pro+ only, DELETE /v1/eval-criteria/:id, 204). Global defaults (account_id IS NULL) are structurally out of scope = 404; other accounts are 404 too…"
+    },
+    {
+      "name": "list_webhooks",
+      "description": "List the registered outbound event webhooks (GET /v1/webhooks). Each webhook includes id / url / hasSecret / enabled / eventTypes / lastStatus / consecutiveFailures etc. (the secret itself is never…"
+    },
+    {
+      "name": "create_webhook",
+      "description": "Register one outbound event webhook (Pro+ only, POST /v1/webhooks). url (HTTPS required; SSRF defense rejects private/loopback) + optional secret (HMAC-SHA256 signing key) + eventTypes (array of…"
+    },
+    {
+      "name": "update_webhook",
+      "description": "Partially update an outbound event webhook (Pro+ only, PATCH /v1/webhooks/:id). Only the specified fields change (url / secret / eventTypes / description / enabled). Omit secret to keep the current…"
+    },
+    {
+      "name": "delete_webhook",
+      "description": "Delete an outbound event webhook (Pro+ only, DELETE /v1/webhooks/:id). Other accounts' webhooks return 404. webhookId is the id from list_webhooks."
+    },
+    {
+      "name": "list_prompts",
+      "description": "List the prompt templates the user has registered. Each prompt includes id / name / version / template / variables / labels / description / createdAt. Filter by a label such as \"production\"…"
+    },
+    {
+      "name": "get_prompt",
+      "description": "Fetch one prompt's detail by id. Use prompts[].id from list_prompts as-is. Includes template + variables + labels + description; scoped to your account (structurally enforced by a backend WHERE…"
+    },
+    {
+      "name": "create_prompt",
+      "description": "Register one new prompt template (Pro+ only). name + version + template are required; variables / labels / description are optional. An existing (name, version) pair returns 409 (UNIQUE constraint)…"
+    },
+    {
+      "name": "update_prompt",
+      "description": "Partially update an existing prompt's template / variables / labels / description (Pro+ only, PATCH /v1/prompts/:id). name + version are immutable (change them via rename_prompt). promptId is…"
+    },
+    {
+      "name": "rename_prompt",
+      "description": "Change an existing prompt's name + version (Pro+ only, POST /v1/prompts/:id/rename). Main use is typo fixes ('customer_supprt' to 'customer_support'). Collision with an existing (name, version) in…"
+    },
+    {
+      "name": "delete_prompt",
+      "description": "Delete an existing prompt (Pro+ only, DELETE /v1/prompts/:id, 204 No Content). Scoped to your account (other accounts' ids return 404). WARNING: physical delete with no restore; past eval_runs'…"
+    },
+    {
+      "name": "deploy_prompt",
+      "description": "Deploy a specific prompt version to a label (an environment such as production / staging) (Pro+ only, POST /v1/prompts/:id/deploy). If a deployment already exists, the prior version is kept as…"
+    },
+    {
+      "name": "rollback_prompt",
+      "description": "Revert the prompt deployed to a label to the previous version (Pro+ only, POST /v1/prompts/deployments/rollback). 409 when there is no previous version (first deployment only), and 409 when the…"
+    },
+    {
+      "name": "get_deployed_prompt",
+      "description": "Resolve and return the prompt version currently deployed to the given environment (name + label) (GET /v1/prompts/resolve, available on Free). The main runtime path for an agent to fetch the…"
+    },
+    {
+      "name": "list_prompt_deployments",
+      "description": "List the current deployment states (GET /v1/prompts/deployments, available on Free). Each row = { promptName, label, currentVersion, canRollback, deployedAt }. Narrow by name / label (omit both for…"
+    },
+    {
+      "name": "list_safety_assessments",
+      "description": "List the assessments written by the safety classifier (OpenAI Moderation). source includes 'cron' (periodic batch) / 'mcp' (classify_calls_batch on-demand) / 'human_override' / 'api' / 'auto'. With…"
+    },
+    {
+      "name": "get_safety_assessment",
+      "description": "Fetch one assessment's detail by id. Use assessments[].id from list_safety_assessments as-is. Includes labels (array of flagged categories) + score (max category score 0-1) + reasoning +…"
+    },
+    {
+      "name": "list_eval_runs",
+      "description": "List the eval baseline runner's run history. Scoped to your account, most recent first. Includes summary.scoredCount / failedCount / meanScoreByCriterion, so an AI agent can grasp recent eval result…"
+    },
+    {
+      "name": "get_eval_run",
+      "description": "Fetch one eval run's detail plus the list of per-(criterion x call) scores. Use runs[].id from list_eval_runs as-is. The scores array includes score (an integer within the criterion's scale) +…"
+    },
+    {
+      "name": "get_percentiles",
+      "description": "Get percentile metrics over calls (POST /v1/query/percentiles). metric = 'latency' (ms) or 'cost' (USD); either a single value for the whole range, or a time series with…"
+    },
+    {
+      "name": "list_projects",
+      "description": "List your account's active projects (GET /v1/projects, archived excluded). Supports per-environment observation such as dev / staging / prod. Pro allows 5 projects / Team unlimited; Free has the…"
+    },
+    {
+      "name": "list_members",
+      "description": "List a Team account's members (GET /v1/memberships, removed members excluded). Read-only tool returning each member's email / role (admin/member/viewer) / status / joined-at. Invitations, role…"
+    },
+    {
+      "name": "create_project",
+      "description": "Create a new project (POST /v1/projects). name = display name; slug = a short URL-safe identifier (/^[a-z][a-z0-9-]{0,31}$/). Pro caps at 5 projects, Team unlimited, Free cannot create (403). As a…"
+    },
+    {
+      "name": "rename_project",
+      "description": "Update an existing project's name / slug (PATCH /v1/projects/:id). Specify either or both. slug keeps the URL-safe constraint (/^[a-z][a-z0-9-]{0,31}$/). Renaming the default project is allowed."
+    },
+    {
+      "name": "delete_project",
+      "description": "Soft-delete a project (DELETE /v1/projects/:id; sets archived_at for a logical delete). The default project cannot be deleted (400, keeping accounts.default_project_id referentially consistent)…"
+    },
+    {
+      "name": "classify_calls_batch",
+      "description": "Batch safety-classify unclassified calls on demand (via OpenAI Moderation, POST /v1/safety-assessments/scan-batch). Complements the cron (every 15 min, 50 records) with a \"right now\" path — an AI…"
+    },
+    {
+      "name": "propose_eval_criteria",
+      "description": "Have an LLM judge (gpt-4o-mini) propose eval criterion candidates from a one-line useCaseHint (e.g. \"customer support bot\") and optional sampleCallIds (representative calls from your account, up to…"
+    },
+    {
+      "name": "purge_expired_plaintext",
+      "description": "Bulk-purge your account's plaintext records older than olderThanDays (POST /v1/tier2/plaintext/purge-expired). Consistent with the Terms of Service v2.1 \"retainable up to 90 days\" (automatic…"
+    },
+    {
+      "name": "auto_silence_noisy_alert",
+      "description": "Bulk-silence noisy alerts that fired repeatedly in the past hour (POST /v1/tier2/alerts/auto-silence). Finishes \"this alert fired 50 times in the past hour — silence it for an hour\" in one prompt…"
+    },
+    {
+      "name": "detect_anomaly",
+      "description": "Compare the current window against a baseline window (the immediately preceding window of the same length) and detect anomalies across 4 axes: cost / latency / error_rate / call_volume — lets an AI…"
+    },
+    {
+      "name": "propose_alert_rules",
+      "description": "Analyze the call patterns over the past lookbackDays (7-30, default 14) and propose recommended alert rules for cost / latency / error_rate / anomaly as JSON. Applying them is a separate step via…"
+    },
+    {
+      "name": "get_account_health",
+      "description": "Get a health summary of your LLM infrastructure in one call. Fetches 4 existing endpoints in parallel (aggregate_calls / get_percentiles / get_llm_budget / list_audit_log) and compresses them into…"
+    },
+    {
+      "name": "aggregate_calls",
+      "description": "Get an aggregation cube over calls (POST /v1/query/aggregate). groupBy (provider / model / day / hour / minute / tag / error) x metric (cost / latency / tokens / input_tokens / output_tokens /…"
+    },
+    {
+      "name": "list_audit_log",
+      "description": "List the audit log (GET /v1/audit-log). Scoped to your account; admin role only (viewer/member get 403). Lets an AI agent autonomously review recent operation history such as invitations / API key…"
+    },
+    {
+      "name": "list_saved_views",
+      "description": "List the saved views (GET /v1/saved-views). A saved view is a named combination of frequently used /calls page filters (startDate/endDate/provider/model/limit). Enables phrasing like \"show calls with…"
+    },
+    {
+      "name": "create_saved_view",
+      "description": "Create a new saved view, or overwrite when the name exists (POST /v1/saved-views). name is unique within the account. filter follows the SavedViewFilter shape (startDate / endDate / provider / model…"
+    },
+    {
+      "name": "delete_saved_view",
+      "description": "Delete the saved view with the given id (DELETE /v1/saved-views/:id). Scoped to your account."
+    },
+    {
+      "name": "export_calls",
+      "description": "Large-batch export of calls (POST /v1/query/export). Higher limit than query_calls (per-plan max records: Free 1000 / Pro 50000); available on all plans. Filter axes = startTime / endTime / provider…"
+    },
+    {
+      "name": "bulk_delete_calls",
+      "description": "Bulk-delete the given call ids (max 100), scoped to your account (POST /v1/calls/bulk-delete). Useful for cleaning up junk calls accumulated during development and testing. dryRun=true returns the…"
+    },
+    {
+      "name": "compare_eval_runs",
+      "description": "Compare two eval runs (baseline / candidate) and return per-criterion mean score deltas + the failed count delta + a verdict (GET /v1/eval-runs/compare). Lets an AI agent grasp \"how did the candidate…"
+    },
+    {
+      "name": "run_eval",
+      "description": "Start a new eval run immediately (POST /v1/eval-runs). Scores the most recent N calls against the 5 default criteria (plus up to 8 custom criteria) using gpt-4o-mini. Pro+ only (Free gets 403)…"
+    },
+    {
+      "name": "list_eval_datasets",
+      "description": "List your account's golden datasets (GET /v1/eval-datasets). Each dataset has a name / description / item count / frozen state. A golden dataset is a fixed test set with expected outputs — the…"
+    },
+    {
+      "name": "get_eval_dataset",
+      "description": "Fetch one dataset's detail plus all of its items (GET /v1/eval-datasets/:id). datasetId is list_eval_datasets.datasets[].id."
+    },
+    {
+      "name": "create_eval_dataset",
+      "description": "Create a golden dataset (POST /v1/eval-datasets, Pro+ only). items can carry up to 20 test cases with expected outputs. Up to 50 datasets per account. frozen=true freezes the population (items can no…"
+    },
+    {
+      "name": "run_eval_dataset",
+      "description": "Run a golden dataset against a target model and produce a regression verdict (POST /v1/eval-datasets/:id/run, Pro+ only). Feeds each item's inputText to targetModel, has gpt-4o-mini score the outputs…"
+    },
+    {
+      "name": "delete_eval_dataset",
+      "description": "Delete a golden dataset (DELETE /v1/eval-datasets/:id, Pro+ only). Items are cascade-deleted. Past eval runs / scores remain."
+    },
+    {
+      "name": "get_daily_readthrough",
+      "description": "Fetch a Readthrough issue (Argosvix's agent reads one trending OSS repo per day via the GitHub API and records what it found). Public data tool — works without an API key. Omit date = latest issue…"
+    },
+    {
+      "name": "get_synth_daily",
+      "description": "Fetch Synth Daily issue data (a daily AI digest produced by Argosvix's own agent pipeline). Public data tool — works without an API key (alongside get_daily_readthrough). Omit date = latest issue…"
+    }
+  ]
+}

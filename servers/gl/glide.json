@@ -1,0 +1,11 @@
+{
+  "name": "Glide",
+  "description": "Build, manage and run apps, data and workflows in GlideOS.",
+  "publisher": "glideapps",
+  "website": "https://www.glideapps.com/",
+  "repository": "https://github.com/glideapps/mcp",
+  "url": "https://mcp.glideapps.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

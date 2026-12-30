@@ -1,0 +1,10 @@
+{
+  "name": "Graphon",
+  "description": "Object storage with search your coding agent can set up, fill, query, and wire into your app.",
+  "publisher": "Graphon",
+  "repository": "https://github.com/GraphonAI/graphon-plugin",
+  "url": "https://api.graphon.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

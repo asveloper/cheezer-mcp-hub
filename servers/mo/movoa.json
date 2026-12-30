@@ -1,0 +1,22 @@
+{
+  "name": "Movoa",
+  "description": "Movoa (movoa.ai), the AI video generator with sound: text and photo to video.",
+  "publisher": "abirhasan7636",
+  "website": "https://movoa.ai/",
+  "repository": "https://github.com/abirhasan7636/movoa-claude-video-plugin",
+  "url": "https://movoa.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "movoa_api_key",
+      "label": "Movoa API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

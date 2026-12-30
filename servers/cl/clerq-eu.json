@@ -1,0 +1,10 @@
+{
+  "name": "Clerq EU",
+  "description": "Search patents and check whether an idea is new in Clerq, for accounts in the EU.",
+  "publisher": "Clerq",
+  "website": "https://clerq-ip.com/",
+  "url": "https://mcp.eu.clerq-ip.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

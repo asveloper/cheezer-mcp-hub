@@ -1,0 +1,11 @@
+{
+  "name": "Spryxa",
+  "description": "Review website audits, plan marketing campaigns and manage content approvals in Spryxa.",
+  "publisher": "Spryxa",
+  "website": "https://spryxa.ai/connect",
+  "repository": "https://github.com/spryxa/spryxa-plugins",
+  "url": "https://app.spryxa.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

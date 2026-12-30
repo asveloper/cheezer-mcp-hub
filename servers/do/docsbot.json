@@ -1,0 +1,12 @@
+{
+  "name": "DocsBot",
+  "description": "Look after the chatbots that answer from your company's documents, and their chats, in DocsBot.",
+  "publisher": "DocsBot",
+  "website": "https://docsbot.ai/",
+  "url": "https://mcp.docsbot.ai",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "DocsBot. Manage DocsBot agents, knowledge sources, conversations, reporting, and teams with OAuth."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "oasdiff",
+  "description": "Compare two versions of an OpenAPI description and find the changes that break programs.",
+  "publisher": "oasdiff",
+  "website": "https://oasdiff.com/",
+  "url": "https://api.oasdiff.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "oasdiff. Detect breaking changes, generate changelogs, diff, and validate OpenAPI specs."
+}

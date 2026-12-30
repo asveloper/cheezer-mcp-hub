@@ -1,0 +1,12 @@
+{
+  "name": "ClickStack",
+  "description": "Search the logs, traces and metrics of your systems in ClickStack and set up dashboards and alerts.",
+  "publisher": "ClickHouse",
+  "website": "https://clickhouse.cloud/",
+  "url": "https://mcp.clickhouse.cloud/clickstack",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "monitoring, observability"
+}

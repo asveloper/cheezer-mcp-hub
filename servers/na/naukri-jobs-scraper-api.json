@@ -1,0 +1,23 @@
+{
+  "name": "Naukri Jobs Scraper & API",
+  "description": "Search jobs in India on Naukri with salary, skills and experience.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/naukri-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/naukri-jobs-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/naukri-jobs-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

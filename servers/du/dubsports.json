@@ -1,0 +1,10 @@
+{
+  "name": "DubSports",
+  "description": "See which women's sports are on tonight and whether you can watch them with the services you have.",
+  "publisher": "DubSports",
+  "website": "https://dubsports.io/",
+  "url": "https://mcp.dubsports.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

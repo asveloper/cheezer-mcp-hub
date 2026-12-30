@@ -1,0 +1,12 @@
+{
+  "name": "KnowJudges",
+  "description": "Look up U.S. judges, their courtroom rules and cases in all 50 states. It only reads.",
+  "publisher": "KnowJudges",
+  "website": "https://knowjudges.com/",
+  "repository": "https://github.com/KnowJudges/knowjudges-mcp",
+  "url": "https://mcp.knowjudges.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "KnowJudges. Source-linked research on U.S. judges, courts, cases, and judicial analytics."
+}

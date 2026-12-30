@@ -1,0 +1,12 @@
+{
+  "name": "Koru",
+  "description": "Read and write your notes, documents and files in Koru.",
+  "publisher": "Koru",
+  "website": "https://www.koru.do/",
+  "repository": "https://github.com/koruworks/mono",
+  "url": "https://mcp.koru.do/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Koru. Koru notes, docs and files for AI. Open-source alternative to Notion, Evernote, Obsidian, Anytype."
+}

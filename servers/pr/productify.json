@@ -1,0 +1,11 @@
+{
+  "name": "Productify",
+  "description": "Create and publish Printify products from your designs after you approve a preview.",
+  "publisher": "Productify",
+  "website": "https://www.useproductify.com/",
+  "url": "https://www.useproductify.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Productify. Create, write and publish Printify products from chat, after a preview you approve."
+}

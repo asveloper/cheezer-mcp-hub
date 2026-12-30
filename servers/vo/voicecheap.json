@@ -1,0 +1,11 @@
+{
+  "name": "VoiceCheap",
+  "description": "Transcribe, subtitle, dub and lip-sync video. Translate on-screen text and create speech and images.",
+  "publisher": "VoiceCheap",
+  "website": "https://www.voicecheap.ai/docs/ai/model-context-protocol",
+  "repository": "https://github.com/VoiceCheap/voicecheap-mcp",
+  "url": "https://api.voicecheap.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

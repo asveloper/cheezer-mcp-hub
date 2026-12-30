@@ -1,0 +1,11 @@
+{
+  "name": "breachedvia",
+  "description": "See which suppliers are named in U.S. notices about data breaches, and read the notices.",
+  "publisher": "breachedvia",
+  "website": "https://breachedvia.com/",
+  "url": "https://breachedvia.com/api/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "breachedvia, the vendor breach record. Breach notices filed with US attorneys general, by the vendor named as where the breach happened"
+}

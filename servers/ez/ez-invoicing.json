@@ -1,0 +1,11 @@
+{
+  "name": "EZ Invoicing",
+  "description": "Prepare, check and send UAE e-invoices (PINT AE over Peppol) and track their status.",
+  "publisher": "Malyshev2222",
+  "website": "https://ez-invoicing.com/ai-assistants/",
+  "repository": "https://github.com/Malyshev2222/ez-invoicing-connector",
+  "url": "https://app.ez-invoicing.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

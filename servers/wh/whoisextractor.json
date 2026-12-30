@@ -1,0 +1,10 @@
+{
+  "name": "WhoisExtractor",
+  "description": "Look up domains, their records and the contacts of websites with WhoisExtractor.",
+  "publisher": "WhoisExtractor",
+  "website": "https://whoisextractor.com/",
+  "url": "https://mcp.whoisextractor.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

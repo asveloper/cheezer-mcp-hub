@@ -1,0 +1,10 @@
+{
+  "name": "Casafari",
+  "description": "Look up property listings, prices and owners in Spain, Portugal, Italy and other countries.",
+  "publisher": "Casafari",
+  "repository": "https://github.com/casafari/casafari-mcp",
+  "url": "https://platform.casafari.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

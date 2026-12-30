@@ -1,0 +1,10 @@
+{
+  "name": "Nova Safe",
+  "description": "Look after the safety records and certificates of your ships in Nova Safe.",
+  "publisher": "Nova Safe",
+  "website": "https://novasafe.no/",
+  "url": "https://mcp.novasafe.no/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

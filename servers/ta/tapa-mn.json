@@ -1,0 +1,11 @@
+{
+  "name": "Tapa.mn",
+  "description": "Search and book flights, hotels and travel SIM cards on Tapa.mn, from Mongolia.",
+  "publisher": "Tapa.mn",
+  "website": "https://tapa.mn/",
+  "url": "https://mcp.tapa.mn/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

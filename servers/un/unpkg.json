@@ -1,0 +1,13 @@
+{
+  "name": "UNPKG",
+  "description": "Look up npm packages and their files, check them for known flaws and build import maps.",
+  "publisher": "UNPKG",
+  "website": "https://mcp.unpkg.com/",
+  "repository": "https://github.com/unpkg/unpkg-mcp",
+  "url": "https://mcp.unpkg.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "UNPKG. Live npm and UNPKG data for AI agents: resolution, audits, import maps, malware/CVE checks."
+}

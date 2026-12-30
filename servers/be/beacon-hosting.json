@@ -1,0 +1,23 @@
+{
+  "name": "Beacon Hosting",
+  "description": "Get a game server set up for you (you just pay), then run it: mods, modpacks, console and files.",
+  "publisher": "Beacon Hosting",
+  "website": "https://www.beaconhosting.org/",
+  "repository": "https://github.com/BeaconHosting/beacon-ai",
+  "url": "https://www.beaconhosting.org/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "beacon_api_key",
+      "label": "Beacon API key",
+      "hint": "Create one at beaconhosting.org/account/apikey. It starts with bpat_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

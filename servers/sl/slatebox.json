@@ -1,0 +1,13 @@
+{
+  "name": "Slatebox",
+  "description": "Draw diagrams on a whiteboard in Slatebox together with your team.",
+  "publisher": "Slatebox",
+  "website": "https://slatebox.com/",
+  "repository": "https://github.com/Slatebox/slatebox",
+  "url": "https://app.slatebox.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Slatebox. Free, open-source (MIT) team canvas for people and agents: an online whiteboard and diagram canvas."
+}

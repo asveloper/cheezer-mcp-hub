@@ -1,0 +1,10 @@
+{
+  "name": "OneClasp",
+  "description": "Publish files and pages as links you control: drafts first, live only when you say so.",
+  "publisher": "OneClasp",
+  "repository": "https://github.com/oneclasp/plugins",
+  "url": "https://app.oneclasp.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

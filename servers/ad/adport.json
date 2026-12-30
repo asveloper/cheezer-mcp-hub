@@ -1,0 +1,11 @@
+{
+  "name": "Adport",
+  "description": "Manage ads on several platforms with open-source software.",
+  "publisher": "ynnickw",
+  "website": "https://www.adport.dev/",
+  "repository": "https://github.com/ynnickw/adport",
+  "url": "https://app.adport.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 32
+}

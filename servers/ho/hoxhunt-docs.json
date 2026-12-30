@@ -1,0 +1,11 @@
+{
+  "name": "Hoxhunt Docs",
+  "description": "Search the help of Hoxhunt, which trains staff to spot dangerous e-mails.",
+  "publisher": "Hoxhunt",
+  "website": "https://hoxhunt.com/",
+  "url": "https://support.hoxhunt.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

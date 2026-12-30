@@ -1,0 +1,13 @@
+{
+  "name": "Tracy Interviewer",
+  "description": "Set up video interviews held by an AI interviewer, invite people and read the results.",
+  "publisher": "Qode",
+  "website": "https://tracyinterview.ai/",
+  "repository": "https://github.com/Qode-Platform/tracy-ai-interviewer-plugin",
+  "url": "https://tracyinterview.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Tracy AI Interviewer. AI video and audio interviews in a natural two-way conversation. A person decides."
+}

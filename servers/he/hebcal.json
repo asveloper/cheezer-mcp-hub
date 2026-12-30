@@ -1,0 +1,13 @@
+{
+  "name": "Hebcal",
+  "description": "Convert Hebrew dates and look up Jewish holidays, Shabbat times and Torah readings.",
+  "publisher": "Hebcal",
+  "website": "https://hebcal.com/",
+  "repository": "https://github.com/hebcal/hebcal-mcp",
+  "url": "https://www.hebcal.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Model Context Protocol extension for Hebrew calendar"
+}

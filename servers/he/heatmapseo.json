@@ -1,0 +1,24 @@
+{
+  "name": "HeatmapSEO",
+  "description": "See where a business ranks on Google Maps in each part of town and check its profile and reviews.",
+  "publisher": "HeatmapSEO",
+  "website": "https://heatmapseo.com/",
+  "repository": "https://github.com/BennettBlackCode/heatmapseo",
+  "url": "https://app.heatmapseo.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HeatmapSEO API key",
+      "hint": "A HeatmapSEO API key, sent as a token. Create one in HeatmapSEO under Settings → API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "HeatmapSEO. Google Maps rank heatmaps, GBP audits, citations, reviews and AI visibility for local SEO agencies."
+}

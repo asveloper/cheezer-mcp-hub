@@ -1,0 +1,11 @@
+{
+  "name": "RegAffairs AI",
+  "description": "Cited answers on chemical, food, pharma, device, cosmetic and pesticide rules, linked to sources.",
+  "publisher": "RegAffairs AI",
+  "website": "https://regaffairsai.com/",
+  "repository": "https://github.com/RegAffairsAI/gemini-extension",
+  "url": "https://mcp.regaffairsai.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

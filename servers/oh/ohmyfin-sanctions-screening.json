@@ -1,0 +1,11 @@
+{
+  "name": "Ohmyfin Sanctions Screening",
+  "description": "Check people, companies and crypto wallets against 320 sanctions lists.",
+  "publisher": "Ohmyfin",
+  "website": "https://ohmyfin.ai/sanctions",
+  "url": "https://mcp.ohmyfin.ai/mcp/screening",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Sanctions screening for AI agents: one name or a list, daily watch, wallets, owners. 320+ lists."
+}

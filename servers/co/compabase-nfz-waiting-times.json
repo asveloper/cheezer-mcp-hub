@@ -1,0 +1,12 @@
+{
+  "name": "Compabase NFZ Waiting Times",
+  "description": "Find out where in Poland the health fund NFZ pays for the next free visit or treatment.",
+  "publisher": "Compabase",
+  "website": "https://compabase.com/",
+  "repository": "https://github.com/ContentWriterco/kolejki-nfz-mcp",
+  "url": "https://kolejki.compabase.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "NFZ waiting times in Poland: where a specialist, test or treatment is available soonest"
+}

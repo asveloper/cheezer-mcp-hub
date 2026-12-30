@@ -1,0 +1,11 @@
+{
+  "name": "Estuary",
+  "description": "Find answers about Estuary and see the data pipelines of your account there.",
+  "publisher": "Estuary",
+  "website": "https://estuary.dev/",
+  "url": "https://mcp.estuary.dev/",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

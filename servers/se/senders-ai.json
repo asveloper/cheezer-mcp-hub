@@ -1,0 +1,12 @@
+{
+  "name": "Senders.ai",
+  "description": "Run cold e-mail campaigns and follow mailboxes and replies in Senders.ai.",
+  "publisher": "Senders.ai",
+  "website": "https://senders.ai/",
+  "repository": "https://github.com/dame-senders/sendersmcp",
+  "url": "https://mcp.senders.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cold email infrastructure — campaigns, prospects, mailbox health and replies via Claude."
+}

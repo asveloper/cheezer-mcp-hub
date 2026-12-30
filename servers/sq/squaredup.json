@@ -1,0 +1,13 @@
+{
+  "name": "SquaredUp",
+  "description": "Query and manage dashboards, data streams and KPIs in SquaredUp.",
+  "publisher": "SquaredUp",
+  "website": "https://docs.squaredup.com/",
+  "repository": "https://github.com/squaredup/mcp",
+  "url": "https://mcp.squaredup.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SquaredUp (US). Query and manage SquaredUp dashboards, data streams, the knowledge graph, and KPIs (US region)."
+}

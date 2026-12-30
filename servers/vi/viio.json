@@ -1,0 +1,10 @@
+{
+  "name": "Viio",
+  "description": "See the software subscriptions of your company, their cost and their users in Viio.",
+  "publisher": "Viio",
+  "website": "https://viio.io/",
+  "url": "https://mcp.viio.io/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

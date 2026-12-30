@@ -1,0 +1,11 @@
+{
+  "name": "Sytex",
+  "description": "Look up and change field work on your building projects in Sytex, for accounts in the U.S.",
+  "publisher": "Sytex",
+  "website": "https://sytex.io/",
+  "url": "https://mcp.sytex.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Sytex. Query and update Sytex field operations in the US; EU organizations use Sytex Europe."
+}

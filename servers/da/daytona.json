@@ -1,0 +1,10 @@
+{
+  "name": "Daytona",
+  "description": "Run code in isolated cloud sandboxes on Daytona.",
+  "publisher": "Daytona",
+  "repository": "https://github.com/daytona/skills",
+  "url": "https://mcp.daytona.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 29
+}

@@ -1,0 +1,12 @@
+{
+  "name": "JobHunt",
+  "description": "Keep track of your job applications, fit your resume to each job and prepare for interviews.",
+  "publisher": "JobHunt",
+  "website": "https://jobhunt.app/",
+  "repository": "https://github.com/chrisstroud/jobhunt-connect",
+  "url": "https://jobhunt.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "JobHunt. Save jobs, tailor resumes and cover letters, and track applications in your JobHunt account.. recruiting, hiring, careers"
+}

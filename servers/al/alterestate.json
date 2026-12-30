@@ -1,0 +1,10 @@
+{
+  "name": "AlterEstate",
+  "description": "Look after the clients, homes and messages of your estate agency in AlterEstate.",
+  "publisher": "AlterEstate",
+  "website": "https://alterestate.com/",
+  "url": "https://mcp.alterestate.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

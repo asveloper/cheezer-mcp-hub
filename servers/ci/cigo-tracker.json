@@ -1,0 +1,10 @@
+{
+  "name": "Cigo Tracker",
+  "description": "See and plan the delivery routes and jobs of your drivers in Cigo Tracker.",
+  "publisher": "Cigo Tracker",
+  "website": "https://cigotracker.com/",
+  "url": "https://mcp.cigotracker.com/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

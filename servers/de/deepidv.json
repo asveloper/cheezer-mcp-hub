@@ -1,0 +1,13 @@
+{
+  "name": "deepidv",
+  "description": "Check that a person is who they say and spot fraud with deepidv.",
+  "publisher": "deepidv",
+  "website": "https://deepidv.com/",
+  "repository": "https://github.com/Deep-Identity-Inc/agent-skills",
+  "url": "https://mcp.deepidv.com/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "An MCP Server that provides identity verification and anti-fraud tools for AI agents via deepidv."
+}

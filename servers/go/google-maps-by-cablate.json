@@ -1,0 +1,124 @@
+{
+  "name": "Google Maps by cablate",
+  "description": "Find places and their reviews, plan routes and compare distances with Google Maps.",
+  "publisher": "cablate",
+  "repository": "https://github.com/cablate/mcp-google-map",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "google_maps_api_key",
+      "label": "Google Maps API key",
+      "hint": "At console.cloud.google.com, with the Places API (New), the Routes API and the Geocoding API switched on. Weather, air quality and heights need their own.",
+      "secret": true,
+      "in": "env",
+      "variable": "GOOGLE_MAPS_API_KEY"
+    }
+  ],
+  "stars": 522,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@cablate/mcp-google-map",
+      "version": "0.0.69",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-google-map",
+    "args": ["--stdio"],
+    "env": {},
+    "lives": false,
+    "bytes": 75005952
+  },
+  "tools": [
+    {
+      "name": "maps_search_nearby",
+      "description": "Find places near a specific location by type (e.g., restaurants, cafes, hotels). Use when the user wants to discover what's around a given address or coordinates, such as 'find coffee shops near…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_place_details",
+      "description": "Get comprehensive details for a specific place using its Google Maps place_id. Use after search_nearby or maps_search_places to get reviews, phone, website, and hours. Reviews, photos, and AI…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_geocode",
+      "description": "Convert an address, city name, or landmark into GPS coordinates (latitude/longitude). Use when you need coordinates for a location described in text — for example, to provide a center point for…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_reverse_geocode",
+      "description": "Convert GPS coordinates (latitude/longitude) into a human-readable street address. Use when you have coordinates from another tool's output or a user's shared location and need the actual address.",
+      "readOnly": true
+    },
+    {
+      "name": "maps_distance_matrix",
+      "description": "Calculate travel distances and durations between multiple origins and destinations in a single request. Use for comparing travel options — e.g., 'which hotel is closest to the office?' or batch…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_directions",
+      "description": "Get step-by-step navigation directions between two points with route details. Use when the user asks 'how do I get from A to B?' and needs the route summary, total distance, estimated travel time, or…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_elevation",
+      "description": "Get elevation (meters above sea level) for geographic coordinates. Use when the user asks 'how high is this place', 'is this area flood-prone', or needs altitude for hiking/cycling route profiles…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_search_places",
+      "description": "Search for places using a free-text query like 'sushi restaurants in Tokyo' or 'best coffee shops near Central Park'. More flexible than search_nearby — supports natural language queries, optional…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_timezone",
+      "description": "Get the timezone and current local time for a location. Use when the user asks 'what time is it in Tokyo', needs to coordinate a meeting across timezones, or is planning travel across timezone…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_weather",
+      "description": "Get weather for a location — current conditions, daily forecast (10 days), or hourly forecast (240 hours). Use when the user asks 'what's the weather in Paris', is planning outdoor activities, or…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_explore_area",
+      "description": "Explore what's around a location in one call — searches multiple place types, gets details for the top results, and returns a categorized summary. Use when the user asks 'what's around here'…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_plan_route",
+      "description": "Plan an optimized multi-stop route in one call — geocodes all stops, uses Routes API waypoint optimization (2 to 25 intermediate stops) to find the most efficient visit order, and returns directions…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_compare_places",
+      "description": "Compare multiple places side-by-side in one call — searches by query, gets details for each result, and optionally calculates distance from your location. Use when the user asks 'which restaurant…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_air_quality",
+      "description": "Get air quality for a location — AQI index, pollutant concentrations, and health recommendations by demographic group (elderly, children, athletes, pregnant women, etc.). Use when the user asks 'is…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_static_map",
+      "description": "Generate a map image with markers, paths, or routes — returned as an inline image the user can see directly in chat. PROACTIVELY call this tool after explore_area, plan_route, search_nearby, or…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_batch_geocode",
+      "description": "Geocode multiple addresses in one call — up to 50 addresses, returns coordinates for each. Use when the user provides a list of addresses and needs all their coordinates, e.g. 'geocode these 10…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_search_along_route",
+      "description": "Search for places along a route between two points — restaurants, cafes, gas stations, etc. ranked by minimal detour time. Use for trip planning to find meals, rest stops, or attractions between…",
+      "readOnly": true
+    },
+    {
+      "name": "maps_local_rank_tracker",
+      "description": "Track a business's local search ranking across a geographic grid (like LocalFalcon). Searches the same keyword(s) from multiple coordinates around a center point to see how rank varies by location…",
+      "readOnly": true
+    }
+  ]
+}

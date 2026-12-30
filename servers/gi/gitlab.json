@@ -1,0 +1,11 @@
+{
+  "name": "GitLab",
+  "description": "Work with issues, merge requests and pipelines of your GitLab projects.",
+  "publisher": "GitLab",
+  "url": "https://gitlab.com/api/v4/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Official GitLab MCP Server"
+}

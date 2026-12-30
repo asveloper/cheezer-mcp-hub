@@ -1,0 +1,13 @@
+{
+  "name": "ParadeDB",
+  "description": "Search ParadeDB's docs and manage your clusters and backups in ParadeDB Cloud.",
+  "publisher": "ParadeDB",
+  "website": "https://www.paradedb.com/",
+  "repository": "https://github.com/paradedb/website",
+  "url": "https://www.paradedb.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "ParadeDB. Search and read ParadeDB documentation and website content."
+}

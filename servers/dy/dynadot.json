@@ -1,0 +1,13 @@
+{
+  "name": "Dynadot",
+  "description": "Check, register and renew domains and manage their DNS in Dynadot.",
+  "publisher": "Dynadot",
+  "website": "https://www.dynadot.com/",
+  "repository": "https://github.com/dynadotmarketing/dynadot-mcp",
+  "url": "https://mcp.dynadot.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Dynadot MCP. Check availability, register and renew domains, and manage your domains and DNS with Dynadot."
+}

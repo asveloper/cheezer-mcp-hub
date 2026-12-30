@@ -1,0 +1,23 @@
+{
+  "name": "Avanciq API",
+  "description": "Free: VAT rates, BR/MX/PL codes, EN 16931 e-invoices, exact sums, WCAG checks.",
+  "publisher": "Avanciq",
+  "website": "https://avanciq.com/developers/",
+  "repository": "https://github.com/avanciq/avanciq-gemini-extension",
+  "url": "https://api.avanciq.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "No key = free: 20 calls a day per client address.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

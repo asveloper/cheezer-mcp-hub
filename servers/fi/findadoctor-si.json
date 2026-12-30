@@ -1,0 +1,11 @@
+{
+  "name": "FindADoctor.si",
+  "description": "Find US, New Zealand and France doctors by condition, procedure or place, with sources. No sign-up.",
+  "publisher": "simonlin1212",
+  "website": "https://findadoctor.si/",
+  "repository": "https://github.com/simonlin1212/findadoctor-mcp",
+  "url": "https://api.findadoctor.si/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

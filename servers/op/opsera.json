@@ -1,0 +1,25 @@
+{
+  "name": "Opsera",
+  "description": "Look after the pipelines that build and release your software in Opsera, with tasks and reports.",
+  "publisher": "Opsera",
+  "website": "https://docs.opsera.io/",
+  "repository": "https://github.com/OpseraEngineering/opsera-ai",
+  "url": "https://agent.opsera.io/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Opsera API key",
+      "hint": "Token for authenticated access.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Opsera AI Agent MCP server providing authenticated DevOps automation over SSE"
+}

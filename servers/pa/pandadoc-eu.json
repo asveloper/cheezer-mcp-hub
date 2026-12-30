@@ -1,0 +1,11 @@
+{
+  "name": "PandaDoc EU",
+  "description": "Create documents, send them for signature and track them in PandaDoc, for accounts in the EU.",
+  "publisher": "PandaDoc",
+  "website": "https://pandadoc.eu/",
+  "url": "https://mcp.pandadoc.eu/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-signature, electronic signature"
+}

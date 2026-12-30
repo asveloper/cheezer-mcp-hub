@@ -1,0 +1,13 @@
+{
+  "name": "Toolradar",
+  "description": "Search and compare software with checked prices and alternatives.",
+  "publisher": "Toolradar",
+  "website": "https://toolradar.com/",
+  "repository": "https://github.com/Nadeus/toolradar-mcp",
+  "url": "https://toolradar.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Search, compare and price software tools. Verified prices with their date, real alternatives."
+}

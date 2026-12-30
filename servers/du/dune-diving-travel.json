@@ -1,0 +1,11 @@
+{
+  "name": "DUNE Diving Travel",
+  "description": "Find diving cruises in the Red Sea, the Maldives and Indonesia with dates and cabins at DUNE.",
+  "publisher": "DUNE",
+  "website": "https://dune-world.com/",
+  "url": "https://mcp.dune-world.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

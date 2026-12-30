@@ -1,0 +1,13 @@
+{
+  "name": "Arcjet",
+  "description": "Manage how Arcjet protects your apps against bots and attacks.",
+  "publisher": "Arcjet",
+  "website": "https://arcjet.com/",
+  "repository": "https://github.com/arcjet/mcp",
+  "url": "https://api.arcjet.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Arcjet. An MCP server for Arcjet - the runtime security platform that ships with your AI code."
+}

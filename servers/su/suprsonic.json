@@ -1,0 +1,23 @@
+{
+  "name": "Suprsonic",
+  "description": "Search and scrape the web, verify contacts and make voice and video with one key.",
+  "publisher": "founden-bot",
+  "website": "https://suprsonic.ai/",
+  "repository": "https://github.com/founden-bot/suprsonic-gemini-extension",
+  "url": "https://suprsonic.ai/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Only for a client without MCP sign-in:, your key from suprsonic.ai/app/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ViewsMax",
+  "description": "Draft, schedule, and publish social posts, track offer revenue, and research outlier videos.",
+  "publisher": "sean-no-code",
+  "website": "https://viewsmax.com/",
+  "repository": "https://github.com/sean-no-code/viewsmax-plugin",
+  "url": "https://api.viewsmax.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

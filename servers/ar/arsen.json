@@ -1,0 +1,10 @@
+{
+  "name": "Arsen",
+  "description": "Look into phishing simulations and human risk data in Arsen.",
+  "publisher": "arsen-cybersecurity",
+  "repository": "https://github.com/arsen-cybersecurity/arsen-mcp-server",
+  "url": "https://api.arsen.co/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

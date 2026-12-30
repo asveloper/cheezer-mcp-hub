@@ -1,0 +1,10 @@
+{
+  "name": "Point Condomínio",
+  "description": "Ask about the apartment buildings you manage in Point Condomínio, from Brazil. It only reads.",
+  "publisher": "Point Condomínio",
+  "website": "https://pointcondominio.com.br/",
+  "url": "https://mcp.pointcondominio.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

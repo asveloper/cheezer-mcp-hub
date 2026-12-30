@@ -1,0 +1,14 @@
+{
+  "name": "Miro",
+  "description": "Read and create diagrams, documents, notes and tables on Miro boards.",
+  "publisher": "Miro",
+  "website": "https://miro.com/",
+  "repository": "https://github.com/miroapp/miro-ai",
+  "url": "https://mcp.miro.com",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 179,
+  "searchText": "Miro. Official Miro MCP server - Supports context to code and creating diagrams, docs, and data tables."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Memex",
+  "description": "Search the articles, videos and notes you saved in Memex and work with them.",
+  "publisher": "Memex",
+  "website": "https://memex.garden/",
+  "url": "https://memex.garden/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

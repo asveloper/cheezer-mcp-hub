@@ -1,0 +1,11 @@
+{
+  "name": "Valyu",
+  "description": "Search the web, scientific papers and financial data with Valyu.",
+  "publisher": "Valyu",
+  "website": "https://valyu.ai/",
+  "url": "https://mcp.valyu.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

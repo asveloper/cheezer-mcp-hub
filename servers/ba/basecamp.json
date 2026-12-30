@@ -1,0 +1,12 @@
+{
+  "name": "Basecamp",
+  "description": "Work with projects, to-dos, cards, messages, docs and schedules in Basecamp.",
+  "publisher": "37signals",
+  "website": "https://basecamp.com/ai",
+  "url": "https://mcp.basecamp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Basecamp. Basecamp's official server: projects, to-dos, cards, messages, docs, schedules, and Campfire."
+}

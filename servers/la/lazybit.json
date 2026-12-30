@@ -1,0 +1,11 @@
+{
+  "name": "LazyBit",
+  "description": "Set up LazyBit's AI agent and Translate on your website and tune them.",
+  "publisher": "LazyBit",
+  "website": "https://lazybit.ai/connect-ai",
+  "repository": "https://github.com/lazybit-ai/lazybit-plugin",
+  "url": "https://dashboard.lazybit.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

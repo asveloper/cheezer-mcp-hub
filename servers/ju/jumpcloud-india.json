@@ -1,0 +1,11 @@
+{
+  "name": "JumpCloud India",
+  "description": "Manage users, devices, groups and access in JumpCloud, for organizations in India.",
+  "publisher": "JumpCloud",
+  "website": "https://jumpcloud.com/",
+  "url": "https://mcp.in.jumpcloud.com/v1",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

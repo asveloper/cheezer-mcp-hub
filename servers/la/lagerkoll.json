@@ -1,0 +1,10 @@
+{
+  "name": "Lagerkoll",
+  "description": "Look after the stock, purchases and orders of your firm in Lagerkoll, from Sweden.",
+  "publisher": "Lagerkoll",
+  "website": "https://lagerkoll.com/",
+  "url": "https://mcp.lagerkoll.com/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

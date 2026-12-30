@@ -1,0 +1,12 @@
+{
+  "name": "Layerz",
+  "description": "Build a budget, forecast or business plan in the chat with Layerz and get it as an Excel file.",
+  "publisher": "Layerz",
+  "website": "https://layerz.cc/for-agents",
+  "repository": "https://github.com/layerzlabs/layerz-mcp",
+  "url": "https://layerz.cc/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Layerz. Financial models, budgets, forecasts and business plans an AI agent builds. Exports to Excel."
+}

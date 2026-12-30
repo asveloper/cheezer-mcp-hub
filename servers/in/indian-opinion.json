@@ -1,0 +1,11 @@
+{
+  "name": "Indian Opinion",
+  "description": "Indian news briefs synthesised from 600+ Indian outlets, ranked daily, with framing and sources.",
+  "publisher": "Indian Opinion",
+  "website": "https://indianopinion.org/agents/",
+  "repository": "https://github.com/IndianOpinion/mcp",
+  "url": "https://indianopinion.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

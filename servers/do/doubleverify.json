@@ -1,0 +1,11 @@
+{
+  "name": "DoubleVerify",
+  "description": "Ask about your ad campaigns in DoubleVerify, such as whether real people saw the ads.",
+  "publisher": "DoubleVerify",
+  "website": "https://doubleverify.com/",
+  "url": "https://mcp.doubleverify.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

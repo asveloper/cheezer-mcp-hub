@@ -1,0 +1,24 @@
+{
+  "name": "who.is",
+  "description": "Look up the owner records, DNS, certificates and history of any domain on who.is.",
+  "publisher": "who.is",
+  "website": "https://who.is/docs/api",
+  "url": "https://api.who.is/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "who.is API key",
+      "hint": "From who.is/account/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "who.is. Parsed WHOIS, RDAP, DNS, certificates, nameservers and domain history for any domain."
+}

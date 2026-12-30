@@ -1,0 +1,12 @@
+{
+  "name": "Blogmaker",
+  "description": "Write posts in Blogmaker, put them online, change the look of your blog and see who reads it.",
+  "publisher": "Blogmaker",
+  "website": "https://blogmaker.app/",
+  "url": "https://editor.blogmaker.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Blogmaker. Write and publish blog content, manage native design and settings, and read analytics in Blogmaker."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Prompeteer",
+  "description": "Write better prompts for more than 140 AI tools.",
+  "publisher": "Prompeteer",
+  "website": "https://prompeteer.ai/connect",
+  "repository": "https://github.com/prompeteer/prompeteer-mcp",
+  "url": "https://prompeteer.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

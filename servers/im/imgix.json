@@ -1,0 +1,23 @@
+{
+  "name": "imgix",
+  "description": "Make image addresses that resize and change your pictures, and look after your sources at imgix.",
+  "publisher": "imgix",
+  "website": "https://imgix.com/",
+  "url": "https://mcp.imgix.com/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "imgix API key",
+      "hint": "At dashboard.imgix.com, under API Keys. Making image addresses works without one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

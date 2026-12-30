@@ -1,0 +1,11 @@
+{
+  "name": "9fin",
+  "description": "Read news, data and analysis on corporate debt and private credit in 9fin.",
+  "publisher": "9fin",
+  "website": "https://9fin.com/",
+  "url": "https://mcp.9fin.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

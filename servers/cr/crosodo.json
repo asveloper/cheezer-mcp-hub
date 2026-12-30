@@ -1,0 +1,12 @@
+{
+  "name": "Crosodo",
+  "description": "Look up which food you may make at home and sell in each state and county of the U.S.",
+  "publisher": "Crosodo",
+  "website": "https://crosodo.com/developers",
+  "repository": "https://github.com/Terahertz-Inc/crosodo-mcp",
+  "url": "https://crosodo.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Crosodo. Cottage-food law, county 4-Box permits, food legality, label previews and baker dashboard tools."
+}

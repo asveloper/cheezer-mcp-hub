@@ -1,0 +1,23 @@
+{
+  "name": "OSHAVerify OSHA Violations Lookup",
+  "description": "OSHA inspections, citations and penalties by employer from US DOL data, with vendor screening.",
+  "publisher": "blureshot",
+  "website": "https://oshaverify.com/osha-data-api/",
+  "repository": "https://github.com/blureshot/oshaverify-mcp",
+  "url": "https://oshaverify.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it the free tools work with a daily limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

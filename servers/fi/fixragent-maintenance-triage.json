@@ -1,0 +1,22 @@
+{
+  "name": "fixRAgent maintenance triage",
+  "description": "Assess a property maintenance photo: what it is, how urgent, which trade to call.",
+  "publisher": "Russ4102",
+  "website": "https://fixragent.com/docs",
+  "repository": "https://github.com/Russ4102/fixragent-mcp",
+  "url": "https://fixragent.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "x-triage-key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-triage-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

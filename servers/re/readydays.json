@@ -1,0 +1,10 @@
+{
+  "name": "ReadyDays",
+  "description": "ReadyDays & Calendário Virtual AI agent integration: manage appointments, live availability, customers, services, holiday stays, shifts, leave, blocked time, and monthly reports (no API keys). Bundles the readydays skill.",
+  "publisher": "gistahq",
+  "repository": "https://github.com/gistahq/readydays-agent",
+  "url": "https://www.readydays.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

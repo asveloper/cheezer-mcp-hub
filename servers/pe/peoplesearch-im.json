@@ -1,0 +1,12 @@
+{
+  "name": "PeopleSearch.im",
+  "description": "B2B people search, verified work emails (single or list), LinkedIn lookup & live company intel.",
+  "publisher": "founden-bot",
+  "website": "https://peoplesearch.im/",
+  "repository": "https://github.com/founden-bot/peoplesearch-mcp",
+  "url": "https://peoplesearch.im/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "aliases": ["peoplesearch.im"],
+  "stars": 0
+}

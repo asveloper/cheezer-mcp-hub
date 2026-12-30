@@ -1,0 +1,13 @@
+{
+  "name": "CreatorDB",
+  "description": "Find creators on YouTube, Instagram and TikTok with their figures and sponsors.",
+  "publisher": "CreatorDB",
+  "website": "https://mcp.creatordb.app/",
+  "repository": "https://github.com/CreatorDB/creatordb-mcp-server",
+  "url": "https://mcp.creatordb.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CreatorDB. Creator discovery & analytics across YouTube, Instagram, TikTok (30M+) + brand/sponsor intel."
+}

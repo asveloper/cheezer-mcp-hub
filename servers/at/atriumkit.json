@@ -1,0 +1,12 @@
+{
+  "name": "AtriumKit",
+  "description": "Edit, translate and publish interactive demos and guides of your app in AtriumKit.",
+  "publisher": "AtriumKit",
+  "website": "https://www.atriumkit.com/",
+  "repository": "https://github.com/atriumkit/atriumkit-mcp",
+  "url": "https://app.atriumkit.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AtriumKit. Edit, translate, narrate, publish and analyze AtriumKit interactive demos from any MCP client."
+}

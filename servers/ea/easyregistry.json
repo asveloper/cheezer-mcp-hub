@@ -1,0 +1,11 @@
+{
+  "name": "EasyRegistry",
+  "description": "Make a gift registry, look for gifts and manage your list.",
+  "publisher": "EasyRegistry",
+  "website": "https://www.easyregistry.com.au/ai",
+  "url": "https://mcp.easyregistry.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "EasyRegistry. Find gift registries, browse gifts and gift ideas, and manage your own registry."
+}

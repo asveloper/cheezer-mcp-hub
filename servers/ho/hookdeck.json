@@ -1,0 +1,11 @@
+{
+  "name": "Hookdeck",
+  "description": "Debug and manage webhooks in Hookdeck Event Gateway and Outpost: events, deliveries, retries.",
+  "publisher": "Hookdeck",
+  "website": "https://hookdeck.com/",
+  "repository": "https://github.com/hookdeck/agent-skills",
+  "url": "https://mcp.hookdeck.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 7
+}

@@ -1,0 +1,11 @@
+{
+  "name": "vlt",
+  "description": "Look up the packages and members of your vlt registry for JavaScript packages.",
+  "publisher": "vlt",
+  "website": "https://vlt.io/",
+  "url": "https://mcp.vlt.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

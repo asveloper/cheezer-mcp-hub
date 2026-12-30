@@ -1,0 +1,11 @@
+{
+  "name": "MaxiFi",
+  "description": "Plan your spending and your retirement in the U.S. and run reports in MaxiFi.",
+  "publisher": "MaxiFi",
+  "website": "https://maxifi.com/",
+  "url": "https://mcp.maxifi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

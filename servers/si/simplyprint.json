@@ -1,0 +1,11 @@
+{
+  "name": "SimplyPrint",
+  "description": "3D print farm management for AI. Monitor, queue, and control prints on your SimplyPrint account.",
+  "publisher": "SimplyPrint",
+  "website": "https://simplyprint.io/",
+  "repository": "https://github.com/SimplyPrint/simplyprint-gemini-extension",
+  "url": "https://simplyprint.io/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

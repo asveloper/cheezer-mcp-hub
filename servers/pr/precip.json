@@ -1,0 +1,12 @@
+{
+  "name": "Precip",
+  "description": "Get past rain, soil data and forecasts for any point in the U.S. and Canada from Precip.",
+  "publisher": "Precip",
+  "website": "https://api-docs.precip.ai/",
+  "url": "https://api.precip.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Precip. Weather history, nowcasts, forecasts, and soil data for saved locations or any US or Canada point."
+}

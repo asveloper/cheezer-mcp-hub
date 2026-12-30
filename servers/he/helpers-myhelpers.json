@@ -1,0 +1,11 @@
+{
+  "name": "Helpers / MyHelpers",
+  "description": "Search verified domestic helpers, estimate legal kasambahay salaries, and read hiring guides.",
+  "publisher": "kaizen-brands",
+  "website": "https://myhelpers.co/developers/agents",
+  "repository": "https://github.com/kaizen-brands/helpers-agent",
+  "url": "https://myhelpers.co/api/v1/public/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0
+}

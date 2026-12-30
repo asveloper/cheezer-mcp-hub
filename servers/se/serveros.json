@@ -1,0 +1,10 @@
+{
+  "name": "ServerOS",
+  "description": "Check a Linux server, its ports and its domain before you put the open panel ServerOS on it.",
+  "publisher": "ServerOS",
+  "website": "https://serveros.com/",
+  "url": "https://serveros.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

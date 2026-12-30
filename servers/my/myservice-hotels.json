@@ -1,0 +1,11 @@
+{
+  "name": "MyService Hotels",
+  "description": "Search and compare hotels in over 220 countries with live prices on Pakistan's MyService.",
+  "publisher": "MyService",
+  "website": "https://myservice.pk/",
+  "url": "https://mcp.myservice.pk/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MyService Hotels. AI hotel search and booking: millions of properties, 85,000+ cities, live rates.. travel, booking, trips"
+}

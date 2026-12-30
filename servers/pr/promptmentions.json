@@ -1,0 +1,11 @@
+{
+  "name": "PromptMentions",
+  "description": "Read-only AI visibility data: brand mentions, cited sources and answers across AI engines.",
+  "publisher": "jimbob1414",
+  "website": "https://promptmentions.com/developers",
+  "repository": "https://github.com/jimbob1414/promptmentions-mcp",
+  "url": "https://promptmentions.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

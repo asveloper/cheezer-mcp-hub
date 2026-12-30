@@ -1,0 +1,11 @@
+{
+  "name": "Antevo Trademark",
+  "description": "Screen a name in 50+ trademark registers (Swiss, EU, UK, US), company and domain checks. No account.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/trademark",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://trademark.antevo.ch/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

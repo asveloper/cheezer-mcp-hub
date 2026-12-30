@@ -1,0 +1,12 @@
+{
+  "name": "Tommos",
+  "description": "Work with your contacts, deals, forms and bookings in the CRM Tommos.",
+  "publisher": "Tommos",
+  "website": "https://tommos.ai/agents",
+  "repository": "https://github.com/TommosCRM/tommos-mcp",
+  "url": "https://app.tommos.ai/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tommos. A CRM with AI agents that take B2B inquiries to a signed contract. Contacts, deals, forms, bookings.. CRM"
+}

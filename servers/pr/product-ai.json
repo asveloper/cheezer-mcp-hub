@@ -1,0 +1,11 @@
+{
+  "name": "Product.ai",
+  "description": "Check whether what is said about a product is true and what to buy, on Product.ai.",
+  "publisher": "Product.ai",
+  "website": "https://product.ai/",
+  "url": "https://mcp.product.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Seedtable",
+  "description": "Look up startups, investors, funding rounds and company exits in the Seedtable database.",
+  "publisher": "Seedtable",
+  "website": "https://seedtable.com/",
+  "url": "https://mcp.seedtable.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ChatbotX",
+  "description": "Omnichannel customer messaging, CRM contacts, flows, sequences, broadcasts, and AI automation.",
+  "publisher": "ChatbotX",
+  "website": "https://chatbotx.io/",
+  "repository": "https://github.com/ChatbotXIO/chatbotx-agent",
+  "url": "https://app.chatbotx.io/mcp/messages",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 5
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Keap",
+  "description": "Look up and update the contacts and deals of your small business in Keap.",
+  "publisher": "Keap",
+  "website": "https://keap.com/",
+  "url": "https://api.keap.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "CRM"
+}

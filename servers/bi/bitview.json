@@ -1,0 +1,12 @@
+{
+  "name": "Bitview",
+  "description": "Look up Bitcoin blocks, addresses, waiting transactions, mining and figures over time.",
+  "publisher": "Bitview",
+  "website": "https://bitview.space/",
+  "repository": "https://github.com/bitcoinresearchkit/mono",
+  "url": "https://bitview.space/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Bitview. Read-only Bitcoin chain, mempool, mining, market and on-chain analytics, with a skill; no API key."
+}

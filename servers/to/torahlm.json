@@ -1,0 +1,11 @@
+{
+  "name": "TorahLM",
+  "description": "Read and search Tanakh, Talmud and Jewish law, with dictionaries, lessons and prayer times.",
+  "publisher": "TorahLM",
+  "website": "https://torahlm.org/",
+  "url": "https://torahlm.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TorahLM. Jewish primary sources (Tanakh, Talmud, halacha), Halachipedia, dictionaries, shiurim and zmanim."
+}

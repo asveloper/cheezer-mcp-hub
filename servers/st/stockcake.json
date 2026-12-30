@@ -1,0 +1,12 @@
+{
+  "name": "StockCake",
+  "description": "Search millions of free AI-made pictures and videos on StockCake.",
+  "publisher": "StockCake",
+  "website": "https://stockcake.com/",
+  "url": "https://stockcake.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "StockCake. Search millions of CC0 public-domain AI images: previews, dimensions, provenance, license."
+}

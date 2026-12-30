@@ -1,0 +1,11 @@
+{
+  "name": "Candis",
+  "description": "Look after the incoming invoices of your company and their approval in Candis, from Germany.",
+  "publisher": "Candis",
+  "website": "https://candis.io/",
+  "url": "https://mcp.candis.io/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

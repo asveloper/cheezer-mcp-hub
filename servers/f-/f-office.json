@@ -1,0 +1,10 @@
+{
+  "name": "F-Office",
+  "description": "Open and change Word documents with F-Office, a free and open replacement for Word.",
+  "publisher": "F-Office",
+  "website": "https://f-office.org/",
+  "url": "https://f-office.org/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

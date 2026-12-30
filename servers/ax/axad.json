@@ -1,0 +1,12 @@
+{
+  "name": "Axad",
+  "description": "Learn a language with lessons, flash cards and voice practice in Axad.",
+  "publisher": "Axad",
+  "website": "https://axad.ai/developers",
+  "repository": "https://github.com/axad-ai/plugins",
+  "url": "https://mcp.axad.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Axad. AI language tutor: lessons, flash cards with spaced review, voice, Dutch inburgering practice."
+}

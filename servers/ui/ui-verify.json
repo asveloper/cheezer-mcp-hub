@@ -1,0 +1,12 @@
+{
+  "name": "UI Verify",
+  "description": "Visual testing for coding agents: your agent sees every UI change it makes and triages each diff.",
+  "publisher": "UI Verify",
+  "website": "https://uiverify.ai/",
+  "repository": "https://github.com/uiverify/uiverify",
+  "url": "https://uiverify.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["uiverify"],
+  "stars": 43
+}

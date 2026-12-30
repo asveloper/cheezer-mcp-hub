@@ -1,0 +1,11 @@
+{
+  "name": "Fourvenues",
+  "description": "Look up the events, tickets and guest lists of nightclubs you work with in Fourvenues.",
+  "publisher": "Fourvenues",
+  "website": "https://fourvenues.com/",
+  "url": "https://mcp.fourvenues.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

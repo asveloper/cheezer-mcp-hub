@@ -1,0 +1,11 @@
+{
+  "name": "CluGTM",
+  "description": "Find business contacts and complete their details in CluGTM, once called Cleanlist.",
+  "publisher": "CluGTM",
+  "website": "https://cleanlist.ai/",
+  "url": "https://mcp.cleanlist.ai/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

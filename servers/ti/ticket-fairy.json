@@ -1,0 +1,12 @@
+{
+  "name": "Ticket Fairy",
+  "description": "Find public events and their ticket pages on Ticket Fairy.",
+  "publisher": "Ticket Fairy",
+  "website": "https://ticketfairy.com/",
+  "url": "https://www.ticketfairy.com/agentic/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Find public events and event links, then continue to browser checkout."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Memo AI",
+  "description": "Look up what was said in your meetings and recordings in Memo AI, a service in Russian.",
+  "publisher": "Memo AI",
+  "website": "https://memoai.tech/",
+  "url": "https://mcp.memoai.tech/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

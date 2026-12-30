@@ -1,0 +1,12 @@
+{
+  "name": "Paycor",
+  "description": "Find workforce figures and complete payroll and HR tasks in Paycor.",
+  "publisher": "Paycor",
+  "website": "https://www.paycor.com/",
+  "url": "https://apis.paycor.com/mcp/wise-assistant/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "HR, human resources"
+}

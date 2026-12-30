@@ -1,0 +1,13 @@
+{
+  "name": "Most Recommended Books",
+  "description": "Find books that known people recommend and the reading order of series.",
+  "publisher": "Most Recommended Books",
+  "website": "https://mostrecommendedbooks.com/",
+  "repository": "https://github.com/richardreeze/mrb-api",
+  "url": "https://mostrecommendedbooks.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Most Recommended Books. Read-only MCP server for verified book recommendations and reading lists."
+}

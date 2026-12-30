@@ -1,0 +1,11 @@
+{
+  "name": "FirmTape",
+  "description": "See at which price levels big option trades may move the S&P 500, in FirmTape. It only reads.",
+  "publisher": "FirmTape",
+  "website": "https://firmtape.com/",
+  "url": "https://mcp.firmtape.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FirmTape - SPX, ES, NQ, RTY gamma levels, 100+ symbols. SPX, ES, NQ and RTY futures gamma levels (GEX), 1,000+ SPX sessions, plus 100+ ETFs and stocks"
+}

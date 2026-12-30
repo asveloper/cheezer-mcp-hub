@@ -1,0 +1,10 @@
+{
+  "name": "OneVision.ai",
+  "description": "Ask about the marketing, sales and stock of your car dealership in OneVision.",
+  "publisher": "OneVision.ai",
+  "website": "https://onevision.ai/",
+  "url": "https://mcp.onevision.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

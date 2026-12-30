@@ -1,0 +1,12 @@
+{
+  "name": "Diktuy",
+  "description": "Find who said what in meetings and dictations you recorded with the Russian service Diktuy.",
+  "publisher": "Diktuy",
+  "website": "https://diktuy.ru/",
+  "repository": "https://github.com/diktuy/skills",
+  "url": "https://mcp.diktuy.ru/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Diktuy (Диктуй). Search meetings, transcripts and dictations in Diktuy: speakers, timestamps, tasks. Russian-first."
+}

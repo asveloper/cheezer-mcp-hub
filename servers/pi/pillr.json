@@ -1,0 +1,11 @@
+{
+  "name": "Pillr",
+  "description": "Look up home prices and rents in French towns and which permit a building project needs.",
+  "publisher": "Pillr",
+  "website": "https://pillr.fr/",
+  "url": "https://pillr.fr/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Pillr, la donnée immobilière française. Prix au m² communal, synthèse de marché et formalité d'urbanisme, sur données publiques françaises."
+}

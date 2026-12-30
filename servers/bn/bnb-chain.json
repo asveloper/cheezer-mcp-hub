@@ -1,0 +1,148 @@
+{
+  "name": "BNB Chain",
+  "description": "Look up blocks, transactions, contracts, tokens and NFTs on BNB Smart Chain, opBNB and other EVM networks. It only reads.",
+  "publisher": "BNB Chain",
+  "website": "https://www.bnbchain.org/",
+  "repository": "https://github.com/bnb-chain/bnbchain-mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["bnbchain"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 61,
+  "excludeTools": [
+    "register_erc8004_agent",
+    "set_erc8004_agent_uri",
+    "write_contract",
+    "get_native_balance",
+    "get_erc20_balance",
+    "create_erc20_token",
+    "get_address_from_private_key",
+    "transfer_native_token",
+    "approve_token_spending",
+    "transfer_erc20",
+    "transfer_nft",
+    "transfer_erc1155",
+    "gnfd_get_account_balance",
+    "gnfd_create_bucket",
+    "gnfd_create_file",
+    "gnfd_create_folder",
+    "gnfd_list_buckets",
+    "gnfd_delete_object",
+    "gnfd_delete_bucket",
+    "gnfd_get_bucket_full_info",
+    "gnfd_download_object",
+    "gnfd_get_payment_accounts",
+    "gnfd_create_payment_account",
+    "gnfd_deposit_to_payment",
+    "gnfd_withdraw_from_payment",
+    "confirm_transfer"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@bnb-chain/mcp",
+      "version": "1.6.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "bnbchain-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 236994560
+  },
+  "tools": [
+    {
+      "name": "get_erc8004_agent",
+      "description": "Get agent info from the ERC-8004 Identity Registry: owner address and tokenURI (metadata URI)."
+    },
+    {
+      "name": "get_erc8004_agent_wallet",
+      "description": "Get the verified payment wallet address for an ERC-8004 agent (for x402 / agent payments). Set on-chain via setAgentWallet; defaults to owner on registration."
+    },
+    {
+      "name": "get_block_by_hash",
+      "description": "Get block metadata by hash. Returns number, hash, timestamp, gasUsed, transaction count, and optionally transaction hashes (not full tx data)."
+    },
+    {
+      "name": "get_block_by_number",
+      "description": "Get block metadata by number. Returns number, hash, timestamp, gasUsed, transaction count, and optionally transaction hashes (not full tx data)."
+    },
+    {
+      "name": "get_latest_block",
+      "description": "Get the latest block metadata. Returns number, hash, timestamp, gasUsed, transaction count, and optionally transaction hashes (not full tx data)."
+    },
+    {
+      "name": "is_contract",
+      "description": "Check if an address is a smart contract or an externally owned account (EOA)"
+    },
+    {
+      "name": "read_contract",
+      "description": "Read data from a smart contract by calling a view/pure function. Response is truncated if it exceeds maxResponseSize bytes."
+    },
+    {
+      "name": "get_chain_info",
+      "description": "Get chain information for a specific network"
+    },
+    {
+      "name": "get_supported_networks",
+      "description": "Get list of supported networks"
+    },
+    {
+      "name": "get_erc20_token_info",
+      "description": "Get ERC20 token information"
+    },
+    {
+      "name": "get_transaction",
+      "description": "Get detailed information about a specific transaction by its hash. Includes sender, recipient, value, data, and more."
+    },
+    {
+      "name": "estimate_gas",
+      "description": "Estimate the gas cost for a transaction"
+    },
+    {
+      "name": "get_nft_info",
+      "description": "Get detailed information about a specific NFT (ERC721 token), including collection name, symbol, token URI, and current owner if available."
+    },
+    {
+      "name": "get_erc1155_token_metadata",
+      "description": "Get the metadata for an ERC1155 token (multi-token standard used for both fungible and non-fungible tokens). The metadata typically points to JSON metadata about the token."
+    },
+    {
+      "name": "gnfd_get_all_sps",
+      "description": "Get a list of all storage providers in the Greenfield network"
+    },
+    {
+      "name": "gnfd_list_objects",
+      "description": "List objects in a bucket with pagination. Returns totalCount and hasMore for paging."
+    },
+    {
+      "name": "gnfd_get_bucket_info",
+      "description": "Get detailed information about a bucket"
+    },
+    {
+      "name": "gnfd_get_object_info",
+      "description": "Get detailed information about an object in a bucket"
+    },
+    {
+      "name": "gnfd_get_payment_account_info",
+      "description": "Get the info for a payment account"
+    },
+    {
+      "name": "resolve_dapp",
+      "description": "Check whether a website URL or domain belongs to a dApp in the DappBay official registry. Use this first whenever the user shares a link and asks if it is official, legit, or safe (for example an…"
+    },
+    {
+      "name": "get_dapp",
+      "description": "Get the official DappBay profile of one BNB Chain dApp: official website, social links, category, chains, Red Alarm (when present: risk_level + human-readable reason), profile_updated_at (when the…"
+    },
+    {
+      "name": "search_dapps",
+      "description": "Search the DappBay official registry for BNB Chain dApps by name keyword, category or chain. Each result includes the official website and Red Alarm (risk_level + reason when flagged). Use page…"
+    },
+    {
+      "name": "top_dapps",
+      "description": "Rank BNB Chain dApps on DappBay by users, TVL or transactions over a daily, weekly or monthly window, optionally within a category or chain. Each item carries metrics with metrics_as_of, the date of…"
+    }
+  ]
+}

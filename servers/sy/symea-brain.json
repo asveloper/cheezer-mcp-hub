@@ -1,0 +1,21 @@
+{
+  "name": "Symea Brain",
+  "description": "Keep a company's knowledge in separated compartments with living files.",
+  "publisher": "hugodupont16",
+  "repository": "https://github.com/hugodupont16/symea-brain-plugin",
+  "url": "https://brain.sol6.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "symea_mcp_token",
+      "label": "Symea MCP token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

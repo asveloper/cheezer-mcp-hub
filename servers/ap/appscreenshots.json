@@ -1,0 +1,12 @@
+{
+  "name": "AppScreenshots",
+  "description": "Design the pictures of your app for the App Store and Google Play, with frames and captions.",
+  "publisher": "AppScreenshots",
+  "website": "https://appscreenshots.net/",
+  "repository": "https://github.com/horace68/appscreenshots-mcp",
+  "url": "https://appscreenshots.net/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AppScreenshots. Create and edit app store screenshot projects with AI, then export in the web editor."
+}

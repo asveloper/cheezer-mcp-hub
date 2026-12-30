@@ -1,0 +1,12 @@
+{
+  "name": "Meridian for Xero",
+  "description": "Read and change invoices, bills and reports in Xero for one or more organizations.",
+  "publisher": "Pilot",
+  "website": "https://meridian.pilot.com/",
+  "url": "https://xero-connector.meridian.pilot.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "AI Agent Connector by Meridian. Connect Xero to AI agents with secure read or write access across multiple organisations."
+}

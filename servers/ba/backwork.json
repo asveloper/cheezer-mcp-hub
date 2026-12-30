@@ -1,0 +1,12 @@
+{
+  "name": "Backwork",
+  "description": "Look up what Medicare and U.S. health insurers pay for, when to ask first and what changed.",
+  "publisher": "Backwork",
+  "website": "https://backworkhealth.com/",
+  "repository": "https://github.com/tylergibbs1/backwork-mcp",
+  "url": "https://backworkhealth.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Backwork. Medicare and commercial payer policies, prior auth, claim risk, and medical codes from Backwork."
+}

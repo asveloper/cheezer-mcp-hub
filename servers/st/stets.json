@@ -1,0 +1,11 @@
+{
+  "name": "Stets",
+  "description": "A website builder without a dashboard. Your own AI builds your site.",
+  "publisher": "Stets",
+  "website": "https://stets.app/",
+  "repository": "https://github.com/stets-app/plugin",
+  "url": "https://stets.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

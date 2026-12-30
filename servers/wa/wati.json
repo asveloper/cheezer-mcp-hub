@@ -1,0 +1,11 @@
+{
+  "name": "Wati",
+  "description": "Manage Wati WhatsApp and Instagram contacts, chats, campaigns and templates, plus Astra AI agents.",
+  "publisher": "Wati",
+  "website": "https://www.wati.io/",
+  "repository": "https://github.com/wati-io/wati-mcp",
+  "url": "https://mcp.wati.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

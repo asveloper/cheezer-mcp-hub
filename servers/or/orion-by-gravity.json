@@ -1,0 +1,10 @@
+{
+  "name": "Orion by Gravity",
+  "description": "Ask questions about your company's data and automate regular reports with Orion.",
+  "publisher": "Gravity",
+  "website": "https://bygravity.com/",
+  "url": "https://g.runorion.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

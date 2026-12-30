@@ -1,0 +1,11 @@
+{
+  "name": "Netlify",
+  "description": "Create, deploy and manage websites and their settings on Netlify.",
+  "publisher": "Netlify",
+  "website": "https://www.netlify.com/",
+  "url": "https://mcp.netlify.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

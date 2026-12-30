@@ -1,0 +1,11 @@
+{
+  "name": "Tallybuy",
+  "description": "Compare prices of shops in Germany with shipping and see how they changed.",
+  "publisher": "Tallybuy",
+  "website": "https://tallybuy.com/developers",
+  "url": "https://tallybuy.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Tallybuy. Price comparison; markets from list_markets. Read-only, no account. Shop links carry a commission."
+}

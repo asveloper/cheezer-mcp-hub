@@ -1,0 +1,12 @@
+{
+  "name": "Breeze Cloud",
+  "description": "Look after photo booths at events with Breeze Cloud and see their pictures and survey answers.",
+  "publisher": "Breeze Software",
+  "website": "https://www.breezesoftware.com/",
+  "url": "https://cloud.breezesoftware.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Breeze Cloud. Photo booth software: events, booths, media, surveys and licences via OAuth."
+}

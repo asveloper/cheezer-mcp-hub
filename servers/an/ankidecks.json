@@ -1,0 +1,12 @@
+{
+  "name": "AnkiDecks",
+  "description": "Turn lecture slides, PDFs, notes and YouTube videos into flashcards for Anki.",
+  "publisher": "AnkiDecks",
+  "website": "https://ankidecks.ai/",
+  "repository": "https://github.com/jjman2321/ankidecks-mcp",
+  "url": "https://ankidecks.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AnkiDecks. Make Anki flashcards from lecture PDFs, slides, notes and YouTube videos, each with its source page."
+}

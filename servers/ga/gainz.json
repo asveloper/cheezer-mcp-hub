@@ -1,0 +1,11 @@
+{
+  "name": "Gainz",
+  "description": "Review training, plan workouts and log meals and gym visits in your connected Gainz account.",
+  "publisher": "gainz-ai-dev",
+  "website": "https://www.gainz.ai/help/connected-apps",
+  "repository": "https://github.com/gainz-ai-dev/gainz-mcp",
+  "url": "https://api.gainz.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

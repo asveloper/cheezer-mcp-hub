@@ -1,0 +1,11 @@
+{
+  "name": "ConBridge",
+  "description": "Known vulnerabilities on the systems you own, fixed with your approval.",
+  "publisher": "arven-soft",
+  "website": "https://conbridge.app/",
+  "repository": "https://github.com/arven-soft/conbridge-gemini",
+  "url": "https://mcp.conbridge.app/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

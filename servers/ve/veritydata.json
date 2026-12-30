@@ -1,0 +1,10 @@
+{
+  "name": "VerityData",
+  "description": "Look up what company insiders buy and sell, filings and research in VerityData, once InsiderScore.",
+  "publisher": "Verity",
+  "website": "https://insiderscore.com/",
+  "url": "https://mcp.insiderscore.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

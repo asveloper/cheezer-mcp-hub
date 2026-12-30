@@ -1,0 +1,10 @@
+{
+  "name": "Strise",
+  "description": "Check companies and people for money laundering risks in Strise.",
+  "publisher": "Strise",
+  "website": "https://strise.ai/",
+  "url": "https://mcp.strise.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

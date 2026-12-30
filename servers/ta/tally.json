@@ -1,0 +1,11 @@
+{
+  "name": "Tally",
+  "description": "Create online forms and surveys and read the answers people sent in Tally.",
+  "publisher": "Tally",
+  "website": "https://tally.so/",
+  "url": "https://api.tally.so/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

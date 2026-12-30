@@ -1,0 +1,11 @@
+{
+  "name": "Meow",
+  "description": "Look after the business account of your company at Meow: transfers, cards, bills and tax forms.",
+  "publisher": "Meow",
+  "website": "https://meow.com/",
+  "url": "https://mcp.meow.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

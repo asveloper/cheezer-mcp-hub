@@ -1,0 +1,13 @@
+{
+  "name": "Zigpoll",
+  "description": "Analyze the answers and trends of your Zigpoll surveys.",
+  "publisher": "Zigpoll",
+  "website": "https://zigpoll.com/",
+  "repository": "https://github.com/JasonZigelbaum/zigpoll-mcp-plugin",
+  "url": "https://mcp.zigpoll.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Zigpoll. Analyze Zigpoll survey responses, track trends, and get AI-powered insights."
+}

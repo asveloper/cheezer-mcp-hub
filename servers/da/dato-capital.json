@@ -1,0 +1,11 @@
+{
+  "name": "Dato Capital",
+  "description": "Look up companies, directors and filings in the registers of 38 jurisdictions.",
+  "publisher": "Dato Capital",
+  "website": "https://api.datocapital.com/",
+  "url": "https://mcp.datocapital.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Dato Capital. Companies, directors and filings from the official registers of 38 jurisdictions."
+}

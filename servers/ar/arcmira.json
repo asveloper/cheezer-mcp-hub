@@ -1,0 +1,12 @@
+{
+  "name": "Arcmira",
+  "description": "YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers.",
+  "publisher": "Arcmira",
+  "website": "https://arcmira.com/",
+  "repository": "https://github.com/arcmira/mcp",
+  "url": "https://mcp.arcmira.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "aliases": ["arcmira"],
+  "stars": 31
+}

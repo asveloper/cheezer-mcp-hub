@@ -1,0 +1,11 @@
+{
+  "name": "PublishQ",
+  "description": "Schedule and publish social media posts, organize media, and keep each brand in its own workspace.",
+  "publisher": "PublishQ",
+  "website": "https://publishq.com/",
+  "repository": "https://github.com/PublishQ/social-media-skills",
+  "url": "https://publishq.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

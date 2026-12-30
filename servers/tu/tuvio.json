@@ -1,0 +1,22 @@
+{
+  "name": "Tuvio",
+  "description": "Scan an app for leaked keys, open Supabase tables and unsafe packages with Tuvio.",
+  "publisher": "Tuvio",
+  "website": "https://tuvio.dev/",
+  "url": "https://api.tuvio.dev/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Tuvio API key",
+      "hint": "Tuvio access token. Create one at tuvio.dev/app/settings/connected-ais.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Tuvio. Security scans for AI-built apps: leaked keys, open Supabase RLS, vulnerable packages, live sites."
+}

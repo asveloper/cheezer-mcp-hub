@@ -1,0 +1,12 @@
+{
+  "name": "Strix",
+  "description": "Run penetration tests with Strix, sort the findings and review pull requests.",
+  "publisher": "Strix",
+  "website": "https://strix.ai/",
+  "url": "https://app.strix.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Strix. AI pentesting: run scans, triage vulnerabilities, review PRs, manage schedules and assets."
+}

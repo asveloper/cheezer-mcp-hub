@@ -1,0 +1,11 @@
+{
+  "name": "Plotly Cloud",
+  "description": "Build data apps with Plotly Dash and publish them on Plotly Cloud.",
+  "publisher": "Plotly",
+  "website": "https://plotly.com/",
+  "url": "https://cloud.plotly.com/_mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

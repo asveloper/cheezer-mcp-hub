@@ -1,0 +1,11 @@
+{
+  "name": "CloudEagle",
+  "description": "See the software subscriptions of your company, their users and their cost in CloudEagle.",
+  "publisher": "CloudEagle",
+  "website": "https://cloudeagle.ai/",
+  "url": "https://mcp.cloudeagle.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

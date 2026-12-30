@@ -1,0 +1,12 @@
+{
+  "name": "TypeMatchup",
+  "description": "Check which types of Pokémon are strong or weak against each other.",
+  "publisher": "TypeMatchup",
+  "website": "https://www.typematchup.org/",
+  "repository": "https://github.com/lincyang720/type-chart-calculator",
+  "url": "https://www.typematchup.org/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TypeMatchup. Calculate Pokémon type matchups, check weaknesses and resistances, and look up Pokémon by name."
+}

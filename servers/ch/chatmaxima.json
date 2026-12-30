@@ -1,0 +1,11 @@
+{
+  "name": "ChatMaxima",
+  "description": "Build and test ChatMaxima chatbots, WhatsApp templates and Flows, and triage your customer inbox.",
+  "publisher": "ChatMaxima",
+  "website": "https://chatmaxima.com/",
+  "repository": "https://github.com/chatmaxima-com/chatmaxima-gemini-cli-extension",
+  "url": "https://chatmaxima.com/mcp/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

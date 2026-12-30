@@ -1,0 +1,10 @@
+{
+  "name": "GovMarket Australia",
+  "description": "Find public tenders in Australia and see who wins them on GovMarket.",
+  "publisher": "GovMarket",
+  "website": "https://govmarket.com.au/",
+  "url": "https://mcp.govmarket.com.au/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

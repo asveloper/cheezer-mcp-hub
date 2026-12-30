@@ -1,0 +1,10 @@
+{
+  "name": "Sensei",
+  "description": "Look up the sales processes of your team and draft new ones in Sensei, used in Russia.",
+  "publisher": "Sensei",
+  "website": "https://sensei.plus/",
+  "url": "https://mcp.sensei.plus/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

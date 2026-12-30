@@ -1,0 +1,13 @@
+{
+  "name": "LuxAlgo",
+  "description": "Look up trading indicators, strategies and prop firms and keep your trade journal at LuxAlgo.",
+  "publisher": "LuxAlgo",
+  "website": "https://www.luxalgo.com/",
+  "repository": "https://github.com/LuxAlgo/luxalgo-mcp-server",
+  "url": "https://mcp.luxalgo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "LuxAlgo MCP. LuxAlgo for AI agents: the Library, prop firms, Market Trackers, Edge Stats, and your Trade Journal"
+}

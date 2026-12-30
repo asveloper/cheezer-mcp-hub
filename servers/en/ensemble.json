@@ -1,0 +1,11 @@
+{
+  "name": "ENSEMBLE",
+  "description": "Screener, market and economic data, and backtesting for stocks, ETFs, funds and crypto.",
+  "publisher": "maddox-southard",
+  "website": "https://www.ensemble.markets/",
+  "repository": "https://github.com/maddox-southard/ensemble-plugin",
+  "url": "https://api.ensemble.markets/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

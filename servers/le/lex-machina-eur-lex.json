@@ -1,0 +1,45 @@
+{
+  "name": "Lex Machina: EUR-Lex",
+  "description": "Read EU laws in Polish by their CELEX number and find rulings of the EU court by number or words.",
+  "publisher": "michaleiatrak-star",
+  "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 386,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "michaleiatrak-star/Lex-Machina",
+      "commit": "1c842da9da0b3c2bfac3238db0357376d46f1763",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "eurlex"],
+    "env": {},
+    "lives": false,
+    "bytes": 135966720
+  },
+  "tools": [
+    {
+      "name": "eurlex_lookup",
+      "title": "Akt prawa UE w Cellar po numerze CELEX — metadane i status obowiązywania",
+      "description": "Tytuł (PL), data, status obowiązywania i data końca obowiązywania aktu UE z Cellar (SPARQL) po numerze CELEX, np. 32016R0679 (RODO). FOUND/NOT_FOUND/AMBIGUOUS/ERROR. Podaje też najnowszą konsolidację…",
+      "readOnly": true
+    },
+    {
+      "name": "eurlex_tsue",
+      "title": "Orzecznictwo TSUE — po sygnaturze sprawy, ECLI, CELEX albo frazie",
+      "description": "Sygnatura („C-131/12”, „T-604/18”) przeliczana na CELEX; ECLI; CELEX (6…); fraza w polskim tytule (wyroki od dataOd, domyślnie 2015). Wynik: wyrok jako result, opinia RG/postanowienia jako powiązane.",
+      "readOnly": true
+    },
+    {
+      "name": "eurlex_tekst",
+      "title": "Treść aktu UE z Cellar — cały tekst porcjami albo jeden artykuł",
+      "description": "Brzmienie aktu UE po CELEX (także konsolidacji 0…-RRRRMMDD) z Cellar REST. Z artykul (np. \"10\") — tekst artykułu; bez — porcja tekstu (offset) i lista artykułów. Domyślnie najnowsza konsolidacja, gdy…",
+      "readOnly": true
+    }
+  ]
+}

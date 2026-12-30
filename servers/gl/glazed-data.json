@@ -1,0 +1,23 @@
+{
+  "name": "Glazed Data",
+  "description": "Look up U.S. rent limits and income limits for housing aid by ZIP code in Glazed Data.",
+  "publisher": "Glazed Data",
+  "website": "https://glazeddata.com/rent-limits/",
+  "url": "https://mcp.glazeddata.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Glazed Data API key",
+      "hint": "Without it you see HUD's fair rents. The other figures need a key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Glazed Data Rent Limits. US rent limits by ZIP. HUD Fair Market Rent free, no key; paid layers need a key."
+}

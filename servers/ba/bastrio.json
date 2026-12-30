@@ -1,0 +1,23 @@
+{
+  "name": "Bastrio",
+  "description": "Work on your remote servers, files and databases through Bastrio, over SSH and remote desktop.",
+  "publisher": "Bastrio",
+  "website": "https://bastr.io/",
+  "url": "https://bastr.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Bastrio API key",
+      "hint": "Create a key in the Bastrio workspace MCP API keys page.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Bastrio. Manage remote servers, SSH terminals, files, databases and proxies with scoped access and approvals."
+}

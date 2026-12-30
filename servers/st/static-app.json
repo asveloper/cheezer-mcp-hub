@@ -1,0 +1,11 @@
+{
+  "name": "Static.app",
+  "description": "Put simple websites online and look after them at the host Static.app.",
+  "publisher": "Static.app",
+  "website": "https://static.app/",
+  "url": "https://mcp.static.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

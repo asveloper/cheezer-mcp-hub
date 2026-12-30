@@ -1,0 +1,12 @@
+{
+  "name": "MeteoSwiss Weather",
+  "description": "Look up the weather, measurements and pollen in Switzerland from MeteoSwiss. It only reads.",
+  "publisher": "ars.is",
+  "website": "https://ars.is/",
+  "repository": "https://github.com/eins78/meteoswiss-llm-tools",
+  "url": "https://meteoswiss-mcp.ars.is/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MeteoSwiss MCP Server. Swiss weather data for AI assistants — forecasts, measurements, stations, pollen."
+}

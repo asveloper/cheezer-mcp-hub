@@ -1,0 +1,12 @@
+{
+  "name": "BankSync",
+  "description": "Read your bank accounts, transactions, balances and investments through BankSync.",
+  "publisher": "BankSync",
+  "website": "https://banksync.io/developers",
+  "repository": "https://github.com/banksynchq/banksync-mcp",
+  "url": "https://mcp.banksync.io",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BankSync. Connect AI agents to bank accounts, transactions, balances, and investments."
+}

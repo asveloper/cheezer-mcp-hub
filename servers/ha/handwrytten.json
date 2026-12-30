@@ -1,0 +1,11 @@
+{
+  "name": "Handwrytten",
+  "description": "Choose a card, see your text in handwriting and have it sent by post with Handwrytten.",
+  "publisher": "Handwrytten",
+  "website": "https://handwrytten.com/",
+  "url": "https://mcp.handwrytten.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

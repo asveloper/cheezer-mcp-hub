@@ -1,0 +1,11 @@
+{
+  "name": "TicketSwap",
+  "description": "Find tickets that other fans resell for concerts, festivals and sports on TicketSwap.",
+  "publisher": "TicketSwap",
+  "website": "https://ticketswap.com/",
+  "url": "https://mcp.ticketswap.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

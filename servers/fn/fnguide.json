@@ -1,0 +1,11 @@
+{
+  "name": "FnGuide",
+  "description": "Look up data on companies and shares in South Korea from FnGuide.",
+  "publisher": "FnGuide",
+  "website": "https://fnguide.com/",
+  "url": "https://mcp.fnguide.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

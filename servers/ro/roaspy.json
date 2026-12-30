@@ -1,0 +1,10 @@
+{
+  "name": "Roaspy",
+  "description": "See which ads on Meta, Google and TikTok bring sales, as tracked by Roaspy.",
+  "publisher": "Roaspy",
+  "website": "https://roaspy.com/",
+  "url": "https://mcp.roaspy.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Klisten AgentScore",
+  "description": "Read a private record of what an agent has done.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-agentscore-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/agentscore",
+  "category": "development",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_agentscore_api_key",
+      "label": "Agent Score API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["agentscore_activity_get"]
+}

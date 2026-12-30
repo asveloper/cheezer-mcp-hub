@@ -1,0 +1,11 @@
+{
+  "name": "Lightspark",
+  "description": "Send and receive money in many currencies and in Bitcoin through Lightspark.",
+  "publisher": "Lightspark",
+  "website": "https://lightspark.com/",
+  "url": "https://mcp.lightspark.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

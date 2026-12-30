@@ -1,0 +1,10 @@
+{
+  "name": "MotionHub",
+  "description": "Keep the budgets, schedules, scripts and consent forms of your TV productions in MotionHub.",
+  "publisher": "MotionHub",
+  "website": "https://motionhub.ai/",
+  "url": "https://api.motionhub.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

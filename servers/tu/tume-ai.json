@@ -1,0 +1,11 @@
+{
+  "name": "Tume AI",
+  "description": "Read-only energy market data: ISO prices, load, generation, regulatory dockets and weather.",
+  "publisher": "Tume AI",
+  "website": "https://tume.ai/",
+  "repository": "https://github.com/Tume-AI/tume-ai-mcp",
+  "url": "https://mcp.tume.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

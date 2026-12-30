@@ -1,0 +1,10 @@
+{
+  "name": "Fundamenta",
+  "description": "Look up companies in Greece with their accounts and public tenders on Fundamenta. It only reads.",
+  "publisher": "Fundamenta",
+  "website": "https://fundamenta.gr/",
+  "url": "https://mcp.fundamenta.gr/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

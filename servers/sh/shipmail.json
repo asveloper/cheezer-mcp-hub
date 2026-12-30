@@ -1,0 +1,11 @@
+{
+  "name": "Shipmail",
+  "description": "Business email, calendars, newsletters, and an API with documentation search.",
+  "publisher": "shipmail-to",
+  "website": "https://shipmail.to/",
+  "repository": "https://github.com/shipmail-to/shipmail-mcp",
+  "url": "https://shipmail.to/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Verimail",
+  "description": "Check whether an email address really exists by asking its mail server, with Verimail.",
+  "publisher": "Verimail",
+  "website": "https://verimail.io/",
+  "url": "https://mcp.verimail.io/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Verimail API key",
+      "hint": "On the Account page of the Verimail dashboard. 100 checks a month cost nothing.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Verimail. Checks an email address with its mail server: deliverable, undeliverable, risky or unknown, and why"
+}

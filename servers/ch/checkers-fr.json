@@ -1,0 +1,11 @@
+{
+  "name": "checkers.fr",
+  "description": "Look up French companies: register, managers, yearly accounts, notices and documents.",
+  "publisher": "checkers.fr",
+  "website": "https://checkers.fr/",
+  "url": "https://checkers.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "checkers.fr — entreprises françaises. Entreprises françaises : SIREN, dirigeants, comptes, BODACC, statuts PDF. API compatible Pappers."
+}

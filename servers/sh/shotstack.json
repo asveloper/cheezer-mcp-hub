@@ -1,0 +1,12 @@
+{
+  "name": "Shotstack",
+  "description": "Create, edit and render videos with the Shotstack API.",
+  "publisher": "Shotstack",
+  "website": "https://shotstack.io/",
+  "url": "https://mcp.shotstack.io/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Shotstack. Generate, edit, and render videos via the Shotstack video editing API."
+}

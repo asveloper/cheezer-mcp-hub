@@ -1,0 +1,12 @@
+{
+  "name": "Glance",
+  "description": "Discover clothes in Glance's catalog and try them on virtually.",
+  "publisher": "Glance",
+  "website": "https://glance.com/",
+  "url": "https://glance.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "GlanceAI Fashion MCP. Fashion product discovery and virtual try-on via the Glance catalog"
+}

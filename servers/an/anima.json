@@ -1,0 +1,13 @@
+{
+  "name": "Anima",
+  "description": "Turn Figma designs into code and work with your design system in Anima.",
+  "publisher": "Anima",
+  "website": "https://animaapp.com/",
+  "repository": "https://github.com/AnimaApp/mcp-server-guide",
+  "url": "https://public-api.animaapp.com/v1/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Anima MCP Server. Connect AI coding agents to Anima Playground, Figma, and your design system."
+}

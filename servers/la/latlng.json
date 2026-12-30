@@ -1,0 +1,24 @@
+{
+  "name": "LatLng",
+  "description": "Turn addresses into coordinates and back and find places nearby with LatLng.",
+  "publisher": "LatLng",
+  "website": "https://www.latlng.work/",
+  "repository": "https://github.com/abipal15/latlng",
+  "url": "https://mcp.latlng.work/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LatLng API key",
+      "hint": "Token using a LatLng dashboard Server Key. Must start with latlng_. Create one at dash.latlng.work.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LatLng. Geocoding, reverse geocoding, and places search for LatLng."
+}

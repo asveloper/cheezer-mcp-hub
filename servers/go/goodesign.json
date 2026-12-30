@@ -1,0 +1,24 @@
+{
+  "name": "Goodesign",
+  "description": "Furnish or restyle a room from one photo and improve the photos of a home for sale.",
+  "publisher": "Goodesign",
+  "website": "https://www.goodesign.io/",
+  "repository": "https://github.com/showhoo/goodesign-mcp",
+  "url": "https://www.goodesign.io/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Goodesign API key",
+      "hint": "API key from goodesign.io/account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Goodesign AI Interior Design & Product Scenes. AI virtual staging, interior redesign, photo enhancement, exterior edits, and product scenes.. real estate, property"
+}

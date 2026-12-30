@@ -1,0 +1,23 @@
+{
+  "name": "BetterReviews",
+  "description": "Read, approve and answer the product reviews of your Shopify store in BetterReviews.",
+  "publisher": "BetterReviews",
+  "website": "https://betterreviews.app/",
+  "url": "https://api.betterreviews.app/api/v1/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BetterReviews API key",
+      "hint": "BetterReviews API key (Settings → Integrations → API keys).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "BetterReviews. Shopify product reviews: search, moderate and reply, review stats, claims and Studio creatives.. e-commerce, ecommerce, online store"
+}

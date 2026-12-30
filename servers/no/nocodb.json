@@ -1,0 +1,11 @@
+{
+  "name": "NocoDB",
+  "description": "Work with the tables and records of your databases in NocoDB.",
+  "publisher": "NocoDB",
+  "website": "https://nocodb.com/",
+  "url": "https://app.nocodb.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,22 @@
+{
+  "name": "SERPHouse",
+  "description": "Look up what Google, Bing and Yahoo show for a search in any city or country, with SERPHouse.",
+  "publisher": "SERPHouse",
+  "website": "https://serphouse.com/",
+  "url": "https://mcp.serphouse.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "SERPHouse API key",
+      "hint": "In the dashboard of your SERPHouse account. A new account has some free searches.",
+      "secret": true,
+      "in": "header",
+      "header": "SERPHOUSE_API",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

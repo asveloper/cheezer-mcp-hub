@@ -1,0 +1,11 @@
+{
+  "name": "PodServe",
+  "description": "Look after your podcasts and their episodes at the podcast host PodServe.",
+  "publisher": "PodServe",
+  "website": "https://podserve.fm/",
+  "url": "https://mcp.podserve.fm/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

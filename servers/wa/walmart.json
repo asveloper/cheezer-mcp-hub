@@ -1,0 +1,11 @@
+{
+  "name": "Walmart",
+  "description": "Find products at Walmart in the U.S. with its shopping assistant Sparky.",
+  "publisher": "Walmart",
+  "website": "https://www.walmart.com/",
+  "url": "https://sparky-mcp.walmart.com",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

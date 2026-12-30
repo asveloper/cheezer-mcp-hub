@@ -1,0 +1,21 @@
+{
+  "name": "myself.md",
+  "description": "Owner-approved health, screen time and location data.",
+  "publisher": "CodyBontecou",
+  "website": "https://myself.md/",
+  "repository": "https://github.com/CodyBontecou/myself-md-gemini",
+  "url": "https://myself.md/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 1,
+  "includeTools": [
+    "get_account_logins",
+    "get_public_documentation",
+    "get_privacy_policy",
+    "get_phone_data_catalog",
+    "list_export_schemas",
+    "list_connected_phones",
+    "list_cloud_exports",
+    "read_cloud_export"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Scento",
+  "description": "Look up over 1,600 perfumes, their notes and similar scents.",
+  "publisher": "Scento",
+  "website": "https://www.scento.com/developers",
+  "repository": "https://github.com/Scento-com/perfume-mcp-server",
+  "url": "https://www.scento.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Scento Perfume API (MCP server). Scento perfume API and MCP server: notes, families, similar scents for 1,600+ perfumes. No key."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Nell",
+  "description": "Discover, listen to, organize, and create audio shows and episodes with Nell. Requires an existing invited Nell account.",
+  "publisher": "Nell-Technologies",
+  "repository": "https://github.com/Nell-Technologies/nell-plugin",
+  "url": "https://mcp.nell.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

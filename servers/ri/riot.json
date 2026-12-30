@@ -1,0 +1,11 @@
+{
+  "name": "Riot",
+  "description": "See how your staff do in phishing tests and security lessons from Riot.",
+  "publisher": "Riot",
+  "website": "https://riot.ai/",
+  "url": "https://mcp.riot.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

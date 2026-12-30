@@ -1,0 +1,14 @@
+{
+  "name": "Diffbot",
+  "description": "Turn web pages into structured data and search Diffbot's knowledge graph.",
+  "publisher": "Diffbot",
+  "website": "https://www.diffbot.com/",
+  "repository": "https://github.com/diffbot/diffbot-mcp",
+  "url": "https://mcp.diffbot.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 3,
+  "searchText": "Diffbot. Web knowledge fetching tools for your agent."
+}

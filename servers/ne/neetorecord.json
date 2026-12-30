@@ -1,0 +1,12 @@
+{
+  "name": "NeetoRecord",
+  "description": "Search your screen recordings by what was said and read their transcripts in NeetoRecord.",
+  "publisher": "Neeto",
+  "website": "https://neetorecord.com/",
+  "repository": "https://github.com/neetozone/neeto-mcp-registry",
+  "url": "https://connect.neetorecord.com/mcp/messages",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NeetoRecord. Search NeetoRecord videos by speech or title, read transcripts, capture frames, and manage folders."
+}

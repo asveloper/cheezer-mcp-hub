@@ -1,0 +1,10 @@
+{
+  "name": "Kudosity",
+  "description": "Connect to Kudosity for SMS, MMS, contact list, and webhook workflows.",
+  "publisher": "Kudosity",
+  "repository": "https://github.com/kudosity/gemini-kudosity-sms-extension",
+  "url": "https://developers.kudosity.com/mcp",
+  "category": "communication",
+  "signIn": ["none"],
+  "stars": 5
+}

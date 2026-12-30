@@ -1,0 +1,11 @@
+{
+  "name": "GWIX",
+  "description": "Curated market intelligence for AI with citations: pay, hiring, workforce, government economic data.",
+  "publisher": "GWIX",
+  "website": "https://gwix.ai/",
+  "repository": "https://github.com/GWIX-ai/gwix-mcp",
+  "url": "https://api.gwix.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

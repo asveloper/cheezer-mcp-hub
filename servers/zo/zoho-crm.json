@@ -1,0 +1,12 @@
+{
+  "name": "Zoho CRM",
+  "description": "Search and update leads, contacts, deals and activities in Zoho CRM.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://crm.zohomcp.com/mcp/message",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "CRM"
+}

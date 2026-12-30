@@ -1,0 +1,11 @@
+{
+  "name": "Sendora",
+  "description": "Sendora's docs and API for coding agents: send test mail, read the log, set up webhooks.",
+  "publisher": "sendora-se",
+  "website": "https://sendora.se/",
+  "repository": "https://github.com/sendora-se/sendora-plugin",
+  "url": "https://mcp.sendora.se/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

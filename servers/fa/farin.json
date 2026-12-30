@@ -1,0 +1,10 @@
+{
+  "name": "Farin",
+  "description": "Keep the recipes, food costs, orders and staff plans of your bakery or café in Farin.",
+  "publisher": "Farin",
+  "website": "https://farin.app/",
+  "url": "https://farin.app/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

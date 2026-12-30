@@ -1,0 +1,11 @@
+{
+  "name": "Skills Hub",
+  "description": "Search and install more than 16,000 agent skills.",
+  "publisher": "tinh2",
+  "website": "https://skills-hub.ai/",
+  "repository": "https://github.com/tinh2/skills-hub-gemini-extension",
+  "url": "https://api.skills-hub.ai/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

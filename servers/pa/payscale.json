@@ -1,0 +1,11 @@
+{
+  "name": "Payscale",
+  "description": "Look up what jobs pay on the market and compare your company's pay, in Payscale.",
+  "publisher": "Payscale",
+  "website": "https://payscale.com/",
+  "url": "https://mcp.payscale.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

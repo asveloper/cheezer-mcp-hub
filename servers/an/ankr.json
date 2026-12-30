@@ -1,0 +1,13 @@
+{
+  "name": "Ankr",
+  "description": "Manage the API keys, usage, allowlists, bills and teams of your Ankr account.",
+  "publisher": "Ankr",
+  "website": "https://www.ankr.com/",
+  "repository": "https://github.com/w3tech/agent-rpc-mcp-public",
+  "url": "https://mcp.ankr.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Ankr Management MCP. Manage an Ankr RPC account: API keys, usage, allowlists, billing, teams. Sign in with OAuth."
+}

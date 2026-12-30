@@ -1,0 +1,10 @@
+{
+  "name": "Handy",
+  "description": "See the orders and deliveries of your sales team on the road in Handy. It only reads.",
+  "publisher": "Handy",
+  "website": "https://handy.la/",
+  "url": "https://mcp.handy.la/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Razorpay",
+  "description": "Manage payments, orders, refunds and payment links in Razorpay.",
+  "publisher": "Razorpay",
+  "website": "https://razorpay.com/about/",
+  "url": "https://mcp.razorpay.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

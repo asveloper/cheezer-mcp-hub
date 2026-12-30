@@ -1,0 +1,11 @@
+{
+  "name": "GoLeasy",
+  "description": "Compare car leasing and subscription offers in Germany with price history.",
+  "publisher": "GoLeasy",
+  "website": "https://www.goleasy.de/",
+  "url": "https://mcp.goleasy.de/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "GoLeasy. Search and compare car leasing and subscription offers in Germany, with deals and price history."
+}

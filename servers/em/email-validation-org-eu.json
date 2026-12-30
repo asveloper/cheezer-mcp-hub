@@ -1,0 +1,11 @@
+{
+  "name": "email-validation.org EU",
+  "description": "Check whether email addresses really work, one at a time or a whole list, on servers in the EU.",
+  "publisher": "email-validation.org",
+  "website": "https://email-validation.org/",
+  "url": "https://api-eu.email-validation.org/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "email-validation.org email validation. Validate emails and run bulk jobs: status, reason and action for each address. Unknown is free."
+}

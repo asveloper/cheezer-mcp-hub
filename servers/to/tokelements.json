@@ -1,0 +1,11 @@
+{
+  "name": "TokElements",
+  "description": "Build and change overlays for TikTok LIVE, such as gift alerts, goals and small games.",
+  "publisher": "TokElements",
+  "website": "https://tokelements.com/integrations",
+  "url": "https://tokelements.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TokElements. Build, edit and place TikTok LIVE overlay widgets (alerts, goals, games) from your AI assistant."
+}

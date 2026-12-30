@@ -1,0 +1,11 @@
+{
+  "name": "Trustfull",
+  "description": "Score phone numbers, emails, IP addresses and devices for fraud risk in Trustfull.",
+  "publisher": "Trustfull",
+  "website": "https://www.trustfull.com/",
+  "url": "https://mcp.trustfull.com/connector",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

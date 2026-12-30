@@ -1,0 +1,11 @@
+{
+  "name": "Fiko",
+  "description": "Run Instagram, WhatsApp and Telegram business: inbox, CRM, AI replies, bookings and publishing.",
+  "publisher": "usefiko",
+  "website": "https://fiko.io/",
+  "repository": "https://github.com/usefiko/fiko-mcp",
+  "url": "https://api.fiko.net/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

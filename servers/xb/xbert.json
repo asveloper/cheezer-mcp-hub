@@ -1,0 +1,10 @@
+{
+  "name": "XBert",
+  "description": "Find mistakes in your clients' books and see the work of your team in XBert.",
+  "publisher": "XBert",
+  "website": "https://xbert.io/",
+  "url": "https://mcp-gateway.xbert.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

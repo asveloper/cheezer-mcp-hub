@@ -1,0 +1,22 @@
+{
+  "name": "ViralNote",
+  "description": "Schedule, publish, and analyze social posts on TikTok, Instagram, YouTube, X, Threads, LinkedIn.",
+  "publisher": "ViralNote",
+  "website": "https://www.viralnote.app/",
+  "repository": "https://github.com/viralnote/mcp-server",
+  "url": "https://dashboard.viralnote.app/api/mcp/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

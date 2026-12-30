@@ -1,0 +1,10 @@
+{
+  "name": "SEED",
+  "description": "Your SEED companion: account data, care views, game guidance and permission-scoped actions.",
+  "publisher": "vitverk",
+  "repository": "https://github.com/vitverk/seed-plugin",
+  "url": "https://mcp.flaxa.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

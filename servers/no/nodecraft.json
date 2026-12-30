@@ -1,0 +1,12 @@
+{
+  "name": "Nodecraft",
+  "description": "Manage your game servers in Nodecraft: start, stop, files, backups and players.",
+  "publisher": "Nodecraft",
+  "website": "https://nodecraft.com/",
+  "url": "https://mcp.nodecraft.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Nodecraft. Manage your Nodecraft game servers: start, stop, files, backups, console, players and settings"
+}

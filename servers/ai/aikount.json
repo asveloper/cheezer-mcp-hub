@@ -1,0 +1,12 @@
+{
+  "name": "Aikount",
+  "description": "Keep the books of a business in Spain: invoices, receipts, bank entries and tax returns.",
+  "publisher": "Aikount",
+  "website": "https://aikount.com/",
+  "repository": "https://github.com/mutonby/aikount-mcp",
+  "url": "https://api.aikount.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Contabilidad española con IA: facturas, gastos por OCR, conciliación bancaria e impuestos AEAT."
+}

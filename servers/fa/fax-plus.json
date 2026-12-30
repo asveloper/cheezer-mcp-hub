@@ -1,0 +1,12 @@
+{
+  "name": "Fax.Plus",
+  "description": "Send and receive faxes and check their delivery with your Fax.Plus account.",
+  "publisher": "Alohi",
+  "website": "https://www.alohi.com/",
+  "url": "https://mcp.fax.plus/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Fax.Plus. Send and receive faxes from any MCP-compatible AI assistant using the Fax.Plus API"
+}

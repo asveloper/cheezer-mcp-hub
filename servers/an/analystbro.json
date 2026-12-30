@@ -1,0 +1,10 @@
+{
+  "name": "AnalystBro",
+  "description": "Research shares in emerging markets with charts and company filings at AnalystBro. It only reads.",
+  "publisher": "AnalystBro",
+  "website": "https://analystbro.net/",
+  "url": "https://mcp.analystbro.net/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

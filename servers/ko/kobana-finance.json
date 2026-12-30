@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Finance",
+  "description": "Accounts payable and receivable, entries, bank reconciliation and cash flow in Kobana Smart Finance.",
+  "publisher": "universokobana",
+  "website": "https://docs.finance.kobana.com.br/",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://mcp.finance.kobana.com.br",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

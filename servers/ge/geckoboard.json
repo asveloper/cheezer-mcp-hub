@@ -1,0 +1,12 @@
+{
+  "name": "Geckoboard",
+  "description": "Ask about live figures of the tools connected to your Geckoboard dashboards.",
+  "publisher": "Geckoboard",
+  "website": "https://www.geckoboard.com/",
+  "url": "https://gateway.geckoboard.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Geckoboard Metrics. Query live metrics and data lists from the business tools connected to your Geckoboard"
+}

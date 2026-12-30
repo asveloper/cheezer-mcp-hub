@@ -1,0 +1,24 @@
+{
+  "name": "MuniMCP",
+  "description": "Search building permits in 200 U.S. cities by place or contractor. Some searches a day are free.",
+  "publisher": "MuniMCP",
+  "website": "https://munimcp.com/",
+  "repository": "https://github.com/datagoosedev/munimcp-docs",
+  "url": "https://munimcp.com/v1/mcp/municipal_permits_v1",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MuniMCP API key",
+      "hint": "API key. Omit for preview (10/day); Starter/Pro unlocks full access.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "US Municipal Building Permits MCP (Socrata, EnerGov, ArcGIS, Accela, CKAN, Carto, OpenDataSoft). Search live & historical US building permits across 200 cities in 50 states+DC via 7 chassis."
+}

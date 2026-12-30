@@ -1,0 +1,10 @@
+{
+  "name": "Nubra",
+  "description": "Work with shares, futures and options in your account at Nubra, a broker in India.",
+  "publisher": "Nubra",
+  "website": "https://nubra.io/",
+  "url": "https://mcp.nubra.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

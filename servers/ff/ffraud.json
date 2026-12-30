@@ -1,0 +1,24 @@
+{
+  "name": "FFraud",
+  "description": "Check a website's safety and any IP address, email or domain for fraud.",
+  "publisher": "FFraud",
+  "website": "https://ffraud.com/",
+  "repository": "https://github.com/FFraud-com/ffraud-mcp",
+  "url": "https://ffraud.com/api/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FFraud API key",
+      "hint": "A free key from ffraud.com/dashboard/keys raises the hourly limits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "FFraud. Check a website's security and any IP, email or domain for fraud. Free, no key needed."
+}

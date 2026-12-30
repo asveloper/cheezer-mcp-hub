@@ -1,0 +1,11 @@
+{
+  "name": "Azure",
+  "description": "Look up and manage your Azure resources. Needs an app in Microsoft Entra for any organization.",
+  "publisher": "Microsoft",
+  "website": "https://azure.microsoft.com/",
+  "url": "https://mcp.management.azure.com",
+  "category": "development",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

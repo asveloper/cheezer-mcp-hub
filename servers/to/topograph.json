@@ -1,0 +1,10 @@
+{
+  "name": "Topograph",
+  "description": "Look up company registers across countries with Topograph.",
+  "publisher": "getsemaphore",
+  "repository": "https://github.com/getsemaphore/topograph-mcp-library",
+  "url": "https://mcp.topograph.co/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Time",
+  "description": "What time it is anywhere and what a time is in another time zone. One of the protocol's own examples.",
+  "publisher": "Model Context Protocol",
+  "repository": "https://github.com/modelcontextprotocol/servers",
+  "category": "productivity",
+  "signIn": ["none"],
+  "fields": [
+    {
+      "id": "tz",
+      "label": "Your time zone",
+      "hint": "Such as Europe/Berlin, in exactly this spelling. UTC when empty.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "TZ"
+    }
+  ],
+  "stars": 93275,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-server-time",
+      "version": "2026.12.25",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-server-time",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 36868096
+  },
+  "tools": [
+    {
+      "name": "get_current_time",
+      "description": "Get current time in a specific timezone",
+      "readOnly": true
+    },
+    {
+      "name": "convert_time",
+      "description": "Convert time between timezones",
+      "readOnly": true
+    },
+    {
+      "name": "get_time_ago",
+      "description": "Get the time a given number of days, hours, minutes and seconds ago in a specific timezone",
+      "readOnly": true
+    }
+  ]
+}

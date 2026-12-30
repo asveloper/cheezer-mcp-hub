@@ -1,0 +1,11 @@
+{
+  "name": "WineAuction",
+  "description": "Wine prices: retail, auction and restaurant references; check any quoted price.",
+  "publisher": "antyser",
+  "website": "https://wineauction.ai/",
+  "repository": "https://github.com/antyser/wineauction-plugin",
+  "url": "https://wineauction.ai/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

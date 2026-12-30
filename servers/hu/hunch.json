@@ -1,0 +1,23 @@
+{
+  "name": "Hunch",
+  "description": "Calibrated judgments for text: yes/no probabilities, picks from your options, or scores.",
+  "publisher": "Eddy1919",
+  "website": "https://hunchsheet.app/",
+  "repository": "https://github.com/Eddy1919/hunch-mcp",
+  "url": "https://hunchsheet.app/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "hunch_api_key",
+      "label": "Hunch API Key",
+      "hint": "Starts with hunch_, 40 hex characters after that. Get a free key (100 rows) at hunchsheet.app.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

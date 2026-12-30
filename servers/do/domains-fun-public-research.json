@@ -1,0 +1,12 @@
+{
+  "name": "domains.fun public research",
+  "description": "Estimate a domain, find public listings and explore buyer ideas without signing in.",
+  "publisher": "markeljan",
+  "website": "https://domains.fun/agents#public",
+  "repository": "https://github.com/markeljan/domains-fun-research",
+  "url": "https://public.domains.fun/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["appraise_domain", "buyer_ideas", "find_listings"]
+}

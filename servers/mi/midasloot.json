@@ -1,0 +1,12 @@
+{
+  "name": "MidasLoot",
+  "description": "Check whether an offer in the U.S. is a good price, and whether you need to buy it at all.",
+  "publisher": "MidasLoot",
+  "website": "https://midasloot.com/install",
+  "repository": "https://github.com/midasloot/midasloot-mcp",
+  "url": "https://mcp.midasloot.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MidasLoot — AI Money-Saving Butler & Live US Price Engine. Free AI money-saving butler: live US prices, zero ads & Consumer Covenant (lowest-cost first)."
+}

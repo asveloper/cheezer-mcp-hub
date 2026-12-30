@@ -1,0 +1,11 @@
+{
+  "name": "Solscan",
+  "description": "Look up accounts, tokens and transactions on the Solana blockchain in Solscan.",
+  "publisher": "Solscan",
+  "website": "https://solscan.io/",
+  "url": "https://mcp.solscan.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

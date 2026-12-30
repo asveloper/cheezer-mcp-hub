@@ -1,0 +1,12 @@
+{
+  "name": "Spellar",
+  "description": "Look up what was said in your Spellar meetings and update what is to be done.",
+  "publisher": "Spellar",
+  "website": "https://spellar.ai/",
+  "url": "https://mcp.spellar.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Spellar. Read your Spellar meetings, transcripts and action items from an AI assistant, and update them."
+}

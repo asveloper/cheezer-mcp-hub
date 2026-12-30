@@ -1,0 +1,56 @@
+{
+  "name": "Postlane",
+  "description": "Send emails that your app needs, such as receipts and password resets, and see whether they arrived.",
+  "publisher": "Postlane",
+  "website": "https://www.postlane.email/",
+  "repository": "https://github.com/zwebso/postlane-plugin",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "postlane_api_key",
+      "label": "Postlane API key",
+      "hint": "At postlane.email/app/api-keys, with Full access. It starts with pl_live_. Your sending domain must be verified there first.",
+      "secret": true,
+      "in": "env",
+      "variable": "POSTLANE_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "zwebso/postlane-plugin",
+      "commit": "6ee434b79c954c7c94f5d7091c652c2632f79319",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["mcp/server.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 634880
+  },
+  "tools": [
+    {
+      "name": "send_email",
+      "title": "Send email",
+      "description": "Send one transactional email through Postlane POST /v1/emails. The from domain must already be verified."
+    },
+    {
+      "name": "get_email",
+      "title": "Get email",
+      "description": "Read one Postlane send and its events by id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_emails",
+      "title": "List emails",
+      "description": "List recent Postlane sends for this API key. Requires Read activity or Full access.",
+      "readOnly": true
+    }
+  ]
+}

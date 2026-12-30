@@ -1,0 +1,10 @@
+{
+  "name": "Kord",
+  "description": "Keep versions of drawings, CAD files and documents and compare them in Kord.",
+  "publisher": "Kord",
+  "website": "https://withkord.com/",
+  "url": "https://mcp.withkord.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

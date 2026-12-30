@@ -1,0 +1,12 @@
+{
+  "name": "Spike.sh",
+  "description": "Manage incidents, alerts and on-call plans of your team in Spike.",
+  "publisher": "Spike",
+  "website": "https://spike.sh/",
+  "url": "https://mcp.spike.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "monitoring, observability"
+}

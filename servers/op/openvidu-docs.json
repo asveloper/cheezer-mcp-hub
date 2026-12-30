@@ -1,0 +1,11 @@
+{
+  "name": "OpenVidu Docs",
+  "description": "Search the docs of OpenVidu for your version while you build video calls.",
+  "publisher": "OpenVidu",
+  "website": "https://openvidu.io/",
+  "url": "https://docs-mcp.openvidu.io/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "OpenVidu Docs. The official OpenVidu documentation, per version, for coding agents."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Stackurity",
+  "description": "See the software on your servers and apps and which of it has known security holes.",
+  "publisher": "Stackurity",
+  "website": "https://stackurity.ai/",
+  "repository": "https://github.com/stackurity/stackurity",
+  "url": "https://app.stackurity.dev/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Stackurity. Installed software, vulnerabilities and end-of-life components across your servers, apps and repos"
+}

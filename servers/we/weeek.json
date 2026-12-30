@@ -1,0 +1,23 @@
+{
+  "name": "Weeek",
+  "description": "Work with the tasks, projects, customers and deals of your team in the Russian service Weeek.",
+  "publisher": "Weeek",
+  "website": "https://weeek.net/",
+  "url": "https://mcp.weeek.net/",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Weeek API key",
+      "hint": "In Weeek under Настройки, API и MCP, Мои ключи (Settings, API and MCP, My keys).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "project management, to-do lists, todo"
+}

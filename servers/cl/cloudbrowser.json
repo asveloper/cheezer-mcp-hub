@@ -1,0 +1,24 @@
+{
+  "name": "CloudBrowser",
+  "description": "A real cloud Chrome: open sessions, navigate, read pages, click, type and screenshot.",
+  "publisher": "CloudBrowser",
+  "website": "https://cloudbrowser.ai/",
+  "repository": "https://github.com/CloudBrowser-AI/skills",
+  "url": "https://mcp.cloudbrowser.ai",
+  "category": "search",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "cloudbrowser_api_token",
+      "label": "Cloud Browser API token",
+      "hint": "Your own account token from app.cloudbrowser.ai/api. Browser usage follows your CloudBrowser plan.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["solve_captcha"]
+}

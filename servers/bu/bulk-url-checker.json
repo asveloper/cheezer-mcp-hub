@@ -1,0 +1,12 @@
+{
+  "name": "Bulk URL Checker",
+  "description": "Check up to 100,000 web addresses at once for dead links and redirects.",
+  "publisher": "Bulk URL Checker",
+  "website": "https://bulkurlchecker.com/",
+  "repository": "https://github.com/carlosofscience/bulkurlchecker-python",
+  "url": "https://mcp.bulkurlchecker.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Bulk HTTP status checker: up to 100,000 URLs per job, with redirect chains and response times."
+}

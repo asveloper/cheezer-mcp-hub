@@ -1,0 +1,10 @@
+{
+  "name": "Jevlin Supersearch",
+  "description": "SuperSearch for coding agents: one web search that asks several search engines at once and returns a single merged list, with every result naming the engines that found it, plus fetch for page text. nothing to install.",
+  "publisher": "jevlinai",
+  "repository": "https://github.com/jevlinai/supersearch-plugin",
+  "url": "https://mcp.jevlin.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TickerTiles",
+  "description": "Why US stocks moved and how much was the market, sector or company. Plus your own watchlists.",
+  "publisher": "TickerTiles",
+  "website": "https://tickertiles.com/",
+  "repository": "https://github.com/tickertiles/tickertiles-mcp",
+  "url": "https://mcp.tickertiles.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

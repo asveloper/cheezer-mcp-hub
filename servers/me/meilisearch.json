@@ -1,0 +1,157 @@
+{
+  "name": "Meilisearch",
+  "description": "Manage a Meilisearch search engine: its indexes, documents, settings, keys and tasks, and search in it.",
+  "publisher": "Meilisearch",
+  "website": "https://www.meilisearch.com/",
+  "repository": "https://github.com/meilisearch/meilisearch-mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "meili_http_addr",
+      "label": "Address of your Meilisearch",
+      "hint": "Such as https://ms-abc123.fra.meilisearch.io.",
+      "secret": false,
+      "in": "env",
+      "variable": "MEILI_HTTP_ADDR"
+    },
+    {
+      "id": "meili_master_key",
+      "label": "Meilisearch key",
+      "hint": "The master key, or an admin API key.",
+      "secret": true,
+      "in": "env",
+      "variable": "MEILI_MASTER_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 197,
+  "excludeTools": ["get-connection-settings", "update-connection-settings"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "meilisearch-mcp",
+      "version": "0.7.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "meilisearch-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 37236736
+  },
+  "tools": [
+    {
+      "name": "health-check",
+      "description": "Check Meilisearch server health",
+      "readOnly": true
+    },
+    {
+      "name": "get-version",
+      "description": "Get Meilisearch version information",
+      "readOnly": true
+    },
+    {
+      "name": "get-stats",
+      "description": "Get database statistics",
+      "readOnly": true
+    },
+    {
+      "name": "create-index",
+      "description": "Create a new Meilisearch index"
+    },
+    {
+      "name": "list-indexes",
+      "description": "List all Meilisearch indexes",
+      "readOnly": true
+    },
+    {
+      "name": "delete-index",
+      "description": "Delete a Meilisearch index"
+    },
+    {
+      "name": "get-documents",
+      "description": "Get documents from an index",
+      "readOnly": true
+    },
+    {
+      "name": "add-documents",
+      "description": "Add documents to an index"
+    },
+    {
+      "name": "get-settings",
+      "description": "Get current settings for an index",
+      "readOnly": true
+    },
+    {
+      "name": "update-settings",
+      "description": "Update settings for an index"
+    },
+    {
+      "name": "search",
+      "description": "Search through Meilisearch indices. If indexUid is not provided, it will search across all indices.",
+      "readOnly": true
+    },
+    {
+      "name": "get-task",
+      "description": "Get information about a specific task",
+      "readOnly": true
+    },
+    {
+      "name": "get-tasks",
+      "description": "Get list of tasks with optional filters",
+      "readOnly": true
+    },
+    {
+      "name": "cancel-tasks",
+      "description": "Cancel tasks based on filters"
+    },
+    {
+      "name": "get-keys",
+      "description": "Get list of API keys",
+      "readOnly": true
+    },
+    {
+      "name": "create-key",
+      "description": "Create a new API key"
+    },
+    {
+      "name": "delete-key",
+      "description": "Delete an API key"
+    },
+    {
+      "name": "get-health-status",
+      "description": "Get comprehensive health status of Meilisearch",
+      "readOnly": true
+    },
+    {
+      "name": "get-index-metrics",
+      "description": "Get detailed metrics for an index",
+      "readOnly": true
+    },
+    {
+      "name": "get-system-info",
+      "description": "Get system-level information",
+      "readOnly": true
+    },
+    {
+      "name": "create-chat-completion",
+      "description": "Create a conversational chat completion using Meilisearch's chat feature"
+    },
+    {
+      "name": "get-chat-workspaces",
+      "description": "Get list of available chat workspaces",
+      "readOnly": true
+    },
+    {
+      "name": "get-chat-workspace-settings",
+      "description": "Get settings for a specific chat workspace",
+      "readOnly": true
+    },
+    {
+      "name": "update-chat-workspace-settings",
+      "description": "Update settings for a specific chat workspace"
+    }
+  ]
+}

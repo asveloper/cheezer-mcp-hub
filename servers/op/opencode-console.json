@@ -1,0 +1,11 @@
+{
+  "name": "OpenCode Console",
+  "description": "See what your OpenCode workspace uses and spends, and choose the models its members get.",
+  "publisher": "OpenCode",
+  "website": "https://opencode.ai/",
+  "url": "https://opencode.ai/console/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

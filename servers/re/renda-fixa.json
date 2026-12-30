@@ -1,0 +1,24 @@
+{
+  "name": "Renda Fixa",
+  "description": "Compare Brazilian fixed income offers by their return after tax.",
+  "publisher": "rendafixa.api.br",
+  "website": "https://rendafixa.api.br/docs/api",
+  "repository": "https://github.com/jean-knapp/rendafixa-api",
+  "url": "https://rendafixa.api.br/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Renda Fixa API key",
+      "hint": "From rendafixa.api.br/user/api-keys. Without it: a 5-bond preview.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Renda Fixa. Brazilian fixed income (CDB, LCI, LCA, CRI, CRA, Tesouro) ranked by net-of-tax and real return."
+}

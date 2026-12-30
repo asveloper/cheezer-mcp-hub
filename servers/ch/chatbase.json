@@ -1,0 +1,12 @@
+{
+  "name": "Chatbase",
+  "description": "Work support tickets, correct your chatbot's answers and review its conversations in Chatbase.",
+  "publisher": "Chatbase",
+  "website": "https://www.chatbase.co/",
+  "url": "https://mcp.chatbase.co/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Manage Chatbase agents, sources, conversations and help-desk tickets.. helpdesk, help desk, customer support"
+}

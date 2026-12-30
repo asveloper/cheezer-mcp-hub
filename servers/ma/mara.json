@@ -1,0 +1,12 @@
+{
+  "name": "MARA",
+  "description": "Read the reviews of your hotel and see what guests like and miss, in MARA.",
+  "publisher": "MARA Solutions",
+  "website": "https://mara-solutions.com/",
+  "url": "https://mcp.mara-solutions.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

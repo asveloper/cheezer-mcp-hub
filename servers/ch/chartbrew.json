@@ -1,0 +1,12 @@
+{
+  "name": "Chartbrew",
+  "description": "Look into the data you connected to Chartbrew and try out charts for your dashboards.",
+  "publisher": "Chartbrew",
+  "website": "https://chartbrew.com/",
+  "url": "https://api.chartbrew.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Chartbrew MCP. Chartbrew connects your data to dashboards. Explore data and create chart previews through MCP."
+}

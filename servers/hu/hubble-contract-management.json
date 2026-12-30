@@ -1,0 +1,11 @@
+{
+  "name": "Hubble Contract Management",
+  "description": "Look after your company's contracts and their versions in Hubble, a service from Japan.",
+  "publisher": "Hubble",
+  "website": "https://hubble-docs.com/",
+  "url": "https://mcp.hubble-docs.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

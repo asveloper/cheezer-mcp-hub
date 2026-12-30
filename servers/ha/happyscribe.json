@@ -1,0 +1,13 @@
+{
+  "name": "HappyScribe",
+  "description": "Transcribe recordings, add and translate subtitles and get meeting notes in HappyScribe.",
+  "publisher": "HappyScribe",
+  "website": "https://www.happyscribe.com/",
+  "repository": "https://github.com/happyscribe/agent-plugin",
+  "url": "https://www.happyscribe.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "HappyScribe. Transcribe audio and video to text, add and translate subtitles, and get AI meeting notes. meeting notes, transcription"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Webz Blogs",
+  "description": "Search blog posts in Webz.io's data.",
+  "publisher": "Webhose",
+  "repository": "https://github.com/Webhose/webz-news-search",
+  "url": "https://blogs-mcp.webz.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 3
+}

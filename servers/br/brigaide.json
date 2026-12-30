@@ -1,0 +1,11 @@
+{
+  "name": "Brigaide",
+  "description": "AI employees with custom instructions. Subagents that learn.",
+  "publisher": "Brigaide",
+  "website": "https://app.brigaide.ai/",
+  "repository": "https://github.com/brigaide-ai/brigaide-plugins",
+  "url": "https://app.brigaide.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

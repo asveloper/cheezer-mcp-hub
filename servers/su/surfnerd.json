@@ -1,0 +1,12 @@
+{
+  "name": "Surfnerd",
+  "description": "Look up swell, wind, tides and good surf times for 7,000 surf spots worldwide.",
+  "publisher": "Surfnerd",
+  "website": "https://www.surfnerd.com/",
+  "repository": "https://github.com/jorisderuiter/surfnerd-mcp",
+  "url": "https://www.surfnerd.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Surfnerd. Swell, wind and tide forecasts and surf windows for 7,000+ surf spots worldwide."
+}

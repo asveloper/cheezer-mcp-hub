@@ -1,0 +1,10 @@
+{
+  "name": "ELO at ecm.online",
+  "description": "Find the documents of your company in the German cloud archive ELO at ecm.online.",
+  "publisher": "ecm.online",
+  "website": "https://ecm.online/",
+  "url": "https://mcp.ecm.online/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

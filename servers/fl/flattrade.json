@@ -1,0 +1,10 @@
+{
+  "name": "Flattrade",
+  "description": "Work with your shares and orders at Flattrade, a stock broker in India.",
+  "publisher": "Flattrade",
+  "website": "https://flattrade.in/",
+  "url": "https://mcp.flattrade.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

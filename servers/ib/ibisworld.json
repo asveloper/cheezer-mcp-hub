@@ -1,0 +1,11 @@
+{
+  "name": "IBISWorld",
+  "description": "Look up size, financials, risks and outlook of thousands of industries in IBISWorld.",
+  "publisher": "IBISWorld",
+  "website": "https://www.ibisworld.com/",
+  "url": "https://mcp.ibisworld.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

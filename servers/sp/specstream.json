@@ -1,0 +1,22 @@
+{
+  "name": "SpecStream",
+  "description": "Live web data engine: 2.18B+ datasets, 1,364 families, Search/Extract/Deep Search API, instant CSV.",
+  "publisher": "SpecStream",
+  "website": "https://specstream.ai/",
+  "repository": "https://github.com/specstream/specstream-tools",
+  "url": "https://api.specstream.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "specstream_api_key",
+      "label": "Specstream API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

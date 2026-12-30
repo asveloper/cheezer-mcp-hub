@@ -1,0 +1,11 @@
+{
+  "name": "2Chat",
+  "description": "Send and read the WhatsApp messages and SMS of your company and see its calls in 2Chat.",
+  "publisher": "2Chat",
+  "website": "https://2chat.io/",
+  "url": "https://mcp.2chat.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WhatsApp (Web + Business API), SMS, contacts, and call records via 2Chat's MCP server."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Renavon",
+  "description": "Look up data on Hong Kong at Renavon, from companies to public records and horse races.",
+  "publisher": "Renavon",
+  "website": "https://renavon.com/",
+  "url": "https://mcp.renavon.com/v1/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true
+}

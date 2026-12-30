@@ -1,0 +1,10 @@
+{
+  "name": "Mercari Japan",
+  "description": "Look for used and new things for sale on the Japanese marketplace Mercari.",
+  "publisher": "Mercari",
+  "website": "https://mercari.jp/",
+  "url": "https://mcp.mercari.jp/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

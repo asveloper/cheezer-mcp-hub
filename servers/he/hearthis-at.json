@@ -1,0 +1,12 @@
+{
+  "name": "hearthis.at",
+  "description": "Search tracks, DJ mixes, sets, profiles and events on hearthis.at.",
+  "publisher": "hearthis.at",
+  "website": "https://hearthis.at/",
+  "url": "https://api-v2.hearthis.at/mcp/",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "hearthis.at (public). Read-only access to hearthis.at: search tracks, DJ mixes, profiles, sets, groups and events."
+}

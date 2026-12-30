@@ -1,0 +1,11 @@
+{
+  "name": "Auto Poster AI",
+  "description": "Draft, schedule, publish and analyze social media posts on Instagram, TikTok, LinkedIn, X and more.",
+  "publisher": "Auto Poster AI",
+  "website": "https://autoposter.ai/",
+  "repository": "https://github.com/autoposterai/agent-skills",
+  "url": "https://agent.autoposter.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

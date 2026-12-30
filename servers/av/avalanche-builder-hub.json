@@ -1,0 +1,13 @@
+{
+  "name": "Avalanche Builder Hub",
+  "description": "Search Avalanche's docs, commands, RPC methods and proposals and look up its chains.",
+  "publisher": "Ava Labs",
+  "website": "https://build.avax.network/",
+  "repository": "https://github.com/Airpote/avalanche-mcp-vscode",
+  "url": "https://build.avax.network/api/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Avalanche AVAX MCP. Search and retrieve Avalanche blockchain documentation for building on AVAX."
+}

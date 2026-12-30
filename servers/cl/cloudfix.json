@@ -1,0 +1,23 @@
+{
+  "name": "CloudFix",
+  "description": "See where you can save money at AWS in CloudFix. It only reads.",
+  "publisher": "CloudFix",
+  "website": "https://cloudfix.com/",
+  "url": "https://mcp.app.cloudfix.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CloudFix API key",
+      "hint": "CloudFix API token with the Reader role, sent as a token. Create one in the CloudFix app under API Tokens. Needs a CloudFix account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CloudFix. Read-only access to your CloudFix AWS cost-saving recommendations, reports and EC2 pricing."
+}

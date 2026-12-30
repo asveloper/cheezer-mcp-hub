@@ -1,0 +1,12 @@
+{
+  "name": "SkillDB Catalog",
+  "description": "Find AI agent skills: public previews and source links. Read-only discovery; no account required.",
+  "publisher": "latentsmurf",
+  "website": "https://skilldb.dev/",
+  "repository": "https://github.com/latentsmurf/skilldb-plugins",
+  "url": "https://skilldb.dev/api/mcp/catalog",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 2,
+  "includeTools": ["skilldb_search", "skilldb_get_preview"]
+}

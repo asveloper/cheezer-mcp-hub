@@ -1,0 +1,11 @@
+{
+  "name": "AccessOwl",
+  "description": "See who in your company may use which apps and handle requests for access in AccessOwl.",
+  "publisher": "AccessOwl",
+  "website": "https://accessowl.com/",
+  "url": "https://mcp.accessowl.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

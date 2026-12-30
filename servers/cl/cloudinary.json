@@ -1,0 +1,11 @@
+{
+  "name": "Cloudinary",
+  "description": "Keep pictures and videos in Cloudinary: upload, find, check and change them or create new ones.",
+  "publisher": "Cloudinary",
+  "website": "https://cloudinary.com/",
+  "url": "https://mcp.cloudinary.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

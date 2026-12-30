@@ -1,0 +1,10 @@
+{
+  "name": "Casama",
+  "description": "Give tasks to Casama's bots, each with its own computer, memory and tools.",
+  "publisher": "Casama",
+  "repository": "https://github.com/casama-ai/casama-gemini",
+  "url": "https://api.casama.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SimpleLocalize",
+  "description": "Manage software translations with SimpleLocalize: set up a repository end to end, sync files with the CLI, call the REST API, serve translations from the CDN, plus the hosted SimpleLocalize.",
+  "publisher": "SimpleLocalize",
+  "repository": "https://github.com/simplelocalize/simplelocalize-agent-plugin",
+  "url": "https://api.simplelocalize.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

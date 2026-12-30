@@ -1,0 +1,12 @@
+{
+  "name": "OAK Research",
+  "description": "Read what OAK Research writes about crypto projects and look up figures on their coins.",
+  "publisher": "OAK Research",
+  "website": "https://oakresearch.io/",
+  "url": "https://oakresearch.io/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OAK Research. Search OAK Research crypto and markets research, asset data, DeFi protocols, and market analysis."
+}

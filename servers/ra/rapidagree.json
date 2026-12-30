@@ -1,0 +1,11 @@
+{
+  "name": "RapidAgree",
+  "description": "Prepare documents, send them for signature and get the signed PDF with RapidAgree.",
+  "publisher": "RapidAgree",
+  "website": "https://rapidagree.com/",
+  "url": "https://rapidagree.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RapidAgree. E-signatures: draft from templates or PDFs, preview, send, track and download signed PDFs.. e-signature, electronic signature"
+}

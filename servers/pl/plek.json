@@ -1,0 +1,10 @@
+{
+  "name": "Plek",
+  "description": "See from a staff list how a company is built up and where it could save, in Plek. It only reads.",
+  "publisher": "Plek",
+  "website": "https://plek.ai/",
+  "url": "https://mcp.plek.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

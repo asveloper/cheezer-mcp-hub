@@ -1,0 +1,12 @@
+{
+  "name": "Deel",
+  "description": "Compare the cost of hiring in other countries and manage staff, contracts and payroll in Deel.",
+  "publisher": "Deel",
+  "website": "https://www.deel.com/",
+  "url": "https://api.letsdeel.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "HR, human resources"
+}

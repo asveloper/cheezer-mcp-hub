@@ -1,0 +1,10 @@
+{
+  "name": "Lampo",
+  "description": "Read and leave notes on the exact frame of a video and get the new version approved in Lampo.",
+  "publisher": "Lampo",
+  "website": "https://lampo.video/",
+  "url": "https://app.lampo.video/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

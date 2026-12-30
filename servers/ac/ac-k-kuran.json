@@ -1,0 +1,10 @@
+{
+  "name": "Açık Kuran",
+  "description": "Read the Quran in Arabic, compare translations into Turkish and English and look up word roots.",
+  "publisher": "Açık Kuran",
+  "website": "https://acikkuran.com/",
+  "url": "https://mcp.acikkuran.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

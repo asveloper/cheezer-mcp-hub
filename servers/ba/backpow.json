@@ -1,0 +1,12 @@
+{
+  "name": "BackPoW",
+  "description": "Work out what it costs to mine a coin and what your chances are alone, on BackPoW. It only reads.",
+  "publisher": "BackPoW",
+  "website": "https://backpow.com/",
+  "repository": "https://github.com/BackpowCom/backpow-mcp-server",
+  "url": "https://mcp.backpow.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BackPow PoW Oracle. Proof of Work oracle: solo mining odds, cost of production, hashrate, mining hardware"
+}

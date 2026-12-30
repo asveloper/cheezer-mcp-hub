@@ -1,0 +1,23 @@
+{
+  "name": "JMVStream",
+  "description": "Upload and sort videos and read their views and retention in JMVStream.",
+  "publisher": "JMVStream",
+  "website": "https://jmvstream.com/",
+  "url": "https://mcp.jmvstream.com/mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "JMVStream API key",
+      "hint": "Copy the plan token in the JMVStream Hub, \"API e MCP\" menu.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "JMVStream Video Hosting. Manage and analyze a JMVStream video library with AI: upload, organize, views, retention, geo."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Orphex",
+  "description": "Analyze ad performance across platforms and execute changes after your approval.",
+  "publisher": "OrphexTech",
+  "website": "https://mcp.orphex.co/",
+  "repository": "https://github.com/OrphexTech/orphex-agent-plugin",
+  "url": "https://api.orphex.co/api/interaction-gateway/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

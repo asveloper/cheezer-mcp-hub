@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Magic Eraser",
+  "description": "Erase unwanted objects, text, bystanders, and blemishes from photos cleanly via Monipix.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/object-remover",
+  "repository": "https://github.com/monipix/ai-magic-eraser-skill",
+  "url": "https://magic-eraser.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

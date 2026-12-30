@@ -1,0 +1,10 @@
+{
+  "name": "Ambita",
+  "description": "Look up data on homes and land in Norway for your work in real estate, from Ambita. It only reads.",
+  "publisher": "Ambita",
+  "website": "https://ambita.com/",
+  "url": "https://mcp.ambita.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

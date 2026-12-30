@@ -1,0 +1,10 @@
+{
+  "name": "rawquery",
+  "description": "Ask questions with SQL across your connected data sources in rawquery.",
+  "publisher": "rawquery",
+  "website": "https://rawquery.dev/",
+  "url": "https://mcp.rawquery.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

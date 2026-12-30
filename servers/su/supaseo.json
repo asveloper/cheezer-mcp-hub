@@ -1,0 +1,96 @@
+{
+  "name": "SupaSEO",
+  "description": "Check a page's search engine basics, its sitemap and which AI crawlers may read it.",
+  "publisher": "SupaSEO",
+  "website": "https://supaseo.dev/",
+  "repository": "https://github.com/Learnmore-smart/supaseo-mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "supaseo_api_key",
+      "label": "SupaSEO API key",
+      "hint": "Only to follow how AI assistants quote you. At supaseo.dev/agent.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "SUPASEO_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "supaseo-mcp",
+      "version": "0.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "supaseo-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28618752
+  },
+  "tools": [
+    {
+      "name": "supaseo_check_ai_crawlers",
+      "title": "Check AI crawler access (robots.txt + llms.txt)",
+      "description": "Free local audit: parses a site's robots.txt per RFC 9309 and reports which of the 16 major AI search/grounding/training crawlers can access the site, distinguishing P0 live AI search blocks from…",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_check_sitemap",
+      "title": "Check sitemap health",
+      "description": "Free local audit: discovers sitemaps via robots.txt, follows sitemap indexes, counts URLs, checks coverage and essential pages, and outputs concrete fixes. 100% free, no API key. For advanced AI…",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_check_page_seo",
+      "title": "Check on-page SEO of one URL",
+      "description": "Free local audit of one page's raw server-rendered HTML: title/meta/canonical/noindex/Open Graph, JSON-LD schema (entity & FAQ detection), SSR visible-text JS-shell risk for AI crawlers, heading…",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_audit_site",
+      "title": "Full local GEO/SEO readiness audit",
+      "description": "Free local audit combining AI crawler access, sitemap health and page SEO into a transparent 0–100 GEO/SEO readiness score with a prioritized P0/P1/P2 fix list. 100% free, no API key. For advanced AI…",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_account_status",
+      "title": "SupaSEO account status (cloud)",
+      "description": "Cloud tool (needs SUPASEO_API_KEY): workspace, plan, remaining credit balance and billing URL.",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_list_projects",
+      "title": "List SupaSEO projects (cloud)",
+      "description": "Cloud tool (needs SUPASEO_API_KEY): list projects in the workspace.",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_track_ai_citations",
+      "title": "Track AI citations (cloud)",
+      "description": "Cloud tool (needs SUPASEO_API_KEY): track how AI answer engines cite your project — overview, per-engine metrics, or a full audit bundle.",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_compare_competitors",
+      "title": "Compare competitors (cloud)",
+      "description": "Cloud tool (needs SUPASEO_API_KEY): competitor citation gap analysis, head-to-head compare, or a strategy brief.",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_get_fix_pack",
+      "title": "Get GEO fix pack (cloud)",
+      "description": "Cloud tool (needs SUPASEO_API_KEY): prioritized copy-paste fix pack or raw fix list for your project.",
+      "readOnly": true
+    },
+    {
+      "name": "supaseo_run_scan",
+      "title": "Run a scan (cloud, SPENDS CREDITS)",
+      "description": "Cloud tool (needs SUPASEO_API_KEY): trigger an audit/organic/maps/answers scan. WARNING: scans spend workspace credits on your account — confirm with the user first and always pass…"
+    }
+  ]
+}

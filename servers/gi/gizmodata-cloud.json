@@ -1,0 +1,10 @@
+{
+  "name": "GizmoData Cloud",
+  "description": "Query your data with SQL on DuckDB in the cloud of GizmoData.",
+  "publisher": "GizmoData",
+  "website": "https://gizmodata.com/",
+  "url": "https://mcp.gizmodata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

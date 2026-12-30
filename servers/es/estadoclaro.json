@@ -1,0 +1,11 @@
+{
+  "name": "EstadoClaro",
+  "description": "Chilean asset declarations (Ley 20.880), Mercado Público & Servel campaign data.",
+  "publisher": "rodrigooig",
+  "website": "https://estadoclaro.cl/",
+  "repository": "https://github.com/rodrigooig/estadoclaro-mcp",
+  "url": "https://mcp.estadoclaro.cl/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

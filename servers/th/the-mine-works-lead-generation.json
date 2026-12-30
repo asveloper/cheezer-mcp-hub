@@ -1,0 +1,22 @@
+{
+  "name": "The Mine Works Lead Generation",
+  "description": "B2B and local lead gen: verified emails, site contacts, Maps and Yellow Pages leads.",
+  "publisher": "themineworks",
+  "repository": "https://github.com/themineworks/gemini-cli-extension",
+  "url": "https://themineworks--lead-generation-mcp.apify.actor/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your Apify API token, from console.apify.com/account/integrations. Tool calls are pay per call, billed to your own Apify account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

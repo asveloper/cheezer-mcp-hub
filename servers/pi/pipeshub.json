@@ -1,0 +1,13 @@
+{
+  "name": "PipesHub",
+  "description": "Search your company's Slack, Drive, Gmail, Jira and other apps at once, with sources.",
+  "publisher": "PipesHub",
+  "website": "https://docs.pipeshub.com/for-agents",
+  "repository": "https://github.com/pipeshub-ai/mcp-server",
+  "url": "https://app.pipeshub.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PipesHub. Permissioned search and cited answers over Slack, Drive, Gmail, Jira, and 50+ workplace sources."
+}

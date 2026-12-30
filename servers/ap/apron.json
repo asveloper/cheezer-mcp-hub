@@ -1,0 +1,11 @@
+{
+  "name": "Apron",
+  "description": "Pay bills, hand in receipts and see the cards of your company in Apron.",
+  "publisher": "Apron",
+  "website": "https://getapron.com/",
+  "url": "https://mcp.getapron.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

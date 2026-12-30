@@ -1,0 +1,11 @@
+{
+  "name": "Leads Discovery Agent by Nova (CIVAI)",
+  "description": "Find leads from groups, post commenters and thread replies, schedule recurring scans, and import results into a CRM.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/leads-discovery-agent",
+  "repository": "https://github.com/civai-technologies/leads-discovery-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/leads-discovery-agent",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

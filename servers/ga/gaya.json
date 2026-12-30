@@ -1,0 +1,11 @@
+{
+  "name": "Gaya",
+  "description": "Ask a group of AI personas with different views; they talk it over and return a verdict.",
+  "publisher": "hibira-io",
+  "website": "https://gaya.hibira.io/",
+  "repository": "https://github.com/hibira-io/gaya-plugin",
+  "url": "https://gaya.hibira.io/mcp",
+  "category": "other",
+  "signIn": ["oauth"],
+  "stars": 0
+}

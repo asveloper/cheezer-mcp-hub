@@ -1,0 +1,11 @@
+{
+  "name": "AppClap",
+  "description": "Find the web app that fits a need — ranked by fit, with dated facts from each vendor's site.",
+  "publisher": "AppClap",
+  "website": "https://app-clap.com/",
+  "repository": "https://github.com/AppClap-Org/appclap-mcp",
+  "url": "https://mcp.app-clap.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

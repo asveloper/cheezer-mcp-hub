@@ -1,0 +1,12 @@
+{
+  "name": "PropXchain",
+  "description": "Sell or buy a home in the UK online and follow each step of the sale on PropXchain.",
+  "publisher": "PropXchain",
+  "website": "https://propxchain.com/agent",
+  "repository": "https://github.com/Madhatt4/propxchain-mcp-server",
+  "url": "https://mcp.propxchain.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "PropXchain. UK property transactions: status, checklists, documents, HM Land Registry intel."
+}

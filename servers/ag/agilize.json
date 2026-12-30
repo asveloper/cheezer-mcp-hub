@@ -1,0 +1,11 @@
+{
+  "name": "Agilize",
+  "description": "Write, look up and cancel service invoices (NFS-e) at Agilize, an online accountant in Brazil.",
+  "publisher": "Agilize",
+  "website": "https://agilize.com.br/",
+  "url": "https://mcp.agilize.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

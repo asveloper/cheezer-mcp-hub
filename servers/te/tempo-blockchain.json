@@ -1,0 +1,11 @@
+{
+  "name": "Tempo Blockchain",
+  "description": "Look up the docs and the chain data of Tempo, a blockchain for payments.",
+  "publisher": "Tempo",
+  "website": "https://tempo.xyz/",
+  "url": "https://tempo.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

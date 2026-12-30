@@ -1,0 +1,11 @@
+{
+  "name": "Faddy",
+  "description": "Create, edit and publish Faddy forms, surveys and quizzes, and read their responses.",
+  "publisher": "thrivedesk",
+  "website": "https://faddy.app/",
+  "repository": "https://github.com/thrivedesk/faddy-mcp",
+  "url": "https://mcp.faddy.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

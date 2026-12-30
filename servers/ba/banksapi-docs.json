@@ -1,0 +1,11 @@
+{
+  "name": "BANKSapi Docs",
+  "description": "Search and read the BANKSapi developer docs and OpenAPI specs for Open Banking integrations.",
+  "publisher": "BANKSapi",
+  "website": "https://docs.banksapi.de/",
+  "repository": "https://github.com/BANKSapi/claude-plugin",
+  "url": "https://banksapi.io/docs-mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 2
+}

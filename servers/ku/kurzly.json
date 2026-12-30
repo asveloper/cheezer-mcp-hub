@@ -1,0 +1,11 @@
+{
+  "name": "Kurzly",
+  "description": "Organize case evidence, timelines, and cited lawyer briefs.",
+  "publisher": "lukiyh12",
+  "website": "https://kurzly.net/",
+  "repository": "https://github.com/lukiyh12/kurzly-gemini-extension",
+  "url": "https://kurzly.net/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

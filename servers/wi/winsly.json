@@ -1,0 +1,12 @@
+{
+  "name": "Winsly",
+  "description": "Note what you did well at work and see how strong your case for a promotion is, in Winsly.",
+  "publisher": "Winsly",
+  "website": "https://winsly.ai/guide/assistants",
+  "repository": "https://github.com/winsly-ai/winsly-mcp",
+  "url": "https://winsly.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Winsly AI. Log your work wins and ask about your promotion case, bar and resume from your AI assistant."
+}

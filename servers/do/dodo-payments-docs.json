@@ -1,0 +1,14 @@
+{
+  "name": "Dodo Payments Docs",
+  "description": "Look up how to take payments with Dodo Payments in its documentation.",
+  "publisher": "Dodo Payments",
+  "website": "https://docs.dodopayments.com/",
+  "repository": "https://github.com/dodopayments/dodo-agent-plugin",
+  "url": "https://knowledge.dodopayments.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 11,
+  "searchText": "Dodo Payments Docs. Semantic search over the current Dodo Payments documentation. No authentication required."
+}

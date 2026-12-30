@@ -1,0 +1,10 @@
+{
+  "name": "Zahara",
+  "description": "Look up what your company ordered and was billed for in Zahara.",
+  "publisher": "Zahara Software",
+  "website": "https://myzahara.net/",
+  "url": "https://mcp.myzahara.net/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

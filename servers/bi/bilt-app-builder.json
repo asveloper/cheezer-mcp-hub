@@ -1,0 +1,11 @@
+{
+  "name": "Bilt App Builder",
+  "description": "Describe an app for phones and have Bilt build it, then try it on your own phone.",
+  "publisher": "Bilt",
+  "website": "https://bilt.me/",
+  "url": "https://mcp.bilt.me/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bilt. AI agents autonomously build and deploy mobile apps through natural language workflows"
+}

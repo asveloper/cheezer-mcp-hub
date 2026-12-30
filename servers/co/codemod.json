@@ -1,0 +1,11 @@
+{
+  "name": "Codemod",
+  "description": "Search your repositories and carry out big code changes, such as moving to a newer framework.",
+  "publisher": "Codemod",
+  "website": "https://codemod.com/",
+  "url": "https://app.codemod.com/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

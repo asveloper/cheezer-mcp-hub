@@ -1,0 +1,11 @@
+{
+  "name": "Kobana Docs Dashboards",
+  "description": "Public, read-only search of the Kobana Magic Dashboard documentation. No sign-in.",
+  "publisher": "universokobana",
+  "website": "https://docs.dashboards.kobana.com.br/en",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "url": "https://docs.dashboards.kobana.com.br/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

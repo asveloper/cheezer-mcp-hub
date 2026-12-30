@@ -1,0 +1,11 @@
+{
+  "name": "Kaleidoscope",
+  "description": "Find out from U.S. filings who owns, funds and advises companies, in Kaleidoscope.",
+  "publisher": "Kaleidoscope",
+  "website": "https://kscope.io/",
+  "url": "https://mcp.kscope.io/mcp/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

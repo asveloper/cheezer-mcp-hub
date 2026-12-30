@@ -1,0 +1,13 @@
+{
+  "name": "Tembrica Image Tools",
+  "description": "Take the background out of a picture, make it larger or turn it into a vector drawing.",
+  "publisher": "Tembrica",
+  "website": "https://tembrica.com/docs/api",
+  "repository": "https://github.com/tembrica/tembrica-mcp",
+  "url": "https://tembrica.com/mcp/images",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Tembrica Image Tools. Remove backgrounds, upscale, restore, convert, compress, crop, vectorize images; OCR, QR codes."
+}

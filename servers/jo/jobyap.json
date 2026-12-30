@@ -1,0 +1,12 @@
+{
+  "name": "JobYap",
+  "description": "Search tech jobs and read what others say about each of them on JobYap.",
+  "publisher": "JobYap",
+  "website": "https://jobyap.com/",
+  "repository": "https://github.com/jobyap/agent-skills",
+  "url": "https://mcp.jobyap.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "JobYap Job Search. Search job postings aggregated from companies' careers sites, plus each job's discussion thread."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sourcery",
+  "description": "See the code reviews and security problems Sourcery found in your repositories.",
+  "publisher": "Sourcery",
+  "website": "https://sourcery.ai/",
+  "url": "https://mcp.sourcery.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

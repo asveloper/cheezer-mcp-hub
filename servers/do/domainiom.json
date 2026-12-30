@@ -1,0 +1,11 @@
+{
+  "name": "Domainiom",
+  "description": "Domain availability, prices from 140+ registrars, WHOIS/DNS/SSL tools and your domain portfolio.",
+  "publisher": "Domainiom",
+  "website": "https://domainiom.com/",
+  "repository": "https://github.com/Domainiom/domainiom-ai",
+  "url": "https://api.domainiom.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

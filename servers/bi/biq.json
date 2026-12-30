@@ -1,0 +1,10 @@
+{
+  "name": "BiQ",
+  "description": "Look up companies in Denmark, their owners and people with the data of BiQ.",
+  "publisher": "BiQ",
+  "website": "https://biq.dk/",
+  "url": "https://mcp.biq.dk/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

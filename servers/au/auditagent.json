@@ -1,0 +1,13 @@
+{
+  "name": "AuditAgent",
+  "description": "Check smart contracts for security holes with Nethermind's AuditAgent.",
+  "publisher": "Nethermind",
+  "website": "https://auditagent.nethermind.io/",
+  "repository": "https://github.com/NethermindEth/auditagent-plugin",
+  "url": "https://api.auditagent.nethermind.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "AuditAgent. AI smart contract security audits by Nethermind. Run scans and pull findings into your agent."
+}

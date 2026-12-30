@@ -1,0 +1,11 @@
+{
+  "name": "Frihet ERP",
+  "description": "Invoices, quotes, expenses, clients, CRM, banking and Spanish tax summaries.",
+  "publisher": "Frihet-io",
+  "website": "https://www.frihet.io/",
+  "repository": "https://github.com/Frihet-io/frihet-mcp",
+  "url": "https://mcp.frihet.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 15
+}

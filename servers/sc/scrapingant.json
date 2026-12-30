@@ -1,0 +1,23 @@
+{
+  "name": "ScrapingAnt",
+  "description": "Fetch web pages, also those built by scripts, through real browsers with ScrapingAnt.",
+  "publisher": "ScrapingAnt",
+  "website": "https://scrapingant.com/",
+  "url": "https://api.scrapingant.com/mcp/",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ScrapingAnt API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Cloud-based web access with real browsers and JS rendering by ScrapingAnt"
+}

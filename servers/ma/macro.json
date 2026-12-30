@@ -1,0 +1,11 @@
+{
+  "name": "Macro",
+  "description": "Work with the email, messages, tasks and documents of your team in Macro.",
+  "publisher": "Macro",
+  "website": "https://macro.com/",
+  "url": "https://mcp-server.macro.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

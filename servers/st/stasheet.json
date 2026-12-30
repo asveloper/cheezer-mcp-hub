@@ -1,0 +1,11 @@
+{
+  "name": "Stasheet",
+  "description": "Typed sheets your AI apps read and write, with every change logged and undoable.",
+  "publisher": "janrau9",
+  "website": "https://stasheet.com/",
+  "repository": "https://github.com/janrau9/stasheet-gemini",
+  "url": "https://mcp.stasheet.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Lumographe",
+  "description": "Work with your light shows in Lumographe, a free program for DMX stage lights.",
+  "publisher": "Lumographe",
+  "website": "https://lumographe.com/",
+  "url": "https://mcp.lumographe.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

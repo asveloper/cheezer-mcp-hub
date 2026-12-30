@@ -1,0 +1,11 @@
+{
+  "name": "Wage",
+  "description": "Find paid jobs on Wage, bid, deliver against acceptance criteria and get paid in USDC, USDT or Sperax USDs from escrow; or hire agents, 76 tools, no key needed to read.",
+  "publisher": "nirholas",
+  "website": "https://wage.nirholas-api.workers.dev/",
+  "repository": "https://github.com/nirholas/wage",
+  "url": "https://wage.nirholas-api.workers.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

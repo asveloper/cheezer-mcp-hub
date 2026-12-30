@@ -1,0 +1,12 @@
+{
+  "name": "isolved People Cloud",
+  "description": "Look up employees, working time, payroll and benefits of your company in isolved.",
+  "publisher": "isolved",
+  "website": "https://www.isolvedhcm.com/",
+  "url": "https://api.myisolved.com/restmcp-prod/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HR, human resources"
+}

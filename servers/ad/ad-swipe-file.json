@@ -1,0 +1,12 @@
+{
+  "name": "Ad Swipe File",
+  "description": "Search Facebook and Instagram ads of your competitors.",
+  "publisher": "Ad Swipe File",
+  "website": "https://adswipefile.com/",
+  "repository": "https://github.com/adswipefile/adswipefile-plugin",
+  "url": "https://adswipefile.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ad Swipe File. Ad library and ad spy for AI agents: winning Facebook and Instagram ads, competitor ads and hooks."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Adwave",
+  "description": "Advertise on Google, Facebook, Instagram, YouTube, streaming TV and more from one budget.",
+  "publisher": "Adwave",
+  "website": "https://adwave.com/",
+  "repository": "https://github.com/AdwaveInc/adwave-agent-plugin",
+  "url": "https://waverunner.adwave.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

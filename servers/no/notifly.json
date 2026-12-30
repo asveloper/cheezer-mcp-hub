@@ -1,0 +1,11 @@
+{
+  "name": "Notifly",
+  "description": "Notification workflows, subscribers, topics and delivery activity; trigger a workflow with consent.",
+  "publisher": "DevinoSolutions",
+  "website": "https://notifly.io/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://api.notifly.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

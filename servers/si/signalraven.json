@@ -1,0 +1,11 @@
+{
+  "name": "SignalRaven",
+  "description": "LinkedIn buying-intent signals, intelligence reports and delivery settings for your workspace.",
+  "publisher": "SignalRaven",
+  "website": "https://signalraven.ai/",
+  "repository": "https://github.com/SignalRaven-ai/signalraven-gemini-cli",
+  "url": "https://api.signalraven.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

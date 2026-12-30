@@ -1,0 +1,11 @@
+{
+  "name": "SMTPfast",
+  "description": "Send and receive email through SMTPfast and look after its templates, contacts and mailings.",
+  "publisher": "SMTPfast",
+  "website": "https://smtpfa.st/",
+  "url": "https://smtpfa.st/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SMTPfast. Send and receive email, and manage templates, inboxes, contacts and broadcasts."
+}

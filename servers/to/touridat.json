@@ -1,0 +1,11 @@
+{
+  "name": "touriDat",
+  "description": "Find hotels that offer vouchers for short trips on the German travel site touriDat.",
+  "publisher": "touriDat",
+  "website": "https://touridat.com/",
+  "url": "https://mcp.touridat.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

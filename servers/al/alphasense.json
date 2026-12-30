@@ -1,0 +1,11 @@
+{
+  "name": "AlphaSense",
+  "description": "Search company filings, analyst research and expert interviews in AlphaSense.",
+  "publisher": "AlphaSense",
+  "website": "https://alpha-sense.com/",
+  "url": "https://mcp.alpha-sense.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

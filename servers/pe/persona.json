@@ -1,0 +1,11 @@
+{
+  "name": "Persona",
+  "description": "Look into the identity checks, cases and accounts that your company has in Persona.",
+  "publisher": "Persona",
+  "website": "https://withpersona.com/",
+  "url": "https://withpersona.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

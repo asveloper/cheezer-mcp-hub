@@ -1,0 +1,23 @@
+{
+  "name": "iPaaS.com",
+  "description": "Work with your iPaaS.com integrations: data, mappings, errors and syncs.",
+  "publisher": "iPaaS.com",
+  "website": "https://www.ipaas.com/",
+  "url": "https://mcp.ipaas.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "iPaaS.com API key",
+      "hint": "An iPaaS.com API key for the company to work in.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "iPaaS.com. Work with your iPaaS.com integrations: data, mappings, errors, syncs and setup."
+}

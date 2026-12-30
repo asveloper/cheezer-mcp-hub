@@ -1,0 +1,12 @@
+{
+  "name": "Yatmo",
+  "description": "See the schools, shops and transport near a home in 27 countries, with travel times.",
+  "publisher": "Yatmo",
+  "website": "https://documentation.yatmo.com/",
+  "repository": "https://github.com/Yatmo/yatmo-mcp",
+  "url": "https://mcp.yatmo.com/mcp/v1",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Yatmo neighbourhood data for real estate. Real estate neighbourhood data: nearest school, shops, transport with travel times, 27 countries."
+}

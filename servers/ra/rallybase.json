@@ -1,0 +1,12 @@
+{
+  "name": "Rallybase",
+  "description": "Find out who holds office in a U.S. state, county or city, with the source of each fact.",
+  "publisher": "Rallybase",
+  "website": "https://rallybase.org/api/docs",
+  "repository": "https://github.com/sebanastan-cloud/rallybase-mcp",
+  "url": "https://rallybase.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rallybase. Who holds office in US states, counties and cities, and public data about them, each row sourced."
+}

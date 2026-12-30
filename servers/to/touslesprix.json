@@ -1,0 +1,12 @@
+{
+  "name": "Touslesprix",
+  "description": "Compare prices of products in French shops with price history.",
+  "publisher": "Touslesprix",
+  "website": "https://www.touslesprix.com/ia",
+  "url": "https://mcp.touslesprix.com/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Touslesprix. French price comparison: search products, compare offers, price history and price drops."
+}

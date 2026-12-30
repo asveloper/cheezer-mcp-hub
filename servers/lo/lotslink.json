@@ -1,0 +1,12 @@
+{
+  "name": "LotsLink",
+  "description": "Create free short links and QR codes and see how often people open them.",
+  "publisher": "LotsLink",
+  "website": "https://lots.link/",
+  "repository": "https://github.com/lotstech/plugins",
+  "url": "https://api.lots.link/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LotsLink. Free, unlimited short links, QR codes and click analytics your AI agent can create and track."
+}

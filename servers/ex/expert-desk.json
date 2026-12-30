@@ -1,0 +1,11 @@
+{
+  "name": "Expert Desk",
+  "description": "Assess business processes, request market research and create reports with a price per job.",
+  "publisher": "cerebrixos-org",
+  "website": "https://cerebrixos.com/",
+  "repository": "https://github.com/cerebrixos-org/brand-mcp-servers",
+  "url": "https://cerebrixos.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

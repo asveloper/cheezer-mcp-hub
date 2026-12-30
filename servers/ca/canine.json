@@ -1,0 +1,10 @@
+{
+  "name": "Canine",
+  "description": "Work with the apps you run on your own Kubernetes cluster through Canine.",
+  "publisher": "Canine",
+  "website": "https://canine.sh/",
+  "url": "https://canine.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

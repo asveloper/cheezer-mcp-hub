@@ -1,0 +1,12 @@
+{
+  "name": "Unblocked",
+  "description": "Search what your team knows from code, pull requests, chats, docs and tickets.",
+  "publisher": "Unblocked",
+  "website": "https://getunblocked.com/",
+  "url": "https://getunblocked.com/api/mcpsse",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Unblocked. Unblocked is the context layer for agentic software development."
+}

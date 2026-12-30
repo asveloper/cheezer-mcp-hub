@@ -1,0 +1,11 @@
+{
+  "name": "Grafly",
+  "description": "Data visualization tool with official statistics built in: World Bank, IMF, Eurostat and more.",
+  "publisher": "ruzanowski",
+  "website": "https://grafly.com/",
+  "repository": "https://github.com/ruzanowski/grafly-gemini-extension",
+  "url": "https://api.grafly.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

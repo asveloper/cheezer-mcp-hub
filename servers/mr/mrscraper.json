@@ -1,0 +1,11 @@
+{
+  "name": "MrScraper",
+  "description": "Seven services: account, HTML, Markdown, screenshots, brand, JSON extraction, and web search.",
+  "publisher": "MrScraper",
+  "website": "https://docs.mrscraper.com/",
+  "repository": "https://github.com/mrscraper-com/mrscraper-gemini-cli-extension",
+  "url": "https://mcp.mrscraper.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

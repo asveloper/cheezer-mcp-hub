@@ -1,0 +1,11 @@
+{
+  "name": "Infograph",
+  "description": "Query your business data and build live dashboards, reports and analyses in Infograph.",
+  "publisher": "Infograph",
+  "website": "https://infograph.ai/docs/ai-connect",
+  "repository": "https://github.com/infograph-AI/infograph-plugin",
+  "url": "https://app.infograph.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "3TA",
+  "description": "2,393 luxury hotels with live Sabre rates, 3TA Privileges, 3 COIN rewards & private jet charters.",
+  "publisher": "3ta-mcp",
+  "website": "https://3ta.info/ai/",
+  "repository": "https://github.com/3ta-mcp/3ta-mcp",
+  "url": "https://api.3ta.info/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 1
+}

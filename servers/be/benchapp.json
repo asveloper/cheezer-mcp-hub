@@ -1,0 +1,10 @@
+{
+  "name": "BenchApp",
+  "description": "See your sports team's games, who is coming and what is still to pay in BenchApp. It only reads.",
+  "publisher": "BenchApp",
+  "website": "https://benchapp.com/",
+  "url": "https://mcp.benchapp.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

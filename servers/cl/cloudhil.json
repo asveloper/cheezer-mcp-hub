@@ -1,0 +1,12 @@
+{
+  "name": "Cloudhil",
+  "description": "Run your firmware on real STM32 or LPC boards over the internet and read what they print.",
+  "publisher": "Cloudhil",
+  "website": "https://cloudhil.tech/",
+  "repository": "https://github.com/Tetef/cloud-hil",
+  "url": "https://cloudhil.tech/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Cloudhil. Flash an ELF on real STM32/LPC boards over HTTPS. No compiler: send C sources, the bench builds it."
+}

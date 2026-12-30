@@ -1,0 +1,11 @@
+{
+  "name": "Contracko",
+  "description": "AI contract management (CLM): contract review, data extraction, reminders and renewal deadlines.",
+  "publisher": "Contracko",
+  "website": "https://contracko.com/",
+  "repository": "https://github.com/contracko/contracko-skills",
+  "url": "https://app.contracko.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 12
+}

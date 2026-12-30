@@ -1,0 +1,11 @@
+{
+  "name": "Grupy",
+  "description": "Summarize, search, and manage your own WhatsApp groups.",
+  "publisher": "ai-builders-id",
+  "website": "https://grupy.chat/",
+  "repository": "https://github.com/ai-builders-id/grupy-mcp",
+  "url": "https://mcp.grupy.chat/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Sicex",
+  "description": "Look up who imports and exports which goods, in the foreign trade data of Sicex.",
+  "publisher": "Sicex",
+  "website": "https://sicex.com/",
+  "url": "https://api.sicex.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "HelpMeFindJobs",
+  "description": "Search for jobs in many countries with one profile on HelpMeFindJobs.",
+  "publisher": "HelpMeFindJobs",
+  "website": "https://helpmefindjobs.com/",
+  "url": "https://mcp.helpmefindjobs.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

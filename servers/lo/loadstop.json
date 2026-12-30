@@ -1,0 +1,10 @@
+{
+  "name": "LoadStop",
+  "description": "Run your trucking company in LoadStop, from planning the loads to getting paid.",
+  "publisher": "LoadStop",
+  "website": "https://loadstop.com/",
+  "url": "https://mcp.loadstop.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

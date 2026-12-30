@@ -1,0 +1,12 @@
+{
+  "name": "Expensify",
+  "description": "Search and analyze your expenses, reports and cards in Expensify.",
+  "publisher": "Expensify",
+  "website": "https://www.expensify.com/",
+  "url": "https://www.expensify.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "accounting, bookkeeping"
+}

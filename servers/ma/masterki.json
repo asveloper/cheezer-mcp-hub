@@ -1,0 +1,10 @@
+{
+  "name": "MasterKi",
+  "description": "Make flashcards and search, edit and tidy your Anki decks. MasterKi syncs them to Anki through AnkiWeb.",
+  "publisher": "harryob2",
+  "repository": "https://github.com/harryob2/masterki-claude-plugin",
+  "url": "https://masterki.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

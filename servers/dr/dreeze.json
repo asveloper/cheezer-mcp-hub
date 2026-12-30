@@ -1,0 +1,10 @@
+{
+  "name": "Dreeze",
+  "description": "Look after the backups of your company's apps in AWS and Azure and bring them back with Dreeze.",
+  "publisher": "Dreeze",
+  "website": "https://dreeze.com/",
+  "url": "https://mcp.dreeze.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ADNTRO",
+  "description": "Ask about the results of your own DNA test from ADNTRO: origins, health risks and nutrition.",
+  "publisher": "ADNTRO",
+  "website": "https://adntro.com/",
+  "url": "https://mcp.adntro.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

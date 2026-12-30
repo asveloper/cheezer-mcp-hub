@@ -1,0 +1,154 @@
+{
+  "name": "Kintone",
+  "description": "Read and change the records of your Kintone apps, and look at how the apps are built.",
+  "publisher": "Cybozu",
+  "website": "https://www.kintone.com/",
+  "repository": "https://github.com/kintone/mcp-server",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "kintone_base_url",
+      "label": "Address of your Kintone",
+      "hint": "Such as https://example.kintone.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "KINTONE_BASE_URL"
+    },
+    {
+      "id": "kintone_api_token",
+      "label": "API token",
+      "hint": "Made in the settings of an app. Up to nine, with commas between them.",
+      "secret": true,
+      "in": "env",
+      "variable": "KINTONE_API_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "stars": 63,
+  "excludeTools": ["kintone-download-file"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@kintone/mcp-server",
+      "version": "1.13.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "kintone-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 41029632
+  },
+  "tools": [
+    {
+      "name": "kintone-get-app",
+      "title": "Get App",
+      "description": "Get app settings from kintone",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-get-form-fields",
+      "title": "Get Form Fields",
+      "description": "Get form field settings from a kintone app. Returns detailed field information including type, code, label, and all configuration settings (required status, default values, validation rules, options…",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-get-form-layout",
+      "title": "Get Form Layout",
+      "description": "Get form layout from a kintone app. Returns layout structure with rows, subtables, groups, and field positioning. Use to understand current form arrangement before layout updates. Essential when…",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-update-form-fields",
+      "title": "Update Form Fields",
+      "description": "Update form field settings in a kintone app (preview environment only). Requires App Management permissions. Only type is required per field; omit code or label to keep their current values. Cannot…"
+    },
+    {
+      "name": "kintone-update-form-layout",
+      "title": "Update Form Layout",
+      "description": "Update form layout settings in a kintone app (preview environment only). Use kintone-get-form-fields and kintone-get-form-layout first to understand current structure. Field codes are case-sensitive…"
+    },
+    {
+      "name": "kintone-patch-form-layout",
+      "title": "Patch Form Layout",
+      "description": "Change part of the form layout of a kintone app (preview environment only) without sending the whole layout: change values of elements, add and remove LABEL, SPACER and HR elements, move elements…"
+    },
+    {
+      "name": "kintone-delete-form-fields",
+      "title": "Delete Form Fields",
+      "description": "Delete form fields from a kintone app (preview environment only). Maximum 100 fields can be deleted at once. Cannot delete status, assignee, or category fields. Useful for recreating lookup fields…"
+    },
+    {
+      "name": "kintone-get-process-management",
+      "title": "Get Process Management",
+      "description": "Get process management settings from a kintone app",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-get-app-deploy-status",
+      "title": "Get App Deploy Status",
+      "description": "Get app deploy status from kintone",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-get-general-settings",
+      "title": "Get General Settings",
+      "description": "Get general settings of a kintone app",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-add-form-fields",
+      "title": "Add Form Fields",
+      "description": "Add new fields to a kintone app (preview environment only). Requires App Management permissions. Field codes must be unique, max 128 chars, cannot start with numbers, and only '_' symbol allowed. For…"
+    },
+    {
+      "name": "kintone-update-statuses",
+      "title": "Update Statuses",
+      "description": "Update status of multiple records in a kintone app. Requires process management feature to be enabled. Maximum 100 records can be updated at once."
+    },
+    {
+      "name": "kintone-add-records",
+      "title": "Add Records",
+      "description": "Add multiple records to a kintone app. Name each record in records, and give its values as items of fields (outside SUBTABLEs), rows, and tableCells (SUBTABLE rows and cells) that point at the record…"
+    },
+    {
+      "name": "kintone-delete-records",
+      "title": "Delete Records",
+      "description": "Delete multiple records from a kintone app. Maximum 100 records can be deleted at once."
+    },
+    {
+      "name": "kintone-get-records",
+      "title": "Get Records",
+      "description": "Get multiple records from a kintone app with structured filtering. All filter conditions are AND-combined; OR conditions are not supported by this MCP server. Use kintone-get-form-fields tool first…",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-get-record-comments",
+      "title": "Get Record Comments",
+      "description": "Get comments posted on a single kintone record. The kintone API returns comments for one record at a time; to fetch comments for multiple records, call this tool repeatedly. Up to 10 comments are…",
+      "readOnly": true
+    },
+    {
+      "name": "kintone-add-record-comment",
+      "title": "Add Record Comment",
+      "description": "Add a single comment to a kintone record. The kintone API accepts one comment per call; to add comments to multiple records, call this tool repeatedly."
+    },
+    {
+      "name": "kintone-update-records",
+      "title": "Update Records",
+      "description": "Update multiple records in a kintone app. List the records with their revisions in records, and give the values to change as items of fields (outside SUBTABLEs), and rows, tableCells, and deleteRows…"
+    },
+    {
+      "name": "kintone-deploy-app",
+      "title": "Deploy App Settings",
+      "description": "Deploy app settings from pre-live to production environment on kintone. This is an asynchronous API - use kintone-get-app-deploy-status tool to check deployment progress."
+    },
+    {
+      "name": "kintone-update-general-settings",
+      "title": "Update General Settings",
+      "description": "Update the general settings of a kintone app. Changes are made to the pre-live environment, which is a temporary storage area where app information is saved before deployment. To reflect changes to…"
+    }
+  ]
+}

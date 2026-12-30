@@ -1,0 +1,10 @@
+{
+  "name": "Jedify",
+  "description": "Ask about your business with the data definitions and rules your company agreed on in Jedify.",
+  "publisher": "Jedify",
+  "website": "https://jedify.com/",
+  "url": "https://be.jedify.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

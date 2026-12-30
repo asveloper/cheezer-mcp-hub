@@ -1,0 +1,11 @@
+{
+  "name": "GISDB",
+  "description": "Browse county records and group parcels by recorded owner name. (mooshworks.com)",
+  "publisher": "mooshee",
+  "website": "https://gisdb.io/",
+  "repository": "https://github.com/mooshee/gisdb-mcp",
+  "url": "https://gisdb.io/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

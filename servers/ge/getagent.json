@@ -1,0 +1,11 @@
+{
+  "name": "GetAgent",
+  "description": "Compare estate agents in the U.K. by how fast and for how much they sell homes.",
+  "publisher": "GetAgent",
+  "website": "https://getagent.co.uk/",
+  "url": "https://mcp.api.getagent.co.uk/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

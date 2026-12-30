@@ -1,0 +1,11 @@
+{
+  "name": "ORIONMarkets.io",
+  "description": "Trade data: who imports and exports what, buyers and suppliers, company profiles, market reports.",
+  "publisher": "ORIONMarkets.io",
+  "website": "https://orionmarkets.io/",
+  "repository": "https://github.com/orionmarkets-io/orionmarkets-mcp",
+  "url": "https://api.orionmarkets.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

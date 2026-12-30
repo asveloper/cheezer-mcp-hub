@@ -1,0 +1,11 @@
+{
+  "name": "APRS World",
+  "description": "Live amateur-radio APRS data: stations, tracks, weather, telemetry, packets and nets (read-only).",
+  "publisher": "TA40HN",
+  "website": "https://aprs.world/",
+  "repository": "https://github.com/TA40HN/aprs-world-gemini",
+  "url": "https://mcp.aprs.world/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

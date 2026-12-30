@@ -1,0 +1,11 @@
+{
+  "name": "Wispr Flow",
+  "description": "Search meetings, notes and tasks you dictated with Wispr Flow.",
+  "publisher": "Wispr Flow",
+  "website": "https://wisprflow.ai/",
+  "url": "https://api.wisprflow.ai/connect/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Systra Tools",
+  "description": "Search and pull production-ready React + Tailwind sections and elements from a growing library.",
+  "publisher": "Systra Tools",
+  "website": "https://systra.tools/",
+  "repository": "https://github.com/systra-tools/systra-tools-plugin",
+  "url": "https://systra.tools/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without a key the free components work. For the full library, create a Premium key at systra.tools/mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,22 @@
+{
+  "name": "AtlasAdapt",
+  "description": "See the climate risks of a house, what protects it and which grants help pay, with AtlasAdapt.",
+  "publisher": "AtlasAdapt",
+  "website": "https://mcp.atlasadapt.com/",
+  "url": "https://mcp.atlasadapt.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AtlasAdapt API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AtlasAdapt. Property climate hazards, resilience plans with ROI incl. public incentive funding: US CA UK FR DE."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Stimulsoft Docs",
+  "description": "Search the docs of Stimulsoft Reports and Dashboards.",
+  "publisher": "Stimulsoft",
+  "website": "https://stimulsoft.com/",
+  "repository": "https://github.com/stimulsoft/mcp-docs-server",
+  "url": "https://devs.stimulsoft.com/mcp-docs",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Stimulsoft Reports & Dashboards docs MCP server. Semantic search for all platforms."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Pennylane",
+  "description": "Read invoices, bank transactions, ledger, VAT and financial statements in Pennylane.",
+  "publisher": "Pennylane",
+  "website": "https://www.pennylane.com/",
+  "url": "https://mcp.pennylane.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

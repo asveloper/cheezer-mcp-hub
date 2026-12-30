@@ -1,0 +1,11 @@
+{
+  "name": "Flowie",
+  "description": "Send compliant invoices in 150 countries via Sovos: AI order-to-cash, procure-to-pay and SRM.",
+  "publisher": "Flowie",
+  "website": "https://docs.get-flowie.com/",
+  "repository": "https://github.com/FlowieAI/flowie-gemini-extension",
+  "url": "https://back.p2p-flowie.com/agent-hub/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

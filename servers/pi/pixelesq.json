@@ -1,0 +1,12 @@
+{
+  "name": "Pixelesq",
+  "description": "Build your website in Pixelesq and change its pages, texts and search settings from the chat.",
+  "publisher": "Pixelesq",
+  "website": "https://www.pixelesq.com/",
+  "repository": "https://github.com/pixelesq/pixelesq-skills",
+  "url": "https://mcp.pixelesq.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Pixelesq. Build and manage Pixelesq websites from a conversation: pages, sections, content, SEO, analytics."
+}

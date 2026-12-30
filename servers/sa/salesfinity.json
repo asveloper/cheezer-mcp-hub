@@ -1,0 +1,10 @@
+{
+  "name": "Salesfinity",
+  "description": "Find buyers, call and email them and see how your sales calls went in Salesfinity.",
+  "publisher": "Salesfinity",
+  "website": "https://salesfinity.ai/",
+  "url": "https://mcp.salesfinity.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

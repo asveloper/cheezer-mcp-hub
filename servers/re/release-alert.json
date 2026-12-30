@@ -1,0 +1,11 @@
+{
+  "name": "Release Alert",
+  "description": "Follow new releases of open-source projects and their security holes.",
+  "publisher": "Release Alert",
+  "website": "https://releasealert.dev/",
+  "url": "https://releasealert.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Release Alert. Connect AI assistants to Release Alert."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Mailrith Email Marketing",
+  "description": "Manage Subscribers, Broadcasts, Sequences, Automations, and reporting in Mailrith.",
+  "publisher": "anrawool",
+  "website": "https://mailrith.com/",
+  "repository": "https://github.com/anrawool/mailrith-agent-platform",
+  "url": "https://api.mailrith.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

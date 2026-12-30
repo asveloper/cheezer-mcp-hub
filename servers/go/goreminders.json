@@ -1,0 +1,11 @@
+{
+  "name": "GoReminders",
+  "description": "Look after appointments and the reminders your customers get by SMS and email, in GoReminders.",
+  "publisher": "GoReminders",
+  "website": "https://goreminders.com/",
+  "url": "https://mcp.goreminders.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

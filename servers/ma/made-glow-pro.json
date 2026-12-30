@@ -1,0 +1,23 @@
+{
+  "name": "Made Glow Pro",
+  "description": "Read your Made Glow Pro schedule, bookings, earnings, working hours and clients with authorization.",
+  "publisher": "Made",
+  "website": "https://madeglow.com/",
+  "repository": "https://github.com/MadeGlow/agent-kit",
+  "url": "https://mcp.madeglow.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "madeglow_pro_mcp_token",
+      "label": "Madeglow pro MCP token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["get_schedule", "get_bookings", "get_earnings", "get_availability", "get_clients"]
+}

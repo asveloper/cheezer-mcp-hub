@@ -1,0 +1,11 @@
+{
+  "name": "MORYA",
+  "description": "French real-estate intelligence: prices, rents, listings, yield, rental management.",
+  "publisher": "PauFou",
+  "website": "https://morya.app/",
+  "repository": "https://github.com/PauFou/morya-gemini-extension",
+  "url": "https://invest.morya.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

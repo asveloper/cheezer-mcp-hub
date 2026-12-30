@@ -1,0 +1,11 @@
+{
+  "name": "AssetFeed",
+  "description": "Get market data and mention counts, and check whether a text was written by AI.",
+  "publisher": "AssetFeed",
+  "website": "https://assetfeed.com/",
+  "repository": "https://github.com/assetfeed/assetfeed-mcp",
+  "url": "https://api.assetfeed.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 11
+}

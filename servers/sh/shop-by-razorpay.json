@@ -1,0 +1,11 @@
+{
+  "name": "Shop by Razorpay",
+  "description": "Find and buy products from shops in India that take payments with Razorpay.",
+  "publisher": "Razorpay",
+  "website": "https://razorpay.com/",
+  "url": "https://merchants.agent.razorpay.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

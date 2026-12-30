@@ -1,0 +1,12 @@
+{
+  "name": "Refora",
+  "description": "See what chat assistants say about your brand and its competitors, in Refora. It only reads.",
+  "publisher": "Refora",
+  "website": "https://refora.ai/",
+  "repository": "https://github.com/refora-ai/refora-mcp",
+  "url": "https://mcp.refora.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Refora. AI search visibility: brand mentions, competitors and citations in AI answers."
+}

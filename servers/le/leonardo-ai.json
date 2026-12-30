@@ -1,0 +1,13 @@
+{
+  "name": "Leonardo.Ai",
+  "description": "Create images and other visuals in your Leonardo.Ai account.",
+  "publisher": "Leonardo.Ai",
+  "website": "https://leonardo.ai/",
+  "repository": "https://github.com/Leonardo-Interactive/leonardo-ai-mcp",
+  "url": "https://mcp.leonardo.ai/v2/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Leonardo.Ai. Create images and creative projects with Leonardo.Ai from compatible AI assistants."
+}

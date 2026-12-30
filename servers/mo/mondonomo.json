@@ -1,0 +1,11 @@
+{
+  "name": "Mondonomo",
+  "description": "Look up what personal names mean, where they are used and how they are written.",
+  "publisher": "Mondonomo",
+  "website": "https://mondonomo.ai/",
+  "url": "https://mcp.mondonomo.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Mondonomo. The world's personal names: sourced meanings, register counts, scripts; parse, match, transliterate."
+}

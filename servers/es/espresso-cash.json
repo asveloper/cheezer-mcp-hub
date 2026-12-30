@@ -1,0 +1,11 @@
+{
+  "name": "Espresso Cash",
+  "description": "Espresso Cash wallet: USDC and MoneyGram on Solana, with a daily limit you approve.",
+  "publisher": "cookmervin",
+  "website": "https://www.espressocash.com/",
+  "repository": "https://github.com/cookmervin/espresso-cash-mcp",
+  "url": "https://api.espressocash.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Light",
+  "description": "Work with ledger, bills, invoices, cards and reports in the Light finance system.",
+  "publisher": "Light",
+  "website": "https://www.light.inc/",
+  "url": "https://api.light.inc/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

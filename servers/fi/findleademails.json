@@ -1,0 +1,22 @@
+{
+  "name": "FindLeadEmails",
+  "description": "Find and verify B2B work emails, single or bulk. OAuth sign-in or API key; pay per verified email.",
+  "publisher": "FindLeadEmails",
+  "website": "https://www.findleademails.com/",
+  "repository": "https://github.com/findleademails/findleademails-mcp",
+  "url": "https://www.findleademails.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "findleademails_api_key",
+      "label": "Find Lead Emails API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

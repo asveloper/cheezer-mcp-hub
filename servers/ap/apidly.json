@@ -1,0 +1,573 @@
+{
+  "name": "Apidly",
+  "description": "Compare prices of GPU servers on Apidly and see the state, logs and costs of those you run.",
+  "publisher": "Apidly",
+  "website": "https://apidly.com/",
+  "repository": "https://github.com/apidly-ltd/apidly-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "apidly_api_key",
+      "label": "Apidly API key",
+      "hint": "At apidly.com, in your account.",
+      "secret": true,
+      "in": "env",
+      "variable": "APIDLY_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "apidly-ltd/apidly-mcp",
+      "commit": "a86fa54ac0310639d2465de0a8f21e896bf71c6b",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["bin/apidly-mcp.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 1101824
+  },
+  "tools": [
+    {
+      "name": "list_plans",
+      "title": "list plans",
+      "description": "List the GPU plans that can be launched, with live hourly price and availability. Filter by GPU text, memory, GPU count, region or price, or write the filters as one query line; sorted by sort.",
+      "readOnly": true
+    },
+    {
+      "name": "list_templates",
+      "title": "list templates",
+      "description": "List server templates (the software a server starts with: image, ports, start command). Use a template id in deploy_server. Filter with q (text in the name, slug, summary, image or category)…",
+      "readOnly": true
+    },
+    {
+      "name": "resolve_model",
+      "title": "resolve model",
+      "description": "Plan a server for an open model by its name, without starting anything: what the model is (chat, embeddings, image, speech), the GPU memory, disk and time to ready it needs (an estimate), the…",
+      "readOnly": true
+    },
+    {
+      "name": "list_servers",
+      "title": "list servers",
+      "description": "List your servers with status and price. Destroyed servers are left out unless includeDestroyed is true.",
+      "readOnly": true
+    },
+    {
+      "name": "get_server",
+      "title": "get server",
+      "description": "Show one server: status, plan, address, price, the reason for any error and the team's own note on it (plain text, note).",
+      "readOnly": true
+    },
+    {
+      "name": "get_launch_defaults",
+      "title": "get launch defaults",
+      "description": "The organization's launch defaults: SSH keys preselected on every launch (also used when deploy_server names none), the automatic stop for new servers in hours (0 = none, null = not chosen) and the…",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_logs",
+      "title": "get server logs",
+      "description": "Read the last lines of a server's log (what its start command and software printed). since / until keep only lines that start with a date-time and its zone; after (the cursor of an earlier answer)…",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_usage",
+      "title": "get server usage",
+      "description": "Hourly charges of one server (compute, storage and data transfer above the included amount) with a total for each.",
+      "readOnly": true
+    },
+    {
+      "name": "list_server_benchmarks",
+      "title": "list server benchmarks",
+      "description": "Benchmarks run on one server (newest first): each figure (FP16/FP32 matrix multiply, ResNet-50, transformer, GPU memory copy) next to our measured median for the same GPU class and as a percentage of…",
+      "readOnly": true
+    },
+    {
+      "name": "get_usage",
+      "title": "get usage",
+      "description": "Spend over a period for the whole account, grouped by server, day, GPU model, member, template or tag (under tag a server with several tags counts under each; the total counts every charge once).",
+      "readOnly": true
+    },
+    {
+      "name": "get_balance",
+      "title": "get balance",
+      "description": "Show the wallet balance (what is left to spend).",
+      "readOnly": true
+    },
+    {
+      "name": "list_sub_accounts",
+      "title": "list sub accounts",
+      "description": "List the organization's sub-accounts (child organizations with their own wallet): status, balance, this month's usage and monthly limit. Answers that sub-accounts are not available when the platform…",
+      "readOnly": true
+    },
+    {
+      "name": "get_sub_account_usage",
+      "title": "get sub account usage",
+      "description": "Show this month's usage and the balances of the organization and every sub-account, with the total.",
+      "readOnly": true
+    },
+    {
+      "name": "list_credit_transfers",
+      "title": "list credit transfers",
+      "description": "List credit moved between the organization and its sub-accounts, with how much paid credit can move now and the transfer limits. Read-only: moving credit is not offered here.",
+      "readOnly": true
+    },
+    {
+      "name": "get_budget_status",
+      "title": "get budget status",
+      "description": "Show this month's spend against the monthly budget: level (none, ok, warn, critical, reached), percent used and whether servers stop at the budget.",
+      "readOnly": true
+    },
+    {
+      "name": "get_spend_status",
+      "title": "get spend status",
+      "description": "Read the room left to spend before launching anything: this key's scope and permissions, its monthly spending limit and what it has used this month, the same for the member the key acts as, the…",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_cost",
+      "title": "get server cost",
+      "description": "Show what one server has cost: compute, storage, data transfer above the included amount and total since it was created and for the current month.",
+      "readOnly": true
+    },
+    {
+      "name": "check_server_ports",
+      "title": "check server ports",
+      "description": "Check whether each mapped port of a running server answers (for example after starting a web app on it).",
+      "readOnly": true
+    },
+    {
+      "name": "list_saved_filters",
+      "title": "list saved filters",
+      "description": "List the organization's saved plan filters (saved searches of the deploy wizard).",
+      "readOnly": true
+    },
+    {
+      "name": "list_watched_plans",
+      "title": "list watched plans",
+      "description": "List the plans the person is watching for availability.",
+      "readOnly": true
+    },
+    {
+      "name": "volumes_for_plan",
+      "title": "volumes for plan",
+      "description": "List the person's free volumes that a server of this plan could mount (a volume stays on one host, so the plan must be offered there).",
+      "readOnly": true
+    },
+    {
+      "name": "list_endpoints",
+      "title": "list endpoints",
+      "description": "List serverless endpoints (workers that scale with requests). Answers an error when the feature is not available to the account. A paused endpoint says why in pausedReason: manual (a person or API…",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint",
+      "title": "get endpoint",
+      "description": "Show one serverless endpoint with its workers and recent scaling events, and price: what one worker costs per hour at today's plan price (compute and disk), with the model cache's share when the…",
+      "readOnly": true
+    },
+    {
+      "name": "list_webhooks",
+      "title": "list webhooks",
+      "description": "List the organization's webhooks: format (json, slack, discord, teams, gchat), URL, events, whether each is on and its last delivery (event types include server.*, endpoint.created, paused, resumed…",
+      "readOnly": true
+    },
+    {
+      "name": "list_webhook_deliveries",
+      "title": "list webhook deliveries",
+      "description": "Show the delivery log of one webhook (status, response code, attempts), newest first, kept 14 days.",
+      "readOnly": true
+    },
+    {
+      "name": "list_server_requests",
+      "title": "list server requests",
+      "description": "List launch requests (pending, approved, declined, failed, cancelled), newest first, with the reason a request failed.",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_request",
+      "title": "get server request",
+      "description": "Show one launch request with its status and reason.",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_events",
+      "title": "get server events",
+      "description": "Show a server's lifecycle events (started, stopped, failed and so on), newest first, one page at a time.",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_metrics",
+      "title": "get server metrics",
+      "description": "Show a server's GPU, CPU, memory and disk use over a time range.",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_automation",
+      "title": "get server automation",
+      "description": "Show a server's automation rules (idle stop, maximum run time, stop or destroy at a time, spend cap, weekly schedule).",
+      "readOnly": true
+    },
+    {
+      "name": "list_groups",
+      "title": "list groups",
+      "description": "List server groups (pools that keep a number of servers running).",
+      "readOnly": true
+    },
+    {
+      "name": "list_volumes",
+      "title": "list volumes",
+      "description": "List storage volumes that outlive a server, with size, place and attached server, one page at a time.",
+      "readOnly": true
+    },
+    {
+      "name": "list_transfers",
+      "title": "list transfers",
+      "description": "List copies of folders between servers (and cloud backups when available), newest first, with their status.",
+      "readOnly": true
+    },
+    {
+      "name": "list_ssh_keys",
+      "title": "list ssh keys",
+      "description": "List the organization's saved SSH public keys (names and fingerprints), one page at a time.",
+      "readOnly": true
+    },
+    {
+      "name": "get_ssh_key",
+      "title": "get ssh key",
+      "description": "Show one saved SSH public key: name, fingerprint, the public key line and when it was added.",
+      "readOnly": true
+    },
+    {
+      "name": "get_template",
+      "title": "get template",
+      "description": "Show one template: image, ports, variables (names only for secrets), readme and hardware needs.",
+      "readOnly": true
+    },
+    {
+      "name": "list_gpus",
+      "title": "list gpus",
+      "description": "List GPU models with their lowest price and availability.",
+      "readOnly": true
+    },
+    {
+      "name": "list_regions",
+      "title": "list regions",
+      "description": "List the regions where servers can run.",
+      "readOnly": true
+    },
+    {
+      "name": "list_benchmarks",
+      "title": "list benchmarks",
+      "description": "List measured benchmark results per GPU model.",
+      "readOnly": true
+    },
+    {
+      "name": "get_plan_history",
+      "title": "get plan history",
+      "description": "Show 30 days of price and availability history of one plan: the on-demand price per day, the interruptible price per day (null on days it was not offered), the lowest and highest of each, and…",
+      "readOnly": true
+    },
+    {
+      "name": "list_transactions",
+      "title": "list transactions",
+      "description": "List balance movements (top-ups, charges, refunds), newest first.",
+      "readOnly": true
+    },
+    {
+      "name": "list_invoices",
+      "title": "list invoices",
+      "description": "List invoices, receipts and statements, newest first.",
+      "readOnly": true
+    },
+    {
+      "name": "list_activity",
+      "title": "list activity",
+      "description": "Show the organization's activity log (who changed what), newest first.",
+      "readOnly": true
+    },
+    {
+      "name": "list_endpoint_jobs",
+      "title": "list endpoint jobs",
+      "description": "List the latest async jobs of a serverless endpoint with their status.",
+      "readOnly": true
+    },
+    {
+      "name": "list_functions",
+      "title": "list functions",
+      "description": "List the organization's deployed serverless functions with their settings and live state (never the source). Optionally keep only those with one tag.",
+      "readOnly": true
+    },
+    {
+      "name": "get_function",
+      "title": "get function",
+      "description": "Show one deployed serverless function: settings, version and live state. The source code is never returned.",
+      "readOnly": true
+    },
+    {
+      "name": "get_function_call",
+      "title": "get function call",
+      "description": "Show one call of a serverless function: status, result or error, and timing. Does not wait for it to finish.",
+      "readOnly": true
+    },
+    {
+      "name": "get_function_logs",
+      "title": "get function logs",
+      "description": "Show the latest log lines of a serverless function's workers (what it printed, and its tracebacks).",
+      "readOnly": true
+    },
+    {
+      "name": "list_function_versions",
+      "title": "list function versions",
+      "description": "List the stored versions of a deployed serverless function, newest first: version number, when it was deployed, who (member and API key), the content hash of its package, and active for the version…",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint_logs",
+      "title": "get endpoint logs",
+      "description": "Show the latest log lines of each worker of a serverless endpoint.",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint_job_logs",
+      "title": "get endpoint job logs",
+      "description": "Show the log tail of the worker that ran one async job of a serverless endpoint (for a failed job: what the worker printed). The lines are that worker's log read now and may include other jobs; there…",
+      "readOnly": true
+    },
+    {
+      "name": "get_account",
+      "title": "get account",
+      "description": "Show the organization behind the key, the key's scope and permissions, the balance and the runway at the current burn rate.",
+      "readOnly": true
+    },
+    {
+      "name": "list_team_members",
+      "title": "list team members",
+      "description": "List the organization's members with their roles. email is null for other members when the owner hides addresses and this key may not manage the team.",
+      "readOnly": true
+    },
+    {
+      "name": "list_api_keys",
+      "title": "list api keys",
+      "description": "List the organization's API keys: name, prefix, scope, last use and expiry. Never shows a key itself. Needs a key with scope full.",
+      "readOnly": true
+    },
+    {
+      "name": "get_billing_summary",
+      "title": "get billing summary",
+      "description": "Show the billing summary: balance, auto top-up, default card (brand and last 4 digits only), subscription and top-up limits.",
+      "readOnly": true
+    },
+    {
+      "name": "get_budget",
+      "title": "get budget",
+      "description": "Show the monthly budget and its alert thresholds.",
+      "readOnly": true
+    },
+    {
+      "name": "list_statements",
+      "title": "list statements",
+      "description": "List the monthly statements, newest first.",
+      "readOnly": true
+    },
+    {
+      "name": "list_reservations",
+      "title": "list reservations",
+      "description": "List reserved terms (prepaid months on a server) with their status. Answers an error when reserved pricing is not available to the account.",
+      "readOnly": true
+    },
+    {
+      "name": "get_server_max_price",
+      "title": "get server max price",
+      "description": "Show a server's maximum hourly price (the price it may never exceed).",
+      "readOnly": true
+    },
+    {
+      "name": "get_volume",
+      "title": "get volume",
+      "description": "Show one volume with its size, place, charge and attached server.",
+      "readOnly": true
+    },
+    {
+      "name": "get_transfer",
+      "title": "get transfer",
+      "description": "Show one copy between servers with its status and progress.",
+      "readOnly": true
+    },
+    {
+      "name": "list_registries",
+      "title": "list registries",
+      "description": "List saved private image registries (host and user name; never the token).",
+      "readOnly": true
+    },
+    {
+      "name": "check_registry_login",
+      "title": "check registry login",
+      "description": "Try a saved private registry login against the registry's own sign-in before a launch (nothing is pulled or launched): result accepted, refused, or unchecked with the reason. Needs a key with scope…",
+      "readOnly": true
+    },
+    {
+      "name": "list_cloud_connections",
+      "title": "list cloud connections",
+      "description": "List saved cloud storage connections (names and kinds; never the credentials). Answers an error when cloud backup is not available to the account.",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint_metrics",
+      "title": "get endpoint metrics",
+      "description": "Show a serverless endpoint's requests, errors, latency and workers over a time range.",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint_presets",
+      "title": "get endpoint presets",
+      "description": "Show the scaling presets of a serverless endpoint (scale_to_zero, always_warm, burst): the settings each sets and what it costs per hour with no traffic and at full load, at the plan's live price.",
+      "readOnly": true
+    },
+    {
+      "name": "list_endpoint_releases",
+      "title": "list endpoint releases",
+      "description": "List the past configurations of a serverless endpoint, newest first: version, who changed it and when, and what changed (environment variables by name only). Read only; restoring one is done in the…",
+      "readOnly": true
+    },
+    {
+      "name": "list_endpoint_requests",
+      "title": "list endpoint requests",
+      "description": "List the latest requests and jobs through a serverless endpoint (kept 7 days) with status, latency and worker.",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint_job",
+      "title": "get endpoint job",
+      "description": "Show one async job of a serverless endpoint with its status and, once done, its answer (kept 24 hours).",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint_health",
+      "title": "get endpoint health",
+      "description": "Show one health summary of a serverless endpoint: status (ok, degraded, down or paused) with the reasons, workers by state, the queue and the age of its oldest job, results of the last 15 minutes…",
+      "readOnly": true
+    },
+    {
+      "name": "list_notifications",
+      "title": "list notifications",
+      "description": "List the latest notifications about the key's organization (the console's bell), newest first.",
+      "readOnly": true
+    },
+    {
+      "name": "get_support_ticket",
+      "title": "get support ticket",
+      "description": "Show one support ticket with its messages.",
+      "readOnly": true
+    },
+    {
+      "name": "list_team_roles",
+      "title": "list team roles",
+      "description": "List the roles of the organization (built-in and custom) with their permissions. Needs a key with scope full.",
+      "readOnly": true
+    },
+    {
+      "name": "get_group",
+      "title": "get group",
+      "description": "Show one server group with its servers, target count and hardware requirements (constraints).",
+      "readOnly": true
+    },
+    {
+      "name": "get_group_distributed_env",
+      "title": "get group distributed env",
+      "description": "Read-only: the environment for multi-node training over a server group (MASTER_ADDR, MASTER_PORT, WORLD_SIZE, NNODES and each server's NODE_RANK), with ready and a note while a server has no address…",
+      "readOnly": true
+    },
+    {
+      "name": "get_endpoint_groups",
+      "title": "get endpoint groups",
+      "description": "Show a serverless endpoint's worker groups (GPU fallbacks in order).",
+      "readOnly": true
+    },
+    {
+      "name": "list_volume_offers",
+      "title": "list volume offers",
+      "description": "List where a new volume of a size could be placed, with its monthly price. Nothing is created.",
+      "readOnly": true
+    },
+    {
+      "name": "get_volume_availability",
+      "title": "get volume availability",
+      "description": "Say whether a server with this volume can start now, and on which plans.",
+      "readOnly": true
+    },
+    {
+      "name": "list_template_revisions",
+      "title": "list template revisions",
+      "description": "List the saved revisions of one of your templates.",
+      "readOnly": true
+    },
+    {
+      "name": "list_server_ssh_keys",
+      "title": "list server ssh keys",
+      "description": "List the SSH keys installed on one server.",
+      "readOnly": true
+    },
+    {
+      "name": "list_transfer_schedules",
+      "title": "list transfer schedules",
+      "description": "List scheduled copies (backups that repeat).",
+      "readOnly": true
+    },
+    {
+      "name": "get_sub_account",
+      "title": "get sub account",
+      "description": "Show one sub-account with its balance, usage and limit.",
+      "readOnly": true
+    },
+    {
+      "name": "list_support_tickets",
+      "title": "list support tickets",
+      "description": "List the organization's support tickets, most recent activity first, one page at a time.",
+      "readOnly": true
+    },
+    {
+      "name": "list_alerts",
+      "title": "list alerts",
+      "description": "List the organization's notify-only alerts (GPU idle, disk or GPU memory full, server stopped, spend today): kind, threshold, on or off, last triggered. With serverId, that server's and the…",
+      "readOnly": true
+    },
+    {
+      "name": "get_alert",
+      "title": "get alert",
+      "description": "Show one alert in detail. Only while the platform offers alerts.",
+      "readOnly": true
+    },
+    {
+      "name": "list_scheduled_actions",
+      "title": "list scheduled actions",
+      "description": "List one-off scheduled actions (for example a server stop at a set time): pending first, then the latest finished, with the reason one failed. Filter by status or serverId. Only while the platform…",
+      "readOnly": true
+    },
+    {
+      "name": "quote_launch",
+      "title": "quote launch",
+      "description": "Price a launch without creating anything: the price per running hour (compute and disk) of a plan with a template, and what the disk alone costs while stopped. Use it before launch_server.",
+      "readOnly": true
+    },
+    {
+      "name": "get_topup_bonus",
+      "title": "get topup bonus",
+      "description": "Show the bonus tiers for adding credit: promotional credit a paid top-up earns (amounts in US cents; the amount charged never changes). Only while the platform offers the bonus.",
+      "readOnly": true
+    },
+    {
+      "name": "check_launch",
+      "title": "check launch",
+      "description": "Ask the API to check a server launch without creating anything: the price per running hour it would lock (compute, disk and the total; with fallback plans, the highest total) and blockers, every…",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DigitalPlat",
+  "description": "Get domain names from DigitalPlat and manage their DNS records.",
+  "publisher": "DigitalPlat",
+  "website": "https://digitalplat.org/",
+  "url": "https://mcp.digitalplat.org/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

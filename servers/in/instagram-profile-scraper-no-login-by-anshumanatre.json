@@ -1,0 +1,23 @@
+{
+  "name": "Instagram Profile Scraper No Login by AnshumanAtrey",
+  "description": "Get public Instagram profiles with bio, email and other details.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/instagram-profile-intel-no-login",
+  "repository": "https://github.com/AnshumanAtrey/instagram-profile-intel-no-login",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/instagram-profile-intel-no-login",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

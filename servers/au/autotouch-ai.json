@@ -1,0 +1,11 @@
+{
+  "name": "Autotouch AI",
+  "description": "AI sales engagement: research accounts, find contacts, run sequences and tasks.",
+  "publisher": "Autotouch AI",
+  "website": "https://www.autotouch.ai/",
+  "repository": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "url": "https://app.autotouch.ai/api/connected-apps/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

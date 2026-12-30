@@ -1,0 +1,11 @@
+{
+  "name": "Weekend Goals",
+  "description": "Find football matches by team, place or date and the cheapest tickets for them.",
+  "publisher": "Weekend Goals",
+  "website": "https://www.weekendgoals.com/ai",
+  "url": "https://www.weekendgoals.com/api/v1/mcp?source=registry",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Weekend Goals. Football fixtures, venues and the cheapest ticket prices held by Weekend Goals."
+}

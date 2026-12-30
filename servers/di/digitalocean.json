@@ -1,0 +1,13 @@
+{
+  "name": "DigitalOcean",
+  "description": "Deploy and manage apps, servers, databases and networks on DigitalOcean.",
+  "publisher": "DigitalOcean",
+  "website": "https://docs.digitalocean.com/",
+  "repository": "https://github.com/digitalocean-labs/mcp-digitalocean",
+  "url": "https://mcp.digitalocean.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "DigitalOcean. Build, deploy, manage, and troubleshoot applications and infrastructure on DigitalOcean."
+}

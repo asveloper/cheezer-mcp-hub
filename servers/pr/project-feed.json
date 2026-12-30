@@ -1,0 +1,11 @@
+{
+  "name": "Project Feed",
+  "description": "One feed for every project, with file review, portals, tasks, and workspace tools.",
+  "publisher": "nyarenari",
+  "website": "https://projectfeed.app/",
+  "repository": "https://github.com/nyarenari/project-feed-plugins",
+  "url": "https://projectfeed.app/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "FloorGen",
+  "description": "Work on your floor plans in FloorGen: draw rooms to scale, furnish them and see them in 3D.",
+  "publisher": "FloorGen",
+  "website": "https://floorgen.app/",
+  "url": "https://floorgen.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

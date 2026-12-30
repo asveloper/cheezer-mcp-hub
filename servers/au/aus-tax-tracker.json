@@ -1,0 +1,11 @@
+{
+  "name": "Aus Tax Tracker",
+  "description": "Track Australian work-related tax deductions: expenses, assets, car trips and work-from-home days.",
+  "publisher": "laurence-presland",
+  "website": "https://taxtracker.au/",
+  "repository": "https://github.com/laurence-presland/aus-tax-tracker-mcp",
+  "url": "https://taxtracker.au/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

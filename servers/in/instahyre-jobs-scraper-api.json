@@ -1,0 +1,23 @@
+{
+  "name": "Instahyre Jobs Scraper & API",
+  "description": "Search jobs in India on Instahyre by experience, skills and date.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/instahyre-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/instahyre-jobs-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/instahyre-jobs-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

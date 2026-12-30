@@ -1,0 +1,11 @@
+{
+  "name": "GRAF",
+  "description": "Read-only OAuth 2.1 for GRAF bot-free meeting summaries, transcripts, and search.",
+  "publisher": "yshishenya",
+  "website": "https://rec.2brain.pro/",
+  "repository": "https://github.com/yshishenya/graf-gemini-extension",
+  "url": "https://rec.2brain.pro/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

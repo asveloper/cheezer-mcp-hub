@@ -1,0 +1,11 @@
+{
+  "name": "Monipix AI Logo Maker",
+  "description": "Design clean brand logos, wordmarks, emblems, and app icons from brief prompts via Monipix.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/ai-logo-generator",
+  "repository": "https://github.com/monipix/ai-logo-maker-skill",
+  "url": "https://logo-maker.plugins.monipix.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

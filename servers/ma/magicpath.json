@@ -1,0 +1,11 @@
+{
+  "name": "MagicPath",
+  "description": "Design app screens on a canvas in MagicPath and change them.",
+  "publisher": "MagicPath",
+  "website": "https://magicpath.ai/",
+  "url": "https://api.magicpath.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

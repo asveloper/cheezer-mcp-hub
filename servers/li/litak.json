@@ -1,0 +1,12 @@
+{
+  "name": "Litak",
+  "description": "Keep your goals, habits, plan for the week and sleep in Litak and see how you are doing.",
+  "publisher": "Litak",
+  "website": "https://litak.io/",
+  "repository": "https://github.com/Givi-hub/litak-mcp",
+  "url": "https://litak.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Litak. Connect your Litak goals, habits, weekly plan and sleep with scoped OAuth or Bearer access."
+}

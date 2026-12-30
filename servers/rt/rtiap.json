@@ -1,0 +1,10 @@
+{
+  "name": "RTIAP",
+  "description": "See the temperatures of your cold rooms and transports in Chile in RTIAP. It only reads.",
+  "publisher": "RTIAP",
+  "website": "https://rtiap.com/",
+  "url": "https://mcp.rtiap.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

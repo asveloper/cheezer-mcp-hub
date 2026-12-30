@@ -1,0 +1,10 @@
+{
+  "name": "Exceptionless",
+  "description": "Look into the errors your apps report to Exceptionless and change their status.",
+  "publisher": "Exceptionless",
+  "website": "https://exceptionless.io/",
+  "url": "https://be.exceptionless.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

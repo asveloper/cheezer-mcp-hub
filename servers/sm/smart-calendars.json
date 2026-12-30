@@ -1,0 +1,11 @@
+{
+  "name": "Smart Calendars",
+  "description": "Create calendars that others can subscribe to and change their events later.",
+  "publisher": "Smart Calendars",
+  "website": "https://www.smartcalendars.ai/",
+  "url": "https://api.smartcalendars.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Smart Calendars AI. Create and update subscription calendars from ChatGPT, Claude, or Codex."
+}

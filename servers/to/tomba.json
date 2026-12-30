@@ -1,0 +1,13 @@
+{
+  "name": "Tomba",
+  "description": "Find work email addresses of a company, check them and fill in contact data with Tomba.",
+  "publisher": "Tomba",
+  "website": "https://tomba.io/",
+  "repository": "https://github.com/tomba-io/tomba-mcp-server",
+  "url": "https://mcp.tomba.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Tomba MCP Server. MCP server for Tomba email finder, verification, and contact enrichment API"
+}

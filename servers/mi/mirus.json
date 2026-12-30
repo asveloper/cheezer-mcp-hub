@@ -1,0 +1,10 @@
+{
+  "name": "Mirus",
+  "description": "Ask about the numbers of your restaurants, brought together from all systems in Mirus.",
+  "publisher": "Mirus",
+  "website": "https://mirus.com/",
+  "url": "https://mcp.mirus.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

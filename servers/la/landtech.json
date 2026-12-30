@@ -1,0 +1,11 @@
+{
+  "name": "LandTech",
+  "description": "Find land to build on in the UK and check plans and limits for it in LandTech.",
+  "publisher": "LandTech",
+  "website": "https://land.tech/",
+  "url": "https://mcp.land.tech/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MakeLeaps",
+  "description": "Work with your offers, invoices and payments in MakeLeaps, an invoice service from Japan.",
+  "publisher": "MakeLeaps",
+  "website": "https://makeleaps.com/",
+  "url": "https://mcp.makeleaps.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

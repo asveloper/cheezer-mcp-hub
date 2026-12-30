@@ -1,0 +1,10 @@
+{
+  "name": "Yakusoku",
+  "description": "Plan a wedding in Yakusoku: guests and RSVPs, seating, budget, tasks, vendors and more.",
+  "publisher": "yakusoku-software",
+  "repository": "https://github.com/yakusoku-software/yakusoku-plugins",
+  "url": "https://yakusoku.com.au/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

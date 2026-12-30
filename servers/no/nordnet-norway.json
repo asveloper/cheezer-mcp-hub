@@ -1,0 +1,11 @@
+{
+  "name": "Nordnet Norway",
+  "description": "See your shares, funds and savings at the online bank Nordnet in Norway.",
+  "publisher": "Nordnet",
+  "website": "https://nordnet.no/",
+  "url": "https://mcp.nordnet.no/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

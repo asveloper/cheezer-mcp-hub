@@ -1,0 +1,22 @@
+{
+  "name": "Klisten ClearGate",
+  "description": "Check which content an agent may use and until when.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-cleargate-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/cleargate",
+  "category": "security",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_cleargate_api_key",
+      "label": "Clear Gate API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["cleargate_check"]
+}

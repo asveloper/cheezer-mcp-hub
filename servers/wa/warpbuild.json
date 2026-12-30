@@ -1,0 +1,11 @@
+{
+  "name": "WarpBuild",
+  "description": "Look after the machines that run your GitHub Actions jobs faster at WarpBuild.",
+  "publisher": "WarpBuild",
+  "website": "https://warpbuild.com/",
+  "url": "https://mcp.warpbuild.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

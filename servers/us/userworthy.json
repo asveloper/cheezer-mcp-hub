@@ -1,0 +1,10 @@
+{
+  "name": "Userworthy",
+  "description": "Check if your live apps are working: uptime, HTTPS, exposed keys, open database tables, email setup and what changed. Read-only.",
+  "publisher": "quickanalyzer",
+  "repository": "https://github.com/quickanalyzer/userworthy-gemini",
+  "url": "https://userworthy.app/api/public/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

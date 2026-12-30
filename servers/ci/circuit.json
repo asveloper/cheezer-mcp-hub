@@ -1,0 +1,11 @@
+{
+  "name": "Circuit",
+  "description": "Self-custodial AI trading with passkey controls for swaps, perps, lending, and prediction markets.",
+  "publisher": "Circuit",
+  "website": "https://circuit.org/",
+  "repository": "https://github.com/circuitorg/ai",
+  "url": "https://api.circuit.org/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 3
+}

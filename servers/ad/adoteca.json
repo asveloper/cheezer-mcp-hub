@@ -1,0 +1,12 @@
+{
+  "name": "Adoteca",
+  "description": "Find a dog or cat in Brazil that needs a home, by city, size and age.",
+  "publisher": "Adoteca",
+  "website": "https://www.adoteca.com.br/",
+  "repository": "https://github.com/adoteca/adoteca",
+  "url": "https://api.adoteca.com.br/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Adoteca — Adoção de Pets no Brasil. Cães e gatos para adoção no Brasil, de ONGs e protetores. Busque por cidade, porte, idade e saúde."
+}

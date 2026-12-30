@@ -1,0 +1,10 @@
+{
+  "name": "AllBack",
+  "description": "Send everybody a form with a link of their own and remind only those who have not answered.",
+  "publisher": "AllBack",
+  "website": "https://allback.ai/",
+  "url": "https://mcp.allback.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

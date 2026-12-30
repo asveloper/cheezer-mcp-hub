@@ -1,0 +1,10 @@
+{
+  "name": "Questa Privacy",
+  "description": "Anonymize and redact PII before it reaches AI models. GDPR, HIPAA, EU AI Act.",
+  "publisher": "questa-ai-org",
+  "repository": "https://github.com/questa-ai-org/questa_mcp",
+  "url": "https://api.questa-ai.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

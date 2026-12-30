@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Weasyprint",
+  "description": "Hosted WeasyPrint: render HTML and print CSS, or Markdown, to PDF or PDF/A.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/weasyprint/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

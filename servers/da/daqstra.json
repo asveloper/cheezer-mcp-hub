@@ -1,0 +1,10 @@
+{
+  "name": "Daqstra",
+  "description": "Connect your hardware, run tests and see what went wrong in Daqstra.",
+  "publisher": "Daqstra",
+  "website": "https://daqstra.com/",
+  "url": "https://mcp.daqstra.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

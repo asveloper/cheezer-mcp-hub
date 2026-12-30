@@ -1,0 +1,11 @@
+{
+  "name": "Botpasses",
+  "description": "Call APIs with your approval and keeps your API keys out of the conversation.",
+  "publisher": "improbable-ventures",
+  "website": "https://botpasses.com/",
+  "repository": "https://github.com/improbable-ventures/botpasses",
+  "url": "https://botpasses.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

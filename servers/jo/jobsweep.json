@@ -1,0 +1,23 @@
+{
+  "name": "JobSweep",
+  "description": "Search 3.6M open jobs from 99,000+ company career sites, linked to the original. Free tier.",
+  "publisher": "ltrix07",
+  "website": "https://jobsweep.works/agents",
+  "repository": "https://github.com/ltrix07/jobsweep-mcp",
+  "url": "https://jobsweep.works/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "For a paid plan's limits; without it tool calls are limited to 50 a day and 10 a minute per IP (rejected requests are not counted).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Honeyb",
+  "description": "See which brands 12 chat assistants name and quote for a question, as their apps answer it.",
+  "publisher": "Honeyb",
+  "website": "https://www.honeyb.ai/",
+  "repository": "https://github.com/Honeyb-AI/honeyb-mcp",
+  "url": "https://platform.honeyb.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Honeyb API key",
+      "hint": "A Honeyb platform API key as a token.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Honeyb. Real answers from 12 live AI apps, not model APIs: which brands they name and cite. Plus SEO data."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Deepgram Docs",
+  "description": "Learn how to turn speech into text and text into speech with the APIs of Deepgram.",
+  "publisher": "Deepgram",
+  "website": "https://deepgram.com/",
+  "url": "https://developers.deepgram.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

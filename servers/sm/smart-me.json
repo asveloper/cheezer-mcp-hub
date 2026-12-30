@@ -1,0 +1,10 @@
+{
+  "name": "Smart Me",
+  "description": "Your building's energy in real time: smart-me meters, load profiles, EV charging, ZEV billing.",
+  "publisher": "eCarUp",
+  "repository": "https://github.com/eCarUp/smart-me-mcp",
+  "url": "https://mcp.smart-me.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

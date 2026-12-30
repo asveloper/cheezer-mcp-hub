@@ -1,0 +1,11 @@
+{
+  "name": "Spick Me",
+  "description": "Plan journeys with Swiss trains, trams, buses and boats and find days out.",
+  "publisher": "Spick Me",
+  "website": "https://spickme.ch/ai",
+  "url": "https://spickme.ch/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Spick Me — Swiss public transport. Swiss trains, trams, buses, boats: door-to-door journeys with pictures, boards, days out, reach maps"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Collectory",
+  "description": "Look up prices of Pokemon and One Piece cards in Korea, Japan and the U.S. on Collectory.",
+  "publisher": "Collectory",
+  "website": "https://api.collectory.cc/",
+  "url": "https://api.collectory.cc/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Collectory API key",
+      "hint": "Free key from api.collectory.cc/login.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Collectory TCG Prices. Pokemon and One Piece card prices for Korean, Japanese and US markets. Free API key required."
+}

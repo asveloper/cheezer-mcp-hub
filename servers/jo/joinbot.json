@@ -1,0 +1,12 @@
+{
+  "name": "JoinBot",
+  "description": "Send an assistant into your Zoom, Google Meet or Teams call that answers out loud.",
+  "publisher": "JoinBot",
+  "website": "https://usejoinbot.com/",
+  "repository": "https://github.com/engmsaleh/joinbot-plugin",
+  "url": "https://usejoinbot.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "JoinBot. Your AI agent joins Zoom, Google Meet and Teams calls and answers out loud."
+}

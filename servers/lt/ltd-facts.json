@@ -1,0 +1,23 @@
+{
+  "name": "Ltd Facts",
+  "description": "Look up UK companies as filed: accounts, directors, owners and due dates.",
+  "publisher": "Ltd Facts",
+  "website": "https://ltdfacts.co.uk/developers",
+  "url": "https://ltdfacts.co.uk/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Ltd Facts API key",
+      "hint": "Your Ltd Facts plan key (£5 a month). Connecting and listing tools work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Wallet-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Ltd Facts. Every UK company as filed: search, filings, accounts, directors, owners, warning signs, due dates."
+}

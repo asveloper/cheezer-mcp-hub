@@ -1,0 +1,13 @@
+{
+  "name": "Slides.com",
+  "description": "Create, edit and check presentations on Slides.com, share them and see who looked.",
+  "publisher": "Slides",
+  "website": "https://slides.com/docs/connect-ai-tools",
+  "repository": "https://github.com/slides/agent-plugin",
+  "url": "https://mcp.slides.com/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Slides.com. Create, edit and visually check Slides.com presentations, then share them by link and track visits."
+}

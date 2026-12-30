@@ -1,0 +1,22 @@
+{
+  "name": "Senpi",
+  "description": "Read daily market signals and run automatic crypto trading in Senpi.",
+  "publisher": "Senpi",
+  "website": "https://senpi.ai/",
+  "url": "https://mcp.prod.senpi.ai/mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Senpi access token",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["senpi"],
+  "reviewed": true,
+  "known": 1
+}

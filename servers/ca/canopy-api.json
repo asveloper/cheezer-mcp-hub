@@ -1,0 +1,13 @@
+{
+  "name": "Canopy API",
+  "description": "Look up what Amazon sells, at what price, by whom and how buyers rate it, through Canopy.",
+  "publisher": "Canopy",
+  "website": "https://canopyapi.co/",
+  "repository": "https://github.com/canopy-api/canopy-api-mcp",
+  "url": "https://mcp.canopyapi.co/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Canopy API. Amazon product API & MCP server: search, prices, ratings, sellers, deals, and ASIN lookup by Canopy."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tigris",
+  "description": "Manage storage buckets and files in Tigris.",
+  "publisher": "Tigris Data",
+  "website": "https://mcp.storage.dev/",
+  "repository": "https://github.com/tigrisdata/mcp",
+  "url": "https://mcp.storage.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tigris MCP Server. Tigris MCP Server seamlessly connects AI agents to Tigris bucket and object management."
+}

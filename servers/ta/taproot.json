@@ -1,0 +1,11 @@
+{
+  "name": "Taproot",
+  "description": "Read public profiles, posts and records on Bluesky and other AT Protocol apps. It only reads.",
+  "publisher": "Taproot",
+  "website": "https://atproto-mcp.com/",
+  "url": "https://mcp.atproto.at/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Taproot: AT Protocol MCP. Read public AT Protocol profiles, records, threads, backlinks and lexicons. No API key required."
+}

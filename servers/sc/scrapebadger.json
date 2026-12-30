@@ -1,0 +1,10 @@
+{
+  "name": "ScrapeBadger",
+  "description": "Fetch web pages as HTML, plain text or a picture with ScrapeBadger.",
+  "publisher": "ScrapeBadger",
+  "website": "https://scrapebadger.com/",
+  "url": "https://mcp.scrapebadger.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

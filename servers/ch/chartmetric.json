@@ -1,0 +1,11 @@
+{
+  "name": "Chartmetric",
+  "description": "See the streams, playlists and fans of music artists on many platforms in Chartmetric.",
+  "publisher": "Chartmetric",
+  "website": "https://chartmetric.com/",
+  "url": "https://mcp.chartmetric.com/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Groundsocial",
+  "description": "Public social and web data (Reddit, X, TikTok, Instagram, YouTube, Google, Hacker News and 75 more platforms) as JSON.",
+  "publisher": "Groundsocial",
+  "repository": "https://github.com/groundsocial/groundsocial-mcp",
+  "url": "https://api.groundsocial.dev/mcp?platforms=reddit,x,tiktok,instagram,youtube,google,hackernews",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "groundsocial_api_key",
+      "label": "Groundsocial API key",
+      "hint": "Your Groundsocial API key (starts with gs_live_). Get one with 100 free credits, no card, at groundsocial.dev/app/sign-in.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

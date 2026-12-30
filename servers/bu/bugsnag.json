@@ -1,0 +1,13 @@
+{
+  "name": "BugSnag",
+  "description": "Look into the errors and crashes of your apps in BugSnag.",
+  "publisher": "SmartBear",
+  "website": "https://smartbear.com/",
+  "repository": "https://github.com/SmartBear/smartbear-mcp",
+  "url": "https://bugsnag.mcp.smartbear.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "SmartBear MCP. MCP server for AI access to SmartBear tools, including BugSnag, Reflect, Swagger, PactFlow, QTM4J."
+}

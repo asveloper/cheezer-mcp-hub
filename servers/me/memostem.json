@@ -1,0 +1,10 @@
+{
+  "name": "MemoStem",
+  "description": "Keep the knowledge you have checked and use it in new conversations.",
+  "publisher": "girapphe",
+  "repository": "https://github.com/girapphe/memostem-plugins",
+  "url": "https://mcp.memostem.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

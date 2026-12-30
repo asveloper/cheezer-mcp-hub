@@ -1,0 +1,11 @@
+{
+  "name": "quran.ai",
+  "description": "Quran, translation, tafsir, grammar and interactive AI reader from quran.com.",
+  "publisher": "quran.ai",
+  "website": "https://quran.ai/",
+  "repository": "https://github.com/quran/quran-mcp",
+  "url": "https://quran.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 138
+}

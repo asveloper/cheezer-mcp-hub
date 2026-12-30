@@ -1,0 +1,11 @@
+{
+  "name": "FunnelLingo",
+  "description": "Translate website pages, review changes, and publish approved wording. (mooshworks.com)",
+  "publisher": "mooshee",
+  "website": "https://funnellingo.com/",
+  "repository": "https://github.com/mooshee/funnellingo-mcp",
+  "url": "https://api.funnellingo.com/agent/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

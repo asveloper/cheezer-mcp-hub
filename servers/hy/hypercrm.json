@@ -1,0 +1,12 @@
+{
+  "name": "HyperCRM",
+  "description": "Look after the patients, appointments, bills and forms of your practice in HyperCRM.",
+  "publisher": "HyperCRM",
+  "website": "https://hypercrm.app/",
+  "repository": "https://github.com/Hypermetron/hypercrm-mcp",
+  "url": "https://hypercrm.app/api/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "HyperCRM. Patients, scheduling, billing, forms and reporting in your HyperCRM practice, under OAuth 2.1.. medicine, healthcare"
+}

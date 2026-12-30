@@ -1,0 +1,10 @@
+{
+  "name": "OnePulse",
+  "description": "Ask real people in a short survey and read their answers within minutes in OnePulse.",
+  "publisher": "OnePulse",
+  "website": "https://onepulse.com/",
+  "url": "https://mcp.onepulse.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

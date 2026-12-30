@@ -1,0 +1,10 @@
+{
+  "name": "Open Media Account",
+  "description": "Post and manage your account on Open Media.",
+  "publisher": "Manifest-Startup",
+  "repository": "https://github.com/Manifest-Startup/OpenMedia",
+  "url": "https://api.openmedia.site/account/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "send.io",
+  "description": "Send email, manage inboxes, domains, contacts and broadcasts in send.io from an AI assistant.",
+  "publisher": "send.io",
+  "website": "https://developer.send.io/",
+  "repository": "https://github.com/send-io/gemini-extension-sendio",
+  "url": "https://api.send.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

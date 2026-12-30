@@ -1,0 +1,12 @@
+{
+  "name": "Gavelin",
+  "description": "Search bills and what was said about them in the parliaments of all 50 U.S. states.",
+  "publisher": "Gavelin",
+  "website": "https://gavelin.ai/",
+  "repository": "https://github.com/gavelin-ai/mcp",
+  "url": "https://mcp.gavelin.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Gavelin. Search bills and speaker-attributed hearing transcripts across all 50 US state legislatures."
+}

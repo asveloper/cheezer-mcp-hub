@@ -1,0 +1,12 @@
+{
+  "name": "Football Charts",
+  "description": "Look up tables, results, fixtures and forecasts for 100 football leagues, small ones too.",
+  "publisher": "Football Charts",
+  "website": "https://www.football-charts.com/developers",
+  "repository": "https://github.com/ddevetak/footballcharts-mcp",
+  "url": "https://mcp.football-charts.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Tables, results, fixtures, goal timing, season projections: 100 football leagues incl. lower tiers"
+}

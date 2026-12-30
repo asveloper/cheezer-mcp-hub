@@ -1,0 +1,11 @@
+{
+  "name": "Clicloud",
+  "description": "Deploy apps, databases and paid APIs on CLI, the agent-native cloud, with spend caps and approvals.",
+  "publisher": "Clicloud",
+  "website": "https://clicloud.app/",
+  "repository": "https://github.com/clicloud-app/gemini-extension",
+  "url": "https://api.clicloud.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

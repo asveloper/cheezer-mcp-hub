@@ -1,0 +1,23 @@
+{
+  "name": "Screenshot Scout",
+  "description": "Save a web page as a picture or PDF, or get its text, with Screenshot Scout.",
+  "publisher": "Screenshot Scout",
+  "website": "https://screenshotscout.com/",
+  "repository": "https://github.com/screenshotscout/screenshotscout-mcp",
+  "url": "https://mcp.screenshotscout.com/mcp/api-key",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Screenshot Scout API key",
+      "hint": "Screenshot Scout access key sent as a token.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Screenshot Scout. Capture webpages or HTML as images or PDFs, or get webpages as Markdown, with Screenshot Scout."
+}

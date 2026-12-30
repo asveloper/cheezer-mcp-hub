@@ -1,0 +1,12 @@
+{
+  "name": "ChatPush",
+  "description": "Send messages, files and mailings by WhatsApp, Telegram, MAX and SMS with ChatPush.",
+  "publisher": "ChatPush",
+  "website": "https://chatpush.ru/",
+  "repository": "https://github.com/ChatPush/mcp-chatpush",
+  "url": "https://mcp.chatpush.ru/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ChatPush: WhatsApp, Telegram, MAX & SMS. WhatsApp, Telegram, MAX & SMS for AI agents: send messages, files and bulk mailings via ChatPush"
+}

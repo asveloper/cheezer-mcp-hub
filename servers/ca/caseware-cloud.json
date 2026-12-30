@@ -1,0 +1,10 @@
+{
+  "name": "Caseware Cloud",
+  "description": "Look up the clients, files and tasks of your accounting firm in Caseware Cloud.",
+  "publisher": "Caseware",
+  "website": "https://casewarecloud.com/",
+  "url": "https://mcp.casewarecloud.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

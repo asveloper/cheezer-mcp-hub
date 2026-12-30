@@ -1,0 +1,11 @@
+{
+  "name": "Copper",
+  "description": "Look up and update leads, people and deals in your Copper CRM.",
+  "publisher": "Copper",
+  "website": "https://copper.com/",
+  "url": "https://api.copper.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

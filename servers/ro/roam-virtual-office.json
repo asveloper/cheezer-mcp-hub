@@ -1,0 +1,11 @@
+{
+  "name": "Roam Virtual Office",
+  "description": "Roam virtual office: search meetings and chats, read Magic Minutes transcripts, post messages.",
+  "publisher": "WonderInventions",
+  "website": "https://developer.ro.am/",
+  "repository": "https://github.com/WonderInventions/roam-plugins",
+  "url": "https://api.ro.am/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

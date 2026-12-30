@@ -1,0 +1,11 @@
+{
+  "name": "FlyBase",
+  "description": "Drosophila genetics, genomics, stocks, ontologies, RNA-seq, orthologs, and BLAST from FlyBase.",
+  "publisher": "data-goblin",
+  "website": "https://wiki.flybase.org/",
+  "repository": "https://github.com/data-goblin/drosophila",
+  "url": "https://mcp.flybase.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 0
+}

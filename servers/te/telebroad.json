@@ -1,0 +1,10 @@
+{
+  "name": "Telebroad",
+  "description": "See reports on the calls of your company in the phone service Telebroad. It only reads.",
+  "publisher": "Telebroad",
+  "website": "https://telebroad.com/",
+  "url": "https://mcp.telebroad.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

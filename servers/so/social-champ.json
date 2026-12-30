@@ -1,0 +1,13 @@
+{
+  "name": "Social Champ",
+  "description": "Write, approve and schedule posts for your social channels in Social Champ.",
+  "publisher": "Social Champ",
+  "website": "https://developers.socialchamp.com/",
+  "repository": "https://github.com/SocialChamp/socialchamp-mcp",
+  "url": "https://mcp.socialchamp.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Social Champ. Connect AI agents to Social Champ: manage channels, posts, AI content, queue, and approvals."
+}

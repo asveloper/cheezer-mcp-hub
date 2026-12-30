@@ -1,0 +1,11 @@
+{
+  "name": "MCPJam",
+  "description": "Test MCP servers, manage evaluations and look into their results.",
+  "publisher": "MCPJam",
+  "website": "https://www.mcpjam.com/",
+  "url": "https://mcp.mcpjam.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

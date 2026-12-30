@@ -1,0 +1,11 @@
+{
+  "name": "Green Street",
+  "description": "Read research, prices and forecasts on offices, shops and other business property by Green Street.",
+  "publisher": "Green Street",
+  "website": "https://greenstreet.com/",
+  "url": "https://mcp.greenstreet.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

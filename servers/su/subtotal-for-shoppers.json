@@ -1,0 +1,10 @@
+{
+  "name": "Subtotal for Shoppers",
+  "description": "Ask about your own purchases at Walmart, Target, Amazon and other stores.",
+  "publisher": "Subtotal",
+  "website": "https://www.subtotal.com/",
+  "url": "https://consumer-api.subtotal.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

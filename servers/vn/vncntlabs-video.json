@@ -1,0 +1,22 @@
+{
+  "name": "Vncntlabs Video",
+  "description": "Look up YouTube videos, channels and transcripts. Pay per result.",
+  "publisher": "PravinrajV",
+  "repository": "https://github.com/PravinrajV/vncntlabs-apify-examples",
+  "url": "https://mcp.apify.com/?tools=vncntlabs/youtube-transcript-scraper,vncntlabs/youtube-search-scraper,vncntlabs/seo-content-bundle,vncntlabs/youtube-video-details",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your token from Apify Console Settings API & Integrations. Runs are billed to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

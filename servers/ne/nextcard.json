@@ -1,0 +1,11 @@
+{
+  "name": "nextcard",
+  "description": "Find the right U.S. credit card for a purchase and follow your points and credits in nextcard.",
+  "publisher": "nextcard",
+  "website": "https://nextcard.com/",
+  "url": "https://mcp.nextcard.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

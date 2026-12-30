@@ -1,0 +1,11 @@
+{
+  "name": "Conductor Cloud",
+  "description": "Run coding tasks in the cloud with Conductor and see what came out of them.",
+  "publisher": "Melty Labs",
+  "website": "https://conductor.build/",
+  "url": "https://api.conductor.build/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

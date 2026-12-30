@@ -1,0 +1,11 @@
+{
+  "name": "Outcrawl",
+  "description": "Web infrastructure: scrape, crawl and search the web, run browsers and agents.",
+  "publisher": "Outcrawl",
+  "website": "https://outcrawl.ai/",
+  "repository": "https://github.com/outcrawlai/outcrawl-mcp",
+  "url": "https://api.outcrawl.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

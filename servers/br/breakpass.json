@@ -1,0 +1,11 @@
+{
+  "name": "BreakPass",
+  "description": "Your AI agents reach you with alerts by WhatsApp, SMS and call.",
+  "publisher": "BreakPass",
+  "website": "https://breakpass.ai/",
+  "repository": "https://github.com/breakpassai/breakpass-plugin",
+  "url": "https://mcp.breakpass.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

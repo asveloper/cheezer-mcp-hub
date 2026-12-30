@@ -1,0 +1,12 @@
+{
+  "name": "FootVal",
+  "description": "Football match predictions, title race chances, player valuations, live scores, tables and news.",
+  "publisher": "target1m",
+  "website": "https://footval.com/",
+  "repository": "https://github.com/target1m/footval-mcp",
+  "url": "https://api.footval.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "aliases": ["footval"],
+  "stars": 0
+}

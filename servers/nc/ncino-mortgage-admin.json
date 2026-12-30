@@ -1,0 +1,11 @@
+{
+  "name": "nCino Mortgage Admin",
+  "description": "Manage users, roles and access of a lender's nCino mortgage system.",
+  "publisher": "nCino",
+  "website": "https://www.ncino.com/",
+  "url": "https://ncinomortgage.com/mcp/admin",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

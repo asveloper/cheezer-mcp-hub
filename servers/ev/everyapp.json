@@ -1,0 +1,11 @@
+{
+  "name": "EveryApp",
+  "description": "Use over 300 small tools of EveryApp, such as for PDFs, pictures and bills, or build your own.",
+  "publisher": "EveryApp",
+  "website": "https://everyapp.pro/",
+  "url": "https://api.everyapp.pro/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "EveryApp. Use 300+ EveryApp tools and build your own apps from your AI assistant."
+}

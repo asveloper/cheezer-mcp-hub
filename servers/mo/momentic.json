@@ -1,0 +1,14 @@
+{
+  "name": "Momentic",
+  "description": "Let Momentic test your app and pull requests and read what it found.",
+  "publisher": "Momentic",
+  "website": "https://momentic.ai/mo",
+  "repository": "https://github.com/momentic-ai/skills",
+  "url": "https://mcp.momentic.ai",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 19,
+  "searchText": "Momentic. Bug bash apps and PRs with Mo, review findings, and list Momentic test runs and quarantines."
+}

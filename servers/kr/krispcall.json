@@ -1,0 +1,11 @@
+{
+  "name": "KrispCall",
+  "description": "Look up the phone calls and text messages of your company in KrispCall.",
+  "publisher": "KrispCall",
+  "website": "https://krispcall.com/",
+  "url": "https://mcp.krispcall.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

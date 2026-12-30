@@ -1,0 +1,11 @@
+{
+  "name": "Sybill",
+  "description": "Ask about sales calls, deals and pipeline recorded in Sybill.",
+  "publisher": "Sybill",
+  "website": "https://www.sybill.ai/",
+  "url": "https://mcp.sybill.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pegasus Airlines",
+  "description": "Search flights and deals of the Turkish airline Pegasus and look up your booking.",
+  "publisher": "Pegasus Airlines",
+  "website": "https://flypgs.com/",
+  "url": "https://mcp.flypgs.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "travel, booking, trips"
+}

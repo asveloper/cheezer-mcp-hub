@@ -1,0 +1,11 @@
+{
+  "name": "Impulse",
+  "description": "Impulse event pages, emails, guests, and check-in.",
+  "publisher": "impul-co",
+  "website": "https://www.impulse-interactive.com/",
+  "repository": "https://github.com/impul-co/impulse-mcp",
+  "url": "https://mcp.impul.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

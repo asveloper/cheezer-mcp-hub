@@ -1,0 +1,10 @@
+{
+  "name": "nextesy",
+  "description": "Work with the books, customers, wages and orders of your Swiss company in nextesy.",
+  "publisher": "nextesy",
+  "website": "https://nextesy.com/",
+  "url": "https://mcp.nextesy.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

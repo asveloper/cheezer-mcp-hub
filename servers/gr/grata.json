@@ -1,0 +1,11 @@
+{
+  "name": "Grata",
+  "description": "Find companies to buy and look up what is known about them in Grata.",
+  "publisher": "Grata",
+  "website": "https://grata.com/",
+  "url": "https://mcp.grata.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

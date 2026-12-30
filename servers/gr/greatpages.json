@@ -1,0 +1,12 @@
+{
+  "name": "GreatPages",
+  "description": "Build, edit and publish landing pages, manage domains, and read leads and analytics on GreatPages.",
+  "publisher": "GreatSoftwares",
+  "website": "https://greatpages.com.br/",
+  "repository": "https://github.com/GreatSoftwares/greatpages-mcp",
+  "url": "https://mcp.greatpages.com.br/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["greatpages"],
+  "stars": 0
+}

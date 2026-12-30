@@ -1,0 +1,11 @@
+{
+  "name": "MetricProof",
+  "description": "Scans a website's public pages and reports which tracking tags fire and what's missing.",
+  "publisher": "olamdolphinanalytics",
+  "website": "https://metricproof.ai/",
+  "repository": "https://github.com/olamdolphinanalytics/metricproof-gemini-extension",
+  "url": "https://mcp.metricproof.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

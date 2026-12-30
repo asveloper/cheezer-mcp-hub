@@ -1,0 +1,11 @@
+{
+  "name": "SphereScout",
+  "description": "Local business lead lists worldwide: count by category and place, then export emails and phones.",
+  "publisher": "SphereScout",
+  "website": "https://www.spherescout.io/",
+  "repository": "https://github.com/spherescout/spherescout-plugin",
+  "url": "https://mcp.spherescout.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

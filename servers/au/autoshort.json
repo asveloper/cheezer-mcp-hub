@@ -1,0 +1,12 @@
+{
+  "name": "AutoShort",
+  "description": "Make faceless AI short videos from a topic, product page or image: script, voiceover, captions.",
+  "publisher": "airdropfi",
+  "website": "https://autoshort.org/en/developers",
+  "repository": "https://github.com/airdropfi/autoshort-gemini-extension",
+  "url": "https://autoshort.org/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "excludeTools": ["autoshort_buy_credits", "autoshort_setup_auto_recharge"]
+}

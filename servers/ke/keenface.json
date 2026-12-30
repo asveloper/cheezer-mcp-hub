@@ -1,0 +1,10 @@
+{
+  "name": "KeenFace",
+  "description": "Turn photos of a person into a 3D head for films and games with KeenFace.",
+  "publisher": "KeenTools",
+  "website": "https://keenface.ai/",
+  "url": "https://mcp.keenface.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

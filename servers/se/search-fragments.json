@@ -1,0 +1,11 @@
+{
+  "name": "Search Fragments",
+  "description": "Compare answers and sources and keep your research in one place.",
+  "publisher": "Search Fragments",
+  "website": "https://searchfragments.com/",
+  "repository": "https://github.com/Searchfragments/search-fragments-plugin",
+  "url": "https://searchfragments.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

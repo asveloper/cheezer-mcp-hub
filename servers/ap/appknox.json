@@ -1,0 +1,10 @@
+{
+  "name": "Appknox",
+  "description": "Fix and verify mobile app vulnerabilities found by Appknox KnoxIQ.",
+  "publisher": "Appknox",
+  "repository": "https://github.com/appknox/appknox-mcp",
+  "url": "https://mcp.appknox.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

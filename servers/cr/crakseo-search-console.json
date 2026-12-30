@@ -1,0 +1,11 @@
+{
+  "name": "Crakseo Search Console",
+  "description": "Free Google Search Console + Bing Webmaster Tools: queries, URL inspection, sitemaps.",
+  "publisher": "Crakseo",
+  "website": "https://docs.crakseo.com/",
+  "repository": "https://github.com/CrakSEO/gemini-cli-extension",
+  "url": "https://crakseo.com/mcp/search-console",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Neither",
+  "description": "Keep a company's decisions and why they were made, and find them again.",
+  "publisher": "Neither",
+  "website": "https://www.neither.online/",
+  "repository": "https://github.com/stonianua/neither-mcp",
+  "url": "https://api.neither.online/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0
+}

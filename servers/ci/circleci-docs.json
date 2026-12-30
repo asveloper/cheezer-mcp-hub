@@ -1,0 +1,10 @@
+{
+  "name": "CircleCI Docs",
+  "description": "Get answers from the docs of CircleCI on builds, tests and pipelines.",
+  "publisher": "CircleCI",
+  "website": "https://kapa.ai/",
+  "url": "https://circleci.mcp.kapa.ai/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

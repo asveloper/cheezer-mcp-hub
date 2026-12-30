@@ -1,0 +1,11 @@
+{
+  "name": "Contrast",
+  "description": "Load data into the Lakeserve database and query it with SQL.",
+  "publisher": "contrastdata",
+  "website": "https://contrastdb.com/",
+  "repository": "https://github.com/contrastdata/contrast-plugins",
+  "url": "https://contrastdb.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

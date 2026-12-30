@@ -1,0 +1,11 @@
+{
+  "name": "Dealpath",
+  "description": "Look up and change the real estate deals of your team in Dealpath.",
+  "publisher": "Dealpath",
+  "website": "https://dealpath.com/",
+  "url": "https://mcp.dealpath.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

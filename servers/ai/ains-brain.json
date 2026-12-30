@@ -1,0 +1,70 @@
+{
+  "name": "AINS Brain",
+  "description": "Long-term memory for your agents that notices when a fact has changed.",
+  "publisher": "AINS",
+  "website": "https://brain.ai-no-te.io/",
+  "repository": "https://github.com/union-mate-admin/ains-brain-sdk",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "ains_brain_api_key",
+      "label": "AINS Brain API key",
+      "hint": "At brain.ai-no-te.io, in the Console. Take a live key (ainsb_live_): test keys do not notice changes.",
+      "secret": true,
+      "in": "env",
+      "variable": "AINS_BRAIN_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "ains-brain-mcp",
+      "version": "0.1.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ains-brain-mcp",
+    "args": [],
+    "env": {
+      "AINS_BRAIN_DEFAULT_USER_ID": "me"
+    },
+    "lives": false,
+    "bytes": 25292800
+  },
+  "tools": [
+    {
+      "name": "brain_retain",
+      "description": "Store what an end user said or did as dated, sourced facts in AINS Brain. Newer facts supersede older ones while keeping history."
+    },
+    {
+      "name": "brain_recall",
+      "description": "Recall facts that answer a natural-language question for an end user, with verbatim source sentences, timestamps, and optional point-in-time as_of filtering."
+    },
+    {
+      "name": "brain_correct",
+      "description": "Correct a stored fact by fact_id: use kind='update' when it was true and no longer is (kept in history), or kind='never_true' when it was never right (hidden everywhere)."
+    },
+    {
+      "name": "brain_list_facts",
+      "description": "List an end user's facts a page at a time, optionally as_of a past ISO-8601 timestamp."
+    },
+    {
+      "name": "brain_fact_history",
+      "description": "Read the chronological change log (recorded, superseded, update, never_true) for one fact."
+    },
+    {
+      "name": "brain_export_user",
+      "description": "Export everything stored for one end user (facts, history, inputs, grants, access records) as JSON. Always free."
+    },
+    {
+      "name": "brain_delete_user",
+      "description": "Permanently delete everything stored for one end user and return a deletion receipt. Free and irreversible. Requires confirm=true."
+    },
+    {
+      "name": "brain_status",
+      "description": "Check whether the AINS Brain API is healthy and ready to serve memory."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Wappi",
+  "description": "Read and answer the WhatsApp, Telegram and MAX chats of your company in Wappi, used in Russia.",
+  "publisher": "Wappi",
+  "website": "https://wappi.pro/",
+  "url": "https://mcp.wappi.pro/oauth/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

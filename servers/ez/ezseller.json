@@ -1,0 +1,11 @@
+{
+  "name": "EzSeller",
+  "description": "EzSeller is live. Ask your seller account: Why did my payout drop?",
+  "publisher": "jabbertones-cloud",
+  "website": "https://ezseller.smatdesigns.com/",
+  "repository": "https://github.com/jabbertones-cloud/ezseller-agent-plugin",
+  "url": "https://ezseller.smatdesigns.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

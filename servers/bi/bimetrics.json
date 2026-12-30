@@ -1,0 +1,10 @@
+{
+  "name": "Bimetrics",
+  "description": "Prepare German bookkeeping: receipts, e-invoices, cash book, payroll lists and VAT returns.",
+  "publisher": "bimetrics1337",
+  "repository": "https://github.com/bimetrics1337/gemini-cli-extension",
+  "url": "https://app.bimetrics.de/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Speak AI",
+  "description": "Search recordings, sum up meetings and make clips in Speak AI.",
+  "publisher": "Speak AI",
+  "website": "https://docs.speakai.co/",
+  "repository": "https://github.com/speakai/speakai-mcp",
+  "url": "https://api.speakai.co/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Speak AI. Search recordings, summarize meetings, create clips, and automate workflows from your AI assistant."
+}

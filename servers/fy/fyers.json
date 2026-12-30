@@ -1,0 +1,11 @@
+{
+  "name": "FYERS",
+  "description": "See your stocks, orders and market prices at the Indian broker FYERS.",
+  "publisher": "FYERS",
+  "website": "https://fyers.in/",
+  "url": "https://mcp.fyers.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

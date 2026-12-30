@@ -1,0 +1,22 @@
+{
+  "name": "Slidesfly",
+  "description": "Publish and manage HTML presentations at a link.",
+  "publisher": "rare",
+  "website": "https://slidesfly.com/",
+  "repository": "https://github.com/rare/slidesfly-integrations",
+  "url": "https://slidesfly.com/api/mcp",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "slidesfly_api_key",
+      "label": "Slidesfly API Key",
+      "hint": "API key used by the hosted Slidesfly MCP server.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

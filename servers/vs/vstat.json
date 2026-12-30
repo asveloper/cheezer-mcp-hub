@@ -1,0 +1,11 @@
+{
+  "name": "VStat",
+  "description": "Compare estimated monthly visits next to competitor and source links in your AI chat.",
+  "publisher": "Antilopa1",
+  "website": "https://vstat.info/",
+  "repository": "https://github.com/Antilopa1/vstat-mcp",
+  "url": "https://vstat.info/api/mcp/account",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

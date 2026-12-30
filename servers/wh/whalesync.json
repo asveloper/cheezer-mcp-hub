@@ -1,0 +1,11 @@
+{
+  "name": "Whalesync",
+  "description": "Build and run Whalesync syncs, Live Exports, and workflows: connect apps, map fields, fix issues.",
+  "publisher": "Whalesync",
+  "website": "https://www.whalesync.com/",
+  "repository": "https://github.com/whalesync/whalesync-mcp",
+  "url": "https://api.whalesync.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

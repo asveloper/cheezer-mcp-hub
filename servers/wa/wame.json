@@ -1,0 +1,11 @@
+{
+  "name": "WAME",
+  "description": "Send and read WhatsApp, Instagram and Messenger messages through WAME.",
+  "publisher": "WAME",
+  "website": "https://wame.api.br/",
+  "url": "https://mcp.wame.api.br/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WAME. Send and read WhatsApp, Instagram Direct and Messenger messages through the WAME API."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Space Context",
+  "description": "Turn a short video of a room into a list of what is in it and its condition with Space Context.",
+  "publisher": "Space Context",
+  "website": "https://spacecontext.app/developers/",
+  "repository": "https://github.com/finikoslab/spacecontext",
+  "url": "https://mcp.spacecontext.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Space Context. The context layer for the physical world: filmed spaces as cited context for agents."
+}

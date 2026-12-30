@@ -1,0 +1,11 @@
+{
+  "name": "ICE Data Services",
+  "description": "Analyze trades, prices and reference data of U.S. bonds from ICE.",
+  "publisher": "Intercontinental Exchange",
+  "website": "https://www.ice.com/",
+  "url": "https://fids-mcp.ice.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SumUp",
+  "description": "Tools to explore SumUp accounts, payments, customers, and payouts.",
+  "publisher": "SumUp",
+  "website": "https://developer.sumup.com/",
+  "repository": "https://github.com/sumup/sumup-ai",
+  "url": "https://mcp.sumup.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 14
+}

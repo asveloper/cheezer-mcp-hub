@@ -1,0 +1,12 @@
+{
+  "name": "SalesTouch",
+  "description": "Find possible customers on LinkedIn, write to them there or by email and follow up.",
+  "publisher": "SalesTouch",
+  "website": "https://www.salestouch.io/",
+  "repository": "https://github.com/antoineDsh/salestouch",
+  "url": "https://www.salestouch.io/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SalesTouch. Give AI agents the LinkedIn tools to find, qualify, engage, and follow up with prospects."
+}

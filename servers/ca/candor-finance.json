@@ -1,0 +1,11 @@
+{
+  "name": "Candor Finance",
+  "description": "Build a budget, track debt payoff and savings goals, and check portfolio exposure with Candor.",
+  "publisher": "candorsystems",
+  "website": "https://candor.money/START.md",
+  "repository": "https://github.com/candorsystems/candor-finance",
+  "url": "https://api.candor.money/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 4
+}

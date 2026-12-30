@@ -1,0 +1,11 @@
+{
+  "name": "Relay Financial",
+  "description": "Read balances, transactions, cards, statements and invoices of your Relay business account.",
+  "publisher": "Relay",
+  "website": "https://relayfi.com/",
+  "url": "https://mcp.relayfi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Credible",
+  "description": "The AI Analytics engine - Ask questions of your data and trust the answers. Credible queries your warehouse through Malloy semantic models, so every answer uses your team’s governed definitions.",
+  "publisher": "credibledata",
+  "repository": "https://github.com/credibledata/credible-plugin",
+  "url": "https://mcp.credibledata.com/global/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

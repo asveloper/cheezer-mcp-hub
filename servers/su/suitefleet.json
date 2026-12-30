@@ -1,0 +1,10 @@
+{
+  "name": "SuiteFleet",
+  "description": "Follow the drivers and parcels of your delivery company in SuiteFleet.",
+  "publisher": "SuiteFleet",
+  "website": "https://suitefleet.com/",
+  "url": "https://mcp.suitefleet.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

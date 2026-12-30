@@ -1,0 +1,23 @@
+{
+  "name": "Ashby Jobs Scraper & API",
+  "description": "Search open jobs on every company job board hosted by Ashby.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/ashby-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/ashby-jobs-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/ashby-jobs-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "epilot",
+  "description": "Work with the customers, orders and processes of an energy company in epilot.",
+  "publisher": "epilot",
+  "website": "https://epilot.io/",
+  "url": "https://mcp.epilot.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

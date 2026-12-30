@@ -1,0 +1,11 @@
+{
+  "name": "TubeLab",
+  "description": "Find topics and video formats that do well on YouTube with TubeLab.",
+  "publisher": "TubeLab",
+  "website": "https://tubelab.net/",
+  "url": "https://public-api.tubelab.net/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

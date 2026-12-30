@@ -1,0 +1,11 @@
+{
+  "name": "InventoryFlow",
+  "description": "Manage parts stock, eBay and shop listings and orders of powersports dealers in InventoryFlow.",
+  "publisher": "InventoryFlow",
+  "website": "https://inventoryflow.com/",
+  "url": "https://api.inventoryflow.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "InventoryFlow. Powersports dealers' parts inventory, eBay and online-store listings, orders, and fulfillment."
+}

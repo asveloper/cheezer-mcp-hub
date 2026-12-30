@@ -1,0 +1,11 @@
+{
+  "name": "AgentCoffeeBreak",
+  "description": "Wake, watch & wait timer: signed webhook instead of polling. First 5 jobs free.",
+  "publisher": "AgentCoffeeBreak",
+  "website": "https://agentcoffeebreak.com/",
+  "repository": "https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin",
+  "url": "https://agentcoffeebreak.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

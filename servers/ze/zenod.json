@@ -1,0 +1,11 @@
+{
+  "name": "Zenod",
+  "description": "Keep your memory as Markdown files in your own Google Drive or GitHub.",
+  "publisher": "Zenod",
+  "website": "https://zenod.dev/",
+  "repository": "https://github.com/zenod-ai/zenod-gemini",
+  "url": "https://cloud.zenod.dev/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

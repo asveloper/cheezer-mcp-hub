@@ -1,0 +1,11 @@
+{
+  "name": "Sotkanet",
+  "description": "Look up figures on health and welfare in Finland and its regions in Sotkanet. It only reads.",
+  "publisher": "THL",
+  "website": "https://sotkanet.fi/",
+  "url": "https://mcp.sotkanet.fi/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

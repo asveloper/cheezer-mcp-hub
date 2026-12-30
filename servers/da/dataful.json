@@ -1,0 +1,11 @@
+{
+  "name": "Dataful",
+  "description": "Look up India's public statistics on economy, elections, health and farming in Dataful.",
+  "publisher": "Dataful",
+  "website": "https://dataful.in/",
+  "url": "https://mcp.dataful.in/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Dataful. Indian government statistics and public data: economy, elections, health, agriculture and more"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "WordPress.com",
+  "description": "Write and publish posts and pages and manage your WordPress.com sites.",
+  "publisher": "Automattic",
+  "website": "https://wordpress.com/",
+  "url": "https://public-api.wordpress.com/wpcom/v2/mcp/v1",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

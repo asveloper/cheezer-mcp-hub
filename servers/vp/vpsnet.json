@@ -1,0 +1,11 @@
+{
+  "name": "VPSnet",
+  "description": "Manage VPSnet servers, apps, private networks and Functions with authorized customer access.",
+  "publisher": "bacarrdy",
+  "website": "https://www.vpsnet.com/",
+  "repository": "https://github.com/bacarrdy/vpsnet-mcp",
+  "url": "https://mcp.vpsnet.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

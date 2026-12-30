@@ -1,0 +1,24 @@
+{
+  "name": "ConversorSEPA",
+  "description": "Check IBANs and SEPA files and make payment files for your bank in Spain.",
+  "publisher": "ConversorSEPA",
+  "website": "https://www.conversorsepa.es/",
+  "repository": "https://github.com/DavidPombar/sepa-mcp",
+  "url": "https://www.conversorsepa.es/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ConversorSEPA API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "ConversorSEPA. SEPA: valida IBAN, ID de acreedor y XML SEPA; crea ficheros pain.001 y pain.008 desde tu cuenta."
+}

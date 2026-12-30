@@ -1,0 +1,11 @@
+{
+  "name": "Mailkit",
+  "description": "Look up the email campaigns and contacts of your company in Mailkit.",
+  "publisher": "Mailkit",
+  "website": "https://mailkit.com/",
+  "url": "https://mcp.mailkit.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "email marketing, newsletters, mailing"
+}

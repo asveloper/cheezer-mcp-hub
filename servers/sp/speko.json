@@ -1,0 +1,24 @@
+{
+  "name": "Speko",
+  "description": "Make phone calls, turn speech into text and look after phone assistants in Speko.",
+  "publisher": "Speko",
+  "website": "https://speko.ai/",
+  "url": "https://mcp.speko.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Speko API key",
+      "hint": "On speko.ai, in your workspace. It starts with sk_live_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Speko. Manage Speko voice-AI agents, sessions, calls, phone numbers, knowledge bases, evals, and docs."
+}

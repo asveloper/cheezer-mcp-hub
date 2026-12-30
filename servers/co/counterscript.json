@@ -1,0 +1,11 @@
+{
+  "name": "CounterScript",
+  "description": "Look up what U.S. pharmacies pay for a drug and which generics match it, from public data.",
+  "publisher": "AgentLookups",
+  "website": "https://rx.agentlookups.ai/",
+  "url": "https://rx.agentlookups.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "CounterScript - Drug Price Benchmarks. Free US drug-price benchmarks from federal data (CMS NADAC): a benchmark, not a price anyone owes."
+}

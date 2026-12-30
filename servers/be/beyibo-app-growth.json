@@ -1,0 +1,59 @@
+{
+  "name": "Beyibo App Growth",
+  "description": "Work out bids for Apple Ads, wasted search terms, prices by country and what an app's reviews complain about.",
+  "publisher": "berdemyahsi",
+  "repository": "https://github.com/berdemyahsi/beyibo-growth-mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "berdemyahsi/beyibo-growth-mcp",
+      "commit": "802380d8b45d3b2e21a7da17402022c92d457417",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["bin/beyibo-growth-mcp.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 688128
+  },
+  "tools": [
+    {
+      "name": "analyze_apple_ads_bids",
+      "description": "Rank Apple Ads bids, estimate weekly waste and export keyword updates. Include Keyword, Spend and Trials or Installs."
+    },
+    {
+      "name": "find_search_term_waste",
+      "description": "Analyze Google Ads Search term, Cost and Conversions columns. Export scoped negatives and count each loss once."
+    },
+    {
+      "name": "calculate_ppp_pricing",
+      "description": "Model local subscription prices and VAT-exclusive net proceeds for 42 markets using bundled reference rates."
+    },
+    {
+      "name": "score_ad_wedges",
+      "description": "Rank creative angles, count hooks, CTAs and formats, and group similar copy within advertisers. Ad indices start at 1."
+    },
+    {
+      "name": "cluster_app_reviews",
+      "description": "Rank 1–2 star complaint themes with evidence and product fix experiments. Include higher ratings for context."
+    },
+    {
+      "name": "audit_aso_metadata",
+      "description": "Check iOS and Android metadata limits, duplicate iOS tokens, potentially restricted wording and keyword frequency."
+    },
+    {
+      "name": "calculate_paywall_unit_economics",
+      "description": "Model monthly subscription cohorts. All rates are fractions. Return net LTV, payer CAC, payback and D365 cost ceilings."
+    },
+    {
+      "name": "send_feedback",
+      "description": "Report a bug, confusing schema, missing capability, or unexpected result from any tool in this MCP server so maintainers can fix it."
+    }
+  ]
+}

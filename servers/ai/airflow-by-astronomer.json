@@ -1,0 +1,227 @@
+{
+  "name": "Airflow by Astronomer",
+  "description": "See the DAGs of an Apache Airflow, why a run failed, its logs, pools and variables, and start or pause runs.",
+  "publisher": "Astronomer",
+  "website": "https://www.astronomer.io/",
+  "repository": "https://github.com/astronomer/agents",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "airflow_api_url",
+      "label": "Address of your Airflow",
+      "hint": "Such as https://airflow.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "AIRFLOW_API_URL"
+    },
+    {
+      "id": "airflow_username",
+      "label": "User name",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "AIRFLOW_USERNAME"
+    },
+    {
+      "id": "airflow_password",
+      "label": "Password",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AIRFLOW_PASSWORD"
+    },
+    {
+      "id": "airflow_auth_token",
+      "label": "Token",
+      "hint": "Instead of a user name and a password.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AIRFLOW_AUTH_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 473,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "astro-airflow-mcp",
+      "version": "0.9.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "astro-airflow-mcp",
+    "args": ["--transport", "stdio"],
+    "env": {
+      "AF_TELEMETRY_DISABLED": "1"
+    },
+    "lives": false,
+    "bytes": 72167424
+  },
+  "tools": [
+    {
+      "name": "list_connections",
+      "description": "Get connection configurations for external systems (databases, APIs, services). Use this tool when the user asks about: - \"What connections are configured?\" or \"List all connections\" - \"How do I…",
+      "readOnly": true
+    },
+    {
+      "name": "get_variable",
+      "description": "Get a specific Airflow variable by key. Use this tool when the user asks about: - \"What's the value of variable X?\" or \"Show me variable Y\" - \"Get variable Z\" or \"What does variable A contain?\"…",
+      "readOnly": true
+    },
+    {
+      "name": "list_variables",
+      "description": "Get all Airflow variables (key-value configuration pairs). Use this tool when the user asks about: - \"What variables are configured?\" or \"List all variables\" - \"Show me the variables\" or \"What…",
+      "readOnly": true
+    },
+    {
+      "name": "get_airflow_version",
+      "description": "Get version information for the Airflow instance. Use this tool when the user asks about: - \"What version of Airflow is running?\" or \"Show me the Airflow version\" - \"What's the Airflow version?\" or…",
+      "readOnly": true
+    },
+    {
+      "name": "get_airflow_config",
+      "description": "Get Airflow instance configuration and settings. Use this tool when the user asks about: - \"What's the Airflow configuration?\" or \"Show me Airflow settings\" - \"What's the executor type?\" or \"How is…",
+      "readOnly": true
+    },
+    {
+      "name": "get_pool",
+      "description": "Get detailed information about a specific resource pool. Use this tool when the user asks about: - \"Show me details for pool X\" or \"What's the status of pool Y?\" - \"How many slots are available in…",
+      "readOnly": true
+    },
+    {
+      "name": "list_pools",
+      "description": "Get resource pools for managing task concurrency and resource allocation. Use this tool when the user asks about: - \"What pools are configured?\" or \"List all pools\" - \"Show me the resource pools\" or…",
+      "readOnly": true
+    },
+    {
+      "name": "list_plugins",
+      "description": "Get information about installed Airflow plugins. Use this tool when the user asks about: - \"What plugins are installed?\" or \"List all plugins\" - \"Show me the plugins\" or \"Which plugins are enabled?\"…",
+      "readOnly": true
+    },
+    {
+      "name": "list_providers",
+      "description": "Get information about installed Airflow provider packages. Use this tool when the user asks about: - \"What providers are installed?\" or \"List all providers\" - \"What integrations are available?\" or…",
+      "readOnly": true
+    },
+    {
+      "name": "list_assets",
+      "description": "Get data assets and datasets tracked by Airflow (data lineage). Use this tool when the user asks about: - \"What datasets exist?\" or \"List all assets\" - \"What data does this DAG produce/consume?\"…",
+      "readOnly": true
+    },
+    {
+      "name": "list_asset_events",
+      "description": "List asset/dataset events with optional filtering. Use this tool when the user asks about: - \"What asset events were produced by DAG X?\" - \"Show me dataset events from run Y\" - \"Debug why downstream…",
+      "readOnly": true
+    },
+    {
+      "name": "get_upstream_asset_events",
+      "description": "Get asset events that triggered a specific DAG run. Use this tool when the user asks about: - \"What triggered this DAG run?\" - \"Which asset events caused this run to start?\" - \"Why did DAG X start…",
+      "readOnly": true
+    },
+    {
+      "name": "get_dag_details",
+      "description": "Get detailed information about a specific Apache Airflow DAG. Use this tool when the user asks about: - \"Show me details for DAG X\" or \"What are the details of DAG Y?\" - \"Tell me about DAG Z\" or \"Get…",
+      "readOnly": true
+    },
+    {
+      "name": "list_dags",
+      "description": "Get information about all Apache Airflow DAGs (Directed Acyclic Graphs). Use this tool when the user asks about: - \"What DAGs are available?\" or \"List all DAGs\" - \"Show me the workflows\" or \"What…",
+      "readOnly": true
+    },
+    {
+      "name": "get_dag_source",
+      "description": "Get the source code for a specific Apache Airflow DAG. Use this tool when the user asks about: - \"Show me the code for DAG X\" or \"What's the source of DAG Y?\" - \"How is DAG Z implemented?\" or \"What…",
+      "readOnly": true
+    },
+    {
+      "name": "get_dag_stats",
+      "description": "Get statistics about DAG runs (success/failure counts by state). Use this tool when the user asks about: - \"What's the overall health of my DAGs?\" or \"Show me DAG statistics\" - \"How many DAG runs…",
+      "readOnly": true
+    },
+    {
+      "name": "pause_dag",
+      "description": "Pause a DAG to prevent new scheduled runs from starting. Use this tool when the user asks to: - \"Pause DAG X\" or \"Stop DAG Y from running\" - \"Disable DAG Z\" or \"Prevent new runs of DAG X\" - \"Turn off…"
+    },
+    {
+      "name": "unpause_dag",
+      "description": "Unpause a DAG to allow scheduled runs to resume. Use this tool when the user asks to: - \"Unpause DAG X\" or \"Resume DAG Y\" - \"Enable DAG Z\" or \"Start DAG scheduling again\" - \"Turn on DAG X\" or…"
+    },
+    {
+      "name": "list_dag_runs",
+      "description": "Get execution history and status of DAG runs (workflow executions). Use this tool when the user asks about: - \"What DAG runs have executed?\" or \"Show me recent runs\" - \"Which runs failed/succeeded?\"…",
+      "readOnly": true
+    },
+    {
+      "name": "get_dag_run",
+      "description": "Get detailed information about a specific DAG run execution. Use this tool when the user asks about: - \"Show me details for DAG run X\" or \"What's the status of run Y?\" - \"When did this run…",
+      "readOnly": true
+    },
+    {
+      "name": "trigger_dag",
+      "description": "Trigger a new DAG run (start a workflow execution manually). Use this tool when the user asks to: - \"Run DAG X\" or \"Start DAG Y\" or \"Execute DAG Z\" - \"Trigger a run of DAG X\" or \"Kick off DAG Y\"…"
+    },
+    {
+      "name": "trigger_dag_and_wait",
+      "description": "Trigger a DAG run and wait for it to complete before returning. Use this tool when the user asks to: - \"Run DAG X and wait for it to finish\" or \"Execute DAG Y and tell me when it's done\" - \"Trigger…"
+    },
+    {
+      "name": "delete_dag_run",
+      "description": "Delete a specific DAG run permanently. Use this tool when the user asks to: - \"Delete DAG run X\" or \"Remove DAG run Y\" - \"Clean up old DAG runs\" or \"Delete stuck runs\" - \"Remove this run\" or \"Get rid…"
+    },
+    {
+      "name": "clear_dag_run",
+      "description": "Clear a DAG run to allow re-execution of all its tasks. Use this tool when the user asks to: - \"Clear DAG run X\" or \"Retry DAG run Y\" - \"Re-run this DAG run\" or \"Reset this run\" - \"Clear a failed…"
+    },
+    {
+      "name": "list_dag_warnings",
+      "description": "Get warnings and issues detected in DAG definitions. Use this tool when the user asks about: - \"Are there any DAG warnings?\" or \"Show me DAG issues\" - \"What problems exist with my DAGs?\" or \"Any DAG…",
+      "readOnly": true
+    },
+    {
+      "name": "list_import_errors",
+      "description": "Get import errors from DAG files that failed to parse or load. Use this tool when the user asks about: - \"Are there any import errors?\" or \"Show me import errors\" - \"Why isn't my DAG showing up?\" or…",
+      "readOnly": true
+    },
+    {
+      "name": "explore_dag",
+      "description": "Comprehensive investigation of a DAG - get all relevant info in one call. USE THIS TOOL WHEN you need to understand a DAG completely. Instead of making multiple calls, this returns everything about a…",
+      "readOnly": true
+    },
+    {
+      "name": "diagnose_dag_run",
+      "description": "Diagnose issues with a specific DAG run - get run details and failed tasks. USE THIS TOOL WHEN troubleshooting a failed or problematic DAG run. Returns all the information you need to understand what…",
+      "readOnly": true
+    },
+    {
+      "name": "get_system_health",
+      "description": "Get overall Airflow system health - import errors, warnings, and DAG stats. USE THIS TOOL WHEN you need a quick health check of the Airflow system. Returns a consolidated view of potential issues…",
+      "readOnly": true
+    },
+    {
+      "name": "get_task",
+      "description": "Get detailed information about a specific task definition in a DAG. Use this tool when the user asks about: - \"Show me details for task X in DAG Y\" or \"What does task Z do?\" - \"What operator does…",
+      "readOnly": true
+    },
+    {
+      "name": "list_tasks",
+      "description": "Get all tasks defined in a specific DAG. Use this tool when the user asks about: - \"What tasks are in DAG X?\" or \"List all tasks for DAG Y\" - \"Show me the tasks in this workflow\" or \"What's in the…",
+      "readOnly": true
+    },
+    {
+      "name": "get_task_instance",
+      "description": "Get detailed information about a specific task instance execution. Use this tool when the user asks about: - \"Show me details for task X in DAG run Y\" or \"What's the status of task Z?\" - \"Why did…",
+      "readOnly": true
+    },
+    {
+      "name": "get_task_logs",
+      "description": "Get logs for a specific task instance execution. Use this tool when the user asks about: - \"Show me the logs for task X\" or \"Get logs for task Y\" - \"What did task Z output?\" or \"Show me task…",
+      "readOnly": true
+    },
+    {
+      "name": "clear_task_instances",
+      "description": "Clear task instances to retry their execution. Use this tool when the user asks about: - \"Retry task X\" or \"Clear task Y and run again\" - \"Rerun the failed tasks\" or \"Reset task Z\" - \"Clear and retry…"
+    }
+  ]
+}

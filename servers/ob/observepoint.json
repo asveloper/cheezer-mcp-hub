@@ -1,0 +1,10 @@
+{
+  "name": "ObservePoint",
+  "description": "See which tags and cookies on your website are broken or run without consent, in ObservePoint.",
+  "publisher": "ObservePoint",
+  "website": "https://observepoint.ai/",
+  "url": "https://mcp.observepoint.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

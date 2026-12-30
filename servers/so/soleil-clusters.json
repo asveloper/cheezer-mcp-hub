@@ -1,0 +1,12 @@
+{
+  "name": "Soleil Clusters",
+  "description": "Collect pictures, notes and shot lists for your film on boards and look at them with others.",
+  "publisher": "Soleil Pictures",
+  "website": "https://clusters.soleilpictures.com/",
+  "repository": "https://github.com/arconkli/soleilpictures",
+  "url": "https://clusters.soleilpictures.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Soleil Clusters. Read and build visual moodboards, shot lists and lookbooks from an AI assistant."
+}

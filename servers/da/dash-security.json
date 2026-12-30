@@ -1,0 +1,10 @@
+{
+  "name": "Dash Security",
+  "description": "See the risks from assistants and tools your staff use, as found by Dash Security. It only reads.",
+  "publisher": "Dash Security",
+  "website": "https://dash.security/",
+  "url": "https://mcp.dash.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

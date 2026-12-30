@@ -1,0 +1,10 @@
+{
+  "name": "Monitorable",
+  "description": "Watch over your servers and set up alerts in Monitorable.",
+  "publisher": "Monitorable",
+  "website": "https://monitorable.io/",
+  "url": "https://mcp.monitorable.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

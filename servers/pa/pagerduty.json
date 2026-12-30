@@ -1,0 +1,13 @@
+{
+  "name": "PagerDuty",
+  "description": "Manage incidents, services, schedules and on-call shifts in PagerDuty.",
+  "publisher": "PagerDuty",
+  "website": "https://www.pagerduty.com/",
+  "url": "https://mcp.pagerduty.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["pagerduty"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "PagerDuty. PagerDuty's official hosted MCP server: incidents, on-call, services, schedules and more.. monitoring, observability"
+}

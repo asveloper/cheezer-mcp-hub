@@ -1,0 +1,10 @@
+{
+  "name": "TezLab",
+  "description": "See how your electric car drives and charges in TezLab and send it commands.",
+  "publisher": "TezLab",
+  "website": "https://tezlabapp.com/",
+  "url": "https://mcp.tezlabapp.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

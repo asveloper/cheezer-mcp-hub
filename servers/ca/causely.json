@@ -1,0 +1,13 @@
+{
+  "name": "Causely",
+  "description": "Find out why your services fail, what else is hit and how healthy they are, with Causely.",
+  "publisher": "Causely",
+  "website": "https://docs.causely.ai/",
+  "repository": "https://github.com/causely-oss/causely-client",
+  "url": "https://api.causely.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Causal reasoning for reliability: root cause, blast radius, and service health for agents."
+}

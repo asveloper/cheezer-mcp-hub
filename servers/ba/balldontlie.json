@@ -1,0 +1,24 @@
+{
+  "name": "BALLDONTLIE",
+  "description": "Get live scores, statistics and other sports data from BALLDONTLIE.",
+  "publisher": "BALLDONTLIE",
+  "website": "https://balldontlie.io/",
+  "repository": "https://github.com/balldontlie-api/mcp",
+  "url": "https://mcp.balldontlie.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BALLDONTLIE API key",
+      "hint": "API key for authentication.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Provides access to live sports data and analytics from BALLDONTLIE: The Sports API"
+}

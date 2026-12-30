@@ -1,0 +1,10 @@
+{
+  "name": "ThreatMon",
+  "description": "Read-only access to your ThreatMon alarms, attack surface, dark web and threat intelligence.",
+  "publisher": "ThreatMon",
+  "repository": "https://github.com/ThreatMon/threatmon-mcp",
+  "url": "https://mcp.threatmonit.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

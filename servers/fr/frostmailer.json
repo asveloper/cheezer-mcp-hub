@@ -1,0 +1,11 @@
+{
+  "name": "Frostmailer",
+  "description": "Check a domain's email setup and blocklists and whether your text looks like spam.",
+  "publisher": "Frostmailer",
+  "website": "https://frostmailer.com/tools/",
+  "url": "https://frostmailer.com/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Frostmailer Deliverability Tools. Free cold email deliverability checks: domain grade, SPF/DKIM/DMARC, blocklists, spam copy score."
+}

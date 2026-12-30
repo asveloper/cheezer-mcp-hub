@@ -1,0 +1,12 @@
+{
+  "name": "BetterSPICE",
+  "description": "Draw an electronic circuit and simulate it in BetterSPICE, a free program for the browser.",
+  "publisher": "BetterSPICE",
+  "website": "https://bspicesim.com/ai-agent-circuit-simulation",
+  "repository": "https://github.com/arwidcool/BetterSPICE",
+  "url": "https://app.bspicesim.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BetterSPICE. Build and simulate circuits in the BetterSPICE web app (vendor models need the desktop app)."
+}

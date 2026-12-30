@@ -1,0 +1,11 @@
+{
+  "name": "SameQuery",
+  "description": "Search Console data as a short list: which pages to fix first and whether an edit helped.",
+  "publisher": "SameQuery",
+  "website": "https://samequery.com/",
+  "repository": "https://github.com/samequery/search-console-mcp",
+  "url": "https://samequery.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

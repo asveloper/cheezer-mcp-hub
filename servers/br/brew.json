@@ -1,0 +1,14 @@
+{
+  "name": "Brew",
+  "description": "Describe an email and get it in your brand's look, ready to send once or by itself.",
+  "publisher": "Brew",
+  "website": "https://brew.new/",
+  "repository": "https://github.com/GetBrew/brew-mcp",
+  "url": "https://brew.new/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0,
+  "searchText": "Brew. On-brand emails, automations, and sending, from a prompt or an agent"
+}

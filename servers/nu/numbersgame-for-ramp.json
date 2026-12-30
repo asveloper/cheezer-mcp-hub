@@ -1,0 +1,10 @@
+{
+  "name": "NumbersGame for Ramp",
+  "description": "Compare your clients' Ramp card spending with their accounts.",
+  "publisher": "NumbersGame",
+  "website": "https://www.numbersgame.xyz/",
+  "url": "https://ramp.numbersgame.xyz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

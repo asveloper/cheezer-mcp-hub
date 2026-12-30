@@ -1,0 +1,21 @@
+{
+  "name": "Trend0x",
+  "description": "AI trading terminal: market data, backtests, strategies and portfolio for crypto and stock exchanges.",
+  "publisher": "Trend0x",
+  "website": "https://trend0x.com/",
+  "repository": "https://github.com/trend0xai/trend0x-mcp",
+  "url": "https://app.trend0x.com/api/mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "trend0x_agent_token",
+      "label": "Trend0x agent token",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

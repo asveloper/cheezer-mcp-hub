@@ -1,0 +1,10 @@
+{
+  "name": "Planafoot",
+  "description": "Look up ferries, flights and hikes and plan a trip with Plan Afoot.",
+  "publisher": "mindlace",
+  "repository": "https://github.com/mindlace/planafoot-plugin",
+  "url": "https://planafoot.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

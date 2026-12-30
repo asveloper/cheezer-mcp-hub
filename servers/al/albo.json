@@ -1,0 +1,10 @@
+{
+  "name": "Albo",
+  "description": "Recommendations from your taste, search across your Albo saves, private collections, and your Albo brain as a second brain.",
+  "publisher": "thefeelgoodproject",
+  "repository": "https://github.com/thefeelgoodproject/albo",
+  "url": "https://mcp.albo.inc/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 2
+}

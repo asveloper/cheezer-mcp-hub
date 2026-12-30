@@ -1,0 +1,10 @@
+{
+  "name": "Karybase",
+  "description": "Read your Karybase ERP organization (inventory, suppliers, purchase orders, sales) and update its projects, Pages and linked work, with undo.",
+  "publisher": "Karybase",
+  "repository": "https://github.com/Karybase/karybase-gemini-extension",
+  "url": "https://api.karybase.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

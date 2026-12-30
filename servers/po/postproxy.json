@@ -1,0 +1,13 @@
+{
+  "name": "Postproxy",
+  "description": "Put posts on the large social networks through Postproxy, at once or at a set time.",
+  "publisher": "Postproxy",
+  "website": "https://postproxy.dev/",
+  "repository": "https://github.com/postproxy/postproxy-mcp",
+  "url": "https://mcp.postproxy.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Postproxy. Publish, schedule, and manage social media posts across major platforms via the Postproxy API."
+}

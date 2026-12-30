@@ -1,0 +1,10 @@
+{
+  "name": "InnoForest",
+  "description": "Look up the sales, staff and funding of thousands of startups in South Korea on InnoForest.",
+  "publisher": "InnoForest",
+  "website": "https://innoforest.co.kr/",
+  "url": "https://mcp.innoforest.co.kr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

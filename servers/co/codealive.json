@@ -1,0 +1,10 @@
+{
+  "name": "CodeAlive",
+  "description": "Ask how the code of your company works across all its repositories, with CodeAlive.",
+  "publisher": "CodeAlive",
+  "website": "https://codealive.ai/",
+  "url": "https://mcp.codealive.ai/api",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

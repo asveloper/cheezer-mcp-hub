@@ -1,0 +1,11 @@
+{
+  "name": "Tiro",
+  "description": "Look up what was said in meetings and what your team wrote down in Tiro.",
+  "publisher": "Tiro",
+  "website": "https://tiro.ooo/",
+  "url": "https://mcp.tiro.ooo/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tiro. Meeting notes and team wiki: search notes, transcripts, and wiki pages from your Tiro workspace."
+}

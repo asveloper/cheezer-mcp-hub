@@ -1,0 +1,15 @@
+{
+  "name": "Mobbin",
+  "description": "Search screenshots of real apps and websites as references for interface design.",
+  "publisher": "Mobbin",
+  "website": "https://mobbin.com/",
+  "repository": "https://github.com/mobbin/skills",
+  "url": "https://api.mobbin.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "aliases": ["mobbin"],
+  "reviewed": true,
+  "known": 3,
+  "stars": 149,
+  "searchText": "Mobbin. Search real-world UI & UX design references for mobile apps, web apps, and websites with Mobbin."
+}

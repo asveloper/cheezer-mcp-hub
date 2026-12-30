@@ -1,0 +1,11 @@
+{
+  "name": "Quizgecko",
+  "description": "Turn your notes into quizzes and flashcards and practise with them in Quizgecko.",
+  "publisher": "Quizgecko",
+  "website": "https://quizgecko.com/",
+  "url": "https://mcp.quizgecko.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

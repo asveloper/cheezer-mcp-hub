@@ -1,0 +1,10 @@
+{
+  "name": "Proxus",
+  "description": "Turn your study notes into tests, flashcards and podcasts with Proxus, a tool in Spanish.",
+  "publisher": "Proxus",
+  "website": "https://proxus.ai/",
+  "url": "https://mcp.proxus.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

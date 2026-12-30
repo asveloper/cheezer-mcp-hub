@@ -1,0 +1,13 @@
+{
+  "name": "VPNDetection",
+  "description": "Check whether an IP address belongs to a VPN, proxy, Tor or hosting company.",
+  "publisher": "VPNDetection",
+  "website": "https://vpndetection.io/",
+  "repository": "https://github.com/vpndetection-io/mcp",
+  "url": "https://mcp.vpndetection.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 1,
+  "searchText": "VPNDetection. VPN, proxy, Tor, hosting and CDN detection for any IP address, from the VPNDetection API."
+}

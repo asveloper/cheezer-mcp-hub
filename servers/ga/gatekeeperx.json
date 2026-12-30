@@ -1,0 +1,10 @@
+{
+  "name": "GatekeeperX",
+  "description": "Work with the checks that stop fraud and money laundering in your payments, in GatekeeperX.",
+  "publisher": "GatekeeperX",
+  "website": "https://gatekeeperx.com/",
+  "url": "https://mcp.gatekeeperx.com/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

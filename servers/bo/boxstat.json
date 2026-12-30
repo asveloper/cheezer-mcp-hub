@@ -1,0 +1,10 @@
+{
+  "name": "BoxStat",
+  "description": "Work with the schedule, teams and registrations your BoxStat account can access. Billing and enrollment changes require your approval.",
+  "publisher": "meadowsrjack-rgb",
+  "repository": "https://github.com/meadowsrjack-rgb/boxstat-gemini",
+  "url": "https://boxstat.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

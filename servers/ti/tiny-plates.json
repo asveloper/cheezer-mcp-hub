@@ -1,0 +1,11 @@
+{
+  "name": "Tiny Plates",
+  "description": "Find recipes for the food you have at home, change the servings and get a shopping list.",
+  "publisher": "Tiny Plates",
+  "website": "https://www.tinyplates.dev/",
+  "url": "https://api.tinyplates.dev/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tiny Plates. Search structured recipes, scale servings, match pantry ingredients, and build shopping lists."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zelta",
+  "description": "See the balance, payments and history of your Zelta wallet for USDC and USDT.",
+  "publisher": "Zelta",
+  "website": "https://finaegis.org/",
+  "repository": "https://github.com/FinAegis/core-banking-prototype-laravel",
+  "url": "https://mcp.zelta.app/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Zelta. Zelta MCP server. Exposes 10 tools for wallet, payment status and transaction data over OAuth 2.1."
+}

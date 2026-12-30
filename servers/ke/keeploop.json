@@ -1,0 +1,13 @@
+{
+  "name": "Keeploop",
+  "description": "Use the mail, calendar, messages and notes on your Mac from a chat. Needs a paid plan or a trial.",
+  "publisher": "Keeploop",
+  "website": "https://keeploop.app/",
+  "repository": "https://github.com/keeploopapp/claude-plugin",
+  "url": "https://mcp.keeploop.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Keeploop. Mail, Calendar, Messages, Notes, Contacts, Slack on your Mac for AI. Remote needs Pro or free trial."
+}

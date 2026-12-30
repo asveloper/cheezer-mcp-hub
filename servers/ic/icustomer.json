@@ -1,0 +1,10 @@
+{
+  "name": "iCustomer",
+  "description": "Decide which customers to reach next and see which campaigns worked in iCustomer.",
+  "publisher": "iCustomer",
+  "website": "https://icustomer.ai/",
+  "url": "https://mcp.icustomer.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

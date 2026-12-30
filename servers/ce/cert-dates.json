@@ -1,0 +1,11 @@
+{
+  "name": "Cert Dates",
+  "description": "Dated publicly-trusted TLS certificate requirements, grouped around one certificate's dates.",
+  "publisher": "joelp22-maker",
+  "website": "https://referencesource.org/connect/",
+  "repository": "https://github.com/joelp22-maker/referencesource-gemini-extension",
+  "url": "https://referencesource.org/mcp/certdates",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

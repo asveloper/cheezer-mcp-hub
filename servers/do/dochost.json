@@ -1,0 +1,11 @@
+{
+  "name": "Dochost",
+  "description": "Publish, list, update and delete shareable Markdown/HTML pages.",
+  "publisher": "zyli5313",
+  "website": "https://dochost.io/",
+  "repository": "https://github.com/zyli5313/dochost-gemini-extension",
+  "url": "https://dochost.io/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

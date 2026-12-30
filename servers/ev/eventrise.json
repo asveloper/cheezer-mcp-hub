@@ -1,0 +1,11 @@
+{
+  "name": "Eventrise",
+  "description": "Create events, sell tickets and check in guests with Eventrise.",
+  "publisher": "Eventrise",
+  "website": "https://eventrise.com/",
+  "url": "https://mcp.eventrise.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Eventrise. Run events on Eventrise: create events, sell tickets, manage attendees, check-in and reports."
+}

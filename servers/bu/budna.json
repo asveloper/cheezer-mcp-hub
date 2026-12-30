@@ -1,0 +1,10 @@
+{
+  "name": "Budna",
+  "description": "Find and compare new and pre-owned items.",
+  "publisher": "budna-marketplace",
+  "repository": "https://github.com/budna-marketplace/plugins",
+  "url": "https://api.budna.se/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

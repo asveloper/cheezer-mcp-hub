@@ -1,0 +1,11 @@
+{
+  "name": "Vapi",
+  "description": "Build, test and look after phone assistants, their calls and their numbers in Vapi.",
+  "publisher": "Vapi",
+  "website": "https://vapi.ai/",
+  "url": "https://mcp.vapi.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

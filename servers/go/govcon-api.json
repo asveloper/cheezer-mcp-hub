@@ -1,0 +1,12 @@
+{
+  "name": "GovCon API",
+  "description": "Search contracts, tenders and suppliers of the US government with GovCon API.",
+  "publisher": "GovCon API",
+  "website": "https://govconapi.com/",
+  "repository": "https://github.com/govconapi/govconapi-mcp",
+  "url": "https://mcp.govconapi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GovCon API. Six tools over US federal procurement: SAM.gov, FPDS awards, entities, subawards, exclusions."
+}

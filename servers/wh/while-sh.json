@@ -1,0 +1,11 @@
+{
+  "name": "while.sh",
+  "description": "The platform that puts everyone's AI to work: access to your software, app hosting, your rules.",
+  "publisher": "while.sh",
+  "website": "https://while.sh/en/",
+  "repository": "https://github.com/while-sh/while",
+  "url": "https://app.while.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

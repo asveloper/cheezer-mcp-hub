@@ -1,0 +1,11 @@
+{
+  "name": "Inductive Bio",
+  "description": "Predict how a drug candidate is absorbed, broken down and tolerated from its structure.",
+  "publisher": "Inductive Bio",
+  "website": "https://inductive.bio/",
+  "url": "https://api.inductive.bio/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

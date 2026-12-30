@@ -1,0 +1,24 @@
+{
+  "name": "Spider",
+  "description": "Get the text of whole websites, search the web and let a browser do steps with Spider.",
+  "publisher": "Spider Cloud",
+  "website": "https://spider.cloud/",
+  "url": "https://mcp.spider.cloud/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Spider API key",
+      "hint": "Get one at spider.cloud/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Spider Cloud. Crawl, scrape, search the web, and automate browsers at scale with anti-bot bypass."
+}

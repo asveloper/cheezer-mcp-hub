@@ -1,0 +1,10 @@
+{
+  "name": "FastGPU",
+  "description": "Compare live GPU rentals, size an open model, price a cluster or plan a Q1 2027 budget for fine-tuning, serving and batch inference. Read-only, no API key.",
+  "publisher": "founden-bot",
+  "repository": "https://github.com/founden-bot/fastgpu-gemini",
+  "url": "https://fastgpu.co/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

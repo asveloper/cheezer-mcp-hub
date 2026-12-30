@@ -1,0 +1,11 @@
+{
+  "name": "Bicycle Blue Book",
+  "description": "See what used bikes are worth and which are for sale at Bicycle Blue Book. It only reads.",
+  "publisher": "Bicycle Blue Book",
+  "website": "https://bicyclebluebook.com/",
+  "url": "https://mcp.bicyclebluebook.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

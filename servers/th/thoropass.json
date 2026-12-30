@@ -1,0 +1,11 @@
+{
+  "name": "Thoropass",
+  "description": "Follow your security audits and the evidence they need in Thoropass.",
+  "publisher": "Thoropass",
+  "website": "https://thoropass.com/",
+  "url": "https://api.thoropass.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

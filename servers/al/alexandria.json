@@ -1,0 +1,141 @@
+{
+  "name": "Alexandria",
+  "description": "Search and read more than 110 public digital libraries: papers, books, court rulings, archives and developer docs.",
+  "publisher": "The 40 Thieves",
+  "repository": "https://github.com/The-40-Thieves/alexandria-mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "openai_api_key",
+      "label": "OpenAI API key",
+      "hint": "Only to have questions answered from the sources. At platform.openai.com/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "OPENAI_API_KEY"
+    },
+    {
+      "id": "core_api_key",
+      "label": "CORE API key",
+      "hint": "For the papers of CORE. At core.ac.uk/services/api.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "CORE_API_KEY"
+    },
+    {
+      "id": "courtlistener_api_key",
+      "label": "CourtListener token",
+      "hint": "For court rulings. At courtlistener.com/profile/tokens.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "COURTLISTENER_API_KEY"
+    },
+    {
+      "id": "europeana_api_key",
+      "label": "Europeana API key",
+      "hint": "At apis.europeana.eu.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "EUROPEANA_API_KEY"
+    },
+    {
+      "id": "dpla_api_key",
+      "label": "DPLA API key",
+      "hint": "For the Digital Public Library of America. At pro.dp.la.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "DPLA_API_KEY"
+    },
+    {
+      "id": "govinfo_api_key",
+      "label": "GovInfo API key",
+      "hint": "For US government documents. At api.data.gov/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GOVINFO_API_KEY"
+    }
+  ],
+  "stars": 3,
+  "excludeTools": ["library_ingest"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@the-40-thieves/alexandria-mcp",
+      "version": "11.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "alexandria-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 119717888
+  },
+  "tools": [
+    {
+      "name": "library_list_sources",
+      "title": "List Available Library Sources",
+      "description": "List all 152 library sources (count computed from the live registry at startup) with descriptions and capabilities.",
+      "readOnly": true
+    },
+    {
+      "name": "library_health_check",
+      "title": "Check Source Health",
+      "description": "Report per-source health: 'ok', 'degraded', 'down', 'key_missing', or 'unknown', merging this process's live error rate and latency with the last off-process probe run. The probe layer reads…",
+      "readOnly": true
+    },
+    {
+      "name": "library_ask",
+      "title": "Natural Language Library Search",
+      "description": "Ask for content in plain English; automatically selects the best sources from all 152 libraries, generates optimized per-source queries, and searches in parallel. Use this as the default entry point…",
+      "readOnly": true
+    },
+    {
+      "name": "library_search",
+      "title": "Search Library Source",
+      "description": "Search a specific library source by name. Use library_ask instead for natural language queries across multiple sources. Sources marked [full text] support library_read and library_ingest. Sources…",
+      "readOnly": true
+    },
+    {
+      "name": "library_read",
+      "title": "Read Full Text or Metadata",
+      "description": "Fetch text from a library source. Full-text sources return cleaned text (truncated at 200k chars). Metadata sources return item details and an external URL.",
+      "readOnly": true
+    },
+    {
+      "name": "library_index",
+      "title": "Preview Chunking (Dry Run)",
+      "description": "Dry run: fetch text, chunk semantically, score OCR quality. No writes. Full-text sources only.",
+      "readOnly": true
+    },
+    {
+      "name": "library_recommend",
+      "title": "Get Similar Papers (Semantic Scholar)",
+      "description": "Get papers similar to a given paper using Semantic Scholar's recommendation engine. Pass a paperId from a semanticscholar search result. Returns up to 500 similar papers.",
+      "readOnly": true
+    },
+    {
+      "name": "library_answer",
+      "title": "Answer With Cited Sources",
+      "description": "Ask a question in plain English and get a synthesized answer with inline [n] citations, fused across sources with reciprocal rank fusion. Use this instead of library_ask when you want a cited answer…",
+      "readOnly": true
+    },
+    {
+      "name": "library_research",
+      "title": "Recursive Cited Research",
+      "description": "Deep research on a topic: outlines 3 to 7 coverage objectives, generates search queries, answers each with library_answer, extracts learnings and follow-up questions, then recurses with half the…",
+      "readOnly": true
+    },
+    {
+      "name": "library_citations",
+      "title": "Get References or Citations (with Bibliography Export)",
+      "description": "List the works a scholarly item cites (direction: \"references\") or the works that cite it (direction: \"citations\"), resolved through OpenAlex's citation graph with OpenCitations as a fallback when…",
+      "readOnly": true
+    }
+  ]
+}

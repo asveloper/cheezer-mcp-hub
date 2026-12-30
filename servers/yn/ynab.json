@@ -1,0 +1,11 @@
+{
+  "name": "YNAB",
+  "description": "See your budget, accounts and spending in YNAB and add to them.",
+  "publisher": "YNAB",
+  "website": "https://ynab.com/",
+  "url": "https://api.ynab.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

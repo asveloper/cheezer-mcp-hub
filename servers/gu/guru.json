@@ -1,0 +1,12 @@
+{
+  "name": "Guru",
+  "description": "Search your company's verified knowledge in Guru, ask questions and update its cards.",
+  "publisher": "Guru",
+  "website": "https://www.getguru.com/",
+  "url": "https://mcp.api.getguru.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Guru Remote MCP Server. Guru MCP Server - Connect AI tools to your Guru knowledge base"
+}

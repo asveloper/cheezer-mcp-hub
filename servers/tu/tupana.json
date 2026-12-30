@@ -1,0 +1,12 @@
+{
+  "name": "Tupana",
+  "description": "Write electronic invoices in Chile and match payments with your bank in Tupana.",
+  "publisher": "Tupana",
+  "website": "https://docs.tupana.ai/",
+  "repository": "https://github.com/tupana-ai/tupana-mcp",
+  "url": "https://mcp.tupana.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tupana. Facturación electrónica chilena (SII), cobranza, conciliación bancaria y reportes de ventas."
+}

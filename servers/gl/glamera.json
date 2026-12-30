@@ -1,0 +1,10 @@
+{
+  "name": "Glamera",
+  "description": "Look up the sales and staff figures of your beauty salon in Glamera. It only reads.",
+  "publisher": "Glamera",
+  "website": "https://glamera.com/",
+  "url": "https://mcp.glamera.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

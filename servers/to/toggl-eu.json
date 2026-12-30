@@ -1,0 +1,12 @@
+{
+  "name": "Toggl EU",
+  "description": "Track time and work with tasks and projects in Toggl, for accounts with their data in the EU.",
+  "publisher": "Toggl",
+  "website": "https://docs.toggl.com/",
+  "url": "https://focus.eu.toggl.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Toggl. Toggl 2.0 MCP server for tasks, projects, time entries, and workspace operations.. project management, to-do lists, todo"
+}

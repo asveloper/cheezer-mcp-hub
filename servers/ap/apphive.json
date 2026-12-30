@@ -1,0 +1,10 @@
+{
+  "name": "Apphive",
+  "description": "See the SMS messages you sent to phones in Sierra Leone with Apphive. It only reads.",
+  "publisher": "Apphive",
+  "website": "https://apphivesl.com/",
+  "url": "https://mcp.apphivesl.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

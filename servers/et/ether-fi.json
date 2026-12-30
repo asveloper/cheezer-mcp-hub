@@ -1,0 +1,11 @@
+{
+  "name": "ether.fi",
+  "description": "See your balances, payments and card at ether.fi. It only reads.",
+  "publisher": "ether.fi",
+  "website": "https://ether.fi/",
+  "url": "https://mcp.ether.fi/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

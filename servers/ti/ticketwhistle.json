@@ -1,0 +1,11 @@
+{
+  "name": "TicketWhistle",
+  "description": "See when tickets for Spanish LaLiga matches go on sale and get an email the day before.",
+  "publisher": "TicketWhistle",
+  "website": "https://ticketwhistle.com/en/legal/developers.html",
+  "url": "https://ticketwhistle.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TicketWhistle: LaLiga ticket sale dates. When tickets for the 20 LaLiga clubs go on sale, read from official club sites, with source links."
+}

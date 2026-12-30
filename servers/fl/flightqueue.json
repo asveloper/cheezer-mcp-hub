@@ -1,0 +1,11 @@
+{
+  "name": "FlightQueue",
+  "description": "Airport security wait times, forecasts, FAA delays, EES border queues and baggage stats.",
+  "publisher": "FlightQueue",
+  "website": "https://mcp.flightqueue.com/",
+  "repository": "https://github.com/Flight-Queue/mcp",
+  "url": "https://mcp.flightqueue.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

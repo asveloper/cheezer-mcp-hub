@@ -1,0 +1,11 @@
+{
+  "name": "Mirage",
+  "description": "Open, change and export video projects with captions and effects in Mirage.",
+  "publisher": "Mirage",
+  "website": "https://mirage.app/",
+  "url": "https://mcp.mirage.app/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

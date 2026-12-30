@@ -1,0 +1,11 @@
+{
+  "name": "Intuit Developer",
+  "description": "Build and test integrations with the QuickBooks and other Intuit APIs.",
+  "publisher": "Intuit",
+  "website": "https://developer.intuit.com/",
+  "url": "https://ai-inc-developer.intuit.com/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

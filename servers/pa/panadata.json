@@ -1,0 +1,11 @@
+{
+  "name": "Panadata",
+  "description": "Look up companies in the public registers of Panama.",
+  "publisher": "Panadata",
+  "website": "https://www.panadata.net/",
+  "url": "https://mcp.panadata.net/public/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Panadata. Look up companies in Panama's public registries by name or RUC. Ecuador in beta."
+}

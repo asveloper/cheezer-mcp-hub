@@ -1,0 +1,22 @@
+{
+  "name": "Cbonds",
+  "description": "Look up bonds, their prices and issuers around the world in Cbonds.",
+  "publisher": "Cbonds",
+  "website": "https://cbonds.com/",
+  "url": "https://mcp.cbonds.com/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Cbonds API key",
+      "hint": "In Cbonds under Personal Profile, API-key. Your company needs an API agreement with Cbonds.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

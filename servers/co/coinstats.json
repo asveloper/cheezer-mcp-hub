@@ -1,0 +1,11 @@
+{
+  "name": "CoinStats",
+  "description": "See the coins in all your wallets and exchange accounts together in CoinStats.",
+  "publisher": "CoinStats",
+  "website": "https://coinstats.app/",
+  "url": "https://mcp.coinstats.app/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

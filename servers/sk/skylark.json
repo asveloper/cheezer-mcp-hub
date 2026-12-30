@@ -1,0 +1,12 @@
+{
+  "name": "Skylark",
+  "description": "Find luxury hotels at member prices with Skylark, book them and look up your bookings.",
+  "publisher": "Skylark",
+  "website": "https://skylark.com/",
+  "url": "https://mcp.skylark.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

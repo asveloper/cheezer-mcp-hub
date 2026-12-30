@@ -1,0 +1,10 @@
+{
+  "name": "LinkLane",
+  "description": "Get prices for freight in the U.S. and Canada, book it and follow your shipments with LinkLane.",
+  "publisher": "LinkLane",
+  "website": "https://linklane.ai/",
+  "url": "https://mcp.linklane.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

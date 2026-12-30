@@ -1,0 +1,11 @@
+{
+  "name": "B2Bware",
+  "description": "See the products, orders and customers of your trade portal in B2Bware.",
+  "publisher": "B2Bware",
+  "website": "https://b2bware.com/",
+  "url": "https://mcp.b2bware.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "B2Bware MCP server — access products, orders and customers from Cursor, Claude, Windsurf and more."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Clutch",
+  "description": "Find agencies and service companies, read client reviews and ask for quotes on Clutch.",
+  "publisher": "Clutch",
+  "website": "https://clutch.co/",
+  "url": "https://bot.clutch.co/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Clutch.co. Trusted B2B service providers with verified client reviews"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Pocket Alert",
+  "description": "Send notifications to your iPhone or Android phone and look back at them with Pocket Alert.",
+  "publisher": "Pocket Alert",
+  "website": "https://pocketalert.app/",
+  "url": "https://mcp.pocketalert.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

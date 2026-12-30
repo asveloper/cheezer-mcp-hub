@@ -1,0 +1,12 @@
+{
+  "name": "FLUX",
+  "description": "Make, edit and vary images with Black Forest Labs' own FLUX models.",
+  "publisher": "Black Forest Labs",
+  "website": "https://docs.bfl.ai/",
+  "url": "https://mcp.bfl.ai",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "FLUX. Official FLUX MCP server. Generate, edit, vary, and browse images from Black Forest Labs."
+}

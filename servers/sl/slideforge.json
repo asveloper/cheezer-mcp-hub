@@ -1,0 +1,12 @@
+{
+  "name": "SlideForge",
+  "description": "Get PowerPoint slides in your company's look that you can go on editing, from over 200 layouts.",
+  "publisher": "SlideForge",
+  "website": "https://slideforge.dev/",
+  "repository": "https://github.com/smartdatabrokers/slideforge-mcp",
+  "url": "https://api.slideforge.dev/mcp/",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SlideForge. Deterministic, fully editable PowerPoint from typed slide intents. 200+ layouts, brand templates."
+}

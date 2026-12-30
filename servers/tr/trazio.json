@@ -1,0 +1,11 @@
+{
+  "name": "Trazio",
+  "description": "Ask your AI assistant about your logs, traces, security events, robot runs and video. Read-only.",
+  "publisher": "cerebrixos-org",
+  "website": "https://trazio.cerebrixos.com/",
+  "repository": "https://github.com/cerebrixos-org/brand-mcp-servers",
+  "url": "https://trazio.cerebrixos.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

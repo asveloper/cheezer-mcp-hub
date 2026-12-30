@@ -1,0 +1,24 @@
+{
+  "name": "Neon",
+  "description": "Create and manage Postgres databases, branches and queries on Neon.",
+  "publisher": "Neon",
+  "website": "https://neon.com/",
+  "url": "https://mcp.neon.tech/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Neon API key",
+      "hint": "In the Neon Console under Account settings, API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Neon. Official Neon MCP server for managing Neon projects and Lakebase Postgres databases."
+}

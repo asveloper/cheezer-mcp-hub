@@ -1,0 +1,11 @@
+{
+  "name": "Hyperresearch Answers",
+  "description": "One question, one checked answer: quote-verified answers from the web and ~45 structured sources.",
+  "publisher": "jordan-gibbs",
+  "website": "https://hyperresearch.ai/answers",
+  "repository": "https://github.com/jordan-gibbs/hyperresearch-answers",
+  "url": "https://answers.hyperresearch.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 1
+}

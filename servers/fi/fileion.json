@@ -1,0 +1,23 @@
+{
+  "name": "Fileion",
+  "description": "Find the official download of programs with versions and file hashes.",
+  "publisher": "Fileion",
+  "website": "https://fileion.com/",
+  "url": "https://mcp.fileion.com",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Fileion API key",
+      "hint": "Fileion API key as a token (higher limits).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Fileion. Read-only software directory: official sources, SHA-256 hashes, versions, formats, install commands."
+}

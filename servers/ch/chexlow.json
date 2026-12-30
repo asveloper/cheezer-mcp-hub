@@ -1,0 +1,11 @@
+{
+  "name": "Chexlow",
+  "description": "Compare live prices of fashion, beauty and sports products across shops on Chexlow.",
+  "publisher": "Chexlow",
+  "website": "https://chexlow.com/developers",
+  "url": "https://chexlow.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Chexlow Public Catalog. Search fashion, beauty, and sports products and compare live store prices across retailers."
+}

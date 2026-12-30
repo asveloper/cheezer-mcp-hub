@@ -1,0 +1,11 @@
+{
+  "name": "Ads Lighthouse",
+  "description": "See who else advertises when people search for your brand on Google and Bing.",
+  "publisher": "Ads Lighthouse",
+  "website": "https://adslighthouse.com/",
+  "url": "https://adslighthouse.com/api/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ads Lighthouse MCP. Access saved Google and Bing brand-search ad observations and reports through Ads Lighthouse."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "More Good Reviews",
+  "description": "Ask customers for a review and see what they wrote about you, in More Good Reviews.",
+  "publisher": "More Good Reviews",
+  "website": "https://moregoodreviews.com/",
+  "url": "https://api.moregoodreviews.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "More Good Reviews. Manage customers, reviews, requests, and reputation for one More Good Reviews project."
+}

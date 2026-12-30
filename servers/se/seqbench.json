@@ -1,0 +1,11 @@
+{
+  "name": "SeqBench",
+  "description": "Work with DNA, RNA and protein sequences: design primers, plan cloning and compare them.",
+  "publisher": "SeqBench",
+  "website": "https://seqbench.com/",
+  "url": "https://seqbench.com/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Hosted DNA/RNA/protein tools: primers, oligos, PCR, cloning, CRISPR, alignment, batch & pipelines."
+}

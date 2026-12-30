@@ -1,0 +1,12 @@
+{
+  "name": "Artsdata",
+  "description": "Look up events, artists and venues in Canada in Artsdata. It only reads.",
+  "publisher": "Artsdata",
+  "website": "https://artsdata.ca/",
+  "repository": "https://github.com/culturecreates/artsdata-mcp-server",
+  "url": "https://mcp.artsdata.ca/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Artsdata. Search Artsdata for authoritative data on Canadian events, artists, organizations, and places."
+}

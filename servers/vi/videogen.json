@@ -1,0 +1,13 @@
+{
+  "name": "VideoGen",
+  "description": "Make a video from a text, with voice, music and a presenter, and edit it in VideoGen.",
+  "publisher": "VideoGen",
+  "website": "https://videogen.io/",
+  "repository": "https://github.com/video-gen/videogen-mcp",
+  "url": "https://mcp.videogen.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "VideoGen. Create and edit videos, images, voiceovers, music, and avatars with the VideoGen API."
+}

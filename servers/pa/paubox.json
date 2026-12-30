@@ -1,0 +1,10 @@
+{
+  "name": "Paubox",
+  "description": "HIPAA compliant, HITRUST r2 certified email: send encrypted email, receive inbound mail, run secure intake forms, and follow healthcare email best practices.",
+  "publisher": "Paubox",
+  "repository": "https://github.com/Paubox/paubox-skills",
+  "url": "https://mcp.paubox.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Exty",
+  "description": "Find medicines with your health insurance and have them sent home in Argentina with Exty.",
+  "publisher": "Exty",
+  "website": "https://exty.ai/",
+  "url": "https://mcp.exty.ai/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

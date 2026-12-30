@@ -1,0 +1,10 @@
+{
+  "name": "JobUnlocked",
+  "description": "Find jobs on the websites of companies before the big job sites show them, with JobUnlocked.",
+  "publisher": "JobUnlocked",
+  "website": "https://jobunlocked.com/",
+  "url": "https://mcp.jobunlocked.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

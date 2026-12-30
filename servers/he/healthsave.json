@@ -1,0 +1,101 @@
+{
+  "name": "HealthSave",
+  "description": "Ask about the Apple Health data on your own HealthSave server: sleep, activity, workouts and lab results.",
+  "publisher": "umutkeltek",
+  "repository": "https://github.com/umutkeltek/healthsave-observatory",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "healthsave_url",
+      "label": "Address of your HealthSave",
+      "hint": "Such as https://health.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "HEALTHSAVE_URL"
+    },
+    {
+      "id": "healthsave_api_key",
+      "label": "HealthSave read key",
+      "hint": "On your server, ./healthsave mcp key prints it. Never the admin key.",
+      "secret": true,
+      "in": "env",
+      "variable": "HEALTHSAVE_API_KEY"
+    }
+  ],
+  "stars": 118,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "umutkeltek/healthsave-observatory",
+      "commit": "58c51cc89f08b8d36d56d53cd1945d186d5d92df",
+      "before": "2026-12-30T00:00:00.000Z",
+      "folder": "packages/mcp",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "healthsave-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 72302592
+  },
+  "tools": [
+    {
+      "name": "observatory_overview",
+      "title": "Observatory overview",
+      "description": "What this health record holds: kinds of data with days recorded, devices, last reading and last sync, and what this key may read.",
+      "readOnly": true
+    },
+    {
+      "name": "today_vs_usual",
+      "title": "Today against your usual",
+      "description": "Today's readings (resting heart rate, HRV as SDNN and, when recorded, RMSSD as a separate value, respiratory rate, blood oxygen, wrist temperature, weight), today's activity so far and last night's…",
+      "readOnly": true
+    },
+    {
+      "name": "sleep_summary",
+      "title": "Sleep",
+      "description": "Nights over a period: hours asleep, bedtime, wake time, stages, nights without data, and monthly rows for long periods. Use period='this_year' for 'how did I sleep this year'.",
+      "readOnly": true
+    },
+    {
+      "name": "activity_summary",
+      "title": "Activity",
+      "description": "Daily steps, active energy, exercise minutes and walking/running distance over a period: per-day averages, totals, best day, monthly rows for long periods.",
+      "readOnly": true
+    },
+    {
+      "name": "workouts",
+      "title": "Workouts",
+      "description": "One record per workout: start and end in the time zone it was recorded in, activity type, duration, active energy, distance, elevation gain, average and highest heart rate, and the source that…",
+      "readOnly": true
+    },
+    {
+      "name": "metric_trend",
+      "title": "One metric over time",
+      "description": "One kind of data over a period, one value per day (or per month for long periods). Readings use one source. Activity totals can change source by day. metric_id is a canonical id such as…",
+      "readOnly": true
+    },
+    {
+      "name": "findings",
+      "title": "Findings",
+      "description": "Findings from the Observatory's statistical engine (anomalies, trends, recovery, correlations), newest first. kind filters by finding type, for example 'anomaly' or 'recovery_score'. At most 25.",
+      "readOnly": true
+    },
+    {
+      "name": "lab_results",
+      "title": "Blood test results",
+      "description": "Imported blood test results: each marker's latest result against its own lab's reference range, and the change from the previous result. Pass a LOINC code (for example 2276-4 for ferritin) for one…",
+      "readOnly": true
+    },
+    {
+      "name": "year_in_health",
+      "title": "Year in Health",
+      "description": "One calendar year of the record: days with data per month, every gap, kinds of data, devices that started or stopped, and headline numbers per source.",
+      "readOnly": true
+    }
+  ]
+}

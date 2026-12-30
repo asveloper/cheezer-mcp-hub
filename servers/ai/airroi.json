@@ -1,0 +1,24 @@
+{
+  "name": "AirROI",
+  "description": "Look up occupancy, revenue and prices of Airbnb rentals in any market.",
+  "publisher": "AirROI",
+  "website": "https://www.airroi.com/",
+  "repository": "https://github.com/airroi/airroi-mcp",
+  "url": "https://mcp.airroi.com",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AirROI API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "AirROI Airbnb MCP Server. Airbnb MCP server for short-term rental data: occupancy, ADR, RevPAR, revenue, comps, live rates"
+}

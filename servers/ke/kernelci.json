@@ -1,0 +1,10 @@
+{
+  "name": "KernelCI",
+  "description": "Look up how builds and tests of the Linux kernel went at KernelCI. It only reads.",
+  "publisher": "KernelCI Foundation",
+  "website": "https://kernelci.org/",
+  "url": "https://mcp.kernelci.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

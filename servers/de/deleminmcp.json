@@ -1,0 +1,11 @@
+{
+  "name": "deleminMCP",
+  "description": "Official data on Danish companies: CVR, annual reports, owners, capital, notices and properties.",
+  "publisher": "delemin-dk",
+  "website": "https://delemin.com/",
+  "repository": "https://github.com/delemin-dk/gemini-cli-extension",
+  "url": "https://delemin.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

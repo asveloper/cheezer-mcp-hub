@@ -1,0 +1,11 @@
+{
+  "name": "BoxAudit",
+  "description": "Work out which box size makes a parcel with USPS, UPS or FedEx cheaper.",
+  "publisher": "BoxAudit",
+  "website": "https://getboxaudit.com/",
+  "url": "https://getboxaudit.com/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BoxAudit — USPS Cubic & DIM-139 Shipping Box Optimizer. USPS Notice 123 Commercial Cubic, outer-wall tier-bump & UPS/FedEx DIM-139 box leak calculator."
+}

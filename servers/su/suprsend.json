@@ -1,0 +1,13 @@
+{
+  "name": "SuprSend",
+  "description": "Look after the messages your app sends to its users by email, SMS and push in SuprSend.",
+  "publisher": "SuprSend",
+  "website": "https://www.suprsend.com/",
+  "repository": "https://github.com/suprsend/mcp",
+  "url": "https://mcp.suprsend.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SuprSend. Hosted SuprSend MCP server: users, lists, workflows, templates, and notification data."
+}

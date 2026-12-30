@@ -1,0 +1,11 @@
+{
+  "name": "Bipa Business",
+  "description": "Bipa Business cash flow, collections, payment requests and permissioned treasury actions.",
+  "publisher": "bipa-app",
+  "website": "https://agents.bipa.app/docs/business",
+  "repository": "https://github.com/bipa-app/bipa-business-plugin",
+  "url": "https://mcp.bipa.app/business/connector/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

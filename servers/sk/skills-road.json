@@ -1,0 +1,11 @@
+{
+  "name": "Skills Road",
+  "description": "Keep a library of agent skills you can take to any app.",
+  "publisher": "Skills Road",
+  "website": "https://skillsroad.app/",
+  "repository": "https://github.com/skillsroad/skillsroad-mcp",
+  "url": "https://skillsroad.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

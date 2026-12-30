@@ -1,0 +1,11 @@
+{
+  "name": "Whiteboard Animation",
+  "description": "Turn any picture into a hand-drawn whiteboard animation video.",
+  "publisher": "celados",
+  "website": "https://whiteboardanimation.ai/",
+  "repository": "https://github.com/celados/whiteboard-animation-mcp",
+  "url": "https://mcp.whiteboardanimation.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

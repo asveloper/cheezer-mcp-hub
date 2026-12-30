@@ -1,0 +1,11 @@
+{
+  "name": "SiPhox Health",
+  "description": "Ask about the results of your blood tests from the home kits of SiPhox Health.",
+  "publisher": "SiPhox Health",
+  "website": "https://siphoxhealth.com/",
+  "url": "https://mcp.siphoxhealth.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

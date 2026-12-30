@@ -1,0 +1,12 @@
+{
+  "name": "Lingo.dev",
+  "description": "Translate the texts of your app into other languages with Lingo.dev.",
+  "publisher": "Lingo.dev",
+  "website": "https://lingo.dev/",
+  "url": "https://mcp.lingo.dev/main",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Lingo.dev MCP Server - World-class i18n implementation with ICU MessageFormat."
+}

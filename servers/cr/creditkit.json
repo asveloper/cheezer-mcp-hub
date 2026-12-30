@@ -1,0 +1,11 @@
+{
+  "name": "CreditKit",
+  "description": "Set up credits, a paywall and Stripe checkout (Test Mode, OAuth sign-in).",
+  "publisher": "CreditKit",
+  "website": "https://creditkit.dev/",
+  "repository": "https://github.com/creditkit-dev/gemini-cli-creditkit",
+  "url": "https://mcp.creditkit.dev",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

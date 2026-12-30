@@ -1,0 +1,12 @@
+{
+  "name": "Lviv Public Transport",
+  "description": "Plan trips by public transport in Lviv, Ukraine, and see live arrivals and detours.",
+  "publisher": "Lviv Public Transport",
+  "website": "https://lad.lviv.ua/",
+  "repository": "https://github.com/vbhjckfd/timetable-api-node",
+  "url": "https://api.lad.lviv.ua/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Lviv Public Transport. Lviv public transport MCP: stops, timetables, routes, and live vehicle positions. No API key."
+}

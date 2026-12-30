@@ -1,0 +1,13 @@
+{
+  "name": "aNotepad",
+  "description": "Read, search, write and sort the notes in your aNotepad.",
+  "publisher": "aNotepad",
+  "website": "https://anotepad.com/",
+  "repository": "https://github.com/vannet/anotepad-mcp",
+  "url": "https://api.anotepad.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "aNotepad. AI access to your aNotepad online notes: read, search, write, and organize via 22 tools."
+}

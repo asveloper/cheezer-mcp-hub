@@ -1,0 +1,11 @@
+{
+  "name": "NukeBG",
+  "description": "Remove image backgrounds, remove objects and upscale images. Transparent PNG or Amazon-ready white.",
+  "publisher": "NukeBG",
+  "website": "https://nukebg.com/",
+  "repository": "https://github.com/nukebg/nukebg-mcp",
+  "url": "https://api.nukebg.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

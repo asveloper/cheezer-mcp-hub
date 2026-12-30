@@ -1,0 +1,11 @@
+{
+  "name": "Cap",
+  "description": "Manage your Cap recordings: search, transcripts, comments, folders, sharing and uploads.",
+  "publisher": "CapSoftware",
+  "website": "https://cap.so/agents",
+  "repository": "https://github.com/CapSoftware/cap-plugins",
+  "url": "https://cap.so/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

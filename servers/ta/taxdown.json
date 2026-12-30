@@ -1,0 +1,11 @@
+{
+  "name": "TaxDown",
+  "description": "Look up your income tax return and other tax matters in Spain in TaxDown.",
+  "publisher": "TaxDown",
+  "website": "https://taxdown.es/",
+  "url": "https://mcp.taxdown.es/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BootForm",
+  "description": "Make forms for your website and get what people send by email, Discord or Slack, with BootForm.",
+  "publisher": "BootForm",
+  "website": "https://bootform.com/",
+  "url": "https://mcp.bootform.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BootForm. Form backend for static sites: create forms, route submissions to email, Discord, Slack or webhooks."
+}

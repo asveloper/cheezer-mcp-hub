@@ -1,0 +1,10 @@
+{
+  "name": "Land Insights",
+  "description": "Look up land in the U.S. that is worth buying in Land Insights.",
+  "publisher": "Land Insights",
+  "website": "https://landinsights.co/",
+  "url": "https://mcp.landinsights.co/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

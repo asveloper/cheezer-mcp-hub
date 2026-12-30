@@ -1,0 +1,25 @@
+{
+  "name": "Keploy",
+  "description": "Make and run API tests from OpenAPI, curl, Postman or real traffic.",
+  "publisher": "Keploy",
+  "website": "https://keploy.io/docs/running-keploy/agent-test-generation/",
+  "repository": "https://github.com/keploy/keploy",
+  "url": "https://api.keploy.io/client/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Keploy API key",
+      "hint": "Keploy API key as a token.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Keploy. End-to-end API testing — generate and run tests from OpenAPI, curl, Postman, or real user traffic."
+}

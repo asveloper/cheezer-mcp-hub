@@ -1,0 +1,13 @@
+{
+  "name": "Avo",
+  "description": "Define, review and look up your product's analytics events in Avo.",
+  "publisher": "Avo",
+  "website": "https://www.avo.app/",
+  "repository": "https://github.com/avohq/avo-mcp",
+  "url": "https://mcp.avo.app/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Avo. Define, ship & query your analytics tracking from one source of truth, trusted by humans and agents."
+}

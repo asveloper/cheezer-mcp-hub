@@ -1,0 +1,11 @@
+{
+  "name": "Foodnoms",
+  "description": "Keep track of your meals and what is in them with the app Foodnoms.",
+  "publisher": "Foodnoms",
+  "website": "https://foodnoms.com/",
+  "url": "https://mcp.foodnoms.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

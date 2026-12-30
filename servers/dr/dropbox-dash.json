@@ -1,0 +1,11 @@
+{
+  "name": "Dropbox Dash",
+  "description": "Search the files, messages and work apps you connected to Dropbox Dash.",
+  "publisher": "Dropbox",
+  "website": "https://www.dash.dropbox.com/",
+  "url": "https://mcp.dropbox.com/dash",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

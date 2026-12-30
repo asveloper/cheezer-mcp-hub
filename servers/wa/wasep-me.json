@@ -1,0 +1,22 @@
+{
+  "name": "wasep.me",
+  "description": "Look after the goods, stock and orders of your online shop at wasep.me.",
+  "publisher": "wasep.me",
+  "website": "https://wasep.me/",
+  "url": "https://mcp.wasep.me/",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "partner_token",
+      "label": "wasep.me partner token",
+      "hint": "The token of your wasep.me shop for the Partner API. It starts with wasep_live_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

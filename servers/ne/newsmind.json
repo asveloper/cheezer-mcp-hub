@@ -1,0 +1,11 @@
+{
+  "name": "Newsmind",
+  "description": "Read and search your RSS feeds and follow topics across them. Needs a paid plan.",
+  "publisher": "Newsmind",
+  "website": "https://newsmind.app/",
+  "url": "https://newsmind.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Newsmind. Read, search and track your RSS feeds: semantic search, story clustering, watches, OPML import."
+}

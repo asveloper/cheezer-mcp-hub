@@ -1,0 +1,23 @@
+{
+  "name": "ObjectsGrid",
+  "description": "Store, query and change business objects (products, orders, bookings, people) on ObjectsGrid.",
+  "publisher": "ObjectsGrid",
+  "website": "https://objectsgrid.com/docs/guides/connect-an-ai-agent/",
+  "repository": "https://github.com/objectsgrid/objectsgrid-mcp",
+  "url": "https://mcp.objectsgrid.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "objectsgrid_api_key",
+      "label": "API key",
+      "hint": "An ObjectsGrid API key: the user key, or a service account's. Without one, only list_types, describe_type, create_organization_account and lookup_reference_data work.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Uptimely",
+  "description": "Uptime monitoring: monitors, incidents, alerts, maintenance, on-call, status pages and telemetry.",
+  "publisher": "DevinoSolutions",
+  "website": "https://getuptimely.com/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.getuptimely.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

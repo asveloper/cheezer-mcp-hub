@@ -1,0 +1,11 @@
+{
+  "name": "ListAlpha",
+  "description": "Keep track of the companies, contacts and deals of your investment fund in ListAlpha.",
+  "publisher": "ListAlpha",
+  "website": "https://listalpha.com/",
+  "url": "https://mcp.listalpha.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CRM"
+}

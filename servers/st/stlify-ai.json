@@ -1,0 +1,11 @@
+{
+  "name": "Stlify AI",
+  "description": "Turn a photo or a few words into a 3D model you can print, or search ready ones.",
+  "publisher": "Stlify AI",
+  "website": "https://stlify.ai/",
+  "url": "https://stlify.ai/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Stlify AI. Turn a photo or a short text into a 3D printable STL model and search ready-made STL files."
+}

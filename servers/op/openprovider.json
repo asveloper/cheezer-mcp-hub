@@ -1,0 +1,11 @@
+{
+  "name": "Openprovider",
+  "description": "Look after domains, certificates and DNS for your clients at Openprovider.",
+  "publisher": "Openprovider",
+  "website": "https://openprovider.com/",
+  "url": "https://mcp.openprovider.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

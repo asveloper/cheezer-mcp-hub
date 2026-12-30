@@ -1,0 +1,10 @@
+{
+  "name": "BidDeed",
+  "description": "Look up court sales of homes and tax deeds in all 67 counties of Florida with BidDeed.",
+  "publisher": "BidDeed.AI",
+  "website": "https://biddeed.ai/",
+  "url": "https://mcp.biddeed.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

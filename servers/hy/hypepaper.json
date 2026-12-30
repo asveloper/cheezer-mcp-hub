@@ -1,0 +1,10 @@
+{
+  "name": "Hypepaper",
+  "description": "Find the strongest recent AI and computer science research papers on a problem, from arXiv and the major conferences, with links to every source.",
+  "publisher": "ca1773130n",
+  "repository": "https://github.com/ca1773130n/hypepaper-plugin",
+  "url": "https://api.hypepaper.app/api/v1/mcp/oauth",
+  "category": "science",
+  "signIn": ["oauth"],
+  "stars": 0
+}

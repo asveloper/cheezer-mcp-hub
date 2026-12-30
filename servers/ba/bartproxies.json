@@ -1,0 +1,24 @@
+{
+  "name": "BartProxies",
+  "description": "Buy and manage residential and mobile proxies and servers at BartProxies.",
+  "publisher": "BartProxies",
+  "website": "https://bartproxies.com/",
+  "repository": "https://github.com/Bartproxies/mcp",
+  "url": "https://bartproxies.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BartProxies API key",
+      "hint": "Retail Agent API key from bartproxies.com/dashboard/developers ($0 min deposit).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "BartProxies. Tier-1 ISP, IPv6, residential & mobile proxies, OS fingerprints, and VPS/bare-metal servers."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DokladBot",
+  "description": "Czech accounting for freelancers: invoices, VAT, tax deadlines, bank and data box.",
+  "publisher": "OndrejKnedla",
+  "website": "https://dokladbot.cz/funkce/ai-asistent",
+  "repository": "https://github.com/OndrejKnedla/dokladbot-gemini-extension",
+  "url": "https://dokladbot.cz/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

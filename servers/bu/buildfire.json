@@ -1,0 +1,11 @@
+{
+  "name": "BuildFire",
+  "description": "Build and run the mobile app of your company in BuildFire.",
+  "publisher": "BuildFire",
+  "website": "https://buildfire.com/",
+  "url": "https://mcp.buildfire.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

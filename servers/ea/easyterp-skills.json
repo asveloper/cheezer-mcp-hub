@@ -1,0 +1,10 @@
+{
+  "name": "Easyterp Skills",
+  "description": "Find and request UK sign language (BSL) interpreters and other communication support professionals.",
+  "publisher": "fomson",
+  "repository": "https://github.com/fomson/easyterp-skills",
+  "url": "https://api.easyterp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

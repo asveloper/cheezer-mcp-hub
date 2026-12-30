@@ -1,0 +1,11 @@
+{
+  "name": "Cubrik",
+  "description": "AI trading agents, backtests, portfolio, Analytics and your brokers, with OAuth sign-in.",
+  "publisher": "Cubrik",
+  "website": "https://cubrik.ai/",
+  "repository": "https://github.com/cubrikinc/cubrik-mcp",
+  "url": "https://mcp.cubrik.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 4
+}

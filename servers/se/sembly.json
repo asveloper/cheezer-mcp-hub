@@ -1,0 +1,22 @@
+{
+  "name": "Sembly",
+  "description": "Look up your meetings, their summaries and tasks in Sembly. It only reads.",
+  "publisher": "Sembly AI",
+  "website": "https://sembly.ai/",
+  "url": "https://mcp.sembly.ai/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Sembly MCP token",
+      "hint": "In your Sembly settings, on a Pro, Max or Enterprise plan. An admin has to allow MCP first under Settings, Notes, Automations.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

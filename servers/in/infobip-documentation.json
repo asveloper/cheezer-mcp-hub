@@ -1,0 +1,12 @@
+{
+  "name": "Infobip Documentation",
+  "description": "Search Infobip's documentation for text, WhatsApp, email and voice messaging.",
+  "publisher": "Infobip",
+  "website": "https://infobip.com/",
+  "url": "https://mcp.infobip.com/search",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Infobip MCP server for omnichannel communication and messaging. SMS, RCS, WhatsApp, Viber and more."
+}

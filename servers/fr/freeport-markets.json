@@ -1,0 +1,10 @@
+{
+  "name": "Freeport Markets",
+  "description": "Trade options and perpetual futures on shares, crypto, gold and oil at Freeport Markets.",
+  "publisher": "Freeport Markets",
+  "website": "https://freeportmarkets.com/",
+  "url": "https://mcp.freeportmarkets.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

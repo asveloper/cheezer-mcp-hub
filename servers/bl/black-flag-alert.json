@@ -1,0 +1,12 @@
+{
+  "name": "Black Flag Alert",
+  "description": "Check the credit risk of companies in England and Wales: court debts, charges, accounts.",
+  "publisher": "Black Flag Alert",
+  "website": "https://blackflagalert.com/developers",
+  "repository": "https://github.com/lorquaid/black-flag-alert-mcp",
+  "url": "https://blackflagalert.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Black Flag Alert. UK company credit risk for England & Wales: R-Score, CCJs, charges, financials. 5.1M companies."
+}

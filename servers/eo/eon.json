@@ -1,0 +1,11 @@
+{
+  "name": "Eon",
+  "description": "See the backups of your company's cloud data and what is in them, in Eon.",
+  "publisher": "Eon",
+  "website": "https://eon.io/",
+  "url": "https://mcp.eon.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

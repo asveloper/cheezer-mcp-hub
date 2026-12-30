@@ -1,0 +1,10 @@
+{
+  "name": "APIFreaks",
+  "description": "Look up domains, IP addresses, currencies and more with one account at APIFreaks.",
+  "publisher": "APIFreaks",
+  "website": "https://apifreaks.com/",
+  "url": "https://mcp.apifreaks.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

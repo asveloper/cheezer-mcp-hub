@@ -1,0 +1,11 @@
+{
+  "name": "Mem.Center",
+  "description": "Read-only memory search and task context. Requires a Mem.Center Pro account.",
+  "publisher": "txianlian",
+  "website": "https://mem.center/",
+  "repository": "https://github.com/txianlian/mem-center-integrations",
+  "url": "https://mem.center/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

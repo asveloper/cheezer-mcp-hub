@@ -1,0 +1,47 @@
+{
+  "name": "MentionScope",
+  "description": "See whether AI crawlers can read a site, how quotable its pages are and which questions buyers ask.",
+  "publisher": "Esspry",
+  "repository": "https://github.com/Esspry-LLC/mentionscope",
+  "category": "marketing",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["visibility_start", "visibility_status", "visibility_report", "compare", "estimate", "fix"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Esspry-LLC/mentionscope",
+      "commit": "f5eae029e942f8a164e63ebacc35edb41b9a33f7",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "mentionscope",
+    "args": ["mcp"],
+    "env": {},
+    "lives": true,
+    "bytes": 1380352
+  },
+  "tools": [
+    {
+      "name": "scan",
+      "title": "Scan a site for AI-crawler readiness",
+      "description": "Check whether AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others) can read a site: robots.txt rules, bot walls, JavaScript-only pages, llms.txt, JSON-LD. Sends three GET…",
+      "readOnly": true
+    },
+    {
+      "name": "pages",
+      "title": "Audit how citable a site's pages are",
+      "description": "Read up to limit pages of a site (found through its sitemap) and score each 0-100 on how easy it is for an AI answer to quote: direct opening answer, question headings, sources, dates, authorship…",
+      "readOnly": true
+    },
+    {
+      "name": "questions",
+      "title": "Build buyer questions",
+      "description": "Expand services x places x intents into the plain questions buyers type into AI assistants, in English or Turkish. Optional brand, competitor, problem and audience inputs add review, comparison…",
+      "readOnly": true
+    }
+  ]
+}

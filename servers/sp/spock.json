@@ -1,0 +1,10 @@
+{
+  "name": "Spock",
+  "description": "Check your power and gas bills and see how much you use with Spock, in Spain.",
+  "publisher": "Spock",
+  "website": "https://spock.es/",
+  "url": "https://mcp.spock.es/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

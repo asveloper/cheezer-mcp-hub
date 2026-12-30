@@ -1,0 +1,11 @@
+{
+  "name": "99tests",
+  "description": "Order human-run real-device app tests from your coding agent; verified bugs return as fix prompts.",
+  "publisher": "99tests",
+  "website": "https://99tests.com/",
+  "repository": "https://github.com/99tests/mcp-server",
+  "url": "https://99tests.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1
+}

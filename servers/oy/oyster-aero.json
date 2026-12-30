@@ -1,0 +1,11 @@
+{
+  "name": "Oyster Aero",
+  "description": "Find aircraft parts and repair shops on Oyster Aero and ask sellers for a price.",
+  "publisher": "Oyster Aero",
+  "website": "https://oysteraero.com/",
+  "url": "https://oysteraero.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Oyster Aero. Find aircraft parts, repair shops and bundles on Oyster Aero, and send RFQs once signed in."
+}

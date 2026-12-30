@@ -1,0 +1,12 @@
+{
+  "name": "SimplePixelArt",
+  "description": "Make pixel art from a picture, give it another palette and enlarge it while it stays sharp.",
+  "publisher": "SimplePixelArt",
+  "website": "https://simplepixelart.com/",
+  "repository": "https://github.com/comficker/pixel-art-mcp",
+  "url": "https://mcp.simplepixelart.com/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Turn images into pixel art, extract and remap palettes, and upscale sprites without blur."
+}

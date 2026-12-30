@@ -1,0 +1,12 @@
+{
+  "name": "Cloomba",
+  "description": "Set up an event in Cloomba, look after its guests and find public events of others.",
+  "publisher": "Cloomba",
+  "website": "https://cloomba.com/",
+  "repository": "https://github.com/cloomba/mcp",
+  "url": "https://mcp.cloomba.com",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cloomba. Run your Cloomba events from an AI assistant: create events, manage guests, find public events."
+}

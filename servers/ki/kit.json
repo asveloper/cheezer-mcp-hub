@@ -1,0 +1,11 @@
+{
+  "name": "Kit",
+  "description": "Draft and schedule newsletters, manage subscribers and read results in Kit.",
+  "publisher": "Kit",
+  "website": "https://kit.com/",
+  "url": "https://app.kit.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

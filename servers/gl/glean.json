@@ -1,0 +1,20 @@
+{
+  "name": "Glean",
+  "description": "Search your company's documents, messages and people with Glean and ask its assistant.",
+  "publisher": "Glean",
+  "website": "https://www.glean.com/",
+  "url": "https://{instance}-be.glean.com/mcp/default",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "instance",
+      "label": "Glean instance",
+      "hint": "The first part of your Glean server's address: acme for acme-be.glean.com. An admin finds it in Glean's settings.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

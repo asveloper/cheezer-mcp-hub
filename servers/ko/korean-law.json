@@ -1,0 +1,23 @@
+{
+  "name": "Korean Law",
+  "description": "Look up Korean laws, local rules, treaties and court decisions and check quotes from them.",
+  "publisher": "gomdori.app",
+  "repository": "https://github.com/chrisryugj/korean-law-mcp",
+  "url": "https://mcp.gomdori.app/law",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Korean Law API key",
+      "hint": "Your own 법제처 Open API key (free at open.law.go.kr). Optional: without it the shared server key is used under a rate limit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "apikey",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Korean Law MCP. Korean law: statutes, precedents, ordinances, treaties and citation verification (법제처 API)."
+}

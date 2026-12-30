@@ -1,0 +1,11 @@
+{
+  "name": "HypeDesk",
+  "description": "Find places to promote a product, checked every day.",
+  "publisher": "HypeDesk",
+  "website": "https://hypedesk.io/",
+  "repository": "https://github.com/hypedesk-io/agent-plugin",
+  "url": "https://hypedesk.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

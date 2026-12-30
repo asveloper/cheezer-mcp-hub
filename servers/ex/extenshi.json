@@ -1,0 +1,12 @@
+{
+  "name": "Extenshi",
+  "description": "Check what an extension for Chrome, Firefox or Edge may do before you install it.",
+  "publisher": "Extenshi",
+  "website": "https://ai.extenshi.io/",
+  "repository": "https://github.com/Extenshi-io/extenshi-io",
+  "url": "https://mcp.extenshi.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Extenshi. Search browser extensions across Chrome, Firefox and Edge. Compare permissions, risks and reviews."
+}

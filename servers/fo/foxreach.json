@@ -1,0 +1,11 @@
+{
+  "name": "FoxReach",
+  "description": "Run FoxReach cold email outreach: campaigns, replies, leads, sequences, templates, sending accounts.",
+  "publisher": "FoxReach",
+  "website": "https://www.foxreach.io/",
+  "repository": "https://github.com/foxreach/foxreach-gemini-extension",
+  "url": "https://api.foxreach.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

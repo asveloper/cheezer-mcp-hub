@@ -1,0 +1,10 @@
+{
+  "name": "AI Money",
+  "description": "Track your spending, budgets, debts and savings in the app AI Money.",
+  "publisher": "AI Money",
+  "website": "https://ai-money.app/",
+  "url": "https://mcp.ai-money.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

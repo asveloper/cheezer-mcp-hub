@@ -1,0 +1,23 @@
+{
+  "name": "SocialGummy",
+  "description": "Plan social media content with hooks and a calendar in SocialGummy.",
+  "publisher": "Fogged1",
+  "website": "https://www.socialgummy.com/",
+  "repository": "https://github.com/Fogged1/socialgummy-mcp",
+  "url": "https://www.socialgummy.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Token from SocialGummy Settings -> MCP & API.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

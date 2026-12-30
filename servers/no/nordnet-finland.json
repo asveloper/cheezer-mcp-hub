@@ -1,0 +1,11 @@
+{
+  "name": "Nordnet Finland",
+  "description": "See your shares, funds and savings at the online bank Nordnet in Finland.",
+  "publisher": "Nordnet",
+  "website": "https://nordnet.fi/",
+  "url": "https://mcp.nordnet.fi/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

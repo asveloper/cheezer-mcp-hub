@@ -1,0 +1,11 @@
+{
+  "name": "Reveata",
+  "description": "Revenue-first web analytics: traffic, goals, funnels and revenue per channel. Sign in with OAuth.",
+  "publisher": "reveata-software",
+  "website": "https://reveata.com/",
+  "repository": "https://github.com/reveata-software/reveata-mcp",
+  "url": "https://reveata.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

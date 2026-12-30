@@ -1,0 +1,23 @@
+{
+  "name": "SuperSign",
+  "description": "See who has signed your contracts in the Brazilian e-signature service SuperSign.",
+  "publisher": "SuperSign",
+  "website": "https://supersign.com.br/",
+  "url": "https://api.sign.supersign.com.br/v4/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SuperSign API key",
+      "hint": "Without it only the 'about' tool works.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SuperSign. Brazilian e-signature: read envelopes, signers and templates of your SuperSign account (API v4 key).. e-signature, electronic signature"
+}

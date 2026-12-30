@@ -1,0 +1,12 @@
+{
+  "name": "Vizbl",
+  "description": "Save 3D models and share them by link, QR code or in AR on a phone.",
+  "publisher": "Vizbl",
+  "website": "https://developer.vizbl.com/",
+  "repository": "https://github.com/VIZBL/vizbl-mcp",
+  "url": "https://mcp.vizbl.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Vizbl. Save and share 3D models made in AI chats: link, AR on a phone, QR. Also store widgets."
+}

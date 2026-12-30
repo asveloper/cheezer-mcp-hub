@@ -1,0 +1,10 @@
+{
+  "name": "Canopy Wealth",
+  "description": "See all accounts and investments of a wealthy family in one place in Canopy from Singapore.",
+  "publisher": "Canopy",
+  "website": "https://canopy.cloud/",
+  "url": "https://mcp.canopy.cloud/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

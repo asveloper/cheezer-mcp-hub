@@ -1,0 +1,24 @@
+{
+  "name": "H Company Computer Use EU",
+  "description": "Let H Company's models carry out tasks on a computer's screen, in the EU region.",
+  "publisher": "H Company",
+  "website": "https://hub.hcompany.ai/computer-use-agents",
+  "repository": "https://github.com/hcompai/hai-agents-python",
+  "url": "https://agp.eu.hcompany.ai/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "H Company Computer Use EU API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Computer-Use Agents API. Run and manage H Company's Computer-Use Agents from any MCP client."
+}

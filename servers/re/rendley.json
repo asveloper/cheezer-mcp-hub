@@ -1,0 +1,12 @@
+{
+  "name": "Rendley",
+  "description": "Describe a video and get it, then change every part of it in Rendley's editor.",
+  "publisher": "Rendley",
+  "website": "https://rendley.com/",
+  "repository": "https://github.com/rendleyhq/rendley-mcp",
+  "url": "https://mcp.rendley.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Create videos with prompts, and use Rendley’s video editor to adjust anything you need."
+}

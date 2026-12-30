@@ -1,0 +1,10 @@
+{
+  "name": "Enrichley",
+  "description": "Find business contacts and similar companies and look up and verify their email addresses.",
+  "publisher": "Enrichley",
+  "website": "https://enrichley.com/",
+  "url": "https://mcp.enrichley.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

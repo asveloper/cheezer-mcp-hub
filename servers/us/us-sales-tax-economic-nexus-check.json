@@ -1,0 +1,11 @@
+{
+  "name": "US Sales Tax Economic Nexus Check",
+  "description": "Which US states must a remote seller register in for sales tax? Every state's nexus rule. Sourced.",
+  "publisher": "Nero-Engine",
+  "website": "https://us-sales-tax-nexus.nerolabs.workers.dev/",
+  "repository": "https://github.com/Nero-Engine/us-sales-tax-nexus-mcp",
+  "url": "https://us-sales-tax-nexus.nerolabs.workers.dev/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0
+}

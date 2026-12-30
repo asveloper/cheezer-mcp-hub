@@ -1,0 +1,12 @@
+{
+  "name": "AgentRQ",
+  "description": "Hand tasks to your agents, follow their progress and answer their questions in AgentRQ.",
+  "publisher": "agentrq",
+  "repository": "https://github.com/agentrq/agentrq",
+  "url": "https://mcp.agentrq.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 1226,
+  "searchText": "AgentRQ. Task manager and orchestrator for AI agents"
+}

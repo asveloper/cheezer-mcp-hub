@@ -1,0 +1,12 @@
+{
+  "name": "PreShiftIQ",
+  "description": "Answer questions about your warehouse or supply chain and see which software fits.",
+  "publisher": "PreShiftIQ",
+  "website": "https://preshiftiq.com/connect",
+  "repository": "https://github.com/PreShiftIQ/preshiftiq-mcp",
+  "url": "https://mcp.preshiftiq.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "PreShiftIQ. Independent buyer-side matching for supply chain technology selection."
+}

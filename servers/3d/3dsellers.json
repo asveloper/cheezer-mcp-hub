@@ -1,0 +1,11 @@
+{
+  "name": "3Dsellers",
+  "description": "Run eBay, Amazon, Walmart, Etsy and Shopify stores. 170+ tools, no code.",
+  "publisher": "3Dsellers",
+  "website": "https://www.3dsellers.com/",
+  "repository": "https://github.com/3dsellers/ebay-mcp-server",
+  "url": "https://api.3dsellers.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 1
+}

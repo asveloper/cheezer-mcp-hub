@@ -1,0 +1,24 @@
+{
+  "name": "OpenWeather",
+  "description": "Get current weather, forecasts and past weather data for any place from OpenWeather.",
+  "publisher": "OpenWeather",
+  "website": "https://openweathermap.org/",
+  "url": "https://mcp.openweathermap.org/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "OpenWeather API key",
+      "hint": "Only needed for what concerns your own account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "OpenWeather for agents. OpenWeather data for AI agents: list feeds, sign up, check balance, get a top-up link, fetch data."
+}

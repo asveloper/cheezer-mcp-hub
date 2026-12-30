@@ -1,0 +1,10 @@
+{
+  "name": "Macoui",
+  "description": "Check wind and weather at sea and plan sailing routes with Macoui, from France.",
+  "publisher": "Macoui",
+  "website": "https://macoui.app/",
+  "url": "https://mcp.macoui.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

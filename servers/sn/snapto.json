@@ -1,0 +1,13 @@
+{
+  "name": "Snapto",
+  "description": "Change the links on your Snapto page and see how many people visit and click.",
+  "publisher": "Snapto",
+  "website": "https://snapto.link/",
+  "repository": "https://github.com/Snaptolink/snapto-claude-plugin",
+  "url": "https://snapto.link/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Snapto. Manage your Snapto link-in-bio page: links, social icons, and visit and click analytics."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "BlenderAPI",
+  "description": "Render Blender scenes on a remote graphics card, with the price shown first.",
+  "publisher": "BlenderAPI",
+  "website": "https://blenderapi.com/",
+  "url": "https://blenderapi.com/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BlenderAPI API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "aliases": ["blenderapi"],
+  "reviewed": true,
+  "searchText": "BlenderAPI. Cloud Cycles GPU rendering for Blender over Remote HTTP MCP with upfront per-frame caps."
+}

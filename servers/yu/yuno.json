@@ -1,0 +1,11 @@
+{
+  "name": "Yuno",
+  "description": "Work with the payments of your company in Yuno, which links many payment services.",
+  "publisher": "Yuno",
+  "website": "https://y.uno/",
+  "url": "https://mcp.prod.y.uno/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

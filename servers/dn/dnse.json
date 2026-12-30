@@ -1,0 +1,11 @@
+{
+  "name": "DNSE",
+  "description": "Work with your shares at DNSE, a stock broker in Vietnam.",
+  "publisher": "DNSE",
+  "website": "https://dnse.com.vn/",
+  "url": "https://mcp.dnse.com.vn/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

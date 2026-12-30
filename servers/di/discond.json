@@ -1,0 +1,11 @@
+{
+  "name": "Discond",
+  "description": "Find restaurants and shops in the UAE with discounts from several providers. It only reads.",
+  "publisher": "Discond",
+  "website": "https://www.discond.ae/en-us/developers",
+  "url": "https://mcp.discond.ae/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Discond. UAE restaurant picks and live discounts across Fazaa, The Entertainer, Talabat and more."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Stitch",
+  "description": "Generate app and website screens from a description or an image in Google's Stitch.",
+  "publisher": "Google",
+  "repository": "https://github.com/gemini-cli-extensions/stitch",
+  "url": "https://stitch.googleapis.com/mcp",
+  "category": "design",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Stitch API key",
+      "hint": "On stitch.withgoogle.com, in your settings, under API keys.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Goog-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["stitch"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 497,
+  "searchText": "Interact with the Stitch API using natural language commands."
+}

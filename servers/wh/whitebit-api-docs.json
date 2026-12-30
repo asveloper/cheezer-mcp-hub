@@ -1,0 +1,11 @@
+{
+  "name": "WhiteBIT API Docs",
+  "description": "Read how to trade and take payments through the API of the crypto exchange WhiteBIT.",
+  "publisher": "WhiteBIT",
+  "website": "https://whitebit.com/",
+  "url": "https://docs.whitebit.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

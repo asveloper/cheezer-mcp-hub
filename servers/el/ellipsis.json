@@ -1,0 +1,11 @@
+{
+  "name": "Ellipsis",
+  "description": "Build automatic helpers and run them in the cloud of Ellipsis, without servers of your own.",
+  "publisher": "Ellipsis",
+  "website": "https://ellipsis.dev/",
+  "url": "https://mcp.ellipsis.dev/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

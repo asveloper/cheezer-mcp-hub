@@ -1,0 +1,12 @@
+{
+  "name": "LiveCRM",
+  "description": "Clean up the contacts in your Salesforce, HubSpot or Dynamics 365 and fill in what is missing.",
+  "publisher": "LiveCRM",
+  "website": "https://livecrm.ai/",
+  "repository": "https://github.com/Livecrm/livecrm-mcp",
+  "url": "https://api.livecrm.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LiveCRM. Salesforce, HubSpot, Dynamics 365: dedupe, normalize, enrich, assign, job change, list import"
+}

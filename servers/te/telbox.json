@@ -1,0 +1,10 @@
+{
+  "name": "Telbox",
+  "description": "Read and send messages in Telbox and ask what was said in a voice note.",
+  "publisher": "Telbox",
+  "website": "https://telbox.ai/",
+  "url": "https://api.telbox.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

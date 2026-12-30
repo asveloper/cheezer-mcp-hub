@@ -1,0 +1,11 @@
+{
+  "name": "Link by Stripe",
+  "description": "See the cards, addresses, balances and payments you keep in Link, the wallet of Stripe.",
+  "publisher": "Stripe",
+  "website": "https://link.com/",
+  "url": "https://mcp.link.com/",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

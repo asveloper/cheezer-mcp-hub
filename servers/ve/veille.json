@@ -1,0 +1,24 @@
+{
+  "name": "Veille",
+  "description": "Check emails, domains, phone numbers, IP addresses and bank details for fraud.",
+  "publisher": "Veille",
+  "website": "https://veille.io/",
+  "url": "https://mcp.veille.io/",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Veille API key",
+      "hint": "Veille API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["veille"],
+  "reviewed": true,
+  "searchText": "Veille. Validate emails, domains, IPs, VAT numbers and IBANs in milliseconds to block fake sign-ups, bots a…"
+}

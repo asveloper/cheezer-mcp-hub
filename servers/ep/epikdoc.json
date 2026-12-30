@@ -1,0 +1,10 @@
+{
+  "name": "EpikDoc",
+  "description": "Describe a health problem and find a doctor for it with EpikDoc.",
+  "publisher": "EpikDoc",
+  "website": "https://epikdoc.ai/",
+  "url": "https://mcp.epikdoc.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

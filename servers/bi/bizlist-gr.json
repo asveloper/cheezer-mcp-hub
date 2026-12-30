@@ -1,0 +1,11 @@
+{
+  "name": "BizList.gr",
+  "description": "Look up companies in Greece: their figures, who is behind them, public contracts and risks.",
+  "publisher": "BizList.gr",
+  "website": "https://bizlist.gr/",
+  "url": "https://api.bizlist.gr/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BizList.gr. Greek companies from GEMI: financials, people, links, public contracts and risk. Sign-in required."
+}

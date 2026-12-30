@@ -1,0 +1,12 @@
+{
+  "name": "Preset",
+  "description": "Explore data, charts and dashboards of your Preset workspaces.",
+  "publisher": "Preset",
+  "website": "https://preset.io/",
+  "url": "https://mcp.app.preset.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Preset MCP. Connect AI assistants to Preset to explore data, charts, and dashboards in authorized workspaces."
+}

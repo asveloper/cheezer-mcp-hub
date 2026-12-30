@@ -1,0 +1,12 @@
+{
+  "name": "Rolev.ai",
+  "description": "Search open jobs in the U.S. by role, place, remote work or employer on Rolev.ai.",
+  "publisher": "Rolev.ai",
+  "website": "https://rolev.ai/ai",
+  "repository": "https://github.com/rolev-ai/rolev-mcp",
+  "url": "https://rolev.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rolev.ai Job Search. Search current US job openings on Rolev.ai by role, place, remote, or employer."
+}

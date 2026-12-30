@@ -1,0 +1,11 @@
+{
+  "name": "Resell Pro",
+  "description": "Check Vinted sold prices and time to sell, and manage your shop: track sales and slow listings.",
+  "publisher": "flipradar",
+  "website": "https://resellpro.com/",
+  "repository": "https://github.com/flipradar/resell-pro-claude-plugin",
+  "url": "https://resellpro.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

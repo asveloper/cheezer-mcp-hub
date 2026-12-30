@@ -1,0 +1,22 @@
+{
+  "name": "Repclose",
+  "description": "Read your account plans in Repclose: whom to talk to, what changed and the source for it.",
+  "publisher": "Repclose",
+  "website": "https://repclose.com/",
+  "url": "https://repclose.com/mcp",
+  "category": "sales",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Repclose API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Repclose. Read Repclose account plans: list and search accounts, open a plan with dated sources, see people."
+}

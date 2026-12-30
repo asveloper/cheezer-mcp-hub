@@ -1,0 +1,12 @@
+{
+  "name": "Kome",
+  "description": "Get the words of a YouTube or TikTok video as text with times, or a summary, from Kome.",
+  "publisher": "Kome",
+  "website": "https://kome.ai/",
+  "url": "https://kome.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Kome: YouTube and TikTok transcripts. Transcripts of YouTube and TikTok videos with timestamps, plus YouTube summaries. Free account."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Hello Audio",
+  "description": "Look after your private podcasts and their listeners in Hello Audio.",
+  "publisher": "Hello Audio",
+  "website": "https://helloaudio.fm/",
+  "url": "https://mcp.helloaudio.fm/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

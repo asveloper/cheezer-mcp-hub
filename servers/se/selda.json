@@ -1,0 +1,10 @@
+{
+  "name": "Selda",
+  "description": "Find companies and contacts and run sales campaigns to them with Selda.",
+  "publisher": "Selda",
+  "website": "https://selda.ai/",
+  "url": "https://mcp.selda.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

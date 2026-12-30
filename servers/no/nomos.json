@@ -1,0 +1,23 @@
+{
+  "name": "Nomos",
+  "description": "Follow bills, the official gazette and rules of the agencies in Brazil in Nomos. It only reads.",
+  "publisher": "Nomos",
+  "website": "https://nomos.pro/",
+  "repository": "https://github.com/Nomos-Tech/nomos-mcp-server",
+  "url": "https://mcp.nomos.pro/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Nomos API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Nomos MCP Server. Dados legislativos e regulatórios do Brasil: proposições, DOU, BACEN, CVM e agências reguladoras"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Usercentrics Scan",
+  "description": "Check a website for cookies and trackers that need the visitors' consent.",
+  "publisher": "Usercentrics",
+  "website": "https://usercentrics.com/",
+  "url": "https://usercentrics.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

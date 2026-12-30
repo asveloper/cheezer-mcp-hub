@@ -1,0 +1,11 @@
+{
+  "name": "Off The Pitch",
+  "description": "Look up figures on the finances of football clubs at Off The Pitch. It only reads.",
+  "publisher": "Off The Pitch",
+  "website": "https://offthepitch.com/",
+  "url": "https://mcp.offthepitch.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,22 @@
+{
+  "name": "urlquery",
+  "description": "Have a suspicious web address opened and checked by urlquery and look up earlier reports.",
+  "publisher": "urlquery",
+  "website": "https://urlquery.net/",
+  "url": "https://mcp.urlquery.net/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "urlquery API key",
+      "hint": "On urlquery.net under API keys, New API key. Confirm your email address first. The key is shown once.",
+      "secret": true,
+      "in": "header",
+      "header": "x-apikey",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

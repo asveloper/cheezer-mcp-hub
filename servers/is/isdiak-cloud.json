@@ -1,0 +1,11 @@
+{
+  "name": "IsDiak Cloud",
+  "description": "Manage IsDiak Cloud web hosting, DNS and domains, mailboxes, organizations and projects.",
+  "publisher": "IsDiak Cloud",
+  "website": "https://www.isdiak.cloud/",
+  "repository": "https://github.com/IsDiak-Cloud/isdiak-cloud-gemini-extension",
+  "url": "https://mcp.isdiak.cloud/mcp/isdiak/cloud/v1",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,24 @@
+{
+  "name": "EarningsCalls.dev",
+  "description": "Search what companies told their investors in over 177,000 earnings calls, by speaker.",
+  "publisher": "EarningsCalls.dev",
+  "website": "https://earningscalls.dev/",
+  "repository": "https://github.com/stockmarketscan/earningscalls-mcp",
+  "url": "https://mcp.earningscalls.dev/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "EarningsCalls.dev API key",
+      "hint": "Your EarningsCalls.dev API key (ect_...). Paid plan required.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "EarningsCalls.dev. 177,000+ earnings call transcripts for AI - speaker segments & full-text search."
+}

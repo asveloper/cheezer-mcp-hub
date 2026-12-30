@@ -1,0 +1,11 @@
+{
+  "name": "Tray.ai",
+  "description": "Build and run connections between your company's apps in Tray.ai.",
+  "publisher": "Tray.ai",
+  "website": "https://tray.io/",
+  "url": "https://api.tray.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

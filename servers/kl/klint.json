@@ -1,0 +1,12 @@
+{
+  "name": "Klint",
+  "description": "Search posts, spot trends and find creators on social networks with Klint.",
+  "publisher": "Klint AI",
+  "website": "https://tryklint.ai/",
+  "repository": "https://github.com/Klint-AI/klint-mcp",
+  "url": "https://mcp.tryklint.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Klint. Social media context and intelligence for agents: spot trends, find influencers, see what's working."
+}

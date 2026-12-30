@@ -1,0 +1,11 @@
+{
+  "name": "Tableau Next",
+  "description": "Ask about figures and dashboards in Tableau Next. An admin makes an External Client App for it.",
+  "publisher": "Salesforce",
+  "website": "https://www.tableau.com/products/tableau-next",
+  "url": "https://api.salesforce.com/platform/mcp/v1/analytics/tableau-next",
+  "category": "data",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

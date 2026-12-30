@@ -1,0 +1,12 @@
+{
+  "name": "Uptime.com",
+  "description": "Check whether your websites and APIs are up and look into outages in Uptime.com.",
+  "publisher": "Uptime.com",
+  "website": "https://uptime.com/",
+  "url": "https://mcp.uptime.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

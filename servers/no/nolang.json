@@ -1,0 +1,13 @@
+{
+  "name": "NoLang",
+  "description": "Make narrated videos from a text in the Japanese service NoLang: script, pictures, voice.",
+  "publisher": "Mavericks",
+  "website": "https://no-lang.com/",
+  "repository": "https://github.com/mvrks-inc/nolang-plugin",
+  "url": "https://api.no-lang.com/agent/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "NoLang. Make narrated videos from text with NoLang: script, visuals, voice and BGM."
+}

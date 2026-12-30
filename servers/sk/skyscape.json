@@ -1,0 +1,12 @@
+{
+  "name": "Skyscape",
+  "description": "Look things up in medical books and write to colleagues in Skyscape, made for doctors and nurses.",
+  "publisher": "Skyscape",
+  "website": "https://skyscape.com/",
+  "url": "https://mcp.skyscape.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "medicine, healthcare"
+}

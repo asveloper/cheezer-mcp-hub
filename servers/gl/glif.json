@@ -1,0 +1,11 @@
+{
+  "name": "Glif",
+  "description": "Generate images, video, and audio with Glif's media-generati.",
+  "publisher": "glifxyz",
+  "website": "https://glif.app/",
+  "repository": "https://github.com/glifxyz/glif-mcp-server",
+  "url": "https://glif.app/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 226
+}

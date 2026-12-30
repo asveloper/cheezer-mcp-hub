@@ -1,0 +1,11 @@
+{
+  "name": "Local Commander",
+  "description": "Give your AI hands on every computer you own. One chat, all your machines — even from your phone.",
+  "publisher": "netbka",
+  "website": "https://localcmd.app/",
+  "repository": "https://github.com/netbka/local-commander-gemini",
+  "url": "https://localcmd.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

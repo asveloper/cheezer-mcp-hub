@@ -1,0 +1,12 @@
+{
+  "name": "Zillow",
+  "description": "Search U.S. homes for sale and rent, neighborhoods and what you can afford.",
+  "publisher": "Zillow",
+  "website": "https://www.zillow.com/",
+  "url": "https://mcp.zillow.com/api/v2",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "real estate, property"
+}

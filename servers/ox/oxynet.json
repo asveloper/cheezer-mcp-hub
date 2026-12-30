@@ -1,0 +1,13 @@
+{
+  "name": "Oxynet",
+  "description": "Read a breathing test taken during exercise: where the thresholds lie and what the body burns.",
+  "publisher": "Oxynet",
+  "website": "https://www.oxynet.net/",
+  "repository": "https://github.com/oxynet-cpet/oxynet-skills",
+  "url": "https://app.oxynet.net/oxynet-mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Oxynet. Cardiopulmonary exercise test (CPET) analysis: ventilatory thresholds, metrics and substrate use."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PageProofer",
+  "description": "Read, fix and answer notes people left on your website in PageProofer.",
+  "publisher": "PageProofer",
+  "website": "https://pageproofer.com/help/ai-agents/",
+  "repository": "https://github.com/dgrigg/pageproofer-mcp",
+  "url": "https://app.pageproofer.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "PageProofer token",
+      "hint": "In PageProofer under My Settings, AI agents.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PageProofer. Read, fix and reply to PageProofer website feedback notes from Claude Code, Cursor and other agents."
+}

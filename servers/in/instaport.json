@@ -1,0 +1,12 @@
+{
+  "name": "Instaport",
+  "description": "Look into shares, funds and coins before you put money in, with the investing app Instaport.",
+  "publisher": "Instaport",
+  "website": "https://instaport.ai/products/connect-your-ai",
+  "repository": "https://github.com/instaportai/instaport-mcp",
+  "url": "https://mcp.instaport.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Instaport. The AI investing app, inside ChatGPT, Claude, Muse or Grok. Research any stock, fund or crypto."
+}

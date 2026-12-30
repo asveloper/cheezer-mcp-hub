@@ -1,0 +1,12 @@
+{
+  "name": "CastHost",
+  "description": "Run your internet radio at CastHost: the stream, what it plays and when, and who is listening.",
+  "publisher": "CastHost",
+  "website": "https://www.casthost.net/",
+  "url": "https://dashboard.casthost.net/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "CastHost: AI Agent Control for Radio. Control your internet radio from any AI client: listeners, stream, playlists, AutoDJ, DJs, store."
+}

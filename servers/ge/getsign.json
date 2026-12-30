@@ -1,0 +1,10 @@
+{
+  "name": "GetSign",
+  "description": "Make documents from your data in monday.com or HubSpot and get them signed with GetSign.",
+  "publisher": "GetSign",
+  "website": "https://getsign.io/",
+  "url": "https://mcp.getsign.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

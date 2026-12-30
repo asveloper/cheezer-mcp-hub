@@ -1,0 +1,11 @@
+{
+  "name": "ZSky",
+  "description": "Free video generation in chat. Make images and 5-second HD videos with sound using a ZSky account.",
+  "publisher": "ZSky",
+  "website": "https://zsky.ai/",
+  "repository": "https://github.com/zsky-ai/gemini-extension",
+  "url": "https://mcp.zsky.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

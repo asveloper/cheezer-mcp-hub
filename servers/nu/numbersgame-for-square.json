@@ -1,0 +1,10 @@
+{
+  "name": "NumbersGame for Square",
+  "description": "Book your clients' Square sales, fees and payouts into their accounts.",
+  "publisher": "NumbersGame",
+  "website": "https://www.numbersgame.xyz/",
+  "url": "https://square.numbersgame.xyz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

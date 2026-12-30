@@ -1,0 +1,23 @@
+{
+  "name": "OutCaps",
+  "description": "Put captions into videos and translate them into over 100 languages, many videos at once.",
+  "publisher": "OutCaps",
+  "website": "https://outcaps.com/api",
+  "url": "https://outcaps.com/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OutCaps API key",
+      "hint": "OutCaps API key (dk_...) create a free 15-min key at outcaps.com/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "OutCaps. Batch video ad captioning, translation & burned-in MP4/SRT export across 100+ languages."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Serpbit",
+  "description": "Google Search, Shopping, Maps and AI Mode as data, plus a stealth cloud browser.",
+  "publisher": "Serpbit",
+  "website": "https://serpbit.com/",
+  "repository": "https://github.com/serpbit/serpbit-mcp",
+  "url": "https://api.serpbit.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

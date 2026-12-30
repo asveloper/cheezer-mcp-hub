@@ -1,0 +1,11 @@
+{
+  "name": "Assindo",
+  "description": "AI phone assistant: real calls to businesses for you, plus tasks, posts and research.",
+  "publisher": "Rynova-Labs",
+  "website": "https://assindo.com/",
+  "repository": "https://github.com/Rynova-Labs/assindo-mcp",
+  "url": "https://mcp.assindo.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

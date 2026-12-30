@@ -1,0 +1,12 @@
+{
+  "name": "NEWT",
+  "description": "Find tours and hotels in Japan and abroad on the Japanese travel site NEWT.",
+  "publisher": "Reiwa Travel",
+  "website": "https://newt.net/",
+  "url": "https://mcp.newt.net/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel, booking, trips"
+}

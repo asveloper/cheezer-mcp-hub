@@ -1,0 +1,11 @@
+{
+  "name": "Fiscalbase",
+  "description": "Issue electronic invoices in Ecuador, look up taxpayers and run your business in Fiscalbase.",
+  "publisher": "Fiscalbase",
+  "website": "https://docs.fiscalbase.io/",
+  "url": "https://mcp.fiscalbase.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Fiscalbase. Issue Ecuador's SRI e-invoices and run your business from an AI agent, signed in as yourself."
+}

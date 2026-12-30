@@ -1,0 +1,12 @@
+{
+  "name": "Adobe Workfront",
+  "description": "Manage projects, tasks, plans and approvals in Adobe Workfront.",
+  "publisher": "Adobe",
+  "website": "https://business.adobe.com/",
+  "url": "https://mcp.workfront.adobe.com/mcp/v1/workfront",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "project management, to-do lists, todo"
+}

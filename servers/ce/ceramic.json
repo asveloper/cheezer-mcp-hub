@@ -1,0 +1,11 @@
+{
+  "name": "Ceramic",
+  "description": "Search the web through Ceramic, which has an index of its own.",
+  "publisher": "Ceramic",
+  "website": "https://ceramic.ai/",
+  "url": "https://mcp.ceramic.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

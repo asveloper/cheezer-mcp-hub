@@ -1,0 +1,12 @@
+{
+  "name": "Royalty Clerk",
+  "description": "Look up oil and gas wells, leases and operators in Texas public records.",
+  "publisher": "Royalty Clerk",
+  "website": "https://royaltyclerk.com/",
+  "repository": "https://github.com/the-agi-solutions/royaltyclerk-mcp",
+  "url": "https://royaltyclerk.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Royalty Clerk. Texas public records for wells, leases, operators, counties, mineral buyers and late royalties."
+}

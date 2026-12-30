@@ -1,0 +1,12 @@
+{
+  "name": "Thumble",
+  "description": "Inspect saved Thumble controller layouts, registered phones, and delivery receipts. OAuth required.",
+  "publisher": "CodyBontecou",
+  "website": "https://thumble.io/",
+  "repository": "https://github.com/CodyBontecou/thumble-gemini",
+  "url": "https://thumble.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": ["profile_schema", "list_profiles", "get_profile", "list_devices", "delivery_status"]
+}

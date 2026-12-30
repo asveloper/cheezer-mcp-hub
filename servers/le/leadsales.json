@@ -1,0 +1,10 @@
+{
+  "name": "Leadsales",
+  "description": "Keep track of buyers who write to you on WhatsApp and social media in Leadsales, a tool in Spanish.",
+  "publisher": "Leadsales",
+  "website": "https://leadsales.services/",
+  "url": "https://mcp.leadsales.services/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

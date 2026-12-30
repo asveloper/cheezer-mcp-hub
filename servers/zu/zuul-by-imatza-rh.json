@@ -1,0 +1,310 @@
+{
+  "name": "Zuul by imatza-rh",
+  "description": "Find out why builds failed in a Zuul CI: status, logs, history and job settings.",
+  "publisher": "imatza-rh",
+  "repository": "https://github.com/imatza-rh/mcp-zuul",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "zuul_url",
+      "label": "Address of your Zuul",
+      "hint": "Such as https://zuul.opendev.org. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "ZUUL_URL"
+    },
+    {
+      "id": "zuul_default_tenant",
+      "label": "Zuul tenant",
+      "hint": "The one used when a question names none.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ZUUL_DEFAULT_TENANT"
+    },
+    {
+      "id": "zuul_auth_token",
+      "label": "Zuul token",
+      "hint": "Only where the server asks for one.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ZUUL_AUTH_TOKEN"
+    }
+  ],
+  "stars": 22,
+  "excludeTools": ["get_build_anomalies"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-zuul",
+      "version": "0.11.1",
+      "before": "2026-12-30T00:00:00.000Z",
+      "extras": ["console"]
+    },
+    "command": "mcp-zuul",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 36577280
+  },
+  "tools": [
+    {
+      "name": "list_builds",
+      "title": "Search Builds",
+      "description": "Search builds with filters. Returns compact build summaries. Args: tenant: Tenant (default from env) project: Project filter pipeline: Pipeline filter job_name: Job name filter change: Change number…",
+      "readOnly": true
+    },
+    {
+      "name": "get_build",
+      "title": "Build Details",
+      "description": "Get build details — log URL, nodeset, artifacts, timing, error detail. Args: uuid: Build UUID (full or prefix from list_builds) tenant: Tenant (default from env) url: Zuul build URL (alternative to…",
+      "readOnly": true
+    },
+    {
+      "name": "get_build_failures",
+      "title": "Build Failure Analysis",
+      "description": "Analyze a failed build — which task failed, on which host, with error message. Parses job-output.json for precise failure data. Prefer diagnose_build for most use cases (adds classification and log…",
+      "readOnly": true
+    },
+    {
+      "name": "diagnose_build",
+      "title": "Diagnose Build Failure",
+      "description": "One-call failure diagnosis — structured failures + relevant log context. Combines get_build_failures (which task failed, error message) with targeted log grep (surrounding context from…",
+      "readOnly": true
+    },
+    {
+      "name": "batch_diagnose",
+      "title": "Batch Diagnose Builds",
+      "description": "Classify multiple failed builds in one call — returns a triage table. Runs diagnose_build(brief=True) in parallel for each UUID and returns a compact classification summary. Use instead of calling…",
+      "readOnly": true
+    },
+    {
+      "name": "diagnose_and_test",
+      "title": "Diagnose with Tests",
+      "description": "One-call diagnosis + test results — combines diagnose_build and get_build_test_results. Fetches build metadata once, then runs failure analysis and JUnit test parsing in parallel. Saves a round-trip…",
+      "readOnly": true
+    },
+    {
+      "name": "list_buildsets",
+      "title": "Search Buildsets",
+      "description": "Search buildsets (groups of builds triggered by a single event). Args: tenant: Tenant (default from env) project: Project filter pipeline: Pipeline filter change: Change number filter branch: Branch…",
+      "readOnly": true
+    },
+    {
+      "name": "get_buildset",
+      "title": "Buildset Details",
+      "description": "Get buildset details — result, pipeline, project, change. Brief (default): compact metadata only. Set brief=False for full details with builds, events, and timing. Args: uuid: Buildset UUID tenant…",
+      "readOnly": true
+    },
+    {
+      "name": "investigate_change",
+      "title": "Investigate Change",
+      "description": "One-call investigation — builds + diagnosis + autohold status for a change. Combines list_builds, diagnose_build(brief), and autohold lookup into a single response. Designed for the common \"what's…",
+      "readOnly": true
+    },
+    {
+      "name": "list_jobs",
+      "title": "List Jobs",
+      "description": "List all jobs in a tenant. Optionally filter by name substring. Args: tenant: Tenant (default from env) filter: Case-insensitive name substring filter limit: Max results (default 200, 0 for unlimited)",
+      "readOnly": true
+    },
+    {
+      "name": "get_job",
+      "title": "Job Configuration",
+      "description": "Get job configuration — parent, nodeset, timeout, branches, and all variants. Args: name: Job name tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "get_project",
+      "title": "Project Configuration",
+      "description": "Get project configuration — which pipelines and jobs are configured. Args: name: Project name (e.g. \"openstack-k8s-operators/openstack-operator\") tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "list_pipelines",
+      "title": "List Pipelines",
+      "description": "List all pipelines with their trigger types. Args: tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "get_config_errors",
+      "title": "Configuration Errors",
+      "description": "Get Zuul configuration errors — broken configs, missing refs, syntax errors. First tool to check when a job isn't being triggered. Args: tenant: Tenant (default from env) project: Project filter…",
+      "readOnly": true
+    },
+    {
+      "name": "list_projects",
+      "title": "List Projects",
+      "description": "List all projects in a tenant. Optionally filter by name substring. Args: tenant: Tenant (default from env) filter: Case-insensitive name substring filter limit: Max results (default 200, 0 for…",
+      "readOnly": true
+    },
+    {
+      "name": "list_nodes",
+      "title": "Nodepool Nodes",
+      "description": "List nodepool nodes — available, in-use, or provisioning. Check when jobs are stuck waiting for nodes. Summary by default, set detail=true for individual nodes. Args: tenant: Tenant (default from…",
+      "readOnly": true
+    },
+    {
+      "name": "list_labels",
+      "title": "Nodepool Labels",
+      "description": "List available nodepool labels (node types that jobs can request). Args: tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "list_semaphores",
+      "title": "Semaphores",
+      "description": "List semaphores — resource locks that limit concurrent job execution. Check when jobs are waiting unexpectedly. Args: tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "list_autoholds",
+      "title": "Autohold Requests",
+      "description": "List autohold requests — nodes held after failure for debugging. Check when jobs are stuck waiting for nodes or to find your autohold. Args: tenant: Tenant (default from env) project: Project filter…",
+      "readOnly": true
+    },
+    {
+      "name": "get_autohold",
+      "title": "Autohold Details",
+      "description": "Get details of a specific autohold request. Args: autohold_id: Autohold request ID (from list_autoholds) tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "list_system_events",
+      "title": "System Events",
+      "description": "List system events — config updates, reconfigurations, pipeline changes. Args: tenant: Tenant (default from env) event_type: Event type filter limit: Max results (default 50) skip: Pagination offset",
+      "readOnly": true
+    },
+    {
+      "name": "list_providers",
+      "title": "Nodepool Providers",
+      "description": "List nodepool cloud providers with flavors and images. Args: tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "list_images",
+      "title": "Nodepool Images",
+      "description": "List nodepool disk images with build status and upload artifacts. Args: tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "get_badge",
+      "title": "Project Badge",
+      "description": "Get a status badge URL (SVG) for a project's latest buildset result. Args: project: Project name (e.g. \"org/repo\") tenant: Tenant (default from env) pipeline: Pipeline filter branch: Branch filter",
+      "readOnly": true
+    },
+    {
+      "name": "get_freeze_jobs",
+      "title": "Resolved Job Graph",
+      "description": "Get the resolved job graph for a pipeline/project/branch. Shows which jobs will run with all inheritance resolved, including dependencies. Use to understand job ordering. Args: pipeline: Pipeline…",
+      "readOnly": true
+    },
+    {
+      "name": "get_connections",
+      "title": "Source Connections",
+      "description": "List configured source connections — Gerrit, GitHub, GitLab instances. Shows what code review systems this Zuul instance talks to, with connection type, hostname, and base URL.",
+      "readOnly": true
+    },
+    {
+      "name": "get_components",
+      "title": "System Components",
+      "description": "Show Zuul system components — schedulers, executors, mergers, web servers.",
+      "readOnly": true
+    },
+    {
+      "name": "get_freeze_job",
+      "title": "Resolved Job Configuration",
+      "description": "Get fully-resolved job configuration after inheritance. Shows final merged nodeset, timeout, and playbooks. Use to understand exactly what a job will do. Args: pipeline: Pipeline name (e.g. \"check\"…",
+      "readOnly": true
+    },
+    {
+      "name": "get_tenant_info",
+      "title": "Tenant Information",
+      "description": "Get tenant capabilities, auth config, and websocket URL. Args: tenant: Tenant (default from env)",
+      "readOnly": true
+    },
+    {
+      "name": "stream_build_console",
+      "title": "Stream Build Console",
+      "description": "Read live console output from a RUNNING build via WebSocket. For RUNNING builds only. For completed builds, use tail_build_log. Requires pip install mcp-zuul[console]. Args: uuid: Build UUID (from…",
+      "readOnly": true
+    },
+    {
+      "name": "get_build_log",
+      "title": "Read Build Log",
+      "description": "Read, search, and navigate build log files with grep, line ranges, and error summary. Args: uuid: Build UUID tenant: Tenant (default from env) log_name: Log file to read (default \"job-output.txt\")…",
+      "readOnly": true
+    },
+    {
+      "name": "browse_build_logs",
+      "title": "Browse Log Files",
+      "description": "Browse or fetch files from a build's log directory. Without path: lists top-level. With trailing '/': lists subdirectory. With file path: fetches content (max 512KB). For filtered reads, use…",
+      "readOnly": true
+    },
+    {
+      "name": "tail_build_log",
+      "title": "Log Tail",
+      "description": "Get the last N lines of a build log — fastest way to see why a build failed. More token-efficient than get_build_log(mode=\"summary\") when you just need the tail. Args: uuid: Build UUID tenant: Tenant…",
+      "readOnly": true
+    },
+    {
+      "name": "list_tenants",
+      "title": "List Tenants",
+      "description": "List all Zuul tenants with project and queue counts.",
+      "readOnly": true
+    },
+    {
+      "name": "get_status",
+      "title": "Pipeline Status",
+      "description": "Live pipeline status showing what's currently queued/running. Args: tenant: Tenant (default from env) pipeline: Pipeline name filter project: Project filter active_only: Only show pipelines with…",
+      "readOnly": true
+    },
+    {
+      "name": "get_change_status",
+      "title": "Change Status",
+      "description": "Pipeline status for a specific change or PR/MR. When in pipeline: live status with jobs, elapsed times, buildset UUID. When not in pipeline: fetches latest completed buildset automatically. Args…",
+      "readOnly": true
+    },
+    {
+      "name": "find_flaky_jobs",
+      "title": "Flaky Job Detection",
+      "description": "Detect flaky jobs by analyzing recent build history for intermittent failures. Computes pass/fail statistics from recent builds. A job with mixed results and >20% failure rate is likely flaky. Args…",
+      "readOnly": true
+    },
+    {
+      "name": "get_build_times",
+      "title": "Build Duration Trends",
+      "description": "Build duration trends — compute avg/min/max to detect performance regressions. Returns ALL results (no result filtering). For SUCCESS-only averages, use get_job_durations instead. Args: tenant…",
+      "readOnly": true
+    },
+    {
+      "name": "get_job_durations",
+      "title": "Batch Job Duration Stats",
+      "description": "Get avg/min/max duration for multiple jobs in a single call. Fetches build history per job in parallel. Designed for monitoring tools that need durations for an entire pipeline chain. Args…",
+      "readOnly": true
+    },
+    {
+      "name": "check_health",
+      "title": "Health Check",
+      "description": "Test Zuul API connectivity and auth status. Use this to verify the server is reachable. Re-auth happens automatically via Kerberos if the session expired.",
+      "readOnly": true
+    },
+    {
+      "name": "get_build_test_results",
+      "title": "Test Results",
+      "description": "Parse JUnit XML test results from a build's log directory. Discovers test result files via zuul-manifest.json. Works with tempest, tobiko, and any JUnit XML output. Args: uuid: Build UUID tenant…",
+      "readOnly": true
+    },
+    {
+      "name": "autohold_create",
+      "title": "Create Autohold",
+      "description": "Create an autohold request — hold nodes after a job failure for debugging. Requires ZUUL_READ_ONLY=false. Args: project: Project name (e.g. \"org/repo\") job: Job name to hold nodes for tenant: Tenant…"
+    },
+    {
+      "name": "autohold_delete",
+      "title": "Delete Autohold",
+      "description": "Delete an autohold request. Requires ZUUL_READ_ONLY=false. Args: autohold_id: Autohold request ID (from list_autoholds) tenant: Tenant (default from env)"
+    }
+  ]
+}

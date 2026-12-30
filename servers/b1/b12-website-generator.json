@@ -1,0 +1,11 @@
+{
+  "name": "B12 Website Generator",
+  "description": "Generate a website from a description, edit it and publish it with B12.",
+  "publisher": "B12",
+  "website": "https://www.b12.io/",
+  "url": "https://mcp.b12.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

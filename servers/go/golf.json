@@ -1,0 +1,10 @@
+{
+  "name": "Golf",
+  "description": "See which chatbots and tools your staff use and set rules for them in Golf.",
+  "publisher": "Golf",
+  "website": "https://golf.dev/",
+  "url": "https://mcp.golf.dev/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

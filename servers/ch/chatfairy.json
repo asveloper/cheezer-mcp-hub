@@ -1,0 +1,11 @@
+{
+  "name": "ChatFairy",
+  "description": "WhatsApp and Telegram AI assistant: pricing, fee estimates and, with an account, your inbox.",
+  "publisher": "Kelin-Studio",
+  "website": "https://chatfairy.chat/",
+  "repository": "https://github.com/Kelin-Studio/chatfairy-mcp",
+  "url": "https://chatfairy.chat/api/mcp/public",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Handoff",
+  "description": "Write construction estimates, proposals, change orders and invoices in Handoff.",
+  "publisher": "Handoff",
+  "website": "https://www.handoff.ai/",
+  "url": "https://api.handoff.ai/core/api/v2/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Handoff: Construction Estimating. Create locally priced construction estimates, proposals, change orders and invoices in Handoff."
+}

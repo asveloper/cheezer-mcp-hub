@@ -1,0 +1,10 @@
+{
+  "name": "Bunny",
+  "description": "Manage customers, subscriptions, quotes, invoices and revenue in Bunny.",
+  "publisher": "Bunny",
+  "repository": "https://github.com/bunnyapp/skills",
+  "url": "https://auth.bunny.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

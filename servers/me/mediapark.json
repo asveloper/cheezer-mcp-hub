@@ -1,0 +1,10 @@
+{
+  "name": "Mediapark",
+  "description": "Search electronics and home appliances with prices and stock at Mediapark in Uzbekistan.",
+  "publisher": "Mediapark",
+  "website": "https://mediapark.uz/",
+  "url": "https://mcp.mediapark.uz/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

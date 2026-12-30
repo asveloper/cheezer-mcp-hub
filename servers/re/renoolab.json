@@ -1,0 +1,11 @@
+{
+  "name": "RenooLab",
+  "description": "Find French tradespeople, plan multi-trade projects, submit moderated contacts, create profiles.",
+  "publisher": "mehdimicra",
+  "website": "https://renoolab.fr/",
+  "repository": "https://github.com/mehdimicra/renoolab-agent-skills",
+  "url": "https://mcp.renoolab.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 3
+}

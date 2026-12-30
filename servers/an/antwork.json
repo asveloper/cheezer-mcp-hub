@@ -1,0 +1,12 @@
+{
+  "name": "Antwork",
+  "description": "Write posts for your social networks in Antwork, plan them and put them out.",
+  "publisher": "Antwork",
+  "website": "https://antwork.io/",
+  "repository": "https://github.com/polynode-co/antwork",
+  "url": "https://api.antwork.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Antwork. Draft, schedule, and publish social posts for your workspace straight from your AI."
+}

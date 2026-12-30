@@ -1,0 +1,14 @@
+{
+  "name": "Lusha",
+  "description": "Find business contacts and companies and look up their phone numbers and emails in Lusha.",
+  "publisher": "Lusha",
+  "website": "https://lusha.com/",
+  "repository": "https://github.com/lusha-oss/lusha-mcp-plugin",
+  "url": "https://mcp.lusha.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "stars": 4,
+  "searchText": "Lusha MCP server for authorized business profile, usage, and buying-signal insights."
+}

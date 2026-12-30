@@ -1,0 +1,24 @@
+{
+  "name": "CheckNewBrands",
+  "description": "Check whether a brand name is still free as a domain and on social networks.",
+  "publisher": "CheckNewBrands",
+  "website": "https://checknewbrands.com/",
+  "repository": "https://github.com/GabrielSDG/checknewbrands-cli",
+  "url": "https://api.checknewbrands.com/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CheckNewBrands API key",
+      "hint": "CheckNewBrands Business Plan API Token.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "CheckNewBrands — Brand, Domain & Social Availability Checker. Live RDAP domain (73+ TLDs) & 31+ social handle availability, Radio Test & trademark check."
+}

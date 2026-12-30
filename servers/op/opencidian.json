@@ -1,0 +1,12 @@
+{
+  "name": "OpenCidian",
+  "description": "Look up Chinese characters with their Vietnamese reading and meaning in OpenCidian.",
+  "publisher": "Perxel",
+  "website": "https://opencidian-mcp.perxel.com/llms.txt",
+  "repository": "https://github.com/OpenCidian/opencidian-mcp",
+  "url": "https://opencidian-mcp.perxel.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "OpenCidian: open Chinese Vietnamese dictionary (Hán Việt, pinyin, character breakdown). Open Chinese-Vietnamese dictionary by Perxel: Hán Việt, pinyin, meanings, characters. Cited."
+}

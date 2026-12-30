@@ -1,0 +1,12 @@
+{
+  "name": "BookPal",
+  "description": "Find books for bulk orders with prices by quantity and delivery time at BookPal.",
+  "publisher": "BookPal",
+  "website": "https://bookpal.com/ai-assistants/",
+  "url": "https://mcp.bookpal.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BookPal Bulk Catalog. Look up books for bulk orders: find a title, price a quantity, delivery window, quote link."
+}

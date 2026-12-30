@@ -1,0 +1,23 @@
+{
+  "name": "Marketinque",
+  "description": "A 543-step SaaS launch plan and 961 backlink sources as tools an agent reads, acts on and records.",
+  "publisher": "Marketinque",
+  "website": "https://marketinque.com/",
+  "repository": "https://github.com/marketinque/agent-plugins",
+  "url": "https://marketinque.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "marketinque_token",
+      "label": "marketinque project key",
+      "hint": "Starts with mq_; make one at marketinque.com/connect. Empty: the free tier, read-only.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

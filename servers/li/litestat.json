@@ -1,0 +1,11 @@
+{
+  "name": "LiteStat",
+  "description": "See the costs and profit of your shop on Russian marketplaces in LiteStat. It only reads.",
+  "publisher": "LiteStat",
+  "website": "https://litestat.io/",
+  "url": "https://mcp.litestat.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Luxury Escapes",
+  "description": "Search hotel deals on Luxury Escapes with prices, ratings and what is included.",
+  "publisher": "Luxury Escapes",
+  "website": "https://luxuryescapes.com/",
+  "url": "https://apiv2.luxuryescapes.com/api/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

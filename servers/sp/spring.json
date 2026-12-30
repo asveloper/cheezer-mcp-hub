@@ -1,0 +1,10 @@
+{
+  "name": "Spring",
+  "description": "Design and review Spring canvases with your team. With desktop control, add live previews of your app and request coding runs you approve.",
+  "publisher": "spring-live-coding",
+  "repository": "https://github.com/spring-live-coding/spring-claude-plugin",
+  "url": "https://mcp.spring.tech/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OrbiSearch",
+  "description": "Find and check business email addresses and look up companies with OrbiSearch.",
+  "publisher": "OrbiSearch",
+  "website": "https://orbisearch.com/",
+  "url": "https://mcp.orbisearch.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OrbiSearch. Verify emails, find work emails, enrich companies and check email copy for spam."
+}

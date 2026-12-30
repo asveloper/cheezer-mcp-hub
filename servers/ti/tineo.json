@@ -1,0 +1,11 @@
+{
+  "name": "Tineo",
+  "description": "Plan trips, keep flights, hotels and activities together and share them with friends.",
+  "publisher": "Tineo",
+  "website": "https://tineo.ai/",
+  "url": "https://api.tineo.ai/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Tineo. Plan trips, search flights and hotels, and keep every booking in one shared itinerary.. travel, booking, trips"
+}

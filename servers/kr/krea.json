@@ -1,0 +1,11 @@
+{
+  "name": "Krea",
+  "description": "Make and improve pictures and videos with Krea.",
+  "publisher": "Krea",
+  "website": "https://krea.ai/",
+  "url": "https://api.krea.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

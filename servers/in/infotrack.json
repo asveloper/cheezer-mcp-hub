@@ -1,0 +1,10 @@
+{
+  "name": "InfoTrack",
+  "description": "Order Australian property, company and court searches through InfoTrack.",
+  "publisher": "InfoTrack Australia",
+  "website": "https://www.infotrack.ai/",
+  "url": "https://mcp.infotrack.ai/servers/infotrack-all/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

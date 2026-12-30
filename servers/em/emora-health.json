@@ -1,0 +1,12 @@
+{
+  "name": "Emora Health",
+  "description": "Find online mental health care for children and teens in the U.S., with free times and costs.",
+  "publisher": "Emora Health",
+  "website": "https://www.emorahealth.com/",
+  "url": "https://www.emorahealth.com/api/mcp/v1",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Emora Health. Find kids' and teens' mental health clinicians, check availability, get booking links and costs."
+}

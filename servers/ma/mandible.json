@@ -1,0 +1,11 @@
+{
+  "name": "Mandible",
+  "description": "The dentist's cockpit: read your own licenses, CE hours, spaces and events. Read-only.",
+  "publisher": "WeirdBrains",
+  "website": "https://mandible.io/",
+  "repository": "https://github.com/WeirdBrains/mandible-ai",
+  "url": "https://api.mandible.io/mcp/listed",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,22 @@
+{
+  "name": "GeoBroll",
+  "description": "Render 1080p Vox-style dot-matrix globe MP4 animations with ISO_A3 borders, arrows & callouts.",
+  "publisher": "bartoszgolebiowski",
+  "website": "https://geobroll.com/",
+  "repository": "https://github.com/bartoszgolebiowski/geobroll-mcp",
+  "url": "https://geobroll.com/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "geobroll_api_key",
+      "label": "Geobroll API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

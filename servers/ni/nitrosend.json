@@ -1,0 +1,12 @@
+{
+  "name": "Nitrosend",
+  "description": "Newsletters, drip campaigns, email automation, transactional emails+CRM sync.",
+  "publisher": "Nitrosend",
+  "website": "https://nitrosend.com/",
+  "repository": "https://github.com/nitrosend/gemini",
+  "url": "https://api.nitrosend.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["nitrosend"],
+  "stars": 3
+}

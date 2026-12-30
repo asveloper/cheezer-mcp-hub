@@ -1,0 +1,10 @@
+{
+  "name": "NexOS",
+  "description": "Plan ads on TV, radio, the web and billboards for each region of Brazil in NexOS.",
+  "publisher": "NexOS",
+  "website": "https://nexos.now/",
+  "url": "https://mcp.nexos.now/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

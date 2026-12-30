@@ -1,0 +1,23 @@
+{
+  "name": "Flowmingo",
+  "description": "Interview candidates with an AI interviewer and manage applications.",
+  "publisher": "Flowmingo",
+  "website": "https://flowmingo.ai/",
+  "repository": "https://github.com/flowmingoai/flowmingo-mcp",
+  "url": "https://mcp.flowmingo.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "x-api-key",
+      "hint": "Your Flowmingo API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

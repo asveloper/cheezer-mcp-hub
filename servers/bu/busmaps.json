@@ -1,0 +1,10 @@
+{
+  "name": "BusMaps",
+  "description": "Look up bus and train lines and plan trips by public transport in over 90 countries.",
+  "publisher": "BusMaps",
+  "website": "https://busmaps.com/",
+  "url": "https://mcp.busmaps.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

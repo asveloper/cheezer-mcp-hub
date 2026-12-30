@@ -1,0 +1,11 @@
+{
+  "name": "Multi Mail",
+  "description": "Gmail, Outlook, Hotmail, Microsoft 365, Yahoo, iCloud and other IMAP mailboxes: search, read, send.",
+  "publisher": "lumman-lab",
+  "website": "https://lumman.co/",
+  "repository": "https://github.com/lumman-lab/multi-mail",
+  "url": "https://mail.lumman.co/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

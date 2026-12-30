@@ -1,0 +1,14 @@
+{
+  "name": "DocSpring EU",
+  "description": "Fill in PDF and Word forms and have them signed, with a DocSpring account in the EU.",
+  "publisher": "DocSpring",
+  "website": "https://docspring.com/connect-your-ai?region=eu",
+  "repository": "https://github.com/DocSpring/skills",
+  "url": "https://mcp-eu.docspring.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0,
+  "searchText": "DocSpring (EU). DocSpring for EU accounts: fill PDF and Word templates, generate PDFs, and collect e-signatures."
+}

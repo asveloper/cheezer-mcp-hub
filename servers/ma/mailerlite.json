@@ -1,0 +1,11 @@
+{
+  "name": "MailerLite",
+  "description": "Manage subscribers, campaigns, automations and forms in MailerLite.",
+  "publisher": "MailerLite",
+  "website": "https://www.mailerlite.com/",
+  "url": "https://mcp.mailerlite.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

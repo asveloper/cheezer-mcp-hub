@@ -1,0 +1,10 @@
+{
+  "name": "FounderDex Brain",
+  "description": "Persistent memory, founder/opportunity catalog, and social/schedule/tasks, by FounderDex.",
+  "publisher": "FounderDex",
+  "repository": "https://github.com/FounderDex/founderdex-brain-plugins",
+  "url": "https://founderdex.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

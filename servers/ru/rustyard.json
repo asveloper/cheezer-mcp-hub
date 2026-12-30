@@ -1,0 +1,12 @@
+{
+  "name": "Rustyard",
+  "description": "Find apps written in Rust that can replace the programs you use, and compare them.",
+  "publisher": "Rustyard",
+  "website": "https://rustyard.store/agents/",
+  "repository": "https://github.com/rustyardorg/rustyard",
+  "url": "https://api.rustyard.store/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Rustyard. Search Rustyard's registry of apps written in Rust and find Rust alternatives to common programs."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Magisterium AI",
+  "description": "Ask what the Catholic Church teaches and get answers with sources from Magisterium AI.",
+  "publisher": "Magisterium AI",
+  "website": "https://magisterium.com/",
+  "url": "https://mcp.magisterium.com/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Stepper",
+  "description": "Build workflows that run on their own between your apps in Stepper.",
+  "publisher": "Paperform",
+  "website": "https://stepper.io/",
+  "url": "https://mcp.stepper.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

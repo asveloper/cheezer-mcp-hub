@@ -1,0 +1,11 @@
+{
+  "name": "Tmphost",
+  "description": "Host files at temporary public URLs: upload, list and link files in folders that expire.",
+  "publisher": "Tmphost",
+  "website": "https://tmphost.io/",
+  "repository": "https://github.com/tmphost/tmphost",
+  "url": "https://mcp.tmphost.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

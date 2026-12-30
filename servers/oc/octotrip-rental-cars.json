@@ -1,0 +1,10 @@
+{
+  "name": "OctoTrip Rental Cars",
+  "description": "Free, no-login rental car search with real-time pricing.",
+  "publisher": "OctoTrip",
+  "repository": "https://github.com/OctoTrip/rental-cars",
+  "url": "https://mcp.octotrip.app/rental-cars/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "stars": 7
+}

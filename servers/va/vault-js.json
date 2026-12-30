@@ -1,0 +1,10 @@
+{
+  "name": "Vault JS",
+  "description": "See which trackers on your company's websites and apps break privacy rules, in Vault JS.",
+  "publisher": "Vault JS",
+  "website": "https://vaultjs.com/",
+  "url": "https://mcp.vaultjs.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

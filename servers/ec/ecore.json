@@ -1,0 +1,10 @@
+{
+  "name": "eCore",
+  "description": "Search companies and business contacts and verify their emails and phone numbers.",
+  "publisher": "eCore-Services-LLC",
+  "repository": "https://github.com/eCore-Services-LLC/ecore-gemini-extension",
+  "url": "https://backend.ecoreservice.com/api/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

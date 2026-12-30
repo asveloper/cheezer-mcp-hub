@@ -1,0 +1,66 @@
+{
+  "name": "Lambda Cloud by tonydzi",
+  "description": "Compare prices and stock of GPU servers at Lambda Cloud and see the ones you run.",
+  "publisher": "Anton Dziatkovskii",
+  "repository": "https://github.com/tonydzi/lambda-cloud-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "lambda_api_key",
+      "label": "Lambda API key",
+      "hint": "At cloud.lambda.ai/api-keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "LAMBDA_API_KEY"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "lambda-cloud-mcp",
+      "version": "0.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "lambda-cloud-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 35188736
+  },
+  "tools": [
+    {
+      "name": "list_instance_types",
+      "description": "List Lambda Cloud instance types with price (USD/hour), specs and the regions that have capacity right now. Sorted from cheapest."
+    },
+    {
+      "name": "cheapest_available_instance",
+      "description": "Find the cheapest instance type that has capacity now. Filters: min_gpus, gpu_contains (e.g. \"H100\"), region (e.g. \"us-east-1\"), max_hourly_usd. Returns {\"found\": false} if nothing matches."
+    },
+    {
+      "name": "list_instances",
+      "description": "List your running instances."
+    },
+    {
+      "name": "get_instance",
+      "description": "Get details of one instance by id."
+    },
+    {
+      "name": "list_ssh_keys",
+      "description": "List SSH keys saved in your Lambda Cloud account."
+    },
+    {
+      "name": "list_file_systems",
+      "description": "List your persistent file systems."
+    },
+    {
+      "name": "list_images",
+      "description": "List available machine images."
+    },
+    {
+      "name": "list_regions",
+      "description": "List Lambda Cloud regions."
+    }
+  ]
+}

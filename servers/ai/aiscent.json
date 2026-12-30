@@ -1,0 +1,10 @@
+{
+  "name": "AiSCent",
+  "description": "Check authorized Apple app localization, screenshots, App Store Connect and release readiness through AiSCent.",
+  "publisher": "jabbertones-cloud",
+  "repository": "https://github.com/jabbertones-cloud/aiscent-agent-plugin",
+  "url": "https://aiscentmcp.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

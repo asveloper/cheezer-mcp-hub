@@ -1,0 +1,11 @@
+{
+  "name": "FutureInfra",
+  "description": "Run servers, apps and domains in the cloud of FutureInfra in South Korea, billed by the minute.",
+  "publisher": "FutureInfra",
+  "website": "https://futureinfra.ai/",
+  "url": "https://futureinfra.ai/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FutureInfra. Korean cloud for AI agents — servers, Docker apps with HTTPS, domains, scraping, 300+ AI models"
+}

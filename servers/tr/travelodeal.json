@@ -1,0 +1,11 @@
+{
+  "name": "Travelodeal",
+  "description": "Find package holidays from the UK and compare hotels, flights and prices on Travelodeal.",
+  "publisher": "Travelodeal",
+  "website": "https://travelodeal.co.uk/",
+  "url": "https://mcp.travelodeal.co.uk/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

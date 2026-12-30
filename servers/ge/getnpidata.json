@@ -1,0 +1,23 @@
+{
+  "name": "getNPIdata",
+  "description": "Look up U.S. health care providers with licenses, specialties and plans.",
+  "publisher": "getNPIdata",
+  "website": "https://getnpidata.com/developers",
+  "url": "https://getnpidata.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "getNPIdata API key",
+      "hint": "API key for a paid plan's limits. The free tier works without one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "getnpidata. US healthcare providers by NPI, name, specialty or place, with licenses, exclusions and plans."
+}

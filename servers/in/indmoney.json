@@ -1,0 +1,11 @@
+{
+  "name": "INDmoney",
+  "description": "See your stocks, funds and other savings in INDmoney in India and look up market prices.",
+  "publisher": "INDmoney",
+  "website": "https://indmoney.com/",
+  "url": "https://mcp.indmoney.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

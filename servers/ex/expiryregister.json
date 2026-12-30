@@ -1,0 +1,11 @@
+{
+  "name": "ExpiryRegister",
+  "description": "Track subcontractor COIs and licenses. Request renewal PDFs and escalate unanswered reminders.",
+  "publisher": "ExpiryRegister",
+  "website": "https://expiryregister.com/",
+  "repository": "https://github.com/expiryregister/expiryregister-mcp-server",
+  "url": "https://mcp.expiryregister.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

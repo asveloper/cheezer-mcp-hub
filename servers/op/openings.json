@@ -1,0 +1,10 @@
+{
+  "name": "Openings",
+  "description": "Search jobs on verified employer job boards. Every link is the employer's own posting.",
+  "publisher": "abhay-avagama",
+  "repository": "https://github.com/abhay-avagama/hiring-agent",
+  "url": "https://openings.avagama.co/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

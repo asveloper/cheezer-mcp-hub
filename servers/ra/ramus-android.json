@@ -1,0 +1,23 @@
+{
+  "name": "Ramus Android",
+  "description": "Disposable cloud Android emulators for coding agents: run an APK or PR build, tap, type, screenshot.",
+  "publisher": "ramus-dev",
+  "website": "https://ramus.dev/docs/agents",
+  "repository": "https://github.com/ramus-dev/android-use",
+  "url": "https://api.ramus.dev/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "ramus_api_key",
+      "label": "Ramus API key",
+      "hint": "Create one at ramus.dev/settings. Optional: without it the skill uses a 60-minute CLI trial.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 5
+}

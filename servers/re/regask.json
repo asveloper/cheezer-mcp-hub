@@ -1,0 +1,11 @@
+{
+  "name": "RegASK",
+  "description": "Look up new rules for medicines, food and other goods around the world in RegASK.",
+  "publisher": "RegASK",
+  "website": "https://regask.com/",
+  "url": "https://mcp.regask.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,583 @@
+{
+  "name": "Jira and Confluence Data Center by sooperset",
+  "description": "Search, write and change Jira issues and Confluence pages on a Server or Data Center that your company runs itself.",
+  "publisher": "sooperset",
+  "repository": "https://github.com/sooperset/mcp-atlassian",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "jira_url",
+      "label": "Address of your Jira",
+      "hint": "Such as https://jira.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "JIRA_URL"
+    },
+    {
+      "id": "jira_personal_token",
+      "label": "Jira personal access token",
+      "hint": "In Jira on your profile page under Personal Access Tokens.",
+      "secret": true,
+      "in": "env",
+      "variable": "JIRA_PERSONAL_TOKEN"
+    },
+    {
+      "id": "confluence_url",
+      "label": "Address of your Confluence",
+      "hint": "Such as https://confluence.example.com.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "CONFLUENCE_URL"
+    },
+    {
+      "id": "confluence_personal_token",
+      "label": "Confluence personal access token",
+      "hint": "In Confluence under Settings, Personal Access Tokens.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "CONFLUENCE_PERSONAL_TOKEN"
+    }
+  ],
+  "stars": 6252,
+  "excludeTools": [
+    "confluence_upload_attachments",
+    "jira_delete_issue",
+    "confluence_delete_page",
+    "confluence_delete_attachment"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mcp-atlassian",
+      "version": "0.25.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-atlassian",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 117178368
+  },
+  "tools": [
+    {
+      "name": "jira_get_user_profile",
+      "title": "Get User Profile",
+      "description": "Retrieve profile information for a Jira user. Use user_identifier=\"me\" to return the account authenticated for the current request directly from Jira's /myself endpoint. This path does not require…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_search_assignable_users",
+      "title": "Search Assignable Users",
+      "description": "Search Jira users assignable in a given project or issue. Use this when you have a display name / partial name / email fragment and need a concrete identifier (name / key for Server/DC, accountId for…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_issue_watchers",
+      "title": "Get Issue Watchers",
+      "description": "Get the list of watchers for a Jira issue.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_add_watcher",
+      "title": "Add Issue Watcher",
+      "description": "Add a user as a watcher to a Jira issue."
+    },
+    {
+      "name": "jira_remove_watcher",
+      "title": "Remove Issue Watcher",
+      "description": "Remove a user from watching a Jira issue."
+    },
+    {
+      "name": "jira_get_issue",
+      "title": "Get Issue",
+      "description": "Get details of a specific Jira issue. Includes Epic links and relationship information. Use the include parameter to inline enrichments (remote_links, transitions, watchers, changelog, comments…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_search",
+      "title": "Search Issues",
+      "description": "Search Jira issues using JQL (Jira Query Language).",
+      "readOnly": true
+    },
+    {
+      "name": "jira_search_fields",
+      "title": "Search Fields",
+      "description": "Search Jira fields by keyword with fuzzy match.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_field_options",
+      "title": "Get Field Options",
+      "description": "Get allowed option values for a custom field. Returns the list of valid options for select, multi-select, radio, checkbox, and cascading select custom fields. Cloud: Uses the Field Context Option…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_project_issues",
+      "title": "Get Project Issues",
+      "description": "Get all issues for a specific Jira project.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_transitions",
+      "title": "Get Transitions",
+      "description": "Get available status transitions for a Jira issue.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_worklog",
+      "title": "Get Worklog",
+      "description": "Get worklog entries for a Jira issue.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_download_attachments",
+      "title": "Download Attachments",
+      "description": "Download attachments from a Jira issue. Set decode_text to true to read UTF-8 or ASCII attachments such as Markdown or CSV directly. Decoded attachments start with a filename header followed by a…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_issue_images",
+      "title": "Get Issue Images",
+      "description": "Get all images attached to a Jira issue as inline image content. Filters attachments to images only (PNG, JPEG, GIF, WebP, SVG, BMP) and returns them as base64-encoded ImageContent that clients can…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_agile_boards",
+      "title": "Get Agile Boards",
+      "description": "Get jira agile boards by name, project key, or type.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_board_issues",
+      "title": "Get Board Issues",
+      "description": "Get all issues linked to a specific board filtered by JQL.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_sprints_from_board",
+      "title": "Get Sprints from Board",
+      "description": "Get jira sprints from board by state.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_sprint_issues",
+      "title": "Get Sprint Issues",
+      "description": "Get jira issues from sprint.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_link_types",
+      "title": "Get Link Types",
+      "description": "Get all available issue link types.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_create_issue",
+      "title": "Create Issue",
+      "description": "Create a new Jira issue with optional Epic link or parent for subtasks."
+    },
+    {
+      "name": "jira_batch_create_issues",
+      "title": "Batch Create Issues",
+      "description": "Create multiple Jira issues in a batch."
+    },
+    {
+      "name": "jira_update_issue",
+      "title": "Update Issue",
+      "description": "Update an issue and optionally delete attachments, transition, comment, and log work."
+    },
+    {
+      "name": "jira_assign_issue",
+      "title": "Assign Issue",
+      "description": "Assign a Jira issue to a user using the dedicated assignment endpoint. This is more reliable than setting assignee via update_issue, which is silently ignored by some Jira configurations. Uses PUT…"
+    },
+    {
+      "name": "jira_add_comment",
+      "title": "Add Comment",
+      "description": "Add a comment to a Jira issue."
+    },
+    {
+      "name": "jira_edit_comment",
+      "title": "Edit Comment",
+      "description": "Edit or delete an existing comment on a Jira issue."
+    },
+    {
+      "name": "jira_add_worklog",
+      "title": "Add Worklog",
+      "description": "Add a worklog entry to a Jira issue."
+    },
+    {
+      "name": "jira_link_to_epic",
+      "title": "Link to Epic",
+      "description": "Link an existing issue to an epic."
+    },
+    {
+      "name": "jira_create_issue_link",
+      "title": "Create Issue Link",
+      "description": "Create a link between two Jira issues."
+    },
+    {
+      "name": "jira_create_remote_issue_link",
+      "title": "Create Remote Issue Link",
+      "description": "Create a remote issue link (web link or Confluence link) for a Jira issue. This tool allows you to add web links and Confluence links to Jira issues. The links will appear in the issue's \"Links\"…"
+    },
+    {
+      "name": "jira_remove_issue_link",
+      "title": "Remove Issue Link",
+      "description": "Remove a link between two Jira issues."
+    },
+    {
+      "name": "jira_transition_issue",
+      "title": "Transition Issue",
+      "description": "Transition a Jira issue to a new status."
+    },
+    {
+      "name": "jira_create_sprint",
+      "title": "Create Sprint",
+      "description": "Create Jira sprint for a board."
+    },
+    {
+      "name": "jira_update_sprint",
+      "title": "Update Sprint",
+      "description": "Update jira sprint."
+    },
+    {
+      "name": "jira_add_issues_to_sprint",
+      "title": "Add Issues to Sprint",
+      "description": "Add issues to a Jira sprint."
+    },
+    {
+      "name": "jira_move_issues_to_backlog",
+      "title": "Move Issues to Backlog",
+      "description": "Move issues to the backlog, removing them from any sprint."
+    },
+    {
+      "name": "jira_get_project_issue_types",
+      "title": "Get Project Issue Types",
+      "description": "Get available issue types for a Jira project. Returns the list of issue types (Bug, Task, Story, Epic, etc.) that can be created in the specified project. Use the returned issue type IDs with…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_create_fields",
+      "title": "Get Create Fields",
+      "description": "Get fields available for creating an issue of a specific type. Returns all fields (required and optional) for the given project and issue type, including field names, IDs, whether they're required…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_project_versions",
+      "title": "Get Project Versions",
+      "description": "Get all fix versions for a specific Jira project.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_project_components",
+      "title": "Get Project Components",
+      "description": "Get all components for a specific Jira project.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_all_projects",
+      "title": "Get All Projects",
+      "description": "Get all Jira projects accessible to the current user.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_search_projects",
+      "title": "Search Projects",
+      "description": "Search for Jira projects by name or key prefix. Uses the projects picker endpoint to return a ranked list of matching projects without fetching every visible project on the instance.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_project_fields",
+      "title": "Get Project Fields",
+      "description": "Get the fields available on issues of a project (the create schema), deduplicated across the project's issue types — i.e. which fields tickets in this project have, regardless of whether they are…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_service_desk_for_project",
+      "title": "Get Service Desk For Project",
+      "description": "Get the Jira Service Desk associated with a project key. Server/Data Center only. Not available on Jira Cloud.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_service_desk_queues",
+      "title": "Get Service Desk Queues",
+      "description": "Get queues for a Jira Service Desk. Server/Data Center only. Not available on Jira Cloud.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_queue_issues",
+      "title": "Get Queue Issues",
+      "description": "Get issues from a Jira Service Desk queue. Server/Data Center only. Not available on Jira Cloud.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_request_types",
+      "title": "Get Request Types",
+      "description": "Get request types for a Jira Service Management service desk.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_request_type_fields",
+      "title": "Get Request Type Fields",
+      "description": "Get field definitions for a Jira Service Management request type.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_create_customer_request",
+      "title": "Create Customer Request",
+      "description": "Create a Jira Service Management customer request."
+    },
+    {
+      "name": "jira_create_version",
+      "title": "Create Version",
+      "description": "Create a new fix version in a Jira project."
+    },
+    {
+      "name": "jira_batch_create_versions",
+      "title": "Batch Create Versions",
+      "description": "Batch create multiple versions in a Jira project."
+    },
+    {
+      "name": "jira_update_version",
+      "title": "Update Version",
+      "description": "Update an existing fix version in a Jira project. Only fields explicitly provided are modified; other attributes of the version are left untouched. Useful for archiving/unarchiving versions…"
+    },
+    {
+      "name": "jira_get_issue_proforma_forms",
+      "title": "Get Issue Forms",
+      "description": "Get all ProForma forms associated with a Jira issue. Uses the new Jira Forms REST API. Form IDs are returned as UUIDs.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_proforma_form_details",
+      "title": "Get Form Details",
+      "description": "Get detailed information about a specific ProForma form. Uses the new Jira Forms REST API. Returns form details including ADF design structure.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_update_proforma_form_answers",
+      "title": "Update Form Answers",
+      "description": "Update form field answers using the Jira Forms REST API. This is the primary method for updating form data. Each answer object must specify the question ID, answer type, and value. KNOWN LIMITATION…"
+    },
+    {
+      "name": "jira_get_issue_dates",
+      "title": "Get Issue Dates",
+      "description": "Get date information and status transition history for a Jira issue. Returns dates (created, updated, due date, resolution date) and optionally status change history with time tracking for workflow…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_issue_sla",
+      "title": "Get Issue SLA",
+      "description": "Calculate SLA metrics for a Jira issue. Computes various time-based metrics including cycle time, lead time, time spent in each status, due date compliance, and more. Working hours can be configured…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_issue_development_info",
+      "title": "Get Issue Development Info",
+      "description": "Get development information (PRs, commits, branches) linked to a Jira issue. This retrieves the development panel information that shows linked pull requests, branches, and commits from connected…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_issues_development_info",
+      "title": "Get Issues Development Info",
+      "description": "Get development information for multiple Jira issues. Batch retrieves development panel information (PRs, commits, branches) for multiple issues at once.",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_project_epic_hierarchy",
+      "title": "Get Project Epic Hierarchy",
+      "description": "Group a project's epics under their cross-project parent issues. Fetches all epics in the project, detects their parent issue via the parent field or inward issue links, then groups them by parent…",
+      "readOnly": true
+    },
+    {
+      "name": "jira_get_cross_project_dependencies",
+      "title": "Get Cross-Project Dependencies",
+      "description": "Find all cross-project issue links for a project. Scans issues in the project, extracts every issue link whose target belongs to a different project, and groups them by target project and link type…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_search",
+      "title": "Search Content",
+      "description": "Search Confluence content using simple terms or CQL.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_page",
+      "title": "Get Page",
+      "description": "Get content of a specific Confluence page by its ID, or by its title and space key.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_page_children",
+      "title": "Get Page Children",
+      "description": "Get child pages and folders of a specific Confluence page.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_space_page_tree",
+      "title": "Get Space Page Tree",
+      "description": "Get page hierarchy for a Confluence space as a flat list. Returns pages with parent_id and depth attributes for token-efficient processing. Filter by depth to focus on relevant sections, or find…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_comments",
+      "title": "Get Comments",
+      "description": "Get comments for a specific Confluence page. Replies include their parent comment ID when available. Inline comments also include anchor selection, marker reference, and resolution status metadata.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_labels",
+      "title": "Get Labels",
+      "description": "Get labels for Confluence content (pages, blog posts, or attachments).",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_add_label",
+      "title": "Add Label",
+      "description": "Add label to Confluence content (pages, blog posts, or attachments). Useful for: - Categorizing attachments (e.g., 'screenshot', 'diagram', 'legal-doc') - Tracking status (e.g., 'approved'…"
+    },
+    {
+      "name": "confluence_create_page",
+      "title": "Create Page",
+      "description": "Create a new Confluence page."
+    },
+    {
+      "name": "confluence_update_page",
+      "title": "Update Page",
+      "description": "Update an existing Confluence page."
+    },
+    {
+      "name": "confluence_update_page_section",
+      "title": "Update Page Section",
+      "description": "Update a single section of a Confluence page without affecting the rest. Replaces only the content beneath a named heading, leaving all other sections, macros, layouts, and Confluence-specific…"
+    },
+    {
+      "name": "confluence_move_page",
+      "title": "Move Page",
+      "description": "Move a Confluence page to a new parent or space."
+    },
+    {
+      "name": "confluence_add_comment",
+      "title": "Add Comment",
+      "description": "Add a comment to a Confluence page."
+    },
+    {
+      "name": "confluence_reply_to_comment",
+      "title": "Reply to Comment",
+      "description": "Reply to an existing comment thread on a Confluence page."
+    },
+    {
+      "name": "confluence_get_inline_comments",
+      "title": "Get Inline Comments",
+      "description": "Get all inline comments for a Confluence page. Results include parent comment IDs plus anchor selection, marker reference, and resolution status metadata when Confluence provides those fields.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_add_inline_comment",
+      "title": "Add Inline Comment",
+      "description": "Add an inline comment anchored to a text selection on a page."
+    },
+    {
+      "name": "confluence_search_user",
+      "title": "Search User",
+      "description": "Search Confluence users using CQL (Cloud) or group member API (Server/DC).",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_page_history",
+      "title": "Get Page History",
+      "description": "Get a historical version of a specific Confluence page.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_page_diff",
+      "title": "Get Page Version Diff",
+      "description": "Get a unified diff between two versions of a Confluence page.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_page_views",
+      "title": "Get Page Views",
+      "description": "Get view statistics for a Confluence page. Note: This tool is only available for Confluence Cloud. Server/Data Center instances do not support the Analytics API.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_upload_attachment",
+      "title": "Upload Attachment",
+      "description": "Upload an attachment to Confluence content (page or blog post). Provide the file either as a server-readable path ('file_path') or as base64-encoded content ('content_base64' together with…"
+    },
+    {
+      "name": "confluence_get_attachments",
+      "title": "Get Content Attachments",
+      "description": "List all attachments for a Confluence content item (page or blog post). Returns metadata about attachments including: - Attachment ID, title, and file type - File size and download URL…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_download_attachment",
+      "title": "Download Attachment",
+      "description": "Download an attachment from Confluence as an embedded resource. Returns the attachment content as a base64-encoded embedded resource so that it is available over the MCP protocol without requiring…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_download_content_attachments",
+      "title": "Download All Content Attachments",
+      "description": "Download all attachments for a Confluence content item as embedded resources. Returns attachment contents as base64-encoded embedded resources so that they are available over the MCP protocol without…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_page_images",
+      "title": "Get Page Images",
+      "description": "Get all images attached to a Confluence page as inline image content. Filters attachments to images only (PNG, JPEG, GIF, WebP, SVG, BMP) and returns them as base64-encoded ImageContent that clients…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_list_page_templates",
+      "title": "List Page Templates",
+      "description": "List Confluence page content templates. This operation is only available for Confluence Cloud. Returns template metadata (ID, name, description, type) without the full body. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_page_template",
+      "title": "Get Page Template",
+      "description": "Get a Cloud page template by ID, including its storage-format body.",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_create_page_from_template",
+      "title": "Create Page from Template",
+      "description": "Create a new Cloud page pre-populated with a template's body. This operation is only available for Confluence Cloud. Fetches the named template and creates a page with its storage-format content. The…"
+    },
+    {
+      "name": "confluence_get_page_restrictions",
+      "title": "Get Page Restrictions",
+      "description": "Get view and edit restrictions for a Confluence page. Returns the current restriction lists for the read (view) and update (edit) operations. An empty list means the page is unrestricted for that…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_set_page_restrictions",
+      "title": "Set Page Restrictions",
+      "description": "Set view and edit restrictions on a Confluence page. Replaces all existing restrictions with the provided lists. Omitting all parameters (or passing empty lists) removes all restrictions."
+    },
+    {
+      "name": "confluence_copy_page",
+      "title": "Copy Page",
+      "description": "Copy a Confluence page to a new location. On Confluence Cloud the native copy endpoint is used. On Server/Data Center the page body is fetched and a new page is created manually (attachments are not…"
+    },
+    {
+      "name": "confluence_check_content_permissions",
+      "title": "Check Content Permissions",
+      "description": "Check whether a user or group can perform an operation on specific content. Wraps POST /wiki/rest/api/content/{id}/permission/check. Note: This tool is only available for Confluence Cloud…",
+      "readOnly": true
+    },
+    {
+      "name": "confluence_get_space_permissions",
+      "title": "Get Space Permissions",
+      "description": "List all permission assignments for a Confluence space. Wraps GET /wiki/api/v2/spaces/{id}/permissions. Note: This tool is only available for Confluence Cloud. Server/Data Center instances use…",
+      "readOnly": true
+    }
+  ]
+}

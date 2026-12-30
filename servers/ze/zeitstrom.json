@@ -1,0 +1,11 @@
+{
+  "name": "Zeitstrom",
+  "description": "Clock in and out and manage working hours and absences in the German service Zeitstrom.",
+  "publisher": "Zeitstrom",
+  "website": "https://www.zeitstrom.com/",
+  "url": "https://mcp.zeitstrom.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Zeitstrom. Zeitstrom time tracking (Zeiterfassung): clock in/out, entries, reports, absences, projects."
+}

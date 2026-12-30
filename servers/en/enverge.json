@@ -1,0 +1,10 @@
+{
+  "name": "Enverge",
+  "description": "Rent computers with NVIDIA graphics cards by the hour, run on spare green power.",
+  "publisher": "Enverge.ai",
+  "website": "https://enverge.ai/",
+  "url": "https://api.enverge.ai/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

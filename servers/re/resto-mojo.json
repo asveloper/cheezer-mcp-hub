@@ -1,0 +1,11 @@
+{
+  "name": "Resto Mojo",
+  "description": "Find restaurants, manage booking watches and review reservations with Resto Mojo.",
+  "publisher": "Resto Mojo",
+  "website": "https://restomojo.com/connect",
+  "repository": "https://github.com/Resto-Mojo/resto-mojo-mcp",
+  "url": "https://mcp.restomojo.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

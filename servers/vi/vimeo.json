@@ -1,0 +1,11 @@
+{
+  "name": "Vimeo",
+  "description": "Manage your videos, folders and account on Vimeo.",
+  "publisher": "Vimeo",
+  "website": "https://vimeo.com/",
+  "url": "https://mcp.vimeo.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

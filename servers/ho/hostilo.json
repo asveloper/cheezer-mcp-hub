@@ -1,0 +1,11 @@
+{
+  "name": "Hostilo",
+  "description": "The publishing layer for AI. Publish sites and PDFs from chat: ZIPs, templates, versions, domains.",
+  "publisher": "Hostilo",
+  "website": "https://hostilo.app/",
+  "repository": "https://github.com/hostilo/hostilo-mcp",
+  "url": "https://hostilo.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SvGrid",
+  "description": "Search the docs and examples of SvGrid, a table for Svelte apps, and check your code.",
+  "publisher": "SvGrid",
+  "website": "https://svgrid.com/",
+  "repository": "https://github.com/sv-grid/sv-grid",
+  "url": "https://mcp.svgrid.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SvGrid. Checks AI-written SvGrid code against the real API, plus version-pinned Svelte 5 grid docs."
+}

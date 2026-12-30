@@ -1,0 +1,10 @@
+{
+  "name": "Bloom",
+  "description": "Work with your Bloom coaching goals, actions, vision, and check-ins.",
+  "publisher": "usebloom",
+  "repository": "https://github.com/usebloom/bloom-mcp",
+  "url": "https://api.usebloom.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["own_app"],
+  "stars": 0
+}

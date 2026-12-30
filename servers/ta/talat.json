@@ -1,0 +1,11 @@
+{
+  "name": "talat",
+  "description": "Look up the summaries and tasks from the calls you recorded with talat.",
+  "publisher": "talat",
+  "website": "https://talat.app/",
+  "url": "https://mcp.talat.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

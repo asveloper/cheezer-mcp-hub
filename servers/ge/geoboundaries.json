@@ -1,0 +1,11 @@
+{
+  "name": "geoBoundaries",
+  "description": "Find and download the borders of countries, regions and districts from geoBoundaries.",
+  "publisher": "William & Mary geoLab",
+  "website": "https://geoboundaries.org/",
+  "url": "https://mcp.geoboundaries.org/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

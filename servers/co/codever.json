@@ -1,0 +1,10 @@
+{
+  "name": "Codever",
+  "description": "Keep bookmarks, notes and pieces of code in Codever and find them again.",
+  "publisher": "Codever",
+  "website": "https://codever.dev/",
+  "url": "https://www.codever.dev/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

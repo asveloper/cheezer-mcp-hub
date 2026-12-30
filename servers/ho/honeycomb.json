@@ -1,0 +1,12 @@
+{
+  "name": "Honeycomb",
+  "description": "Query traces, events and metrics and check service level goals in Honeycomb.",
+  "publisher": "Honeycomb",
+  "website": "https://www.honeycomb.io/",
+  "url": "https://mcp.honeycomb.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Honeycomb. Query Honeycomb observability data: traces, events, metrics, SLOs, triggers, and boards.. monitoring, observability"
+}

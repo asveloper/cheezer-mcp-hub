@@ -1,0 +1,13 @@
+{
+  "name": "Churnkey",
+  "description": "Keep subscribers who want to cancel and collect failed payments with Churnkey.",
+  "publisher": "Churnkey",
+  "website": "https://churnkey.co/",
+  "repository": "https://github.com/churnkey/sdk",
+  "url": "https://mcp.churnkey.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Read and manage Churnkey Pulse surveys, cancel flows, retention metrics, and payment recovery"
+}

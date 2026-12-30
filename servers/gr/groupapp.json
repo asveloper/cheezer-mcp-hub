@@ -1,0 +1,11 @@
+{
+  "name": "GroupApp",
+  "description": "Look after the courses, events and members of your community in GroupApp.",
+  "publisher": "GroupApp",
+  "website": "https://group.app/",
+  "url": "https://mcp.group.app/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

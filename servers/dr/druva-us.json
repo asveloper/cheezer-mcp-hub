@@ -1,0 +1,11 @@
+{
+  "name": "Druva US",
+  "description": "Look after the backups of your company in Druva, for accounts in the US region.",
+  "publisher": "Druva",
+  "website": "https://druva.com/",
+  "url": "https://mcp-us.druva.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

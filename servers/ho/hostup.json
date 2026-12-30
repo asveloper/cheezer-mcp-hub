@@ -1,0 +1,12 @@
+{
+  "name": "HostUp",
+  "description": "Manage servers, domains, DNS, web hosting and email at the Swedish host HostUp.",
+  "publisher": "HostUp",
+  "website": "https://hostup.se/",
+  "url": "https://cloud.hostup.se/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HostUp. Manage VPS, domains, DNS, web hosting and email at HostUp, a hosting provider in Sweden."
+}

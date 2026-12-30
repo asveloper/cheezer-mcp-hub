@@ -1,0 +1,12 @@
+{
+  "name": "Signal8",
+  "description": "Look up SEC filings, insider trades, fund holdings and trades of U.S. politicians.",
+  "publisher": "Signal8",
+  "website": "https://signal8.ai/",
+  "repository": "https://github.com/signal8ai/signal8-mcp",
+  "url": "https://mcp.signal8.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Signal8. SEC filings, dilution, insider, 13F and Congress trades for AI agents, plus Ask Octo AI research."
+}

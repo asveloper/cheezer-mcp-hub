@@ -1,0 +1,11 @@
+{
+  "name": "ScoreApp",
+  "description": "Make quizzes in ScoreApp that show which visitors could become customers.",
+  "publisher": "ScoreApp",
+  "website": "https://scoreapp.com/",
+  "url": "https://mcp.scoreapp.com/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

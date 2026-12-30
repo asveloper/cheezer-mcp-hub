@@ -1,0 +1,10 @@
+{
+  "name": "SuperMe",
+  "description": "Ask experienced people for advice on a work decision and compare their views.",
+  "publisher": "SuperMe",
+  "website": "https://www.superme.ai/",
+  "url": "https://mcp.superme.ai",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

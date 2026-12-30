@@ -1,0 +1,10 @@
+{
+  "name": "Trunk Docs",
+  "description": "Look up how to merge code in order and deal with tests that fail at random with Trunk.",
+  "publisher": "Trunk",
+  "website": "https://trunk.io/",
+  "url": "https://docs.trunk.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

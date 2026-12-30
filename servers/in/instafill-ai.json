@@ -1,0 +1,11 @@
+{
+  "name": "Instafill.ai",
+  "description": "Fill in PDF forms with the data from your documents.",
+  "publisher": "Instafill",
+  "website": "https://instafill.ai/",
+  "url": "https://api.instafill.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

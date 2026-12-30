@@ -1,0 +1,11 @@
+{
+  "name": "Round Treasury",
+  "description": "See the bank accounts of your company in one place and move money between them in Round.",
+  "publisher": "Round",
+  "website": "https://roundtreasury.com/",
+  "url": "https://mcp.roundtreasury.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

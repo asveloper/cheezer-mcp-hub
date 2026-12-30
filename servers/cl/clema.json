@@ -1,0 +1,11 @@
+{
+  "name": "Clema",
+  "description": "Query U.S. college data from IPEDS and the College Scorecard with SQL.",
+  "publisher": "wilsonbright",
+  "website": "https://clema.ai/",
+  "repository": "https://github.com/wilsonbright/clema-mcp",
+  "url": "https://mcp.clema.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

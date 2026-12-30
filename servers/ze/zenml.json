@@ -1,0 +1,11 @@
+{
+  "name": "ZenML",
+  "description": "See the machine learning pipelines of your team and how their runs went, in ZenML.",
+  "publisher": "ZenML",
+  "website": "https://zenml.io/",
+  "url": "https://mcp.zenml.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

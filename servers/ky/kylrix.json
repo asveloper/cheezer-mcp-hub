@@ -1,0 +1,11 @@
+{
+  "name": "Kylrix",
+  "description": "Keep secrets and memory encrypted for your agents.",
+  "publisher": "Kylrix",
+  "website": "https://kylrix.tech/",
+  "repository": "https://github.com/Kylrix/kylrix",
+  "url": "https://kylrix.tech/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "stars": 20
+}

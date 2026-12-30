@@ -1,0 +1,13 @@
+{
+  "name": "Opik",
+  "description": "See how your app with a language model answers, rate it and compare prompts in Opik.",
+  "publisher": "Comet",
+  "website": "https://www.comet.com/",
+  "repository": "https://github.com/comet-ml/opik-mcp",
+  "url": "https://www.comet.com/opik/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Opik. Read and score Opik traces, experiments, datasets and prompts from your AI assistant."
+}

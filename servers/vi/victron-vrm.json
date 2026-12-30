@@ -1,0 +1,11 @@
+{
+  "name": "Victron VRM",
+  "description": "See how your solar panels and batteries do in Victron's VRM portal and change their settings.",
+  "publisher": "Victron Energy",
+  "website": "https://victronenergy.com/",
+  "url": "https://mcp.victronenergy.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

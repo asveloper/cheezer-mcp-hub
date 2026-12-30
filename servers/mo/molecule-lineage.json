@@ -1,0 +1,24 @@
+{
+  "name": "Molecule Lineage",
+  "description": "Look up U.S. drug prices, approvals and patents in the records of public offices.",
+  "publisher": "Molecule Lineage",
+  "website": "https://moleculelineage.com/agent-onboarding/SKILL.md",
+  "repository": "https://github.com/writtenonwater99/molecule-lineage-public",
+  "url": "https://moleculelineage.com/api/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Molecule Lineage API key",
+      "hint": "Commercial access key. Omit for keyless calls (find_drug, resolve_ndc, verify_receipt).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Molecule Lineage. US drug records from FDA, CMS, VA and NLM files, cited to file and row, with signed receipts."
+}

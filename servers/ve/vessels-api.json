@@ -1,0 +1,21 @@
+{
+  "name": "Vessels API",
+  "description": "Follow ships by name or number and see how busy ports are with Vessels API.",
+  "publisher": "Vessels API",
+  "website": "https://vessels-api.com/",
+  "url": "https://mcp.vessels-api.com/mcp",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Vessels API key",
+      "hint": "In your account at vessels-api.com. A free trial is available.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ditto",
+  "description": "Look up and change the texts of your app or website that your team keeps in Ditto.",
+  "publisher": "Ditto",
+  "website": "https://dittowords.com/",
+  "url": "https://api.dittowords.com/v2/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CityMall",
+  "description": "Find groceries, clothes and things for the home at CityMall in India.",
+  "publisher": "CityMall",
+  "website": "https://citymall.live/",
+  "url": "https://mcp.citymall.live/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

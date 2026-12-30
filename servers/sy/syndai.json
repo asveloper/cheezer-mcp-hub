@@ -1,0 +1,11 @@
+{
+  "name": "Syndai",
+  "description": "Build, change and publish websites and web apps, add payments, and get them found.",
+  "publisher": "solozerolabs",
+  "website": "https://syndai.ai/",
+  "repository": "https://github.com/solozerolabs/agent-kit",
+  "url": "https://api.syndai.ai/api/v1/coding/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PoleSocietes",
+  "description": "Look up French companies by name or number with their yearly accounts.",
+  "publisher": "PoleSocietes",
+  "website": "https://polesocietes.com/api-entreprises",
+  "url": "https://api.polesocietes.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PoleSocietes API key",
+      "hint": "PoleSocietes API key, sent as a token. The free plan includes 100 searches per month.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PoleSocietes. French company data: search by name or SIREN, legal details and annual financial statements."
+}

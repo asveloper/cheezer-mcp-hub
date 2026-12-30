@@ -1,0 +1,11 @@
+{
+  "name": "mapindex",
+  "description": "Search millions of maps that people made, by topic and place.",
+  "publisher": "mapindex",
+  "website": "https://mapindex.org/",
+  "url": "https://mapindex.org/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "mapindex. Search millions of maps made by people (Google My Maps, uMap, …) by topic and place."
+}

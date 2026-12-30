@@ -1,0 +1,11 @@
+{
+  "name": "Aurora",
+  "description": "Search legal matters, documents and review data your firm keeps with Consilio.",
+  "publisher": "Consilio",
+  "website": "https://www.consilio.com/",
+  "url": "https://mcp.ai.consilio.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

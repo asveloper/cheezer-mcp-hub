@@ -1,0 +1,11 @@
+{
+  "name": "24Rent",
+  "description": "Find a car, van or minibus to rent in Finland, by place and time, with the price and a link.",
+  "publisher": "24Rent",
+  "website": "https://www.24rent.fi/en/",
+  "url": "https://mcp-api.24rent.fi/api/mcp/open",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "24Rent vehicle search. 24Rent rental cars, vans and minibuses in Finland, incl. one-way and leasing, with prices and links."
+}

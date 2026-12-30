@@ -1,0 +1,10 @@
+{
+  "name": "Ultrametric",
+  "description": "Make better startup decisions with step-by-step process guides, researched vendor and product rankings, and a knowledge library.",
+  "publisher": "Ultrametric",
+  "repository": "https://github.com/ultrametricai/ultrametric-plugin",
+  "url": "https://api.ultrametric.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

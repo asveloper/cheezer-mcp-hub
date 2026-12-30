@@ -1,0 +1,12 @@
+{
+  "name": "Art Institute of Chicago",
+  "description": "Look for works of art and their makers at the Art Institute of Chicago and what is on there.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "repository": "https://github.com/cyanheads/art-institute-chicago-mcp-server",
+  "url": "https://art-institute-chicago.caseyjhand.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search Art Institute of Chicago artworks, artists, exhibitions, audio, catalogues, events and hours."
+}

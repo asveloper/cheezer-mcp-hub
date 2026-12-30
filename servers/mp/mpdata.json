@@ -1,0 +1,25 @@
+{
+  "name": "MPData",
+  "description": "Look up prices, stock, reviews and search ranks of goods on Ozon and Wildberries in Russia.",
+  "publisher": "MPData",
+  "website": "https://mpdata.dev/",
+  "repository": "https://github.com/mpdata-dev/ozon-prices-mcp",
+  "url": "https://api.mpdata.dev/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MPData API key",
+      "hint": "Only for clients without browser sign-in:. Free key: app.mpdata.dev/keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "MPData: Ozon и Wildberries. Ozon and Wildberries live data: prices, stock, search places, ads, reviews, sellers"
+}

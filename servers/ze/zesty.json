@@ -1,0 +1,10 @@
+{
+  "name": "Zesty",
+  "description": "Work with your shares and funds from Chile and the U.S. at Zesty, based in Chile.",
+  "publisher": "Zesty",
+  "website": "https://zestyfinance.com/",
+  "url": "https://mcp.zestyfinance.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

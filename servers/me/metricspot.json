@@ -1,0 +1,24 @@
+{
+  "name": "MetricSpot",
+  "description": "Check a website in 91 points for search engines and chat assistants and get the report as PDF.",
+  "publisher": "MetricSpot",
+  "website": "https://metricspot.com/",
+  "repository": "https://github.com/MetricSpot/mcp-server",
+  "url": "https://mcp.metricspot.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MetricSpot API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Six tools for SEO and AI-readability audits. 91 checks, 11 score modules."
+}

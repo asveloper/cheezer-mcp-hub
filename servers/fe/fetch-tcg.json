@@ -1,0 +1,10 @@
+{
+  "name": "Fetch TCG",
+  "description": "Look after the trading cards you buy and sell on Fetch TCG in Australia and New Zealand.",
+  "publisher": "Fetch TCG",
+  "website": "https://fetchtcg.com/",
+  "url": "https://mcp.fetchtcg.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

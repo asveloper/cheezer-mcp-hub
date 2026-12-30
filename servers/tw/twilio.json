@@ -1,0 +1,11 @@
+{
+  "name": "Twilio",
+  "description": "Set up text messages, calls and WhatsApp in your Twilio account and look after its numbers.",
+  "publisher": "Twilio",
+  "website": "https://twilio.com/",
+  "url": "https://mcp.twilio.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 6
+}

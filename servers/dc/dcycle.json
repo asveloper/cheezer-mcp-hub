@@ -1,0 +1,12 @@
+{
+  "name": "Dcycle",
+  "description": "Ask how much greenhouse gas your company causes and keep its climate data in Dcycle.",
+  "publisher": "Dcycle",
+  "website": "https://code.dcycle.io/",
+  "url": "https://mcp.dcycle.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Dcycle. Query greenhouse gas emissions and manage sustainability data in Dcycle."
+}

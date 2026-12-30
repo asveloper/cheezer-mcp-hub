@@ -1,0 +1,11 @@
+{
+  "name": "CaptureBatch",
+  "description": "Monitor client websites with scheduled screenshots and email alerts for visual changes.",
+  "publisher": "CaptureBatch",
+  "website": "https://capturebatch.com/",
+  "repository": "https://github.com/capturebatch/website-screenshot-mcp-server",
+  "url": "https://mcp.capturebatch.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

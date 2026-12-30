@@ -1,0 +1,11 @@
+{
+  "name": "Metricsmine",
+  "description": "On-page SEO report of any URL; crawls, hourly checks and alerts on your own sites.",
+  "publisher": "Metricsmine",
+  "website": "https://www.metricsmine.com/",
+  "repository": "https://github.com/metricsmine/agents",
+  "url": "https://app.metricsmine.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

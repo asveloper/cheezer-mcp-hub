@@ -1,0 +1,10 @@
+{
+  "name": "Abundo",
+  "description": "Find concerts, theatre, films and art in your Abundo subscription in Sweden.",
+  "publisher": "Abundo",
+  "website": "https://abundolive.se/",
+  "url": "https://mcp.abundolive.se/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,261 @@
+{
+  "name": "Consilium Principis",
+  "description": "Ask a board of historical thinkers that answers from their own texts, with every quote checked against its source.",
+  "publisher": "ilyautov",
+  "repository": "https://github.com/ilyautov/consilium-principis",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "fields": [
+    {
+      "id": "consilium_lang",
+      "label": "Language",
+      "hint": "en or ru, for its fixed texts. ru when empty.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "CONSILIUM_LANG"
+    }
+  ],
+  "stars": 10,
+  "excludeTools": [
+    "ollama_status",
+    "ollama_ensure",
+    "ollama_pull",
+    "setup_full",
+    "subscriptions_status",
+    "federation_run_subscriptions",
+    "federation_cancel_subscriptions",
+    "federation_open",
+    "federation_poll",
+    "federation_assemble",
+    "federation_claim",
+    "federation_submit",
+    "federation_heartbeat"
+  ],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "ilyautov/consilium-principis",
+      "commit": "6772ba6b531633b5ccd987a70600a5a661600586",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "python3",
+    "args": ["scripts/mcp_server.py"],
+    "env": {},
+    "lives": true,
+    "bytes": 8716288
+  },
+  "tools": [
+    {
+      "name": "fidelity_check",
+      "description": "Протокол-гейт контура: проверить, дословна ли цитата в корпусе советника → (P1/P2) / (S1/S2) / (не найдено). Помечать ТОЛЬКО при отсюда."
+    },
+    {
+      "name": "add_source",
+      "description": "Затянуть источник в sources/ советника БЕЗ шелла: url (фетч + авто-strip Gutenberg) | text (вставка) | path (локальный текст-файл). Проставляет тир (P1= первоисточник). Скачивание — ПОДТВЕРДИ у…"
+    },
+    {
+      "name": "catalog_list",
+      "description": "Список PD-фигур каталога (общественное достояние) — id/имя/место/издание/PD-basis. Без фетча. Чужой выбирает, кого собрать в совет."
+    },
+    {
+      "name": "catalog_search",
+      "description": "Поиск PD-издания фигуры ВНЕ каталога (Gutenberg через gutendex). Возвращает кандидатов с PD-basis. Оффлайн → честная ошибка."
+    },
+    {
+      "name": "catalog_preview",
+      "description": "Превью PD-издания перед сборкой: сэмпл текста + подпись + PD-host + warnings. НЕ собирает. Это consent-карточка — покажи юзеру ПЕРЕД catalog_add. ref = id каталога ИЛИ прямой url."
+    },
+    {
+      "name": "catalog_add",
+      "description": "Собрать PD-советника ЛОКАЛЬНО из каталога/url. ПОДТВЕРДИ у юзера (Rule 0) — покажи catalog_preview первым. Fetch→сверка подписи (fail-closed на дрейфе)→сборка в advisors/ . Не-PD хост требует…"
+    },
+    {
+      "name": "catalog_verify",
+      "description": "Ритуал целостности каталога (как moat-check): обойти записи, сверить подпись/PD-basis, репортить дрейф. Без сборки."
+    },
+    {
+      "name": "diversity_check",
+      "description": "Ортогональность состава совета (read-only, эхо-камера-детектор): diversity 0..1, дубли-голоса (similarity >= 0.5 → flag=dup), непокрытые оси мышления. ОБЯЗАТЕЛЬНО перед созывом совета (правило 18в)…"
+    },
+    {
+      "name": "explain_self",
+      "description": "Объяснить устройство самого проекта: что это, как работает конкретный тул/правило/концепт (моат/firewall/архитектура), термин глоссария. Возвращает ФАКТЫ с source_ref — проговори их юзеру. topic…"
+    },
+    {
+      "name": "config_get",
+      "description": "Прочитать board_config.json (тюнинг без правки файла): весь конфиг или один ключ (retrieval_mode, abstain_threshold, hybrid_alpha…)."
+    },
+    {
+      "name": "config_set",
+      "description": "Записать ключ в board_config.json (тюнинг из хоста, persistent). ПОДТВЕРДИ у юзера перед вызовом. Напр. retrieval_mode=auto|hybrid, abstain_threshold=0.5."
+    },
+    {
+      "name": "build_lens",
+      "description": "Собрать grounded-ЛИНЗУ из любого источника (линзы личности). Основа → P1 ( дословные слова), reading_notes → U1 ( твоё прочтение, не выдаётся за слова автора). Основа: ground_text (вставка) |…"
+    },
+    {
+      "name": "cite",
+      "description": "ГОТОВЫЕ -цитаты под довод (вместо ручной сборки — так цитата не станет пересказом). Возвращает {quotes:[{text,source,marker}…], best} — вставь любой как есть в opinion.quote, marker подтверждён…"
+    },
+    {
+      "name": "gate_verdict",
+      "description": "Фаза 2 судейства cite (host-режим): передай nonce из judgment_request и свои ЧЕСТНЫЕ оценки релевантности ratings={id: 0-3} по приложенной рубрике — для КАЖДОГО кандидата. Порог и маркеры применяет…"
+    },
+    {
+      "name": "retrieve",
+      "description": "Grounded-пассажи из корпуса советника под запрос (чистый контекст для ризонинга)."
+    },
+    {
+      "name": "capture_situation",
+      "description": "Захват контекста: сырой дамп (чат-лог конфликта/описание решения) → структура (акторы, реплики, явные вопросы). Вход для карты и рейм-чека."
+    },
+    {
+      "name": "situation_analyze",
+      "description": "Ситуационная карта: оценить дерево ходов (ты+оппонент). Возвращает оценку, главную линию, ЧЕСТНЫЙ вердикт. opponent∈{self,person,world}, stance∈{competitive,cooperative}. Фабрикацией (grounded:false)…"
+    },
+    {
+      "name": "situation_stress_test",
+      "description": "Adversarial-стресс-тест карты: держится ли линия под возмущениями мира (invalidate/weaken/inject_counter). Даёт robustness и fragile_under. Возмущает мир/позицию, НЕ уста советников."
+    },
+    {
+      "name": "governance_verify",
+      "description": "Целостность корпуса (Барсик hash-chain): подмена рвёт цепь. Даёт отпечаток-хеш + гистограмму тиров. path = каталог советника/линзы или путь к .jsonl."
+    },
+    {
+      "name": "calibrate",
+      "description": "Рекомендация подачи (светлый/тёмный) по журналу решений + guardrail захвата. Метрика — одобрено-задним-числом, не послушался-ли."
+    },
+    {
+      "name": "mirror_report",
+      "description": "Зеркало дрейфа: заявленные векторы (во времени) vs одобренные выборы → разрыв «говоришь X, выбираешь Y» + дрейф вектора. Не советует, отражает."
+    },
+    {
+      "name": "premortem",
+      "description": "Пре-мортем исхода: сценарии [{label,value,prob}] → ожидаемый исход + крайние случаи. trustworthy=False без истории попаданий (анти-театр)."
+    },
+    {
+      "name": "atomic_grounding",
+      "description": "Атомарная верность: разбить заявление на атомы, сверить каждый гейтом, дать inflation gap (насколько единый score завышает обоснованность)."
+    },
+    {
+      "name": "advisor_weights",
+      "description": "Калибровка совета по ИСХОДУ (петля U1): кто был прав ДЛЯ ТЕБЯ → вес голоса. records=[{advisor,outcome,endorsed}]. Laplace: без данных вес нейтрален."
+    },
+    {
+      "name": "stability",
+      "description": "Доверие через стабильность: вердикты N прогонов → robust/leaning/coin-flip. Отличает устойчивый вывод от монетки в обёртке мудрости."
+    },
+    {
+      "name": "pending_outcomes",
+      "description": "Сёрфейсер петли U1: незакрытые решения () из журнала — «вернись и закрой». Без этого исходы висят вечно и петля не накапливается."
+    },
+    {
+      "name": "loop_status",
+      "description": "Петля исхода. БЕЗ аргументов (старт новой сессии): сам читает журналы (principis.md + relationship.md) и отдаёт висящие -решения + hint, как мягко предложить их закрыть; ноль висящих → тихий…"
+    },
+    {
+      "name": "board_status",
+      "description": "Шасси-онбординг: что на доске готово (Принцепс/советники/линзы) + ОДИН приоритетный следующий шаг сборки. Зови в начале, чтобы вести юзера за руку. Может вернуть pending_outcomes (решения без исхода)…"
+    },
+    {
+      "name": "scaffold_principis",
+      "description": "Собрать principis.md из ответов юзера (who/vector/interface_mode/temperament/not_known). Вектор не дан → пробел держим живым. Возвращает markdown — запиши его."
+    },
+    {
+      "name": "list_recipes",
+      "description": "Меню «что умеет совет» простыми фразами — покажи юзеру, когда он не знает, что спросить, или просит «что ты умеешь / с чего начать». surface: data (сырые рецепты, дефолт) | widget (кликабельный HTML…"
+    },
+    {
+      "name": "validate_decision_map",
+      "description": "Гейты честности карты решения («Principis-расчёт», fail-closed): каждая величина подтверждена юзером (confirmed_by_user), тройки min<=mode<=max / prob в [0,1], статус-кво вариант есть, формулы…"
+    },
+    {
+      "name": "council_verdict",
+      "description": "Вердикт совета по scorecard (read-only, ноль LLM, считает код): после форума по вопросу-решению каждый советник сдаёт оценки вариантов 0..10, вес линзы 1..3, уверенность 1..5, ruin_risk, door…"
+    },
+    {
+      "name": "run_calculation",
+      "description": "Детерминированный Монте-Карло по ВАЛИДНОЙ карте решения (ноль LLM в счёте: считает код, сид фиксирован, тот же сид → тот же результат). Невалидная карта → отказ с errors (fail-closed, доноси их…"
+    },
+    {
+      "name": "save_decision_map",
+      "description": "Сохранить карту решения артефактом decisions/ - .json в корне доски (внутри — карта + МК-сводка с predicted). МУТИРУЮЩИЙ тул: зови ТОЛЬКО с явного согласия юзера (правило 0) — предложи ОДИН РАЗ после…"
+    },
+    {
+      "name": "save_decision_card",
+      "description": "Записать Decision Card артефактом decisions/ - .card.json — момент РЕШЕНИЯ (я выбрал вариант X): UUID (dc_…), prediction contract (числа из mc_run хранятся ЧИСЛАМИ: event probability ИЛИ metric…"
+    },
+    {
+      "name": "close_decision_card",
+      "description": "Закрыть Decision Card фактом исхода (МУТИРУЮЩИЙ, Rule 0): числа (occurred для event / actual в ТЕХ ЖЕ единицах для metric) идут в Card, глиф / остаётся человеку в markdown. Ищет карту по card_id…"
+    },
+    {
+      "name": "prediction_calibration",
+      "description": "Числовая калибровка ПРОГНОЗОВ (не подачи): по закрытым Decision Card считает Brier/log score (события) и MAE/покрытие интервала (величины), журнал по группам kind+unit. Показывай юзеру ТОЛЬКО группы…"
+    },
+    {
+      "name": "render_session",
+      "description": "ОБЯЗАТЕЛЬНЫЙ финал заседания совета в Cowork: отрисовать canon-объект заседания виджетом. Зови этот тул ПОСЛЕДНИМ действием, потом скорми вернувшийся content в mcpvisualizeshow_widget — вердикт…"
+    },
+    {
+      "name": "export_session",
+      "description": "Шеримый пруф заседания (по ЯВНОМУ запросу юзера — правило 0). Отдаёт самодостаточный md (дефолт) | html артефакт: вопрос → советники → -цитаты с источником → синтез + панель «что совет НЕ стал…"
+    },
+    {
+      "name": "decision_record",
+      "description": "Протокол заседания (decision-record / минуты) — по ЯВНОМУ запросу юзера («протокол», «минуты», «оформи решение»). Собирает канонический ВЫХОД совета: позиции советников с допущениями, диссент (из…"
+    },
+    {
+      "name": "proof_card",
+      "description": "Виирал-ассет «show your work»: самодостаточная html-карточка ОДНОЙ цитаты с источником + бейдж « дословно, с первоисточником». Fail-closed: если цитата НЕ дословна в P1/P2-корпусе советника →…"
+    },
+    {
+      "name": "quote_of_day",
+      "description": "Ретеншн-крючок (PULL-ONLY, по запросу): одна -verbatim-цитата дня из P1/P2-корпуса собранного советника + источник. Детерминирована по дате (в течение дня стабильна). advisor_dir опционален (нет →…"
+    },
+    {
+      "name": "validate_manifest",
+      "description": "МОАТ-гейт сборки: проверить тир-манифест советника — region-маркеры реально есть в источнике (иначе тиры съедут, не на тех словах), тиры валидны, файлы на месте. Зови ПЕРЕД build-advisor. advisor_dir…"
+    },
+    {
+      "name": "doctor",
+      "description": "Health-check машины БЕЗ выхода из агента: Python, скилл установлен, какой тир (ollama?), самотест рва (P1→, фейк→None). Read-only. Зови, чтобы понять, готова ли эта машина собирать."
+    },
+    {
+      "name": "build_advisor",
+      "description": "Собрать советника под ключ ИЗ АГЕНТА: манифест-гейт → corpus → kernels → индекс. advisor_dir = advisors/{имя}. ФОНОВЫЙ ДЖОБ (долго): вернёт {job_id} сразу — опрашивай job_status(job_id), не жди…"
+    },
+    {
+      "name": "seed_council",
+      "description": "Собрать стартовый совет PD-мудрецов (Аврелий+Эпиктет) с нуля — холодный старт без шелла. ФОНОВЫЙ ДЖОБ (долго + сеть Gutenberg): вернёт {job_id} сразу, опрашивай job_status. Идемпотентно по уже…"
+    },
+    {
+      "name": "ingest_telegram",
+      "description": "Публичный Telegram-канал → корпус Принцепса (твои слова = P1). ФОНОВЫЙ ДЖОБ (сеть): вернёт {job_id}, опрашивай job_status. handle = @name или name. 0 постов = приватный/неверный/sandbox-блок сети."
+    },
+    {
+      "name": "job_status",
+      "description": "Статус фонового джоба по job_id (от build_advisor/seed_council/ingest_telegram): status = running | done (с result) | error (с error). Опрашивай, пока не done."
+    },
+    {
+      "name": "calibrated_consult_open",
+      "description": "Анти-оверрелайанс ИНСТРУМЕНТ (не совет): зафиксировать ТВОЮ позицию + уверенность (0..1) ДО ответа совета, чтобы потом увидеть свой сдвиг. Зови в режиме calibrated-consult ПЕРЕД тем как спросить…"
+    },
+    {
+      "name": "calibrated_consult_close",
+      "description": "Зафиксировать ТВОЮ позицию ПОСЛЕ ответа совета + получить ЗЕРКАЛО (сдвиг позиции, инфляция уверенности, подавлено ли «не знаю»). followed_council: принял ли ты позицию совета. prediction (опц.)…"
+    },
+    {
+      "name": "calibrated_consult_resolve",
+      "description": "Проставить ИСХОД консульту (когда факт лёг): outcome={resolved_on, occurred|actual, endorsed?}. Кормит калибровку оси оверрелайанса. Fail-closed: нужен прогноз в консульте и верный тип исхода. Сводку…"
+    },
+    {
+      "name": "calibrated_consult_journal",
+      "description": "Сводка ОСИ ОВЕРРЕЛАЙАНСА по твоим консультам: инфляция уверенности, сколько раз «не знаю» подавлено, калибровка followed-совета против самостоятельных. Малое N → trustworthy=false (мало данных)."
+    }
+  ]
+}

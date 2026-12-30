@@ -1,0 +1,27 @@
+{
+  "name": "Qlik",
+  "description": "Ask about your data and work with apps, charts and datasets in Qlik Cloud.",
+  "publisher": "Qlik",
+  "website": "https://qlik.com/",
+  "url": "https://{tenant}.{region}.qlikcloud.com/api/ai/mcp",
+  "category": "data",
+  "signIn": ["own_app"],
+  "fields": [
+    {
+      "id": "tenant",
+      "label": "Qlik tenant",
+      "hint": "The first part of your Qlik Cloud address: acme in acme.eu.qlikcloud.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "region",
+      "label": "Qlik region",
+      "hint": "The second part of your Qlik Cloud address: eu in acme.eu.qlikcloud.com.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Check Payroll",
+  "description": "Run payroll, manage employees and contractors and follow tax filings in Check.",
+  "publisher": "Check",
+  "website": "https://checkhq.com/",
+  "url": "https://mcp.checkhq.com/check/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Check API key",
+      "hint": "In the Check Console, under Developers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "HR, human resources"
+}

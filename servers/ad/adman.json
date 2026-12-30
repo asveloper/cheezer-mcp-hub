@@ -1,0 +1,11 @@
+{
+  "name": "AdMan",
+  "description": "Look after ads and margins of your shop on Mercado Livre, Amazon and Shopee with AdMan.",
+  "publisher": "AdMan",
+  "website": "https://ad-man.io/",
+  "url": "https://mcp.ad-man.io/v1/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

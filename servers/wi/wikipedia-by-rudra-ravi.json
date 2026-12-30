@@ -1,0 +1,109 @@
+{
+  "name": "Wikipedia by Rudra-ravi",
+  "description": "Search Wikipedia in the language you choose and read articles, summaries, sections and facts.",
+  "publisher": "Ravi Kumar E",
+  "repository": "https://github.com/Rudra-ravi/wikipedia-mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "fields": [
+    {
+      "id": "wikipedia_language",
+      "label": "Language",
+      "hint": "Its code, such as de or ru. Without it: en.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "WIKIPEDIA_LANGUAGE"
+    }
+  ],
+  "stars": 310,
+  "excludeTools": [
+    "wikipedia_search_wikipedia",
+    "test_wikipedia_connectivity",
+    "wikipedia_test_wikipedia_connectivity",
+    "wikipedia_get_article",
+    "wikipedia_get_summary",
+    "wikipedia_summarize_article_for_query",
+    "wikipedia_summarize_article_section",
+    "wikipedia_extract_key_facts",
+    "wikipedia_get_related_topics",
+    "wikipedia_get_sections",
+    "wikipedia_get_links",
+    "wikipedia_get_coordinates"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "wikipedia-mcp",
+      "version": "2.0.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "wikipedia-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 72032256
+  },
+  "tools": [
+    {
+      "name": "search_wikipedia",
+      "title": "Search Wikipedia",
+      "description": "Search Wikipedia for articles matching a query.",
+      "readOnly": true
+    },
+    {
+      "name": "get_article",
+      "title": "Get Article",
+      "description": "Get the full content of a Wikipedia article. Returns a dictionary containing article details or an error message if retrieval fails.",
+      "readOnly": true
+    },
+    {
+      "name": "get_summary",
+      "title": "Get Summary",
+      "description": "Get a summary of a Wikipedia article. Returns a dictionary with the title and summary string. On error, includes an error message instead of a summary.",
+      "readOnly": true
+    },
+    {
+      "name": "summarize_article_for_query",
+      "title": "Summarize Article For Query",
+      "description": "Get a summary of a Wikipedia article tailored to a specific query. The summary is a snippet around the query within the article text or summary. The max_length parameter controls the length of the…",
+      "readOnly": true
+    },
+    {
+      "name": "summarize_article_section",
+      "title": "Summarize Article Section",
+      "description": "Get a summary of a specific section of a Wikipedia article. Returns a dictionary containing the section summary or an error.",
+      "readOnly": true
+    },
+    {
+      "name": "extract_key_facts",
+      "title": "Extract Key Facts",
+      "description": "Extract key facts from a Wikipedia article, optionally focused on a topic. Returns a dictionary containing a list of facts.",
+      "readOnly": true
+    },
+    {
+      "name": "get_related_topics",
+      "title": "Get Related Topics",
+      "description": "Get topics related to a Wikipedia article based on links and categories. Returns a list of related topics up to the specified limit.",
+      "readOnly": true
+    },
+    {
+      "name": "get_sections",
+      "title": "Get Sections",
+      "description": "Get the sections of a Wikipedia article. Returns a dictionary with the article title and list of sections.",
+      "readOnly": true
+    },
+    {
+      "name": "get_links",
+      "title": "Get Links",
+      "description": "Get the links contained within a Wikipedia article. Returns a dictionary with the article title and list of links.",
+      "readOnly": true
+    },
+    {
+      "name": "get_coordinates",
+      "title": "Get Coordinates",
+      "description": "Get the coordinates of a Wikipedia article. Returns a dictionary containing coordinate information.",
+      "readOnly": true
+    }
+  ]
+}

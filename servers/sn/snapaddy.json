@@ -1,0 +1,22 @@
+{
+  "name": "snapAddy",
+  "description": "See the contacts you collected at trade fairs with snapAddy and look up data on companies.",
+  "publisher": "snapAddy",
+  "website": "https://www.snapaddy.com/",
+  "url": "https://mcp.snapaddy.com/mcp",
+  "category": "sales",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "snapAddy API token",
+      "hint": "In the snapAddy dashboard under Profile, Security, API token. It can do what you can do there.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

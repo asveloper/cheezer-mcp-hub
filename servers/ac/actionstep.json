@@ -1,0 +1,11 @@
+{
+  "name": "Actionstep",
+  "description": "Look up the matters, contacts and tasks of your law firm in Actionstep.",
+  "publisher": "Actionstep",
+  "website": "https://actionstep.com/",
+  "url": "https://mcp.actionstep.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

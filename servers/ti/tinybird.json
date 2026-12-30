@@ -1,0 +1,22 @@
+{
+  "name": "Tinybird",
+  "description": "Ask questions about the data in your Tinybird workspace.",
+  "publisher": "Tinybird",
+  "website": "https://www.tinybird.co/",
+  "url": "https://mcp.tinybird.co/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Tinybird token",
+      "hint": "In your Tinybird workspace, in the sidebar under Tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

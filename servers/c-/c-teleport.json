@@ -1,0 +1,11 @@
+{
+  "name": "C Teleport",
+  "description": "See the flights, hotels and bills of your travelling crews in C Teleport.",
+  "publisher": "C Teleport",
+  "website": "https://cteleport.com/",
+  "url": "https://mcp.cteleport.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

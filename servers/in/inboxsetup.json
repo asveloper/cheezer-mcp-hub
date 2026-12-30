@@ -1,0 +1,11 @@
+{
+  "name": "InboxSetup",
+  "description": "Check the email settings of a domain, such as SPF and DKIM, and find out why mails bounce.",
+  "publisher": "InboxSetup",
+  "website": "https://inboxsetup.org/",
+  "url": "https://inboxsetup.org/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "InboxSetup Email DNS Checker. Check SPF, DKIM, DMARC, MX and BIMI for any domain and explain email bounce errors. Free, no key."
+}

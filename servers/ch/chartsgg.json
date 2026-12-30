@@ -1,0 +1,11 @@
+{
+  "name": "chartsgg",
+  "description": "Look up crypto prices, open interest, funding and liquidations, and screen the market. It only reads.",
+  "publisher": "chartsgg",
+  "website": "https://chartsgg.com/",
+  "url": "https://mcp.chartsgg.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Charts. Crypto market data for AI: candles, open interest, funding, liquidations, screener. Read-only."
+}

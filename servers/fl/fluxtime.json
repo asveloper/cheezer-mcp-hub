@@ -1,0 +1,11 @@
+{
+  "name": "FluxTime",
+  "description": "Plan your day with goals, tasks and events in FluxTime.",
+  "publisher": "FluxTime",
+  "website": "https://www.fluxtime.io/",
+  "url": "https://mcp.fluxtime.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FluxTime. Read and update your FluxTime goals, projects, tasks, events, reminders and journal time logs."
+}

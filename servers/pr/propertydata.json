@@ -1,0 +1,12 @@
+{
+  "name": "PropertyData",
+  "description": "Look up UK property: prices, rents, past sales, planning, flood risk and titles.",
+  "publisher": "PropertyData",
+  "website": "https://propertydata.co.uk/ai",
+  "url": "https://api.propertydata.co.uk/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "PropertyData. UK property data: prices, rents, valuations, sold prices, planning, flood risk, titles and UPRNs."
+}

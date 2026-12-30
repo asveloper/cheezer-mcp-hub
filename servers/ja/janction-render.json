@@ -1,0 +1,10 @@
+{
+  "name": "JANCTION Render",
+  "description": "JANCTION Render: Blender scenes and 3D models (GLB, FBX, USD, OBJ, STL) rendered on cloud GPUs from the AI: product shots, 360-degree turntables, animations and stills. Preview in seconds with a critic, then the final.",
+  "publisher": "JasmyLab-JANCTION",
+  "repository": "https://github.com/JasmyLab-JANCTION/janction-render",
+  "url": "https://render.janction.jp/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 5
+}

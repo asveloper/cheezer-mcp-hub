@@ -1,0 +1,53 @@
+{
+  "name": "Negaresh",
+  "description": "Look up the rules of written Persian and check a text against them.",
+  "publisher": "Aricept094",
+  "repository": "https://github.com/Aricept094/negaresh",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 4,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Aricept094/negaresh",
+      "commit": "e6899edc3aff472483d9613f2d9f782158956036",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "negaresh",
+    "args": ["serve"],
+    "env": {},
+    "lives": false,
+    "bytes": 39264256
+  },
+  "tools": [
+    {
+      "name": "search_rules",
+      "description": "Search the Persian writing rule set (Iranian standard Persian) by topic, word or phrase, in Persian or English. Use before changing spelling, spacing, grammar or usage you are not sure about. Returns…",
+      "readOnly": true
+    },
+    {
+      "name": "get_rule",
+      "description": "Get one full rule by ID (for example ORT-002), with all examples, exceptions and source details. Use after search_rules or when a finding cites a rule ID.",
+      "readOnly": true
+    },
+    {
+      "name": "get_profile",
+      "description": "Without arguments: list writing profiles, limits, and rule counts by review status and evidence class. With profile_id: conventions and preservation policy for that kind of text. Call once at the…",
+      "readOnly": true
+    },
+    {
+      "name": "check_mechanics",
+      "description": "Run deterministic checks (M01-M16) on Persian text: Arabic letters and letters of other languages, presentation forms and non-NFC sequences, digits, number separators (٫ ٬), percent and minus signs…",
+      "readOnly": true
+    },
+    {
+      "name": "validate_patches",
+      "description": "Validate proposed edits against the exact original and return the rebuilt text. Pass validation_context fields from check_mechanics (do not re-send the original; a remote server that keeps no texts…",
+      "readOnly": true
+    }
+  ]
+}

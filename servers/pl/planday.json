@@ -1,0 +1,12 @@
+{
+  "name": "Planday",
+  "description": "View and manage shifts, employees, time off and working hours in Planday.",
+  "publisher": "Planday",
+  "website": "https://planday.com/",
+  "url": "https://public-mcp-server.prod-westeurope.planday.cloud/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "HR, human resources"
+}

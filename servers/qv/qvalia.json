@@ -1,0 +1,11 @@
+{
+  "name": "Qvalia",
+  "description": "Send and receive electronic invoices and orders in the Peppol network with Qvalia.",
+  "publisher": "Qvalia",
+  "website": "https://qvalia.com/",
+  "url": "https://mcp.qvalia.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

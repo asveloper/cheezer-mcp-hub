@@ -1,0 +1,11 @@
+{
+  "name": "TaParcelle",
+  "description": "Look up zoning, permits and council decisions for land in Quebec on TaParcelle. It only reads.",
+  "publisher": "TaParcelle",
+  "website": "https://www.taparcelle.ca/connecteur",
+  "url": "https://mcp.taparcelle.ca/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TaParcelle, renseignement foncier du Québec. Québec land intelligence: municipal decisions, zoning, assessment roll, registry, permits."
+}

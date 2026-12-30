@@ -1,0 +1,11 @@
+{
+  "name": "ArabyHost",
+  "description": "Manage an ArabyHost hosting account: domains, DNS, files, databases, email, WordPress and SSL.",
+  "publisher": "ArabyHost",
+  "website": "https://arabyhost.com/en/ai/",
+  "repository": "https://github.com/arabyhost/arabyhost-mcp",
+  "url": "https://panel.arabyhost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

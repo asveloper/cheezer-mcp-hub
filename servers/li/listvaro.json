@@ -1,0 +1,11 @@
+{
+  "name": "Listvaro",
+  "description": "Clean lists of email addresses: find doubles, check their domains and repair broken rows.",
+  "publisher": "Listvaro",
+  "website": "https://listvaro.com/",
+  "url": "https://listvaro.com/api/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Listvaro B2B Data Hygiene & Email Verification MCP. Browser-local B2B email & CSV hygiene plus stateless edge DoH MX/SPF/DMARC verification."
+}

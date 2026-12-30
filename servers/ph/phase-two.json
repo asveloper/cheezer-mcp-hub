@@ -1,0 +1,12 @@
+{
+  "name": "Phase Two",
+  "description": "Look after your Keycloak clusters, organizations and ways to sign in, hosted at Phase Two.",
+  "publisher": "Phase Two",
+  "website": "https://phasetwo.io/docs/introduction/",
+  "repository": "https://github.com/p2-inc/keycloak-skills",
+  "url": "https://mcp.phasetwo.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Phase Two Keycloak. Set up passwordless login, SSO, organizations and clusters on Phase Two hosted Keycloak.. e-signature, electronic signature"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tokenize",
+  "description": "See how much your team uses language models and what it costs in Tokenize. It only reads.",
+  "publisher": "Tokenize",
+  "website": "https://tokenizehq.com/",
+  "url": "https://mcp.tokenizehq.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

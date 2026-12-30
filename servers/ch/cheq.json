@@ -1,0 +1,10 @@
+{
+  "name": "CheQ",
+  "description": "See your credit card bills in India and start paying them in CheQ.",
+  "publisher": "CheQ",
+  "website": "https://cheq.one/",
+  "url": "https://mcp.cheq.one/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

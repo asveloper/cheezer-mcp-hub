@@ -1,0 +1,11 @@
+{
+  "name": "Ohmyfin Payment Check",
+  "description": "Check a payee's BIC and IBAN before you pay: bank, sanctions and arrival time.",
+  "publisher": "Ohmyfin",
+  "website": "https://mcp.ohmyfin.ai/",
+  "url": "https://mcp.ohmyfin.ai/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Check a payee's BIC and IBAN before you pay: bank, sanctions, correspondents, arrival time. Plus FX."
+}

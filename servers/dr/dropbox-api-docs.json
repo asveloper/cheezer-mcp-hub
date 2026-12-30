@@ -1,0 +1,10 @@
+{
+  "name": "Dropbox API Docs",
+  "description": "Look up how to store, share and sync files with the API of Dropbox.",
+  "publisher": "Dropbox",
+  "website": "https://dropboxapi.com/",
+  "url": "https://docs.dropboxapi.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

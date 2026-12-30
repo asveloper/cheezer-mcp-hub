@@ -1,0 +1,11 @@
+{
+  "name": "Dapta",
+  "description": "Work with the automatic calls and messages to your sales contacts in Dapta.",
+  "publisher": "Dapta",
+  "website": "https://dapta.ai/",
+  "url": "https://mcp.dapta.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Radicado Uno",
+  "description": "Colombian company and procurement data by NIT, each field with its official source. Free checks.",
+  "publisher": "odela-pixel",
+  "website": "https://radicadouno.co/",
+  "repository": "https://github.com/odela-pixel/radicadouno-mcp",
+  "url": "https://mcp.radicadouno.co/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Not needed to connect, for radicadouno_comprobar (free, 10/day) or to buy a key or a report from within the server.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

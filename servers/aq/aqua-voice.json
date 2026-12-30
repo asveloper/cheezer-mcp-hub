@@ -1,0 +1,13 @@
+{
+  "name": "Aqua Voice",
+  "description": "Search your dictations, read transcripts and manage your dictionary in Aqua.",
+  "publisher": "Aqua Voice",
+  "website": "https://aquavoice.com/",
+  "repository": "https://github.com/aqua-voice/aqua-cursor-plugin",
+  "url": "https://api.aquavoice.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Aqua Voice. Search stored Aqua dictations, read transcripts, and manage your dictionary and settings."
+}

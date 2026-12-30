@@ -1,0 +1,10 @@
+{
+  "name": "Office Hours",
+  "description": "Find paid calls and surveys that fit what you know at Office Hours.",
+  "publisher": "Office Hours",
+  "website": "https://officehours.com/",
+  "url": "https://mcp.officehours.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

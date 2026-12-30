@@ -1,0 +1,11 @@
+{
+  "name": "Affinity",
+  "description": "Search and update companies, people, notes and deals in your Affinity CRM.",
+  "publisher": "Affinity",
+  "website": "https://www.affinity.co/",
+  "url": "https://mcp.affinity.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

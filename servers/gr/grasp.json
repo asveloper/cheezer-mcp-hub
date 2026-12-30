@@ -1,0 +1,10 @@
+{
+  "name": "Grasp",
+  "description": "Find, screen and analyze private companies for investments and acquisitions.",
+  "publisher": "Grasp",
+  "website": "https://grasp-ai.com/",
+  "url": "https://app.grasp-ai.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

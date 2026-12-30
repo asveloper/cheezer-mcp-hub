@@ -1,0 +1,11 @@
+{
+  "name": "ChefBear",
+  "description": "Save, find, read and share your ChefBear restaurant menus and pick dishes that suit your tastes.",
+  "publisher": "awesome-bears",
+  "website": "https://www.chef-bear.com/",
+  "repository": "https://github.com/awesome-bears/chefbear-skill",
+  "url": "https://chef-bear.com/api/menu-sharing/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

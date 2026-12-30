@@ -1,0 +1,10 @@
+{
+  "name": "StalkChain Data",
+  "description": "Research crypto trader wallets, performance, token holders, and on-chain flows through the hosted StalkChain Data connector.",
+  "publisher": "StalkChain",
+  "repository": "https://github.com/StalkChain/fomo-mcp-api",
+  "url": "https://data.stalkchain.com/mcp/directory",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Arkose Labs",
+  "description": "Look after your protection against bots and fraud in the portal of Arkose Labs.",
+  "publisher": "Arkose Labs",
+  "website": "https://arkoselabs.com/",
+  "url": "https://mcp.arkoselabs.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

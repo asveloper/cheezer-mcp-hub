@@ -1,0 +1,11 @@
+{
+  "name": "ShareGate",
+  "description": "Move and tidy up your company's Microsoft 365 with ShareGate and see who shares what.",
+  "publisher": "ShareGate",
+  "website": "https://sharegate.com/",
+  "url": "https://mcp.sharegate.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

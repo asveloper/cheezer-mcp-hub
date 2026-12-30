@@ -1,0 +1,11 @@
+{
+  "name": "Barcode Generator",
+  "description": "Make the barcode of a product or book, such as UPC, EAN or ISBN, as PNG or SVG.",
+  "publisher": "Barcode Report",
+  "website": "https://barcodereport.com/barcode-generator",
+  "url": "https://barcodereport.com/api/mcp/generator",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Free Barcode Generator. Generate scannable UPC, EAN, ISBN, Code 128, Code 39 & ITF-14 PNG/SVG barcodes. Free, no API key."
+}

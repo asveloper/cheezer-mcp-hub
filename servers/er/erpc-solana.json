@@ -1,0 +1,10 @@
+{
+  "name": "ERPC Solana",
+  "description": "Read data from the Solana network through the servers of ERPC.",
+  "publisher": "ERPC",
+  "website": "https://erpc.global/",
+  "url": "https://mcp-solana-rpc-api.erpc.global/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

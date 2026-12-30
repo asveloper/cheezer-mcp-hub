@@ -1,0 +1,12 @@
+{
+  "name": "Specway API Library",
+  "description": "Find out how to call over 1,400 public APIs and keep your own API docs at Specway.",
+  "publisher": "Specway",
+  "website": "https://specway.com/help/ai-and-agents/use-specway-in-ai-assistants",
+  "repository": "https://github.com/specway/specway-mcp",
+  "url": "https://specway.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Specway API Library. Look up 1,400+ public APIs from their OpenAPI docs, and manage your own Specway docs after sign-in."
+}

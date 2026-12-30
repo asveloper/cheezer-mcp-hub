@@ -1,0 +1,11 @@
+{
+  "name": "EasyTerritory",
+  "description": "Draw sales territories on a map and look into them with EasyTerritory.",
+  "publisher": "EasyTerritory",
+  "website": "https://easyterritory.ai/",
+  "url": "https://mcp.easyterritory.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "EasyTerritory MCP. Build, balance, realign and analyze sales/service territories; geocode, route, schedule, live map."
+}

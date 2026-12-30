@@ -1,0 +1,23 @@
+{
+  "name": "Hiring Cafe Jobs Scraper & API",
+  "description": "Search the newest jobs on Hiring Cafe with links to apply.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/hiringcafe-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/hiringcafe-jobs-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/hiringcafe-jobs-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

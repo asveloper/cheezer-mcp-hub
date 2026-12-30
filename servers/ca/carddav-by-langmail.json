@@ -1,0 +1,83 @@
+{
+  "name": "CardDAV by langmail",
+  "description": "Look up, add and change contacts in any address book that speaks CardDAV, such as iCloud, Fastmail or Nextcloud.",
+  "publisher": "langmail",
+  "repository": "https://github.com/langmail/carddav-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "carddav_base_url",
+      "label": "Address of the contacts server",
+      "hint": "Such as https://contacts.icloud.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "CARDDAV_BASE_URL"
+    },
+    {
+      "id": "carddav_username",
+      "label": "User name",
+      "hint": "For most, the email address.",
+      "secret": false,
+      "in": "env",
+      "variable": "CARDDAV_USERNAME"
+    },
+    {
+      "id": "carddav_password",
+      "label": "Password",
+      "hint": "An app password where your provider has them.",
+      "secret": true,
+      "in": "env",
+      "variable": "CARDDAV_PASSWORD"
+    }
+  ],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "carddav-mcp",
+      "version": "2.2.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "carddav-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 23949312
+  },
+  "tools": [
+    {
+      "name": "create_contact",
+      "title": "Create contact",
+      "description": "Creates a new contact (vCard) in the address book. Use it only for someone not yet in the address book: check list_contacts first, and use update_contact to change or add details of a contact who…"
+    },
+    {
+      "name": "list_contacts",
+      "title": "List contacts",
+      "description": "Lists every contact in one address book. Use it to find a contact by name, email or phone, and to get the uid that get_contact, update_contact and delete_contact need. Returns a summary per contact…",
+      "readOnly": true
+    },
+    {
+      "name": "get_contact",
+      "title": "Get contact",
+      "description": "Gets every detail of one contact. Use it when the summary from list_contacts is not enough, for example for the organisation, job title, note or relations, or before update_contact to see the current…",
+      "readOnly": true
+    },
+    {
+      "name": "update_contact",
+      "title": "Update contact",
+      "description": "Changes fields of a contact who already exists, including adding or removing a single email or phone; use create_contact only for someone new and delete_contact only to remove the whole contact. Only…"
+    },
+    {
+      "name": "delete_contact",
+      "title": "Delete contact",
+      "description": "Permanently deletes one whole contact from the address book; it cannot be undone. Use it only when the user asks to remove the contact itself. To remove a single detail such as one email, phone or…"
+    },
+    {
+      "name": "list_address_books",
+      "title": "List address books",
+      "description": "Lists the user's address books. Call it first: every other contact tool needs an addressBookUrl, which is the url of one of these address books. Returns each address book's url and, when the server…",
+      "readOnly": true
+    }
+  ]
+}

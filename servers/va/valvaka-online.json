@@ -1,0 +1,10 @@
+{
+  "name": "Valvaka.online",
+  "description": "Look up results of the Swedish election by town and party on Valvaka.online. It only reads.",
+  "publisher": "Valvaka.online",
+  "website": "https://valvaka.online/",
+  "url": "https://mcp.valvaka.online/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true
+}

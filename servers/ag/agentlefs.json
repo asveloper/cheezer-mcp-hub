@@ -1,0 +1,11 @@
+{
+  "name": "agentleFS",
+  "description": "Keep one shared memory for all your AI apps, with permissions for each.",
+  "publisher": "agentleFS",
+  "website": "https://agentlefs.com/docs/connect",
+  "repository": "https://github.com/agentleFS/plugins",
+  "url": "https://mcp.agentlefs.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

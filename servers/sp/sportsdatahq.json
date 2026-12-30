@@ -1,0 +1,23 @@
+{
+  "name": "SportsDataHQ",
+  "description": "Look up scores, plays and player figures from the NHL, NFL, NBA, MLB and soccer.",
+  "publisher": "SportsDataHQ",
+  "website": "https://sportsdatahq.com/",
+  "url": "https://mcp.sportsdatahq.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SportsDataHQ API key",
+      "hint": "Your SportsDataHQ API key. Get a free key (1000 credits every month) at app.sportsdatahq.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SportsDataHQ. Sports data API for NHL, NFL, NBA, MLB and more: stats, odds, one free key, 1000 credits."
+}

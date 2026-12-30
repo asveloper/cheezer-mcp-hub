@@ -1,0 +1,11 @@
+{
+  "name": "WGSN",
+  "description": "Look up trend forecasts for fashion, beauty, food and interiors on WGSN.",
+  "publisher": "WGSN",
+  "website": "https://wgsn.com/",
+  "url": "https://mcp.wgsn.com/intelligence",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DownBad",
+  "description": "Uptime monitoring: read monitors and incidents, diagnose a failure, recheck after a fix.",
+  "publisher": "DownBad",
+  "website": "https://downbad.app/",
+  "repository": "https://github.com/downbadapp/downbad-plugin",
+  "url": "https://mcp.downbad.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "klyo games",
+  "description": "Publish, play-test and fix HTML5 browser games, with real tester recordings.",
+  "publisher": "krastranseu-lang",
+  "website": "https://games.klyo.pl/",
+  "repository": "https://github.com/krastranseu-lang/klyo-games-mcp",
+  "url": "https://panel.klyo.pl/mcp?profil=gry",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

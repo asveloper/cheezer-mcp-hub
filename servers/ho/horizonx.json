@@ -1,0 +1,11 @@
+{
+  "name": "HorizonX",
+  "description": "Search HorizonX components, shaders, textures and mockups and export them as HTML, Svelte or React.",
+  "publisher": "Mdx2025",
+  "website": "https://horizonx.so/",
+  "repository": "https://github.com/Mdx2025/horizonx-agent-plugin",
+  "url": "https://horizonx.so/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 8
+}

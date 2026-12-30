@@ -1,0 +1,23 @@
+{
+  "name": "PRIMA",
+  "description": "Look up German and EU laws word by word, renewed each day from official sources, with PRIMA.",
+  "publisher": "PLANIT // PRIMA",
+  "website": "https://mcp.planitprima.com/",
+  "repository": "https://github.com/PLANIT-TECH/primamcp",
+  "url": "https://mcp.planitprima.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PRIMA API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PRIMAMCP. Verified, citable German & EU law for any LLM. Daily updates from official sources, hosted in DE."
+}

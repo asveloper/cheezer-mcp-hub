@@ -1,0 +1,11 @@
+{
+  "name": "AssetLog",
+  "description": "Search vehicles, homes and jobs and manage your own listings and enquiries on AssetLog.",
+  "publisher": "AssetLog",
+  "website": "https://assetlog.ai/",
+  "url": "https://api.assetlog.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AssetLog. Search vehicles, real estate and jobs; manage your listings, alerts, enquiries and viewings."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Attention",
+  "description": "Search recorded sales calls, meetings and emails in Attention and turn them into next steps.",
+  "publisher": "Attention",
+  "website": "https://attention.com/",
+  "url": "https://api.attention.tech/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

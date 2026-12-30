@@ -1,0 +1,13 @@
+{
+  "name": "POEditor",
+  "description": "Manage the translations of your software in POEditor.",
+  "publisher": "POEditor",
+  "website": "https://poeditor.com/",
+  "repository": "https://github.com/POEditor/poeditor-mcp",
+  "url": "https://mcp.poeditor.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "POEditor. Official MCP server for POEditor, the translation management system. Hosted, OAuth 2.1."
+}

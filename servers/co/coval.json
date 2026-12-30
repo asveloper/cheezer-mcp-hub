@@ -1,0 +1,11 @@
+{
+  "name": "Coval",
+  "description": "Test phone assistants before they talk to customers and check their calls in Coval.",
+  "publisher": "Coval",
+  "website": "https://coval.dev/",
+  "url": "https://mcp.coval.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

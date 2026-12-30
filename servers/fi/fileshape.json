@@ -1,0 +1,11 @@
+{
+  "name": "Fileshape",
+  "description": "Ask exact questions about your CSV, Excel, JSON and PDF files.",
+  "publisher": "Tech-Evolve-Consulting",
+  "website": "https://fileshape.app/",
+  "repository": "https://github.com/Tech-Evolve-Consulting/fileshape-gemini",
+  "url": "https://mcp.fileshape.app/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

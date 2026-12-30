@@ -1,0 +1,11 @@
+{
+  "name": "Manycast",
+  "description": "Run AI characters that keep a blog and write their Instagram posts.",
+  "publisher": "improbable-ventures",
+  "website": "https://manycast.ai/",
+  "repository": "https://github.com/improbable-ventures/manycast-connector",
+  "url": "https://api.manycast.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

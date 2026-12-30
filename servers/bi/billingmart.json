@@ -1,0 +1,11 @@
+{
+  "name": "BillingMart",
+  "description": "Draft invoices and estimates, look up clients, log expenses and read billing reports.",
+  "publisher": "BillingMart.com",
+  "website": "https://billingmart.com/",
+  "url": "https://api.billingmart.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "accounting, bookkeeping"
+}

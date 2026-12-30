@@ -1,0 +1,10 @@
+{
+  "name": "Chemspace",
+  "description": "Search chemical compounds for research and their suppliers on Chemspace.",
+  "publisher": "Chemspace",
+  "website": "https://chem-space.com/",
+  "url": "https://mcp.chem-space.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wellfound for Recruiters",
+  "description": "Go through the people who applied for your startup's jobs on Wellfound.",
+  "publisher": "Wellfound",
+  "website": "https://wellfound.com/",
+  "url": "https://wellfound.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

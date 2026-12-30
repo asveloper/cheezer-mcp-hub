@@ -1,0 +1,11 @@
+{
+  "name": "ListMitten",
+  "description": "Lists your AI agent keeps for you: packing lists, groceries, reading lists and checklists.",
+  "publisher": "ListMitten",
+  "website": "https://listmitten.com/",
+  "repository": "https://github.com/listmitten/listmitten-plugin",
+  "url": "https://listmitten.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

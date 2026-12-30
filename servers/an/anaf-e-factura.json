@@ -1,0 +1,12 @@
+{
+  "name": "ANAF e-Factura",
+  "description": "Check an e-invoice for Romania, turn it into a PDF and look up firms in the VAT register.",
+  "publisher": "Foreverworks",
+  "website": "https://foreverworks.github.io/",
+  "repository": "https://github.com/foreverworks/mcps",
+  "url": "https://mcp.foreverworks.com/anaf-efactura",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ANAF e-Factura. Read, check and file a Romanian company's e-invoices and e-Transport declarations with ANAF."
+}

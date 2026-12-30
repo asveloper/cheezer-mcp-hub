@@ -1,0 +1,10 @@
+{
+  "name": "Factomos",
+  "description": "Write quotes and invoices and follow payments in Factomos, from France.",
+  "publisher": "Factomos",
+  "website": "https://factomos.com/",
+  "url": "https://mcp.factomos.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "officina.it",
+  "description": "Read customers, vehicles, work orders and invoices of your Italian garage in officina.it.",
+  "publisher": "officina.it",
+  "website": "https://officina.it/",
+  "url": "https://mcp.officina.it/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "officina.it. Read your officina.it workshop data: customers, vehicles, worksheets, invoices, calendar."
+}

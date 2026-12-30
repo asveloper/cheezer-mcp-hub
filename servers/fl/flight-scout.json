@@ -1,0 +1,24 @@
+{
+  "name": "Flight Scout",
+  "description": "Find cheap flights and the days on which a trip costs least, also with hidden-city tickets.",
+  "publisher": "Flight Scout",
+  "website": "https://www.flightscout.fly/",
+  "repository": "https://github.com/EBOLABOY/flight-scout-mcp",
+  "url": "https://www.flightscout.fly/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Flight Scout API key",
+      "hint": "Flight Scout API key. Works keyless out of the box (up to 20 trial calls / 60 units per IP/day); pass a free key for 100 Flight Units/mo at flightscout.fly/register.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Flight Scout. Keyless-trial flight search, hidden-city deals & destination explore across 10 markets.. travel, booking, trips"
+}

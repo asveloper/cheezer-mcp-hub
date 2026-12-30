@@ -1,0 +1,11 @@
+{
+  "name": "Dynamoi",
+  "description": "Create free Smart Links, prepare Spotify campaigns and check ad results.",
+  "publisher": "getDynamoi",
+  "website": "https://dynamoi.com/",
+  "repository": "https://github.com/getDynamoi/agent-plugins",
+  "url": "https://dynamoi.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

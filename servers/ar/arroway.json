@@ -1,0 +1,11 @@
+{
+  "name": "Arroway",
+  "description": "Keep people and AI agents working by the decisions your team has made.",
+  "publisher": "oaleviola",
+  "website": "https://www.arroway.app/",
+  "repository": "https://github.com/oaleviola/arroway-plugin",
+  "url": "https://www.arroway.app/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 3
+}

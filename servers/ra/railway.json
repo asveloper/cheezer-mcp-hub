@@ -1,0 +1,12 @@
+{
+  "name": "Railway",
+  "description": "Deploy, manage and debug apps and databases on Railway and read their logs.",
+  "publisher": "Railway",
+  "website": "https://railway.com/",
+  "url": "https://mcp.railway.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Railway MCP. Develop, manage, and debug Railway projects, services, and deployments from within agents."
+}

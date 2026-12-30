@@ -1,0 +1,11 @@
+{
+  "name": "Evermatter",
+  "description": "Memory and knowledge: Evermatter Cloud, or your own local Markdown/Obsidian vault.",
+  "publisher": "substrate-systems",
+  "website": "https://evermatter.ai/",
+  "repository": "https://github.com/substrate-systems/evermatter",
+  "url": "https://mcp.evermatter.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 11
+}

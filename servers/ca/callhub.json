@@ -1,0 +1,12 @@
+{
+  "name": "CallHub",
+  "description": "Look after the call, text and email campaigns of your organization in CallHub.",
+  "publisher": "CallHub",
+  "website": "https://callhub.io/",
+  "url": "https://mcp.callhub.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "email marketing, newsletters, mailing"
+}

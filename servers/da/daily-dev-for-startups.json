@@ -1,0 +1,11 @@
+{
+  "name": "daily.dev for Startups",
+  "description": "See which topics developers read about last week on daily.dev and post to your groups there.",
+  "publisher": "daily.dev",
+  "website": "https://daily.dev/",
+  "url": "https://api.daily.dev/mcp/startups",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

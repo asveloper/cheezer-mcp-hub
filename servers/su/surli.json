@@ -1,0 +1,11 @@
+{
+  "name": "Surli",
+  "description": "Make short links with Surli, name them as you like and change where they lead.",
+  "publisher": "Surli",
+  "website": "https://surl.li/",
+  "url": "https://mcp.surl.li/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

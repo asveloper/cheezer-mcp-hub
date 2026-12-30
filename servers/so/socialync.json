@@ -1,0 +1,11 @@
+{
+  "name": "Socialync",
+  "description": "Draft, schedule, and publish posts to 8 social platforms with human approval via Socialync OAuth.",
+  "publisher": "JackVitick",
+  "website": "https://www.socialync.io/",
+  "repository": "https://github.com/JackVitick/socialync-mcp",
+  "url": "https://mcp.socialync.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 3
+}

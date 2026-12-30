@@ -1,0 +1,11 @@
+{
+  "name": "Noergo",
+  "description": "A whiteboard your AI agent writes on: columns, cards and mind maps that update as you talk.",
+  "publisher": "nhkameda",
+  "website": "https://noergo.com/",
+  "repository": "https://github.com/nhkameda/noergo-plugin",
+  "url": "https://noergo.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

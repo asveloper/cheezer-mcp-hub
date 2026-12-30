@@ -1,0 +1,11 @@
+{
+  "name": "Provigis",
+  "description": "Check whether your suppliers have handed in the right papers in Provigis, from France.",
+  "publisher": "Provigis",
+  "website": "https://provigis.com/",
+  "url": "https://mcp.provigis.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

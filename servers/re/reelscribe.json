@@ -1,0 +1,13 @@
+{
+  "name": "ReelScribe",
+  "description": "Turn Instagram Reels and other social videos into text, one by one or a whole channel.",
+  "publisher": "ReelScribe",
+  "website": "https://reelscribe.app/",
+  "repository": "https://github.com/rara-cyber/reelscribe-mcp-server",
+  "url": "https://reelscribe.app/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "ReelScribe. Transcribe social videos, selected comments, URL batches and Instagram channels."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cossistant",
+  "description": "Look at the support chats with the users of your app in Cossistant. It only reads.",
+  "publisher": "Cossistant",
+  "website": "https://cossistant.com/",
+  "url": "https://api.cossistant.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

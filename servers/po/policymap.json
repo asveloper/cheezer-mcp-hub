@@ -1,0 +1,11 @@
+{
+  "name": "PolicyMap",
+  "description": "Look up data on places in the U.S. on the maps of PolicyMap, from income to health.",
+  "publisher": "PolicyMap",
+  "website": "https://policymap.com/",
+  "url": "https://mcp.policymap.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

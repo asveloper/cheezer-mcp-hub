@@ -1,0 +1,12 @@
+{
+  "name": "Wisesheets",
+  "description": "Look up financial statements, dividends and prices of listed companies.",
+  "publisher": "Wisesheets",
+  "website": "https://wisesheets.io/",
+  "url": "https://mcp.wisesheets.io/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Wisesheets Financial Data. Financial statements, metrics, dividends, and price data for public companies."
+}

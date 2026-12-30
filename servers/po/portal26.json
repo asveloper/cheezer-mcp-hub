@@ -1,0 +1,11 @@
+{
+  "name": "Portal26",
+  "description": "See which chat assistants your staff use, what they cost and what risks they bring, in Portal26.",
+  "publisher": "Portal26",
+  "website": "https://portal26.ai/",
+  "url": "https://mcp.portal26.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

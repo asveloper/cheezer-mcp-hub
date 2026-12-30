@@ -1,0 +1,10 @@
+{
+  "name": "Do It",
+  "description": "Read and manage your do-it tasks and capture manual steps from your IDE or coding agent.",
+  "publisher": "reinaldomoreira",
+  "repository": "https://github.com/reinaldomoreira/do-it-mcp",
+  "url": "https://fhfnyzkocsetxnntrkmx.supabase.co/functions/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

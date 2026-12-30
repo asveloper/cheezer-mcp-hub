@@ -1,0 +1,23 @@
+{
+  "name": "clickd",
+  "description": "See how search engines and AI assistants read a website and what to fix first.",
+  "publisher": "clickd",
+  "website": "https://clickd.com/agents",
+  "url": "https://clickd.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "clickd API key",
+      "hint": "Without one, an agent can sign up with mttr_signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "clickd. Reads a site as search engines and AI assistants do, ranks its fixes, and checks them live."
+}

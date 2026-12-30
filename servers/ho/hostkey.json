@@ -1,0 +1,23 @@
+{
+  "name": "HOSTKEY",
+  "description": "Order and manage servers, power, DNS, storage and bills at HOSTKEY.",
+  "publisher": "HOSTKEY",
+  "website": "https://hostkey.com/",
+  "repository": "https://github.com/hostkey-cloud/mcp-server",
+  "url": "https://mcp.hostkey.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HOSTKEY API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "MCP server for Hostkey .com (InvAPI): servers, power, order, DNS, S3, billing"
+}

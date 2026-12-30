@@ -1,0 +1,11 @@
+{
+  "name": "GitBook",
+  "description": "Search, read and update your documentation in GitBook.",
+  "publisher": "GitBook",
+  "website": "https://gitbook.com/",
+  "url": "https://mcp.gitbook.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

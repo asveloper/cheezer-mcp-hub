@@ -1,0 +1,13 @@
+{
+  "name": "Trunk Flaky Tests",
+  "description": "Find tests that fail at random, their causes and fixes with Trunk.",
+  "publisher": "Trunk",
+  "website": "https://trunk.io/",
+  "repository": "https://github.com/trunk-io/mcp-server",
+  "url": "https://mcp.trunk.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Trunk Flaky Tests. Flaky test detection, root cause analysis, and fix suggestions for development teams."
+}

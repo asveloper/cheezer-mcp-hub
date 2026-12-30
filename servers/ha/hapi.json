@@ -1,0 +1,11 @@
+{
+  "name": "Hapi",
+  "description": "See your U.S. shares, payments and watchlist at Hapi, a broker for Latin America. It only reads.",
+  "publisher": "Hapi",
+  "website": "https://hapi.trade/",
+  "url": "https://mcp.hapi.trade/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

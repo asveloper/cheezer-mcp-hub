@@ -1,0 +1,13 @@
+{
+  "name": "BaanMe",
+  "description": "Search homes for rent and sale in Thailand on BaanMe.",
+  "publisher": "Thai Properties Network",
+  "website": "https://baanme.com/",
+  "repository": "https://github.com/realtytable/agent-skills",
+  "url": "https://api.thaipropertiesnetwork.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "BaanMe. Search public BaanMe homes for rent and sale in Thailand.. real estate, property"
+}

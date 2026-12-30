@@ -1,0 +1,11 @@
+{
+  "name": "Wazza",
+  "description": "QC, conform and AI video, image and sound generation for film. Priced before every run.",
+  "publisher": "Wazza",
+  "website": "https://app.wazza.ai/developers",
+  "repository": "https://github.com/Wazza-AI/skills",
+  "url": "https://api-pro.wazza.ai/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

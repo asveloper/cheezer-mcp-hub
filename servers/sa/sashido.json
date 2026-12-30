@@ -1,0 +1,23 @@
+{
+  "name": "SashiDo",
+  "description": "Give your app a database, sign-in, push messages and file storage with SashiDo.",
+  "publisher": "SashiDo",
+  "website": "https://www.sashido.io/",
+  "repository": "https://github.com/sashido/sashido-mcp-server",
+  "url": "https://mcp.sashido.io/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SashiDo API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SashiDo. Backend for AI-built apps: database, auth, realtime, push, files and cloud code on Parse Server."
+}

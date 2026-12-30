@@ -1,0 +1,22 @@
+{
+  "name": "manitu",
+  "description": "Look after your domains, web space and mailboxes at the German host manitu.",
+  "publisher": "manitu",
+  "website": "https://www.manitu.de/",
+  "url": "https://mcp.manitu.de/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "manitu API key",
+      "hint": "In the customer panel of manitu. The key has to be allowed for MCP and must not be bound to an IP address.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

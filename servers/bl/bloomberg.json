@@ -1,0 +1,11 @@
+{
+  "name": "Bloomberg",
+  "description": "Look up securities and market data from Bloomberg. Only for its professional customers.",
+  "publisher": "Bloomberg",
+  "website": "https://bloomberg.com/",
+  "url": "https://mcp.bloomberg.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

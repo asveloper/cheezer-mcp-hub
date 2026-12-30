@@ -1,0 +1,31 @@
+{
+  "name": "Transparent Edge",
+  "description": "See the traffic, attacks and settings of your websites in Transparent Edge. It only reads.",
+  "publisher": "Transparent Edge",
+  "website": "https://transparentedge.eu/",
+  "url": "https://mcp.transparentedge.eu/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "client_id",
+      "label": "Client ID",
+      "hint": "On your profile in the Transparent Edge dashboard.",
+      "secret": false,
+      "in": "header",
+      "header": "X-TE-Client-Id",
+      "template": "{value}"
+    },
+    {
+      "id": "client_secret",
+      "label": "Client secret",
+      "hint": "Beside the client ID on your profile.",
+      "secret": true,
+      "in": "header",
+      "header": "X-TE-Client-Secret",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

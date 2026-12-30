@@ -1,0 +1,76 @@
+{
+  "name": "Cre8 Design System",
+  "description": "Look up the components of the Cre8 design system and check what was built with them.",
+  "publisher": "tmorrowdev",
+  "repository": "https://github.com/tmorrowdev/cre8-gemini-extension",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": [
+    "list_tokens",
+    "get_brand_contract",
+    "list_brands",
+    "validate_brand",
+    "apply_brand",
+    "ui_open_surface",
+    "ui_stream",
+    "ui_get_surface",
+    "ui_events",
+    "ui_close_surface"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@tmorrow/cre8-mcp",
+      "version": "3.0.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "cre8-mcp",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 109015040
+  },
+  "tools": [
+    {
+      "name": "list_components",
+      "description": "Lists all available Cre8 components from @tmorrow/cre8-wc. Returns components grouped by category (Actions, Forms, Layout, Navigation, etc.). Optionally filter by category."
+    },
+    {
+      "name": "get_component",
+      "description": "Gets detailed information about a specific Cre8 component including attributes/props, slots, events, import statement, and usage examples. Works with or without the \"cre8-\" prefix."
+    },
+    {
+      "name": "get_patterns",
+      "description": "Gets pre-built UI patterns and templates using Cre8 components. Includes common patterns like Login Form, Data Table, Page Layout, etc. Optionally get a specific pattern by name."
+    },
+    {
+      "name": "search_components",
+      "description": "Search Cre8 components by name, description, or category. Useful for finding components that match a specific need."
+    },
+    {
+      "name": "generate_code",
+      "description": "Generates Web Component HTML or React JSX code from a JSON schema. Takes a component tree definition and outputs formatted code ready to use."
+    },
+    {
+      "name": "get_a2ui_catalog",
+      "description": "Returns the cre8-wc A2UI catalog (JSON Schema 2020-12). The catalog lists every component with typed props, enum constraints, slot shape, and events. Use view=\"metadata\" for a lightweight summary…"
+    },
+    {
+      "name": "validate_a2ui_spec",
+      "description": "Validates an A2UI ComponentSpec tree against the cre8-wc catalog. Checks component allowlist, prop names, enum/const/type constraints, slot names, and event binding shape. Returns either { ok: true }…"
+    },
+    {
+      "name": "get_content_model",
+      "description": "Answers the question that breaks most generated specs: does this component take content through children or through slots? Every cre8 component accepts one or the other, never both, and the split…"
+    },
+    {
+      "name": "cre8_guide",
+      "description": "The briefing you would otherwise get by reading the cre8 knowledge base: how to emit UI that validates first try, the traps that cost the most attempts, and how streaming surfaces work. Counts and…"
+    },
+    {
+      "name": "get_composition",
+      "description": "Returns what a component may contain and where it may go — eligibleChildren per slot (the authored allowlist validate_a2ui_spec enforces, with whether literal text is allowed) and eligibleParents…"
+    }
+  ]
+}

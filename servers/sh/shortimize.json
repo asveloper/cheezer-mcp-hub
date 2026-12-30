@@ -1,0 +1,25 @@
+{
+  "name": "Shortimize",
+  "description": "Follow accounts and videos on TikTok, Instagram and YouTube and see how their views grow.",
+  "publisher": "Shortimize",
+  "website": "https://www.shortimize.com/",
+  "repository": "https://github.com/top-init/shortimize-mcp-registry-listing",
+  "url": "https://api.shortimize.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Shortimize API key",
+      "hint": "Create one in Shortimize under Settings → API & Automation.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Shortimize. Track TikTok, Instagram Reels and YouTube Shorts accounts and videos: views, growth and analytics."
+}

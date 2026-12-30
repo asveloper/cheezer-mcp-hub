@@ -1,0 +1,11 @@
+{
+  "name": "Zebracat",
+  "description": "AI video generator: create, automate and publish short videos with voiceover, music and captions.",
+  "publisher": "Zebracat",
+  "website": "https://www.zebracat.ai/",
+  "repository": "https://github.com/zebracatai/skills",
+  "url": "https://mcp.zebracat.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

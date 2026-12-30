@@ -1,0 +1,11 @@
+{
+  "name": "AlwaysOn Memory",
+  "description": "Save project decisions and pick up where you left off when you switch AI tools.",
+  "publisher": "Manzela",
+  "website": "https://always-on.cloud/",
+  "repository": "https://github.com/Manzela/alwayson-memory-mcp",
+  "url": "https://always-on.cloud/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

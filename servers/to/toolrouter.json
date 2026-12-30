@@ -1,0 +1,11 @@
+{
+  "name": "ToolRouter",
+  "description": "The OpenRouter for tools. connection gives any AI agent 254 hosted tools, pay per call.",
+  "publisher": "Humanleap",
+  "website": "https://toolrouter.com/",
+  "repository": "https://github.com/Humanleap/toolrouter-mcp",
+  "url": "https://api.toolrouter.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

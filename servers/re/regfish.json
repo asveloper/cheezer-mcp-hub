@@ -1,0 +1,11 @@
+{
+  "name": "regfish",
+  "description": "Manage domains, DNS and hosting at regfish and check any domain.",
+  "publisher": "regfish",
+  "website": "https://regfish.de/",
+  "url": "https://api.regfish.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "regfish. Domains, DNS, DNSSEC and hosting at regfish; diagnose any domain; OAuth or API key."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Flyn",
+  "description": "Make short links and QR codes in Flyn, change their target later and see the clicks.",
+  "publisher": "Flyn",
+  "website": "https://www.flyn.to/ai",
+  "url": "https://www.flyn.to/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Flyn URL Shortener. URL shortener: create, re-point and track short links; make QR codes. OAuth works on the free plan."
+}

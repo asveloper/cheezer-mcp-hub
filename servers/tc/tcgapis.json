@@ -1,0 +1,10 @@
+{
+  "name": "TCGAPIs",
+  "description": "Look up prices and sales of trading cards from over 60 games with TCGAPIs.",
+  "publisher": "TCGAPIs",
+  "website": "https://tcgapis.com/",
+  "url": "https://mcp.tcgapis.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

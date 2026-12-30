@@ -1,0 +1,10 @@
+{
+  "name": "PolicyNote",
+  "description": "Look up bills, rules and what politicians do in PolicyNote. Only for its customers.",
+  "publisher": "FiscalNote",
+  "website": "https://policynote.com/",
+  "url": "https://data.policynote.com/v0/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

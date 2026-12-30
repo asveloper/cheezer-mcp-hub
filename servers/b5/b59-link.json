@@ -1,0 +1,22 @@
+{
+  "name": "b59.link",
+  "description": "Short links, QR codes and page-view trackers, with click stats and email-code sign-up.",
+  "publisher": "icedsg",
+  "website": "https://b59.link/",
+  "repository": "https://github.com/icedsg/b59link-mcp",
+  "url": "https://b59.link/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

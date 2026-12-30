@@ -1,0 +1,11 @@
+{
+  "name": "file.kiwi",
+  "description": "Make a link through which people can send you large files or get yours.",
+  "publisher": "file.kiwi",
+  "website": "https://file.kiwi/",
+  "url": "https://api.file.kiwi/mcp",
+  "category": "productivity",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

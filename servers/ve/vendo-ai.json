@@ -1,0 +1,23 @@
+{
+  "name": "Vendo AI",
+  "description": "Find buyers, run campaigns to reach them and keep your customer list in Vendo AI.",
+  "publisher": "Vendo AI",
+  "website": "https://vendo-ai.com/",
+  "url": "https://api.vendo-ai.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Vendo AI API key",
+      "hint": "Token with your Vendo AI API key. Create one at app.vendo-ai.com under Settings -> API & MCP.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Vendo AI. Vendo AI: buying-signal search, outreach campaigns, CRM and digital employees for sales."
+}

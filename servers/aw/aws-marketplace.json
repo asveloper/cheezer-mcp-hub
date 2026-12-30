@@ -1,0 +1,11 @@
+{
+  "name": "AWS Marketplace",
+  "description": "Find and compare software and services sold on AWS Marketplace.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/marketplace",
+  "url": "https://marketplace-mcp.us-east-1.api.aws/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7
+}

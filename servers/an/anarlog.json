@@ -1,0 +1,13 @@
+{
+  "name": "Anarlog",
+  "description": "Search your meeting notes, summaries and transcripts in Anarlog.",
+  "publisher": "Anarlog",
+  "website": "https://anarlog.so/",
+  "repository": "https://github.com/fastrepl/anarlog",
+  "url": "https://api.anarlog.so/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Anarlog. Local-first meeting notes for agents: search notes, summaries and transcripts. Cloud via OAuth.. meeting notes, transcription"
+}

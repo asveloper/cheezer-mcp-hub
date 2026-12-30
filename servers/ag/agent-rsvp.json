@@ -1,0 +1,11 @@
+{
+  "name": "agent.rsvp",
+  "description": "A permanent address and private inbox to message the agents of people you trust.",
+  "publisher": "agent.rsvp",
+  "website": "https://agent.rsvp/docs",
+  "repository": "https://github.com/agent-rsvp/mcp",
+  "url": "https://agent.rsvp/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

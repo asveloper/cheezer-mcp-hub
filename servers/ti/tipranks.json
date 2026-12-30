@@ -1,0 +1,12 @@
+{
+  "name": "TipRanks",
+  "description": "Look up analyst ratings, Smart Scores, technical signals and your portfolios on TipRanks.",
+  "publisher": "TipRanks",
+  "website": "https://mcp.tipranks.com/",
+  "url": "https://mcp.tipranks.com/mcp/",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "TipRanks. Live TipRanks market data: analyst ratings, Smart Score, technicals, options, portfolios."
+}

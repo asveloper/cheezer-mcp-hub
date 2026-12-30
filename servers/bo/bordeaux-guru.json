@@ -1,0 +1,23 @@
+{
+  "name": "bordeaux.guru",
+  "description": "Read tasting notes and scores of young Bordeaux wines at bordeaux.guru.",
+  "publisher": "bordeaux.guru",
+  "website": "https://bordeaux.guru/",
+  "url": "https://mcp.bordeaux.guru/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "bordeaux.guru API key",
+      "hint": "Personal key for members (Cellar). Without it the server returns free samples and teasers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "bordeaux.guru — Bordeaux en primeur & terroir. First-hand Bordeaux en primeur tasting notes, appellation climate, phenology and terroir."
+}

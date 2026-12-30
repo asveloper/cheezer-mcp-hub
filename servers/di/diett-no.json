@@ -1,0 +1,10 @@
+{
+  "name": "Diett.no",
+  "description": "Keep a diary of what you eat, with calories and vitamins, on Diett.no from Norway.",
+  "publisher": "Diett.no",
+  "website": "https://diett.no/",
+  "url": "https://mcp.diett.no/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

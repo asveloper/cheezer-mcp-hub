@@ -1,0 +1,12 @@
+{
+  "name": "ShortGenius",
+  "description": "Make short videos from an idea and have them put on TikTok, YouTube and Instagram.",
+  "publisher": "ShortGenius",
+  "website": "https://shortgenius.com/",
+  "url": "https://app.shortgenius.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Generate AI short-form videos and auto-publish them to TikTok, YouTube, Instagram, Facebook and X."
+}

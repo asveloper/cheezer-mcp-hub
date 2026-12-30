@@ -1,0 +1,10 @@
+{
+  "name": "Duett",
+  "description": "Ask about the books of your company in Duett, accounting software from Norway. It only reads.",
+  "publisher": "Duett",
+  "website": "https://duett.no/",
+  "url": "https://mcp.duett.no/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

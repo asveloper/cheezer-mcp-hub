@@ -1,0 +1,12 @@
+{
+  "name": "MACLookup",
+  "description": "Find the maker of a device by its MAC address.",
+  "publisher": "MACLookup",
+  "website": "https://maclookup.app/",
+  "url": "https://mcp.maclookup.app/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MACLookup MCP Server. Read-only MAC address, OUI, and vendor lookup tools for network diagnostics."
+}

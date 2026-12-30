@@ -1,0 +1,10 @@
+{
+  "name": "Ask Iggy",
+  "description": "Ask about companies, markets and technologies to plan your sales with MarketSizer.",
+  "publisher": "marketsizer-gtm",
+  "repository": "https://github.com/marketsizer-gtm/ask-iggy-gemini-extension",
+  "url": "https://mcp.marketsizer.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

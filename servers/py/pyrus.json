@@ -1,0 +1,11 @@
+{
+  "name": "Pyrus",
+  "description": "Work with the tasks, forms and approvals of your team in Pyrus.",
+  "publisher": "Pyrus",
+  "website": "https://pyrus.com/",
+  "url": "https://pyrus.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

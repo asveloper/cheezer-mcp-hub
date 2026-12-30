@@ -1,0 +1,10 @@
+{
+  "name": "Sophiie",
+  "description": "Work with Sophiie, which answers the phone and books jobs for tradespeople in Australia.",
+  "publisher": "Sophiie AI",
+  "website": "https://sophiie.ai/",
+  "url": "https://api.sophiie.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

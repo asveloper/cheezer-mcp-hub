@@ -1,0 +1,23 @@
+{
+  "name": "SayIt API",
+  "description": "Turn text into speech with 28 voices and get it as MP3 or WAV.",
+  "publisher": "SayIt API",
+  "website": "https://sayitapi.com/",
+  "repository": "https://github.com/will7am88/sayitapi-mcp",
+  "url": "https://sayitapi.com/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SayIt API API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SayIt API. Text to speech MCP server for SayIt API. List 28 voices, generate MP3 or WAV speech, check balance."
+}

@@ -1,0 +1,29 @@
+{
+  "name": "ServiceNow",
+  "description": "Work with incidents, requests and workflows of your ServiceNow instance.",
+  "publisher": "ServiceNow",
+  "website": "https://www.servicenow.com/",
+  "url": "https://{instance}.service-now.com/sncapps/mcp-server/mcp/{server}",
+  "category": "business",
+  "signIn": ["own_app", "oauth"],
+  "access": "company_admin",
+  "fields": [
+    {
+      "id": "instance",
+      "label": "ServiceNow instance",
+      "hint": "The first part of your instance's address: acme in acme.service-now.com.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "server",
+      "label": "Server name",
+      "hint": "The server's name in ServiceNow's MCP Server Console, for example sn_mcp_server_default.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "monitoring, observability"
+}

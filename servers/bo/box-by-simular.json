@@ -1,0 +1,11 @@
+{
+  "name": "box by Simular",
+  "description": "A cloud Linux desktop for your AI: browse, click, type, read the screen and run commands.",
+  "publisher": "simular-ai",
+  "website": "https://box.simular.ai/",
+  "repository": "https://github.com/simular-ai/box-plugin",
+  "url": "https://mcp.box.simular.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 8
+}

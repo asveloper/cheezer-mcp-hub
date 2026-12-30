@@ -1,0 +1,12 @@
+{
+  "name": "JobShifu",
+  "description": "Search jobs on the career pages of 14,000 employers and see if they are still open, in JobShifu.",
+  "publisher": "JobShifu",
+  "website": "https://jobshifu.com/",
+  "repository": "https://github.com/jobshifu/jobshifu-mcp",
+  "url": "https://mcp.jobshifu.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "JobShifu. Search jobs on employer career sites, check if a posting is still open, and tailor in JobShifu."
+}

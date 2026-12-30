@@ -1,0 +1,11 @@
+{
+  "name": "Appwrite Docs",
+  "description": "Search the docs of Appwrite, an open source backend for apps and websites.",
+  "publisher": "Appwrite",
+  "website": "https://appwrite.io/",
+  "url": "https://mcp.appwrite.io/docs/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

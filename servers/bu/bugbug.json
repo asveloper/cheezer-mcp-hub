@@ -1,0 +1,13 @@
+{
+  "name": "BugBug",
+  "description": "Run the tests of your website in BugBug and see which of them fail.",
+  "publisher": "BugBug",
+  "website": "https://docs.bugbug.io/",
+  "repository": "https://github.com/bugbug-io/agent-plugin",
+  "url": "https://mcp.bugbug.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "BugBug. BugBug test automation workflows for AI agents"
+}

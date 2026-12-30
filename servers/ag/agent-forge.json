@@ -1,0 +1,11 @@
+{
+  "name": "Agent Forge",
+  "description": "See which AI models fall for traps in real jobs, and check MCP servers or skills before install.",
+  "publisher": "theagentforge",
+  "website": "https://theagentforge.io/",
+  "repository": "https://github.com/theagentforge/forge-mcp",
+  "url": "https://theagentforge.io/mcp/public",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

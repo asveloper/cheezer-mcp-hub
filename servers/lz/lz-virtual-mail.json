@@ -1,0 +1,11 @@
+{
+  "name": "LZ Virtual Mail",
+  "description": "Read, forward or shred the paper mail that arrives at your virtual U.S. mailbox.",
+  "publisher": "LegalZoom",
+  "website": "https://www.legalzoom.com/",
+  "url": "https://api.earthclassmail.com/v2/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Kimedai",
+  "description": "Shared decision ledger for AI chats: decisions, rejected options, facts, pending waits.",
+  "publisher": "LYKKE4204",
+  "website": "https://kimedai.com/",
+  "repository": "https://github.com/LYKKE4204/kimedai-gemini-extension",
+  "url": "https://mcp.kimedai.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

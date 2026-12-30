@@ -1,0 +1,12 @@
+{
+  "name": "Polytranslator",
+  "description": "Translate PDFs, scans, Office files and e-books and keep their layout.",
+  "publisher": "Polytranslator",
+  "website": "https://www.polytranslator.com/developers/",
+  "repository": "https://github.com/enismaxim1/polytranslator-api",
+  "url": "https://www.polytranslator.com/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Polytranslator. Translate PDFs, scans, Office files and EPUB across 475 languages and styles, preserving layout."
+}

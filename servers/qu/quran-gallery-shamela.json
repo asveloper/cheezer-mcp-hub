@@ -1,0 +1,23 @@
+{
+  "name": "Quran Gallery Shamela",
+  "description": "Search 8,594 classical Islamic books in Arabic, cited by volume and page.",
+  "publisher": "Quran Gallery",
+  "website": "https://qurangallery.com/",
+  "url": "https://qurangallery.com/mcp/shamela",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Quran Gallery Shamela API key",
+      "hint": "Free Quran Gallery API key as a token: 60 tool calls a minute with no daily cap, instead of the keyless 10 a minute and 200 a day. Create one at accounts.qurangallery.com/developers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Quran Gallery MCP. Classical Islamic library (Shamela, 8,594 books): verbatim Arabic cited by volume and page. No key."
+}

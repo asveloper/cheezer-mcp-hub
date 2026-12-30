@@ -1,0 +1,11 @@
+{
+  "name": "Dozzle",
+  "description": "Read the logs of your Docker containers and see how they run, through Dozzle.",
+  "publisher": "Dozzle",
+  "website": "https://dozzle.dev/",
+  "url": "https://mcp.dozzle.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

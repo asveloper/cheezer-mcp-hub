@@ -1,0 +1,11 @@
+{
+  "name": "Nosana",
+  "description": "Rent graphics cards by the hour at Nosana and run your computing jobs on them.",
+  "publisher": "Nosana",
+  "website": "https://nosana.com/",
+  "url": "https://api.nosana.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

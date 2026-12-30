@@ -1,0 +1,11 @@
+{
+  "name": "Hacker News by Nova (CIVAI)",
+  "description": "Browse Hacker News from chat: top stories, search, read comment threads, and post or upvote when you are signed in.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-hacker_news-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-hacker_news",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Less Annoying CRM",
+  "description": "Look up and update contacts, notes and tasks in Less Annoying CRM.",
+  "publisher": "Less Annoying CRM",
+  "website": "https://lessannoyingcrm.com/",
+  "url": "https://api.lessannoyingcrm.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

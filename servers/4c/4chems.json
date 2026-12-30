@@ -1,0 +1,12 @@
+{
+  "name": "4chems",
+  "description": "Look after your IUCLID, CHESAR and QSAR Toolbox for chemical safety, hosted in the EU by 4chems.",
+  "publisher": "4chems",
+  "website": "https://www.4chems.com/",
+  "repository": "https://github.com/4chems/mcp",
+  "url": "https://mcp.4chems.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "4chems Platform — IUCLID, CHESAR & QSAR Toolbox hosting. Remote MCP server for 4chems hosted IUCLID, CHESAR and QSAR Toolbox: onboarding, inquiries, admin."
+}

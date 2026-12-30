@@ -1,0 +1,12 @@
+{
+  "name": "CompBond",
+  "description": "Look up class codes, bonds and injury figures for workers' compensation in every U.S. state.",
+  "publisher": "CompBond",
+  "website": "https://compbond.com/open-data",
+  "repository": "https://github.com/compbond/compbond-open-data",
+  "url": "https://compbond.com/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "CompBond US Workers' Comp & Surety Data. Read-only 50-state US workers' comp, surety bond, BLS wage/injury & settlement data (CC BY 4.0)"
+}

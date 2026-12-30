@@ -1,0 +1,12 @@
+{
+  "name": "MobileProxy.Space",
+  "description": "Control your mobile and home proxies at mobileproxy.space.",
+  "publisher": "MobileProxy.Space",
+  "website": "https://mpsapi.com/",
+  "repository": "https://github.com/mobileproxy/mcp-server",
+  "url": "https://mcp.mpsapi.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Control dedicated 4G mobile and residential proxies on mobileproxy.space from AI agents."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Gumlet",
+  "description": "Manage videos, live streams, workspaces and viewer figures in Gumlet.",
+  "publisher": "Gumlet",
+  "website": "https://www.gumlet.com/",
+  "url": "https://mcp.gumlet.com/mcp/v1",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Gumlet API key",
+      "hint": "Gumlet API key. Create one in the dashboard under Developer, API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "GUMLET_API_KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Gumlet. Manage Gumlet video, live streams, analytics, and workspaces from an MCP client."
+}

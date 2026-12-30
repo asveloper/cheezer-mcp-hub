@@ -1,0 +1,10 @@
+{
+  "name": "airrates",
+  "description": "See on which crypto futures exchanges the funding rates differ most, minute by minute.",
+  "publisher": "airrates",
+  "website": "https://airrates.net/",
+  "url": "https://mcp.airrates.net/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

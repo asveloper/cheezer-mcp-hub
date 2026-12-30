@@ -1,0 +1,24 @@
+{
+  "name": "GuruWalk Affiliates",
+  "description": "Find free walking tours in over 100 countries for your website and earn when readers book.",
+  "publisher": "GuruWalk",
+  "website": "https://www.guruwalk.com/afiliados",
+  "repository": "https://github.com/guruwalk/affiliates-mcp",
+  "url": "https://back.guruwalk.com/mcp/affiliates",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GuruWalk Affiliates API key",
+      "hint": "Token with your affiliate API key.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "GuruWalk Affiliates. GuruWalk affiliate program for AI agents. Free walking tours in 100+ countries. Earn per booking."
+}

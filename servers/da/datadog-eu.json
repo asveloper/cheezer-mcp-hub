@@ -1,0 +1,12 @@
+{
+  "name": "Datadog EU",
+  "description": "Search the logs, metrics and incidents of your systems in Datadog, for accounts at datadoghq.eu.",
+  "publisher": "Datadog",
+  "website": "https://www.datadoghq.eu/",
+  "url": "https://mcp.datadoghq.eu/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "monitoring, observability"
+}

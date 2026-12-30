@@ -1,0 +1,11 @@
+{
+  "name": "RANIA",
+  "description": "Remote Pilot | PC Control. Your AI works on Windows PCs you link and approve.",
+  "publisher": "rania-remote-pilot",
+  "website": "https://rania.app/",
+  "repository": "https://github.com/rania-remote-pilot/rania",
+  "url": "https://rania.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

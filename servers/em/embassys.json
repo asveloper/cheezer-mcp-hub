@@ -1,0 +1,11 @@
+{
+  "name": "Embassys",
+  "description": "Let AI use your email, calendar, docs and tasks only as you approve, with every use recorded.",
+  "publisher": "Embassys",
+  "website": "https://embassys.ai/",
+  "repository": "https://github.com/embassys/embassys-plugin",
+  "url": "https://app.embassys.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Metry",
+  "description": "See how much energy your buildings use, collected from the suppliers, in Metry.",
+  "publisher": "Metry",
+  "website": "https://metry.io/",
+  "url": "https://mcp.metry.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

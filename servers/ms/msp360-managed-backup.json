@@ -1,0 +1,11 @@
+{
+  "name": "MSP360 Managed Backup",
+  "description": "Look after the backups of your customers' computers in MSP360.",
+  "publisher": "MSP360",
+  "website": "https://msp360.com/",
+  "url": "https://mcp.msp360.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

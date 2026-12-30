@@ -1,0 +1,12 @@
+{
+  "name": "Ripplewatch",
+  "description": "See which of your competitors is on the rise and why, from the daily checks of Ripplewatch.",
+  "publisher": "Ripplewatch",
+  "website": "https://www.ripplewatch.ai/",
+  "repository": "https://github.com/jsfeit/ripplewatch-mcp",
+  "url": "https://www.ripplewatch.ai/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ripplewatch. Competitive analyst inside Claude or ChatGPT. Ask who's heating up and why."
+}

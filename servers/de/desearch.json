@@ -1,0 +1,24 @@
+{
+  "name": "Desearch",
+  "description": "52 tools: AI/web/X search, social data, People and Company Search, Track mentions, balance.",
+  "publisher": "Desearch",
+  "website": "https://www.desearch.ai/",
+  "repository": "https://github.com/Desearch-ai/mcp-desearch",
+  "url": "https://mcp.desearch.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "desearch_api_key",
+      "label": "Desearch API key",
+      "hint": "Your Desearch API key from console.desearch.ai/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["desearch"],
+  "stars": 4
+}

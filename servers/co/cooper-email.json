@@ -1,0 +1,11 @@
+{
+  "name": "Cooper Email",
+  "description": "Email inboxes: send, receive, search, drafts with owner approval, and webhooks.",
+  "publisher": "Cooper Email",
+  "website": "https://cooperemail.com/",
+  "repository": "https://github.com/cooper-email/cooper-email",
+  "url": "https://cooperemail.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

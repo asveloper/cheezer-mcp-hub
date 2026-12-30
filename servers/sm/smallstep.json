@@ -1,0 +1,11 @@
+{
+  "name": "Smallstep",
+  "description": "Look after the certificates and trusted devices of your company in Smallstep.",
+  "publisher": "Smallstep",
+  "website": "https://smallstep.com/",
+  "url": "https://mcp.smallstep.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

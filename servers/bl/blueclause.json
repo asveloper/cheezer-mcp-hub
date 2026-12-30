@@ -1,0 +1,11 @@
+{
+  "name": "Blueclause",
+  "description": "Find contracts, check renewal deadlines, compare drafts and track signature requests in Blueclause.",
+  "publisher": "Blueclause",
+  "website": "https://blueclause.com/docs/connect-agent",
+  "repository": "https://github.com/blueclause/plugins",
+  "url": "https://blueclause.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

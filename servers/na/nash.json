@@ -1,0 +1,29 @@
+{
+  "name": "Nash",
+  "description": "Create deliveries, follow where they are and ask for refunds on the delivery platform Nash.",
+  "publisher": "Nash",
+  "website": "https://www.usenash.com/",
+  "url": "https://mcp.usenash.com/mcp?orgId={organization_id}",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "organization_id",
+      "label": "Nash organization ID",
+      "hint": "In the Nash Portal under AI, MCP Server, inside the address shown there. Nash switches the server on for you on request.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "Nash API key",
+      "hint": "In the Nash Portal under Settings, API. The server can do what this key may do.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

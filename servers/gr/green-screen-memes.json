@@ -1,0 +1,12 @@
+{
+  "name": "Green Screen Memes",
+  "description": "Find green screen clips and make a video meme from one with your own caption.",
+  "publisher": "Green Screen Memes",
+  "website": "https://api.greenscreenmemes.app/",
+  "repository": "https://github.com/green-screen-memes/green-screen-memes-api",
+  "url": "https://api.greenscreenmemes.app/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Green Screen Memes. Make video memes in chat: 3,500+ trending green screen meme clips with sound, captioned for you."
+}

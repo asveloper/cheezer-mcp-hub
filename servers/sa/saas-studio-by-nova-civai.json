@@ -1,0 +1,11 @@
+{
+  "name": "SaaS Studio by Nova (CIVAI)",
+  "description": "Turn a website into tools AI assistants can use: SaaS Studio records the product in a real browser, then lets you finish setup, connect agents and go live.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-saas_studio-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-saas_studio",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dagster+",
+  "description": "Look into failed runs, assets and schedules of your data pipelines in Dagster+.",
+  "publisher": "Dagster",
+  "website": "https://prefect.io/",
+  "url": "https://mcp.agent.dagster.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

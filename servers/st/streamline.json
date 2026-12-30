@@ -1,0 +1,13 @@
+{
+  "name": "Streamline",
+  "description": "Search and download Streamline's icons, illustrations and emojis as PNG or SVG.",
+  "publisher": "Streamline",
+  "website": "https://streamlinehq.com/",
+  "repository": "https://github.com/webalys-hq/agent-plugins",
+  "url": "https://public-api.streamlinehq.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Streamline Icons. Search and download icons, illustrations, elements and emojis in PNG or SVG formats."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LemMeBuyIt",
+  "description": "Compare prices of a product in 100 U.S. shops, with price history and resale value, on LemMeBuyIt.",
+  "publisher": "LemMeBuyIt",
+  "website": "https://lemmebuyit.com/",
+  "repository": "https://github.com/LemmeBuyIt/cloudflare-mcp",
+  "url": "https://mcp.lemmebuyit.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LemMeBuyIt. Live product prices, promotions, price history and UPC/ASIN matching across 100+ U.S. retailers."
+}

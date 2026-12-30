@@ -1,0 +1,12 @@
+{
+  "name": "SIG.AI Ocean",
+  "description": "Search 641 sea datasets and models and explore ocean forecasts.",
+  "publisher": "SIG.AI",
+  "website": "https://ocean.sig.ai/collaborate.html#agent-access",
+  "repository": "https://github.com/sigaihealth/marinemodels",
+  "url": "https://ocean.sig.ai/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SIG.AI Ocean. Search 641 marine datasets and models, explore forecasts, estimate chlorophyll, classify plankton."
+}

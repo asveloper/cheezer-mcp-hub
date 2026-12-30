@@ -1,0 +1,11 @@
+{
+  "name": "TermScout",
+  "description": "See how fair a supplier's contract is and how it compares with the market, in TermScout.",
+  "publisher": "TermScout",
+  "website": "https://termscout.com/",
+  "url": "https://mcp.termscout.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

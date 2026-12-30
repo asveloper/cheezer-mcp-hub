@@ -1,0 +1,11 @@
+{
+  "name": "MailMonitor",
+  "description": "See whether your newsletters reach the inbox or land in spam, in MailMonitor.",
+  "publisher": "MailMonitor",
+  "website": "https://mailmonitor.com/",
+  "url": "https://mcp.mailmonitor.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

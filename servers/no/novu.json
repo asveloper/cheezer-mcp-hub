@@ -1,0 +1,11 @@
+{
+  "name": "Novu",
+  "description": "Build and manage notification workflows in Novu.",
+  "publisher": "Novu",
+  "website": "https://novu.co/",
+  "url": "https://mcp.novu.co",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

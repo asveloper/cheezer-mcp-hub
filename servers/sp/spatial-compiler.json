@@ -1,0 +1,10 @@
+{
+  "name": "Spatial Compiler",
+  "description": "Turn a short description into a 3D scene ready for a game engine or simulation.",
+  "publisher": "applied-manifold",
+  "repository": "https://github.com/applied-manifold/mcp-npm",
+  "url": "https://spatialcompiler.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

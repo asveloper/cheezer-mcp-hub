@@ -1,0 +1,23 @@
+{
+  "name": "Vncntlabs Seller",
+  "description": "Amazon and Shopify products, best sellers, niches, trademarks, Shopping prices, image upscaling.",
+  "publisher": "PravinrajV",
+  "website": "https://vncntlabs.com/",
+  "repository": "https://github.com/PravinrajV/vncntlabs-apify-examples",
+  "url": "https://mcp.apify.com/?tools=vncntlabs/pod-trademark-checker,vncntlabs/keyword-ideas,vncntlabs/google-shopping-scraper,vncntlabs/print-ready-upscaler,vncntlabs/png-to-svg-vectorizer,vncntlabs/amazon-book-tshirt-niche-analyzer,vncntlabs/amazon-product-scraper,vncntlabs/google-images-scraper,vncntlabs/amazon-best-sellers,vncntlabs/shopify-products-scraper",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your token from Apify Console Settings API & Integrations. Runs are billed to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

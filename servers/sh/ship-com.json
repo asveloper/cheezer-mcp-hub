@@ -1,0 +1,12 @@
+{
+  "name": "Ship.com",
+  "description": "Compare USPS and UPS rates, buy labels and track orders in Ship.com.",
+  "publisher": "Ship.com",
+  "website": "https://www.ship.com/",
+  "url": "https://app.ship.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Ship.com. Compare USPS and UPS rates, buy and void labels, schedule pickups and track orders in Ship.com."
+}

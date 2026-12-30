@@ -1,0 +1,12 @@
+{
+  "name": "wcagc",
+  "description": "Scan web pages for accessibility faults by the WCAG rules with wcagc.",
+  "publisher": "wcagc",
+  "website": "https://wcagc.com/",
+  "repository": "https://github.com/WCAG-Compliance/wcagc-mcp",
+  "url": "https://mcp.wcagc.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "wcagc — accessibility scanning. Deterministic axe-core accessibility scans (WCAG 2.1 AA, EN 301 549, PDF/UA) via your account."
+}

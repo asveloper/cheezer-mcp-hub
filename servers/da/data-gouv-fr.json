@@ -1,0 +1,11 @@
+{
+  "name": "data.gouv.fr",
+  "description": "Search the open data of French public bodies and read the tables in it.",
+  "publisher": "DINUM",
+  "website": "https://data.gouv.fr/",
+  "url": "https://mcp.data.gouv.fr/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Digital Samba",
+  "description": "Look after your video meetings at Digital Samba, a service from Europe.",
+  "publisher": "Digital Samba",
+  "website": "https://digitalsamba.com/",
+  "url": "https://mcp.digitalsamba.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

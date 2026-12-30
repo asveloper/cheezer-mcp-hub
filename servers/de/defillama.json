@@ -1,0 +1,11 @@
+{
+  "name": "DefiLlama",
+  "description": "Look up how much money is in DeFi protocols, their fees and yields, on DefiLlama.",
+  "publisher": "DefiLlama",
+  "website": "https://defillama.com/",
+  "url": "https://mcp.defillama.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

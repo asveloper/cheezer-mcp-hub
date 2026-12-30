@@ -1,0 +1,11 @@
+{
+  "name": "HighQ",
+  "description": "Search files, tasks and matter data your law firm keeps in HighQ.",
+  "publisher": "Thomson Reuters",
+  "website": "https://www.thomsonreuters.com/en",
+  "url": "https://highq-mcp.thomsonreuters.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Booksmate",
+  "description": "Collect invoices from supplier websites and email and send them to Xero or DATEV with Booksmate.",
+  "publisher": "Booksmate",
+  "website": "https://booksmate.com/",
+  "url": "https://mcp.booksmate.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Booksmate. Search, summarise and export your invoices and receipts collected from email and supplier portals."
+}

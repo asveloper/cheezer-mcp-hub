@@ -1,0 +1,11 @@
+{
+  "name": "Cueston",
+  "description": "Build, preview and publish in-app product tours, tooltips, banners and surveys from your AI chat.",
+  "publisher": "andreycretsu",
+  "website": "https://cueston.com/",
+  "repository": "https://github.com/andreycretsu/cueston-mcp",
+  "url": "https://app.cueston.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 3
+}

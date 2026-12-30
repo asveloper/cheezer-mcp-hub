@@ -1,0 +1,13 @@
+{
+  "name": "Qdrant Cloud",
+  "description": "Manage vector database clusters, backups and API keys in Qdrant Cloud.",
+  "publisher": "Qdrant",
+  "website": "https://qdrant.tech/documentation/cloud/",
+  "repository": "https://github.com/qdrant/qdrant-cloud-mcp-registration",
+  "url": "https://api.cloud.qdrant.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Qdrant Cloud. Manage Qdrant Cloud clusters, backups, API keys, and more from your AI assistant."
+}

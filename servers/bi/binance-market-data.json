@@ -1,0 +1,11 @@
+{
+  "name": "Binance Market Data",
+  "description": "Read live prices, order books, candles and funding rates on Binance. It only reads.",
+  "publisher": "Binance",
+  "website": "https://www.binance.com/",
+  "url": "https://mcp.binance.com/mcp_server/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7
+}

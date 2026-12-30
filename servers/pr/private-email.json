@@ -1,0 +1,12 @@
+{
+  "name": "Private Email",
+  "description": "Read, search, write and sort the email of your Namecheap Private Email mailbox.",
+  "publisher": "Namecheap",
+  "website": "https://www.privateemail.com/",
+  "url": "https://mcp.privateemail.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Private Email. Read, search, send and organize email in your Namecheap Private Email mailbox."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Datalastic",
+  "description": "See where ships are and look up their owners, ports and inspections in Datalastic.",
+  "publisher": "Datalastic",
+  "website": "https://datalastic.com/",
+  "repository": "https://github.com/datalastic/mcp-server-datalastic",
+  "url": "https://mcp.datalastic.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Datalastic Vessel Tracking & Maritime Intelligence. Vessel tracking for 750,000+ ships, with ownership, inspections, port records, routes, and more."
+}

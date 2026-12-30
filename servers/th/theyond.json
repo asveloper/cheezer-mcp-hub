@@ -1,0 +1,12 @@
+{
+  "name": "Theyond",
+  "description": "Search open jobs from employers' own career pages. It only reads.",
+  "publisher": "Theyond",
+  "website": "https://theyond.com/",
+  "repository": "https://github.com/theyond/mcp",
+  "url": "https://theyond.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Theyond. Live jobs from employer career pages. Read-only. Hit Apply on theyond.com. You land on the employer."
+}

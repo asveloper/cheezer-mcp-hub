@@ -1,0 +1,24 @@
+{
+  "name": "TheQRCode.io",
+  "description": "Make QR codes for links, Wi-Fi, contacts or text with TheQRCode.io.",
+  "publisher": "TheQRCode.io",
+  "website": "https://theqrcode.io/",
+  "repository": "https://github.com/zwznco/theqrcode-mcp",
+  "url": "https://mcp.theqrcode.io/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "TheQRCode.io API key",
+      "hint": "Without it you can only make QR codes. With it you also see your saved codes and how often they are scanned.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TheQRCode.io. Free styled QR codes, no key: URL, WiFi, contact, text, email. API key adds saved codes + analytics."
+}

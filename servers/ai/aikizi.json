@@ -1,0 +1,11 @@
+{
+  "name": "AIKIZI",
+  "description": "Search decoded art styles and their prompts; decode your own images with your account.",
+  "publisher": "Bashocodes",
+  "website": "https://aikizi.com/",
+  "repository": "https://github.com/Bashocodes/aikizi-gemini-extension",
+  "url": "https://aikizi.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

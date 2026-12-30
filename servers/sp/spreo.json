@@ -1,0 +1,11 @@
+{
+  "name": "Spreo",
+  "description": "Find, read, create and edit Spreo collaborative whiteboards from your AI tools.",
+  "publisher": "Spreo",
+  "website": "https://spreo.io/",
+  "repository": "https://github.com/spreo-app/mcp",
+  "url": "https://mcp.spreo.io/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 3
+}

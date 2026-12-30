@@ -1,0 +1,11 @@
+{
+  "name": "Spelunking.ai",
+  "description": "Structure for hard AI decisions, and a human to escalate to when the structure runs out.",
+  "publisher": "minMAXnn",
+  "website": "https://spelunking.ai/agents/",
+  "repository": "https://github.com/minMAXnn/spelunking-agent",
+  "url": "https://spelunking.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

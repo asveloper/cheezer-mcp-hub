@@ -1,0 +1,12 @@
+{
+  "name": "iMBrace",
+  "description": "Look after your customers in the CRM iMBrace, from chats to boards and workflows.",
+  "publisher": "iMBrace",
+  "website": "https://engineer.imbrace.co/",
+  "repository": "https://github.com/imbrace-co/imbrace-agent-toolkit",
+  "url": "https://app-gatewayv2.imbrace.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "iMBrace. iMBrace CRM data boards, contacts, conversations, workflows and AI agents, with OAuth sign-in."
+}

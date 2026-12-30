@@ -1,0 +1,11 @@
+{
+  "name": "Ironfang",
+  "description": "Turn web pages into pictures and PDFs and check websites and electronic invoices with Ironfang.",
+  "publisher": "Ironfang",
+  "website": "https://ironfang.com/",
+  "url": "https://mcp.ironfang.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ironfang. Render pages to images and PDFs, audit websites, explain Peppol rules, run integration test rigs."
+}

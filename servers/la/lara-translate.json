@@ -1,0 +1,11 @@
+{
+  "name": "Lara Translate",
+  "description": "Translate texts in the tone you want with Lara Translate.",
+  "publisher": "Translated",
+  "website": "https://laratranslate.com/",
+  "url": "https://mcp.laratranslate.com/v1",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

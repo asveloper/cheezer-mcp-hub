@@ -1,0 +1,13 @@
+{
+  "name": "Mapbox Docs",
+  "description": "Look up how to build maps with Mapbox in its docs, API pages and style guides.",
+  "publisher": "Mapbox",
+  "website": "https://mapbox.com/",
+  "repository": "https://github.com/mapbox/mcp-server",
+  "url": "https://mcp-docs.mapbox.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "AI access to Mapbox docs, API references, style specs, and guides. No token required."
+}

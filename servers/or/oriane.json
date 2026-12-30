@@ -1,0 +1,23 @@
+{
+  "name": "Oriane",
+  "description": "Search Instagram, TikTok and YouTube contents and creators. Credit-metered API.",
+  "publisher": "oriane-xyz",
+  "website": "https://www.oriane.xyz/",
+  "repository": "https://github.com/oriane-xyz/agent-kit",
+  "url": "https://connect.oriane.xyz/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "oriane_apikey",
+      "label": "Oriane API key",
+      "hint": "Your Oriane API key. Sign up at app.oriane.xyz/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,21 @@
+{
+  "name": "onFact",
+  "description": "Work with the bills, customers and products of your company in onFact from Belgium.",
+  "publisher": "onFact",
+  "website": "https://onfact.be/",
+  "url": "https://mcp.onfact.be/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "onFact API key",
+      "hint": "In the settings of your onFact account.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "ApiKey {value}"
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "StockTrim",
+  "description": "See which goods will run out and when, and plan and place the orders in StockTrim.",
+  "publisher": "StockTrim",
+  "website": "https://www.stocktrim.com/",
+  "url": "https://api.stocktrim.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "StockTrim. Inventory forecasting and purchase planning: demand, stock-outs, order plans and purchase orders."
+}

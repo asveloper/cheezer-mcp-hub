@@ -1,0 +1,11 @@
+{
+  "name": "Shorty tools by DevinoSolutions",
+  "description": "Summarize and transcribe videos, audio, documents and web pages; subtitles; search your library.",
+  "publisher": "DevinoSolutions",
+  "website": "https://aishorty.com/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://aishorty.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

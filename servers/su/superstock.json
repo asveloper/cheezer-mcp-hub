@@ -1,0 +1,12 @@
+{
+  "name": "SuperStock",
+  "description": "Search and license photos, vintage pictures and fine art from SuperStock.",
+  "publisher": "SuperStock",
+  "website": "https://www.superstock.com/",
+  "url": "https://mcp.superstock.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "SuperStock. Search and license real stock photography, vintage and fine art from SuperStock."
+}

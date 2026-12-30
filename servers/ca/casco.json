@@ -1,0 +1,11 @@
+{
+  "name": "Casco",
+  "description": "Test your own apps for security holes and follow what was found in Casco.",
+  "publisher": "Casco",
+  "website": "https://casco.com/",
+  "url": "https://mcp.casco.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

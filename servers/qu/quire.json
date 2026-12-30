@@ -1,0 +1,11 @@
+{
+  "name": "Quire",
+  "description": "Manage the tasks, lists and projects of your team in Quire.",
+  "publisher": "Quire",
+  "website": "https://quire.app/",
+  "url": "https://mcp.quire.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "project management, to-do lists, todo"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SnapDev",
+  "description": "Get a human expert, a SnapDev software engineer, to fix, finish or deploy your app when your AI gets stuck.",
+  "publisher": "Remotebase-AI",
+  "repository": "https://github.com/Remotebase-AI/snapdev-claude-plugin",
+  "url": "https://api.snapdev.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

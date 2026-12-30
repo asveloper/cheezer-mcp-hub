@@ -1,0 +1,11 @@
+{
+  "name": "Babelii Support",
+  "description": "Babelii help: official FAQ, order status, product advice and support tickets.",
+  "publisher": "diofis-enterprise",
+  "website": "https://babelii.diofis.net/ai#support",
+  "repository": "https://github.com/diofis-enterprise/babelii-mcp",
+  "url": "https://babelii.diofis.net/mcp/support/",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

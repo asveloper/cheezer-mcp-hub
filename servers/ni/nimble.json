@@ -1,0 +1,11 @@
+{
+  "name": "Nimble",
+  "description": "Search the live web and turn its pages into structured data with Nimble.",
+  "publisher": "Nimble",
+  "website": "https://www.nimbleway.com/",
+  "url": "https://mcp.nimbleway.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

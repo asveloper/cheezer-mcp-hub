@@ -1,0 +1,11 @@
+{
+  "name": "BenchmarkAI Research",
+  "description": "ChatGPT, Claude, Gemini and Grok's published research on US stocks, with dates and sources.",
+  "publisher": "benchmarkai-app",
+  "website": "https://www.benchmarkai.app/",
+  "repository": "https://github.com/benchmarkai-app/benchmarkai-research",
+  "url": "https://www.benchmarkai.app/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

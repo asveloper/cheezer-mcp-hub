@@ -1,0 +1,11 @@
+{
+  "name": "MentionAgent",
+  "description": "Link building outreach: review drafts, send the batch, answer publisher replies.",
+  "publisher": "BuildsbyMatt",
+  "website": "https://mentionagent.ai/",
+  "repository": "https://github.com/BuildsbyMatt/mentionagent-claude-skill",
+  "url": "https://mentionagent.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

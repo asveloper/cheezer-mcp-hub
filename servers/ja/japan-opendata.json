@@ -1,0 +1,10 @@
+{
+  "name": "Japan Opendata",
+  "description": "Screen all 1,741 Japanese municipalities across 50 published government statistics via Japan Open Data Lab's public Municipality Screener.",
+  "publisher": "Japan Opendata",
+  "repository": "https://github.com/japan-opendata-lab/japan-opendata-plugin",
+  "url": "https://mcp.jpopendata.jp/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

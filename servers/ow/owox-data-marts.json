@@ -1,0 +1,11 @@
+{
+  "name": "OWOX Data Marts",
+  "description": "Ask questions about your company's data from any source in OWOX Data Marts.",
+  "publisher": "OWOX",
+  "website": "https://owox.com/",
+  "url": "https://mcp.owox.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,12 @@
+{
+  "name": "InfraNode",
+  "description": "Look up weather, air and departures in 84 German cities in InfraNode. It only reads.",
+  "publisher": "InfraNode",
+  "website": "https://infranode.dev/",
+  "repository": "https://github.com/street1983nk/infranode",
+  "url": "https://mcp.infranode.dev/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "InfraNode. Keyless open data for 84 German cities: 12 lean read-only MCP tools covering 67 data types."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sauce Labs",
+  "description": "Look into the browser and app tests you run on Sauce Labs.",
+  "publisher": "Sauce Labs",
+  "website": "https://saucelabs.com/",
+  "url": "https://mcp.saucelabs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

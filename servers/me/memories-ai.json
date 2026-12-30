@@ -1,0 +1,11 @@
+{
+  "name": "Memories.ai",
+  "description": "Have your videos described in detail in Memories.ai, as data for training AI models.",
+  "publisher": "Memories.ai",
+  "website": "https://memories.ai/",
+  "url": "https://mcp.memories.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

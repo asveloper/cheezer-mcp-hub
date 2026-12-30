@@ -1,0 +1,10 @@
+{
+  "name": "Quest",
+  "description": "Look up and change your goals, daily tasks and times of focused work in Quest.",
+  "publisher": "Quest",
+  "website": "https://quest.app/",
+  "url": "https://mcp.quest.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

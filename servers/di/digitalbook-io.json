@@ -1,0 +1,11 @@
+{
+  "name": "Digitalbook.io",
+  "description": "Publish your own books and audiobooks on Digitalbook.io and look after them there.",
+  "publisher": "Digitalbook.io",
+  "website": "https://digitalbook.io/",
+  "url": "https://mcp.digitalbook.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

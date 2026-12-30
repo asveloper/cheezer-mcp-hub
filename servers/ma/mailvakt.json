@@ -1,0 +1,11 @@
+{
+  "name": "MailVakt",
+  "description": "Find out why your emails land in spam and which DNS records to change, with MailVakt.",
+  "publisher": "MailVakt",
+  "website": "https://www.mailvakt.com/",
+  "url": "https://mcp.mailvakt.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MailVakt. Use when email lands in spam: audits SPF, DKIM, DMARC, MX and returns the DNS records to fix it."
+}

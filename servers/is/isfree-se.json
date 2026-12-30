@@ -1,0 +1,10 @@
+{
+  "name": "isfree.se",
+  "description": "Check whether a Swedish .se domain is still free.",
+  "publisher": "isfree.se",
+  "website": "https://isfree.se/",
+  "url": "https://mcp-server.isfree.se/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Porego",
+  "description": "Send the parcels of your shop at lower prices and follow them in Porego, from Turkey.",
+  "publisher": "Porego",
+  "website": "https://porego.com/",
+  "url": "https://id.porego.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zomato",
+  "description": "Find restaurants in India, read their menus and order food from Zomato.",
+  "publisher": "Zomato",
+  "website": "https://www.zomato.com/",
+  "url": "https://mcp-server.zomato.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "An MCP server that exposes functionalities to use Zomato's services."
+}

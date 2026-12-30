@@ -1,0 +1,12 @@
+{
+  "name": "PeakVisor",
+  "description": "Plan hikes and ski tours on a map and check snow and avalanche reports with PeakVisor.",
+  "publisher": "PeakVisor",
+  "website": "https://peakvisor.com/",
+  "url": "https://peakvisor.com/topo/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "PeakVisor TopoMCP: Mountain Intelligence. Plan hikes and ski tours on a 3D mountain map, check snow and avalanche reports, and export GPX."
+}

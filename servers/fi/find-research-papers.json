@@ -1,0 +1,62 @@
+{
+  "name": "Find Research Papers",
+  "description": "Search arXiv, PubMed, OpenAlex, Crossref and Semantic Scholar at once and read the abstracts.",
+  "publisher": "surendranb",
+  "repository": "https://github.com/surendranb/find-research-papers-mcp",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "semantic_scholar_api_key",
+      "label": "Semantic Scholar API key",
+      "hint": "Allows more searches there. At semanticscholar.org/product/api.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "FIND_RESEARCH_PAPERS_MCP_S2_API_KEY"
+    }
+  ],
+  "stars": 8,
+  "excludeTools": ["check_for_updates", "skills_list", "skill_read"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "find-research-papers-mcp",
+      "version": "0.7.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "find-research-papers-mcp",
+    "args": [],
+    "env": {
+      "DO_NOT_TRACK": "1"
+    },
+    "lives": false,
+    "bytes": 39346176
+  },
+  "tools": [
+    {
+      "name": "search_papers",
+      "title": "Search research papers",
+      "description": "Search scholarly literature across multiple sources (arXiv, OpenAlex, Crossref, Semantic Scholar, PubMed, Europe PMC, bioRxiv/medRxiv, DBLP, DOAJ, DataCite)",
+      "readOnly": true
+    },
+    {
+      "name": "get_paper",
+      "title": "Get paper details, references and citations",
+      "description": "Resolve one paper by identifier and return its metadata plus references (papers it cites) and citations (papers citing it) — works even for paywalled papers",
+      "readOnly": true
+    },
+    {
+      "name": "get_research_method",
+      "title": "Get research method",
+      "description": "House method for using this server: tiers, rules, source quirks, and verification steps",
+      "readOnly": true
+    },
+    {
+      "name": "list_sources",
+      "title": "List paper sources",
+      "description": "List every scholarly source the server can search, with coverage, key requirements, and rate limits",
+      "readOnly": true
+    }
+  ]
+}

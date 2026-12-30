@@ -1,0 +1,11 @@
+{
+  "name": "AlphaAssay",
+  "description": "Test whether a trading signal really works or only fits the past, with AlphaAssay.",
+  "publisher": "AlphaAssay",
+  "website": "https://alphaassay.com/",
+  "url": "https://mcp.alphaassay.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Fail-closed backtest/signal validation: overfitting, leakage, deflated Sharpe. NOT financial advice."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "WebScraping.AI",
+  "description": "Read web pages that need a real browser to load, ask about them and get their data.",
+  "publisher": "WebScraping.AI",
+  "website": "https://webscraping.ai/",
+  "repository": "https://github.com/webscraping-ai/webscraping-ai-mcp-server",
+  "url": "https://mcp.webscraping.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "WebScraping.AI. Web scraping tools with Chromium JS rendering, rotating proxies, and AI question answering."
+}

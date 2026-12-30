@@ -1,0 +1,11 @@
+{
+  "name": "Fabrico",
+  "description": "See how well the machines in your plant run and what each stop costs, in Fabrico. It only reads.",
+  "publisher": "Fabrico",
+  "website": "https://fabrico.io/",
+  "url": "https://mcp.fabrico.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

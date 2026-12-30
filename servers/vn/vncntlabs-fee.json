@@ -1,0 +1,23 @@
+{
+  "name": "Vncntlabs Fee",
+  "description": "Hosted Etsy, eBay and Amazon FBA/FBM fee, profit, margin and target-price tools. Pay per result.",
+  "publisher": "PravinrajV",
+  "website": "https://apify.com/",
+  "repository": "https://github.com/PravinrajV/vncntlabs-apify-examples",
+  "url": "https://mcp.apify.com/?tools=vncntlabs/shoptrueprofit-fee-mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your token from Apify Console Settings API & Integrations. Runs are billed to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Sporfie",
+  "description": "Work with the recordings, scores and clips of your sports club in Sporfie.",
+  "publisher": "Sporfie",
+  "website": "https://sporfie.com/",
+  "url": "https://mcp.sporfie.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

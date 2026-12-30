@@ -1,0 +1,11 @@
+{
+  "name": "Sendsets",
+  "description": "Cold email API: connect mailboxes, warm up, run campaigns and handle replies.",
+  "publisher": "AddisonHoff",
+  "website": "https://sendsetsapi.com/",
+  "repository": "https://github.com/AddisonHoff/sendsets",
+  "url": "https://api.sendsetsapi.com/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Click",
+  "description": "Build helpers that keep running in the cloud, each with tools and a sandbox of its own, on Click.",
+  "publisher": "Click",
+  "website": "https://useclick.ai/",
+  "url": "https://mcp.useclick.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

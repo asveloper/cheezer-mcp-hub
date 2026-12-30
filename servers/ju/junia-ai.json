@@ -1,0 +1,12 @@
+{
+  "name": "Junia AI",
+  "description": "Review, publish and manage the articles you wrote with Junia.",
+  "publisher": "Junia AI",
+  "website": "https://www.junia.ai/",
+  "url": "https://www.junia.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Junia AI. Review, publish, and manage Junia articles from your AI assistant (OAuth)."
+}

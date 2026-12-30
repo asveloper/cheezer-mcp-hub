@@ -1,0 +1,11 @@
+{
+  "name": "ReMCP",
+  "description": "Securely control paired computers with ReMCP.",
+  "publisher": "getremcp",
+  "website": "https://remcp.site/",
+  "repository": "https://github.com/getremcp/remcp",
+  "url": "https://remcp.site/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 6
+}

@@ -1,0 +1,11 @@
+{
+  "name": "QuiverAI",
+  "description": "Create and edit vector graphics from words or a picture with QuiverAI.",
+  "publisher": "QuiverAI",
+  "website": "https://quiver.ai/",
+  "url": "https://app.quiver.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

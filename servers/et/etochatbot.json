@@ -1,0 +1,10 @@
+{
+  "name": "EtoChatBot",
+  "description": "Build chatbots for Telegram, VK, Avito and your website in EtoChatBot, a tool from Russia.",
+  "publisher": "EtoChatBot",
+  "website": "https://etochat.bot/",
+  "url": "https://mcp.etochat.bot/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

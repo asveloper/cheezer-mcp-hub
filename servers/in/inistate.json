@@ -1,0 +1,12 @@
+{
+  "name": "Inistate",
+  "description": "See where work stands in your company and move it forward in Inistate.",
+  "publisher": "Inistate",
+  "website": "https://inistate.com/",
+  "repository": "https://github.com/inistate/inistate-mcp",
+  "url": "https://mcp.inistate.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Inistate MCP. MCP server for the Inistate platform: module discovery, entry management, and activity submission."
+}

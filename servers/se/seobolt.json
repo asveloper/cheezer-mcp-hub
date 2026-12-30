@@ -1,0 +1,12 @@
+{
+  "name": "SEOBolt",
+  "description": "Crawl a site, audit Google and AI-search readiness, get a fix plan your coding agent applies.",
+  "publisher": "airdropfi",
+  "website": "https://seobolt.app/",
+  "repository": "https://github.com/airdropfi/seobolt-gemini-extension",
+  "url": "https://seobolt.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1,
+  "excludeTools": ["seo_get_checkout_url"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Public.com",
+  "description": "Buy and sell stocks, bonds and options in your Public account and see market prices.",
+  "publisher": "Public.com",
+  "website": "https://public.com/",
+  "url": "https://mcp.public.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

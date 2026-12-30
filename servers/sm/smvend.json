@@ -1,0 +1,10 @@
+{
+  "name": "SmVend",
+  "description": "See the sales and card payments of your vending machines in SmVend, used in the EU.",
+  "publisher": "SmVend",
+  "website": "https://smvend.io/",
+  "url": "https://mcp.smvend.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "VComply",
+  "description": "See the rules, tasks and deadlines your company has to keep in VComply.",
+  "publisher": "VComply",
+  "website": "https://v-comply.com/",
+  "url": "https://mcp.v-comply.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

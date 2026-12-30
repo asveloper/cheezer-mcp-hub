@@ -1,0 +1,23 @@
+{
+  "name": "Adsbeast",
+  "description": "Ad account audits, analytics, leads and campaign changes that run only from an approved preview.",
+  "publisher": "notformal",
+  "website": "https://adsbeast.pro/",
+  "repository": "https://github.com/notformal/adsbeast-plugins",
+  "url": "https://adsbeast.pro/api/mcp/workspace",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "adsbeast_api_key",
+      "label": "ADS Beast API key",
+      "hint": "A scoped key from ADS Beast under API Keys, starting with absk_. An admin creates it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

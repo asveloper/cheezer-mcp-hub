@@ -1,0 +1,11 @@
+{
+  "name": "GetSite",
+  "description": "Have a website built from a description in GetSite, change it and put it online.",
+  "publisher": "GetSite",
+  "website": "https://getsite.ai/",
+  "url": "https://mcp.getsite.ai/app",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

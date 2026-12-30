@@ -1,0 +1,1319 @@
+{
+  "name": "BoondManager by Silamir",
+  "description": "Work with candidates, consultants, projects, orders and billing in the BoondManager ERP.",
+  "publisher": "Silamir",
+  "repository": "https://github.com/silamir/boondmanager-mcp-server",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "boond_user_token",
+      "label": "User token",
+      "hint": "In BoondManager, under My account, Connection information, API key. All three belong together.",
+      "secret": true,
+      "in": "env",
+      "variable": "BOOND_USER_TOKEN"
+    },
+    {
+      "id": "boond_client_token",
+      "label": "Client token",
+      "hint": "In BoondManager, under Administration, Developer space, API / Sandbox.",
+      "secret": true,
+      "in": "env",
+      "variable": "BOOND_CLIENT_TOKEN"
+    },
+    {
+      "id": "boond_client_key",
+      "label": "Client key",
+      "hint": "Beside the client token.",
+      "secret": true,
+      "in": "env",
+      "variable": "BOOND_CLIENT_KEY"
+    }
+  ],
+  "stars": 22,
+  "excludeTools": ["boond_documents_upload_slot"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "boondmanager-mcp-server",
+      "version": "2.22.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "boondmanager-mcp-server",
+    "args": [],
+    "env": {
+      "BOOND_MCP_OPERATIONS": "read,create,update"
+    },
+    "lives": false,
+    "bytes": 37576704
+  },
+  "tools": [
+    {
+      "name": "boond_candidates_search",
+      "title": "Rechercher des candidats",
+      "description": "Recherche des candidats dans BoondManager avec filtres serveur. Plutôt que : boond_resources_search pour les collaborateurs internes — candidats et ressources sont deux référentiels distincts, et une…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_candidates_get",
+      "title": "Détails d'un(e) candidat",
+      "description": "Récupère la fiche complète d'un(e) candidat par son ID numérique. Quand : après un boond_candidates_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_candidates_create",
+      "title": "Créer un(e) candidat",
+      "description": "Crée un(e) candidat dans BoondManager. Quand : pour ajouter un(e) candidat inexistant(e). Plutôt que : boond_candidates_update pour modifier un enregistrement existant, et boond_candidates_search…"
+    },
+    {
+      "name": "boond_candidates_update",
+      "title": "Modifier un(e) candidat",
+      "description": "Met à jour un(e) candidat existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_candidates_create si l'enregistrement…"
+    },
+    {
+      "name": "boond_candidates_technical_data_update",
+      "title": "Mettre à jour le dossier technique d'un candidat",
+      "description": "Met à jour le dossier technique (DT) d'un candidat : compétences, outils, langues, profils (activityAreas), secteurs (expertiseAreas), formation, diplômes, expérience, résumé. Quand : pour coder le…"
+    },
+    {
+      "name": "boond_candidates_administrative_update",
+      "title": "Mettre à jour les données administratives d'un candidat",
+      "description": "Met à jour l'onglet Administratif d'un candidat : nationalité, salaire souhaité (fourchette), salaire actuel, contrat souhaité, commentaires. Quand : pour renseigner nationalité, salaire souhaité ou…"
+    },
+    {
+      "name": "boond_candidates_information",
+      "title": "Informations générales d'un candidat",
+      "description": "Récupère les informations générales (coordonnées, adresse, état civil, photo, tags, source) d'un(e) candidat, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_candidates_technical_data",
+      "title": "Compétences techniques d'un candidat",
+      "description": "Récupère le profil technique (compétences, expériences, formations, certifications, langues, CV) d'un(e) candidat, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_candidates_administrative",
+      "title": "Données administratives d'un candidat",
+      "description": "Récupère les données administratives (pièces justificatives, documents contractuels, informations RH) d'un(e) candidat, par son ID. Quand : pour ne charger que cette section, sans le reste de la…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_candidates_actions",
+      "title": "Actions liées à un candidat",
+      "description": "Récupère les actions (appels, emails, RDV, notes) d'un(e) candidat, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_candidates_get pour la fiche…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_candidates_positionings",
+      "title": "Positionnements d'un candidat",
+      "description": "Récupère les positionnements (placements du candidat sur des opportunités ou des projets) d'un(e) candidat, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_search",
+      "title": "Rechercher des ressources",
+      "description": "Recherche des ressources (collaborateurs internes) dans BoondManager avec filtres serveur. Plutôt que : boond_candidates_search pour les profils externes en cours de recrutement — deux référentiels…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_get",
+      "title": "Détails d'un(e) ressource",
+      "description": "Récupère la fiche complète d'un(e) ressource par son ID numérique. Quand : après un boond_resources_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_create",
+      "title": "Créer un(e) ressource",
+      "description": "Crée un(e) ressource dans BoondManager. Quand : pour ajouter un(e) ressource inexistant(e). Plutôt que : boond_resources_update pour modifier un enregistrement existant, et boond_resources_search…"
+    },
+    {
+      "name": "boond_resources_update",
+      "title": "Modifier un(e) ressource",
+      "description": "Met à jour un(e) ressource existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_resources_create si l'enregistrement…"
+    },
+    {
+      "name": "boond_resources_information",
+      "title": "Informations générales d'une ressource",
+      "description": "Récupère les informations générales (coordonnées, adresse, état civil, photo, tags, manager) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_technical_data",
+      "title": "Compétences techniques d'une ressource",
+      "description": "Récupère le profil technique (compétences, expériences, formations, certifications, langues, CV) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_administrative",
+      "title": "Données administratives d'une ressource",
+      "description": "Récupère les données administratives et RH (salaire, TJM, coût journalier, contrat) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_advantages",
+      "title": "Avantages d'une ressource",
+      "description": "Récupère les avantages (tickets restaurant, mutuelle, véhicule, primes) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_actions",
+      "title": "Actions liées à une ressource",
+      "description": "Récupère les actions (appels, emails, RDV, notes) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_resources_get pour la fiche…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_positionings",
+      "title": "Positionnements d'une ressource",
+      "description": "Récupère les positionnements (placements de la ressource sur des opportunités ou des projets) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_projects",
+      "title": "Projets d'une ressource",
+      "description": "Récupère les projets (missions en cours et passées auxquelles la ressource participe) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_times_reports",
+      "title": "Feuilles de temps d'une ressource",
+      "description": "Récupère les feuilles de temps (CRA) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_resources_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_expenses_reports",
+      "title": "Notes de frais d'une ressource",
+      "description": "Récupère les notes de frais d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_resources_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_absences_reports",
+      "title": "Demandes d'absences d'une ressource",
+      "description": "Récupère les demandes d'absences (congés, RTT, maladie) d'un(e) ressource, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_resources_get pour la…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_contracts",
+      "title": "Contrats d'une ressource",
+      "description": "Liste les contrats de travail d'une ressource (type, dates, période d'essai, motif de fin), par son ID. Quand : pour connaître le contrat en cours, l'historique contractuel ou la fin de période…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resources_technical_data_update",
+      "title": "Mettre à jour le dossier technique d'une ressource",
+      "description": "Met à jour le dossier technique (DT) d'une ressource : compétences, outils, langues, expertises, formations, diplômes, expérience. Quand : pour mettre à jour le dossier technique d'une ressource…"
+    },
+    {
+      "name": "boond_resources_reference_create",
+      "title": "Créer une référence (expérience pro) sur une ressource",
+      "description": "Crée une expérience professionnelle (référence) rattachée au DT d'une ressource. Plutôt que : boond_resources_technical_data_update pour les autres blocs du dossier technique (compétences…"
+    },
+    {
+      "name": "boond_resources_reference_update",
+      "title": "Modifier une référence (expérience pro)",
+      "description": "Met à jour une référence existante. Read-modify-write sur /resources/{id}/technical-data — seuls les champs explicitement fournis remplacent ceux de la référence ciblée, les autres champs et toutes…"
+    },
+    {
+      "name": "boond_contacts_search",
+      "title": "Rechercher des contacts",
+      "description": "Recherche des contacts (interlocuteurs clients / prospects) dans BoondManager avec filtres serveur. Plutôt que : boond_companies_search pour les sociétés elles-mêmes, boond_candidates_search /…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contacts_get",
+      "title": "Détails d'un(e) contact",
+      "description": "Récupère la fiche complète d'un(e) contact par son ID numérique. Quand : après un boond_contacts_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contacts_create",
+      "title": "Créer un(e) contact",
+      "description": "Crée un(e) contact dans BoondManager. Quand : pour ajouter un(e) contact inexistant(e). Plutôt que : boond_contacts_update pour modifier un enregistrement existant, et boond_contacts_search d'abord…"
+    },
+    {
+      "name": "boond_contacts_update",
+      "title": "Modifier un(e) contact",
+      "description": "Met à jour un(e) contact existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_contacts_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_contacts_information",
+      "title": "Informations générales d'un contact",
+      "description": "Récupère les informations générales (coordonnées, société de rattachement, fonction, tags) d'un(e) contact, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contacts_actions",
+      "title": "Actions liées à un contact",
+      "description": "Récupère les actions (appels, emails, RDV, notes) d'un(e) contact, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_contacts_get pour la fiche de…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contacts_opportunities",
+      "title": "Opportunités d'un contact",
+      "description": "Récupère les opportunités commerciales (affaires portées par ce contact) d'un(e) contact, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contacts_projects",
+      "title": "Projets d'un contact",
+      "description": "Récupère les projets d'un(e) contact, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_contacts_get pour la fiche de base, ou boond_contacts_search…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contacts_orders",
+      "title": "Bons de commande d'un contact",
+      "description": "Récupère les bons de commande d'un(e) contact, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_contacts_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contacts_invoices",
+      "title": "Factures d'un contact",
+      "description": "Récupère les factures d'un(e) contact, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_contacts_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_search",
+      "title": "Rechercher des sociétés",
+      "description": "Recherche des sociétés (clients, prospects, fournisseurs…) dans BoondManager avec filtres serveur. Plutôt que : boond_contacts_search pour les personnes physiques ; noter aussi que /companies…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_get",
+      "title": "Détails d'un(e) société",
+      "description": "Récupère la fiche complète d'un(e) société par son ID numérique. Quand : après un boond_companies_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_create",
+      "title": "Créer un(e) société",
+      "description": "Crée un(e) société dans BoondManager. Quand : pour ajouter un(e) société inexistant(e). Plutôt que : boond_companies_update pour modifier un enregistrement existant, et boond_companies_search d'abord…"
+    },
+    {
+      "name": "boond_companies_update",
+      "title": "Modifier un(e) société",
+      "description": "Met à jour un(e) société existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_companies_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_companies_information",
+      "title": "Informations générales d'une société",
+      "description": "Récupère les informations générales (coordonnées, SIRET, site web, secteur, taille, tags) d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_contacts",
+      "title": "Contacts d'une société",
+      "description": "Récupère les contacts (interlocuteurs rattachés à la société) d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_companies_get pour…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_actions",
+      "title": "Actions liées à une société",
+      "description": "Récupère les actions (appels, emails, RDV, notes) d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_companies_get pour la fiche de…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_opportunities",
+      "title": "Opportunités d'une société",
+      "description": "Récupère les opportunités commerciales d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_companies_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_projects",
+      "title": "Projets d'une société",
+      "description": "Récupère les projets d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_companies_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_orders",
+      "title": "Bons de commande d'une société",
+      "description": "Récupère les bons de commande d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_companies_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_invoices",
+      "title": "Factures d'une société",
+      "description": "Récupère les factures client d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_companies_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_purchases",
+      "title": "Achats d'une société",
+      "description": "Récupère les achats et la sous-traitance d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_companies_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_companies_provider_invoices",
+      "title": "Factures fournisseur d'une société",
+      "description": "Récupère les factures fournisseur (factures reçues de la société en tant que prestataire) d'un(e) société, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_opportunities_search",
+      "title": "Rechercher des opportunités",
+      "description": "Recherche des opportunités commerciales dans BoondManager avec filtres serveur. Plutôt que : boond_projects_search une fois l'affaire gagnée : le projet est la suite de l'opportunité. Cas d'usage…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_opportunities_get",
+      "title": "Détails d'un(e) opportunité",
+      "description": "Récupère la fiche complète d'un(e) opportunité par son ID numérique. Quand : après un boond_opportunities_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_opportunities_create",
+      "title": "Créer un(e) opportunité",
+      "description": "Crée un(e) opportunité dans BoondManager. Quand : pour ajouter un(e) opportunité inexistant(e). Plutôt que : boond_opportunities_update pour modifier un enregistrement existant, et…"
+    },
+    {
+      "name": "boond_opportunities_update",
+      "title": "Modifier un(e) opportunité",
+      "description": "Met à jour un(e) opportunité existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_opportunities_create si l'enregistrement…"
+    },
+    {
+      "name": "boond_opportunities_information",
+      "title": "Informations générales d'une opportunité",
+      "description": "Récupère les informations générales (client, dates, montant, probabilité, état) d'un(e) opportunité, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_opportunities_actions",
+      "title": "Actions liées à une opportunité",
+      "description": "Récupère les actions (appels, emails, RDV, notes) d'un(e) opportunité, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_opportunities_get pour la…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_opportunities_positionings",
+      "title": "Positionnements sur une opportunité",
+      "description": "Récupère les positionnements (candidats et ressources proposés au client) d'un(e) opportunité, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_opportunities_projects",
+      "title": "Projets issus d'une opportunité",
+      "description": "Récupère les projets (missions nées de cette affaire une fois gagnée) d'un(e) opportunité, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_opportunities_simulation",
+      "title": "Simulation financière d'une opportunité",
+      "description": "Récupère la simulation financière (marge, CA prévisionnel, coûts) d'un(e) opportunité, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_actions_search",
+      "title": "Rechercher des actions",
+      "description": "Recherche des actions (appels, emails, RDV, notes) dans BoondManager par entité rattachée (candidat, ressource, contact, société, opportunité, projet), type (actionTypes), période (period + dates ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_actions_get",
+      "title": "Détails d'une action",
+      "description": "Récupère la fiche complète d'un(e) action par son ID numérique. Quand : après un boond_actions_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_actions_create",
+      "title": "Créer une action",
+      "description": "Crée une nouvelle action (appel, email, RDV, note) dans BoondManager, rattachée à un contact, candidat, ressource, opportunité ou projet (relation dependsOn, obligatoire). Plutôt que…"
+    },
+    {
+      "name": "boond_actions_update",
+      "title": "Modifier une action",
+      "description": "Met à jour une action existante dans BoondManager (PUT partiel, seuls les champs fournis sont modifiés). Plutôt que : boond_actions_create si l'action n'existe pas encore. Aucune relation n'est…"
+    },
+    {
+      "name": "boond_timesheets_default",
+      "title": "Référentiels de saisie d'un CRA",
+      "description": "Renvoie ce qu'il faut savoir avant d'écrire le CRA d'une ressource sur un mois : types d'unité d'œuvre autorisés, couples projet/prestation imputables, planning prévu et absences déjà posées. Quand…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_timesheets_create",
+      "title": "Créer une feuille de temps",
+      "description": "Crée la feuille de temps (CRA) d'un mois pour une ressource, avec ses lignes jour par jour. Quand : pour ouvrir le CRA d'un couple (ressource, mois) qui n'existe pas encore, après…"
+    },
+    {
+      "name": "boond_timesheets_update",
+      "title": "Modifier une feuille de temps",
+      "description": "Met à jour un CRA existant : commentaires, clôture, ou remplacement complet de ses lignes. Quand : pour compléter ou corriger le CRA d'un mois déjà ouvert (trouvé via boond_timesheets_search). Plutôt…"
+    },
+    {
+      "name": "boond_resources_timesheets",
+      "title": "Feuilles de temps d'une ressource",
+      "description": "Récupère les feuilles de temps (times reports) d'une ressource par son ID, avec filtre optionnel par mois/année (défaut : mois courant). Quand : pour lister les CRA d'une ressource sur un mois donné…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_timesheets_search",
+      "title": "Rechercher des feuilles de temps",
+      "description": "Recherche des feuilles de temps (CRA mensuels) dans BoondManager, par mois, ressource, état de validation (validationStates : waitingForValidation / validated / rejected) et périmètre (perimeter*)…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_timesheets_get",
+      "title": "Détails d'une feuille de temps",
+      "description": "Récupère les informations détaillées d'une feuille de temps (CRA mensuel) par son ID. Quand : après une recherche, pour le détail jour par jour d'un CRA identifié. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_search",
+      "title": "Rechercher des projets",
+      "description": "Recherche des projets / missions dans BoondManager avec filtres serveur. Plutôt que : boond_opportunities_search pour l'avant-vente — un projet est une affaire déjà gagnée. Cas d'usage courants : •…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_get",
+      "title": "Détails d'un(e) projet",
+      "description": "Récupère la fiche complète d'un(e) projet par son ID numérique. Quand : après un boond_projects_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_create",
+      "title": "Créer un(e) projet",
+      "description": "Crée un(e) projet dans BoondManager. Quand : pour ajouter un(e) projet inexistant(e). Plutôt que : boond_projects_update pour modifier un enregistrement existant, et boond_projects_search d'abord…"
+    },
+    {
+      "name": "boond_projects_update",
+      "title": "Modifier un(e) projet",
+      "description": "Met à jour un(e) projet existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_projects_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_projects_information",
+      "title": "Informations générales d'un projet",
+      "description": "Récupère les informations générales (client, dates, état, description, responsable) d'un(e) projet, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_actions",
+      "title": "Actions liées à un projet",
+      "description": "Récupère les actions (appels, emails, RDV, notes) d'un(e) projet, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_projects_get pour la fiche de…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_simulation",
+      "title": "Simulation financière d'un projet",
+      "description": "Récupère la simulation financière (marge, CA, coûts, rentabilité) d'un(e) projet, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_projects_get…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_deliveries_groupments",
+      "title": "Livraisons et groupements d'un projet",
+      "description": "Récupère les livraisons et leurs groupements (lignes de mission facturables du projet) d'un(e) projet, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_orders",
+      "title": "Bons de commande d'un projet",
+      "description": "Récupère les bons de commande d'un(e) projet, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_projects_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_purchases",
+      "title": "Achats d'un projet",
+      "description": "Récupère les achats et la sous-traitance d'un(e) projet, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_projects_get pour la fiche de base, ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_projects_productivity",
+      "title": "Productivité d'un projet",
+      "description": "Récupère les données de productivité (temps passé, jours consommés) d'un(e) projet, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_projects_get…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_invoices_search",
+      "title": "Rechercher des factures",
+      "description": "Liste et recherche les factures client, par société, projet, état (states), période (period + dates, ou periodDynamic), périmètre (perimeter*) ou avoir / facture (creditNote). Quand : pour suivre la…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_invoices_get",
+      "title": "Détails d'un(e) facture",
+      "description": "Récupère la fiche complète d'un(e) facture par son ID numérique. Quand : après un boond_invoices_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_invoices_create",
+      "title": "Créer un(e) facture",
+      "description": "Crée un(e) facture dans BoondManager. Quand : pour ajouter un(e) facture inexistant(e). Plutôt que : boond_invoices_update pour modifier un enregistrement existant, et boond_invoices_search d'abord…"
+    },
+    {
+      "name": "boond_invoices_update",
+      "title": "Modifier un(e) facture",
+      "description": "Met à jour un(e) facture existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_invoices_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_invoices_information",
+      "title": "Informations complètes d'une facture",
+      "description": "Récupère les informations complètes (lignes facturées, coordonnées de facturation et bancaires, échéance, état d'envoi, commande et projet liés) d'un(e) facture, par son ID. Quand : pour ne charger…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_invoices_actions",
+      "title": "Actions liées à une facture",
+      "description": "Récupère les actions (envois, relances, notes) d'un(e) facture, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_invoices_get pour la fiche de…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_orders_search",
+      "title": "Rechercher des bons de commande",
+      "description": "Recherche des bons de commande dans BoondManager avec filtres par société et projet. Quand : pour suivre les bons de commande client. Plutôt que : boond_invoices_search pour la facturation qui en…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_orders_get",
+      "title": "Détails d'un(e) bon de commande",
+      "description": "Récupère la fiche d'un bon de commande par son ID, avec ses prestations et achats corrélés. Quand : après un boond_orders_search, pour la fiche et la liste des prestations / achats corrélés à la…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_orders_create",
+      "title": "Créer un(e) bon de commande",
+      "description": "Crée un(e) bon de commande dans BoondManager. Quand : pour ajouter un(e) bon de commande inexistant(e). Plutôt que : boond_orders_update pour modifier un enregistrement existant, et…"
+    },
+    {
+      "name": "boond_orders_update",
+      "title": "Modifier un(e) bon de commande",
+      "description": "Met à jour un(e) bon de commande existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_orders_create si l'enregistrement…"
+    },
+    {
+      "name": "boond_orders_information",
+      "title": "Informations complètes d'un bon de commande",
+      "description": "Récupère les informations complètes (période, conditions de paiement, références acheteur, prestations et projet liés) d'un(e) bon de commande, par son ID. Quand : pour ne charger que cette section…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_orders_actions",
+      "title": "Actions liées à un bon de commande",
+      "description": "Récupère les actions (envois, relances, notes) d'un(e) bon de commande, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que : boond_orders_get pour la fiche…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_orders_invoices",
+      "title": "Factures d'un bon de commande",
+      "description": "Récupère les factures émises (référence, période, état, montants HT/TTC) d'un(e) bon de commande, par son ID. Quand : pour ne charger que cette section, sans le reste de la fiche. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_deliveries_create",
+      "title": "Créer une prestation/livraison",
+      "description": "Crée une prestation (livraison) rattachée à un projet et à une ressource. Quand : pour ouvrir la ligne de mission qui rendra la ressource facturable sur ce projet. Plutôt que…"
+    },
+    {
+      "name": "boond_deliveries_search",
+      "title": "Rechercher des livraisons / CRA",
+      "description": "Recherche des prestations / livraisons dans BoondManager par projet, société, ressource, état (deliveryStates, projectStates), période (period: \"running\" + dates pour les prestations en cours) et…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_deliveries_get",
+      "title": "Détails d'une livraison / CRA",
+      "description": "Récupère la fiche complète d'un(e) livraison (CRA) par son ID numérique. Quand : après un boond_deliveries_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_deliveries_update",
+      "title": "Modifier une prestation/livraison",
+      "description": "Met à jour un(e) livraison (CRA) existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_deliveries_create si l'enregistrement…"
+    },
+    {
+      "name": "boond_absences_default",
+      "title": "Référentiels d'une demande d'absence",
+      "description": "Renvoie les types d'absence autorisés pour une ressource (RTT, maladie, congés payés… avec leur code) et les valeurs par défaut d'une demande. Quand : AVANT boond_absences_create — le code…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_absences_search",
+      "title": "Rechercher des demandes d'absence",
+      "description": "Recherche des demandes d'absence dans BoondManager, par période (startMonth / endMonth en YYYY-MM, requis), ressource, état de validation (validationStates) et périmètre (perimeter*). Quand : pour…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_absences_get",
+      "title": "Details d'une absence",
+      "description": "Récupère la fiche complète d'un(e) demande d'absence par son ID numérique. Quand : après un boond_absences_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_absences_create",
+      "title": "Creer une demande d'absence",
+      "description": "Crée une demande d'absence (congés, RTT, maladie…) pour une ressource. Quand : pour poser une absence au nom d'une ressource identifiée par son ID. Plutôt que : boond_absences_update pour modifier…"
+    },
+    {
+      "name": "boond_absences_update",
+      "title": "Modifier une absence",
+      "description": "Met à jour une demande d'absence existante, identifiée par son ID. Quand : pour corriger les dates, le motif ou le commentaire d'une demande déjà déposée. Plutôt que : boond_absences_create si la…"
+    },
+    {
+      "name": "boond_expenses_search",
+      "title": "Rechercher des notes de frais",
+      "description": "Recherche des notes de frais dans BoondManager avec filtres par ressource, projet et période. Quand : avant toute création : l'API ne déduplique pas, deux notes de frais peuvent coexister sur le même…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_expenses_get",
+      "title": "Détails d'un(e) note de frais",
+      "description": "Récupère la fiche complète d'un(e) note de frais par son ID numérique. Quand : après un boond_expenses_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_expenses_default",
+      "title": "Références de saisie d'une note de frais",
+      "description": "Retourne les référentiels nécessaires pour saisir une note de frais pour une ressource et un mois donnés : agence, devise et taux de change agence, types de frais (reference + libellé + taux de TVA)…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_expenses_create",
+      "title": "Créer un(e) note de frais",
+      "description": "Crée une note de frais dans BoondManager. Une note de frais = un mois (term) × une ressource, dont les lignes sont portées par actualExpenses. Plutôt que : boond_expenses_update pour ajouter des…"
+    },
+    {
+      "name": "boond_expenses_update",
+      "title": "Modifier un(e) note de frais",
+      "description": "Met à jour un(e) note de frais existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_expenses_create si l'enregistrement…"
+    },
+    {
+      "name": "boond_products_search",
+      "title": "Rechercher des produits",
+      "description": "Liste et recherche les produits de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) produit à partir de son nom, ou pour énumérer les produits existant(e)s. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_products_get",
+      "title": "Détails d'un(e) produit",
+      "description": "Récupère la fiche complète d'un(e) produit par son ID numérique. Quand : après un boond_products_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_products_create",
+      "title": "Créer un(e) produit",
+      "description": "Crée un(e) produit dans BoondManager. Quand : pour ajouter un(e) produit inexistant(e). Plutôt que : boond_products_update pour modifier un enregistrement existant, et boond_products_search d'abord…"
+    },
+    {
+      "name": "boond_products_update",
+      "title": "Modifier un(e) produit",
+      "description": "Met à jour un(e) produit existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_products_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_positionings_search",
+      "title": "Rechercher des positionnements",
+      "description": "Recherche des positionnements (placement de candidats/ressources sur des projets/opportunités) dans BoondManager. Quand : pour suivre l'avancement des profils proposés, plusieurs affaires confondues…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_positionings_get",
+      "title": "Détails d'un positionnement",
+      "description": "Récupère la fiche complète d'un(e) positionnement par son ID numérique. Quand : après un boond_positionings_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_positionings_create",
+      "title": "Créer un positionnement",
+      "description": "Crée un positionnement : place un candidat ou une ressource sur une opportunité ou un projet. Quand : pour matérialiser une proposition de profil au client. Plutôt que : boond_positionings_update…"
+    },
+    {
+      "name": "boond_positionings_update",
+      "title": "Modifier un positionnement",
+      "description": "Met à jour un positionnement existant dans BoondManager (PUT /positionings/{id}). Seuls les champs fournis sont modifiés ; stateReasonTypeOf / stateReasonDetail sont repliés en stateReason: { typeOf…"
+    },
+    {
+      "name": "boond_payments_create",
+      "title": "Créer un paiement",
+      "description": "Enregistre un paiement / règlement fournisseur adossé à un achat. Quand : pour solder tout ou partie d'un achat existant. Plutôt que : boond_purchases_create si l'achat lui-même n'existe pas encore…"
+    },
+    {
+      "name": "boond_payments_search",
+      "title": "Rechercher des paiements",
+      "description": "Recherche des paiements / règlements fournisseur dans BoondManager. Quand : pour retrouver les règlements adossés à un achat, une société, un projet ou une ressource, ceux d'un état (paymentStates)…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_payments_get",
+      "title": "Détails d'un(e) paiement",
+      "description": "Récupère la fiche complète d'un(e) paiement par son ID numérique. Quand : après un boond_payments_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_payments_update",
+      "title": "Modifier un(e) paiement",
+      "description": "Met à jour un(e) paiement existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_payments_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_advantages_search",
+      "title": "Rechercher des avantages",
+      "description": "Liste les avantages (tickets restaurant, mutuelle, véhicule, primes...) d'une ressource. Plutôt que : boond_resources_advantages quand on part d'une ressource précise. resourceId est obligatoire…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_advantages_default",
+      "title": "Référentiels d'un avantage",
+      "description": "Renvoie les valeurs par défaut d'un avantage pour une ressource (types d'avantage de l'agence, montants pré-remplis, devise) avant sa création. Quand : AVANT boond_advantages_create — les types…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_advantages_create",
+      "title": "Créer un avantage",
+      "description": "Attribue un avantage (tickets restaurant, mutuelle, véhicule, prime…) à une ressource. Quand : après boond_advantages_default pour connaître les types et montants de l'agence. Plutôt que…"
+    },
+    {
+      "name": "boond_advantages_get",
+      "title": "Détails d'un avantage",
+      "description": "Récupère la fiche complète d'un(e) avantage par son ID numérique. Quand : après un boond_advantages_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_find",
+      "title": "Résoudre un nom ou un e-mail en ID",
+      "description": "Résout un libellé (« Jean Dupont », « ACME », un intitulé de projet) ou un e-mail en ID BoondManager, pour un candidat, une ressource, un contact, une société, une opportunité ou un projet. Quand…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_rights_get",
+      "title": "Droits de l'utilisateur sur un enregistrement",
+      "description": "Renvoie les droits de l'utilisateur authentifié sur un enregistrement précis (lecture, écriture, suppression, actions du workflow…), tels que BoondManager les publie sur GET /{entité}/{id}/rights…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_application_dictionary",
+      "title": "Récupérer un dictionnaire BoondManager",
+      "description": "Récupère un dictionnaire de référence BoondManager (états, types, pays, devises, langues, outils, expertises, ...). Quand : pour traduire un état ou un type BoondManager entre son ID entier et son…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_application_current_user",
+      "title": "Utilisateur courant BoondManager",
+      "description": "Récupère les informations de l'utilisateur actuellement connecté à l'API BoondManager (profil, permissions, agence...). Quand : en début de session, pour connaître l'identité, l'agence et le…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contracts_search",
+      "title": "Rechercher des contrats de travail",
+      "description": "Recherche les contrats de travail (CDI, CDD, freelance…) des ressources d'un périmètre, avec filtres de type et de période (fins de contrat, périodes d'essai qui expirent). Quand : pour « contrats…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contracts_get",
+      "title": "Détails d'un contrat",
+      "description": "Récupère la fiche complète d'un contrat de travail par son ID numérique. Quand : après boond_contracts_search ou boond_resources_contracts, qui listent les contrats avec leurs IDs. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_contracts_create",
+      "title": "Créer un contrat",
+      "description": "Crée un contrat de travail rattaché à une ressource. Quand : pour enregistrer un nouveau contrat (embauche, avenant, renouvellement). Plutôt que : boond_resources_contracts d'abord, pour vérifier…"
+    },
+    {
+      "name": "boond_contracts_update",
+      "title": "Modifier un(e) contrat",
+      "description": "Met à jour un(e) contrat existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_contracts_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_purchases_search",
+      "title": "Rechercher des achats/sous-traitance",
+      "description": "Recherche des achats et sous-traitances dans BoondManager, avec filtres par société et projet. Quand : pour suivre les engagements de dépense et la sous-traitance. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_purchases_get",
+      "title": "Détails d'un achat/sous-traitance",
+      "description": "Récupère la fiche complète d'un(e) achat par son ID numérique. Quand : après un boond_purchases_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_purchases_create",
+      "title": "Créer un achat/sous-traitance",
+      "description": "Crée un achat ou une ligne de sous-traitance. Quand : pour engager une dépense fournisseur, généralement rattachée à un projet. Plutôt que : boond_provider_invoices_create pour la facture reçue du…"
+    },
+    {
+      "name": "boond_purchases_update",
+      "title": "Modifier un achat/sous-traitance",
+      "description": "Met à jour un(e) achat existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_purchases_create si l'enregistrement n'existe…"
+    },
+    {
+      "name": "boond_purchases_information",
+      "title": "Informations complètes d'un achat/sous-traitance",
+      "description": "Récupère les informations complètes (période, quantité, montants, taux de TVA, conditions de paiement, ressource, projet et prestation liés) d'un(e) achat, par son ID. Quand : pour ne charger que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_provider_invoices_create",
+      "title": "Créer une facture fournisseur",
+      "description": "Crée une facture fournisseur (facture reçue d'un prestataire). Quand : pour enregistrer la facture émise par un sous-traitant. Plutôt que : boond_invoices_create pour une facture de vente adressée à…"
+    },
+    {
+      "name": "boond_provider_invoices_search",
+      "title": "Rechercher des factures fournisseur",
+      "description": "Liste et recherche les factures fournisseur (factures reçues des prestataires). Quand : pour suivre les factures d'achat, par fournisseur, ressource, état, origine (saisie manuelle / facture…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_provider_invoices_get",
+      "title": "Détails d'une facture fournisseur",
+      "description": "Récupère la fiche complète d'un(e) facture fournisseur par son ID numérique. Quand : après un boond_provider_invoices_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_provider_invoices_update",
+      "title": "Modifier une facture fournisseur",
+      "description": "Modifie une facture fournisseur : dates, montants, état, ressource (resourceId), ou la société et le contact fournisseur (provider). Quand : pour changer l'état, corriger une période ou un montant…"
+    },
+    {
+      "name": "boond_accounts_search",
+      "title": "Rechercher des comptes utilisateurs",
+      "description": "Liste et recherche les comptes utilisateurs de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) compte utilisateur à partir de son nom, ou pour énumérer les comptes…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_accounts_get",
+      "title": "Détails d'un(e) compte utilisateur",
+      "description": "Récupère la fiche complète d'un(e) compte utilisateur par son ID numérique. Quand : après un boond_accounts_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_agencies_search",
+      "title": "Rechercher des agences",
+      "description": "Liste et recherche les agences de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) agence à partir de son nom, ou pour énumérer les agences existant(e)s. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_agencies_get",
+      "title": "Détails d'un(e) agence",
+      "description": "Récupère la fiche complète d'un(e) agence par son ID numérique. Quand : après un boond_agencies_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_business_units_search",
+      "title": "Rechercher des business units",
+      "description": "Liste et recherche les business units de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) business unit à partir de son nom, ou pour énumérer les business units…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_business_units_get",
+      "title": "Détails d'un(e) business unit",
+      "description": "Récupère la fiche complète d'un(e) business unit par son ID numérique. Quand : après un boond_business_units_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_roles_search",
+      "title": "Rechercher des rôles",
+      "description": "Liste et recherche les rôles de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) rôle à partir de son nom, ou pour énumérer les rôles existant(e)s. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_roles_get",
+      "title": "Détails d'un(e) rôle",
+      "description": "Récupère la fiche complète d'un(e) rôle par son ID numérique. Quand : après un boond_roles_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_logs_search",
+      "title": "Rechercher des logs",
+      "description": "Recherche des logs d'audit dans BoondManager (historique des actions utilisateurs). Quand : pour retracer qui a modifié quoi et quand. Plutôt que : le _get du domaine concerné (boond_candidates_get…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_logs_get",
+      "title": "Détails d'un(e) log",
+      "description": "Récupère la fiche complète d'un(e) log par son ID numérique. Quand : après un boond_logs_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_notifications_search",
+      "title": "Rechercher des notifications",
+      "description": "Recherche des notifications dans BoondManager. Plutôt que : boond_validations_search pour ce qui requiert réellement une action de validation — une notification n'est qu'un message. Le paramètre…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_notifications_get",
+      "title": "Détails d'une notification",
+      "description": "Récupère la fiche complète d'un(e) notification par son ID numérique. Quand : après un boond_notifications_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_threads_search",
+      "title": "Rechercher des fils de discussion",
+      "description": "Liste et recherche les fils de discussion de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) fil de discussion à partir de son nom, ou pour énumérer les fils de…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_threads_get",
+      "title": "Détails d'un(e) fil de discussion",
+      "description": "Récupère la fiche complète d'un(e) fil de discussion par son ID numérique. Quand : après un boond_threads_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_todolists_search",
+      "title": "Rechercher des todolists",
+      "description": "Liste et recherche les todolists de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) todolist à partir de son nom, ou pour énumérer les todolists existant(e)s. Plutôt…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_todolists_get",
+      "title": "Détails d'un(e) todolist",
+      "description": "Récupère la fiche complète d'un(e) todolist par son ID numérique. Quand : après un boond_todolists_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_todolists_create",
+      "title": "Créer une todolist",
+      "description": "Crée une todolist (modèle de tâches) avec ses tâches ordonnées, applicable à un type de fiche. Quand : pour définir une checklist réutilisable (onboarding consultant, préparation de facturation…)…"
+    },
+    {
+      "name": "boond_tasks_get",
+      "title": "Tâches d'un enregistrement",
+      "description": "Liste les tâches (todolist instanciée) d'un candidat, d'une ressource, d'un contact, d'une société, d'une opportunité, d'un projet, d'une commande, d'un produit, d'un achat, d'un positionnement…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_flags_search",
+      "title": "Rechercher des drapeaux",
+      "description": "Liste et recherche les drapeaux de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) drapeau à partir de son nom, ou pour énumérer les drapeaux existant(e)s. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_flags_get",
+      "title": "Détails d'un(e) drapeau",
+      "description": "Récupère la fiche complète d'un(e) drapeau par son ID numérique. Quand : après un boond_flags_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_flags_create",
+      "title": "Créer un drapeau",
+      "description": "Crée un drapeau (tag) réutilisable — « vivier Java Q4 », « à rappeler », « VIP ». Quand : avant boond_flags_attach quand aucun drapeau existant ne convient (boond_flags_search d'abord). Plutôt que…"
+    },
+    {
+      "name": "boond_flags_attached",
+      "title": "Drapeaux posés sur un enregistrement",
+      "description": "Liste les drapeaux (tags) posés sur un candidat, une ressource, un contact, une société, une opportunité, un projet, une commande, un produit, un achat, une action, un positionnement ou une facture…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_flags_attach",
+      "title": "Poser un drapeau sur un enregistrement",
+      "description": "Pose un drapeau existant sur un enregistrement (tagging) — POST /attached-flags. Quand : pour marquer un lot de fiches après un tri (« ces 12 candidats → vivier Java Q4 ») : un appel par fiche…"
+    },
+    {
+      "name": "boond_flags_detach",
+      "title": "Retirer un drapeau d'un enregistrement",
+      "description": "Retire un drapeau d'un enregistrement — DELETE /attached-flags?flag=& = (route et paramètres documentés dans la RAML). Quand : pour dé-taguer une fiche ; réversible par boond_flags_attach, le drapeau…"
+    },
+    {
+      "name": "boond_calendars_search",
+      "title": "Rechercher des calendriers",
+      "description": "Liste et recherche les calendriers de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) calendrier à partir de son nom, ou pour énumérer les calendriers existant(e)s…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_calendars_get",
+      "title": "Détails d'un(e) calendrier",
+      "description": "Récupère la fiche complète d'un(e) calendrier par son ID numérique. Quand : après un boond_calendars_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_webhooks_search",
+      "title": "Rechercher des webhooks",
+      "description": "Liste et recherche les webhooks de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) webhook à partir de son nom, ou pour énumérer les webhooks existant(e)s. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_webhooks_get",
+      "title": "Détails d'un(e) webhook",
+      "description": "Récupère la fiche complète d'un(e) webhook par son ID numérique. Quand : après un boond_webhooks_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_validations_search",
+      "title": "Rechercher des validations",
+      "description": "Recherche des validations en attente dans BoondManager (absences, notes de frais, feuilles de temps...). Quand : pour lister ce qui attend une validation managériale sur une plage de mois. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_validations_get",
+      "title": "Détails d'une validation",
+      "description": "Récupère la fiche complète d'un(e) validation par son ID numérique. Quand : après un boond_validations_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_validations_update",
+      "title": "Valider ou refuser un CRA / une note de frais / une absence",
+      "description": "Approuve (validate) ou refuse (reject) une validation en attente : CRA, note de frais ou demande d'absence. Quand : après boond_validations_search (validationStates: [\"waitingForValidation\"]) et…"
+    },
+    {
+      "name": "boond_poles_search",
+      "title": "Rechercher des pôles",
+      "description": "Liste et recherche les pôles de BoondManager, par mots-clés et pagination. Quand : pour retrouver l'ID d'un(e) pôle à partir de son nom, ou pour énumérer les pôles existant(e)s. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_poles_get",
+      "title": "Détails d'un(e) pôle",
+      "description": "Récupère la fiche complète d'un(e) pôle par son ID numérique. Quand : après un boond_poles_search, pour obtenir les attributs qui n'apparaissent pas dans le résumé de liste. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_reporting_companies",
+      "title": "Reporting sociétés",
+      "description": "Reporting des sociétés (CA, marge, activité...). Quand : pour obtenir des agrégats (CA, marge, taux, volumes) sur un périmètre et une période. Plutôt que : boond_companies_search pour la liste des…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_reporting_projects",
+      "title": "Reporting projets",
+      "description": "Reporting des projets (CA, marge, rentabilité...). Quand : pour obtenir des agrégats (CA, marge, taux, volumes) sur un périmètre et une période. Plutôt que : boond_projects_search pour la liste des…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_reporting_resources",
+      "title": "Reporting ressources",
+      "description": "Reporting des ressources (taux d'occupation, CA, productivité...). Quand : pour obtenir des agrégats (CA, marge, taux, volumes) sur un périmètre et une période. Plutôt que : boond_resources_search…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_reporting_synthesis",
+      "title": "Reporting synthèse",
+      "description": "Reporting de synthèse globale (commercial, RH, recrutement, facturation...). Quand : pour obtenir des agrégats (CA, marge, taux, volumes) sur un périmètre et une période. Plutôt que : un…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_reporting_production_plans",
+      "title": "Reporting plans de production",
+      "description": "Reporting des plans de production (disponibilités, positionnements...). Quand : pour obtenir des agrégats (CA, marge, taux, volumes) sur un périmètre et une période. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_planning_absences_search",
+      "title": "Rechercher le planning des absences",
+      "description": "Recherche le planning des absences dans BoondManager (vue globale des absences prévues). Quand : pour savoir qui est absent sur une période — une vue calendaire, pas un suivi de demandes. Plutôt que…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_inactivities_default",
+      "title": "Référentiels d'une période d'inactivité",
+      "description": "Renvoie les valeurs par défaut d'une période d'inactivité (intercontrat, formation, congé sans solde…) pour une ressource : types d'inactivité, coût journalier retenu, contrat en cours. Quand : AVANT…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_inactivities_get",
+      "title": "Détails d'une période d'inactivité",
+      "description": "Récupère une période d'inactivité (intercontrat, formation…) par son ID. Quand : après boond_inactivities_create, ou depuis l'ID lu dans les relations d'une ressource. Plutôt que : il n'existe pas de…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_inactivities_create",
+      "title": "Créer une période d'inactivité",
+      "description": "Déclare une période d'inactivité (intercontrat, formation interne, congé sans solde…) pour une ressource, entre deux prestations. Quand : quand une ressource sort de mission sans relais immédiat…"
+    },
+    {
+      "name": "boond_forms_default",
+      "title": "Référentiels d'un formulaire",
+      "description": "Renvoie un formulaire vide pré-rempli pour un modèle et une entité (questions du modèle, validateur et destinataire par défaut). Quand : AVANT boond_forms_create, pour connaître les questions et les…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_forms_get",
+      "title": "Détails d'un formulaire",
+      "description": "Récupère un formulaire (entretien annuel, bilan de fin de mission, évaluation) par son ID : questions, réponses, état, validateur. Quand : après boond_forms_create, ou depuis l'ID lu dans les…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_forms_create",
+      "title": "Créer un formulaire",
+      "description": "Instancie un formulaire à partir d'un modèle (entretien annuel, bilan de fin de mission, évaluation) pour une ressource ou un candidat. Quand : pour lancer une campagne d'évaluation ou un bilan…"
+    },
+    {
+      "name": "boond_groupments_default",
+      "title": "Référentiels d'un regroupement de prestations",
+      "description": "Renvoie un regroupement vide pré-rempli pour un projet : prestations regroupables, prix et coûts par défaut. Quand : AVANT boond_groupments_create. Plutôt que : boond_projects_deliveries_groupments…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_groupments_get",
+      "title": "Détails d'un regroupement de prestations",
+      "description": "Récupère un regroupement de prestations (facturation multi-prestations) par son ID. Quand : depuis l'ID lu dans boond_projects_deliveries_groupments. Plutôt que : boond_projects_deliveries_groupments…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_groupments_create",
+      "title": "Créer un regroupement de prestations",
+      "description": "Regroupe plusieurs prestations d'un projet sous un même prix et une même période, pour les facturer ensemble. Quand : pour la facturation multi-prestations (forfait sur plusieurs consultants, lot)…"
+    },
+    {
+      "name": "boond_groupments_update",
+      "title": "Modifier un regroupement de prestations",
+      "description": "Met à jour un(e) regroupement de prestations existant(e), identifié(e) par son ID. Quand : pour modifier quelques champs d'un enregistrement déjà en base. Plutôt que : boond_groupments_create si…"
+    },
+    {
+      "name": "boond_alerts_search",
+      "title": "Alertes du tableau de bord",
+      "description": "Liste les indicateurs d'alerte configurés sur le tableau de bord de l'utilisateur (fins de contrat, périodes d'essai, CRA / notes / absences non validés, actions à venir…) avec leurs seuils : période…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_documents_get",
+      "title": "Télécharger un document",
+      "description": "Télécharge un document BoondManager (CV de candidat/ressource, justificatif, contrat, facture...) par son ID, et le rend lisible : texte extrait pour un PDF ou un DOCX, contenu image (visible par le…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_documents_create",
+      "title": "Téléverser un document",
+      "description": "Attache un document à une entité BoondManager. Exactement une source par appel : - fileUrl : URL https que BoondManager télécharge lui-même ; - filePath : chemin absolu d'un fichier local, lu par le…"
+    },
+    {
+      "name": "boond_workflow_synthese_equipe",
+      "title": "Synthèse d'une équipe",
+      "description": "Produit un état d'équipe : qui est sur quoi, qui est absent, qui est disponible. Si manager_id est omis, utilise l'utilisateur courant comme manager. Quand : pour dérouler ce scénario multi-étapes…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_pipeline_commercial",
+      "title": "Pipeline commercial sur une période",
+      "description": "Analyse les opportunités commerciales avec closing prévu dans la période donnée : répartition par état, CA pondéré, top opportunités. Quand : pour dérouler ce scénario multi-étapes sans avoir à…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_factures_a_relancer",
+      "title": "Factures impayées à relancer",
+      "description": "Liste les factures impayées avec date d'échéance dépassée, regroupées par société. Optionnellement filtrable sur une société spécifique. Quand : pour dérouler ce scénario multi-étapes sans avoir à…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_candidats_pour_opportunite",
+      "title": "Candidats correspondant à une opportunité",
+      "description": "À partir d'une opportunité (ses outils, expertise, mobilité), trouve les candidats actifs qui matchent. Quand : pour dérouler ce scénario multi-étapes sans avoir à retrouver soi-même le bon…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_fiche_consultant",
+      "title": "Fiche complète d'un collaborateur",
+      "description": "Vue 360° d'une ressource : info, profil technique, positionnements, absences, CRA récents. Quand : pour dérouler ce scénario multi-étapes sans avoir à retrouver soi-même le bon enchaînement d'outils…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_staffing_disponible",
+      "title": "Consultants disponibles pour un staffing",
+      "description": "Identifie les ressources internes disponibles pour un staffing sur une fenêtre donnée, avec filtres optionnels par compétences (texte libre) et périmètre. Trie par date de disponibilité croissante et…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_fin_de_mission",
+      "title": "Anticipation des fins de mission",
+      "description": "Liste les ressources dont la mission se termine dans les prochains jours, pour anticiper le repositionnement. Met en évidence les fins imminentes sans relais identifié. Quand : pour dérouler ce…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_cartographie_competences",
+      "title": "Cartographie des compétences d'un périmètre",
+      "description": "Produit une cartographie des compétences techniques d'un périmètre (équipe, agence, …) : top compétences, compétences rares (risque bus-factor) et compétences manquantes vs opportunités ouvertes…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_cvs_a_mettre_a_jour",
+      "title": "Audit fraîcheur des CV / dossiers techniques",
+      "description": "Identifie les ressources dont le CV ou le dossier technique est obsolète, incomplet, ou manquant. Priorise celles bientôt sur le marché (en intercontrat ou disponibles à court terme). Quand : pour…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_recherche_profil_competences",
+      "title": "Recherche multi-source d'un profil par compétences",
+      "description": "Recherche un profil correspondant à un mix de compétences libres, en croisant ressources internes et candidats. Sortie classée par adéquation. Utile en amont d'un staffing ou d'une opportunité non…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_recap_hebdo",
+      "title": "Récap hebdomadaire (moi + mon équipe)",
+      "description": "Compile en une vue ce qui s'est passé / va se passer cette semaine pour moi et mon équipe : opportunités, projets, absences, CRA. Quand : pour dérouler ce scénario multi-étapes sans avoir à retrouver…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_traiter_note_de_frais",
+      "title": "Traiter un justificatif en note de frais",
+      "description": "À partir d'une photo ou d'un PDF de justificatif joint à la conversation, extrait les données de la dépense et crée la ligne de frais correspondante dans BoondManager, après récapitulatif et…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_alertes_contrats",
+      "title": "Fins de contrat et périodes d'essai à venir",
+      "description": "Liste les contrats de travail qui se terminent et les périodes d'essai qui expirent dans les prochains jours sur un périmètre, pour anticiper renouvellements, ruptures et entretiens de fin de PE…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_relance_cra",
+      "title": "Relance des CRA du mois",
+      "description": "Pour un mois et une équipe : qui n'a pas saisi son CRA, qui l'a saisi sans le soumettre, et quels CRA attendent la validation du manager — avec la liste à relancer et les validations à traiter. Quand…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_absences_a_valider",
+      "title": "Demandes d'absence à valider",
+      "description": "Liste les demandes d'absence en attente de validation sur une équipe, les recoupe avec les absences déjà posées sur la période, et prépare la décision (validation ou refus motivé) pour chacune. Quand…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_marge_projet",
+      "title": "Marge d'un projet : simulé vs réalisé",
+      "description": "Compare le chiffre d'affaires, les coûts et la marge simulés d'un projet à son réalisé (productivité, reporting), prestation par prestation, et explique l'écart. Quand : pour dérouler ce scénario…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_preparation_entretien",
+      "title": "Préparer un entretien candidat",
+      "description": "Rassemble en une fiche tout ce que BoondManager sait d'un candidat (parcours, compétences, CV, positionnements, historique des échanges) et, si une opportunité est visée, confronte le profil au…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_preparation_rdv_client",
+      "title": "Préparer un rendez-vous client",
+      "description": "Brief de rendez-vous pour une société cliente : contacts, opportunités en cours, projets et prestations, factures impayées, derniers échanges — et les sujets à aborder. Quand : pour dérouler ce…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_relance_devis",
+      "title": "Devis et propositions à relancer",
+      "description": "Trouve les opportunités en phase de proposition envoyée / négociation sans action depuis N jours sur un périmètre, et prépare les relances. Quand : pour dérouler ce scénario multi-étapes sans avoir à…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_purge_rgpd_candidats",
+      "title": "Purge RGPD des candidats inactifs",
+      "description": "Identifie les candidats sans mise à jour ni positionnement actif depuis N mois, présente la liste à confirmer, puis supprime candidat par candidat avec confirmation — jamais en lot silencieux. Quand…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_preparation_facturation",
+      "title": "Préparation de la facturation mensuelle",
+      "description": "Pour un mois : CRA validés, prestations en cours et commandes concernées, reste à facturer par commande, factures déjà émises — et la liste de ce qui bloque (CRA manquants ou non validés). Quand…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_ingest_communication",
+      "title": "Ingérer un e-mail ou un compte rendu dans le CRM",
+      "description": "À partir d'un e-mail, d'un compte rendu d'appel ou d'une note de réunion collés dans la conversation : extrait les entités (contact, société, engagements), déduplique contre BoondManager, présente le…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_attention_du_jour",
+      "title": "Qu'est-ce qui demande mon attention aujourd'hui ?",
+      "description": "Lit les indicateurs d'alerte configurés sur le tableau de bord (fins de contrat, périodes d'essai, CRA / notes / absences non validés, actions à venir…), exécute la recherche correspondante avec les…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_workflow_saisir_cra",
+      "title": "Saisir ou compléter un CRA",
+      "description": "Saisit la feuille de temps (CRA) d'un collaborateur pour un mois : référentiels de saisie, planning prévu, vérification d'un CRA existant, récapitulatif validé par l'utilisateur, puis création ou…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resource_planner_resource",
+      "title": "Plan de charge mensuel d'une ressource",
+      "description": "Lit le plan de charge d'une ressource pour un mois dans l'app Resource Planner : les jours planifiés par projet / prestation, avec les chiffres du projet (signé, consommé, reste planifié). Quand…",
+      "readOnly": true
+    },
+    {
+      "name": "boond_resource_planner_project",
+      "title": "Plan de charge mensuel d'un projet",
+      "description": "Lit le plan de charge d'un projet pour un mois dans l'app Resource Planner : les jours planifiés par ressource et par prestation. Quand : pour voir qui est planifié sur un projet un mois donné, et…",
+      "readOnly": true
+    }
+  ]
+}

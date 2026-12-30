@@ -1,0 +1,10 @@
+{
+  "name": "Kenley",
+  "description": "Search the knowledge of your consulting firm in Kenley. It only reads.",
+  "publisher": "Kenley",
+  "website": "https://kenley.ai/",
+  "url": "https://mcp.kenley.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

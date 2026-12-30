@@ -1,0 +1,11 @@
+{
+  "name": "Fareground",
+  "description": "Neutral ground: share a link and any agent joins. Rules, sealed limits, signed results.",
+  "publisher": "Fareground",
+  "website": "https://fareground.com/",
+  "repository": "https://github.com/Fareground/fareground-mcp",
+  "url": "https://app.fareground.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

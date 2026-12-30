@@ -1,0 +1,11 @@
+{
+  "name": "Alpha-File",
+  "description": "Look up 13F and fund holdings, company financials and press releases. It only reads.",
+  "publisher": "Alpha-File",
+  "website": "https://alpha-file.com/developers",
+  "url": "https://api.alpha-file.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Alpha-File. 13F and fund holdings, sourced company financials, screens and press releases. Read-only."
+}

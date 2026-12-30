@@ -1,0 +1,11 @@
+{
+  "name": "RecoDeals Trusted Price Oracle",
+  "description": "EUR price valuations, 2027 car import taxes, rental yields & Omnibus discounts across 17 markets.",
+  "publisher": "RecoDeals",
+  "website": "https://recodeals.app/en/developers",
+  "repository": "https://github.com/RecoDeals/recodeals-mcp-oracle",
+  "url": "https://recodeals.app/mcp/public",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

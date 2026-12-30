@@ -1,0 +1,13 @@
+{
+  "name": "Keboola U.S. (Google Cloud)",
+  "description": "Work with the tables and SQL queries of your project in Keboola, at connection.us-east4.gcp.keboola.com.",
+  "publisher": "Keboola",
+  "website": "https://www.keboola.com/",
+  "repository": "https://github.com/keboola/mcp-server",
+  "url": "https://mcp.us-east4.gcp.keboola.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Connect your AI assistants to Keboola and expose your data, transformations, SQL queries, ..."
+}

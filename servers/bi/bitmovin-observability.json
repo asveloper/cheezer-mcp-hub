@@ -1,0 +1,24 @@
+{
+  "name": "Bitmovin Observability",
+  "description": "Find out how well your videos play for viewers from the figures Bitmovin collects.",
+  "publisher": "Bitmovin",
+  "website": "https://bitmovin.com/",
+  "url": "https://analytics.mcp.bitmovin.com",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Bitmovin Observability API key",
+      "hint": "Authentication key. Found in Account Setting in the Bitmovin Dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Bitmovin Observability MCP. Query and analyse your data from Bitmovin Observability"
+}

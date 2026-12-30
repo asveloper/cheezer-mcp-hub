@@ -1,0 +1,10 @@
+{
+  "name": "YorkHost",
+  "description": "Look after your game servers and virtual servers at YorkHost, a hosting company in France.",
+  "publisher": "YorkHost",
+  "website": "https://yorkhost.fr/",
+  "url": "https://mcp.yorkhost.fr/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Webly",
+  "description": "Build, preview and publish websites on Webly: publish a site or share files at a live URL, edit it, and publish drafts you approve.",
+  "publisher": "Webly",
+  "repository": "https://github.com/Webly-AI/webly-plugin",
+  "url": "https://api.webly.ai/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["webly"],
+  "stars": 2
+}

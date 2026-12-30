@@ -1,0 +1,11 @@
+{
+  "name": "Cheaper Inference",
+  "description": "See usage and savings, compare model costs, and optimize prompts on Cheaper Inference.",
+  "publisher": "Cheaper Inference",
+  "website": "https://www.cheaperinference.com/",
+  "repository": "https://github.com/cheaper-inference/cheaper-inference-plugin",
+  "url": "https://api.cheaperinference.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

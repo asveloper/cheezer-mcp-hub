@@ -1,0 +1,10 @@
+{
+  "name": "PermisAPI",
+  "description": "Look up more than 3 million building permits and land prices in France in PermisAPI.",
+  "publisher": "PermisAPI",
+  "website": "https://permisapi.fr/",
+  "url": "https://mcp.permisapi.fr/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

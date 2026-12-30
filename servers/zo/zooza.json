@@ -1,0 +1,12 @@
+{
+  "name": "Zooza",
+  "description": "Look after classes, bookings, payments and messages of your course business in Zooza.",
+  "publisher": "Zooza",
+  "website": "https://zooza.dev/",
+  "repository": "https://github.com/zooza-dev/zooza-mcp-server",
+  "url": "https://mcp.zooza.app/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Zooza. Run an activity brand from AI chat: classes, bookings, attendance, payments and client messages."
+}

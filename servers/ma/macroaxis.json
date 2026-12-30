@@ -1,0 +1,23 @@
+{
+  "name": "Macroaxis",
+  "description": "Get prices, valuation, risk, owners and forecasts of stocks from Macroaxis.",
+  "publisher": "Macroaxis",
+  "website": "https://macroaxis.com/",
+  "url": "https://www.macroaxis.com/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Macroaxis API key",
+      "hint": "Macroaxis API key from the user's Macroaxis profile.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Macroaxis-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Macroaxis Financial Data. Financial market, fundamental, valuation, risk, ownership, forecast, and portfolio tools."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tweenlo",
+  "description": "Turn a text into a narrated explainer video, with scenes and subtitles you can change.",
+  "publisher": "Tweenlo",
+  "website": "https://tweenlo.com/",
+  "url": "https://tweenlo.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

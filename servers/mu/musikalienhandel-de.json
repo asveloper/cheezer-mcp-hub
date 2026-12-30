@@ -1,0 +1,12 @@
+{
+  "name": "Musikalienhandel.de",
+  "description": "Search sheet music, songbooks and instruments at Musikalienhandel.de in Germany. It only reads.",
+  "publisher": "Musikalienhandel.de",
+  "website": "https://musikalienhandel.de/",
+  "repository": "https://github.com/musikalienhandel-de/mcp-server",
+  "url": "https://mcp.musikalienhandel.de/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Product search for musikalienhandel.de: sheet music, GEWA instruments, B-Ware/clearance stock."
+}

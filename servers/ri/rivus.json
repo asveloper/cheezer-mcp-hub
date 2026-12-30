@@ -1,0 +1,10 @@
+{
+  "name": "Rivus",
+  "description": "Research trading strategies and machine learning with real data and backtests.",
+  "publisher": "rivusglobal",
+  "repository": "https://github.com/rivusglobal/rivus-mcp-plugin",
+  "url": "https://mcp.rivus.global/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 1
+}

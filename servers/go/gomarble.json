@@ -1,0 +1,12 @@
+{
+  "name": "GoMarble",
+  "description": "Ask about your ads on Google, Facebook and Instagram and their results through GoMarble.",
+  "publisher": "GoMarble",
+  "website": "https://gomarble.ai/",
+  "url": "https://apps.gomarble.ai/mcp-api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "GoMarble MCP API Server"
+}

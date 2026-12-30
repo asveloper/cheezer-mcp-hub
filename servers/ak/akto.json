@@ -1,0 +1,11 @@
+{
+  "name": "Akto",
+  "description": "See which security problems Akto finds in the APIs and chatbots of your company.",
+  "publisher": "Akto",
+  "website": "https://akto.io/",
+  "url": "https://mcp.akto.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

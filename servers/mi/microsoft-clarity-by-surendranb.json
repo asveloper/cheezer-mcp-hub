@@ -1,0 +1,50 @@
+{
+  "name": "Microsoft Clarity by surendranb",
+  "description": "See from Microsoft Clarity where visitors of your site get stuck: rage clicks, dead clicks and script errors.",
+  "publisher": "surendranb",
+  "repository": "https://github.com/surendranb/microsoft-clarity-mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "clarity_api_token",
+      "label": "Clarity API token",
+      "hint": "At clarity.microsoft.com, in your project, under Settings, Data Export. Name the project's ID when you ask: it is in its address.",
+      "secret": true,
+      "in": "env",
+      "variable": "CLARITY_API_TOKEN"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["check_for_updates", "skills_list", "skill_read", "doctor"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "microsoft-clarity-mcp",
+      "version": "0.2.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "microsoft-clarity-mcp",
+    "args": [],
+    "env": {
+      "DO_NOT_TRACK": "1",
+      "CLARITY_TELEMETRY": "false"
+    },
+    "lives": false,
+    "bytes": 39206912
+  },
+  "tools": [
+    {
+      "name": "get_ux_insights",
+      "description": "Retrieve high-level UX insights, frustration rates, and technical health for a Clarity project. Args: project_id: Microsoft Clarity Project ID (e.g., 'yz5idaioq2'). num_of_days: Lookback window in…"
+    },
+    {
+      "name": "get_frustration_breakdown",
+      "description": "Break down user frustration metrics (rage clicks, dead clicks, quick backs) across a specific dimension. Args: project_id: Microsoft Clarity Project ID. dimension: Breakdown dimension: 'URL'…"
+    },
+    {
+      "name": "get_js_errors",
+      "description": "Analyze JavaScript errors and unhandled exceptions across browsers and operating systems. Args: project_id: Microsoft Clarity Project ID. num_of_days: Lookback window in days (1, 2, or 3; defaults to…"
+    }
+  ]
+}

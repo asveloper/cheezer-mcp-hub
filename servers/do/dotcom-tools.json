@@ -1,0 +1,13 @@
+{
+  "name": "Dotcom-Tools",
+  "description": "Test the speed, DNS, email and network routes of a website from over 30 places.",
+  "publisher": "Dotcom-Monitor",
+  "website": "https://www.dotcom-tools.com/",
+  "repository": "https://github.com/dotcom-tools/mcp",
+  "url": "https://www.dotcom-tools.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Dotcom-Tools. Website speed, ping, traceroute, DNS, web server, email, FTP and streaming tests from 30+ locations."
+}

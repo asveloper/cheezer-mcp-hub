@@ -1,0 +1,24 @@
+{
+  "name": "VCbacked Startup Jobs",
+  "description": "Find open jobs at newly funded startups.",
+  "publisher": "VCbacked",
+  "website": "https://vcbacked.co/",
+  "url": "https://app.vcbacked.co/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "VCbacked Startup Jobs API key",
+      "hint": "Token: your VCbacked API key with the jobs scope, from app.vcbacked.co/jobs.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "VCbacked Startup Jobs. Live jobs at recently funded startups: hiring companies, open roles and saved searches."
+}

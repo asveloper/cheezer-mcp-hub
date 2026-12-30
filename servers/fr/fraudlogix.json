@@ -1,0 +1,11 @@
+{
+  "name": "Fraudlogix",
+  "description": "Check whether an IP address belongs to a bot, a proxy or a fraudster with Fraudlogix. It only reads.",
+  "publisher": "Fraudlogix",
+  "website": "https://fraudlogix.com/",
+  "url": "https://mcp.fraudlogix.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

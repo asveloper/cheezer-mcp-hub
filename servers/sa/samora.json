@@ -1,0 +1,11 @@
+{
+  "name": "Samora",
+  "description": "Work with the clients, medical records and deadlines of your legal cases in Samora.",
+  "publisher": "Samora",
+  "website": "https://samora.ai/",
+  "url": "https://mcp.samora.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

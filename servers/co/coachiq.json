@@ -1,0 +1,11 @@
+{
+  "name": "CoachIQ",
+  "description": "Manage a CoachIQ coaching business: bookings, clients, forms, lessons, inbox, programs, website.",
+  "publisher": "CoachIQ-Development",
+  "website": "https://www.coachiq.io/",
+  "repository": "https://github.com/CoachIQ-Development/gemini-cli-extension",
+  "url": "https://mcp.coachiq.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

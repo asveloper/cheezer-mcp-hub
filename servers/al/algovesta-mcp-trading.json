@@ -1,0 +1,11 @@
+{
+  "name": "AlgoVesta MCP Trading",
+  "description": "Trade 16 crypto exchanges + MT5 from AI; same account runs Telegram and TradingView bots.",
+  "publisher": "AlgoVesta",
+  "website": "https://algovesta.com/",
+  "repository": "https://github.com/AlgoVesta/mcp",
+  "url": "https://api.algovesta.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 4
+}

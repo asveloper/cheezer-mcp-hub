@@ -1,0 +1,22 @@
+{
+  "name": "Klisten DeadlineEngine",
+  "description": "Work out deadlines from a start date and a duration.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-deadlineengine-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/deadlineengine",
+  "category": "productivity",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_deadlineengine_api_key",
+      "label": "Deadline Engine API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["deadline_compute", "deadline_diff"]
+}

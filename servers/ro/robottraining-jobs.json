@@ -1,0 +1,12 @@
+{
+  "name": "RobotTraining.jobs",
+  "description": "Find jobs in which people teach robots, see what they pay and what is left after U.S. tax.",
+  "publisher": "RobotTraining.jobs",
+  "website": "https://robottraining.jobs/data",
+  "repository": "https://github.com/founden-bot/robot-training-jobs-open-data",
+  "url": "https://robottraining.jobs/api/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RobotTraining.jobs. Search live robot training & AI-training roles, their pay, and what US 1099 pay leaves after tax."
+}

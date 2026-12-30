@@ -1,0 +1,24 @@
+{
+  "name": "ConvertFileFast",
+  "description": "Turn documents, tables and pictures into PDF and other formats with ConvertFileFast.",
+  "publisher": "ConvertFileFast",
+  "website": "https://convertfilefast.com/",
+  "repository": "https://github.com/MLTCorp/convertfilefast-mcp",
+  "url": "https://mcp.convertfilefast.com/mcp",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ConvertFileFast API key",
+      "hint": "Your ConvertFileFast API key (starts with cff_). Create one at convertfilefast.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Convert files, run PDF/image tools, create billing links, and report feedback."
+}

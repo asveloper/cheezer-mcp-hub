@@ -1,0 +1,11 @@
+{
+  "name": "PlainLimits",
+  "description": "Look up loan limits, income limits and fair rents for any U.S. county on PlainLimits. It only reads.",
+  "publisher": "PlainLimits",
+  "website": "https://plainlimits.com/developers/",
+  "url": "https://mcp.plainlimits.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "PlainLimits: US housing limits. Official US FHA and conforming loan limits, HUD income limits and rents by county or ZIP."
+}

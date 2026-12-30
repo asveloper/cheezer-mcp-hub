@@ -1,0 +1,10 @@
+{
+  "name": "Fivetran Context Layer",
+  "description": "Ask about your company's data and what its terms mean, with the context layer of Fivetran.",
+  "publisher": "Fivetran",
+  "website": "https://fivetran.ai/",
+  "url": "https://api.fivetran.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

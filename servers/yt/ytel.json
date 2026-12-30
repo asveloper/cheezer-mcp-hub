@@ -1,0 +1,11 @@
+{
+  "name": "Ytel",
+  "description": "Work with the outbound calls and contacts of your sales team in Ytel.",
+  "publisher": "Ytel",
+  "website": "https://ytel.com/",
+  "url": "https://mcp.ytel.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

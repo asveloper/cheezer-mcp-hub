@@ -1,0 +1,11 @@
+{
+  "name": "Yep",
+  "description": "Search the web with Yep, the search engine made by Ahrefs.",
+  "publisher": "Ahrefs",
+  "website": "https://yep.com/",
+  "url": "https://mcp.yep.com/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

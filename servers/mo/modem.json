@@ -1,0 +1,11 @@
+{
+  "name": "Modem",
+  "description": "Search customer feedback, topics, people and companies in Modem, and run the Modem Agent.",
+  "publisher": "Modem",
+  "website": "https://modem.dev/",
+  "repository": "https://github.com/modem-dev/mcp",
+  "url": "https://mcp.modem.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

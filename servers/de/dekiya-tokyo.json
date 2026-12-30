@@ -1,0 +1,12 @@
+{
+  "name": "Dekiya Tokyo",
+  "description": "Draft Japanese quote requests and checklists for Tokyo moves, move-out cleaning and AC cleaning.",
+  "publisher": "soloCoderKun",
+  "website": "https://dekiya-preview.attention-alpha.com/en/tokyo",
+  "repository": "https://github.com/soloCoderKun/dekiya-claude",
+  "url": "https://dekiya-preview.attention-alpha.com/tokyo/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": ["prepare_tokyo_quote"]
+}

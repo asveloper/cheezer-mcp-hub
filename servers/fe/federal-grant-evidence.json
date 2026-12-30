@@ -1,0 +1,16 @@
+{
+  "name": "Federal Grant Evidence",
+  "description": "Find current U.S. federal grants and inspect cited hard-gate and award-history evidence.",
+  "publisher": "tytutueh13-sudo",
+  "repository": "https://github.com/tytutueh13-sudo/federal-grant-evidence-mcp",
+  "url": "https://grants.utilityhouse.xyz/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "search_federal_grants",
+    "analyze_federal_grant",
+    "get_federal_grant_evidence_pack",
+    "submit_federal_grant_profile_v2_beta"
+  ]
+}

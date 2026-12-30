@@ -1,0 +1,11 @@
+{
+  "name": "Mida",
+  "description": "Create, run and analyze A/B tests and personalizations on your site with Mida.",
+  "publisher": "mida-so",
+  "website": "https://www.mida.so/",
+  "repository": "https://github.com/mida-so/mida-plugin",
+  "url": "https://mcp.mida.so/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

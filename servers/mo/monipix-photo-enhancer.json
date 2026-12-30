@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Photo Enhancer",
+  "description": "One-click AI photo enhancement: denoise, deblur, sharpen faces, and boost clarity up to 4x.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/photo-enhancer",
+  "repository": "https://github.com/monipix/ai-photo-enhancer-skill",
+  "url": "https://photo-enhancer.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

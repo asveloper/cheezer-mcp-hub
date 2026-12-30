@@ -1,0 +1,10 @@
+{
+  "name": "Twinkle Hub",
+  "description": "Search laws, court rulings, parliament records and tenders of Taiwan and six other places.",
+  "publisher": "Twinkle AI",
+  "website": "https://hub.twinkleai.tw/",
+  "url": "https://api.twinkleai.tw/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

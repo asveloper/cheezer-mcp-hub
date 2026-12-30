@@ -1,0 +1,11 @@
+{
+  "name": "Grep.FM",
+  "description": "Search over 3 million podcasts by guest, sponsor, chart place and reviews and get contacts.",
+  "publisher": "Grep.FM",
+  "website": "https://grep.fm/",
+  "url": "https://grep.fm/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Grep.FM. Podcast database: search 3M+ shows by guests, sponsors, charts and reviews; get contact emails."
+}

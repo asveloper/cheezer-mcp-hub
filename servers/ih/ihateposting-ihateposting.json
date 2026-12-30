@@ -1,0 +1,12 @@
+{
+  "name": "iHatePosting",
+  "description": "Write posts, plan them and put them out on 15 networks with iHatePosting.",
+  "publisher": "iHatePosting",
+  "website": "https://ihateposting.com/",
+  "repository": "https://github.com/iHatePostingOrg/iHatePosting-Agent",
+  "url": "https://app.ihateposting.com/mcp/oauth",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "iHatePosting. Draft, schedule and publish social posts, upload media and list posts across 15 platforms."
+}

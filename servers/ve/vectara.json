@@ -1,0 +1,55 @@
+{
+  "name": "Vectara",
+  "description": "Ask questions of the documents in your Vectara corpora, search them and check answers for made-up facts.",
+  "publisher": "Vectara",
+  "website": "https://www.vectara.com/",
+  "repository": "https://github.com/vectara/vectara-mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "vectara_api_key",
+      "label": "Vectara API key",
+      "hint": "At console.vectara.com under API Access.",
+      "secret": true,
+      "in": "env",
+      "variable": "VECTARA_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 30,
+  "excludeTools": ["setup_vectara_api_key", "clear_vectara_api_key"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "vectara-mcp",
+      "version": "0.2.1",
+      "before": "2026-12-30T00:00:00.000Z",
+      "with": ["mcp<2"]
+    },
+    "command": "vectara-mcp",
+    "args": ["--transport", "stdio"],
+    "env": {},
+    "lives": false,
+    "bytes": 82292736
+  },
+  "tools": [
+    {
+      "name": "ask_vectara",
+      "description": "Run a RAG query using Vectara, returning search results with generated response. Args: query: str, The user query to run - required. corpus_keys: list[str], List of Vectara corpus keys to use…"
+    },
+    {
+      "name": "search_vectara",
+      "description": "Run a semantic search query using Vectara, without generation. Args: query: str, The user query to run - required. corpus_keys: list[str], List of Vectara corpus keys to use. Required…"
+    },
+    {
+      "name": "correct_hallucinations",
+      "description": "Identify and correct hallucinations in generated text using Vectara API. Args: generated_text: str, The text to analyze for hallucinations - required. documents: list[str], Source documents to…"
+    },
+    {
+      "name": "eval_factual_consistency",
+      "description": "Evaluate factual consistency of text against source documents using Vectara. Args: generated_text: str, The text to evaluate for factual consistency. documents: list[str], Source documents to compare…"
+    }
+  ]
+}

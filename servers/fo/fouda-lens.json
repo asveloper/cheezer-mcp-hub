@@ -1,0 +1,10 @@
+{
+  "name": "Fouda Lens",
+  "description": "Look up shares and fund prices on the stock exchange of Egypt in Fouda Lens, in Arabic.",
+  "publisher": "Fouda Lens",
+  "website": "https://foudalens.com/",
+  "url": "https://mcp.foudalens.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

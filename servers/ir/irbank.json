@@ -1,0 +1,12 @@
+{
+  "name": "IRBANK",
+  "description": "Look up statements, prices and dividends of Japanese and US companies on IRBANK.",
+  "publisher": "IRBANK",
+  "website": "https://corp.irbank.net/en/business/connect/",
+  "url": "https://api.irbank.net/mcp/market",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "IRBANK Connect. Read-only Japanese and US company profiles, financial statements, prices and dividends."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fizzy",
+  "description": "Manage boards, cards and comments in the kanban tool Fizzy.",
+  "publisher": "37signals",
+  "website": "https://www.fizzy.do/ai",
+  "url": "https://mcp.fizzy.do/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Fizzy. Official Fizzy server. Manage kanban boards, assign and move cards, and post comments."
+}

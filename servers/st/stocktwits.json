@@ -1,0 +1,11 @@
+{
+  "name": "Stocktwits",
+  "description": "See what investors write about a stock on Stocktwits and how the mood is.",
+  "publisher": "Stocktwits",
+  "website": "https://stocktwits.com/",
+  "url": "https://mcp.stocktwits.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

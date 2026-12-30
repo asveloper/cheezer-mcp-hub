@@ -1,0 +1,11 @@
+{
+  "name": "Skryvo",
+  "description": "Write, design and schedule social posts and blog articles in your brand's voice.",
+  "publisher": "Skryvo",
+  "website": "https://skryvo.ai/agents/",
+  "repository": "https://github.com/Skryvo/agent",
+  "url": "https://api.skryvo.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

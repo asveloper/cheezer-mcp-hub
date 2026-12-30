@@ -1,0 +1,10 @@
+{
+  "name": "Nouh",
+  "description": "Ask Nouh about sales, stock and accounting, and prepare documents and carry out actions with the approval you choose.",
+  "publisher": "nouherp",
+  "repository": "https://github.com/nouherp/nouh-mcp",
+  "url": "https://api.nouh.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

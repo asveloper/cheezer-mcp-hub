@@ -1,0 +1,11 @@
+{
+  "name": "GetMattered",
+  "description": "Auto-Apply That Ends on an Interview. AI job search, tailored resumes, job application tracker.",
+  "publisher": "GetMattered",
+  "website": "https://getmattered.com/",
+  "repository": "https://github.com/getmattered/getmattered-mcp",
+  "url": "https://mcp.getmattered.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 6
+}

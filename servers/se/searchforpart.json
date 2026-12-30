@@ -1,0 +1,12 @@
+{
+  "name": "SearchForPart",
+  "description": "Find parts for trucks, trailers and heavy machines by number, with stock and price.",
+  "publisher": "SearchForPart",
+  "website": "https://searchforpart.com/agents",
+  "repository": "https://github.com/searchforpart/searchforpart-mcp",
+  "url": "https://searchforpart.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "SearchForPart parts desk. Heavy-duty truck, trailer and equipment parts: search, live stock and price (read only)."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "VakayMood",
+  "description": "Rent a stay in a resort from somebody who owns a share of it: see free dates and prices.",
+  "publisher": "VakayMood",
+  "website": "https://vakaymood.com/",
+  "repository": "https://github.com/vakayai/vakaymood-mcp",
+  "url": "https://vakaymood.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "VakayMood. Live timeshare rental stays at resorts: availability, pricing, listing and resort details."
+}

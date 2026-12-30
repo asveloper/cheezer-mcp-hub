@@ -1,0 +1,11 @@
+{
+  "name": "Blipbird",
+  "description": "Search public posts on X and look up profiles, followers, lists and trends.",
+  "publisher": "Blipbird",
+  "website": "https://blipbird.com/",
+  "url": "https://blipbird.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Blipbird. Public X (Twitter) posts, profiles, followers, searches and trends as tools."
+}

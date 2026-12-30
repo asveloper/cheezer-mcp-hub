@@ -1,0 +1,10 @@
+{
+  "name": "PeerLogix",
+  "description": "Look up how many people stream films and series and who they are with PeerLogix.",
+  "publisher": "PeerLogix",
+  "website": "https://peerlogix.com/",
+  "url": "https://mcp.peerlogix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

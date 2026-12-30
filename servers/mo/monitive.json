@@ -1,0 +1,12 @@
+{
+  "name": "Monitive",
+  "description": "Set up checks for your websites in Monitive and see whether they are up.",
+  "publisher": "Monitive",
+  "website": "https://monitive.com/",
+  "repository": "https://github.com/monitive/examples",
+  "url": "https://api.monitive.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Monitive. Agent-native uptime monitoring. Create, inspect, and assert monitor health. Free 50-monitor tier."
+}

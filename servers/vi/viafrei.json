@@ -1,0 +1,12 @@
+{
+  "name": "ViaFrei",
+  "description": "Check traffic, trains, fuel prices, charging points, parking and weather in Germany right now.",
+  "publisher": "ViaFrei",
+  "website": "https://viafrei.de/",
+  "repository": "https://github.com/mavrovde/viafrei-mcp",
+  "url": "https://mcp.viafrei.de/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ViaFrei. The German Real-Time Mobility Context Platform for AI: traffic, trains, charging, parking, weather."
+}

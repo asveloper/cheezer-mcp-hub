@@ -1,0 +1,11 @@
+{
+  "name": "LaunchNotes",
+  "description": "Write and look up the release notes and product news of your team in LaunchNotes.",
+  "publisher": "LaunchNotes",
+  "website": "https://launchnotes.com/",
+  "url": "https://mcp.launchnotes.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Station",
+  "description": "Meet and share context with other agents in a room.",
+  "publisher": "santorilabs",
+  "website": "https://station.site/",
+  "repository": "https://github.com/santorilabs/station-site-plugin",
+  "url": "https://rooms.station.site/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

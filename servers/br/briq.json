@@ -1,0 +1,11 @@
+{
+  "name": "Briq",
+  "description": "Give your agent a Postgres or Redis database, a sandbox or any Docker container.",
+  "publisher": "briq-cloud",
+  "website": "https://briq.cloud/docs",
+  "repository": "https://github.com/briq-cloud/briq-mcp",
+  "url": "https://api.briq.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Autom",
+  "description": "Get results of Google, Bing, Brave, DuckDuckGo and Yahoo as data.",
+  "publisher": "Autom",
+  "website": "https://autom.dev/",
+  "url": "https://mcp.autom.dev/",
+  "category": "search",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Autom API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["autom"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Autom. Google, Bing and Brave search results as structured JSON — web, maps, news, shopping, images, jobs…"
+}

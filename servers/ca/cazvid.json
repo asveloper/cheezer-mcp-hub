@@ -1,0 +1,22 @@
+{
+  "name": "CazVid",
+  "description": "Search jobs on CazVid, and with a paid plan post jobs, find candidates and plan your hiring.",
+  "publisher": "CazVid",
+  "website": "https://cazvid.com/",
+  "url": "https://mcp.cazvid.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "CazVid API key",
+      "hint": "In the CazVid app under Profile, Developer API. Searching jobs is free, the rest needs a Platinum, Diamond or Enterprise plan.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

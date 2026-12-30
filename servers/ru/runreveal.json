@@ -1,0 +1,11 @@
+{
+  "name": "RunReveal",
+  "description": "Search your security logs and look into alerts in RunReveal.",
+  "publisher": "RunReveal",
+  "website": "https://runreveal.com/",
+  "url": "https://api.runreveal.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,100 @@
+{
+  "name": "OpenSearch",
+  "description": "Search the indexes of an OpenSearch cluster, see their fields and shards, and check the cluster's health.",
+  "publisher": "OpenSearch Project",
+  "website": "https://opensearch.org/",
+  "repository": "https://github.com/opensearch-project/opensearch-mcp-server-py",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "opensearch_url",
+      "label": "Address of your cluster",
+      "hint": "Such as https://search.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "OPENSEARCH_URL"
+    },
+    {
+      "id": "opensearch_username",
+      "label": "User name",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "OPENSEARCH_USERNAME"
+    },
+    {
+      "id": "opensearch_password",
+      "label": "Password",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "OPENSEARCH_PASSWORD"
+    },
+    {
+      "id": "opensearch_no_auth",
+      "label": "Without a sign-in",
+      "hint": "true when your cluster asks for no name and password.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "OPENSEARCH_NO_AUTH"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 165,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "opensearch-mcp-server-py",
+      "version": "0.12.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "opensearch-mcp-server-py",
+    "args": [],
+    "env": {
+      "OPENSEARCH_SETTINGS_ALLOW_WRITE": "false"
+    },
+    "lives": false,
+    "bytes": 327831552
+  },
+  "tools": [
+    {
+      "name": "ListIndexTool",
+      "description": "Lists indices in the OpenSearch cluster. If an index name or pattern is specified, return only information about the provided index or index pattern. The include_detail flag controls output: if…"
+    },
+    {
+      "name": "IndexMappingTool",
+      "description": "Retrieves index mapping and setting information for an index in OpenSearch"
+    },
+    {
+      "name": "SearchIndexTool",
+      "description": "Searches an index using a query written in query domain-specific language (DSL) in OpenSearch. PREREQUISITE: You need to know the mappings of the index before constructing queries."
+    },
+    {
+      "name": "GetShardsTool",
+      "description": "Gets information about shards in OpenSearch"
+    },
+    {
+      "name": "GenericOpenSearchApiTool",
+      "description": "A flexible tool for calling any OpenSearch API endpoint. Supports all HTTP methods with custom paths, query parameters, request bodies, and headers. Use this when you need to access OpenSearch APIs…"
+    },
+    {
+      "name": "ClusterHealthTool",
+      "description": "Returns basic information about the health of the cluster."
+    },
+    {
+      "name": "CountTool",
+      "description": "Returns number of documents matching a query."
+    },
+    {
+      "name": "MsearchTool",
+      "description": "Allows to execute several search operations in one request."
+    },
+    {
+      "name": "ExplainTool",
+      "description": "Returns information about why a specific document matches (or doesn't match) a query."
+    }
+  ]
+}

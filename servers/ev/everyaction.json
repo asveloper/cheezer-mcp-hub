@@ -1,0 +1,11 @@
+{
+  "name": "EveryAction",
+  "description": "Look up the donors, gifts and events of your nonprofit in EveryAction.",
+  "publisher": "Bonterra",
+  "website": "https://everyaction.com/",
+  "url": "https://mcp.everyaction.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

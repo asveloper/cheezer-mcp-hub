@@ -1,0 +1,12 @@
+{
+  "name": "Parta",
+  "description": "Build courses with pages, media and translations in Parta and export them.",
+  "publisher": "Parta",
+  "website": "https://parta.io/",
+  "repository": "https://github.com/Paarta-io/parta-mcp-inst-design",
+  "url": "https://mcp.parta.io/inst-design/v1",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Parta Instructional Design. Build Parta courses: pages, template blocks, media, branding, translations, and SCORM/PDF export."
+}

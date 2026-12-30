@@ -1,0 +1,133 @@
+{
+  "name": "Open Genealogy",
+  "description": "Check family trees in GEDCOM, trace lines of descent, weigh evidence and read DNA matches.",
+  "publisher": "ParaPro Services",
+  "repository": "https://github.com/ParaProServices/open-genealogy-kit",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 4,
+  "excludeTools": ["vault_validate_markdown"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "open-genealogy-mcp",
+      "version": "0.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "open-genealogy-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 1126400
+  },
+  "tools": [
+    {
+      "name": "gedcom_parse_summary",
+      "title": "Summarize a family tree",
+      "description": "Parse a GEDCOM 5.5.1 or 7.0 file/text and return counts, version, top surnames (non-living), and privacy-redacted sample overview (offline, read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "gedcom_validate",
+      "title": "Check a family tree for errors",
+      "description": "Validate GEDCOM structure, XREFs, parent/child cycles, impossible ages/dates, duplicate candidates, and people without any source. Includes land_events for legal descriptions on PROP and RESI…",
+      "readOnly": true
+    },
+    {
+      "name": "gedcom_trace_lineage",
+      "title": "Trace ancestors or descendants",
+      "description": "Trace ancestors (with Ahnentafel numbers & brick-wall leaves) or descendants from an individual XREF (offline, living-redacted by default).",
+      "readOnly": true
+    },
+    {
+      "name": "gedcom_ahnentafel",
+      "title": "Number the ancestors of a person",
+      "description": "Build a backward-only Ahnentafel ancestor tracker with pedigree-collapse detection, brick-wall priority queue, and conservative evidence status (proposed / source_backed; never auto-verified)…",
+      "readOnly": true
+    },
+    {
+      "name": "gedcom_export_atlas",
+      "title": "Make a web page of a family tree",
+      "description": "Render an offline zero-CDN single-file HTML family research atlas strictly in memory (pedigree, timeline, place index, source coverage; zero filesystem writes; living-redacted by default).",
+      "readOnly": true
+    },
+    {
+      "name": "gedcom_export_gedcom",
+      "title": "Export a family tree as GEDCOM",
+      "description": "Return GEDCOM 5.5.1 or 7.0 text offline, redacted by default. No files are written. For larger exports repeat with offset=next_offset and concatenate the gedcom strings until next_offset is null.",
+      "readOnly": true
+    },
+    {
+      "name": "gedcom_search_people",
+      "title": "Search people in a family tree",
+      "description": "Search individuals in a GEDCOM tree by name, surname, Soundex, place, or year (offline, living-redacted by default).",
+      "readOnly": true
+    },
+    {
+      "name": "gedcom_diff_trees",
+      "title": "Compare two family trees",
+      "description": "Compare two GEDCOM trees (e.g., two family members' exports) to find matched people, unique branches, and conflicting vital dates (offline, living-redacted by default).",
+      "readOnly": true
+    },
+    {
+      "name": "genealogy_parse_date",
+      "title": "Read a historical date",
+      "description": "Parse GEDCOM/historical dates including ABT/BEF/AFT/BET..AND/EST/CAL/FROM..TO and dual Julian/Gregorian years (offline).",
+      "readOnly": true
+    },
+    {
+      "name": "gps_evaluate_evidence",
+      "title": "Check an evidence ledger",
+      "description": "Check an evidence ledger (assertions and a search log) against the parts of the Genealogical Proof Standard (GPS) that software can check, find conflicts, and outline a proof argument for a person to…",
+      "readOnly": true
+    },
+    {
+      "name": "dna_shared_cm_relationships",
+      "title": "List relationships for shared DNA",
+      "description": "Analyze shared centiMorgans (cM) using Shared cM v4 empirical ranges, returning candidate relationships, MRCA distance, half-relationships, and endogamy warnings (offline).",
+      "readOnly": true
+    },
+    {
+      "name": "dna_check_xdna_path",
+      "title": "Check a path of X-DNA inheritance",
+      "description": "Check whether an X-chromosome inheritance path (list of 'M'/'F' steps from tester to ancestor) is biologically possible (offline).",
+      "readOnly": true
+    },
+    {
+      "name": "citation_format",
+      "title": "Format a source citation",
+      "description": "Format an Evidence Explained-style genealogical citation (footnote, short note, bibliography) for census, vital, probate, land, military, dawes_roll, newspaper, cemetery, church, or online_database…",
+      "readOnly": true
+    },
+    {
+      "name": "land_search_links",
+      "title": "Find US land records",
+      "description": "Build offline links to BLM GLO patents and county deeds, with NARA entry file guidance and Oklahoma allotment leads. Fill the blank citation_stub from the record before calling citation_format. No…",
+      "readOnly": true
+    },
+    {
+      "name": "archives_list_open",
+      "title": "List genealogy archives",
+      "description": "List genealogy archives, APIs and directories with access mode, terms, automation verdict and rate limits (offline catalogue). Most are free; the entries that forbid automation include a few paid…",
+      "readOnly": true
+    },
+    {
+      "name": "archives_build_search_urls",
+      "title": "Build links to archive searches",
+      "description": "Build links for a person to open (offline, zero network calls). A link searches for the name, or opens the start page of an archive without linkable search. birth_year and location reach only the…",
+      "readOnly": true
+    },
+    {
+      "name": "epistemic_audit_claim",
+      "title": "Audit a claim about a person",
+      "description": "Audit an Epistemic Schema v2 claim (status x basis + parent_kind), blind second-agent verification packet, or namesake disambiguation entry (offline, read-only).",
+      "readOnly": true
+    },
+    {
+      "name": "research_coverage_summary",
+      "title": "Summarize a search log",
+      "description": "Summarize negative-search coverage logs across archives/collections, flagging duplicate queries and unsearched gaps (offline, read-only).",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Zoom Team Chat",
+  "description": "Read and write messages in channels and chats of Zoom Team Chat.",
+  "publisher": "Zoom",
+  "website": "https://www.zoom.com/",
+  "url": "https://mcp.zoom.us/mcp/team_chat/streamable",
+  "category": "communication",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

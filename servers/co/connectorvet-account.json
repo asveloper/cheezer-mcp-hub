@@ -1,0 +1,11 @@
+{
+  "name": "connectorvet account",
+  "description": "Check MCP servers and see your passes, reports and tests at connectorvet.",
+  "publisher": "connectorvet",
+  "website": "https://connectorvet.ai/",
+  "repository": "https://github.com/connectorvet/mcp-check",
+  "url": "https://connectorvet.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Neighbor",
+  "description": "Find storage space and parking to rent from people near you in the U.S.",
+  "publisher": "Neighbor",
+  "website": "https://neighbor.com/",
+  "url": "https://api.production.neighbor.com/mcp-server/discovery/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

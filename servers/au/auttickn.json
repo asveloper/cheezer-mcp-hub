@@ -1,0 +1,10 @@
+{
+  "name": "Auttickn",
+  "description": "Your coding agent reads your code. auttickn records the feature's video tutorial and help article.",
+  "publisher": "diego-alexsander",
+  "repository": "https://github.com/diego-alexsander/auttickn-skill",
+  "url": "https://api.auttickn.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

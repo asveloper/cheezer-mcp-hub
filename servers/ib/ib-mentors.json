@@ -1,0 +1,11 @@
+{
+  "name": "IB Mentors",
+  "description": "IB Mentors (IBメンター): online IB Diploma mentoring in Japanese for students in Japan. Courses and prices, mentors, FAQs, blog articles and contact. Read-only except an enquiry tool, no sign-in.",
+  "publisher": "IB Mentors",
+  "website": "https://ib-mentors.com/",
+  "repository": "https://github.com/IB-Mentors/ibmentors-mcp",
+  "url": "https://ib-mentors.com/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 0
+}

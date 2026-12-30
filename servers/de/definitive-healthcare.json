@@ -1,0 +1,10 @@
+{
+  "name": "Definitive Healthcare",
+  "description": "Look up hospitals and doctors in the U.S. in the data of Definitive Healthcare.",
+  "publisher": "Definitive Healthcare",
+  "website": "https://defhc.com/",
+  "url": "https://mcp.defhc.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

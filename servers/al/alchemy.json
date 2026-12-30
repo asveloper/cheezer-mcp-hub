@@ -1,0 +1,12 @@
+{
+  "name": "Alchemy",
+  "description": "Blockchain data across 100+ chains: token prices, NFTs, transfers, simulation, traces, Solana DAS.",
+  "publisher": "alchemyplatform",
+  "website": "https://docs.alchemy.com/",
+  "repository": "https://github.com/alchemyplatform/alchemy-agent-plugins",
+  "url": "https://mcp.alchemy.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["alchemy"],
+  "stars": 8
+}

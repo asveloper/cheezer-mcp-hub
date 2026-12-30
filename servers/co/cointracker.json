@@ -1,0 +1,11 @@
+{
+  "name": "CoinTracker",
+  "description": "See your crypto, its gains and losses and the taxes on it in CoinTracker.",
+  "publisher": "CoinTracker",
+  "website": "https://cointracker.com/",
+  "url": "https://mcp.cointracker.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

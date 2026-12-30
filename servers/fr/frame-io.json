@@ -1,0 +1,13 @@
+{
+  "name": "Frame.io",
+  "description": "Find media, read and write review comments and make share links in Frame.io.",
+  "publisher": "Adobe",
+  "website": "https://developer.frame.io/",
+  "repository": "https://github.com/Frameio/mcp",
+  "url": "https://mcp.frame.io/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Frame.io. Find and organize media, review comments, and create share links in Frame.io."
+}

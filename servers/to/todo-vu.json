@@ -1,0 +1,11 @@
+{
+  "name": "todo.vu",
+  "description": "Look after the tasks, work hours and bills of your team in todo.vu.",
+  "publisher": "todo.vu",
+  "website": "https://todo.vu/",
+  "url": "https://mcp.todo.vu/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "todo.vu. Model Context Protocol server for todo.vu task management and time tracking."
+}

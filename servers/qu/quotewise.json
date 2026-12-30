@@ -1,0 +1,24 @@
+{
+  "name": "Quotewise",
+  "description": "Find quotations by meaning and check who really said them.",
+  "publisher": "Quotewise",
+  "website": "https://quotewise.io/",
+  "repository": "https://github.com/quotewise/skills",
+  "url": "https://mcp.quotewise.io/",
+  "category": "knowledge",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Quotewise API key",
+      "hint": "API key for higher limits. Anonymous use includes 25 free credits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Quotewise: Quotes & Quotations. Quote finder: find quotations by meaning and verify who really said them."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rappi",
+  "description": "Find meals, groceries and pharmacy goods that Rappi delivers in Latin America.",
+  "publisher": "Rappi",
+  "website": "https://rappi.com/",
+  "url": "https://mcp.rappi.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "scrin.io",
+  "description": "See the working time, activity and screenshots of your team in scrin.io.",
+  "publisher": "scrin.io",
+  "website": "https://scrin.io/",
+  "url": "https://mcp.scrin.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

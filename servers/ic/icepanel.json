@@ -1,0 +1,11 @@
+{
+  "name": "IcePanel",
+  "description": "Read and change the architecture diagrams of your software in IcePanel.",
+  "publisher": "IcePanel",
+  "website": "https://icepanel.io/",
+  "url": "https://mcp.icepanel.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MyEmailVerifier",
+  "description": "Check whether email addresses really exist before you write to them, with MyEmailVerifier.",
+  "publisher": "MyEmailVerifier",
+  "website": "https://myemailverifier.com/",
+  "url": "https://mcp.myemailverifier.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

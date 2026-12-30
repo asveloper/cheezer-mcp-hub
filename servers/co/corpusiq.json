@@ -1,0 +1,11 @@
+{
+  "name": "CorpusIQ",
+  "description": "Ask questions across some 40 business systems, with sources. It only reads.",
+  "publisher": "CorpusIQ",
+  "website": "https://www.corpusiq.io/",
+  "repository": "https://github.com/CorpusIQ/corpusiq-docs",
+  "url": "https://mcp2.corpusiq.io/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 30
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Swat.io",
+  "description": "See the posts, comments and messages of your company's social networks in Swat.io.",
+  "publisher": "Swat.io",
+  "website": "https://swatio.app/",
+  "url": "https://mcp.swatio.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

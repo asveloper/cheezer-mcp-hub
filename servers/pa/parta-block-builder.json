@@ -1,0 +1,12 @@
+{
+  "name": "Parta Block Builder",
+  "description": "Build your own page blocks for Parta courses, with columns and parts that repeat.",
+  "publisher": "Parta",
+  "website": "https://parta.io/",
+  "repository": "https://github.com/Paarta-io/parta-mcp-block-builder",
+  "url": "https://mcp.parta.io/block-builder/v1",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Parta Block Builder. Compose custom Parta content blocks: grids, flex layouts and repeatables, saved to courses."
+}

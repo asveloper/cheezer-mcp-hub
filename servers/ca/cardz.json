@@ -1,0 +1,12 @@
+{
+  "name": "CARDZ",
+  "description": "Look up prices of Pokémon and One Piece trading cards graded PSA 10.",
+  "publisher": "cardzgame",
+  "website": "https://mcp.cardz.game/",
+  "repository": "https://github.com/cardzgame/cardz-marketcap-plugin",
+  "url": "https://mcp.cardz.game/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["search_cards", "get_card", "get_market"]
+}

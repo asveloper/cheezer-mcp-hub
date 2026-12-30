@@ -1,0 +1,10 @@
+{
+  "name": "Fallow Cloud",
+  "description": "See how often each function of your code runs in production before you change or remove it.",
+  "publisher": "Fallow",
+  "website": "https://fallow.cloud/",
+  "url": "https://api.fallow.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

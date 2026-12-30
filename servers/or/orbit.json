@@ -1,0 +1,11 @@
+{
+  "name": "Orbit",
+  "description": "Task management for people and AI agents, with scoped OAuth access to issues, projects, and docs.",
+  "publisher": "Noveum",
+  "website": "https://orbit.noveum.ai/",
+  "repository": "https://github.com/Noveum/orbit-mcp",
+  "url": "https://orbit.noveum.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

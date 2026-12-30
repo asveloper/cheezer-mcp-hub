@@ -1,0 +1,11 @@
+{
+  "name": "Serpent",
+  "description": "Plan and run releases of your Salesforce changes in Serpent.",
+  "publisher": "Serpent",
+  "website": "https://serpent.cloud/",
+  "url": "https://mcp.serpent.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Plan Salesforce deploys, open pull requests and trigger pipelines from your AI client."
+}

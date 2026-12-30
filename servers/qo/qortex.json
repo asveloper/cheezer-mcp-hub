@@ -1,0 +1,11 @@
+{
+  "name": "Qortex",
+  "description": "Check videos for brand safety, topics and fitting ads with Qortex.",
+  "publisher": "Qortex",
+  "website": "https://qortex.ai/",
+  "url": "https://mcp.qortex.ai",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Qortex Video Intelligence. Analyze video for brand safety, IAB categories, contextual targeting, sponsor fit and transcripts."
+}

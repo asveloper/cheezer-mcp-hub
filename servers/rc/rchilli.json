@@ -1,0 +1,12 @@
+{
+  "name": "RChilli",
+  "description": "Read resumes, see who fits a job and look up skills and job titles with RChilli.",
+  "publisher": "RChilli",
+  "website": "https://mcp.rchilli.ai/",
+  "repository": "https://github.com/RchilliDevTeam/rchilli-mcp-hub",
+  "url": "https://mcp.rchilli.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RChilli MCP Hub. AI-powered resume parsing, candidate matching, skills analysis and HR intelligence.. recruiting, hiring, careers"
+}

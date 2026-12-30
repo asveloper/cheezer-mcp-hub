@@ -1,0 +1,12 @@
+{
+  "name": "Certifier",
+  "description": "Issue, manage and track digital certificates and badges with Certifier.",
+  "publisher": "Certifier",
+  "website": "https://certifier.io/",
+  "url": "https://api.certifier.io/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Certifier MCP. Official MCP server for Certifier to issue, manage, and track certificates and badges."
+}

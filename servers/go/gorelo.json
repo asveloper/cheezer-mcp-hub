@@ -1,0 +1,10 @@
+{
+  "name": "Gorelo",
+  "description": "Work with the tickets and clients of your IT service company in Gorelo.",
+  "publisher": "Gorelo",
+  "website": "https://gorelo.tech/",
+  "url": "https://mcp.gorelo.tech/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

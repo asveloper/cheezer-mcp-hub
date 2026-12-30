@@ -1,0 +1,13 @@
+{
+  "name": "Zebra BI",
+  "description": "Turn business figures into clear charts and tables in the IBCS style with Zebra BI.",
+  "publisher": "Zebra BI",
+  "website": "https://zebrabi.com/",
+  "repository": "https://github.com/zebrabi/zebra-bi",
+  "url": "https://mcp.zebrabi.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Zebra BI. Draw business data as interactive IBCS-style Zebra BI charts and tables."
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Redline",
+  "description": "Read, answer and resolve the comments that reviewers leave on your live pages.",
+  "publisher": "Perpetio",
+  "website": "https://redlinejs.com/",
+  "repository": "https://github.com/perpetio/redlinejs-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "redline_review",
+      "label": "Redline review ID",
+      "hint": "It starts with rvw_. In the review's Agent tab at app.redlinejs.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "REDLINE_REVIEW"
+    },
+    {
+      "id": "redline_invite",
+      "label": "Redline agent token",
+      "hint": "In the same tab. It starts with agt_.",
+      "secret": true,
+      "in": "env",
+      "variable": "REDLINE_INVITE"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@perpetio/redline",
+      "version": "2.9.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "redline",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 942080
+  },
+  "tools": [
+    {
+      "name": "annotate_list_pending",
+      "title": "List open review comments",
+      "description": "Open and in-progress comments reviewers left on the site, oldest first, as Markdown plus JSON. Each names the element it is about: selector, and in development builds the component and source file."
+    },
+    {
+      "name": "annotate_get_comment",
+      "title": "Read one review comment",
+      "description": "One comment in full detail (styles, position, replies, and the page screenshot when there is one) with its activity history."
+    },
+    {
+      "name": "annotate_reply",
+      "title": "Reply to a review comment",
+      "description": "Adds a reply to the comment thread, for example to say what you changed or to ask a question. The reviewer sees it labelled Agent."
+    },
+    {
+      "name": "annotate_set_status",
+      "title": "Change a review comment's status",
+      "description": "in_progress when you start on a comment, resolved when it is done, wont_fix (with a note saying why) when it will not change, open to reopen. The note is posted as a reply first."
+    },
+    {
+      "name": "annotate_watch",
+      "title": "Wait for new review comments",
+      "description": "Waits until reviewers leave or change open comments this session has not returned yet, then returns them. Changes the agent made itself do not count. Returns \"No new comments\" on timeout; call it…"
+    }
+  ]
+}

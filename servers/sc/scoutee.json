@@ -1,0 +1,12 @@
+{
+  "name": "Scoutee",
+  "description": "Search public tenders from all over Europe and find the right CPV codes.",
+  "publisher": "Scoutee",
+  "website": "https://scoutee.org/",
+  "repository": "https://github.com/qchantel/scoutee-mcp",
+  "url": "https://scoutee.org/api/mcp/public",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Scoutee. Tender search + AI CPV finder. Register free: 1 daily email alert(s), up to 20 results/search."
+}

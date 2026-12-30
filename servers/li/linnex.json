@@ -1,0 +1,11 @@
+{
+  "name": "Linnex",
+  "description": "Search documents with RAG, link evidence to memory and check tasks, listings and stock in Linnex.",
+  "publisher": "zamb124",
+  "website": "https://linnex.io/",
+  "repository": "https://github.com/zamb124/linnex-plugins",
+  "url": "https://linnex.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

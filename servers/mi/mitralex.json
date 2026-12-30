@@ -1,0 +1,12 @@
+{
+  "name": "Mitralex",
+  "description": "Search laws, court decisions and tax rulings of Ukraine in Mitralex.",
+  "publisher": "Mitralex",
+  "website": "https://www.mitralex.com/",
+  "repository": "https://github.com/MitralexUA/mitralex-mcp",
+  "url": "https://mcp.mitralex.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Mitralex: Ukrainian Legal AI Platform. Ukrainian legal AI platform: legislation by date, case law, Supreme Court positions, tax rulings"
+}

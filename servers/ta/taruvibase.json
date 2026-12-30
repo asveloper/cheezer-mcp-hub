@@ -1,0 +1,10 @@
+{
+  "name": "TaruviBase",
+  "description": "Datatables, access policies, functions, storage, secrets, and analytics.",
+  "publisher": "Taruvi-ai",
+  "repository": "https://github.com/Taruvi-ai/taruvibase-plugin",
+  "url": "https://mcp.taruvibase.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

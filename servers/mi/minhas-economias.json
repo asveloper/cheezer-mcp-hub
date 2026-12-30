@@ -1,0 +1,11 @@
+{
+  "name": "Minhas Economias",
+  "description": "See your accounts, spending and goals in the Brazilian budget app Minhas Economias. It only reads.",
+  "publisher": "Minhas Economias",
+  "website": "https://minhaseconomias.com.br/",
+  "url": "https://mcp.minhaseconomias.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

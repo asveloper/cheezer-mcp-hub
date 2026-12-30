@@ -1,0 +1,11 @@
+{
+  "name": "eSentire Atlas",
+  "description": "Search and investigate security findings from eSentire's Atlas platform and act on them.",
+  "publisher": "eSentire",
+  "website": "https://www.esentire.com/",
+  "url": "https://api.esentire.com/mcp/rpc",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

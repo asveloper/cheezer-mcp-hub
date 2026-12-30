@@ -1,0 +1,12 @@
+{
+  "name": "Loa Healthcare Pricing",
+  "description": "Look up hospital prices, providers and the cost of care in the U.S.",
+  "publisher": "Loa",
+  "website": "https://www.loacare.com/",
+  "repository": "https://github.com/aanari/loacare-healthcare-pricing",
+  "url": "https://www.loacare.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Loa Healthcare Pricing. Search source-labeled hospital prices, CPT codes, providers, and healthcare cost estimates."
+}

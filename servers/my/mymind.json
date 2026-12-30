@@ -1,0 +1,11 @@
+{
+  "name": "mymind",
+  "description": "Search the notes, images, quotes and links you saved in mymind.",
+  "publisher": "mymind",
+  "website": "https://mymind.com/",
+  "url": "https://mcp.mymind.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

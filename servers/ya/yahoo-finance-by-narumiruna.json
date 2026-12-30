@@ -1,0 +1,100 @@
+{
+  "name": "Yahoo Finance by narumiruna",
+  "description": "Prices, charts, news, figures and holders of stocks and funds from Yahoo Finance. It needs no key.",
+  "publisher": "narumiruna",
+  "repository": "https://github.com/narumiruna/yfinance-mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 215,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "yfmcp",
+      "version": "0.14.1",
+      "before": "2026-12-30T00:00:00.000Z",
+      "python": "3.12"
+    },
+    "command": "yfmcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 393400320
+  },
+  "tools": [
+    {
+      "name": "yfinance_get_ticker_info",
+      "description": "Retrieve comprehensive stock data including company information, financials, trading metrics and governance. Returns JSON object with fields including: - Company: symbol, longName, sector, industry…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_analyst_price_targets",
+      "description": "Fetch the current price and analyst consensus price targets for a stock. Returns a JSON object with the fields supplied by Yahoo Finance: - current: Current market price - low: Lowest analyst price…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_analyst_estimates",
+      "description": "Fetch consensus estimates, EPS/revenue trends, revisions, recommendations, and earnings history.",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_fund_data",
+      "description": "Fetch ETF or mutual-fund composition, holdings, exposures, ratings, and operating details.",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_upgrades_downgrades",
+      "description": "Fetch analyst upgrades, downgrades, initiations, and price target changes. Returns analyst actions newest first. Fields supplied by Yahoo Finance can include: - GradeDate: Date and time of the…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_ticker_news",
+      "description": "Fetch recent news articles and press releases for a specific stock. Returns JSON array where each news item has: - id: Unique article identifier - content: Object containing: - title: Article…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_search",
+      "description": "Search Yahoo Finance for stocks, ETFs, and news articles. Returns JSON with search results based on search_type: - 'quotes': Array of securities with: - symbol: Ticker symbol - shortname/longname…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_screen",
+      "description": "Run a Yahoo Finance screener query. Supports predefined Yahoo screener keys and custom equity, mutual-fund, or ETF query trees.",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_screen_gappers",
+      "description": "Run a custom equity screener tuned for opening-session stock gappers.",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_top",
+      "description": "Get top-ranked financial entities within a sector. This unified tool provides access to various rankings: - ETFs and mutual funds focused on the sector - Largest companies by market capitalization…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_price_history",
+      "description": "Fetch historical price data and optionally generate technical analysis charts. When chart_type is None, returns Markdown table with columns: - Date: Trading date (index) - Open: Opening price - High…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_financials",
+      "description": "Fetch financial statements (income statement, balance sheet, and cash flow) with historical data. Returns JSON with income statement, balance sheet, and cash flow data across reporting periods. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_option_chain",
+      "description": "Fetch option chain data (calls and puts) for a stock with available strike prices. Returns JSON with calls and/or puts data for each expiration date. JSON fields include: - contractSymbol: Option…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_option_dates",
+      "description": "Fetch available option expiration dates for a stock. Returns JSON array of expiration dates in YYYY-MM-DD format. Use these dates with the 'yfinance_get_option_chain' tool to fetch the options chain…",
+      "readOnly": true
+    },
+    {
+      "name": "yfinance_get_holders",
+      "description": "Fetch major holders, institutional holders, mutual fund holders, and insider data. Returns JSON with: - major_holders: Aggregated breakdown including insider % held, institutional % held…",
+      "readOnly": true
+    }
+  ]
+}

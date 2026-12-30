@@ -1,0 +1,11 @@
+{
+  "name": "Open-Meteo Weather",
+  "description": "Get forecasts, past weather, sea conditions and air quality for any place from Open-Meteo.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "url": "https://open-meteo.caseyjhand.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Global weather via Open-Meteo: forecast, historical, marine, air quality, geocoding, elevation."
+}

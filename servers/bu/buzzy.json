@@ -1,0 +1,12 @@
+{
+  "name": "Buzzy",
+  "description": "Describe an app your company needs, such as one for bookings, and have Buzzy build and run it.",
+  "publisher": "Buzzy",
+  "website": "https://docs.buzzy.buzz/",
+  "url": "https://app.buzzy.buzz/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Buzzy App Builder. Build and host custom business apps (CRMs, booking apps, portals) with Claude Code, Codex or Cursor."
+}

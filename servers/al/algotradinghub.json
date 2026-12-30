@@ -1,0 +1,10 @@
+{
+  "name": "AlgoTradingHub",
+  "description": "Build trading strategies without code, test them on past prices and compare real trades with that.",
+  "publisher": "AlgoTradingHub",
+  "website": "https://algotradinghub.io/",
+  "url": "https://app.algotradinghub.io/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

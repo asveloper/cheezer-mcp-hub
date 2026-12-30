@@ -1,0 +1,10 @@
+{
+  "name": "Laki.ai",
+  "description": "Search the laws, bills, rulings and tax guidance of Finland, and EU law.",
+  "publisher": "Laki.ai",
+  "website": "https://laki.ai/",
+  "url": "https://api.laki.ai/mcp/claude",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

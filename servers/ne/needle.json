@@ -1,0 +1,13 @@
+{
+  "name": "Needle",
+  "description": "Find possible customers and write to them on LinkedIn, Instagram and by email with Needle.",
+  "publisher": "Needle",
+  "website": "https://needle.app/",
+  "repository": "https://github.com/needle-ai/needle-mcp",
+  "url": "https://needle.app/mcp/v1",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Needle. Find perfect leads and run outreach campaigns on Linkedin, email, Instagram and more."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "athletedata",
+  "description": "Analyze training, sleep and heart data from Garmin, WHOOP, Oura and others and send workouts to a watch.",
+  "publisher": "HealthspanOS",
+  "website": "https://athletedata.health/",
+  "url": "https://mcp.athletedata.health/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "athletedata API key",
+      "hint": "On athletedata.health, in the dashboard under MCP. It starts with sk_soma_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "athletedata. Your Garmin, Oura, WHOOP, Hevy and 35 more fitness apps, queryable from your own AI."
+}

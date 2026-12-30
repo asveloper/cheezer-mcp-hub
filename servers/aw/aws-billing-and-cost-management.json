@@ -1,0 +1,313 @@
+{
+  "name": "AWS Billing and Cost Management",
+  "description": "See what you pay for on AWS, where costs rise, what budgets say and where you could save.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "Access key ID",
+      "hint": "Of a user with only the rights this needs, in the AWS console under IAM.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "Secret access key",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_session_token",
+      "label": "Session token",
+      "hint": "Only for temporary keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_SESSION_TOKEN"
+    },
+    {
+      "id": "aws_region",
+      "label": "Region",
+      "hint": "Such as eu-central-1.",
+      "secret": false,
+      "in": "env",
+      "variable": "AWS_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.billing-cost-management-mcp-server",
+      "version": "0.0.50",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.billing-cost-management-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 108269568
+  },
+  "tools": [
+    {
+      "name": "cost-explorer",
+      "title": "Cost Explorer",
+      "description": "Retrieves AWS cost and usage data using the Cost Explorer API. IMPORTANT USAGE GUIDELINES: - If metrics is omitted, getCostAndUsage and getCostAndUsageWithResources use [\"UnblendedCost\"] - A query…"
+    },
+    {
+      "name": "compute-optimizer",
+      "title": "Compute Optimizer",
+      "description": "Performance-based rightsizing recommendations from AWS Compute Optimizer, from utilization metrics, for EC2 instances, Auto Scaling groups, EBS volumes, Lambda functions, RDS and Aurora databases…"
+    },
+    {
+      "name": "compute-optimizer-automation",
+      "title": "Compute Optimizer Automation",
+      "description": "Retrieves data from AWS Compute Optimizer Automation. Compute Optimizer Automation lets customers implement Compute Optimizer recommendations, either automatically via rules or on demand. USE THIS…"
+    },
+    {
+      "name": "cost-optimization",
+      "title": "Cost Optimization",
+      "description": "Cost savings recommendations across services from AWS Cost Optimization Hub, including idle and unused resources (stop or delete), rightsizing, Graviton migration, and Savings Plans and Reserved…"
+    },
+    {
+      "name": "storage-lens",
+      "title": "Storage Lens",
+      "description": "Query S3 Storage Lens metrics data using Athena SQL, for S3-specific storage and cost optimization analysis. IMPORTANT USAGE GUIDELINES: - Before using this tool, provide a 1-3 sentence explanation…"
+    },
+    {
+      "name": "aws-pricing",
+      "title": "Aws Pricing",
+      "description": "Comprehensive AWS pricing analysis tool that provides access to AWS service pricing information and cost analysis capabilities. This tool supports four main operations: 1. get_service_codes: Get a…"
+    },
+    {
+      "name": "bcm-pricing-calc",
+      "title": "Bcm Pricing Calc",
+      "description": "Allows working with workload estimates using the AWS Billing and Cost Management Pricing Calculator API. IMPORTANT USAGE GUIDELINES: - Always first check the rate preference setting for the…"
+    },
+    {
+      "name": "budgets",
+      "title": "Budgets",
+      "description": "Retrieves AWS budget information using the AWS Budgets API. This tool uses the DescribeBudgets API to retrieve all budgets for an account, or the DescribeBudget API to retrieve one budget when…"
+    },
+    {
+      "name": "budget-actions",
+      "title": "Budget Actions",
+      "description": "Reads the enforcement action(s) attached to AWS Budgets. A budget action is what AWS Budgets automatically does when a threshold is crossed — apply an IAM or SCP policy, or run an SSM document…"
+    },
+    {
+      "name": "budget-notifications",
+      "title": "Budget Notifications",
+      "description": "Reads the alert thresholds (notifications) configured on AWS Budgets. A notification is an alert that fires when a budget crosses a threshold (e.g. 80% of the limit). Read-only. - Omit budget_name to…"
+    },
+    {
+      "name": "budget-performance-history",
+      "title": "Budget Performance History",
+      "description": "Reads a budget's performance history using the DescribeBudgetPerformanceHistory API: for each period, the amount budgeted and the actual cost or usage. Use it to answer \"was this budget over last…"
+    },
+    {
+      "name": "cost-anomaly",
+      "title": "Cost Anomaly",
+      "description": "Retrieves AWS cost anomalies using the Cost Explorer GetAnomalies API. To find monitor ARNs and see who is alerted, use cost-anomaly-monitors. This tool allows you to retrieve cost anomalies detected…"
+    },
+    {
+      "name": "cost-anomaly-monitors",
+      "title": "Cost Anomaly Monitors",
+      "description": "Lists the Cost Anomaly Detection monitors and alert subscriptions defined in the account, using the Cost Explorer GetAnomalyMonitors and GetAnomalySubscriptions APIs. Use it to see what the monitor…"
+    },
+    {
+      "name": "cost-comparison",
+      "title": "Cost Comparison",
+      "description": "Retrieves AWS cost comparisons between two one-month periods. Do not use this tool except for comparing the costs of one month to the costs of another month. This tool should not be used for…"
+    },
+    {
+      "name": "free-tier-usage",
+      "title": "Free Tier Usage",
+      "description": "Retrieves AWS Free Tier usage, and the account's Free plan state and credit activities. This tool provides insights into your AWS Free Tier usage across services: 1. get_free_tier_usage: Shows your…"
+    },
+    {
+      "name": "rec-details",
+      "title": "Rec Details",
+      "description": "One Cost Optimization Hub recommendation enriched with a Cost Explorer purchase recommendation (Savings Plans and Reserved Instances purchases) or, for other action types on supported compute…"
+    },
+    {
+      "name": "ri-performance",
+      "title": "Ri Performance",
+      "description": "Retrieves AWS Reserved Instance (RI) coverage and utilization data using the Cost Explorer API. This tool provides insights into your Reserved Instance (RI) and Savings Plans usage patterns through…"
+    },
+    {
+      "name": "sp-performance",
+      "title": "Sp Performance",
+      "description": "Tool that retrieves AWS Savings Plans coverage and utilization data using the Cost Explorer API. This tool provides insights into your Savings Plans usage patterns through three main operations: 1…"
+    },
+    {
+      "name": "sp-explorer",
+      "title": "Sp Explorer",
+      "description": "Tool that describes Savings Plans inventory and purchasable offerings. This tool provides visibility into what an account already owns and what it can buy through four operations: 1…"
+    },
+    {
+      "name": "sp-recommendation",
+      "title": "Sp Recommendation",
+      "description": "Tool that retrieves AWS Savings Plans purchase recommendations using the Cost Explorer API. This tool provides the commitment a customer should consider buying, and the evidence behind it, through…"
+    },
+    {
+      "name": "sp-purchase-analyzer",
+      "title": "Sp Purchase Analyzer",
+      "description": "Tool that runs AWS Savings Plans Purchase Analyzer what-if analyses using the Cost Explorer API. This tool estimates the cost, coverage, and utilization impact of a commitment purchase the caller…"
+    },
+    {
+      "name": "session-sql",
+      "title": "Session Sql",
+      "description": "Execute SQL queries on the persistent session database. This tool queries the tables other tools store large results in during the current session (such a response has data.data_stored: true and…"
+    },
+    {
+      "name": "list-billing-groups",
+      "title": "List Billing Groups",
+      "description": "Retrieves a list of billing groups from AWS Billing Conductor. This tool retrieve billing groups for a given billing period. If no billing period is provided, the current billing period is used. A…"
+    },
+    {
+      "name": "list-account-associations",
+      "title": "List Account Associations",
+      "description": "Lists linked accounts associated with the payer account from AWS Billing Conductor. This tool retrieve linked accounts for a given billing period. If no billing period is provided, the current…"
+    },
+    {
+      "name": "list-billing-group-cost-reports",
+      "title": "List Billing Group Cost Reports",
+      "description": "Retrieves a summary report of actual AWS charges and calculated AWS charges based on the associated pricing plan of a billing group. This tool retrieve cost reports for billing groups. If no billing…"
+    },
+    {
+      "name": "get-billing-group-cost-report",
+      "title": "Get Billing Group Cost Report",
+      "description": "Retrieves the margin summary report for a specific billing group, which includes the AWS cost and charged amount (pro forma cost) broken down by attributes such as AWS service name or billing period…"
+    },
+    {
+      "name": "list-custom-line-items",
+      "title": "List Custom Line Items",
+      "description": "Retrieves a list of custom line items (FFLIs) from AWS Billing Conductor. Custom line items let you allocate costs and discounts to designated AWS accounts within a billing group. Common use cases…"
+    },
+    {
+      "name": "list-custom-line-item-versions",
+      "title": "List Custom Line Item Versions",
+      "description": "Retrieves a list of versions for a specific custom line item from AWS Billing Conductor. This tool retrieve all versions of a custom line item. If no billing period is provided, the current billing…"
+    },
+    {
+      "name": "list-resources-associated-to-custom-line-item",
+      "title": "List Resources Associated To Custom Line Item",
+      "description": "Lists the resources associated to a custom line item from AWS Billing Conductor. This tool retrieve resources associated with a specific custom line item. If no billing period is provided, the…"
+    },
+    {
+      "name": "list-pricing-rules",
+      "title": "List Pricing Rules",
+      "description": "Retrieves a list of pricing rules from AWS Billing Conductor. This tool retrieve pricing rules for a given billing period. A billing_period after the current month (UTC) is a projection, not a…"
+    },
+    {
+      "name": "list-pricing-plans",
+      "title": "List Pricing Plans",
+      "description": "Retrieves a list of pricing plans from AWS Billing Conductor. This tool retrieve pricing plans for a given billing period. If no billing period is provided, the current billing period is used. A…"
+    },
+    {
+      "name": "list-pricing-rules-for-plan",
+      "title": "List Pricing Rules For Plan",
+      "description": "Lists the pricing rules associated with a specific pricing plan. This tool retrieve pricing rules associated with a specific pricing plan If no billing period is provided, the current billing period…"
+    },
+    {
+      "name": "list-pricing-plans-for-rule",
+      "title": "List Pricing Plans For Rule",
+      "description": "Lists the pricing plans associated with a specific pricing rule. This tool retrieve pricing plans associated with a specific pricing rule If no billing period is provided, the current billing period…"
+    },
+    {
+      "name": "get-billing-transfer-preference",
+      "title": "Get Billing Transfer Preference",
+      "description": "Retrieves the auto billing group creation preference for an inbound billing transfer. The preference belongs to one inbound billing transfer (responsibility_transfer_arn): a bill source account…"
+    },
+    {
+      "name": "get-billing-view",
+      "title": "Get Billing View",
+      "description": "Returns the metadata associated to the specified billing view ARN. A billing view is an AWS resource that defines a segment of AWS cost management data. Billing view types: - PRIMARY: The default…"
+    },
+    {
+      "name": "list-billing-views",
+      "title": "List Billing Views",
+      "description": "Lists the billing views available for a given time period. Every AWS account has a unique PRIMARY billing view that represents the billing data available by default. Accounts that use AWS Billing…"
+    },
+    {
+      "name": "list-source-views-for-billing-view",
+      "title": "List Source Views For Billing View",
+      "description": "Lists the source views (managed AWS billing views) that a custom billing view is built from. A custom billing view is created as a \"multi-source view\" by combining cost management data from multiple…"
+    },
+    {
+      "name": "get-resource-policy",
+      "title": "Get Resource Policy",
+      "description": "Returns the resource-based policy document attached to the resource in JSON format. Resource-based policies are used to control access to billing view resources. When a custom billing view is shared…"
+    },
+    {
+      "name": "list-billing-view-segments",
+      "title": "List Billing View Segments",
+      "description": "Lists the segments of a billing view over a given time period. Each segment identifies the billing domain (PRO_FORMA or BILLABLE) and the account relationships that apply during its time range. A…"
+    },
+    {
+      "name": "list-cost-allocation-tags",
+      "title": "List Cost Allocation Tags",
+      "description": "Lists cost allocation tags in the account using the ListCostAllocationTags API. Cost allocation tags must be activated before they appear in Cost Explorer, CUR, and budgets. There are two types…"
+    },
+    {
+      "name": "list-cost-allocation-tag-backfill-history",
+      "title": "List Cost Allocation Tag Backfill History",
+      "description": "Retrieves the history of cost allocation tag backfill requests using the ListCostAllocationTagBackfillHistory API. Backfill retroactively applies the current tag activation status to historical…"
+    },
+    {
+      "name": "describe-cost-category-definition",
+      "title": "Describe Cost Category Definition",
+      "description": "Returns the full definition of a cost category using the DescribeCostCategoryDefinition API. Cost categories group AWS costs using rule-based expressions that match line items by dimensions, resource…"
+    },
+    {
+      "name": "list-cost-category-definitions",
+      "title": "List Cost Category Definitions",
+      "description": "Lists all cost category definitions in the account using the ListCostCategoryDefinitions API. Returns lightweight references for each cost category, not full rule definitions. Use…"
+    },
+    {
+      "name": "invoicing",
+      "title": "Invoicing",
+      "description": "Access AWS Invoicing data. Choose an action with the required operation parameter; the remaining parameters apply to specific operations. Additional AWS Invoicing APIs are added here as new…"
+    },
+    {
+      "name": "invoice-units",
+      "title": "Invoice Units",
+      "description": "Access AWS Invoice Configuration (invoice units) — read-only. Invoice units are groups of AWS accounts that represent business entities and receive a separate invoice, each with a designated receiver…"
+    },
+    {
+      "name": "procurement-preferences",
+      "title": "Procurement Preferences",
+      "description": "Access AWS Procurement Portal Preferences — read-only. These are the procurement portal connections (e.g. SAP Business Network, Coupa) and e-invoice delivery / purchase-order retrieval settings…"
+    },
+    {
+      "name": "credits",
+      "title": "Credits",
+      "description": "Access AWS credits data: balance, expiration, product applicability, sharing configuration, and the per-service allocation ledger. Choose an action with the required operation parameter; the…"
+    },
+    {
+      "name": "get-billing-preferences",
+      "title": "Get Billing Preferences",
+      "description": "Retrieves billing preferences for the specified feature. Each feature controls a distinct billing capability: which accounts can share Reserved Instances / Savings Plans or credits, whether billing…"
+    },
+    {
+      "name": "enterprise-support",
+      "title": "Enterprise Support",
+      "description": "Access AWS Enterprise Support charge data: the Support charge for a billing period, the Support-eligible spend it was calculated from, the effective pricing plan, the contract terms that govern how…"
+    },
+    {
+      "name": "business-support",
+      "title": "Business Support",
+      "description": "Access AWS Business Support charge data: the per-account Business Support charge for a billing period together with the Support-eligible spend it was derived from, and the Business Support…"
+    }
+  ]
+}

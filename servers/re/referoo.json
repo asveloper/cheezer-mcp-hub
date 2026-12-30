@@ -1,0 +1,11 @@
+{
+  "name": "Referoo",
+  "description": "Ask for references on job candidates and check their background in Referoo, from Australia.",
+  "publisher": "Referoo",
+  "website": "https://referoo.com.au/",
+  "url": "https://mcp.referoo.com.au/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

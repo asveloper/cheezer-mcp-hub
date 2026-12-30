@@ -1,0 +1,24 @@
+{
+  "name": "Meteosource",
+  "description": "Get forecasts, storm warnings, air quality and 20 years of past weather from Meteosource.",
+  "publisher": "Meteosource",
+  "website": "https://mcp.meteosource.com/",
+  "repository": "https://github.com/Meteosource/meteosource-weather-mcp",
+  "url": "https://mcp.meteosource.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Meteosource API key",
+      "hint": "Token carrying your Meteosource API key. The plan the key is on decides which tools are available.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Weather MCP Server by Meteosource. Forecasts, severe-weather alerts, air quality, 20-year weather history, solar and wind production."
+}

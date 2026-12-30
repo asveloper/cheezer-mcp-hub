@@ -1,0 +1,10 @@
+{
+  "name": "terraView",
+  "description": "See how forests and land change on maps made from satellite pictures, in terraView.",
+  "publisher": "terraPulse",
+  "website": "https://terrapulse.com/",
+  "url": "https://mcp.terrapulse.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

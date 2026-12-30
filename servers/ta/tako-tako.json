@@ -1,0 +1,14 @@
+{
+  "name": "Tako",
+  "description": "Get figures on markets, companies and countries as a chart with its source, from Tako.",
+  "publisher": "Tako",
+  "website": "https://tako.com/",
+  "repository": "https://github.com/TakoData/tako-mcp",
+  "url": "https://mcp.tako.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 7,
+  "searchText": "Tako. Premium live data from S&P Global, FRED, OECD & more, plus web search, in one call."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BrickPicker",
+  "description": "Look up LEGO sets, minifigures and their prices and check your own collection. It only reads.",
+  "publisher": "BrickPicker",
+  "website": "https://brickpicker.com/",
+  "url": "https://mcp.brickpicker.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

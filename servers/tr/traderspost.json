@@ -1,0 +1,11 @@
+{
+  "name": "TradersPost",
+  "description": "Set up automatic trading strategies and follow your trades at several brokers in TradersPost.",
+  "publisher": "TradersPost",
+  "website": "https://traderspost.io/",
+  "url": "https://mcp.traderspost.io/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

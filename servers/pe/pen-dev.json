@@ -1,0 +1,11 @@
+{
+  "name": "pen.dev",
+  "description": "Draw app designs on the canvas of pen.dev and turn them into code.",
+  "publisher": "pen.dev",
+  "website": "https://pen.dev/",
+  "url": "https://mcp.pen.dev/",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,24 @@
+{
+  "name": "GlassFrog",
+  "description": "Look up and note who has which role in your organization and what was decided, in GlassFrog.",
+  "publisher": "GlassFrog",
+  "website": "https://www.glassfrog.com/",
+  "url": "https://app.glassfrog.com/api/v5/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GlassFrog API key",
+      "hint": "GlassFrog API key (Profile → API Keys)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Auth-Token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Connect AI agents to GlassFrog: roles, skills, notes, tensions, and governance."
+}

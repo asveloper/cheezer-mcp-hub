@@ -1,0 +1,10 @@
+{
+  "name": "Fuse",
+  "description": "Find buyers, see signs that they want to buy and write to them in Fuse.",
+  "publisher": "Fuse",
+  "website": "https://tryfuse.ai/",
+  "url": "https://mcp.tryfuse.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

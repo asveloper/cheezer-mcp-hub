@@ -1,0 +1,10 @@
+{
+  "name": "Calori",
+  "description": "Keep a food diary and see the calories and nutrients of your meals in Calori.",
+  "publisher": "Calori",
+  "website": "https://calori.com/",
+  "url": "https://mcp.calori.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

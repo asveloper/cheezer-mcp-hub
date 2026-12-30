@@ -1,0 +1,10 @@
+{
+  "name": "LégiPilot",
+  "description": "Handle staff matters of a French company step by step, with the right papers, in LégiPilot.",
+  "publisher": "LégiPilot",
+  "website": "https://legipilot.com/",
+  "url": "https://mcp.legipilot.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

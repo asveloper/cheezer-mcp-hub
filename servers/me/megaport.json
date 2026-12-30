@@ -1,0 +1,11 @@
+{
+  "name": "Megaport",
+  "description": "Order and manage network links, computers and storage in data centers at Megaport.",
+  "publisher": "Megaport",
+  "website": "https://megaport.com/",
+  "url": "https://mcp.megaport.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

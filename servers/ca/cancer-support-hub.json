@@ -1,0 +1,12 @@
+{
+  "name": "Cancer Support Hub",
+  "description": "Find free help for people with cancer in Washington State, in 7 languages.",
+  "publisher": "SIG.AI",
+  "website": "https://sig.ai/",
+  "repository": "https://github.com/sigaihealth/cancersupport",
+  "url": "https://cancersupport.sig.ai/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search 585+ free cancer support resources across Washington State in 7 languages"
+}

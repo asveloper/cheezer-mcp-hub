@@ -1,0 +1,10 @@
+{
+  "name": "TeachShare",
+  "description": "Look up your lessons, worksheets and teaching plans in TeachShare.",
+  "publisher": "TeachShare",
+  "website": "https://teachshare.com/",
+  "url": "https://mcp.teachshare.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

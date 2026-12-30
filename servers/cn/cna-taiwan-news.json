@@ -1,0 +1,11 @@
+{
+  "name": "CNA Taiwan News",
+  "description": "Search and ask about news from Taiwan's Central News Agency, with sources.",
+  "publisher": "Central News Agency",
+  "website": "https://ask.cna.com.tw/ask",
+  "url": "https://ask.cna.com.tw/mcp/connect",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

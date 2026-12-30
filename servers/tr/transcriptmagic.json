@@ -1,0 +1,12 @@
+{
+  "name": "TranscriptMagic",
+  "description": "Get what is said in podcasts and in videos on YouTube, TikTok, Instagram or X as text.",
+  "publisher": "TranscriptMagic",
+  "website": "https://transcriptmagic.com/",
+  "repository": "https://github.com/TranscriptMagic/mcp-server",
+  "url": "https://mcp.transcriptmagic.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TranscriptMagic. Transcripts of YouTube, TikTok, Instagram, Facebook, X and podcasts. List a channel's videos."
+}

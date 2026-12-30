@@ -1,0 +1,11 @@
+{
+  "name": "Runcrate",
+  "description": "AI cloud: launch GPUs, run jobs that stop their own billing, schedule runs.",
+  "publisher": "Runcrate",
+  "website": "https://runcrate.ai/",
+  "repository": "https://github.com/runcrateai/runcrate-mcp",
+  "url": "https://mcp.runcrate.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

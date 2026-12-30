@@ -1,0 +1,23 @@
+{
+  "name": "Upwatchly",
+  "description": "Watch whether your websites, logins and timed jobs work, and announce incidents and repairs.",
+  "publisher": "Upwatchly",
+  "website": "https://upwatchly.com/en/",
+  "url": "https://mcp.upwatchly.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Upwatchly API key",
+      "hint": "MCP API key from Settings API keys. Requires the Solo plan or higher.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Upwatchly. Manage uptime monitors, incidents, maintenance and status pages, and run Playwright checks.. monitoring, observability"
+}

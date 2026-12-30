@@ -1,0 +1,10 @@
+{
+  "name": "Harmoney",
+  "description": "Work with the customer checks and compliance files of your financial firm in Harmoney.",
+  "publisher": "Harmoney",
+  "website": "https://myharmoney.eu/",
+  "url": "https://mcp.myharmoney.eu/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

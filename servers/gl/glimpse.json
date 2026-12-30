@@ -1,0 +1,12 @@
+{
+  "name": "Glimpse",
+  "description": "See how much people search for a topic on Google, by country and time.",
+  "publisher": "Glimpse",
+  "website": "https://meetglimpse.com/",
+  "url": "https://api.meetglimpse.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Glimpse. Check Google Trends interest and estimate search volume by country and time period with Glimpse."
+}

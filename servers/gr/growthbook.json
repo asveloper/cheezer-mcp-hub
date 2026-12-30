@@ -1,0 +1,11 @@
+{
+  "name": "GrowthBook",
+  "description": "Look after the feature flags and experiments of your app in GrowthBook and see their results.",
+  "publisher": "GrowthBook",
+  "website": "https://growthbook.io/",
+  "url": "https://mcp.growthbook.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

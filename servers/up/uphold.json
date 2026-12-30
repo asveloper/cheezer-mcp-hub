@@ -1,0 +1,11 @@
+{
+  "name": "Uphold",
+  "description": "See the crypto, currencies and metals you hold in your Uphold account.",
+  "publisher": "Uphold",
+  "website": "https://uphold.com/",
+  "url": "https://mcp.uphold.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

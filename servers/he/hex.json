@@ -1,0 +1,11 @@
+{
+  "name": "Hex",
+  "description": "Ask about your company's data and find the projects your team made in Hex.",
+  "publisher": "Hex",
+  "website": "https://hex.tech/",
+  "url": "https://app.hex.tech/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

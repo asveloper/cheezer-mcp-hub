@@ -1,0 +1,11 @@
+{
+  "name": "LFG",
+  "description": "A social alarm clock and research agent: links that research or watch what you care about, and ring.",
+  "publisher": "lfg-gm",
+  "website": "https://lfg.gm/agents",
+  "repository": "https://github.com/lfg-gm/lfg-alarm-mcp",
+  "url": "https://mcp.lfg.gm",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 14
+}

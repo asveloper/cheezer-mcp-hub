@@ -1,0 +1,11 @@
+{
+  "name": "Harmonic",
+  "description": "Discover startups and people, and look up funding, growth and contacts in Harmonic.",
+  "publisher": "Harmonic",
+  "website": "https://harmonic.ai/",
+  "url": "https://mcp.api.harmonic.ai",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Continente",
+  "description": "Search groceries, fill your basket and see your orders at Continente in Portugal.",
+  "publisher": "Sonae",
+  "website": "https://continente.pt/",
+  "url": "https://mcp.continente.pt/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

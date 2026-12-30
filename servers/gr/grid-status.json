@@ -1,0 +1,13 @@
+{
+  "name": "Grid Status",
+  "description": "Look up power grid data of North America: prices, load and fuel mix.",
+  "publisher": "Grid Status",
+  "website": "https://docs.gridstatus.io/",
+  "repository": "https://github.com/gridstatus/gridstatus-plugins",
+  "url": "https://api.gridstatus.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Grid Status. Real-time and historical electricity grid data from North American ISOs: prices, load, fuel mix"
+}

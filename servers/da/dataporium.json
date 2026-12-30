@@ -1,0 +1,23 @@
+{
+  "name": "DataPorium",
+  "description": "Look up share prices, company figures and news and U.S. homes by ZIP code in DataPorium.",
+  "publisher": "DataPorium",
+  "website": "https://dataporium.tech/api-docs",
+  "url": "https://mcp.dataporium.io/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DataPorium API key",
+      "hint": "Your DataPorium API key (Premium plan), from your account settings at dataporium.tech.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "DataPorium. Stock, ETF, crypto, forex, economic and US housing market data by ZIP code for AI assistants."
+}

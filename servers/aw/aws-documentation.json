@@ -1,0 +1,49 @@
+{
+  "name": "AWS Documentation",
+  "description": "Search the documentation of Amazon Web Services and read its pages, with what else fits.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "stars": 10084,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.aws-documentation-mcp-server",
+      "version": "1.2.8",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.aws-documentation-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 44531712
+  },
+  "tools": [
+    {
+      "name": "read_documentation",
+      "description": "Fetch and convert an AWS documentation page to markdown format. Usage This tool retrieves the content of an AWS documentation page and converts it to markdown format. For long documents, you can make…"
+    },
+    {
+      "name": "read_sections",
+      "description": "Extract specific sections from AWS documentation pages by title. Retrieves a page, converts to markdown, and returns only matching sections. Section matching is case-insensitive and handles…"
+    },
+    {
+      "name": "search_table",
+      "description": "Search for specific rows in a large documentation table. Use this tool when you need specific rows from a large documentation table (e.g., service quotas, pricing tables, supported models lists)…"
+    },
+    {
+      "name": "search_documentation",
+      "description": "Search AWS documentation using the official AWS Documentation Search API. Usage This tool searches across all AWS documentation for pages matching your search phrase. Use it to find relevant…"
+    },
+    {
+      "name": "recommend",
+      "description": "Get content recommendations for an AWS documentation page. Usage This tool provides recommendations for related AWS documentation pages based on a given URL. Use it to discover additional relevant…"
+    }
+  ]
+}

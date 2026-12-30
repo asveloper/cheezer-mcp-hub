@@ -1,0 +1,11 @@
+{
+  "name": "Shareout",
+  "description": "Publish HTML pages, collect review comments, and revise at the same link.",
+  "publisher": "geland",
+  "website": "https://shareout.io/",
+  "repository": "https://github.com/geland/shareout-integrations",
+  "url": "https://shareout.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Megido",
+  "description": "See how many websites in a market earn money, how large they are and where visitors come from.",
+  "publisher": "Megido",
+  "website": "https://megido.io/",
+  "repository": "https://github.com/megido-io/megido-mcp",
+  "url": "https://api.megido.io/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Megido: niche, competitor and traffic research on sites with observed revenue. Niche, competitor and traffic research on 400K+ websites with observed revenue, as MCP tools."
+}

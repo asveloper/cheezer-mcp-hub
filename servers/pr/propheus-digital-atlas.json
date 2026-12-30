@@ -1,0 +1,11 @@
+{
+  "name": "Propheus Digital Atlas",
+  "description": "Real-world intelligence: US people, spending, places, trade areas and site scores.",
+  "publisher": "Propheus",
+  "website": "https://propheus.com/",
+  "repository": "https://github.com/Propheus/digital-atlas",
+  "url": "https://mcp.propheus.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 3
+}

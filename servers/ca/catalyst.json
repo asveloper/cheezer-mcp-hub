@@ -1,0 +1,13 @@
+{
+  "name": "Catalyst",
+  "description": "Build, deploy and host apps on Zoho's Catalyst cloud, with its database, storage and functions.",
+  "publisher": "Zoho",
+  "website": "https://catalyst.zoho.com/",
+  "repository": "https://github.com/catalystbyzoho/agent-skills",
+  "url": "https://catalystbyzoho.zohomcp.com/mcp/message",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 83
+}

@@ -1,0 +1,11 @@
+{
+  "name": "joinfor.me",
+  "description": "Send a bot to your Google Meet, Zoom or Teams call for notes or your update; get the transcript.",
+  "publisher": "pattern-ai-labs",
+  "website": "https://joinfor.me/",
+  "repository": "https://github.com/pattern-ai-labs/joinforme",
+  "url": "https://api.joinfor.me/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

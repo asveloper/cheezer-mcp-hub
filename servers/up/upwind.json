@@ -1,0 +1,11 @@
+{
+  "name": "Upwind",
+  "description": "Look into threats, security holes and resources in your cloud with Upwind.",
+  "publisher": "Upwind",
+  "website": "https://upwind.io/",
+  "url": "https://mcp.upwind.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

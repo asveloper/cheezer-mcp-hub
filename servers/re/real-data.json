@@ -1,0 +1,23 @@
+{
+  "name": "Real Data",
+  "description": "See which software a website uses and since when, and list the websites that use a tool.",
+  "publisher": "Real Data",
+  "website": "https://realdatahq.com/docs/tech-stack-api",
+  "url": "https://realdatahq.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Real Data API key",
+      "hint": "Real Data API key (rd_...). Lookups need it; keys come with a paid lookup pack at realdatahq.com/tech-stack-api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Real Data Tech Stack. Tech stack of any domain: technologies with dates, DNS verified SaaS, email setup. Paid API key."
+}

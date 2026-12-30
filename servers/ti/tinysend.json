@@ -1,0 +1,12 @@
+{
+  "name": "Tinysend",
+  "description": "Write newsletters, send them to your list and see how they did in Tinysend.",
+  "publisher": "Tinysend",
+  "website": "https://tinysend.com/",
+  "repository": "https://github.com/tiny-send/tinysend-node",
+  "url": "https://mcp.tinysend.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Tinysend. Write, send and follow your Tinysend newsletters, and sign up for things with your Tinysend address."
+}

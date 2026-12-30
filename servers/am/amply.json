@@ -1,0 +1,11 @@
+{
+  "name": "Amply",
+  "description": "Show each group of your app's users its own offer or tip and read the results in Amply.",
+  "publisher": "Amply",
+  "website": "https://amply.tools/",
+  "url": "https://api.amply.tools/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Amply. Create, target and launch in-app campaigns for mobile apps, read stats, manage store prices."
+}

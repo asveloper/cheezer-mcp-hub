@@ -1,0 +1,11 @@
+{
+  "name": "Neblex Integration Fabric",
+  "description": "Build, test and publish iPaaS flows, apps, forms and AI agents in Neblex, in the cloud or on-prem.",
+  "publisher": "neblexhq",
+  "website": "https://www.neblex.com/",
+  "repository": "https://github.com/neblexhq/neblex-cursor-plugin",
+  "url": "https://if.neblex.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

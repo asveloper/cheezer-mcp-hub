@@ -1,0 +1,11 @@
+{
+  "name": "Skilder",
+  "description": "One place to build, share, and govern the skills and tools your AI agents use at work.",
+  "publisher": "Skilder",
+  "website": "https://skilder.ai/",
+  "repository": "https://github.com/skilder-ai/plugin",
+  "url": "https://app.skilder.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

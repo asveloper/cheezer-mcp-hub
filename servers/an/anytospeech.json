@@ -1,0 +1,12 @@
+{
+  "name": "AnyToSpeech",
+  "description": "Turn text into speech in over 1,000 voices, make podcasts and transcribe audio.",
+  "publisher": "AnyToSpeech",
+  "website": "https://anytospeech.com/",
+  "url": "https://anytospeech.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AnyToSpeech. Text to speech in 1,000+ voices, podcasts, transcription, translation, voice cloning and music."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PHPRay",
+  "description": "See why a PHP or WordPress website is slow: its requests, SQL queries and errors.",
+  "publisher": "PHPRay",
+  "website": "https://phpray.dev/",
+  "repository": "https://github.com/stephen1137/phpray",
+  "url": "https://phpray.dev/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PHPRay API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Ask an agent why a PHP site is slow: every request with its SQL, HTTP calls, errors and N+1."
+}

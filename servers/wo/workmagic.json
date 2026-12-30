@@ -1,0 +1,11 @@
+{
+  "name": "WorkMagic",
+  "description": "Marketing attribution, incrementality and budget planning from your WorkMagic account.",
+  "publisher": "WorkMagic",
+  "website": "https://workmagic.io/",
+  "repository": "https://github.com/workmagicio/workmagic-agent-plugin",
+  "url": "https://mcp.workmagic.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 27
+}

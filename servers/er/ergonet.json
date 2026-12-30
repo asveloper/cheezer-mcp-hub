@@ -1,0 +1,11 @@
+{
+  "name": "Ergonet",
+  "description": "Look after the web hosting, cloud and email you have at Ergonet in Italy.",
+  "publisher": "Ergonet",
+  "website": "https://ergonet.it/",
+  "url": "https://mcp.ergonet.it/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

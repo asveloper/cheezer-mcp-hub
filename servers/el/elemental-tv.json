@@ -1,0 +1,10 @@
+{
+  "name": "Elemental TV",
+  "description": "Plan ads on connected TVs and choose who sees them with Elemental TV.",
+  "publisher": "Elemental TV",
+  "website": "https://elementaltv.io/",
+  "url": "https://mcp.elementaltv.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

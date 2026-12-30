@@ -1,0 +1,10 @@
+{
+  "name": "Montrose",
+  "description": "See your shares and funds at the Swedish online broker Montrose.",
+  "publisher": "Montrose",
+  "website": "https://montrose.io/",
+  "url": "https://mcp.montrose.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

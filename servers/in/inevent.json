@@ -1,0 +1,11 @@
+{
+  "name": "InEvent",
+  "description": "Look after the events, guests and sessions of your company in InEvent.",
+  "publisher": "InEvent",
+  "website": "https://inevent.com/",
+  "url": "https://mcp.inevent.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rithub",
+  "description": "Keep code on Rithub: repositories, files, issues, pull requests, branches and merges.",
+  "publisher": "Rithub",
+  "website": "https://rithub.dev/",
+  "url": "https://rithub.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Rithub. Hosted git for AI agents: repos, files, code search, issues, pull requests, branches, merges."
+}

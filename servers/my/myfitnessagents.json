@@ -1,0 +1,10 @@
+{
+  "name": "MyFitnessAgents",
+  "description": "Read and log your MyFitnessAgents workouts, meals, plan, hydration, sleep and body weight.",
+  "publisher": "shipeasecommerce",
+  "repository": "https://github.com/shipeasecommerce/myfitnessagents-gemini-extension",
+  "url": "https://mcp.myfitnessagents.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

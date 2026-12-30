@@ -1,0 +1,11 @@
+{
+  "name": "Scribe",
+  "description": "Find step-by-step guides and see how work gets done in your team with Scribe.",
+  "publisher": "Scribe",
+  "website": "https://scribe.com/",
+  "url": "https://mcp.scribe.com/capture/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,174 @@
+{
+  "name": "Chatwork",
+  "description": "Read and write messages in your Chatwork rooms and manage tasks, files, contacts and members.",
+  "publisher": "Chatwork",
+  "website": "https://go.chatwork.com/",
+  "repository": "https://github.com/chatwork/chatwork-mcp-server",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "chatwork_api_token",
+      "label": "Chatwork API token",
+      "hint": "At chatwork.com under Service Integration, API Token.",
+      "secret": true,
+      "in": "env",
+      "variable": "CHATWORK_API_TOKEN"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 54,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@chatwork/mcp-server",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 26365952
+  },
+  "tools": [
+    {
+      "name": "get_me",
+      "description": "自分自身の情報を取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "get_my_status",
+      "description": "自分の未読数、自分宛ての未読の数、未完了タスク数を取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "list_my_tasks",
+      "description": "自分のタスク一覧を最大100件まで取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "list_contacts",
+      "description": "自分のコンタクト一覧を取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "list_rooms",
+      "description": "チャット一覧を取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "create_room",
+      "description": "新しいグループチャットを作成します。"
+    },
+    {
+      "name": "get_room",
+      "description": "チャットの情報（名前、アイコン、種類など）を取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "update_room",
+      "description": "チャットの情報（名前、アイコンなど）を変更します。"
+    },
+    {
+      "name": "delete_or_leave_room",
+      "description": "グループチャットを退席、または削除します。グループチャットを退席すると、このグループチャットにある自分が担当者のタスク、および自分が送信したファイルがすべて削除されます。グループチャットを削除すると、このグループチャットにあるメッセージ、タスク、ファイルがすべて削除されます。（一度削除すると元に戻せません。）"
+    },
+    {
+      "name": "list_room_members",
+      "description": "チャットのメンバー一覧を取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "update_room_members",
+      "description": "チャットのメンバーを一括で変更します。"
+    },
+    {
+      "name": "list_room_messages",
+      "description": "チャットのメッセージ一覧を最大100件まで取得します。"
+    },
+    {
+      "name": "post_room_message",
+      "description": "チャットに新しいメッセージを投稿します。"
+    },
+    {
+      "name": "read_room_messages",
+      "description": "チャットのメッセージを既読にします。"
+    },
+    {
+      "name": "unread_room_message",
+      "description": "チャットのメッセージを未読にします。"
+    },
+    {
+      "name": "get_room_message",
+      "description": "チャットのメッセージを取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "update_room_message",
+      "description": "チャットのメッセージを更新します。"
+    },
+    {
+      "name": "delete_room_message",
+      "description": "チャットのメッセージを削除します。"
+    },
+    {
+      "name": "list_room_tasks",
+      "description": "チャットのタスク一覧を最大100件まで取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "create_room_task",
+      "description": "チャットに新しいタスクを追加します。"
+    },
+    {
+      "name": "get_room_task",
+      "description": "チャットのタスクの情報を取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "update_room_task_status",
+      "description": "チャットのタスクの完了状態を変更します。"
+    },
+    {
+      "name": "list_room_files",
+      "description": "チャットのファイル一覧を最大100件まで取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "get_room_file",
+      "description": "チャットのファイルの情報を取得します。"
+    },
+    {
+      "name": "get_room_link",
+      "description": "チャットへの招待リンクを取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "create_room_link",
+      "description": "チャットへの招待リンクを作成します。すでに招待リンクが作成されている場合は400エラーを返します。"
+    },
+    {
+      "name": "update_room_link",
+      "description": "チャットへの招待リンクを変更します。招待リンクが無効になっている場合は400エラーを返します。"
+    },
+    {
+      "name": "delete_room_link",
+      "description": "チャットへの招待リンクを削除します。招待リンクが無効になっている場合は400エラーを返します。"
+    },
+    {
+      "name": "list_incoming_requests",
+      "description": "自分へのコンタクト承認依頼一覧を最大100件まで取得します。",
+      "readOnly": true
+    },
+    {
+      "name": "accept_incoming_request",
+      "description": "自分へのコンタクト承認依頼を承認します。"
+    },
+    {
+      "name": "reject_incoming_request",
+      "description": "自分へのコンタクト承認依頼を拒否します。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Is Bookable",
+  "description": "See free times at saunas, escape rooms, massages and gyms in 97 cities of 14 countries.",
+  "publisher": "Is Bookable",
+  "website": "https://isbookable.com/developers/",
+  "url": "https://isbookable.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Is Bookable API key",
+      "hint": "API key for higher limits. Works without a key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Is Bookable. Live bookable slots at saunas, escape rooms, massage and fitness, read from venues' booking systems"
+}

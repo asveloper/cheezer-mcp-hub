@@ -1,0 +1,12 @@
+{
+  "name": "Educaplay",
+  "description": "Create, change and publish learning games and quizzes in Educaplay.",
+  "publisher": "Educaplay",
+  "website": "https://www.educaplay.com/",
+  "url": "https://api.educaplay.com/v1/agent/mcp/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Educaplay. Create, edit and publish Educaplay educational games and quizzes from any AI assistant."
+}

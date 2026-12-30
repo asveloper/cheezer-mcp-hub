@@ -1,0 +1,13 @@
+{
+  "name": "Sevalla",
+  "description": "Deploy and manage apps, static sites and databases on Sevalla.",
+  "publisher": "Kinsta",
+  "website": "https://sevalla.com/",
+  "repository": "https://github.com/sevalla/mcp",
+  "url": "https://mcp.sevalla.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Sevalla. Official Sevalla MCP: deploy, debug and manage apps, static sites and databases."
+}

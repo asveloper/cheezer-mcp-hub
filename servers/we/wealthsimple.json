@@ -1,0 +1,11 @@
+{
+  "name": "Wealthsimple",
+  "description": "See your accounts, investments and spending at Wealthsimple in Canada.",
+  "publisher": "Wealthsimple",
+  "website": "https://wealthsimple.com/",
+  "url": "https://mcp.wealthsimple.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

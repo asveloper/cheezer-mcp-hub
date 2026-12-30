@@ -1,0 +1,13 @@
+{
+  "name": "DiscordServers",
+  "description": "Search Discord communities and manage the listing of your own.",
+  "publisher": "DiscordServers",
+  "website": "https://discordservers.com/",
+  "repository": "https://github.com/DiscordServers/monorepo",
+  "url": "https://mcp.discordservers.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "DiscordServers. Search Discord server listings, and manage your own servers once you sign in."
+}

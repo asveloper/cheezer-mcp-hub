@@ -1,0 +1,11 @@
+{
+  "name": "NoctHost",
+  "description": "Compare and rent cloud servers from Hetzner, Vultr, DigitalOcean and others in one account.",
+  "publisher": "NoctHost",
+  "website": "https://nocthost.com/",
+  "url": "https://mcp.nocthost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "NoctHost. Hourly VPS, GPU and bare-metal servers on six clouds and NoctHost Cloud, from one prepaid balance."
+}

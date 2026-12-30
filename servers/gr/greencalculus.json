@@ -1,0 +1,24 @@
+{
+  "name": "GreenCalculus",
+  "description": "Work out how much CO2 power, freight, travel or building causes, with a source for each figure.",
+  "publisher": "GreenCalculus",
+  "website": "https://greencalculus.com/developers",
+  "url": "https://mcp.greencalculus.com",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "GreenCalculus API key",
+      "hint": "— free at greencalculus.com/developers. Optional: search_factors and explain_absence answer without one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Sourced carbon emission factors + audit-traced calculations an AI can cite."
+}

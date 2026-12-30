@@ -1,0 +1,13 @@
+{
+  "name": "Currents",
+  "description": "See which of your automatic tests failed, why, and which ones are not reliable in Currents.",
+  "publisher": "Currents",
+  "website": "https://docs.currents.dev/ai/connect",
+  "repository": "https://github.com/currents-dev/currents-mcp",
+  "url": "https://mcp.currents.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Currents. Self-healing CI tests and proof of work for AI agents"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Readwise",
+  "description": "Search your saved articles and highlights and add new ones in Readwise and Reader.",
+  "publisher": "Readwise",
+  "website": "https://readwise.io/",
+  "url": "https://mcp2.readwise.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

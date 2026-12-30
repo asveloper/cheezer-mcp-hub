@@ -1,0 +1,11 @@
+{
+  "name": "SkillPanel",
+  "description": "See which skills your staff have, which are missing and which career paths fit in SkillPanel.",
+  "publisher": "SkillPanel",
+  "website": "https://skillpanel.com/",
+  "url": "https://mcp.skillpanel.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

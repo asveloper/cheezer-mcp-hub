@@ -1,0 +1,10 @@
+{
+  "name": "Pipetrics",
+  "description": "See what your GitHub Actions cost and where they waste time in Pipetrics. It only reads.",
+  "publisher": "Pipetrics",
+  "website": "https://pipetrics.com/",
+  "url": "https://mcp.pipetrics.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

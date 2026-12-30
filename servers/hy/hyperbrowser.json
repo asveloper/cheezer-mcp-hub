@@ -1,0 +1,11 @@
+{
+  "name": "Hyperbrowser",
+  "description": "Open web pages in a browser in the cloud and get data from them with Hyperbrowser.",
+  "publisher": "Hyperbrowser",
+  "website": "https://hyperbrowser.ai/",
+  "url": "https://mcp.hyperbrowser.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,23 @@
+{
+  "name": "SelfPing",
+  "description": "Send a text message to your own phone and read what you answer.",
+  "publisher": "SelfPing",
+  "website": "https://www.selfping.com/",
+  "url": "https://www.selfping.com/api/mcp",
+  "category": "communication",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SelfPing API key",
+      "hint": "Send your SelfPing API key. Get a key at selfping.com/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SMS alerts for AI agents and scripts. Text your own phone and read replies. API key required."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Isotach",
+  "description": "Look up the power grid, land, parcels and permits at any place in the U.S.",
+  "publisher": "Isotach",
+  "website": "https://docs.isotach.ai/",
+  "url": "https://api.isotach.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Isotach. Data about any US place from an address or coordinate: power, grid, land, parcels, permits."
+}

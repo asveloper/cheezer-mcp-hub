@@ -1,0 +1,22 @@
+{
+  "name": "Apparent",
+  "description": "See who uses your iOS or Android app right now, with its reviews, sales and ads, in Apparent.",
+  "publisher": "Apparent",
+  "website": "https://apparent.fyi/",
+  "url": "https://app.apparent.fyi/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Apparent API key",
+      "hint": "Personal token, made in Apparent on the Connect page under Your agents. Read-only.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Apparent. Mobile app analytics in plain words: live activity, reviews and sales, ads, and why a number moved."
+}

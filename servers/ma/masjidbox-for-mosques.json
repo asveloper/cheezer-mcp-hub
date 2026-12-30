@@ -1,0 +1,13 @@
+{
+  "name": "Masjidbox for Mosques",
+  "description": "Run your mosque on Masjidbox: prayer times, news, donations, website and screens.",
+  "publisher": "Masjidbox",
+  "website": "https://masjidbox.com/",
+  "repository": "https://github.com/masjidbox/mcp",
+  "url": "https://mcp.masjidbox.com/masjid",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Masjidbox for masjid managers. Run your masjid on Masjidbox: prayer times, content, notifications, donations, website and screens."
+}

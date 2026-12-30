@@ -1,0 +1,10 @@
+{
+  "name": "TeamGram",
+  "description": "Keep track of customers, deals and service requests in TeamGram.",
+  "publisher": "TeamGram",
+  "website": "https://teamgram.com/",
+  "url": "https://mcp.teamgram.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

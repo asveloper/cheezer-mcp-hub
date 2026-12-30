@@ -1,0 +1,11 @@
+{
+  "name": "MICROWAVE Open",
+  "description": "Check fit and get a KRW quote for review campaigns with foreign creators in Korea. No sign-in.",
+  "publisher": "TwoStepsAheadOrg",
+  "website": "https://microwave.ai.kr/",
+  "repository": "https://github.com/TwoStepsAheadOrg/microwave-plugin",
+  "url": "https://microwave.ai.kr/mcp/open",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

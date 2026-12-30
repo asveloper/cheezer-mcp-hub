@@ -1,0 +1,10 @@
+{
+  "name": "co.new",
+  "description": "Start a small business with a website, payments and email in co.new.",
+  "publisher": "co.new",
+  "website": "https://co.new/",
+  "url": "https://mcp.co.new/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Car Tax Check",
+  "description": "Check the tax, MOT and data of a car in the UK by its number plate with Car Tax Check.",
+  "publisher": "Car Tax Check",
+  "website": "https://cartaxcheck.co.uk/",
+  "url": "https://mcp.cartaxcheck.co.uk/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

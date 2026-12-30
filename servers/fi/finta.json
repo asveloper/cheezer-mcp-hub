@@ -1,0 +1,10 @@
+{
+  "name": "Finta",
+  "description": "Bring your bank, card and Stripe data into Google Sheets, Notion or Airtable with Finta.",
+  "publisher": "Finta",
+  "website": "https://finta.io/",
+  "url": "https://mcp.finta.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "immokit",
+  "description": "Look up land values, plots and building plans in Germany by address with immokit.",
+  "publisher": "immokit",
+  "website": "https://immokit.ai/",
+  "url": "https://mcp.immokit.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "immokit.ai — Auskunft zu Grundstück und Immobilie. German land values, cadastral parcels and development plans by address, with source attribution."
+}

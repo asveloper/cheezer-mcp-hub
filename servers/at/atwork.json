@@ -1,0 +1,11 @@
+{
+  "name": "Atwork",
+  "description": "Connect to your Atwork sheets, tasks, pages and dashboards.",
+  "publisher": "atwork-so",
+  "website": "https://atwork.so/",
+  "repository": "https://github.com/atwork-so/atwork-ai-plugin",
+  "url": "https://mcp.atwork.so/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

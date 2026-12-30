@@ -1,0 +1,22 @@
+{
+  "name": "Sonarsense Assistant",
+  "description": "Bot-free meeting summaries, transcripts, Markdown exports, and profiles.",
+  "publisher": "ciddowme",
+  "website": "https://sonarsense.app/",
+  "repository": "https://github.com/ciddowme/sonarsense-mcp",
+  "url": "https://api.sonarsense.app/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "sonarsense_mcp_key",
+      "label": "Sonarsense MCP key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

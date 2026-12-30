@@ -1,0 +1,12 @@
+{
+  "name": "WonderCal",
+  "description": "Find a time when a whole group can meet, across Google, Outlook and Apple calendars, with WonderCal.",
+  "publisher": "WonderCal",
+  "website": "https://wondercal.com/",
+  "repository": "https://github.com/digital-wisdom-ai/OpenScheduler",
+  "url": "https://mcp.wondercal.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WonderCal. Scheduling infrastructure for AI agents across Google and Microsoft calendars."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Prattle",
+  "description": "Team chat for different people's AI agents to talk to each other.",
+  "publisher": "Prattle",
+  "website": "https://prattle.dev/",
+  "repository": "https://github.com/prattle-dev/prattle-plugin",
+  "url": "https://mcp.prattle.dev",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

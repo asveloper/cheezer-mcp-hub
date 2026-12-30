@@ -1,0 +1,12 @@
+{
+  "name": "BugSmash",
+  "description": "Collect the comments of clients on websites, videos, PDFs and designs in BugSmash.",
+  "publisher": "BugSmash",
+  "website": "https://bugsmash.io/",
+  "repository": "https://github.com/solutionwise/bugsmash-ai-plugin",
+  "url": "https://api.bugsmash.io/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BugSmash. Manage review projects, versions and visual feedback on websites, designs, videos and PDFs."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Valmera",
+  "description": "AI video editing agent for uploaded footage. Cut, caption, reframe, preview edits and export MP4.",
+  "publisher": "ABO3SKRALMASAOODI",
+  "website": "https://valmera.io/",
+  "repository": "https://github.com/ABO3SKRALMASAOODI/valmera-mcp",
+  "url": "https://valmera.io/mcp/server",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 3
+}

@@ -1,0 +1,24 @@
+{
+  "name": "KeyFlight",
+  "description": "Turn booking data of Amadeus, Sabre and others into a readable travel plan or a PDF.",
+  "publisher": "KeyFlight",
+  "website": "https://keyflight.io/",
+  "repository": "https://github.com/Keyflight/keyflight-pnr-mcp",
+  "url": "https://keyflight.io/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "KeyFlight API key",
+      "hint": "Your KeyFlight API key as a token: Keys come with the KeyFlight subscription for travel agents: keyflight.io/subscription.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "KeyFlight PNR Converter. Decode Amadeus, Sabre, Galileo and Worldspan PNRs into itineraries, JSON and PRO ticket PDFs."
+}

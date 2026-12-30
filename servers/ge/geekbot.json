@@ -1,0 +1,11 @@
+{
+  "name": "Geekbot",
+  "description": "Run standups, polls and surveys of your team in Slack or Microsoft Teams with Geekbot.",
+  "publisher": "Geekbot",
+  "website": "https://geekbot.com/",
+  "url": "https://mcp.geekbot.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

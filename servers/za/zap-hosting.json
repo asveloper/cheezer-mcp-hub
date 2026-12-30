@@ -1,0 +1,12 @@
+{
+  "name": "ZAP-Hosting",
+  "description": "Manage game servers, VPS, dedicated servers and domains at ZAP-Hosting.",
+  "publisher": "ZAP-Hosting",
+  "website": "https://zap-hosting.com/",
+  "url": "https://zap-hosting.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "ZapX by ZAP-Hosting. Manage ZAP-Hosting game servers, VPS, dedicated servers, TeamSpeak and domains from your AI client."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "QuantSet",
+  "description": "Look up prices, financial reports and funds on the stock markets of 67 countries.",
+  "publisher": "QuantSet",
+  "website": "https://quantset.dev/",
+  "repository": "https://github.com/quantset/quantset-js",
+  "url": "https://api.quantset.dev/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "QuantSet Market & Quant Data. Ask your AI which stocks are cheap. 90k+ symbols, 67 countries, filings & ETFs. 100 free credits."
+}

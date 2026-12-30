@@ -1,0 +1,22 @@
+{
+  "name": "AllNewsAPI",
+  "description": "Search news from over 250,000 sources in 196 countries, up to ten years back.",
+  "publisher": "AllNewsAPI",
+  "website": "https://allnewsapi.com/",
+  "repository": "https://github.com/AllNewsAPI/mcp-server",
+  "url": "https://mcp.allnewsapi.com/mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AllNewsAPI API key",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AllNewsAPI. Get access to real-time and historical news data including top headlines from global sources"
+}

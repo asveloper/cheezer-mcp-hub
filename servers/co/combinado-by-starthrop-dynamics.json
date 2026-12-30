@@ -1,0 +1,11 @@
+{
+  "name": "Combinado by Starthrop Dynamics",
+  "description": "Appointments, clients, quotes and payments for independent service professionals, in Combinado.",
+  "publisher": "starthrop-dynamics",
+  "website": "https://combinado.starthrop.com/",
+  "repository": "https://github.com/starthrop-dynamics/combinado-gemini-extension",
+  "url": "https://combinado-api.onrender.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

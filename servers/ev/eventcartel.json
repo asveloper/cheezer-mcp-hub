@@ -1,0 +1,11 @@
+{
+  "name": "EventCartel",
+  "description": "Find concerts, events and other things to do in your city on EventCartel.",
+  "publisher": "EventCartel",
+  "website": "https://eventcartel.com/",
+  "url": "https://mcp.eventcartel.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

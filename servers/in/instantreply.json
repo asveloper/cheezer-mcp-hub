@@ -1,0 +1,11 @@
+{
+  "name": "InstantReply",
+  "description": "Read and answer the WhatsApp, Instagram and Messenger messages of your customers.",
+  "publisher": "InstantReply",
+  "website": "https://www.instantreply.co/",
+  "url": "https://api.instantreply.co/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AI access to InstantReply WhatsApp, Instagram, and Messenger inboxes, with browser pairing."
+}

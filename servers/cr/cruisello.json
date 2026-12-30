@@ -1,0 +1,11 @@
+{
+  "name": "Cruisello",
+  "description": "Search cruises with prices and price history, compare ships and read port guides.",
+  "publisher": "Cruisello",
+  "website": "https://cruisello.com/",
+  "url": "https://cruisello.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Cruisello. Cruise prices, itineraries and ships across major lines, plus port guides for what to do ashore."
+}

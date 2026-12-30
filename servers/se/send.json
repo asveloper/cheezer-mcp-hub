@@ -1,0 +1,10 @@
+{
+  "name": "Send",
+  "description": "Publish a web page from the chat, control who sees it and follow its views.",
+  "publisher": "Send",
+  "website": "https://www.send.co/",
+  "url": "https://www.send.co/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

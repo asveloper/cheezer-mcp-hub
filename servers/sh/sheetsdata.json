@@ -1,0 +1,11 @@
+{
+  "name": "SheetsData",
+  "description": "Electronic component datasheets: pinouts, specs, package info and design checks.",
+  "publisher": "octoco-ltd",
+  "website": "https://sheetsdata.com/",
+  "repository": "https://github.com/octoco-ltd/sheetsdata-mcp",
+  "url": "https://mcp.sheetsdata.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 14
+}

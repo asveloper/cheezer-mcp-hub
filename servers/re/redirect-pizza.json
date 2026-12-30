@@ -1,0 +1,23 @@
+{
+  "name": "redirect.pizza",
+  "description": "Manage redirects, domains, email forwards and their figures in redirect.pizza.",
+  "publisher": "redirect.pizza",
+  "website": "https://redirect.pizza/api-tokens",
+  "url": "https://redirect.pizza/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "redirect.pizza API key",
+      "hint": "Team API token from redirect.pizza/api-tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "redirect.pizza. Manage URL redirects, domains, email forwards, and analytics on redirect.pizza."
+}

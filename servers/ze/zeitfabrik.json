@@ -1,0 +1,10 @@
+{
+  "name": "ZeitFabrik",
+  "description": "Track the working hours of your small team in ZeitFabrik from Germany.",
+  "publisher": "ZeitFabrik",
+  "website": "https://zeitfabrik.de/",
+  "url": "https://mcp.zeitfabrik.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

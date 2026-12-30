@@ -1,0 +1,11 @@
+{
+  "name": "Spacemail",
+  "description": "Read, search, write and sort the email of your Spacemail mailbox.",
+  "publisher": "Spaceship",
+  "website": "https://www.spacemail.com/",
+  "url": "https://mcp.spacemail.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Spacemail. Read, search, send, reply to and organize email in your Spacemail mailbox."
+}

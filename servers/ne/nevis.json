@@ -1,0 +1,11 @@
+{
+  "name": "Nevis",
+  "description": "Prepare client meetings and find client details as a wealth adviser in Nevis.",
+  "publisher": "Nevis",
+  "website": "https://www.neviswealth.com/",
+  "url": "https://app.neviswealth.com/mcp",
+  "category": "finance",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 1
+}

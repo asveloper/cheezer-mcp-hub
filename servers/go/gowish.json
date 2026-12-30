@@ -1,0 +1,11 @@
+{
+  "name": "GoWish",
+  "description": "Keep wish lists for birthdays and Christmas on GoWish and share them with family.",
+  "publisher": "GoWish",
+  "website": "https://gowish.com/",
+  "url": "https://mcp.gowish.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ValgTal",
+  "description": "See the figures behind the elections in Denmark, in ValgTal.",
+  "publisher": "ValgTal",
+  "website": "https://valgtal.dk/",
+  "url": "https://mcp.valgtal.dk/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

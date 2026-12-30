@@ -1,0 +1,10 @@
+{
+  "name": "chatsac",
+  "description": "Look after the WhatsApp chats with customers and the open deals of your company in chatsac.",
+  "publisher": "chatsac",
+  "website": "https://chatsac.com/",
+  "url": "https://mcp.chatsac.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

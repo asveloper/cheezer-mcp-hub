@@ -1,0 +1,11 @@
+{
+  "name": "Resync",
+  "description": "List, set and read the keys and secrets that your team keeps for its apps in Resync.",
+  "publisher": "Resync",
+  "website": "https://resyncsecrets.com/",
+  "url": "https://app.resyncsecrets.com/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Resync. Team secrets manager on OpenBao: list projects and keys, set or delete keys, read named values."
+}

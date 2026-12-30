@@ -1,0 +1,23 @@
+{
+  "name": "Sheetgo",
+  "description": "Work across your Google files, BigQuery and Gmail with the connections you made in Sheetgo.",
+  "publisher": "Sheetgo",
+  "website": "https://developers.sheetgo.com/",
+  "url": "https://api.sheetgo.com/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Sheetgo API key",
+      "hint": "Your Sheetgo API key, sent as a token.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Sheetgo. Connect an AI assistant to your Google Sheets, Drive, Docs, PDFs, BigQuery and Gmail."
+}

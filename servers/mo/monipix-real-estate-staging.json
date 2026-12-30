@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Real Estate Staging",
+  "description": "Virtually stage empty rooms with photorealistic furniture and interior styles via Monipix.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/",
+  "repository": "https://github.com/monipix/real-estate-virtual-staging-skill",
+  "url": "https://real-estate-staging.plugins.monipix.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

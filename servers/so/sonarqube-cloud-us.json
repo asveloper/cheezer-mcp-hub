@@ -1,0 +1,11 @@
+{
+  "name": "SonarQube Cloud US",
+  "description": "Read the issues that SonarQube Cloud found in your code, for organizations in the U.S. region.",
+  "publisher": "Sonar",
+  "website": "https://www.sonarsource.com/products/sonarqube/cloud/",
+  "url": "https://api.sonarqube.us/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SMS Vert Pro",
+  "description": "Send text messages to your customers in France with SMS Vert Pro and see which ones arrived.",
+  "publisher": "SMS Vert Pro",
+  "website": "https://www.smsvertpro.com/",
+  "url": "https://www.smsvertpro.com/mcp/",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SMS Vert Pro. French SMS platform for AI agents: bulk & scheduled SMS, OTP, delivery reports, replies, STOP list."
+}

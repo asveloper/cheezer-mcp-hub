@@ -1,0 +1,21 @@
+{
+  "name": "Apple RAG by BingoWon",
+  "description": "Find Apple docs and WWDC with RAG retrieval and Jev relevance ranking. Browse topics or read pages.",
+  "publisher": "BingoWon",
+  "repository": "https://github.com/BingoWon/apple-rag-mcp",
+  "url": "https://mcp.apple-rag.com",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 117
+}

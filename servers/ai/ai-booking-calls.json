@@ -1,0 +1,11 @@
+{
+  "name": "AI Booking Calls",
+  "description": "AI phones restaurants and local businesses to book, move or cancel reservations and appointments.",
+  "publisher": "getosmo",
+  "website": "https://getosmo.app/for-my-ai",
+  "repository": "https://github.com/getosmo/osmo-ai-plugins",
+  "url": "https://api.getosmo.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 15
+}

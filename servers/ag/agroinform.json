@@ -1,0 +1,11 @@
+{
+  "name": "Agroinform",
+  "description": "Search farm machines for sale, articles and the weather for farmers in Hungary on Agroinform.",
+  "publisher": "Agroinform",
+  "website": "https://agroinform.hu/",
+  "url": "https://mcp.agroinform.hu/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

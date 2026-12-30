@@ -1,0 +1,11 @@
+{
+  "name": "Semgrep Docs",
+  "description": "Look up how to find security holes in your code with Semgrep.",
+  "publisher": "Semgrep",
+  "website": "https://semgrep.dev/",
+  "url": "https://docs.semgrep.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

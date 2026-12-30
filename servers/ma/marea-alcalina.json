@@ -1,0 +1,12 @@
+{
+  "name": "Marea Alcalina",
+  "description": "Look after your online catalog, where buyers order by WhatsApp, in Marea Alcalina.",
+  "publisher": "Marea Alcalina",
+  "website": "https://mareaalcalina.com/",
+  "repository": "https://github.com/irvmar/marea-alcalina-mcp-server",
+  "url": "https://mcp.mareaalcalina.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Marea — Storefront Backend for Agents. Manage a Marea Alcalina storefront from an AI agent: catalog, products, publishing."
+}

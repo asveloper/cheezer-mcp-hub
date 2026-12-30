@@ -1,0 +1,11 @@
+{
+  "name": "Compteam",
+  "description": "Find BJJ clubs, branch details, classes, plans, and prices; manage attendance and trial inquiries.",
+  "publisher": "Y-Unit-SL",
+  "website": "https://compteam.io/",
+  "repository": "https://github.com/Y-Unit-SL/compteam-gemini-extension",
+  "url": "https://api.compteam.io/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

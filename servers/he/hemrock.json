@@ -1,0 +1,12 @@
+{
+  "name": "Hemrock",
+  "description": "Build financial models for startups and funds, such as cap tables, with Hemrock.",
+  "publisher": "Hemrock",
+  "website": "https://hemrock.com/",
+  "repository": "https://github.com/tdavidson/mcp-hemrock",
+  "url": "https://mcp.hemrock.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Hemrock MCP. Financial models in chat: cap tables, waterfalls, fund economics, SaaS, ecommerce, unit economics."
+}

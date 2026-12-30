@@ -1,0 +1,13 @@
+{
+  "name": "WordLift",
+  "description": "Work with your website's knowledge graph and structured data for search in WordLift.",
+  "publisher": "WordLift",
+  "website": "https://wordlift.io/",
+  "repository": "https://github.com/wordlift/mcp-wordlift",
+  "url": "https://mcp.wordlift.io/sse",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Knowledge Graph, GraphQL, GS1 Digital Link and SEO tools for semantic content optimization."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Chiaro",
+  "description": "Get a small company ready for a SOC 2 audit with Chiaro.",
+  "publisher": "Chiaro",
+  "website": "https://chiarohq.com/",
+  "url": "https://mcp.chiarohq.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Chiaro SOC 2. Chiaro MCP server for end-to-end SOC 2 readiness and audit, by Y Assurance PLLC."
+}

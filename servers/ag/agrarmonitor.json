@@ -1,0 +1,10 @@
+{
+  "name": "AGRARMONITOR",
+  "description": "Keep the jobs and data of your farm or farm contracting firm in order in AGRARMONITOR.",
+  "publisher": "AGRARMONITOR",
+  "website": "https://agrarmonitor.de/",
+  "url": "https://mcp.agrarmonitor.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

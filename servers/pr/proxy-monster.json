@@ -1,0 +1,11 @@
+{
+  "name": "proxy.monster",
+  "description": "Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC.",
+  "publisher": "proxy.monster",
+  "website": "https://proxy.monster/",
+  "repository": "https://github.com/proxy-monster/mcp",
+  "url": "https://mcp.proxy.monster/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

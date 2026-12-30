@@ -1,0 +1,11 @@
+{
+  "name": "PodAppear",
+  "description": "Find out which podcasts a person was a guest on.",
+  "publisher": "PodAppear",
+  "website": "https://podappear.com/connect-ai",
+  "url": "https://podappear.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "PodAppear. Which podcasts has a person been a guest on? Guest spots vs. mentions, episode facts, top guests."
+}

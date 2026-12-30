@@ -1,0 +1,11 @@
+{
+  "name": "bjj.space",
+  "description": "BJJ gyms, timetables, open mats, competitions, camps, seminars and athletes worldwide.",
+  "publisher": "buzoku-com",
+  "website": "https://bjj.space/ai",
+  "repository": "https://github.com/buzoku-com/bjj.space-mcp",
+  "url": "https://bjj.space/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

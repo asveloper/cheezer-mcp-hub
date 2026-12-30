@@ -1,0 +1,12 @@
+{
+  "name": "iVisa",
+  "description": "Check which visa and travel documents you need for a country and apply with iVisa.",
+  "publisher": "iVisa",
+  "website": "https://ivisa.com/",
+  "url": "https://www.ivisa.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Check visa requirements and travel documents for international travel destinations."
+}

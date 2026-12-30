@@ -1,0 +1,10 @@
+{
+  "name": "Nemos",
+  "description": "Find the links, screenshots and notes you saved in the iPhone app Nemos. It only reads.",
+  "publisher": "Nemos",
+  "website": "https://nemosapp.com/",
+  "url": "https://mcp.nemosapp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

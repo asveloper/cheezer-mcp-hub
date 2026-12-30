@@ -1,0 +1,10 @@
+{
+  "name": "Cekura",
+  "description": "Test and monitor voice agents with Cekura and look into the results.",
+  "publisher": "Cekura",
+  "repository": "https://github.com/cekura-ai/cekura-skills",
+  "url": "https://api.cekura.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 11
+}

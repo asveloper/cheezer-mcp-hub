@@ -1,0 +1,24 @@
+{
+  "name": "ipapi.is",
+  "description": "Look up an IP address: place, network, VPN, proxy, Tor, data center and reports of abuse.",
+  "publisher": "ipapi.is",
+  "website": "https://ipapi.is/",
+  "repository": "https://github.com/NikolaiT/ipapi.is-mcp",
+  "url": "https://mcp.ipapi.is/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ipapi.is API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ipapi.is IP Intelligence. IP intelligence MCP: named VPNs, proxy, Tor, datacenter, abuser, reverse DNS, ASN & geolocation."
+}

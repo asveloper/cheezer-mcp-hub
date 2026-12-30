@@ -1,0 +1,11 @@
+{
+  "name": "Calendar Agent by Nova (CIVAI)",
+  "description": "Plan and manage events in your calendar.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/calendar-agent",
+  "repository": "https://github.com/civai-technologies/calendar-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/calendar-agent",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

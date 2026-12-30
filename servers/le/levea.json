@@ -1,0 +1,11 @@
+{
+  "name": "Levea",
+  "description": "The video editor: cuts, captions, vertical reframes and exports, with frame previews.",
+  "publisher": "brajendrak00068",
+  "website": "https://livecore.ai/",
+  "repository": "https://github.com/brajendrak00068/agentic-ai-video-production",
+  "url": "https://api.livecore.ai/api/v1/misc/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 15
+}

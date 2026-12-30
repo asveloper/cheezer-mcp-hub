@@ -1,0 +1,13 @@
+{
+  "name": "Truelist",
+  "description": "Check one email address or a whole list with Truelist before you write to them.",
+  "publisher": "Truelist",
+  "website": "https://truelist.io/",
+  "repository": "https://github.com/Truelist-Labs/truelist-mcp",
+  "url": "https://api.truelist.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Truelist. Validate email addresses for deliverability and manage email validation batches with Truelist."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Torvex",
+  "description": "Traffic OS for media buyers: track, automate, manage campaigns, analyze ROI, and scale.",
+  "publisher": "Torvex",
+  "website": "https://torvex.io/",
+  "repository": "https://github.com/Torvex-IO/torvex-mcp",
+  "url": "https://torvex.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

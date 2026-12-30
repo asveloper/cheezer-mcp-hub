@@ -1,0 +1,11 @@
+{
+  "name": "Abacum",
+  "description": "Ask about budgets, forecasts and actuals in your Abacum planning workspace.",
+  "publisher": "Abacum",
+  "website": "https://www.abacum.ai/",
+  "url": "https://mcp.abacum.ai",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

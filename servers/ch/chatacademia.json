@@ -1,0 +1,12 @@
+{
+  "name": "ChatAcademia",
+  "description": "Search studies and research grants, check your sources and have a draft looked over.",
+  "publisher": "ChatAcademia",
+  "website": "https://www.chatacademia.com/",
+  "repository": "https://github.com/orchestero/chatacademia-claude-plugin",
+  "url": "https://api.chatacademia.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FundOpsHQ",
+  "description": "Look up closings of private funds, their firms and investors.",
+  "publisher": "FundOpsHQ",
+  "website": "https://fundopshq.com/developers",
+  "url": "https://fundopshq.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FundOpsHQ Data. Free private-markets data: fund closes, firm pages, LP allocations, deals, events. Cited. CC BY 4.0."
+}

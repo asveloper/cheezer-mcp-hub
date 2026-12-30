@@ -1,0 +1,10 @@
+{
+  "name": "SAHMK",
+  "description": "Access Saudi Exchange quotes, market depth, trades, financials, and historical data through SAHMK.",
+  "publisher": "sahmk-sa",
+  "repository": "https://github.com/sahmk-sa/sahmk-gemini-extension",
+  "url": "https://mcp.sahmk.sa/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

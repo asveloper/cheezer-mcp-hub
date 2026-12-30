@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Godot",
+  "description": "Plays a Godot project, shows its errors, and builds a Windows, web or Android game from it.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/godot/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

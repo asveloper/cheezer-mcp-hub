@@ -1,0 +1,10 @@
+{
+  "name": "Finger Sales",
+  "description": "Look up customers and deals in the Korean CRM Finger Sales and add meetings and next steps.",
+  "publisher": "Finger Sales",
+  "website": "https://crm.co.kr/",
+  "url": "https://mcp.crm.co.kr/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

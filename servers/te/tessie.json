@@ -1,0 +1,11 @@
+{
+  "name": "Tessie",
+  "description": "Look up the state of your Tesla and send it commands with Tessie.",
+  "publisher": "Tessie",
+  "website": "https://tessie.com/",
+  "url": "https://mcp.tessie.com/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

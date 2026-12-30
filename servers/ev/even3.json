@@ -1,0 +1,11 @@
+{
+  "name": "Even3",
+  "description": "Look up the events you organise, their guests and payments in Even3 in Brazil.",
+  "publisher": "Even3",
+  "website": "https://even3.com/",
+  "url": "https://mcp.even3.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

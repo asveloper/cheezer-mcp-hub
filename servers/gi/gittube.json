@@ -1,0 +1,10 @@
+{
+  "name": "Gittube",
+  "description": "Alerts on GitHub projects that are taking off, each call graded in public 14 days later.",
+  "publisher": "Cosolo-ai",
+  "repository": "https://github.com/Cosolo-ai/gittube-mcp",
+  "url": "https://gittube.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

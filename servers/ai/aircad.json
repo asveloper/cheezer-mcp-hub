@@ -1,0 +1,10 @@
+{
+  "name": "Aircad",
+  "description": "Get professional drawings without knowing CAD. Create and edit 2D drawings and 3D models in chat—view inline, build dimensioned drawing sets, and import or export DWG, DXF, STEP, 3DM, and PDF.",
+  "publisher": "Aircad",
+  "repository": "https://github.com/aircadinc/aircad-plugin",
+  "url": "https://mcp.aircad.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 1
+}

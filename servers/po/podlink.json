@@ -1,0 +1,10 @@
+{
+  "name": "PodLink",
+  "description": "Work with the bookings, sponsors and downloads of your podcast in PodLink.",
+  "publisher": "PodLink",
+  "website": "https://podlink.ai/",
+  "url": "https://app.podlink.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

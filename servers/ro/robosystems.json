@@ -1,0 +1,12 @@
+{
+  "name": "RoboSystems",
+  "description": "Set your books or your portfolio beside the reports of over 8,000 U.S. companies.",
+  "publisher": "RoboSystems",
+  "website": "https://robosystems.ai/",
+  "repository": "https://github.com/RoboFinSystems/robosystems",
+  "url": "https://api.robosystems.ai/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "RoboSystems. The open-source knowledge graph for finance: your books or portfolio beside 8,000+ SEC filers. accounting, bookkeeping"
+}

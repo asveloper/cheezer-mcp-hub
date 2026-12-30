@@ -1,0 +1,10 @@
+{
+  "name": "Snorkl",
+  "description": "Look after your classes and tasks in Snorkl and see how students explain their thinking.",
+  "publisher": "Snorkl",
+  "website": "https://snorkl.app/",
+  "url": "https://api.snorkl.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

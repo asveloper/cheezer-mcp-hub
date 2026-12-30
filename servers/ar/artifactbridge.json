@@ -1,0 +1,11 @@
+{
+  "name": "ArtifactBridge",
+  "description": "Search team documents and propose governed-document changes for human review and approval.",
+  "publisher": "omnim-ai",
+  "website": "https://www.artifactbridge.com/",
+  "repository": "https://github.com/omnim-ai/artifactbridge-plugin",
+  "url": "https://app.artifactbridge.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

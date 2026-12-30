@@ -1,0 +1,10 @@
+{
+  "name": "Ever",
+  "description": "Search used electric cars at the U.S. dealer Ever and reserve the one you like.",
+  "publisher": "Ever",
+  "website": "https://evercars.com/",
+  "url": "https://mcp.evercars.com/",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

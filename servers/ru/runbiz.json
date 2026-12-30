@@ -1,0 +1,11 @@
+{
+  "name": "RunBiz",
+  "description": "Bookkeeping, sales, stock and invoices for small businesses in Africa.",
+  "publisher": "mantissatech",
+  "website": "https://runbiz.xyz/ai",
+  "repository": "https://github.com/mantissatech/runbiz-plugin",
+  "url": "https://api.runbiz.xyz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

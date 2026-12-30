@@ -1,0 +1,11 @@
+{
+  "name": "Parade",
+  "description": "Find trucks and prices for your loads as a freight broker in Parade.",
+  "publisher": "Parade",
+  "website": "https://parade.ai/",
+  "url": "https://mcp.app.parade.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

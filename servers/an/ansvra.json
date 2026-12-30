@@ -1,0 +1,12 @@
+{
+  "name": "Ansvra",
+  "description": "Read your reports on how chat assistants speak of your brand. Needs a paid Ansvra account.",
+  "publisher": "Ansvra",
+  "website": "https://ansvra.com/",
+  "repository": "https://github.com/tobhol-lab/ansvra-mcp",
+  "url": "https://app.ansvra.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Ansvra. Read saved AI visibility, competitor and citation reports. Requires a paid Ansvra account."
+}

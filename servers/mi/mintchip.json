@@ -1,0 +1,44 @@
+{
+  "name": "Mintchip",
+  "description": "Turn numbers into word-sized charts for chats and terminals: sparklines, bars and before-and-after marks.",
+  "publisher": "Ben Blaiszik",
+  "repository": "https://github.com/blaiszik/mintchip",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 9,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "mintchip",
+      "version": "0.2.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mintchip",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 745472
+  },
+  "tools": [
+    {
+      "name": "mintchip_chip",
+      "description": "Render a single word-sized chip in text, 24-bit ANSI, Markdown, SVG, HTML, JSON, or all formats. Pass kind plus args matching the kind's parameters: num(value, unit?, sig?, pm?, signed?, label?)…"
+    },
+    {
+      "name": "mintchip_render",
+      "description": "Replace {{kind ...}} directives in prose with word-sized chips (leaving code blocks and inline backtick spans untouched). Supports text, ansi, md, and html."
+    },
+    {
+      "name": "mintchip_table",
+      "description": "Render 3+ comparable rows as a shared-scale small-multiple table in aligned text, 24-bit ANSI, Markdown, HTML, JSON, or all formats."
+    },
+    {
+      "name": "mintchip_from",
+      "description": "Ingest SWE tool output directly into a chip or shared-scale table. Formats: auto, git-diff, hyperfine, pytest-bench, go-bench, cargo-bench, junit, github-actions, k6, esbuild, chrome-trace. Aliases…"
+    },
+    {
+      "name": "mintchip_diff",
+      "description": "Compare BASE and HEAD benchmark runs (JSON, CSV, hyperfine, pytest-benchmark, go-bench, or cargo-bench) with shared-scale delta + 95% CI noise gating."
+    }
+  ]
+}

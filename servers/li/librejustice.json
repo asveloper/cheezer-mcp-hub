@@ -1,0 +1,12 @@
+{
+  "name": "LibreJustice",
+  "description": "Search court rulings and laws of France, the EU, Switzerland, Belgium and African countries.",
+  "publisher": "LibreJustice",
+  "website": "https://librejustice.fr/",
+  "repository": "https://github.com/librejustice/librejustice",
+  "url": "https://librejustice.fr/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LibreJustice. Search French, European, Swiss, Belgian, Luxembourg, Dutch and African case law and legal texts."
+}

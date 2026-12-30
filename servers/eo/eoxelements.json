@@ -1,0 +1,13 @@
+{
+  "name": "EOxElements",
+  "description": "Look up EOX's web components for maps and Earth observation and try them out.",
+  "publisher": "EOX",
+  "website": "https://eox.at/",
+  "repository": "https://github.com/EOX-A/EOxElements",
+  "url": "https://elements.mcp.eox.at",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "EOxElements custom element docs and interactive MCP Apps UI (render_eox_ui) for coding agents."
+}

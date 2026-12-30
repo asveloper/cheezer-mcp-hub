@@ -1,0 +1,25 @@
+{
+  "name": "AllRatesToday",
+  "description": "Get today's and past exchange rates, also the official ones of 141 central banks.",
+  "publisher": "AllRatesToday",
+  "website": "https://allratestoday.com/",
+  "repository": "https://github.com/AllRates-Today/mcp-server",
+  "url": "https://allratestoday.com/api/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AllRatesToday API key",
+      "hint": "Keyless calls return official central-bank tables.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AllRatesToday exchange rates (hosted). Live FX + official central-bank rates, 110+ sources. Hosted, keyless, nothing to install."
+}

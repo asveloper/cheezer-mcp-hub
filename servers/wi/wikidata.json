@@ -1,0 +1,11 @@
+{
+  "name": "Wikidata",
+  "description": "Look up facts on people, places and things in Wikidata and ask it with SPARQL.",
+  "publisher": "Wikimedia Deutschland",
+  "website": "https://wmcloud.org/",
+  "url": "https://wd-mcp.wmcloud.org/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

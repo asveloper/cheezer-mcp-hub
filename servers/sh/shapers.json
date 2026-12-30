@@ -1,0 +1,23 @@
+{
+  "name": "Shapers",
+  "description": "Find engineers and scientists from papers, open source and patents. Each result links its sources.",
+  "publisher": "Luca-Blight",
+  "website": "https://shapers.si/",
+  "repository": "https://github.com/Luca-Blight/shapers-mcp",
+  "url": "https://shapers.si/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "shapers_api_key",
+      "label": "Shapers API key",
+      "hint": "Your private Shapers API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

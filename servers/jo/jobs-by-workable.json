@@ -1,0 +1,12 @@
+{
+  "name": "Jobs by Workable",
+  "description": "Look for work among over 150,000 jobs on Workable's job board and follow your applications.",
+  "publisher": "Workable",
+  "website": "https://workable.com/",
+  "url": "https://jobs.workable.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Jobs by Workable. Jobs by Workable MCP server. Access over 150K jobs & thousands of companies listed on the job board."
+}

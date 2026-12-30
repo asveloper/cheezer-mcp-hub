@@ -1,0 +1,10 @@
+{
+  "name": "EULER",
+  "description": "Manage your partner program and its deals, referrals and payouts in EULER.",
+  "publisher": "Euler Software",
+  "website": "https://eulerapp.com/",
+  "url": "https://mcp.eulerapp.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

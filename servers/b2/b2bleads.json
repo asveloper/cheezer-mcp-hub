@@ -1,0 +1,10 @@
+{
+  "name": "B2bleads",
+  "description": "Search and enrich B2B business contacts (name, address, phone, website, email) by industry, location, and company size. Includes a standalone find_email lookup tool.",
+  "publisher": "B2BLeadsAPI",
+  "repository": "https://github.com/B2BLeadsAPI/b2bleads-gemini-extension",
+  "url": "https://api.b2bleadsapi.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

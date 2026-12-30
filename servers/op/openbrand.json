@@ -1,0 +1,11 @@
+{
+  "name": "OpenBrand",
+  "description": "Look up prices and market data on home appliances and other goods in OpenBrand. It only reads.",
+  "publisher": "OpenBrand",
+  "website": "https://openbrand.com/",
+  "url": "https://mcp.openbrand.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

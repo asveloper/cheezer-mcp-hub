@@ -1,0 +1,11 @@
+{
+  "name": "Webhuset Mail",
+  "description": "Read, draft and send emails in your mailbox at the Norwegian host Webhuset.",
+  "publisher": "Webhuset",
+  "website": "https://webhuset.no/",
+  "url": "https://mail.mcp.webhuset.no/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

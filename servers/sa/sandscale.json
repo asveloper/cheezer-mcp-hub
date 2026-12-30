@@ -1,0 +1,11 @@
+{
+  "name": "Sandscale",
+  "description": "Firecracker microVM sandboxes, with your sign-in, Vault, and an audit log.",
+  "publisher": "Sandscale",
+  "website": "https://sandscale.dev/",
+  "repository": "https://github.com/sandscale/gemini-cli-sandscale",
+  "url": "https://mcp.sandscale.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

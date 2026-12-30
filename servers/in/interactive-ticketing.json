@@ -1,0 +1,11 @@
+{
+  "name": "Interactive Ticketing",
+  "description": "See the ticket sales of your attraction in Interactive Ticketing. It only reads.",
+  "publisher": "Interactive Ticketing",
+  "website": "https://interactiveticketing.com/",
+  "url": "https://mcp.interactiveticketing.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

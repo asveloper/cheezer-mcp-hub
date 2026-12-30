@@ -1,0 +1,11 @@
+{
+  "name": "District",
+  "description": "Find films, concerts, events and restaurants in India on District.",
+  "publisher": "Eternal",
+  "website": "https://district.in/",
+  "url": "https://mcp-server.district.in/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

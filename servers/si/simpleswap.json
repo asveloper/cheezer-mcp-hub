@@ -1,0 +1,24 @@
+{
+  "name": "SimpleSwap",
+  "description": "Look up exchange rates and limits and get links to swap coins on SimpleSwap.",
+  "publisher": "SimpleSwap",
+  "website": "https://simpleswap.io/",
+  "url": "https://mcp.simpleswap.io/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SimpleSwap API key",
+      "hint": "SimpleSwap partner API key; optional, requests without it use SimpleSwap's own key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "SimpleSwap. Crypto exchange rates, currencies, pairs, limits and prefilled exchange links from SimpleSwap"
+}

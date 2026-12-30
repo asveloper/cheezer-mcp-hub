@@ -1,0 +1,11 @@
+{
+  "name": "Agência 100",
+  "description": "Read posts and numbers and write drafts for the social media clients of an agency, in Portuguese.",
+  "publisher": "valedosul55-sketch",
+  "website": "https://www.agencia100.com.br/conector",
+  "repository": "https://github.com/valedosul55-sketch/agencia100-conector",
+  "url": "https://api.agencia100.com.br/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

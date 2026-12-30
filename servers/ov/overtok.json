@@ -1,0 +1,12 @@
+{
+  "name": "Overtok",
+  "description": "Set up what viewers see over your TikTok live stream in OBS and follow its figures.",
+  "publisher": "Overtok",
+  "website": "https://overtok.live/agents",
+  "repository": "https://github.com/overtok-live/overtok-mcp",
+  "url": "https://api.overtok.live/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Overtok. TikTok LIVE overlays for OBS: scenes, link page, LIVE and battle stats, share cards, test alerts."
+}

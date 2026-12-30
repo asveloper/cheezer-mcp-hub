@@ -1,0 +1,12 @@
+{
+  "name": "Shop",
+  "description": "Search products across millions of Shopify stores, check out and track orders.",
+  "publisher": "Shopify",
+  "website": "https://shop.app/",
+  "url": "https://mcp.shop.com",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "e-commerce, ecommerce, online store"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PurchasePlus",
+  "description": "Manage the orders, suppliers and invoices of a hotel or restaurant in PurchasePlus.",
+  "publisher": "PurchasePlus",
+  "website": "https://www.purchaseplus.com/",
+  "repository": "https://github.com/marketboomer/purchaseplus-mcp",
+  "url": "https://purchaseplus.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PurchasePlus. Hospitality procurement: catalogues, requisitions, POs, receiving, invoices, buy lists, and reports.. travel, booking, trips"
+}

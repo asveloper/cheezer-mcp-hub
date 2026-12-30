@@ -1,0 +1,11 @@
+{
+  "name": "IVC Data & Insights",
+  "description": "Look up Israeli tech companies, their investors, funding and exits in the data of IVC.",
+  "publisher": "IVC Data & Insights",
+  "website": "https://ivc-online.com/",
+  "url": "https://mcp.ivc-online.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

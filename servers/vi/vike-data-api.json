@@ -1,0 +1,11 @@
+{
+  "name": "Vike Data API",
+  "description": "Crypto data: on-chain wallets, Hyperliquid, HL Cohorts, Polymarket and Predict.fun.",
+  "publisher": "vike-io",
+  "website": "https://vike.io/data",
+  "repository": "https://github.com/vike-io/vike-data-cli",
+  "url": "https://data.vike.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

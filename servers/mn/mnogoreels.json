@@ -1,0 +1,23 @@
+{
+  "name": "MnogoReels",
+  "description": "Cut long videos into upright clips with captions in MnogoReels, or get their text or an article.",
+  "publisher": "MnogoReels",
+  "repository": "https://github.com/RealSatanyan/mnogoreels-mcp#readme",
+  "url": "https://mcp.mnogo-reels.ru/mcp",
+  "category": "media",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MnogoReels API key",
+      "hint": "MnogoReels API key as a token.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "MnogoReels. Turn long videos into captioned vertical shorts, transcripts and articles with MnogoReels."
+}

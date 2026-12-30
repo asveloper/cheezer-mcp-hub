@@ -1,0 +1,11 @@
+{
+  "name": "MarketingTracer",
+  "description": "Combine Google search, analytics, ads, AI visibility, SEO audits, speed, and uptime in one answer.",
+  "publisher": "corewebvitals",
+  "website": "https://www.marketingtracer.com/",
+  "repository": "https://github.com/corewebvitals/marketingtracer-mcp",
+  "url": "https://app.marketingtracer.com/rest/mcp/server",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

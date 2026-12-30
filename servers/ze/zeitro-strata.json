@@ -1,0 +1,11 @@
+{
+  "name": "Zeitro Strata",
+  "description": "Search the rules of Fannie Mae, FHA, VA and others for home loans in the U.S. It only reads.",
+  "publisher": "Zeitro",
+  "website": "https://www.zeitro.com/developers",
+  "url": "https://strata-mcp.zeitro.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Zeitro: Mortgage Guidelines. Verbatim Fannie Mae, Freddie Mac, FHA, VA and USDA mortgage guidelines, cited by document and page."
+}

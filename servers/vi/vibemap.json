@@ -1,0 +1,287 @@
+{
+  "name": "Vibemap",
+  "description": "Turn a product idea into a linked plan: personas, features, user stories, criteria and pages.",
+  "publisher": "Vibemap",
+  "website": "https://vibemap.ai/",
+  "repository": "https://github.com/AshMet/vibemap-marketplace",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "vibemap_api_key",
+      "label": "Vibemap API key",
+      "hint": "At vibemap.ai, under Account, Developer, API Keys. It starts with vm_.",
+      "secret": true,
+      "in": "env",
+      "variable": "VIBEMAP_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@vibemap.ai/mcp-server",
+      "version": "2.14.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "vibemap-mcp",
+    "args": [],
+    "env": {
+      "VIBEMAP_BASE_URL": "https://vibemap.ai"
+    },
+    "lives": false,
+    "bytes": 41160704
+  },
+  "tools": [
+    {
+      "name": "vibemap_list_projects",
+      "description": "List all VibeMap projects for the authenticated user. Returns project IDs, names, descriptions, and status.",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_create_project",
+      "description": "Create a new VibeMap project. Use this when starting from an existing codebase — create the project first, then call vibemap_analyze_codebase with the returned project ID."
+    },
+    {
+      "name": "vibemap_get_project_context",
+      "description": "Retrieve the full context of a VibeMap project including features, user stories, personas, pages, and database schema. Use this before building a feature to understand all the specs.",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_atomic_blueprint",
+      "description": "Retrieve a code-shaped atomic blueprint of a VibeMap project — relationships hydrated, Kanban metadata stripped, with synthesized interactions and entity state machines. It covers the WHOLE project…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_list_access_rules",
+      "description": "List a VibeMap project's access-control rules: table-level rules (per persona/role, with can_select/insert/update/delete and structured op_conditions predicates like \"own rows only\") and page-level…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_analytics_plan",
+      "description": "Get a VibeMap project's analytics tracking plan: the product events your code should emit, named to the Segment Spec (\"Booking Created\", \"Page Viewed\"). Each event gives its call type (track | page |…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_review_plan",
+      "description": "Get the ordered list of what stands between a VibeMap project and being ready to build — the same walkthrough the Prepare map shows the user and the same one the in-app agent's briefs come from…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_list_changesets",
+      "description": "List a VibeMap project's version-control changesets (most recent first) with a per-changeset op count. Every write you make through this server is wrapped in a changeset, so use this to see the…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_page_source",
+      "description": "Retrieve a VibeMap page's generated source code so you can pull it straight into a repo. Returns the page's own source_code plus the source_code of each of its sections. Use this to export a…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_create_persona",
+      "description": "Create a user persona in a VibeMap project. Personas are the cast of users the spec is written for — author them FIRST, then reference each persona's role (userRole) when writing user stories. Match…"
+    },
+    {
+      "name": "vibemap_create_page",
+      "description": "Create a page/screen in a VibeMap project's page inventory. Author pages after features, stories, and criteria to capture the app's screens and routes. Existing pages are visible via…"
+    },
+    {
+      "name": "vibemap_create_schema",
+      "description": "Persist a VibeMap project's database schema — tables, columns, and relationships — in one call. Author this LAST, after the rest of the spec exists, grounded on the spec (idea-first) or the…"
+    },
+    {
+      "name": "vibemap_agent",
+      "description": "Drive VibeMap's full conversational agent for one turn — the same brain as the in-app agent sidebar, entered through MCP. Give it a natural-language message (ask a question, or request a change like…"
+    },
+    {
+      "name": "vibemap_list_features",
+      "description": "List features for a VibeMap project. Supports filtering by status, priority, category, and search. Returns paginated results.",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_create_feature",
+      "description": "Create a new feature in a VibeMap project. Use this when reverse-engineering a codebase to register discovered capabilities."
+    },
+    {
+      "name": "vibemap_update_feature",
+      "description": "Update an existing feature's fields or status in VibeMap. For spec authoring only: while building a ticket, use vibemap_propose_spec_change instead, so a person reviews the change."
+    },
+    {
+      "name": "vibemap_list_user_stories",
+      "description": "List user stories for a project or feature. Filter by status, priority. Returns paginated results with full story detail.",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_create_user_story",
+      "description": "Create a new user story inside a VibeMap feature. Provide the user role, action, and expected outcome."
+    },
+    {
+      "name": "vibemap_update_user_story",
+      "description": "Update an existing user story's fields or status in VibeMap. For spec authoring only: while building a ticket, use vibemap_propose_spec_change instead, so a person reviews the change."
+    },
+    {
+      "name": "vibemap_list_acceptance_criteria",
+      "description": "List acceptance criteria for a story, feature, or project. Returns BDD-formatted criteria (Given/When/Then) with their current status. Status is read-only here: it only moves through the claim…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_create_acceptance_criterion",
+      "description": "Create a new acceptance criterion for a user story in BDD format (Given/When/Then). Use this to flesh out what 'done' means for a story before or during implementation. You can call this multiple…"
+    },
+    {
+      "name": "vibemap_update_acceptance_criterion",
+      "description": "Update the content of an acceptance criterion (Given/When/Then, description, scenario category). This tool does not change status. To work on a criterion use vibemap_claim_criterion (or…"
+    },
+    {
+      "name": "vibemap_update_kanban_status",
+      "description": "[DEPRECATED — use the typed transition tools (claim, report_progress, submit_for_review, resolve_review, block, unblock) instead. This tool will be removed in a future release.] Atomically advance or…"
+    },
+    {
+      "name": "vibemap_get_kanban_board",
+      "description": "Get a real-time kanban board view of a project grouped by status columns. Shows features with their stories nested underneath. Ideal for an IDE agent to understand what's planned, in progress, and…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_next_ready_criterion",
+      "description": "Get the next acceptance criterion to work on for the given project, plus the other ready criteria of the same story (bundle) so the whole story can be built together. When nothing can be claimed…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_claim_criterion",
+      "description": "Atomically claim an acceptance criterion for implementation. Transitions ready → in_progress. Returns 409 (race) if another agent already claimed it."
+    },
+    {
+      "name": "vibemap_report_progress",
+      "description": "Report what you are doing on a criterion you have claimed, without changing its status. This is the heartbeat the board shows live: call it at every phase change (planning, writing_test…"
+    },
+    {
+      "name": "vibemap_submit_for_review",
+      "description": "Submit completed work for review. Transitions in_progress -> in_review. Requires the commit SHA, the files you changed and the named tests that prove the criterion (each test name should start with…"
+    },
+    {
+      "name": "vibemap_resolve_review",
+      "description": "Resolve a criterion in review. Transitions in_review → passed | failed. NOTE: agents (env_token:agent) cannot self-resolve their own work — this tool requires a CI-scoped token (env_token:ci) or a…"
+    },
+    {
+      "name": "vibemap_block_criterion",
+      "description": "Mark a criterion as blocked. Transitions any-active-status → blocked. Use this when external dependency or an environmental issue prevents progress. For an unclear spec, prefer vibemap_ask_user…"
+    },
+    {
+      "name": "vibemap_unblock_criterion",
+      "description": "Unblock a criterion. Transitions blocked → prior_status (recorded when block was set; defaults to ready)."
+    },
+    {
+      "name": "vibemap_list_kanban_events",
+      "description": "List kanban transition events for a project, newest first. Use since to fetch only events after a timestamp (for reconnect-backfill).",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_claim_story",
+      "description": "Claim every claimable acceptance criterion of one story in a single call, so the whole story is built together. The response lists what was claimed, what was skipped and why, and a context pack for…"
+    },
+    {
+      "name": "vibemap_get_criterion_context",
+      "description": "Get everything needed to build one acceptance criterion, in a few thousand tokens: the criterion, its story and feature, the pages and interactions it touches, the data entities, access rules…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_execution_plan",
+      "description": "Get the build order for a project: acceptance criteria grouped by sprint in dependency order, each with its state (ready, blocked, passed, and so on). Use it once at the start of a build session to…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_rework_criterion",
+      "description": "Send a criterion that failed review back to ready so you can build it again. Only the agent that built it can do this. The failing review's feedback (the failed test names and notes) is attached to…"
+    },
+    {
+      "name": "vibemap_get_criterion_evidence",
+      "description": "Get the submission history of a criterion: every attempt with the files changed, the named tests and the verdict, newest first. Use it after a failure to see which tests failed.",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_ask_user",
+      "description": "Ask the project's owner a question when the spec is unclear. This blocks the criterion (category spec_unclear) and shows the question on the board, with your suggested options if you give any. Keep…"
+    },
+    {
+      "name": "vibemap_get_answers",
+      "description": "Collect the answers to questions you asked with vibemap_ask_user. Returns each answer for the criterion, and waiting: true while a question is still open. Pass since (ISO timestamp, for example the…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_spec_delta",
+      "description": "See what changed in the spec since a sequence number (the spec_seq in your context pack), and which criteria that affects. requires_rebuild lists affected criteria that are already in progress, in…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_release_work_list",
+      "description": "Get a release's work list grouped as new, modified and removed. Each item has its material field changes, the commit it was last built at and its code paths. For removed items the code paths are the…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_get_release_diff",
+      "description": "Get the raw diff of a release against its baseline: every listed item with its baseline row and the material field changes. Use vibemap_get_release_work_list for the actionable version. Needs a plan…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_propose_spec_change",
+      "description": "Propose a change to the spec when the code has to differ from it (for example a field the spec missed). This stages the proposal; it does NOT edit the spec. The review screen for staged proposals is…"
+    },
+    {
+      "name": "vibemap_scan_codebase",
+      "description": "Scan a local directory and return a formatted tree view plus file statistics. Use this to explore and understand an existing codebase before syncing to VibeMap.",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_analyze_codebase",
+      "description": "Scan a local codebase and submit it to VibeMap for AI-powered reverse engineering. The server-side generation persists FEATURES from the code digest. It does NOT persist user stories or acceptance…"
+    },
+    {
+      "name": "vibemap_submit_code_map",
+      "description": "Submit a structural code map of the user's codebase to VibeMap (rendered on the project's Code page). Build it yourself from your codebase access: one node per meaningful unit (page/route, API…"
+    },
+    {
+      "name": "vibemap_get_code_map",
+      "description": "Fetch the project's current code map (status draft|confirmed, nodes/edges, sync anchor incl. any drift report). Use before re-submitting to preserve the user's hidden-node curation where possible.",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_sync_changes",
+      "description": "Report codebase changes since the last sync so VibeMap can flag spec drift. Workflow: 1) call vibemap_get_code_map and read anchor.commitSha; 2) run git diff --name-only ..HEAD (plus untracked files…"
+    },
+    {
+      "name": "vibemap_extract_repo_facts",
+      "description": "Read the repository on this machine and return its structural facts: database tables and their row-level security policies (from SQL migrations or a Prisma schema), Next.js routes, and clusters of…",
+      "readOnly": true
+    },
+    {
+      "name": "vibemap_import_facts",
+      "description": "Import this repository's structure into a VibeMap project. Extracts the facts locally, then sends only the facts: table, column, foreign-key, policy and route definitions with their file paths. File…"
+    },
+    {
+      "name": "vibemap_import_semantic",
+      "description": "Send the features, user stories and acceptance criteria you wrote for an imported repository. One feature per cluster (clusterId from vibemap_extract_repo_facts); every feature, story and criterion…"
+    },
+    {
+      "name": "vibemap_finalize_import",
+      "description": "Finish an import. Every imported acceptance criterion becomes passed (unverified: no test has confirmed it yet), the result is locked as release MVP1, and MVP2 opens for new work. Criteria VibeMap…"
+    },
+    {
+      "name": "vibemap_resync",
+      "description": "Bring an imported project up to date with the repository at its current commit. Extracts the facts locally and sends only the facts, so VibeMap applies the structural changes since the last import…"
+    },
+    {
+      "name": "vibemap_resolve_drift",
+      "description": "Clear reported code drift once it is handled: after you updated the affected specs, or decided they need no change. Name the files, code map units (nodeIds) or criteria (criterionIds) to clear. The…"
+    },
+    {
+      "name": "vibemap_resolve_code_drift_proposal",
+      "description": "Apply or dismiss one staged code-drift proposal. Applying it on a passed criterion marks the criterion as possibly stale so it gets re-verified; dismissing it keeps the spec as it is. Either way the…"
+    },
+    {
+      "name": "vibemap_get_generation_status",
+      "description": "Poll the status of a VibeMap AI generation task (e.g., reverse engineering or spec generation). Use the sessionId returned by vibemap_analyze_codebase.",
+      "readOnly": true
+    }
+  ]
+}

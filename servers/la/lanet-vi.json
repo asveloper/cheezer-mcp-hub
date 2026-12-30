@@ -1,0 +1,12 @@
+{
+  "name": "LaNet-vi",
+  "description": "Draw a network of up to 2,000 points and see which of them form its tightly linked core.",
+  "publisher": "University of Buenos Aires",
+  "website": "https://lanet-vi.fi.uba.ar/",
+  "url": "https://lanet-vi.fi.uba.ar/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "LaNet-vi. Analyze and compare graphs, compute k-cores and visualize networks of up to 2,000 nodes as PNGs."
+}

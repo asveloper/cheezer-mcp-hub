@@ -1,0 +1,11 @@
+{
+  "name": "FlareWarden",
+  "description": "Check if a site or service like Stripe is down, and monitor your sites, cron jobs and status pages.",
+  "publisher": "FlareWarden",
+  "website": "https://flarewarden.com/",
+  "repository": "https://github.com/Flare-Warden/agent-plugins",
+  "url": "https://mcp.flarewarden.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

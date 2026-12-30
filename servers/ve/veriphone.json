@@ -1,0 +1,11 @@
+{
+  "name": "Veriphone",
+  "description": "Check whether a phone number is real and which carrier it belongs to, in 243 countries.",
+  "publisher": "Veriphone",
+  "website": "https://veriphone.io/",
+  "url": "https://mcp.veriphone.io",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Veriphone. Phone number validation and carrier lookup for 243 countries. 1,000 free lookups a month."
+}

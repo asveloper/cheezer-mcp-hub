@@ -1,0 +1,86 @@
+{
+  "name": "post-bridge by xSAVIKx",
+  "description": "Plan and publish posts on your social media accounts through post-bridge.",
+  "publisher": "xSAVIKx",
+  "repository": "https://github.com/xSAVIKx/post-bridge-mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "post_bridge_api_token",
+      "label": "post-bridge API key",
+      "hint": "At post-bridge.com, under API keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "POST_BRIDGE_API_TOKEN"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["media_upload", "media_createUploadUrl"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "xSAVIKx/post-bridge-mcp",
+      "commit": "5e0c1cc38c12ea30a242454ff03ca5003bc8989f",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["dist/post-bridge-mcp-cli.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 3051520
+  },
+  "tools": [
+    {
+      "name": "socialAccounts_list",
+      "description": "List social accounts from Post Bridge with optional filters: platform(s), username(s), and pagination."
+    },
+    {
+      "name": "socialAccounts_get",
+      "description": "Get a single social account by its numeric ID from Post Bridge."
+    },
+    {
+      "name": "posts_list",
+      "description": "Get a paginated result for posts with optional platform and status filters."
+    },
+    {
+      "name": "posts_get",
+      "description": "Get a single post by ID."
+    },
+    {
+      "name": "posts_create",
+      "description": "Create a new post. For local media files, use media_upload tool first to get media IDs, then pass them here."
+    },
+    {
+      "name": "posts_update",
+      "description": "Update an existing post. If updating a 'scheduled' post, always pass 'scheduledAt' to keep schedule."
+    },
+    {
+      "name": "posts_delete",
+      "description": "Delete a post by ID."
+    },
+    {
+      "name": "postResults_list",
+      "description": "Get a paginated result for post results with optional filters."
+    },
+    {
+      "name": "postResults_get",
+      "description": "Get a post result by ID."
+    },
+    {
+      "name": "media_delete",
+      "description": "Delete media by ID."
+    },
+    {
+      "name": "media_get",
+      "description": "Get media by ID."
+    },
+    {
+      "name": "media_list",
+      "description": "Get a paginated result for media with optional filters."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Veset Nimbus",
+  "description": "Run TV channels from the cloud and plan their shows and graphics in Veset Nimbus.",
+  "publisher": "Veset",
+  "website": "https://veset.tv/",
+  "url": "https://mcp.veset.tv/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

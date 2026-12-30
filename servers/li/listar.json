@@ -1,0 +1,11 @@
+{
+  "name": "Listar",
+  "description": "Find verified B2B emails, phone numbers and the decision makers of any company.",
+  "publisher": "Listar",
+  "website": "https://listar.fr/",
+  "repository": "https://github.com/listar-app/claude-plugin",
+  "url": "https://api.listar.fr/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

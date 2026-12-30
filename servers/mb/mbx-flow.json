@@ -1,0 +1,10 @@
+{
+  "name": "MBX Flow",
+  "description": "Social media scheduling: see your MBX Flow accounts, write drafts and schedule posts across your connected networks.",
+  "publisher": "MediaBoxEnt-Technologies",
+  "repository": "https://github.com/MediaBoxEnt-Technologies/mbx-flow-gemini-extension",
+  "url": "https://app.mbxflow.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Lightsprint",
+  "description": "Share a task board and try code changes in live previews with Lightsprint.",
+  "publisher": "Lightsprint",
+  "website": "https://lightsprint.ai/engineering",
+  "url": "https://app.lightsprint.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lightsprint. Multiplayer task board and agent sandboxes: live previews, isolated databases and verification.. project management, to-do lists, todo"
+}

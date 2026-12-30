@@ -1,0 +1,11 @@
+{
+  "name": "WhatsApp Business Tools",
+  "description": "Set up the WhatsApp numbers of your business, write message templates and send messages.",
+  "publisher": "Meta",
+  "website": "https://facebook.com/",
+  "url": "https://mcp.facebook.com/whatsapp_business_tools",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

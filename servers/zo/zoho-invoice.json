@@ -1,0 +1,11 @@
+{
+  "name": "Zoho Invoice",
+  "description": "Create and send invoices and follow payments in Zoho Invoice.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://invoice.zohomcp.com/mcp/message",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

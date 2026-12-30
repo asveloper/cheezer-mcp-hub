@@ -1,0 +1,11 @@
+{
+  "name": "inFakt",
+  "description": "Look up the invoices, costs and books of your company in Poland in inFakt.",
+  "publisher": "inFakt",
+  "website": "https://infakt.pl/",
+  "url": "https://mcp.infakt.pl/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

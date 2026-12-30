@@ -1,0 +1,11 @@
+{
+  "name": "SegmentStream",
+  "description": "Build and run your own apps, reports and workflows on your company's data in SegmentStream.",
+  "publisher": "SegmentStream",
+  "website": "https://segmentstream.com/",
+  "url": "https://mcp.segmentstream.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

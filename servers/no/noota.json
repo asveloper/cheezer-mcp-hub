@@ -1,0 +1,12 @@
+{
+  "name": "Noota",
+  "description": "Find the notes and transcripts of your meetings in Noota, hosted in Europe.",
+  "publisher": "Noota",
+  "website": "https://noota.io/",
+  "url": "https://mcp.noota.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "meeting notes, transcription"
+}

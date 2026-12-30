@@ -1,0 +1,11 @@
+{
+  "name": "Atlar",
+  "description": "Query your company's bank accounts, balances, transactions and cash forecasts in Atlar.",
+  "publisher": "Atlar",
+  "website": "https://www.atlar.com/",
+  "url": "https://mcp.atlar.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

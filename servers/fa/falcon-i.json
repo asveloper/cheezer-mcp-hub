@@ -1,0 +1,10 @@
+{
+  "name": "Falcon-i",
+  "description": "See reports on the cars and trucks of your fleet in Pakistan in Falcon-i. It only reads.",
+  "publisher": "Falcon-i",
+  "website": "https://falconitracking.com/",
+  "url": "https://mcp.falconitracking.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

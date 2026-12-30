@@ -1,0 +1,12 @@
+{
+  "name": "authorized.by",
+  "description": "Check whether an online shop is an official dealer of a brand on authorized.by.",
+  "publisher": "authorized.by",
+  "website": "https://www.authorized.by/",
+  "url": "https://app.authorized.by/api/public/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Authorized Shop Finder. Search brands, find authorized retailers and verify a shop's authorization on authorized.by. e-commerce, ecommerce, online store"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ClearPath TMS",
+  "description": "Plan the transport of vehicles and follow the loads in ClearPath TMS, made for car carriers.",
+  "publisher": "ClearPath TMS",
+  "website": "https://clearpathtms.com/",
+  "url": "https://mcp.clearpathtms.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

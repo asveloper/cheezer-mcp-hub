@@ -1,0 +1,13 @@
+{
+  "name": "Nursing Home Database",
+  "description": "Look up U.S. nursing homes: who owns them, ratings, staff and what changed over time.",
+  "publisher": "Nursing Home Database",
+  "website": "https://nursinghomedatabase.com/",
+  "repository": "https://github.com/jmtroller/nhd-mcp-public-documentation",
+  "url": "https://mcp.nursinghomedatabase.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nursing Home Database. MCP server for US nursing facility search and ownership lookup (NursingHomeDatabase)."
+}

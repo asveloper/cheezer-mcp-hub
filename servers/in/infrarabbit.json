@@ -1,0 +1,11 @@
+{
+  "name": "InfraRabbit",
+  "description": "Compare the list prices of cloud servers, graphics cards and AI models, old prices too.",
+  "publisher": "InfraRabbit",
+  "website": "https://infrarabbit.com/",
+  "url": "https://infrarabbit.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "InfraRabbit. Published list prices of compute (VPS, GPU hours, LLM tokens, media), archived daily. Read-only."
+}

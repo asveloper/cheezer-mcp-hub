@@ -1,0 +1,11 @@
+{
+  "name": "Substrate",
+  "description": "Keep a shared memory that cites its sources and can be edited.",
+  "publisher": "Substrate-memory",
+  "website": "https://trysubstrate.co/",
+  "repository": "https://github.com/Substrate-memory/Substrate-memory-plugins",
+  "url": "https://app.trysubstrate.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

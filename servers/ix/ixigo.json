@@ -1,0 +1,12 @@
+{
+  "name": "ixigo",
+  "description": "Search flights, hotels and airport cabs on the Indian travel site ixigo, and follow a flight.",
+  "publisher": "ixigo",
+  "website": "https://www.ixigo.com/",
+  "url": "https://api.ixigo.com/bridgeai/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "travel, booking, trips"
+}

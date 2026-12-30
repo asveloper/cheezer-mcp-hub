@@ -1,0 +1,11 @@
+{
+  "name": "ResearchHub",
+  "description": "Find open calls for research funding or draft your own call for proposals on ResearchHub.",
+  "publisher": "ResearchHub",
+  "website": "https://researchhub.com/",
+  "url": "https://mcp.researchhub.com/v1/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Webz News Segmentation",
+  "description": "Count news coverage of a topic by country, source or date in Webz.io's data.",
+  "publisher": "Webhose",
+  "repository": "https://github.com/Webhose/webz-news-search",
+  "url": "https://seg-news-mcp.webz.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Kortex",
+  "description": "Read, write and delete notebooks in NotebookLM and save answers from chats with the extension Kortex.",
+  "publisher": "Kortex",
+  "website": "https://kortex-notebooklm.com/",
+  "url": "https://mcp.kortex-notebooklm.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

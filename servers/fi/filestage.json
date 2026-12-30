@@ -1,0 +1,12 @@
+{
+  "name": "Filestage",
+  "description": "Check reviews and feedback and set up approvals for files in Filestage.",
+  "publisher": "Filestage",
+  "website": "https://filestage.io/",
+  "url": "https://api.filestage.io/integrations/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Filestage. Online proofing and approvals: check review status, feedback, and set up approvals in Filestage."
+}

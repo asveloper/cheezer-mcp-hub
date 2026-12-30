@@ -1,0 +1,10 @@
+{
+  "name": "PayNext",
+  "description": "Look up the payments, customers and subscriptions of your app or website in PayNext.",
+  "publisher": "PayNext",
+  "website": "https://paynext.com/",
+  "url": "https://mcp.paynext.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

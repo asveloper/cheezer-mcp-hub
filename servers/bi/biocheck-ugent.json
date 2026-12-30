@@ -1,0 +1,10 @@
+{
+  "name": "Biocheck.UGent",
+  "description": "See how well a farm keeps animal diseases out, with the checks of Biocheck.UGent from Belgium.",
+  "publisher": "Ghent University",
+  "website": "https://biocheckgent.com/",
+  "url": "https://mcp.biocheckgent.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

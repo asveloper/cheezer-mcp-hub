@@ -1,0 +1,11 @@
+{
+  "name": "Pleo",
+  "description": "See your company's card spending, receipts and invoices in Pleo.",
+  "publisher": "Pleo",
+  "website": "https://pleo.io/",
+  "url": "https://mcp.pleo.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,10 @@
+{
+  "name": "FranCloud",
+  "description": "Find out which franchise chains need what you sell and who decides there, in FranCloud.",
+  "publisher": "FranCloud",
+  "website": "https://francloud.com/",
+  "url": "https://mcp.francloud.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

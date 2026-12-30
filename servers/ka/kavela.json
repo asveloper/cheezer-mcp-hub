@@ -1,0 +1,11 @@
+{
+  "name": "Kavela",
+  "description": "Build and host live web apps from your AI: auth, database, agents, schedules, payments, WhatsApp.",
+  "publisher": "Kavela",
+  "website": "https://kavela.ai/",
+  "repository": "https://github.com/KavelaAI/kavela-mcp",
+  "url": "https://mcp.kavela.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

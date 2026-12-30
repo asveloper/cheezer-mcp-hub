@@ -1,0 +1,12 @@
+{
+  "name": "PyjamaHR",
+  "description": "Look up candidates, open jobs, interviews and reports in PyjamaHR. It only reads.",
+  "publisher": "PyjamaHR",
+  "website": "https://pyjamahr.com/",
+  "url": "https://mcp.pyjamahr.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "recruiting, hiring, careers"
+}

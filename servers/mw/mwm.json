@@ -1,0 +1,11 @@
+{
+  "name": "MWM",
+  "description": "Look after the iPhone and Android apps you publish with MWM.",
+  "publisher": "MWM",
+  "website": "https://mwm.ai/",
+  "url": "https://mcp.mwm.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

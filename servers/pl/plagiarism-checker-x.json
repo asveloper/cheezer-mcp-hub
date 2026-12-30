@@ -1,0 +1,11 @@
+{
+  "name": "Plagiarism Checker X",
+  "description": "Check text for plagiarism and AI-generated writing with your Plagiarism Checker X account.",
+  "publisher": "Plagiarism Checker X",
+  "website": "https://plagiarismcheckerx.com/",
+  "repository": "https://github.com/plagiarismcheckerx/mcp",
+  "url": "https://api.plagiarismcheckerx.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 1
+}

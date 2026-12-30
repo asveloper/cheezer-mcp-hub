@@ -1,0 +1,11 @@
+{
+  "name": "Status Is Down",
+  "description": "See whether an online service is down, where and since when.",
+  "publisher": "Status Is Down",
+  "website": "https://statusisdown.com/",
+  "url": "https://statusisdown.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Status Is Down. Read-only outage intelligence: live service status, report history, geography and spikes"
+}

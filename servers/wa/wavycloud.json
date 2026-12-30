@@ -1,0 +1,11 @@
+{
+  "name": "WavyCloud",
+  "description": "Ask about your shop and your ads at Amazon with WavyCloud. It only reads.",
+  "publisher": "WavyCloud",
+  "website": "https://wavycloud.com/",
+  "url": "https://mcp.wavycloud.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

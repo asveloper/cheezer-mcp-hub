@@ -1,0 +1,11 @@
+{
+  "name": "Domotz",
+  "description": "See the networks and devices you watch with Domotz and what is wrong with them.",
+  "publisher": "Domotz",
+  "website": "https://domotz.com/",
+  "url": "https://mcp.domotz.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

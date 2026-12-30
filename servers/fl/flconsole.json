@@ -1,0 +1,12 @@
+{
+  "name": "flconsole",
+  "description": "Search new jobs on Upwork and get an alert on Telegram within a minute. Free.",
+  "publisher": "flconsole",
+  "website": "https://flconsole.com/",
+  "repository": "https://github.com/droopboop/flconsole-upwork-mcp",
+  "url": "https://mcp.lite.flconsole.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "flconsole — Upwork jobs. Free hosted MCP server: new Upwork jobs for your agent and Telegram alerts within a minute."
+}

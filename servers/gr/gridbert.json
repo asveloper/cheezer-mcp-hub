@@ -1,0 +1,11 @@
+{
+  "name": "Gridbert",
+  "description": "Look up electricity tariffs, grid fees and subsidies in Austria and check a power bill with Gridbert.",
+  "publisher": "Gridbert",
+  "website": "https://www.gridbert.at/",
+  "url": "https://mcp.gridbert.at/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Gridbert. Austrian energy data: 119 electricity tariffs daily, grid fees, subsidies, bill analysis."
+}

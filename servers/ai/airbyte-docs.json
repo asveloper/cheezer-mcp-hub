@@ -1,0 +1,11 @@
+{
+  "name": "Airbyte Docs",
+  "description": "Search the documentation of the data pipeline tool Airbyte.",
+  "publisher": "Airbyte",
+  "website": "https://docs.airbyte.com/",
+  "url": "https://airbyte.mcp.kapa.ai",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

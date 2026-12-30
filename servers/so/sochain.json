@@ -1,0 +1,23 @@
+{
+  "name": "SoChain",
+  "description": "Look up balances, transactions, blocks and fees of Bitcoin, Litecoin, Dogecoin and Zcash.",
+  "publisher": "SoChain",
+  "website": "https://sochain.com/agents",
+  "url": "https://sochain.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SoChain API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SoChain. Live Bitcoin, Litecoin, Dogecoin and Zcash data: balances, transactions, blocks, fees, prices."
+}

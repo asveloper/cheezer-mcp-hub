@@ -1,0 +1,13 @@
+{
+  "name": "ByteAsk",
+  "description": "Look up chip datasheets and rules for programming small devices, with the exact page.",
+  "publisher": "ByteAsk",
+  "website": "https://docs.byteask.ai/embedded",
+  "repository": "https://github.com/ByteAsk/ByteAsk-Embedded-MCP",
+  "url": "https://mcp.byteask.ai/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Page-cited retrieval for embedded docs, datasheets, MISRA, CMSIS, and RTOS references."
+}

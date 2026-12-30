@@ -1,0 +1,11 @@
+{
+  "name": "Trader.AI",
+  "description": "Turn trading ideas into exact strategies and backtest them on real MT5 data in your AI chat.",
+  "publisher": "Trader.AI",
+  "website": "https://trader.ai/",
+  "repository": "https://github.com/traderai-official/skills",
+  "url": "https://trader.ai/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 4
+}

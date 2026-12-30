@@ -1,0 +1,22 @@
+{
+  "name": "INITE Brain",
+  "description": "Long-term memory: a bitemporal knowledge graph with cited answers.",
+  "publisher": "inite-ai",
+  "website": "https://brain.inite.ai/",
+  "repository": "https://github.com/inite-ai/inite-brain-service",
+  "url": "https://brain.inite.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "brain_api_key",
+      "label": "Brain API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 46
+}

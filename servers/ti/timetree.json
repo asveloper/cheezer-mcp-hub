@@ -1,0 +1,11 @@
+{
+  "name": "TimeTree",
+  "description": "Look up and add events in the calendars you share with family and friends in TimeTree.",
+  "publisher": "TimeTree",
+  "website": "https://timetreeapp.com/",
+  "url": "https://mcp.timetreeapp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

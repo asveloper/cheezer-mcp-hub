@@ -1,0 +1,11 @@
+{
+  "name": "Checklane",
+  "description": "Follow your GitHub Actions runs on the machines of Checklane, clear caches and see the costs.",
+  "publisher": "Checklane",
+  "website": "https://checklane.sh/",
+  "url": "https://mcp.checklane.sh/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Checklane. Read GitHub Actions runs, failed step logs and per-step CPU and memory on Checklane."
+}

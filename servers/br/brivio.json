@@ -1,0 +1,10 @@
+{
+  "name": "Brivio",
+  "description": "Look up invoices, costs and papers of firms in Romania in Brivio, made for accountants.",
+  "publisher": "Brivio",
+  "website": "https://brivio.ro/",
+  "url": "https://mcp.brivio.ro/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

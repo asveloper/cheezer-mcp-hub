@@ -1,0 +1,98 @@
+{
+  "name": "Flightradar24",
+  "description": "Where planes are now and where they were: live positions, past flights, tracks, airports and airlines.",
+  "publisher": "Flightradar24",
+  "website": "https://www.flightradar24.com/",
+  "repository": "https://github.com/Flightradar24/fr24api-mcp",
+  "category": "travel",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "fr24_api_key",
+      "label": "Flightradar24 API token",
+      "hint": "At fr24api.flightradar24.com, under Key management.",
+      "secret": true,
+      "in": "env",
+      "variable": "FR24_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 6,
+  "stars": 33,
+  "searchText": "travel, booking, trips",
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@flightradar24/fr24api-mcp",
+      "version": "1.0.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-fr24api-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25792512
+  },
+  "tools": [
+    {
+      "name": "get_live_flights_positions_light",
+      "description": "Returns real-time aircraft flight movement information including latitude, longitude, speed, and altitude. IMPORTANT: At least one search parameter (other than limit) must be provided and non-empty…"
+    },
+    {
+      "name": "get_live_flights_positions_full",
+      "description": "Returns real-time aircraft flight movement information including latitude, longitude, speed, and altitude alongside key flight and aircraft information such as origin, destination, callsign…"
+    },
+    {
+      "name": "get_live_flights_count",
+      "description": "Returns the count of real-time aircraft flights matching the specified criteria. IMPORTANT: At least one search parameter (other than limit) must be provided and non-empty. Choose from: bounds…"
+    },
+    {
+      "name": "get_historic_flights_positions_full",
+      "description": "Returns historical aircraft flight movement information including latitude, longitude, speed, and altitude alongside key flight and aircraft information such as origin, destination, callsign…"
+    },
+    {
+      "name": "get_historic_flights_positions_light",
+      "description": "Returns historical aircraft flight movement information including latitude, longitude, speed and altitude. FR24 API provides access to historical flight data, dating back to May 11, 2016, depending…"
+    },
+    {
+      "name": "get_historic_flights_count",
+      "description": "Returns number of historical aircraft flight positions. IMPORTANT: Timestamp is required, and at least one additional search parameter (other than limit) must be provided and non-empty."
+    },
+    {
+      "name": "get_flight_summary_full",
+      "description": "Returns comprehensive timings and locations of aircraft takeoffs and landings, including detailed flight, aircraft, and operator information. Both real-time and extensive historical data are…"
+    },
+    {
+      "name": "get_flight_summary_light",
+      "description": "Returns key timings and locations of aircraft takeoffs and landings alongside all primary flight, aircraft, and operator information. Both real-time and historical data are available. Data is…"
+    },
+    {
+      "name": "get_flight_summary_count",
+      "description": "Returns the number of flights for a given flight summary query. IMPORTANT: flight_datetime_from and flight_datetime_to are required, and at least one additional search parameter should be provided."
+    },
+    {
+      "name": "get_flight_tracks",
+      "description": "Returns positional tracks of a specific flight. REQUIRED: flight_id must be provided and non-empty."
+    },
+    {
+      "name": "get_airline_info",
+      "description": "Returns airline name, ICAO and IATA codes. REQUIRED: icao code must be provided and non-empty."
+    },
+    {
+      "name": "get_airport_info_light",
+      "description": "Returns airport name, ICAO and IATA codes. REQUIRED: code must be provided and non-empty."
+    },
+    {
+      "name": "get_airport_info_full",
+      "description": "Returns detailed airport information: full name, ICAO and IATA codes, localization, elevation, country, city, state, timezone details. REQUIRED: code must be provided and non-empty."
+    },
+    {
+      "name": "get_historic_flight_events_full",
+      "description": "Returns selected historical flight events (gate_departure, takeoff, cruising, airspace_transition, resuming_flightplan, descent, landed, gate_arrival), with detailed information, sorted by…"
+    },
+    {
+      "name": "get_historic_flight_events_light",
+      "description": "Returns selected historical flight events (gate_departure, takeoff, cruising, airspace_transition, resuming_flightplan, descent, landed, gate_arrival), sorted by event_timestamp and grouped by…"
+    }
+  ]
+}

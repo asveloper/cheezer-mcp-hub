@@ -1,0 +1,11 @@
+{
+  "name": "GetResponse",
+  "description": "Manage contacts, newsletters and campaigns in GetResponse and see their results.",
+  "publisher": "GetResponse",
+  "website": "https://getresponse.com/",
+  "url": "https://mcp.getresponse.com/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

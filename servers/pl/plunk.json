@@ -1,0 +1,11 @@
+{
+  "name": "Plunk",
+  "description": "Send emails, manage contacts and write campaigns in Plunk.",
+  "publisher": "Plunk",
+  "website": "https://useplunk.com/",
+  "url": "https://mcp.useplunk.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

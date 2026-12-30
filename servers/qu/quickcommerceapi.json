@@ -1,0 +1,21 @@
+{
+  "name": "QuickCommerceAPI",
+  "description": "Compare prices, stock and delivery times of shopping apps in India and the UAE.",
+  "publisher": "QuickCommerceAPI",
+  "website": "https://quickcommerceapi.com/",
+  "url": "https://api.quickcommerceapi.com/mcp",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "QuickCommerceAPI key",
+      "hint": "Made in your account at quickcommerceapi.com, with 100 free credits.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Fudge",
+  "description": "Build websites that look designed, not generated. Fudge gives AI real websites to study.",
+  "publisher": "scroobius-pip",
+  "website": "https://design.withfudge.com/",
+  "repository": "https://github.com/scroobius-pip/fudge-mcp",
+  "url": "https://api.withfudge.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

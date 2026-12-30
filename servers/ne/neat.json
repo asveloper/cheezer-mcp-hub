@@ -1,0 +1,10 @@
+{
+  "name": "Neat",
+  "description": "See your bills and past payments in Neat and look after your accounts, from Chile.",
+  "publisher": "Neat",
+  "website": "https://neatpagos.com/",
+  "url": "https://mcp.neatpagos.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

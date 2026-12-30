@@ -1,0 +1,12 @@
+{
+  "name": "FAIR Appraisers",
+  "description": "Find appraisers of art and antiques in the U.S. by city, specialty and purpose.",
+  "publisher": "FAIR",
+  "website": "https://fairappraisers.org/",
+  "repository": "https://github.com/Appraisily/fair-appraisers-mcp",
+  "url": "https://mcp.fairappraisers.org/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FAIR Appraisers. Search a free public directory of US appraisers by city, state, specialty and intended use."
+}

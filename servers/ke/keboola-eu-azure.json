@@ -1,0 +1,12 @@
+{
+  "name": "Keboola EU (Azure)",
+  "description": "Work with the tables and SQL queries of your project in Keboola, at connection.north-europe.azure.keboola.com.",
+  "publisher": "Keboola",
+  "website": "https://www.keboola.com/",
+  "repository": "https://github.com/keboola/mcp-server",
+  "url": "https://mcp.north-europe.azure.keboola.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

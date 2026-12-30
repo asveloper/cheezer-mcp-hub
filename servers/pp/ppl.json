@@ -1,0 +1,10 @@
+{
+  "name": "PPL",
+  "description": "Make AI series and videos with your own characters on PPL (ppl.xyz).",
+  "publisher": "pplxyz",
+  "repository": "https://github.com/pplxyz/ppl-mcp",
+  "url": "https://api.ppl.xyz/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

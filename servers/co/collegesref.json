@@ -1,0 +1,11 @@
+{
+  "name": "CollegesRef",
+  "description": "Compare what U.S. colleges cost and which grants there are, with figures from the government.",
+  "publisher": "CollegesRef",
+  "website": "https://www.collegesref.com/",
+  "url": "https://www.collegesref.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CollegesRef. College search, costs, scholarships and planning for U.S. students and parents, from federal data."
+}

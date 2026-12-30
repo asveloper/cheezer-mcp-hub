@@ -1,0 +1,12 @@
+{
+  "name": "Vercel",
+  "description": "Look into deployments, logs, projects and domains on Vercel and search its docs.",
+  "publisher": "Vercel",
+  "website": "https://vercel.com/",
+  "url": "https://mcp.vercel.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "An MCP server for Vercel"
+}

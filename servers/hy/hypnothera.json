@@ -1,0 +1,11 @@
+{
+  "name": "Hypnothera",
+  "description": "Personalized hypnosis sessions and multi-day journeys, a free session library, and audio rendering.",
+  "publisher": "La-Salida",
+  "website": "https://hypnothera.ai/",
+  "repository": "https://github.com/La-Salida/hypnothera-skill",
+  "url": "https://hypnothera.ai/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

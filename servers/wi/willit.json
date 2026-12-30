@@ -1,0 +1,11 @@
+{
+  "name": "Willit",
+  "description": "Find farms, farmers' markets and seasonal food near you, with stock in Finland.",
+  "publisher": "Willit",
+  "website": "https://willit.fi/avustajalla?locale=en#connect-assistant",
+  "url": "https://willit.fi/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Willit – Local food worldwide. Find nearby farms, farmers’ markets, fish and seasonal food worldwide. Check stock in Finland."
+}

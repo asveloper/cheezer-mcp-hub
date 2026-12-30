@@ -1,0 +1,11 @@
+{
+  "name": "Airport Pickups London",
+  "description": "Get a price for a ride to or from an airport in London, book it and see where the driver is.",
+  "publisher": "Airport Pickups London",
+  "website": "https://ai.airport-pickups-london.com/",
+  "url": "https://mcp.airport-pickups-london.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Airport Pickups London. Quote, book, track and see live cars near UK airports. Fixed prices; no signup to start."
+}

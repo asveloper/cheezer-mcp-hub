@@ -1,0 +1,10 @@
+{
+  "name": "Metasell AI",
+  "description": "Read-only access to your Metasell sales data: calls and call scores, CRM leads, contacts and tasks, manager performance and daily summaries.",
+  "publisher": "Usmon-Muxammad",
+  "repository": "https://github.com/Usmon-Muxammad/metasell-ai-gemini",
+  "url": "https://mcp.metasell.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Veranta",
+  "description": "See markets and rates of perpetual futures and your own positions at Veranta. It only reads.",
+  "publisher": "Veranta",
+  "website": "https://veranta.xyz/",
+  "url": "https://mcp.veranta.xyz/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

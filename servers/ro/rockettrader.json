@@ -1,0 +1,10 @@
+{
+  "name": "RocketTrader",
+  "description": "Look up your data in RocketTrader, a trading platform from Brazil. It only reads.",
+  "publisher": "RocketTrader",
+  "website": "https://rockettrader.com.br/",
+  "url": "https://mcp.rockettrader.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "FinLab",
+  "description": "Look up figures on shares in Taiwan and test how a trading plan would have done, with FinLab.",
+  "publisher": "FinLab",
+  "website": "https://finlab.finance/",
+  "repository": "https://github.com/koreal6803/finlab-ai",
+  "url": "https://mcp.finlab.finance/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Quantitative trading toolkit with 900+ data columns, backtesting, and 60+ strategy examples."
+}

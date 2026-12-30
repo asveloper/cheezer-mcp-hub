@@ -1,0 +1,24 @@
+{
+  "name": "InspectMind",
+  "description": "Have building plans checked for mistakes and for breaks of the building code.",
+  "publisher": "InspectMind",
+  "website": "https://www.inspectmind.ai/developers",
+  "url": "https://api.inspectmind.ai/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "InspectMind API key",
+      "hint": "Token:. Create a key at checker.inspectmind.ai/developers.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "InspectMind. AI plan review for construction drawings: submit plan sets, get code, spec and drawing findings."
+}

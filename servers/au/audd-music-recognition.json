@@ -1,0 +1,11 @@
+{
+  "name": "AudD Music Recognition",
+  "description": "Identify songs and monitor audio streams with AudD.",
+  "publisher": "AudDMusic",
+  "website": "https://docs.audd.io/",
+  "repository": "https://github.com/AudDMusic/audd-agent-plugin",
+  "url": "https://mcp.audd.io",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

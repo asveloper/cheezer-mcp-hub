@@ -1,0 +1,10 @@
+{
+  "name": "Revoria",
+  "description": "Publish and schedule social media posts and manage your Revoria account.",
+  "publisher": "christianobtf",
+  "repository": "https://github.com/christianobtf/revoria-connectors",
+  "url": "https://app.revoria.cloud/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

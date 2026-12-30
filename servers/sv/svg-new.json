@@ -1,0 +1,11 @@
+{
+  "name": "SVG.new",
+  "description": "Convert PNG, JPG and WebP to SVG. Recolor an SVG, reduce its colors or remove its background.",
+  "publisher": "SVG.new",
+  "website": "https://svg.new/",
+  "repository": "https://github.com/svgnew/mcp",
+  "url": "https://svg.new/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 1
+}

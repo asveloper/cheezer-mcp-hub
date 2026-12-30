@@ -1,0 +1,24 @@
+{
+  "name": "Edge Network",
+  "description": "Deploy and manage websites, servers, storage and DNS on Edge Network.",
+  "publisher": "Edge",
+  "website": "https://edge.network/",
+  "url": "https://edge.network/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Edge Network code",
+      "hint": "From the Edge console. Without it the tools are listed but do not run.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Edge Network. Deploy and manage Edge Network cloud: sites, VMs, storage, DNS, Shield, Assist. Agent self-signup."
+}

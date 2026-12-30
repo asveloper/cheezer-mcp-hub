@@ -1,0 +1,11 @@
+{
+  "name": "Firma API",
+  "description": "Send, track and manage e-signature requests, templates and webhooks with the Firma API.",
+  "publisher": "Firma-esign",
+  "website": "https://docs.firma.dev/",
+  "repository": "https://github.com/Firma-esign/firma-mcp",
+  "url": "https://mcp.firma.dev/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CORBIT",
+  "description": "Send text messages and one-time codes to phones in Saudi Arabia with CORBIT.",
+  "publisher": "CORBIT",
+  "website": "https://corbit.sa/",
+  "url": "https://mcp.corbit.sa/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

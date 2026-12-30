@@ -1,0 +1,12 @@
+{
+  "name": "TruthScan",
+  "description": "Check whether a picture is real or was made by AI.",
+  "publisher": "TruthScan",
+  "website": "https://truthscan.com/",
+  "url": "https://truthscan.com/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TruthScan. Detect whether an image is AI-generated or real, with an AI-probability score and confidence."
+}

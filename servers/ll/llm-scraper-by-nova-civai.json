@@ -1,0 +1,11 @@
+{
+  "name": "LLM Scraper by Nova (CIVAI)",
+  "description": "Scrape websites by following links and extract structured data from natural language instructions.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-llm-scraper-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-llm-scraper",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

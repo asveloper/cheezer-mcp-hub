@@ -1,0 +1,11 @@
+{
+  "name": "Truvo Insurance",
+  "description": "Get real car, home, renters, and pet insurance quotes from 100+ carriers.",
+  "publisher": "Truvo",
+  "website": "https://www.truvo.com/ai",
+  "repository": "https://github.com/truvo/toolkit",
+  "url": "https://api.truvo.com/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

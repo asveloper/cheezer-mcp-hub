@@ -1,0 +1,12 @@
+{
+  "name": "Zoho Payroll",
+  "description": "Look up and manage pay runs, salaries and employees in Zoho Payroll.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://payroll.zohomcp.com/mcp/message",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "HR, human resources"
+}

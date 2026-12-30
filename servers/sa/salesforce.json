@@ -1,0 +1,11 @@
+{
+  "name": "Salesforce",
+  "description": "Search, create, update and delete records in Salesforce. An admin makes an External Client App for it.",
+  "publisher": "Salesforce",
+  "website": "https://www.salesforce.com/",
+  "url": "https://api.salesforce.com/platform/mcp/v1/platform/sobject-all",
+  "category": "sales",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Knowable",
+  "description": "Look up what your company agreed to in its signed contracts, in Knowable.",
+  "publisher": "Knowable",
+  "website": "https://knowable.com/",
+  "url": "https://mcp.knowable.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

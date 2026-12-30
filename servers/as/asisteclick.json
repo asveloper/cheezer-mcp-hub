@@ -1,0 +1,10 @@
+{
+  "name": "AsisteClick",
+  "description": "Work with messages of customers from WhatsApp, Instagram and email in AsisteClick.",
+  "publisher": "AsisteClick",
+  "website": "https://asisteclick.com/",
+  "url": "https://mcp.asisteclick.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "NinjaOne",
+  "description": "Look after devices, alerts, tickets and knowledge articles in NinjaOne.",
+  "publisher": "NinjaOne",
+  "website": "https://www.ninjaone.com/",
+  "url": "https://app.ninjarmm.com/api/v2/mcp",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 4
+}

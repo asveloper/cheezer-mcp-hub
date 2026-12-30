@@ -1,0 +1,11 @@
+{
+  "name": "ScrapeCreators",
+  "description": "Get public data from TikTok, Instagram, YouTube, Facebook and X with ScrapeCreators.",
+  "publisher": "ScrapeCreators",
+  "website": "https://scrapecreators.com/",
+  "url": "https://api.scrapecreators.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

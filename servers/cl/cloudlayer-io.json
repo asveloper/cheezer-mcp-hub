@@ -1,0 +1,10 @@
+{
+  "name": "cloudlayer.io",
+  "description": "Make PDFs and pictures from your templates with cloudlayer.io.",
+  "publisher": "cloudlayer.io",
+  "website": "https://cloudlayer.io/",
+  "url": "https://mcp.cloudlayer.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

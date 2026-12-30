@@ -1,0 +1,11 @@
+{
+  "name": "Synthesia",
+  "description": "Make videos in which an avatar speaks your text, with Synthesia.",
+  "publisher": "Synthesia",
+  "website": "https://synthesia.io/",
+  "url": "https://mcp.synthesia.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

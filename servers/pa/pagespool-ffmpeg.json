@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Ffmpeg",
+  "description": "Hosted FFmpeg: edit videos (cut pauses, add captions, make vertical), convert video and audio.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/ffmpeg/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 2
+}

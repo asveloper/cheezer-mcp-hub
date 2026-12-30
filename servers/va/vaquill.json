@@ -1,0 +1,13 @@
+{
+  "name": "Vaquill",
+  "description": "Search laws, regulations and court decisions of the U.S. and India in Vaquill.",
+  "publisher": "Vaquill AI",
+  "website": "https://vaquill.ai/",
+  "repository": "https://github.com/Vaquill-AI/vaquill-mcp",
+  "url": "https://mcp.vaquill.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Vaquill AI Legal Data. US and Indian law as data: statutes, regulations, case law and Indian regulatory filings."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Cofounder",
+  "description": "Let Cofounder help run your young company, from research and emails to posts and plans.",
+  "publisher": "Cofounder",
+  "website": "https://cofounder.co/",
+  "repository": "https://github.com/General-Intelligence-Company/cofounder-plugin",
+  "url": "https://api.cofounder.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Cofounder. Company context and tools for research, CRM, email, social publishing, and roadmaps."
+}

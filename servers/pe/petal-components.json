@@ -1,0 +1,12 @@
+{
+  "name": "Petal Components",
+  "description": "Look up the components of Petal, a set of building blocks for Phoenix web apps.",
+  "publisher": "Petal",
+  "website": "https://petal.build/",
+  "repository": "https://github.com/petalframework/petal-components-mcp",
+  "url": "https://mcp.petal.build/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Phoenix LiveView component schemas from petal_components, exposed to AI coding assistants."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Chattermill",
+  "description": "Search customer feedback and its themes in Chattermill.",
+  "publisher": "Chattermill",
+  "repository": "https://github.com/chattermill/agent-plugins",
+  "url": "https://app.chattermill.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

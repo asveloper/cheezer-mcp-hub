@@ -1,0 +1,10 @@
+{
+  "name": "TeachFX",
+  "description": "Look at the recordings of your own lessons in TeachFX and see how your teaching went.",
+  "publisher": "TeachFX",
+  "website": "https://teachfx.com/",
+  "url": "https://api.teachfx.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Flettu",
+  "description": "Icelandic company financials from annual reports; every figure cites its source document and page.",
+  "publisher": "pbidhjorvar",
+  "website": "https://flettu.is/",
+  "repository": "https://github.com/pbidhjorvar/flettu-gemini-extension",
+  "url": "https://flettu.is/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

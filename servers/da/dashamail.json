@@ -1,0 +1,12 @@
+{
+  "name": "DashaMail",
+  "description": "Manage email lists, campaigns and reports in the Russian service DashaMail.",
+  "publisher": "DashaMail",
+  "website": "https://dashamail.ru/",
+  "url": "https://mcp.dashamail.ru/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DashaMail. Email marketing for Russian businesses: lists, campaigns, reports, transactional email."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "OnFinality",
+  "description": "Find servers that give your app data from many blockchains, with prices, at OnFinality.",
+  "publisher": "OnFinality",
+  "website": "https://onfinality.io/en/networks",
+  "url": "https://api.onfinality.io/api/v1/public/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OnFinality Blockchain RPC. Find public blockchain RPC endpoints, methods, latest block heights and pricing. No API key needed."
+}

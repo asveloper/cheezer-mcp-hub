@@ -1,0 +1,23 @@
+{
+  "name": "Teletype",
+  "description": "Manage customer chats, clients and settings of your Teletype account.",
+  "publisher": "Teletype",
+  "website": "https://teletype.app/",
+  "repository": "https://github.com/Teletype-App/teletype-mcp-server",
+  "url": "https://mcp.teletype.app/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Teletype API key",
+      "hint": "Public API token from your Teletype project settings.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Teletype-Api-Token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Teletype. Manage Teletype support conversations, customers, messages, and workspace settings"
+}

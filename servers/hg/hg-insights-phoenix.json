@@ -1,0 +1,11 @@
+{
+  "name": "HG Insights Phoenix",
+  "description": "Research which technologies companies use and what they plan to buy, with HG Insights.",
+  "publisher": "HG Insights",
+  "website": "https://hginsights.com/",
+  "url": "https://phoenix.hginsights.com/api/ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

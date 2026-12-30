@@ -1,0 +1,11 @@
+{
+  "name": "Midjourney",
+  "description": "Create pictures and videos with Midjourney from the chat, with your own account.",
+  "publisher": "Midjourney",
+  "website": "https://midjourney.com/",
+  "url": "https://mcp.midjourney.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

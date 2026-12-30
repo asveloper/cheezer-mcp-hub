@@ -1,0 +1,12 @@
+{
+  "name": "StayFi",
+  "description": "See which guests used the WiFi of your holiday homes and stay in touch with them in StayFi.",
+  "publisher": "StayFi",
+  "website": "https://stayfi.com/",
+  "url": "https://mcp.stayfi.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

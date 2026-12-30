@@ -1,0 +1,23 @@
+{
+  "name": "Colliedesk",
+  "description": "Find, sort and answer the requests of your customers in the helpdesk Colliedesk.",
+  "publisher": "Colliedesk",
+  "website": "https://colliedesk.com/",
+  "repository": "https://github.com/colliedesk/colliedesk",
+  "url": "https://app.colliedesk.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Colliedesk API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Colliedesk. Work a Colliedesk helpdesk inbox: find, triage and answer customer conversations."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BookResorts",
+  "description": "Find hotels and resorts with live prices and get a link to book.",
+  "publisher": "BookResorts",
+  "website": "https://www.bookresorts.com/",
+  "url": "https://www.bookresorts.com/api/br/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BookResorts — hotel & resort booking. Live hotel and resort prices (taxes included) and secure booking links for travelers. Since 1993.. travel, booking, trips"
+}

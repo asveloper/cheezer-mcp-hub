@@ -1,0 +1,12 @@
+{
+  "name": "PostCo",
+  "description": "See the returns, orders and sales figures of your online shop in PostCo. It only reads.",
+  "publisher": "PostCo",
+  "website": "https://postco.co/",
+  "url": "https://mcp.postco.co/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e-commerce, ecommerce, online store"
+}

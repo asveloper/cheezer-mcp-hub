@@ -1,0 +1,11 @@
+{
+  "name": "TasksBoard",
+  "description": "Work with your Google Tasks as boards and lists in TasksBoard.",
+  "publisher": "TasksBoard",
+  "website": "https://tasksboard.com/",
+  "url": "https://mcp.tasksboard.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "project management, to-do lists, todo"
+}

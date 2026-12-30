@@ -1,0 +1,11 @@
+{
+  "name": "Mercado Libre Docs",
+  "description": "Read the documentation for developers of Mercado Libre, Latin America's big marketplace.",
+  "publisher": "Mercado Libre",
+  "website": "https://developers.mercadolibre.com/",
+  "url": "https://mcp.mercadolibre.com/devsite/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

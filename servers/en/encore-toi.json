@@ -1,0 +1,10 @@
+{
+  "name": "Encore toi",
+  "description": "Run the loyalty card of your bar, restaurant or café with Encore toi. (encoretoi.fr). One skill, encore-toi, does what you do in your Encore toi.",
+  "publisher": "vincentventalon",
+  "repository": "https://github.com/vincentventalon/encore-toi-skills",
+  "url": "https://api.encoretoi.fr/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

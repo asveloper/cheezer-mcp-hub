@@ -1,0 +1,12 @@
+{
+  "name": "PkgSeek",
+  "description": "Look up Linux packages, files, commands and security holes.",
+  "publisher": "PkgSeek",
+  "website": "https://pkgseek.com/",
+  "repository": "https://github.com/yeagoo/pkgseek",
+  "url": "https://api.pkgseek.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "PkgSeek Linux Intelligence. Linux package, file, command, vulnerability, lifecycle, migration, and repository intelligence."
+}

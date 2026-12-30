@@ -1,0 +1,11 @@
+{
+  "name": "Insurify",
+  "description": "Compare quotes for car and other insurance in the US on Insurify.",
+  "publisher": "Insurify",
+  "website": "https://insurify.com/",
+  "url": "https://mcp.insurify.com/v2/compare-quotes",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

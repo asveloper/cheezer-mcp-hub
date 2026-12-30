@@ -1,0 +1,11 @@
+{
+  "name": "PDF Agent by Nova (CIVAI)",
+  "description": "I create PDF documents from markdown, preview, then generate a downloadable file.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/pdf-agent",
+  "repository": "https://github.com/civai-technologies/pdf-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/pdf-agent",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Robinhood",
+  "description": "See your portfolio and market data and trade in a Robinhood account made for this.",
+  "publisher": "Robinhood",
+  "website": "https://robinhood.com/",
+  "url": "https://agent.robinhood.com/mcp/trading",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

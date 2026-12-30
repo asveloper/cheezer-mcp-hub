@@ -1,0 +1,11 @@
+{
+  "name": "Rapid7",
+  "description": "Look into alerts, weaknesses and assets of your company in Rapid7.",
+  "publisher": "Rapid7",
+  "website": "https://rapid7.com/",
+  "url": "https://us.mcp.rapid7.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

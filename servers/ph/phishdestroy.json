@@ -1,0 +1,12 @@
+{
+  "name": "PhishDestroy",
+  "description": "Check whether a domain is known for phishing, with dated evidence.",
+  "publisher": "PhishDestroy",
+  "website": "https://phishdestroy.io/api/",
+  "url": "https://phishdestroy.io/api/mcp.php",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "PhishDestroy CTI. Read-only phishing-domain intelligence: check domains, dated evidence reports, search by brand."
+}

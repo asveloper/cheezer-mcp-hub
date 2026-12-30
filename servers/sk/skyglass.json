@@ -1,0 +1,12 @@
+{
+  "name": "SkyGlass",
+  "description": "Follow planes in the air right now and ask about flights in SkyGlass.",
+  "publisher": "AviarLabs",
+  "website": "https://skyglass.io/",
+  "url": "https://mcp.skyglass.io/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

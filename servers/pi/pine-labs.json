@@ -1,0 +1,34 @@
+{
+  "name": "Pine Labs",
+  "description": "Query orders, transactions, settlements and success rates of your Pine Labs payments.",
+  "publisher": "Pine Labs",
+  "website": "https://www.pinelabs.com/",
+  "url": "https://mcp.pinelabs.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "client_id",
+      "label": "Pine Labs client ID",
+      "hint": "In your Pine Labs merchant dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Client-Id",
+      "template": "{value}"
+    },
+    {
+      "id": "client_secret",
+      "label": "Pine Labs client secret",
+      "hint": "In your Pine Labs merchant dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Client-Secret",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "PineLabs Plural PG — Payment Gateway MCP Server. Create payment orders, checkout, subscriptions & UPI via PineLabs Plural PG gateway"
+}

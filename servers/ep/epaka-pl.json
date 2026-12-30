@@ -1,0 +1,11 @@
+{
+  "name": "epaka.pl",
+  "description": "Compare parcel services in Poland at epaka.pl, send your parcels and pay for them.",
+  "publisher": "epaka.pl",
+  "website": "https://epaka.pl/",
+  "url": "https://mcp.epaka.pl/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

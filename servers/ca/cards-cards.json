@@ -1,0 +1,11 @@
+{
+  "name": "cards.cards",
+  "description": "Buy Apple, Steam, PlayStation, Xbox gift cards & game top-ups via RUB SBP with instant PIN codes.",
+  "publisher": "cards.cards",
+  "website": "https://cards.cards/gift-cards",
+  "repository": "https://github.com/cards-cards/cards-cards-gemini-extension",
+  "url": "https://cards.cards/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 1
+}

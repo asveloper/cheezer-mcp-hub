@@ -1,0 +1,13 @@
+{
+  "name": "Parallel Task",
+  "description": "Give Parallel a question to research in depth, or many questions at once.",
+  "publisher": "Parallel",
+  "website": "https://parallel.ai/",
+  "repository": "https://github.com/parallel-web/task-mcp",
+  "url": "https://task-mcp.parallel.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Parallel Task MCP. An MCP server for deep research or task groups"
+}

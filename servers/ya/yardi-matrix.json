@@ -1,0 +1,11 @@
+{
+  "name": "Yardi Matrix",
+  "description": "Look up U.S. rents, sales, supply and owners of commercial property in Yardi Matrix.",
+  "publisher": "Yardi",
+  "website": "https://www.yardi.com/",
+  "url": "https://matrixmcp.virtuoso.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

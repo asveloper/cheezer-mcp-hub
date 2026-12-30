@@ -1,0 +1,11 @@
+{
+  "name": "ConductScience Library",
+  "description": "Search genes, trials, papers, drugs, diseases and cell lines from public sources.",
+  "publisher": "ConductScience",
+  "website": "https://conductscience.org/ai",
+  "url": "https://conductscience.org/api/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "ConductScience library. Search and read genes, trials, papers, drugs, diseases and cell lines from public sources."
+}

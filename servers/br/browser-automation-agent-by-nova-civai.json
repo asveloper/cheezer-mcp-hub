@@ -1,0 +1,11 @@
+{
+  "name": "Browser Automation Agent by Nova (CIVAI)",
+  "description": "Have a browser opened and tasks carried out on websites.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/browsergpt-agent",
+  "repository": "https://github.com/civai-technologies/browsergpt-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/browsergpt-agent",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

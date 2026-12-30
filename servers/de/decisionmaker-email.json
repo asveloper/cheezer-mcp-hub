@@ -1,0 +1,10 @@
+{
+  "name": "DecisionMaker.Email",
+  "description": "Find the business e-mail addresses of a company's leaders with DecisionMaker.Email.",
+  "publisher": "DecisionMaker.Email",
+  "website": "https://decisionmaker.email/",
+  "url": "https://mcp.decisionmaker.email/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

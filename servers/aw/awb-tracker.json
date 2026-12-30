@@ -1,0 +1,23 @@
+{
+  "name": "AWB Tracker",
+  "description": "Find the airline behind an air cargo number and its tracking page, for 173 carriers.",
+  "publisher": "Air Waybill Tracker",
+  "website": "https://airwaybilltracker.com/",
+  "url": "https://airwaybilltracker.com/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AWB Tracker API key",
+      "hint": "API key (airwaybilltracker.com/api/#keys) adds direct airline links. Free without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AWB Tracker: air cargo tracking. Track any air waybill (AWB): find the airline, check the number, get its tracking link."
+}

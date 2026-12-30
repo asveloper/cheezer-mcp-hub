@@ -1,0 +1,11 @@
+{
+  "name": "1lookup.dev",
+  "description": "100 data lookups on one key: phone and email validation, IP, company, registry, web and social data.",
+  "publisher": "1lookup.dev",
+  "website": "https://1lookup.dev/",
+  "repository": "https://github.com/1lookup-dev/1lookup-mcp",
+  "url": "https://mcp.1lookup.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Wiv",
+  "description": "Run the workflows that find and cut what your company wastes on cloud services, in Wiv.",
+  "publisher": "Wiv",
+  "website": "https://wiv.ai/",
+  "url": "https://mcp.wiv.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Wiv. Automate FinOps workflows, cases, and cloud ops via the Wiv Workflow API."
+}

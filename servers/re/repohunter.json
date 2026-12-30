@@ -1,0 +1,55 @@
+{
+  "name": "Repohunter",
+  "description": "Check a GitHub repository or package before you use it: safety, upkeep, licence and alternatives.",
+  "publisher": "bgorzelic",
+  "repository": "https://github.com/bgorzelic/repohunter",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "github_token",
+      "label": "GitHub token",
+      "hint": "For more than a few checks an hour. At github.com/settings/tokens, no rights needed.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GITHUB_TOKEN"
+    }
+  ],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "bgorzelic/repohunter",
+      "commit": "cd00eff516d3859dddd66a64250778c1a5ac6c13",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": "."
+      }
+    },
+    "command": "repohunter-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 13950976
+  },
+  "tools": [
+    {
+      "name": "check_package",
+      "description": "Check a package NAME before installing it (pip/npm). Reads the registry and reports: does it exist, is the name a near-copy of a popular package, was it first published days ago, does installing it…"
+    },
+    {
+      "name": "evaluate_repo",
+      "description": "Should I reuse this repo (GitHub, or gitlab.com by URL)? Real host stats + RepoHunter's score, resource-fit, registry adoption (downloads, dependents, known vulnerabilities in the current release)…"
+    },
+    {
+      "name": "find_repos",
+      "description": "Find reuse candidates for a need via live GitHub search, ranked by RepoHunter's heuristic."
+    },
+    {
+      "name": "portfolio_scan",
+      "description": "Summarize a GitHub user/org's public work as FACTS + patterns (languages, focus, activity, top repos). Facts only — never a judgment of the person."
+    }
+  ]
+}

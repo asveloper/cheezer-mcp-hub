@@ -1,0 +1,11 @@
+{
+  "name": "BidProwl",
+  "description": "Search U.S. government surplus auctions near you and see what similar lots sold for.",
+  "publisher": "BidProwl",
+  "website": "https://bidprowl.com/developers",
+  "url": "https://bidprowl.com/api/v1/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BidProwl. US government surplus auctions: search live lots by ZIP radius, sold prices and Flip Scores."
+}

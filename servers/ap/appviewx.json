@@ -1,0 +1,10 @@
+{
+  "name": "AppViewX",
+  "description": "Look up and renew the security certificates of your company in AppViewX.",
+  "publisher": "AppViewX",
+  "website": "https://appvx.com/",
+  "url": "https://mcp.appvx.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Upcheck",
+  "description": "Watch websites, their certificates, DNS and domains and see outages with Upcheck.",
+  "publisher": "Upcheck",
+  "website": "https://upcheck.so/",
+  "url": "https://mcp.upcheck.so/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Upcheck API key",
+      "hint": "Your Upcheck API key, created under Settings → API keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Upcheck. Monitor website uptime, SSL certificates, DNS, domain expiry and page changes, and manage alerts."
+}

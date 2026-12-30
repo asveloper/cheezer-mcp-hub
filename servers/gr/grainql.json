@@ -1,0 +1,11 @@
+{
+  "name": "GrainQL",
+  "description": "Ask GrainQL who came to your website, which campaign brought them and why a figure changed.",
+  "publisher": "GrainQL",
+  "website": "https://www.grainql.com/",
+  "url": "https://www.grainql.com/api/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GrainQL website analytics. Ask about your website: visitors, campaigns, funnels and sessions, and why a number moved."
+}

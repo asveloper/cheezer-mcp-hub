@@ -1,0 +1,11 @@
+{
+  "name": "Carbone",
+  "description": "Automate enterprise-grade documents from templates, merge and 100+ conversions: PDF, Office, HTML.",
+  "publisher": "Carbone",
+  "website": "https://carbone.io/",
+  "repository": "https://github.com/carboneio/carbone-agent-plugin",
+  "url": "https://mcp.carbone.io",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 7
+}

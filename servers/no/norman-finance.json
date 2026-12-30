@@ -1,0 +1,11 @@
+{
+  "name": "Norman Finance",
+  "description": "Bookkeeping, invoices and tax workflows for European businesses, including Polish KPiR and JPK.",
+  "publisher": "Norman Finance",
+  "website": "https://norman.finance/",
+  "repository": "https://github.com/norman-finance/norman-mcp-server",
+  "url": "https://mcp.norman.finance/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 68
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Datawebot",
+  "description": "Product search across online shops worldwide, plus every seller's price with a direct link.",
+  "publisher": "Datawebot",
+  "website": "https://www.datawebot.com/docs/agents",
+  "repository": "https://github.com/datawebot/datawebot-mcp",
+  "url": "https://mcp.datawebot.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "aliases": ["datawebot"],
+  "stars": 3
+}

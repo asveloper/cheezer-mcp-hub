@@ -1,0 +1,12 @@
+{
+  "name": "ThunderPhone",
+  "description": "Build and test phone assistants, have them make calls and hear the recordings in ThunderPhone.",
+  "publisher": "ThunderPhone",
+  "website": "https://thunderphone.com/",
+  "url": "https://api.thunderphone.com/v1/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ThunderPhone. AI voice agent to answer and place business calls, read calls, and test changes."
+}

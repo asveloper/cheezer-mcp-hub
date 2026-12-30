@@ -1,0 +1,13 @@
+{
+  "name": "Char",
+  "description": "Read and write your notes, meetings and to-dos in the Mac notepad Char.",
+  "publisher": "Char",
+  "website": "https://char.com/",
+  "repository": "https://github.com/fastrepl/char-plugin",
+  "url": "https://api.char.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Char. Hosted OAuth MCP for Char, the AI notepad for Mac: read and write Pages, meetings, todos & History."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "seats.aero",
+  "description": "Find flights you can book with airline miles, by route and date.",
+  "publisher": "seats.aero",
+  "website": "https://seats.aero/",
+  "url": "https://seats.aero/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

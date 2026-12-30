@@ -1,0 +1,11 @@
+{
+  "name": "Staffbase",
+  "description": "Find the news, pages and people of your company's intranet in Staffbase.",
+  "publisher": "Staffbase",
+  "website": "https://staffbase.com/",
+  "url": "https://app.staffbase.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

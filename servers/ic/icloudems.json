@@ -1,0 +1,10 @@
+{
+  "name": "iCloudEMS",
+  "description": "Work with the studies, exams and admissions of your university in iCloudEMS, from India.",
+  "publisher": "iCloudEMS",
+  "website": "https://icloudems.com/",
+  "url": "https://mcp.icloudems.com/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

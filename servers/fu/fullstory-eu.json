@@ -1,0 +1,11 @@
+{
+  "name": "Fullstory EU",
+  "description": "Measure how people use your product and find problems in Fullstory, for accounts in the EU.",
+  "publisher": "Fullstory",
+  "website": "https://www.fullstory.com/",
+  "url": "https://api.eu1.fullstory.com/mcp/fullstory",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

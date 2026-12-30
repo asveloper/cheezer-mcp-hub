@@ -1,0 +1,11 @@
+{
+  "name": "Vetincloud",
+  "description": "Look after the patients, visits and bills of your vet practice in Vetincloud, from Italy.",
+  "publisher": "Vetincloud",
+  "website": "https://vetincloud.com/",
+  "url": "https://mcp.vetincloud.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

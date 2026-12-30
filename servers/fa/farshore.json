@@ -1,0 +1,54 @@
+{
+  "name": "Farshore",
+  "description": "Get checked code for common problems of Three.js games, such as slow characters and quests that reset.",
+  "publisher": "jaduzzside",
+  "repository": "https://github.com/jaduzzside-glitch/farshore-bridge",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1,
+  "excludeTools": ["inspect_blender_glb"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "jaduzzside-glitch/farshore-bridge",
+      "commit": "50ba5cf5bbdce32690e3098f6b4caa15f9f0ce41",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["mcp.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 18960384
+  },
+  "tools": [
+    {
+      "name": "farshore_start_3d",
+      "description": "Build a playable browser open world from a short goal. Walk a town on mobile, explore downtown at night, collect stars, edit an island or walk between two zones in one renderer with boundary frame…"
+    },
+    {
+      "name": "farshore_tune_3d",
+      "description": "Fix rendering lag or blurry graphics (렉, 화질) in a generated city. Resume without reading scene code. {} returns settings. For requested edits send revision and set, e.g…"
+    },
+    {
+      "name": "farshore_connect_3d",
+      "description": "Preview a Three.js world adapter at z=0 with frame timing. Requires cooperating worlds. Install only on request."
+    },
+    {
+      "name": "farshore_check_3d",
+      "description": "Check public/farshore.json. Set pair=true to include public/neighbor.json for floor gaps, headroom and opposite sides. Small gaps may include a verified proxy fix.",
+      "readOnly": true
+    },
+    {
+      "name": "farshore_library",
+      "description": "Pass goal for a read-only check of duplicate quest rewards, doors resetting across maps or NPC lag. Add inputs.example=true for checked world code. Also routes GLB, streaming and JS tasks. Or use…"
+    },
+    {
+      "name": "plan_world_streaming",
+      "description": "Estimate open-world chunk loads, teleport bursts and resident tile memory for a Three.js XZ route. Compare a smaller radius under a tile budget. Local math only.",
+      "readOnly": true
+    }
+  ]
+}

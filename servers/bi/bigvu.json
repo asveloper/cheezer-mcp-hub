@@ -1,0 +1,11 @@
+{
+  "name": "BIGVU",
+  "description": "Write scripts and look after the videos you record with the teleprompter app BIGVU.",
+  "publisher": "BIGVU",
+  "website": "https://bigvu.tv/",
+  "url": "https://mcp.bigvu.tv/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

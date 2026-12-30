@@ -1,0 +1,12 @@
+{
+  "name": "MariaDB Docs",
+  "description": "Search and read the documentation and release notes of all MariaDB products.",
+  "publisher": "MariaDB",
+  "website": "https://mariadb.com/docs",
+  "url": "https://mariadb.com/docs/~gitbook/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "MariaDB Documentation. Search and read the official MariaDB documentation for every MariaDB product, plus release notes."
+}

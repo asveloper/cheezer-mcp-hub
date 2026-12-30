@@ -1,0 +1,12 @@
+{
+  "name": "Beacon by HRMorning",
+  "description": "Get answers with sources on U.S. employment law and HR questions.",
+  "publisher": "HRMorning",
+  "website": "https://beacon.hrmorning.com/",
+  "url": "https://beacon.hrmorning.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Beacon by HRMorning. Cited HR answers for U.S. employers, from HRMorning's guidance and employment-law knowledge base."
+}

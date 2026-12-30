@@ -1,0 +1,10 @@
+{
+  "name": "Keenable SELECT",
+  "description": "Ask a question of the live web and get a table back. Keenable SELECT runs many searches, reads the pages and extracts the fields you need in one call. Sign in with a Keenable account.",
+  "publisher": "keenableai",
+  "repository": "https://github.com/keenableai/keenable-select-antigravity",
+  "url": "https://select.keenable.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

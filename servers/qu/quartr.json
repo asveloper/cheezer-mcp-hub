@@ -1,0 +1,11 @@
+{
+  "name": "Quartr",
+  "description": "Search earnings calls, slides and reports of listed companies worldwide.",
+  "publisher": "Quartr",
+  "website": "https://quartr.com/",
+  "url": "https://mcp.quartr.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

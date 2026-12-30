@@ -1,0 +1,28 @@
+{
+  "name": "Klisten FailBox",
+  "description": "Save simulated failures to test how an agent copes.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-failbox-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/failbox",
+  "category": "development",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_failbox_api_key",
+      "label": "Fail Box API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": [
+    "failbox_create_session",
+    "failbox_step",
+    "failbox_read",
+    "failbox_replay",
+    "failbox_delete_session"
+  ]
+}

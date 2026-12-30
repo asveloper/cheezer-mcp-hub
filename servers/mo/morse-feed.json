@@ -1,0 +1,11 @@
+{
+  "name": "Morse Feed",
+  "description": "Cross-post and reply across 10 social networks + X. 8 tools, draft-only by default.",
+  "publisher": "smocke20-lab",
+  "website": "https://morsefeed.com/",
+  "repository": "https://github.com/smocke20-lab/morse-feed-mcp",
+  "url": "https://morsefeed.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

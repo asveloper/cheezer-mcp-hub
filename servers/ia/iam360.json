@@ -1,0 +1,11 @@
+{
+  "name": "iAM360",
+  "description": "Access your iAM360 fitness record: wearable data, meals, workouts, challenges and journal.",
+  "publisher": "iAM360",
+  "website": "https://app.iam360.ai/",
+  "repository": "https://github.com/iam360-ai/iam360-mcp-connector",
+  "url": "https://app.iam360.ai/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

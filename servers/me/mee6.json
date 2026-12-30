@@ -1,0 +1,11 @@
+{
+  "name": "MEE6",
+  "description": "Look after the channels, messages and members of your Discord community with MEE6.",
+  "publisher": "MEE6",
+  "website": "https://mee6.xyz/",
+  "url": "https://mcp.mee6.xyz/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

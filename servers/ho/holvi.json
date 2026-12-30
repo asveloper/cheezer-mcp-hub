@@ -1,0 +1,11 @@
+{
+  "name": "Holvi",
+  "description": "Read balances and transactions of your Holvi business account in Europe. It only reads.",
+  "publisher": "Holvi",
+  "website": "https://holvi.com/",
+  "url": "https://mcp.holvi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

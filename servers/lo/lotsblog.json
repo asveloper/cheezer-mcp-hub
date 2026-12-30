@@ -1,0 +1,12 @@
+{
+  "name": "LotsBlog",
+  "description": "Write, plan and publish the posts of a blog on your own domain with LotsBlog.",
+  "publisher": "LotsBlog",
+  "website": "https://lots.blog/",
+  "repository": "https://github.com/lotstech/plugins",
+  "url": "https://api.lots.blog/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "LotsBlog. Publish and run a blog on your own domain from any AI agent, with hosting and technical SEO."
+}

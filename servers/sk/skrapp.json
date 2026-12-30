@@ -1,0 +1,13 @@
+{
+  "name": "Skrapp",
+  "description": "Find business emails, phone numbers and company data with Skrapp.",
+  "publisher": "Skrapp",
+  "website": "https://skrapp.io/",
+  "repository": "https://github.com/skrappio/skrapp-mcp",
+  "url": "https://mcp.skrapp.io/",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Skrapp. Verified B2B emails, phones, company data and lists from Skrapp, for any MCP client."
+}

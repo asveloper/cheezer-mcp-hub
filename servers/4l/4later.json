@@ -1,0 +1,11 @@
+{
+  "name": "4later",
+  "description": "Save papers, recipes and voice notes in the German app 4later and find them again.",
+  "publisher": "4later",
+  "website": "https://www.4laterapp.com/",
+  "url": "https://mcp.4laterapp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "4later. Search, read and save entries, attachments and topics in your 4later library."
+}

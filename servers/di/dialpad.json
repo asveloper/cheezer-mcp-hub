@@ -1,0 +1,11 @@
+{
+  "name": "Dialpad",
+  "description": "Look up the calls, messages and contacts of your team in Dialpad.",
+  "publisher": "Dialpad",
+  "website": "https://dialpad.com/",
+  "url": "https://mcp.dialpad.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

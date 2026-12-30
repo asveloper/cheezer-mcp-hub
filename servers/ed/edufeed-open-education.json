@@ -1,0 +1,12 @@
+{
+  "name": "edufeed Open Education",
+  "description": "Search free German learning materials by subject, type and school level.",
+  "publisher": "edufeed",
+  "website": "https://edufeed.org/",
+  "repository": "https://github.com/edufeed-org/nope-mcp",
+  "url": "https://mcp.edufeed.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "nope-mcp — Open Educational Resources search. Search German open educational resources (OER) via AMB/schema.org metadata, open licenses only."
+}

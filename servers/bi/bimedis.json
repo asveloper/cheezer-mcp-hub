@@ -1,0 +1,12 @@
+{
+  "name": "Bimedis",
+  "description": "Find new and used medical devices and parts on Bimedis and look after your own offers.",
+  "publisher": "Bimedis",
+  "website": "https://bimedis.com/",
+  "url": "https://mcp.bimedis.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "medicine, healthcare"
+}

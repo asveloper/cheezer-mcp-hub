@@ -1,0 +1,11 @@
+{
+  "name": "The Fly",
+  "description": "Read stock market news and see earnings dates for US shares on The Fly.",
+  "publisher": "The Fly",
+  "website": "https://thefly.com/",
+  "url": "https://mcp.thefly.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

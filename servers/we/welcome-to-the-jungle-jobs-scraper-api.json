@@ -1,0 +1,23 @@
+{
+  "name": "Welcome to the Jungle Jobs Scraper & API",
+  "description": "Search jobs in France and Europe on Welcome to the Jungle.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/welcome-to-the-jungle-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/welcome-to-the-jungle-jobs-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/welcome-to-the-jungle-jobs-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

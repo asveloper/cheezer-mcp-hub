@@ -1,0 +1,11 @@
+{
+  "name": "Proudfrog",
+  "description": "Search the transcripts of your meetings in Swedish, Norwegian, Danish and Finnish in Proudfrog.",
+  "publisher": "Proudfrog",
+  "website": "https://proudfrog.com/",
+  "url": "https://mcp.proudfrog.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "meeting notes, transcription"
+}

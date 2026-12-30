@@ -1,0 +1,10 @@
+{
+  "name": "Narro",
+  "description": "Follow people on Instagram, TikTok, YouTube and X in one feed, in order of time, in Narro.",
+  "publisher": "Narro",
+  "website": "https://narro.info/",
+  "url": "https://mcp.narro.info/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

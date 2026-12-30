@@ -1,0 +1,10 @@
+{
+  "name": "Mojo Pocket Capture",
+  "description": "Ask about leads, their sources and your sales funnel in Mojo.",
+  "publisher": "Mojo Systems",
+  "website": "https://www.mojosystems.io/",
+  "url": "https://mcp.mojosystems.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

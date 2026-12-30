@@ -1,0 +1,11 @@
+{
+  "name": "Relex Legal",
+  "description": "Legal practice management: redacted matters, sources, drafts and verified legal professionals.",
+  "publisher": "Relex Legal",
+  "website": "https://relex.legal/",
+  "repository": "https://github.com/relexlegal/relex-gemini",
+  "url": "https://relex.legal/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

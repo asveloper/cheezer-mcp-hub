@@ -1,0 +1,11 @@
+{
+  "name": "Drive AI",
+  "description": "Find, read and reorganize files across Google Drive, OneDrive, SharePoint and Dropbox, with undo.",
+  "publisher": "thedriveAI",
+  "website": "https://thedrive.ai/",
+  "repository": "https://github.com/thedriveAI/mcp",
+  "url": "https://mcp.thedrive.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

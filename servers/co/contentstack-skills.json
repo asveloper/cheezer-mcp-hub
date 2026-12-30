@@ -1,0 +1,10 @@
+{
+  "name": "Contentstack Skills",
+  "description": "CMS modeling and APIs, Delivery SDK and GraphQL, Live Preview, Studio, Brand Kit, Personalize, Lytics, Launch, Automate, Developer Hub and Marketplace apps, the CLI, and migrations.",
+  "publisher": "Contentstack",
+  "repository": "https://github.com/contentstack/contentstack-agent-skills",
+  "url": "https://mcp-profile-hub.contentstack.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 8
+}

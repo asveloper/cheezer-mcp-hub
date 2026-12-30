@@ -1,0 +1,24 @@
+{
+  "name": "You.com Research",
+  "description": "Get researched answers with cited sources from You.com.",
+  "publisher": "You.com",
+  "website": "https://you.com/",
+  "repository": "https://github.com/youdotcom-oss/mcp",
+  "url": "https://api.you.com/mcp/research",
+  "category": "search",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "You.com Research API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "You.com Web Access & AI. Real-time web search, page extraction, cited research, finance data, and agent discovery"
+}

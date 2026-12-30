@@ -1,0 +1,11 @@
+{
+  "name": "Nife",
+  "description": "Manage Nife.io cloud apps, sites, secrets and Git integrations.",
+  "publisher": "nifetency",
+  "website": "https://nife.io/",
+  "repository": "https://github.com/nifetency/nife-gemini-extension",
+  "url": "https://mcp.on.nifetency.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

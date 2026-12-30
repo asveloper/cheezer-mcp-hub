@@ -1,0 +1,13 @@
+{
+  "name": "e18e",
+  "description": "Find lighter replacements for old or large npm packages before you install them.",
+  "publisher": "e18e",
+  "website": "https://e18e.dev/",
+  "repository": "https://github.com/e18e/mcp",
+  "url": "https://mcp.e18e.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "e18e. The official e18e MCP server keeping your agent in check from installing bloated dependencies."
+}

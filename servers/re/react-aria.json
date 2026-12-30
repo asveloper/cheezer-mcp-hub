@@ -1,0 +1,45 @@
+{
+  "name": "React Aria",
+  "description": "Look up React Aria, Adobe's building blocks for accessible interfaces in React: every component and hook.",
+  "publisher": "Adobe",
+  "website": "https://react-aria.adobe.com/",
+  "repository": "https://github.com/adobe/react-spectrum",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 16183,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@react-aria/mcp",
+      "version": "1.2.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 27246592
+  },
+  "tools": [
+    {
+      "name": "list_react_aria_pages",
+      "title": "List React Aria docs pages",
+      "description": "Returns a list of available pages in the react-aria docs.",
+      "readOnly": true
+    },
+    {
+      "name": "get_react_aria_page_info",
+      "title": "Get page info",
+      "description": "Returns page description and list of sections for a given page.",
+      "readOnly": true
+    },
+    {
+      "name": "get_react_aria_page",
+      "title": "Get page markdown",
+      "description": "Returns the full markdown content for a page, or a specific section if provided.",
+      "readOnly": true
+    }
+  ]
+}

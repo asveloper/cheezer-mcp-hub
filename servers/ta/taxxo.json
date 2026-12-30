@@ -1,0 +1,10 @@
+{
+  "name": "Taxxo",
+  "description": "Pass invoices and papers between your company and its accountant in Taxxo, from Poland.",
+  "publisher": "Taxxo",
+  "website": "https://taxxo.pl/",
+  "url": "https://mcp.taxxo.pl/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

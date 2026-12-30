@@ -1,0 +1,11 @@
+{
+  "name": "Dropbox Sign API Docs",
+  "description": "Look up how to have documents signed online with the API of Dropbox Sign.",
+  "publisher": "Dropbox",
+  "website": "https://hellosign.com/",
+  "url": "https://developers.hellosign.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

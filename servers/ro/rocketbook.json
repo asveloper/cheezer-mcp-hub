@@ -1,0 +1,11 @@
+{
+  "name": "Rocketbook",
+  "description": "Find the pages you scanned from your reusable Rocketbook notebook.",
+  "publisher": "Rocketbook",
+  "website": "https://getrocketbook.com/",
+  "url": "https://mcp.getrocketbook.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

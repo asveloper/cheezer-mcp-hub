@@ -1,0 +1,10 @@
+{
+  "name": "FLEETA",
+  "description": "See where the cars of your company are and what their dash cams filmed, in FLEETA.",
+  "publisher": "FLEETA",
+  "website": "https://fleeta.io/",
+  "url": "https://mcp.fleeta.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

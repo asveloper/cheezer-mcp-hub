@@ -1,0 +1,12 @@
+{
+  "name": "RestockAlerts",
+  "description": "Get an alert when a Hermès bag is back in stock and see how often each size returns.",
+  "publisher": "RestockAlerts",
+  "website": "https://restockalerts.com/",
+  "repository": "https://github.com/restockalerts/restockalerts-mcp",
+  "url": "https://mcp.restockalerts.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "RestockAlerts — Hermès Bag Restock Tracker. Hermès Picotin, Lindy and Bolide sizes, colors and restock history, plus your own restock alerts."
+}

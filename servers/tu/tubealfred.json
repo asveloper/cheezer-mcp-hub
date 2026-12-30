@@ -1,0 +1,10 @@
+{
+  "name": "TubeAlfred",
+  "description": "Read the transcripts and comments of YouTube videos and search for videos with TubeAlfred.",
+  "publisher": "TubeAlfred",
+  "website": "https://tubealfred.com/",
+  "url": "https://mcp.tubealfred.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

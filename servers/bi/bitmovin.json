@@ -1,0 +1,11 @@
+{
+  "name": "Bitmovin",
+  "description": "Check encodings, players, streams and playback quality in your Bitmovin account.",
+  "publisher": "Bitmovin",
+  "website": "https://bitmovin.com/",
+  "url": "https://mcp.bitmovin.com",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

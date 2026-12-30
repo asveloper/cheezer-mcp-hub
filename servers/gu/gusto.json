@@ -1,0 +1,12 @@
+{
+  "name": "Gusto",
+  "description": "Look up payroll, employees, time off and company data in Gusto.",
+  "publisher": "Gusto",
+  "website": "https://gusto.com/",
+  "url": "https://mcp.api.gusto.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "HR, human resources"
+}

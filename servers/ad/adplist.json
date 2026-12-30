@@ -1,0 +1,11 @@
+{
+  "name": "ADPList",
+  "description": "Find mentors for careers in design, product and tech on ADPList.",
+  "publisher": "ADPList",
+  "website": "https://adplist.org/",
+  "url": "https://mcp.adplist.org/sse",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

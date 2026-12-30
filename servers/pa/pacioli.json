@@ -1,0 +1,10 @@
+{
+  "name": "Pacioli",
+  "description": "Keep up with taxes, deadlines and fees of an accountant's clients in Argentina with Pacioli.",
+  "publisher": "Pacioli",
+  "website": "https://pacioli.ar/",
+  "url": "https://mcp.pacioli.ar/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

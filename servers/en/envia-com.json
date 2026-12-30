@@ -1,0 +1,11 @@
+{
+  "name": "Envia.com",
+  "description": "Compare the prices of carriers, make shipping labels and track or cancel parcels in Envia.com.",
+  "publisher": "Envia.com",
+  "website": "https://envia.com/",
+  "url": "https://mcp.envia.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

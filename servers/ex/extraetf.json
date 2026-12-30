@@ -1,0 +1,11 @@
+{
+  "name": "extraETF",
+  "description": "Look up ETFs, shares and funds and keep an eye on your portfolio with extraETF in Germany.",
+  "publisher": "extraETF",
+  "website": "https://extraetf.com/",
+  "url": "https://mcp.extraetf.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

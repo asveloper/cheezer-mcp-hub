@@ -1,0 +1,11 @@
+{
+  "name": "Salience Logs",
+  "description": "Server-log intelligence: which bots and AI crawlers read your site, and what your pages served.",
+  "publisher": "salience-technologies-limited",
+  "website": "https://salience.com/",
+  "repository": "https://github.com/salience-technologies-limited/salience-mcp-plugins",
+  "url": "https://mcp-logs.salience.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

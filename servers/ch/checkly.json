@@ -1,0 +1,12 @@
+{
+  "name": "Checkly",
+  "description": "Manage website and API monitors, alerts and status pages in Checkly.",
+  "publisher": "Checkly",
+  "website": "https://www.checklyhq.com/",
+  "url": "https://api.checklyhq.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "monitoring, observability"
+}

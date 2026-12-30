@@ -1,0 +1,11 @@
+{
+  "name": "Worklittle Jobs",
+  "description": "Find jobs near you and apply instantly. Search over 7.5 million listings by role, pay and visa.",
+  "publisher": "Worklittle",
+  "website": "https://docs.worklittle.com/",
+  "repository": "https://github.com/worklittle/jobs-mcp",
+  "url": "https://mcp.worklittle.com/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

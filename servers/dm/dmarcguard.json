@@ -1,0 +1,11 @@
+{
+  "name": "DMARCguard",
+  "description": "See who sends mail in the name of your domains and protect them in DMARCguard.",
+  "publisher": "DMARCguard",
+  "website": "https://dmarcguard.io/",
+  "url": "https://mcp.dmarcguard.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

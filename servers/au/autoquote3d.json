@@ -1,0 +1,10 @@
+{
+  "name": "AutoQuote3D",
+  "description": "Give customers prices for 3D prints and follow their orders in AutoQuote3D.",
+  "publisher": "AutoQuote3D",
+  "website": "https://autoquote3d.com/",
+  "url": "https://www.mcp.autoquote3d.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

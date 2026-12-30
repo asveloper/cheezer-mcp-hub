@@ -1,0 +1,12 @@
+{
+  "name": "LyBox",
+  "description": "Find homes to buy and let in France, with the rent they bring and figures on each town.",
+  "publisher": "LyBox",
+  "website": "https://www.lybox.fr/",
+  "url": "https://api.lybox.fr/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LyBox. Investissement locatif en France : annonces, rendement, cash-flow, données INSEE et marché par ville. real estate, property"
+}

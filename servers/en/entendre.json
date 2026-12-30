@@ -1,0 +1,11 @@
+{
+  "name": "Entendre",
+  "description": "Automate bookkeeping and financial reports with accounting agents in Entendre.",
+  "publisher": "Entendre AI",
+  "website": "https://entendre.ai/",
+  "url": "https://mcp.entendre.finance/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "accounting, bookkeeping"
+}

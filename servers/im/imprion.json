@@ -1,0 +1,10 @@
+{
+  "name": "Imprion",
+  "description": "See the data of your till in Imprion, for restaurants and shops in Slovenia. It only reads.",
+  "publisher": "Imprion",
+  "website": "https://imprion.cloud/",
+  "url": "https://mcp.pos.imprion.cloud/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

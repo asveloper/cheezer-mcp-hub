@@ -1,0 +1,12 @@
+{
+  "name": "flashtimer",
+  "description": "Put a running countdown into your marketing emails and change it whenever you like.",
+  "publisher": "flashtimer",
+  "website": "https://flashtimer.com/",
+  "repository": "https://github.com/bytetwobit/flashtimer-mcp",
+  "url": "https://mcp.flashtimer.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "flashtimer. Create, edit and place live email countdown timers from Claude, ChatGPT and other MCP clients."
+}

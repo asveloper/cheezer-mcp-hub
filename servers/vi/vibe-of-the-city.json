@@ -1,0 +1,11 @@
+{
+  "name": "Vibe of the City",
+  "description": "Plan city trips with places, events of the week and travel times.",
+  "publisher": "Vibe of the City",
+  "website": "https://www.vibeofthe.city/",
+  "url": "https://www.vibeofthe.city/api/public/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Vibe of the City. City weeks, places, trips and your travel vibe — plan travel with your AI assistant."
+}

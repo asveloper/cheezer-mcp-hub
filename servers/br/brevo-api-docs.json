@@ -1,0 +1,11 @@
+{
+  "name": "Brevo API Docs",
+  "description": "Look up how to send mails, texts and campaigns with Brevo's API.",
+  "publisher": "Brevo",
+  "website": "https://brevo.com/",
+  "url": "https://developers.brevo.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

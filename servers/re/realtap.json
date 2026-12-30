@@ -1,0 +1,23 @@
+{
+  "name": "Realtap",
+  "description": "Look up Cardano tokens, trades, pools, wallets, NFTs and staking on Realtap and set alerts.",
+  "publisher": "Realtap",
+  "website": "https://realtap.app/developers/ai",
+  "url": "https://realtap.app/api/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Realtap API key",
+      "hint": "Realtap API key (otk_…): 120 requests a minute, 10,000 a day, more with credits. Free from the Telegram bot (/apikey) or at /account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Realtap. Live Cardano data (token prices, DEX trades, pools, wallets, NFTs, staking, governance). Read-only."
+}

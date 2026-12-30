@@ -1,0 +1,11 @@
+{
+  "name": "Pingwa",
+  "description": "WhatsApp notifications + human-in-the-loop. Send 'join' on WhatsApp, get a key.",
+  "publisher": "grzgrzgrz3",
+  "website": "https://pingwa.dev/",
+  "repository": "https://github.com/grzgrzgrz3/pingwa-client",
+  "url": "https://pingwa.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Hippo",
+  "description": "Keeps lessons and decisions and recalls them later, the most used ones first.",
+  "publisher": "kitfunso",
+  "website": "https://hippo-memory.com/",
+  "repository": "https://github.com/kitfunso/hippo-memory",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 811,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "hippo-memory",
+      "version": "3.42.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "hippo",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 16965632
+  },
+  "tools": [
+    {
+      "name": "hippo_recall",
+      "description": "Search project memory for a query and return the best matches as text. Call it at the start of a task or before work on a topic. Use hippo_context for the no-query task bundle, hippo_assemble to…"
+    },
+    {
+      "name": "hippo_assemble",
+      "description": "Rebuild one session's context window in time order, within a token budget. Call it to restore what a session said or did, for example after a restart. Use hippo_recall to search by topic and…",
+      "readOnly": true
+    },
+    {
+      "name": "hippo_drill",
+      "description": "Open one summary (level 2 or higher) and list the memories it replaced. Call it when hippo_recall or hippo_assemble shows a [summary] item and you need the original detail; pass that item id. A leaf…",
+      "readOnly": true
+    },
+    {
+      "name": "hippo_remember",
+      "description": "Save one new memory to the project store, or to the global store when the folder has none (the reply then says so). Call it when you learn something non-obvious, hit an error, or find a useful…"
+    },
+    {
+      "name": "hippo_outcome",
+      "description": "Say whether the memories you were last shown helped. Call it once after the work that used them. It scores the whole list that the latest hippo_recall or hippo_context call returned to this client…"
+    },
+    {
+      "name": "hippo_context",
+      "description": "Load the starting context for the current task, with no query. Call it once at the start of a session. Use hippo_recall when you have a specific question. On stdio, or for a host admin who sends no…"
+    },
+    {
+      "name": "hippo_status",
+      "description": "Report the health of the memory store: how many memories it holds (with pinned and error counts), their average strength, how many are at risk of being forgotten (strength below 0.2), the…",
+      "readOnly": true
+    },
+    {
+      "name": "hippo_learn",
+      "description": "Turn recent git commits into stored memories. Call it after a coding session. It reads the git history of the server working folder, picks commit subjects that match fix, revert, bug, refactor, perf…"
+    },
+    {
+      "name": "hippo_conflicts",
+      "description": "List open memory conflicts: pairs of memories that contradict each other, found when the store runs its sleep (consolidation) pass. Call it to find a conflict_id and the two memory ids, then settle…",
+      "readOnly": true
+    },
+    {
+      "name": "hippo_resolve",
+      "description": "Settle one open memory conflict: keep one memory and deal with the other (the loser). Get conflict_id and the memory ids from hippo_conflicts first. Default: the loser stays, but its half-life is…"
+    },
+    {
+      "name": "hippo_share",
+      "description": "Copy one memory from this project store to the global store, so hippo recall --cross-project finds it in other projects. Call it for a lesson that holds beyond this project; use hippo_peers to see…"
+    },
+    {
+      "name": "hippo_peers",
+      "description": "List the projects that have shared memories into the global store; use it before hippo_share to see what other projects contribute, or after it to check the copy landed. A project is named by the…",
+      "readOnly": true
+    },
+    {
+      "name": "hippo_predict_baserate",
+      "description": "Get the track record of past predictions in one class, so you can correct a forward-looking claim (effort estimate, rollout risk, deadline) before you make it. It uses closed predictions that have a…"
+    }
+  ]
+}

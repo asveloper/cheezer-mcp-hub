@@ -1,0 +1,11 @@
+{
+  "name": "Ultralayer",
+  "description": "Real-time stock market intelligence: news, events, guidance, filings, signals, sentiment, alerts.",
+  "publisher": "Ultralayer",
+  "website": "https://ultralayer.ai/",
+  "repository": "https://github.com/UltralayerHQ/ultralayer-plugin",
+  "url": "https://api.ultralayer.ai/v0/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 3
+}

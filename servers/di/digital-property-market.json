@@ -1,0 +1,10 @@
+{
+  "name": "Digital Property Market",
+  "description": "Check a plot or building in Lithuania before you buy, with reports of Digital Property Market.",
+  "publisher": "Digital Property Market",
+  "website": "https://dp-market.com/",
+  "url": "https://mcp.dp-market.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

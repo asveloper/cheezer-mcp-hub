@@ -1,0 +1,11 @@
+{
+  "name": "Udacity",
+  "description": "Follow your progress and skills in the courses you take at Udacity.",
+  "publisher": "Udacity",
+  "website": "https://udacity.com/",
+  "url": "https://mcp.udacity.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

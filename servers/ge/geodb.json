@@ -1,0 +1,10 @@
+{
+  "name": "geoDB",
+  "description": "Look up the drill logs and rock samples of your mineral exploration in geoDB.",
+  "publisher": "geoDB",
+  "website": "https://geodb.io/",
+  "url": "https://api.geodb.io/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

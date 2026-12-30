@@ -1,0 +1,11 @@
+{
+  "name": "AlfredCamera",
+  "description": "Look after your home through old phones that you use as cameras with AlfredCamera.",
+  "publisher": "AlfredCamera",
+  "website": "https://alfred.camera/",
+  "url": "https://service.mcp.alfredcamera.cloud/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

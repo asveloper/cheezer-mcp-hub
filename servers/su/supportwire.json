@@ -1,0 +1,12 @@
+{
+  "name": "SupportWire",
+  "description": "Read and answer the requests of your customers in the shared inbox of SupportWire.",
+  "publisher": "SupportWire",
+  "website": "https://supportwire.ai/",
+  "repository": "https://github.com/supportwire/supportwire-mcp",
+  "url": "https://mcp.supportwire.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SupportWire. Run your SupportWire support inbox from any MCP client: conversations, replies, customers, team."
+}

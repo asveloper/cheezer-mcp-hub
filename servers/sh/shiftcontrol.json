@@ -1,0 +1,10 @@
+{
+  "name": "ShiftControl",
+  "description": "Look after your staff's access, apps and software costs in one place in ShiftControl.",
+  "publisher": "ShiftControl",
+  "website": "https://shiftcontrol.io/",
+  "url": "https://mcp.shiftcontrol.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

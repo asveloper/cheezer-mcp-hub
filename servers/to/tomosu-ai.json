@@ -1,0 +1,10 @@
+{
+  "name": "Tomosu AI",
+  "description": "Check changes to your code against rules learned from real failures, with Tomosu.",
+  "publisher": "Tomosu",
+  "website": "https://tomosu.ai/",
+  "url": "https://mcp.tomosu.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

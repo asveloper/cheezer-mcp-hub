@@ -1,0 +1,11 @@
+{
+  "name": "Redge Media",
+  "description": "Turn wide videos into upright ones that follow faces and action with Redge Media.",
+  "publisher": "Redge Media",
+  "website": "https://vapi.cloud.redge.media/guide/agents",
+  "url": "https://vapi.cloud.redge.media/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Redge Media VAPI. Vertical video from horizontal: reframes to 9:16, 1:1 or 4:5, following faces, speakers, action."
+}

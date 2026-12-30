@@ -1,0 +1,23 @@
+{
+  "name": "Louis Studios",
+  "description": "Designs React sites fitted to your brand, checks each page and shoots it on iPhone and MacBook.",
+  "publisher": "Louistuis",
+  "website": "https://louisstudios.dev/",
+  "repository": "https://github.com/Louistuis/louis-studios-mcp",
+  "url": "https://louisstudios.dev/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "louis_studios_key",
+      "label": "Agent key",
+      "hint": "Your Louis Studios agent key (starts with lsk_). Make one under Agent access at louisstudios.dev/account. A free account works.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Hamlet",
+  "description": "Search what was said in meetings of city councils and other local offices in the U.S. with Hamlet.",
+  "publisher": "Hamlet",
+  "website": "https://myhamlet.com/",
+  "url": "https://mcp.myhamlet.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

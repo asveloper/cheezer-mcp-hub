@@ -1,0 +1,12 @@
+{
+  "name": "Leapwork Play",
+  "description": "Create, run and repair automatic tests of your software in Leapwork Play.",
+  "publisher": "Leapwork",
+  "website": "https://leapwork.ai/",
+  "repository": "https://github.com/leapwork/play-agent-plugins",
+  "url": "https://mcp.leapwork.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Leapwork Play. Create, run and debug Leapwork Play tests and runlists, build knowledge bases, and use AI workflows."
+}

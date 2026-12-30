@@ -1,0 +1,12 @@
+{
+  "name": "MailKite",
+  "description": "Send email from your own domain and look after its DNS, templates and incoming mail in MailKite.",
+  "publisher": "MailKite",
+  "website": "https://mailkite.dev/docs/ai-agents",
+  "repository": "https://github.com/mailkite/mailkite-mcp",
+  "url": "https://mcp.mailkite.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Send email, manage domains, DNS, webhooks, templates, and inbound routing on MailKite"
+}

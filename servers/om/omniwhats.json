@@ -1,0 +1,10 @@
+{
+  "name": "OmniWhats",
+  "description": "Answer customers on WhatsApp, Instagram and Messenger in OmniWhats, from Brazil.",
+  "publisher": "OmniWhats",
+  "website": "https://omniwhats.com/",
+  "url": "https://mcp.omniwhats.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

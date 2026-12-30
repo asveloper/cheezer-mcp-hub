@@ -1,0 +1,12 @@
+{
+  "name": "Host Tools",
+  "description": "Answer guests and manage bookings and prices of your Airbnb, VRBO and Booking.com rentals.",
+  "publisher": "Host Tools",
+  "website": "https://hosttools.com/",
+  "url": "https://app.hosttools.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Host Tools. API and MCP for Airbnb, VRBO and Booking.com: messages, reservations, reviews, pricing and more."
+}

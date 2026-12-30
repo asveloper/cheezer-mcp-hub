@@ -1,0 +1,11 @@
+{
+  "name": "EconDash",
+  "description": "Free, read-only economic indicators for any country from the World Bank, IMF, FRED, OECD and others.",
+  "publisher": "EconDash",
+  "website": "https://econdash.org/",
+  "repository": "https://github.com/econdash/econdash-plugin",
+  "url": "https://mcp.econdash.org/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

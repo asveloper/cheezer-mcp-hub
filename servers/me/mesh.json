@@ -1,0 +1,11 @@
+{
+  "name": "Mesh",
+  "description": "Keep track of the people you know and what you want to remember about them in Mesh.",
+  "publisher": "Mesh",
+  "website": "https://me.sh/",
+  "url": "https://mcp.me.sh/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

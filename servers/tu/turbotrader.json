@@ -1,0 +1,10 @@
+{
+  "name": "TurboTrader",
+  "description": "Trade through brokers of TTC and BOW with TurboTrader.",
+  "publisher": "senthilnscript",
+  "repository": "https://github.com/senthilnscript/TurboTrader",
+  "url": "https://mcp.nscript.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

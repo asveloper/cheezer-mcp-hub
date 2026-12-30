@@ -1,0 +1,11 @@
+{
+  "name": "Call2Me",
+  "description": "Place real phone calls, read transcripts, run a live interpreter and buy numbers.",
+  "publisher": "Call2Me",
+  "website": "https://call2me.app/",
+  "repository": "https://github.com/call2me-app/mcp",
+  "url": "https://mcp.call2me.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

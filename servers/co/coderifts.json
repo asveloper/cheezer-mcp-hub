@@ -1,0 +1,23 @@
+{
+  "name": "CodeRifts",
+  "description": "Sign and check changes to contracts, so only an approved change goes through.",
+  "publisher": "CodeRifts",
+  "website": "https://coderifts.com/",
+  "repository": "https://github.com/coderifts/gemini-cli-extension",
+  "url": "https://app.coderifts.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "X-API-Key is also accepted.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

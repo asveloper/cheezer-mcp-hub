@@ -1,0 +1,12 @@
+{
+  "name": "Jump",
+  "description": "Work with meeting notes, tasks and client records of a financial adviser in Jump.",
+  "publisher": "Jump",
+  "website": "https://jump.ai/",
+  "url": "https://my.jumpapp.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "meeting notes, transcription"
+}

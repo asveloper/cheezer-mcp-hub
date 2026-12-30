@@ -1,0 +1,11 @@
+{
+  "name": "WeTransfer",
+  "description": "Send large files with WeTransfer, by link or straight to an email address.",
+  "publisher": "WeTransfer",
+  "website": "https://wetransfer.com/",
+  "url": "https://mcp-server.wetransfer.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

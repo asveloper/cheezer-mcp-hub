@@ -1,0 +1,11 @@
+{
+  "name": "CRLN",
+  "description": "Practice realistic clinical research decisions, scored with the GCP rule behind them.",
+  "publisher": "jwebber-cmyk",
+  "website": "https://crln-learn.com/ai-apps",
+  "repository": "https://github.com/jwebber-cmyk/crln-gemini-extension",
+  "url": "https://crln-practice-lab.crln-learn.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Shuffll Engage",
+  "description": "Personalized video workflows, creative drafts, previews and campaign results.",
+  "publisher": "Shuffll",
+  "website": "https://api-docs.shuffll.com/engage",
+  "repository": "https://github.com/shuffll/shuffll-engage-agent-kit",
+  "url": "https://engage.shuffll.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

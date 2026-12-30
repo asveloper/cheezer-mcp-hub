@@ -1,0 +1,25 @@
+{
+  "name": "PrivaTools",
+  "description": "Merge, convert and edit PDFs, pictures and videos without your files being kept.",
+  "publisher": "PrivaTools",
+  "website": "https://privatools.me/",
+  "repository": "https://github.com/ethereaglehq/privatools-mcp",
+  "url": "https://api.privatools.me/mcp",
+  "category": "productivity",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PrivaTools API key",
+      "hint": "PrivaTools API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "PrivaTools. Stateless privacy-first PDF, image, document, and media processing tools via PrivaTools API."
+}

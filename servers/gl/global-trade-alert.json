@@ -1,0 +1,11 @@
+{
+  "name": "Global Trade Alert",
+  "description": "Look up which new rules of governments help or hinder world trade, in Global Trade Alert.",
+  "publisher": "Global Trade Alert",
+  "website": "https://globaltradealert.org/",
+  "url": "https://mcp.globaltradealert.org/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

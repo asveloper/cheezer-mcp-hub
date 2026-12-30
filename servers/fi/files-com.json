@@ -1,0 +1,11 @@
+{
+  "name": "Files.com",
+  "description": "Move, share and manage business files across clouds and partners in Files.com.",
+  "publisher": "Files.com",
+  "website": "https://www.files.com/",
+  "url": "https://app.files.com/api/ai/mcp/v1",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

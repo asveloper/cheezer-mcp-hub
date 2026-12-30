@@ -1,0 +1,11 @@
+{
+  "name": "vulnerable.now",
+  "description": "Look up security holes by CVE number and check packages, without an account.",
+  "publisher": "vulnerable.now",
+  "website": "https://vulnerable.now/",
+  "url": "https://vulnerable.now/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "vulnerable.now. Free CVE lookups, package checks and patch priorities from public sources. No account or API key."
+}

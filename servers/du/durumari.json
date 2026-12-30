@@ -1,0 +1,11 @@
+{
+  "name": "Durumari",
+  "description": "Shared, versioned team context for coding agents: decisions, specs and work logs agents can cite.",
+  "publisher": "durumari-cloud",
+  "website": "https://durumari.cloud/",
+  "repository": "https://github.com/durumari-cloud/durumari-plugins",
+  "url": "https://mcp.durumari.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

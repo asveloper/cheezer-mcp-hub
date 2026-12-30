@@ -1,0 +1,11 @@
+{
+  "name": "Speech is Cheap",
+  "description": "Turn long recordings in 100 languages into text with Speech is Cheap.",
+  "publisher": "Speech is Cheap",
+  "website": "https://docs.speechischeap.com/",
+  "url": "https://mcp.speechischeap.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Speech is Cheap. Chat with your recordings. Transcribe audio or video links up to 24 hours long across 100 languages."
+}

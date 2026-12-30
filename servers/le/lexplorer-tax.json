@@ -1,0 +1,10 @@
+{
+  "name": "Lexplorer Tax",
+  "description": "Search Swiss tax law and court decisions with links to the original texts. It only reads.",
+  "publisher": "Lexplorer",
+  "website": "https://lexplorer.ch/",
+  "url": "https://mcp-tax.lexplorer.ch/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

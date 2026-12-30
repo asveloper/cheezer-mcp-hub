@@ -1,0 +1,11 @@
+{
+  "name": "FernTool",
+  "description": "Look up IP addresses, domains and DNS entries and check whether a website is up.",
+  "publisher": "FernTool",
+  "website": "https://www.ferntool.com/api",
+  "url": "https://www.ferntool.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FernTool Network Tools. 24 free tools: IP/VPN lookup, WHOIS, DNS, SPF/DMARC, site up/down, redirects, time zones. No key."
+}

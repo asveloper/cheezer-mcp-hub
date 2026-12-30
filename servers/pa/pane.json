@@ -1,0 +1,10 @@
+{
+  "name": "Pane",
+  "description": "Ask about your own bank accounts and spending with Pane. It costs from 5 dollars a month.",
+  "publisher": "Pane",
+  "website": "https://pane.money/",
+  "url": "https://mcp.pane.money/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

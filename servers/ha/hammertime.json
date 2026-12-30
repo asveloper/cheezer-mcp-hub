@@ -1,0 +1,23 @@
+{
+  "name": "HammerTime",
+  "description": "Make Discord timestamps and manage the settings of your HammerTime bot.",
+  "publisher": "HammerTime",
+  "website": "https://hammertime.cyou/en/api",
+  "repository": "https://github.com/WentTheFox/HammerTimeBot",
+  "url": "https://api.hammertime.cyou/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HammerTime API key",
+      "hint": "Your HammerTime API key, created at hammertime.cyou/en/api.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "HammerTime. Generate Discord timestamps and manage your HammerTime bot settings."
+}

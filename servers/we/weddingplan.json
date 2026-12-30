@@ -1,0 +1,10 @@
+{
+  "name": "WeddingPlan",
+  "description": "Plan weddings for your couples in WeddingPlan: budget, guests, seats and the plan of the day.",
+  "publisher": "WeddingPlan",
+  "website": "https://weddingplan.fr/",
+  "url": "https://mcp.weddingplan.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

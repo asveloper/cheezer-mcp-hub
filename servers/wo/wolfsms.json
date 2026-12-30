@@ -1,0 +1,11 @@
+{
+  "name": "WolfSMS",
+  "description": "Securely access the text messages on your phone.",
+  "publisher": "antislophq",
+  "website": "https://usewolfsms.com/",
+  "repository": "https://github.com/antislophq/wolfsms-mcp",
+  "url": "https://usewolfsms.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Clera",
+  "description": "Hire from your AI chat: search 210k+ vetted startup candidates, review matches, request intros.",
+  "publisher": "getclera",
+  "website": "https://www.getclera.com/",
+  "repository": "https://github.com/getclera/mcp",
+  "url": "https://mcp.getclera.com",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 10
+}

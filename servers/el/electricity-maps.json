@@ -1,0 +1,12 @@
+{
+  "name": "Electricity Maps",
+  "description": "See how electricity is made, its price and its carbon intensity in countries worldwide.",
+  "publisher": "Electricity Maps",
+  "website": "https://app.electricitymaps.com/",
+  "url": "https://mcp.electricitymaps.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Electricity Maps. Global electricity generation, mix, day-ahead prices, load, flows, carbon intensity and forecasts."
+}

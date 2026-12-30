@@ -1,0 +1,23 @@
+{
+  "name": "BounceLayer Email Verification",
+  "description": "Check if an email address is real before you send, with a plain-English reason for every result.",
+  "publisher": "BounceLayer",
+  "website": "https://bouncelayer.com/ai-agents",
+  "repository": "https://github.com/BounceLayer/bouncelayer-gemini-extension",
+  "url": "https://api.bouncelayer.com/mcp/",
+  "category": "communication",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Your BounceLayer API key (starts with bl_live_). Optional: without one, call create_agent_account to get a key with free credits.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

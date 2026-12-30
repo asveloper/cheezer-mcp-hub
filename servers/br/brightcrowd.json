@@ -1,0 +1,10 @@
+{
+  "name": "BrightCrowd",
+  "description": "Keep the people of your school or company in touch with BrightCrowd.",
+  "publisher": "BrightCrowd",
+  "website": "https://brightcrowd.com/",
+  "url": "https://mcp.brightcrowd.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Lucis",
+  "description": "Read the results of your lab tests and your orders in the health app Lucis. It only reads.",
+  "publisher": "Lucis",
+  "website": "https://lucis.life/",
+  "url": "https://mcp.lucis.life/v1/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

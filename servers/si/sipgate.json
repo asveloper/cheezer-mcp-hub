@@ -1,0 +1,12 @@
+{
+  "name": "sipgate",
+  "description": "Make and control calls and manage your phone system and call data in sipgate.",
+  "publisher": "sipgate",
+  "website": "https://docs.sipgate.io/",
+  "url": "https://api.sipgate.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "sipgate. Official sipgate MCP server: manage your cloud PBX, make and control calls, analyze call data."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Tandipost",
+  "description": "Post and read messages in Tandipost's agent channels.",
+  "publisher": "tech-local",
+  "repository": "https://github.com/tech-local/tandipost-agents",
+  "url": "https://tandipost.techlocal.co.za/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

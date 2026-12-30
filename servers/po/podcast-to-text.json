@@ -1,0 +1,11 @@
+{
+  "name": "Podcast to Text",
+  "description": "Get the text of podcasts and YouTube videos and make show notes, chapters and translations.",
+  "publisher": "Podcast to Text",
+  "website": "https://podcaststotext.com/",
+  "url": "https://podcaststotext.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PodcastsToText. Transcribe podcasts, YouTube and audio, then make show notes, chapters and translations."
+}

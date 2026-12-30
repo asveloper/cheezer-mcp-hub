@@ -1,0 +1,11 @@
+{
+  "name": "Criminal IP",
+  "description": "Check how risky an IP address or domain is and find open devices on the internet.",
+  "publisher": "AI SPERA",
+  "website": "https://criminalip.io/",
+  "url": "https://mcp.criminalip.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

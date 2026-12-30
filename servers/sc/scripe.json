@@ -1,0 +1,11 @@
+{
+  "name": "Scripe",
+  "description": "Plan, write, schedule and measure your team's LinkedIn posts in Scripe.",
+  "publisher": "Scripe-GmbH",
+  "website": "https://scripe.io/",
+  "repository": "https://github.com/Scripe-GmbH/scripe-agent",
+  "url": "https://mcp.scripe.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Trading Economics",
+  "description": "Look up economic figures, forecasts and news for 196 countries in Trading Economics.",
+  "publisher": "Trading Economics",
+  "website": "https://tradingeconomics.com/",
+  "url": "https://mcp.tradingeconomics.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

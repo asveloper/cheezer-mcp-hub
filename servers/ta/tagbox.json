@@ -1,0 +1,22 @@
+{
+  "name": "Tagbox",
+  "description": "Find the photos and videos your team keeps in Tagbox and work with them.",
+  "publisher": "Tagbox",
+  "website": "https://www.tagbox.io/",
+  "url": "https://mcp.tagbox.io/mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Tagbox API key",
+      "hint": "In Tagbox under Settings, API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

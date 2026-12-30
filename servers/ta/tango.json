@@ -1,0 +1,10 @@
+{
+  "name": "Tango",
+  "description": "Search U.S. government tenders, contract awards, vendors and grants.",
+  "publisher": "MakeGov",
+  "website": "https://makegov.com/",
+  "url": "https://govcon.dev/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

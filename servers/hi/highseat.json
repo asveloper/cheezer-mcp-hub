@@ -1,0 +1,11 @@
+{
+  "name": "Highseat",
+  "description": "Read a site's web analytics, and manage its notes, goals, funnels, reports and settings.",
+  "publisher": "Highseat",
+  "website": "https://highseat.com/",
+  "repository": "https://github.com/highseat/mcp",
+  "url": "https://mcp.highseat.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

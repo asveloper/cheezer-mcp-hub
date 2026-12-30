@@ -1,0 +1,11 @@
+{
+  "name": "VNDIRECT",
+  "description": "See your account and the shares you own at the broker VNDIRECT in Vietnam.",
+  "publisher": "VNDIRECT",
+  "website": "https://vndirect.com.vn/",
+  "url": "https://mcp.vndirect.com.vn/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "TicketsData",
+  "description": "Compare seats and prices for events on ten ticket sites with the data of TicketsData. It only reads.",
+  "publisher": "TicketsData",
+  "website": "https://ticketsdata.com/",
+  "url": "https://mcp.ticketsdata.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TicketsData API key",
+      "hint": "Copy the key from Dashboard, Settings, MCP Access at ticketsdata.com.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TicketsData. Real-time ticket listings, prices and fees across major ticket marketplaces."
+}

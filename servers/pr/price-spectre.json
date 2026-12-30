@@ -1,0 +1,10 @@
+{
+  "name": "Price Spectre",
+  "description": "Set rules that move your eBay prices when others change theirs, in Price Spectre.",
+  "publisher": "Price Spectre",
+  "website": "https://pricespectre.com/",
+  "url": "https://mcp.pricespectre.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

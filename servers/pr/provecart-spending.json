@@ -1,0 +1,23 @@
+{
+  "name": "ProveCart Spending",
+  "description": "Verification-only checks for digital-service charges and invoices.",
+  "publisher": "ProveCart",
+  "repository": "https://github.com/provecart/provecart-gemini-extension",
+  "url": "https://api.provecart.com/mcp/spending",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "provecart_api_key",
+      "label": "Prove Cart API key",
+      "hint": "Enter your own authorized ProveCart API key from provecart.com/builders. Keep it out of prompts and source control.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": ["provecart_check_digital_service", "provecart_check_invoice"]
+}

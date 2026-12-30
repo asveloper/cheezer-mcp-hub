@@ -1,0 +1,10 @@
+{
+  "name": "Bifolo",
+  "description": "Translate PDF files and photos with Bifolo and keep the layout of the pages.",
+  "publisher": "Bifolo",
+  "website": "https://bifolo.com/",
+  "url": "https://bifolo.com/api/isomor/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

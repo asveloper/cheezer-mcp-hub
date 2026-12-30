@@ -1,0 +1,12 @@
+{
+  "name": "Dazzi",
+  "description": "Find things inside the documents, chats and mail on your Mac or Windows computer with Dazzi.",
+  "publisher": "Dazzi",
+  "website": "https://dazziapp.com/guides/connect-ai/",
+  "repository": "https://github.com/Marker-Inc-Korea/AutoRAG",
+  "url": "https://relay.dazziapp.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "AutoRAG / Dazzi. Local RAG that overfits to your files, mail & chats via LTR + Query-LoRA, with exact citations."
+}

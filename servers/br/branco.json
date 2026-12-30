@@ -1,0 +1,11 @@
+{
+  "name": "BRANCO",
+  "description": "Search French laws and court rulings and make legal calculations.",
+  "publisher": "anatolium89",
+  "website": "https://droit.juan-branco.fr/",
+  "repository": "https://github.com/anatolium89/branco-connectors",
+  "url": "https://droit.juan-branco.fr/api/mcp/oauth",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NSN Lookup",
+  "description": "Look up military stock numbers: parts, makers, pictures and export rules.",
+  "publisher": "NSN Lookup",
+  "website": "https://www.nsnlookup.com/",
+  "url": "https://api.nsnlookup.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "NSN Lookup: National Stock Number (NSN) / NATO Stock Number data. National Stock Number / NATO Stock Number lookup: part numbers, CAGE, export screening, photos."
+}

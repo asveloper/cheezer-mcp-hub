@@ -1,0 +1,11 @@
+{
+  "name": "Postonus",
+  "description": "Draft, schedule and manage social posts from a conversation. Free plan included.",
+  "publisher": "Postonus",
+  "website": "https://postonus.com/",
+  "repository": "https://github.com/postonus/postonus-skills",
+  "url": "https://app.postonus.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

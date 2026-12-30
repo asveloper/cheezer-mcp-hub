@@ -1,0 +1,11 @@
+{
+  "name": "SecurityPal",
+  "description": "Answer security questionnaires from your customers and check vendors in SecurityPal.",
+  "publisher": "SecurityPal",
+  "website": "https://securitypalhq.com/",
+  "url": "https://mcp.securitypalhq.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

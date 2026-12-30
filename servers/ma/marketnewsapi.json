@@ -1,0 +1,23 @@
+{
+  "name": "MarketNewsAPI",
+  "description": "Read fresh news on stocks, crypto and currencies from MarketNewsAPI. It only reads.",
+  "publisher": "MarketNewsAPI",
+  "website": "https://marketnewsapi.com/",
+  "url": "https://mcp.marketnewsapi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MarketNewsAPI API key",
+      "hint": "Token. Use a MarketNewsAPI key from the dashboard. Pro or the 7-day trial is required.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "MarketNewsAPI. Real-time US stock news, press releases, and legal notices. Pro or trial key required."
+}

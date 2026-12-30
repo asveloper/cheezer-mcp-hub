@@ -1,0 +1,12 @@
+{
+  "name": "Shuffle",
+  "description": "Makes videos and posts them to Instagram, TikTok, YouTube, Facebook, LinkedIn, X and Threads.",
+  "publisher": "cherry-nft",
+  "website": "https://www.textshuffle.com/",
+  "repository": "https://github.com/cherry-nft/shuffle-mcp",
+  "url": "https://app.addshuffle.com/api/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "aliases": ["shuffle"],
+  "stars": 0
+}

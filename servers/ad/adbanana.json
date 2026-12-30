@@ -1,0 +1,11 @@
+{
+  "name": "AdBanana",
+  "description": "AI fashion photoshoots, virtual try-on, AI product photos, AI ad creatives and product videos.",
+  "publisher": "AdBanana",
+  "website": "https://adbanana.co/developers",
+  "repository": "https://github.com/Adbanana/adbanana-mcp",
+  "url": "https://api.adbanana.co/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

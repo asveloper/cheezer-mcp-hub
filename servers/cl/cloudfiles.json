@@ -1,0 +1,10 @@
+{
+  "name": "CloudFiles",
+  "description": "Link records in Salesforce to files in cloud storage and make documents with CloudFiles.",
+  "publisher": "CloudFiles",
+  "website": "https://cloudfiles.io/",
+  "url": "https://mcp.cloudfiles.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

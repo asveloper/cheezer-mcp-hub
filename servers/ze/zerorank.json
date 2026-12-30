@@ -1,0 +1,10 @@
+{
+  "name": "ZeroRank",
+  "description": "See how chatbots and Google talk about your brand and what gets it named, with ZeroRank.",
+  "publisher": "ZeroRank",
+  "website": "https://zerorank.ai/",
+  "url": "https://api.zerorank.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

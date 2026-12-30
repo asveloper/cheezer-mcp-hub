@@ -1,0 +1,11 @@
+{
+  "name": "Vakantio",
+  "description": "Search, write and publish travel blogs on vakantio.de.",
+  "publisher": "Vakantio",
+  "website": "https://vakantio.de/skill.md",
+  "url": "https://mcp.vakantio.de/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Search, write, and publish travel blogs on vakantio.de: posts, drafts, trips, comments. OAuth."
+}

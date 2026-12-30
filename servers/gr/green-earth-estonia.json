@@ -1,0 +1,12 @@
+{
+  "name": "Green Earth Estonia",
+  "description": "Look up environment and register facts of places and buildings in Estonia.",
+  "publisher": "Green Earth Estonia",
+  "website": "https://haljas.avaandmed.ee/",
+  "url": "https://haljas.avaandmed.ee/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Green Earth Estonia. Environment and register facts for Estonian places, parcels, buildings and addresses"
+}

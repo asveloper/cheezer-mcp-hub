@@ -1,0 +1,12 @@
+{
+  "name": "LogBrew",
+  "description": "Read LogBrew errors, slow traces, logs, and product analytics, and triage issues with consent.",
+  "publisher": "LogBrewCo",
+  "website": "https://docs.logbrew.co/",
+  "repository": "https://github.com/LogBrewCo/observability",
+  "url": "https://logbrew.co/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "aliases": ["logbrew"],
+  "stars": 5
+}

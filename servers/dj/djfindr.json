@@ -1,0 +1,11 @@
+{
+  "name": "DJfindr",
+  "description": "Book a DJ for your party: search by occasion, place, date and budget and read reviews.",
+  "publisher": "DJfindr",
+  "website": "https://djfindr.com/",
+  "url": "https://mcp.djfindr.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "DJfindr. Find and book DJs by occasion, location, date and budget; read profiles, mixes and reviews."
+}

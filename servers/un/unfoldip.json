@@ -1,0 +1,22 @@
+{
+  "name": "UnfoldIP",
+  "description": "Search over 14 million U.S. patents and read their full claims and descriptions.",
+  "publisher": "UnfoldIP",
+  "website": "https://unfoldip.com/",
+  "url": "https://unfoldip.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "UnfoldIP API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "UnfoldIP Patent Search. Search 14.3M US patents (2005+) and read full claims and descriptions, with cited source links."
+}

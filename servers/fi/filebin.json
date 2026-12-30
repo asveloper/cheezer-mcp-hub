@@ -1,0 +1,12 @@
+{
+  "name": "Filebin",
+  "description": "Put files online with Filebin, give others the link and keep them in order.",
+  "publisher": "Filebin",
+  "website": "https://filebin.ca/",
+  "url": "https://filebin.ca/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Filebin. Upload, share, and manage files."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Panta",
+  "description": "Search jobs and employers in Switzerland, each with a link to its source.",
+  "publisher": "Panta",
+  "website": "https://withpanta.com/data/swiss-jobs/",
+  "url": "https://withpanta.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Panta Swiss Job Market Data. Source-linked Swiss job and employer data. Public market tools; personal workspace tools use OAuth."
+}

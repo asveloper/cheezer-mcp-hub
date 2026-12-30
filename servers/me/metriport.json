@@ -1,0 +1,12 @@
+{
+  "name": "Metriport",
+  "description": "Get your patients' medical records from other US clinics through Metriport.",
+  "publisher": "Metriport",
+  "website": "https://metriport.com/",
+  "url": "https://mcp.metriport.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "medicine, healthcare"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "DryProbe",
+  "description": "Verify email addresses over SMTP without sending mail, for forms, list hygiene, and AI agents.",
+  "publisher": "AllBloomin",
+  "website": "https://dryprobe.com/",
+  "repository": "https://github.com/AllBloomin/dryprobe-gemini-extension",
+  "url": "https://mcp.dryprobe.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "dryprobe_api_key",
+      "label": "Dry Probe API Key",
+      "hint": "Your DryProbe API key (dp_live_...).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

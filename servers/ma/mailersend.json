@@ -1,0 +1,11 @@
+{
+  "name": "MailerSend",
+  "description": "Look after the emails, templates and sending domains of your app in MailerSend.",
+  "publisher": "MailerSend",
+  "website": "https://mailersend.com/",
+  "url": "https://mcp.mailersend.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Medidata",
+  "description": "Plan clinical trials and rank possible study sites with Medidata's data.",
+  "publisher": "Medidata",
+  "website": "https://medidata.com/",
+  "url": "https://mcp.imedidata.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "medicine, healthcare"
+}

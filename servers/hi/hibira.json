@@ -1,0 +1,11 @@
+{
+  "name": "Hibira",
+  "description": "Create and manage Hibira realtime apps (Pusher protocol compatible).",
+  "publisher": "Hibira",
+  "website": "https://hibira.io/",
+  "repository": "https://github.com/hibira-io/agent-plugin",
+  "url": "https://hibira.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Extend",
+  "description": "Turn documents into structured data: read, sort, split them and fill in PDF forms.",
+  "publisher": "Extend",
+  "website": "https://www.extend.ai/",
+  "repository": "https://github.com/extend-hq/extend-agent-plugin",
+  "url": "https://mcp.extend.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 2,
+  "searchText": "Turn documents into structured data: parse, extract, classify, split, and fill PDF forms."
+}

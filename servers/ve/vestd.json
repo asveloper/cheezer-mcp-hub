@@ -1,0 +1,12 @@
+{
+  "name": "Vestd",
+  "description": "Read your company's shares, share schemes and rewards kept in Vestd.",
+  "publisher": "Vestd",
+  "website": "https://vestd.com/",
+  "url": "https://app.vestd.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Vestd. Query cap table, share schemes, rewards and governance data held in Vestd."
+}

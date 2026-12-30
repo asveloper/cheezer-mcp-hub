@@ -1,0 +1,11 @@
+{
+  "name": "TheDeskMonitor",
+  "description": "Look after your staff in TheDeskMonitor: who works when and where, and what it costs.",
+  "publisher": "TheDeskMonitor",
+  "website": "https://thedeskmonitor.com/",
+  "url": "https://api.thedeskmonitor.com/api/mcp/v1/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "DeskMonitor. DeskMonitor: 104 workforce-intelligence tools, OAuth 2.1, free demo key."
+}

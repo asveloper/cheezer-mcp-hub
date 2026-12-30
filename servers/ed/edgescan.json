@@ -1,0 +1,11 @@
+{
+  "name": "Edgescan",
+  "description": "See which security holes Edgescan found in the websites and systems of your company. It only reads.",
+  "publisher": "Edgescan",
+  "website": "https://edgescan.com/",
+  "url": "https://mcp.edgescan.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

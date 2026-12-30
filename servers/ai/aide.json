@@ -1,0 +1,11 @@
+{
+  "name": "Aide",
+  "description": "AI customer service: set up an AI support agent, search knowledge, look up orders, answer customers.",
+  "publisher": "Aide",
+  "website": "https://aide.app/",
+  "repository": "https://github.com/aideapp/aide-mcp",
+  "url": "https://app-api.aide.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

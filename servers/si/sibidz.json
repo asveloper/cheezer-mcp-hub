@@ -1,0 +1,11 @@
+{
+  "name": "SIBIDZ",
+  "description": "Card marketplace: browse, bid, offer and chat; approved sellers create and manage listings.",
+  "publisher": "ni33les",
+  "website": "https://sibidz.io/developers",
+  "repository": "https://github.com/ni33les/sibidz-gemini-extension",
+  "url": "https://sibidz.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

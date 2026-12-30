@@ -1,0 +1,10 @@
+{
+  "name": "ANIMUS",
+  "description": "Work with the homes and neighborhoods you run on the platform ANIMUS from Germany.",
+  "publisher": "ANIMUS",
+  "website": "https://animus.de/",
+  "url": "https://mcp.animus.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

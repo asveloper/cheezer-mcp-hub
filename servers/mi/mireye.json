@@ -1,0 +1,11 @@
+{
+  "name": "Mireye",
+  "description": "Mireye Earth: free public geospatial data, parcel enrichment and search.",
+  "publisher": "Mireye",
+  "website": "https://api.mireye.com/",
+  "repository": "https://github.com/Mireye-Labs/skills",
+  "url": "https://api.mireye.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

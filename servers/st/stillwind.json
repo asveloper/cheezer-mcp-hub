@@ -1,0 +1,10 @@
+{
+  "name": "Stillwind",
+  "description": "Order symbols and footprints of electronic parts for KiCad and Altium from Stillwind.",
+  "publisher": "Stillwind",
+  "website": "https://stillwind.ai/",
+  "url": "https://mcp.stillwind.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

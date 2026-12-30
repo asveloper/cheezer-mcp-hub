@@ -1,0 +1,10 @@
+{
+  "name": "Subscriby",
+  "description": "Sell access to your private channels and groups and see who paid in Subscriby.",
+  "publisher": "Subscriby",
+  "website": "https://subscriby.net/",
+  "url": "https://mcp.subscriby.net/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

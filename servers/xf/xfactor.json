@@ -1,0 +1,11 @@
+{
+  "name": "XFactor",
+  "description": "See what drives the sales figures of your company and weigh decisions in XFactor.",
+  "publisher": "XFactor",
+  "website": "https://xfactor.io/",
+  "url": "https://mcp.xfactor.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

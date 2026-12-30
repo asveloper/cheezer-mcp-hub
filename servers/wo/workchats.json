@@ -1,0 +1,11 @@
+{
+  "name": "Workchats",
+  "description": "Read and act on your Workchats messages, tasks, meetings and files. You approve every send.",
+  "publisher": "Octogle",
+  "website": "https://developers.workchats.com/",
+  "repository": "https://github.com/Octogle/workchats-mcp",
+  "url": "https://mcp.workchats.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

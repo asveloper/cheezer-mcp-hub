@@ -1,0 +1,11 @@
+{
+  "name": "XMemo",
+  "description": "User-owned Memory OS: persistent, governed memory and a public REST API.",
+  "publisher": "yonro",
+  "website": "https://xmemo.dev/",
+  "repository": "https://github.com/yonro/xmemo-gemini-cli",
+  "url": "https://xmemo.dev/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Letterly",
+  "description": "Search, rewrite and translate your voice notes and meetings from Letterly.",
+  "publisher": "Letterly",
+  "website": "https://letterly.app/",
+  "repository": "https://github.com/letterlyapp/letterly-mcp",
+  "url": "https://mcp.letterly.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Letterly. Bring Letterly voice notes and meetings into your AI chat to search, rewrite, translate, and more."
+}

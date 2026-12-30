@@ -1,0 +1,10 @@
+{
+  "name": "MosoFin",
+  "description": "Connect to MosoFin: authenticated, workspace-scoped, read-only financial data across connected SaaS platforms.",
+  "publisher": "MosoFin",
+  "repository": "https://github.com/MosoFin/mosofin-gemini-extension",
+  "url": "https://mcp.mosofin.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

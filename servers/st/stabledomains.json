@@ -1,0 +1,11 @@
+{
+  "name": "StableDomains",
+  "description": "USDC/USDT domain registrar on 8 chains, card checkout for people, expiring drops, WHOIS/DNS tools.",
+  "publisher": "ethancain5530",
+  "website": "https://stabledomains.net/",
+  "repository": "https://github.com/ethancain5530/stabledomains-mcp",
+  "url": "https://stabledomains.net/api/mcp/discover",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

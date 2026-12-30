@@ -1,0 +1,11 @@
+{
+  "name": "Granite Manager",
+  "description": "Granite Manager CRM for countertop fabricators: deals, customers, quotes, schedule, invoices.",
+  "publisher": "Granite Manager",
+  "website": "https://granite-manager.com/connect-ai",
+  "repository": "https://github.com/Granite-manager/granite-manager-ai",
+  "url": "https://api.granite-manager.com/v1/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

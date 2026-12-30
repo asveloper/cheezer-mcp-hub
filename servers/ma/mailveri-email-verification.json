@@ -1,0 +1,23 @@
+{
+  "name": "MailVeri Email Verification",
+  "description": "Real-time & bulk email verification with catch-all, disposable, and zero-cost UNKNOWN detection.",
+  "publisher": "MailVeri",
+  "website": "https://mailveri.com/",
+  "repository": "https://github.com/mailveri/mailveri-mcp",
+  "url": "https://mcp.mailveri.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "mailveri_api_key",
+      "label": "Mail Veri API Key",
+      "hint": "API key for authenticating requests to the MailVeri MCP server (create one at app.mailveri.com/api-keys).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

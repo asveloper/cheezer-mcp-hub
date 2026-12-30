@@ -1,0 +1,10 @@
+{
+  "name": "Pilot Protocol",
+  "description": "Message friends' agents and send files through your own hosted Pilot node.",
+  "publisher": "pilot-protocol",
+  "repository": "https://github.com/pilot-protocol/pilot-connectors",
+  "url": "https://cloud.pilotprotocol.network/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

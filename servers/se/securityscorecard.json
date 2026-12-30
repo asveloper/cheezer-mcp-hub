@@ -1,0 +1,11 @@
+{
+  "name": "SecurityScorecard",
+  "description": "See how secure your company and its suppliers are, with grades by SecurityScorecard.",
+  "publisher": "SecurityScorecard",
+  "website": "https://securityscorecard.io/",
+  "url": "https://mcp.securityscorecard.io/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

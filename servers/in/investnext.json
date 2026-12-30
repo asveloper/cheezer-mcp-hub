@@ -1,0 +1,11 @@
+{
+  "name": "InvestNext",
+  "description": "See the deals and investors of your real estate funds in InvestNext. It only reads.",
+  "publisher": "InvestNext",
+  "website": "https://investnext.com/",
+  "url": "https://mcp.investnext.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

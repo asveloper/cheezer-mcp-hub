@@ -1,0 +1,11 @@
+{
+  "name": "WisdomAI",
+  "description": "Ask questions about your company's data in plain words and get answers from WisdomAI.",
+  "publisher": "WisdomAI",
+  "website": "https://www.wisdom.ai/",
+  "url": "https://mcp.wisdom.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

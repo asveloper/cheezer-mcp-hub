@@ -1,0 +1,12 @@
+{
+  "name": "Safe Lagoon",
+  "description": "Set screen time rules for your child's phone and see where it is, with Safe Lagoon.",
+  "publisher": "Safe Lagoon",
+  "website": "https://safelagoon.com/en/connect-ai/",
+  "repository": "https://github.com/Safe-Lagoon/safelagoon-mcp",
+  "url": "https://mcp.safelagoon.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SafeLagoon. Connect a SafeLagoon parent account to check screen time and manage family device rules."
+}

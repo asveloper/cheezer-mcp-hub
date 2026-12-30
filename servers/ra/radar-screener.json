@@ -1,0 +1,12 @@
+{
+  "name": "Radar Screener",
+  "description": "Check a crypto token and its creator for signs of fraud, on 62 blockchains. It only reads.",
+  "publisher": "Radar",
+  "website": "https://radarscreener.xyz/agents",
+  "repository": "https://github.com/RadarDexHQ/radar-mcp",
+  "url": "https://radarscreener.xyz/api/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Radar MCP. Read-only token safety, deployer forensics, same-ticker checks and market feeds across 62 chains."
+}

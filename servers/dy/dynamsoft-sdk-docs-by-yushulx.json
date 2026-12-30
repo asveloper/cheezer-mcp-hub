@@ -1,0 +1,81 @@
+{
+  "name": "Dynamsoft SDK Docs by yushulx",
+  "description": "Look up the documentation and samples of Dynamsoft's barcode, document and scanner SDKs.",
+  "publisher": "yushulx",
+  "repository": "https://github.com/yushulx/dynamsoft-sdk-skill",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "excludeTools": ["prepare_trial_license", "get_trial_license", "describe_license"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "simple-dynamsoft-mcp",
+      "version": "7.9.9",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "simple-dynamsoft-mcp",
+    "args": [],
+    "env": {
+      "MCP_TEST_IMAGE_TOOLS": "off"
+    },
+    "lives": false,
+    "bytes": 88371200
+  },
+  "tools": [
+    {
+      "name": "get_index",
+      "title": "Get Index",
+      "description": "Get a compact index of the public Dynamsoft offerings, editions, platforms, versions, and available docs/samples. WHEN TO USE: - As the first call in any conversation to discover what is available…",
+      "readOnly": true
+    },
+    {
+      "name": "search",
+      "title": "Search",
+      "description": "Search across documentation and samples using semantic (RAG) search with fuzzy fallback. WHEN TO USE: - To find docs or samples by keyword, topic, or exact sample ID. - To look up specific scenarios…",
+      "readOnly": true
+    },
+    {
+      "name": "read_document",
+      "title": "Read Document",
+      "description": "Read the full text of a Dynamsoft documentation page by its doc:// URI. WHEN TO USE: - After search returns doc:// results whose matched passages do not cover the question: call read_document with…",
+      "readOnly": true
+    },
+    {
+      "name": "list_samples",
+      "title": "List Samples",
+      "description": "List all available sample IDs and URIs for a given product/edition/platform scope. WHEN TO USE: - To browse the full catalog of samples available for a product/edition/platform. - To discover sample…",
+      "readOnly": true
+    },
+    {
+      "name": "resolve_version",
+      "title": "Resolve Version",
+      "description": "Resolve a concrete latest-major version number for a Dynamsoft product/edition/platform. WHEN TO USE: - To get the exact current version string (e.g. '10.4.2001') for use in package installation or…",
+      "readOnly": true
+    },
+    {
+      "name": "get_quickstart",
+      "title": "Get Quickstart",
+      "description": "Get an opinionated quickstart with installation instructions and working sample code for a target product/edition/platform. WHEN TO USE: - When the user wants to get started quickly with a Dynamsoft…",
+      "readOnly": true
+    },
+    {
+      "name": "get_sample_files",
+      "title": "Get Sample Files",
+      "description": "Get the full project files for a known sample and return them inline as text. WHEN TO USE: - When you have a sample_id (from list_samples) or a sample:// resource_uri (from search) and need the…",
+      "readOnly": true
+    },
+    {
+      "name": "get_license_guide",
+      "title": "License key wiring guide",
+      "description": "How to wire a Dynamsoft license key into an app for a platform. WHEN TO USE: - Before writing any license setup code, so the initialization call matches the SDK. - When the user asks where to put the…",
+      "readOnly": true
+    },
+    {
+      "name": "get_trial_page_url",
+      "title": "Manual trial application URL",
+      "description": "Official Dynamsoft trial-license page for a product and edition. WHEN TO USE: - The user prefers to apply by hand instead of signing in from this server. - Interactive sign-in is unavailable (no…",
+      "readOnly": true
+    }
+  ]
+}

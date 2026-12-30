@@ -1,0 +1,12 @@
+{
+  "name": "GigHQ",
+  "description": "Keep track of your job applications and research companies and jobs in GigHQ.",
+  "publisher": "GigHQ",
+  "website": "https://www.gighq.ai/",
+  "repository": "https://github.com/gighq-ai/gighq-skill",
+  "url": "https://mcp.gighq.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "GigHQ.ai. Job-search tracker for AI agents: applications, stale follow-ups, skills gaps, H-1B lookup."
+}

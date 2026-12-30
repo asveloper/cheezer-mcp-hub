@@ -1,0 +1,10 @@
+{
+  "name": "dobartek.hr",
+  "description": "Find meals to be delivered in Zagreb, Split and other Croatian towns on dobartek.hr.",
+  "publisher": "dobartek.hr",
+  "website": "https://dobartek.hr/",
+  "url": "https://mcp.dobartek.hr/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

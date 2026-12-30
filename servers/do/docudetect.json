@@ -1,0 +1,11 @@
+{
+  "name": "DocuDetect",
+  "description": "Places signature, date, text and checkbox fields on PDF forms, then fills, sends and tracks them.",
+  "publisher": "mediasave",
+  "website": "https://docudetect.com/ai",
+  "repository": "https://github.com/mediasave/docudetect-ai",
+  "url": "https://docudetect.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SovSales Radar",
+  "description": "Search German public tenders and set up a radar for your company.",
+  "publisher": "jkunisch",
+  "website": "https://sovereignsalesswarm.de/",
+  "repository": "https://github.com/jkunisch/sovsales-radar",
+  "url": "https://api.sovereignsalesswarm.de/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

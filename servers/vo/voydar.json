@@ -1,0 +1,11 @@
+{
+  "name": "Voydar",
+  "description": "Look up ships with their tracks, port calls, fleets and sanctions on Voydar.",
+  "publisher": "Voydar",
+  "website": "https://www.voydar.com/",
+  "url": "https://www.voydar.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Voydar. Maritime intelligence: vessels, tracks, port calls, company fleets and sanctions screening, sourced."
+}

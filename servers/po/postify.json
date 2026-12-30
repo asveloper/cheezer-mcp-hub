@@ -1,0 +1,11 @@
+{
+  "name": "Postify",
+  "description": "Social media scheduling: draft, schedule and publish posts to your channels, and read analytics.",
+  "publisher": "DevinoSolutions",
+  "website": "https://usepostify.com/docs/connecting-ai-assistants",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.usepostify.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

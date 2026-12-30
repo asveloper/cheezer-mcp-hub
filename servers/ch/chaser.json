@@ -1,0 +1,10 @@
+{
+  "name": "Chaser",
+  "description": "Create, assign and follow up tasks your team keeps in Slack with Chaser.",
+  "publisher": "Chaser",
+  "website": "https://www.trychaser.com/",
+  "url": "https://api.trychaser.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DesignMD Pro",
+  "description": "Search curated website design systems and read their DESIGN.md tokens, guidance and revisions.",
+  "publisher": "DesignMD Pro",
+  "website": "https://www.designmdpro.app/",
+  "repository": "https://github.com/designmdpro/mcp-manifest",
+  "url": "https://www.designmdpro.app/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

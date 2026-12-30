@@ -1,0 +1,11 @@
+{
+  "name": "Re Culture Public Guidance",
+  "description": "English And Arabic Public Guidance On Human Judgement, With Versioned Sources And Review Limits.",
+  "publisher": "israrulhaq7013-web",
+  "repository": "https://github.com/israrulhaq7013-web/re-culture-human-judgement",
+  "url": "https://re-culture-public-guidance-mcp.reculture-independent.workers.dev/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["list_public_guidance", "get_public_guidance"]
+}

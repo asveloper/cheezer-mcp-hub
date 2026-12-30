@@ -1,0 +1,11 @@
+{
+  "name": "Bitbo",
+  "description": "Look up the Bitcoin price, charts and on-chain figures on Bitbo.",
+  "publisher": "Bitbo",
+  "website": "https://bitbo.io/",
+  "url": "https://mcp.bitbo.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

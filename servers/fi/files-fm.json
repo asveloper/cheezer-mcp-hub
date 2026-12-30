@@ -1,0 +1,11 @@
+{
+  "name": "Files.fm",
+  "description": "Official Files.fm: find, read, upload, organize files and manage DMS records and calendars.",
+  "publisher": "filesdotfm",
+  "website": "https://files.fm/api.php",
+  "repository": "https://github.com/filesdotfm/filesfm-mcp",
+  "url": "https://files.fm/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,51 @@
+{
+  "name": "HeroUI",
+  "description": "Look up HeroUI's React components: their documentation, source code, styles and themes.",
+  "publisher": "HeroUI",
+  "website": "https://heroui.com/",
+  "repository": "https://github.com/heroui-inc/heroui-mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 67,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@heroui/react-mcp",
+      "version": "1.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "heroui-react-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 48132096
+  },
+  "tools": [
+    {
+      "name": "list_components",
+      "description": "List all available components in HeroUI v3 - v2 components NOT supported. VERSION INFO: This returns v3 components only - NOT v2 components. Migration from v2 is available - visit…"
+    },
+    {
+      "name": "get_component_docs",
+      "description": "Get complete component documentation (including examples, props, usage) directly from heroui.com. Accepts an array of component names and returns the full MDX documentation for each component…"
+    },
+    {
+      "name": "get_component_source_code",
+      "description": "Get the actual React/TypeScript source code implementation of HeroUI v3 components. Accepts an array of component names and returns source code for each. Returns the internal implementation for…"
+    },
+    {
+      "name": "get_component_source_styles",
+      "description": "Get the CSS styles and BEM classes for HeroUI v3 components. Accepts an array of component names and returns styles for each. Returns the complete CSS implementation including all variants and…"
+    },
+    {
+      "name": "get_theme_variables",
+      "description": "Get HeroUI v3 default theme variables and design tokens (actual variable values). Includes both light and dark mode variables for all categories: - Colors: Color tokens (accent, success, danger…"
+    },
+    {
+      "name": "get_docs",
+      "description": "Get HeroUI v3 React documentation content for guides, principles, and release notes (NOT component docs). Fetches official documentation from heroui.com. Returns the complete MDX content of…"
+    }
+  ]
+}

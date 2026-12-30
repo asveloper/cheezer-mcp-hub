@@ -1,0 +1,12 @@
+{
+  "name": "AMIRA",
+  "description": "Search projects, publications and items of the Africa Multiple research collection.",
+  "publisher": "University of Bayreuth",
+  "repository": "https://github.com/AM-Digital-Research-Environment/amira-mcp-server#readme",
+  "url": "https://data.africamultiple.uni-bayreuth.de/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "AMIRA — Africa Multiple Research Data. Read-only access to AMIRA, the Africa Multiple research-data platform on Omeka S."
+}

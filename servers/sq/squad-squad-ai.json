@@ -1,0 +1,12 @@
+{
+  "name": "Squad",
+  "description": "Turn customer feedback into insights and plans for your product in Squad.",
+  "publisher": "Squad AI",
+  "website": "https://docs.meetsquad.ai/",
+  "repository": "https://github.com/the-basilisk-ai/squad-mcp",
+  "url": "https://mcp.meetsquad.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Squad. Decision intelligence for product teams. Turn scattered feedback into signal you can act on."
+}

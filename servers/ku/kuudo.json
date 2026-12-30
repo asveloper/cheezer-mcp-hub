@@ -1,0 +1,12 @@
+{
+  "name": "Kuudo",
+  "description": "Manage your Amazon ads, pull their reports and ask Amazon's marketing data through Kuudo.",
+  "publisher": "Kuudo",
+  "website": "https://www.kuudo.com/",
+  "repository": "https://github.com/KuudoAI/amazon-ads-mcp",
+  "url": "https://ads.kuudo.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kuudo Amazon Ads MCP Server. Manage Amazon Ads campaigns, pull reports and run AMC queries. Browser OAuth or self-hosted."
+}

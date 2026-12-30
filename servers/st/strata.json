@@ -1,0 +1,12 @@
+{
+  "name": "Strata",
+  "description": "Test MetaTrader 5 trading systems and signals for warning signs before you trust them.",
+  "publisher": "Strata",
+  "website": "https://stratatester.com/",
+  "repository": "https://github.com/crxscent/strata-kit",
+  "url": "https://stratatester.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Strata — trading system tester. Audit MT5 EAs and trading signals (A–F grade, red flags) and the chance to pass prop challenges."
+}

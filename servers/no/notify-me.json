@@ -1,0 +1,23 @@
+{
+  "name": "Notify Me!",
+  "description": "Manage back-in-stock, pre-order and wishlist messages of your Shopify store.",
+  "publisher": "Notify Me!",
+  "website": "https://api.notify-me.app/",
+  "url": "https://mcp.notify-me.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Notify Me! API key",
+      "hint": "Your Notify Me! API key as a token. Create a key in the admin panel (Settings → API keys); MCP needs a plan that includes it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Notify Me! Back in Stock, Pre-Order & Wishlist. Read analytics and change back-in-stock, pre-order, wishlist and low-stock settings on Shopify.. e-commerce, ecommerce, online store"
+}

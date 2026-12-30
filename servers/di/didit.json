@@ -1,0 +1,14 @@
+{
+  "name": "Didit",
+  "description": "Verify identities and businesses, screen for fraud and monitor transactions in Didit.",
+  "publisher": "Didit",
+  "website": "https://didit.me/",
+  "repository": "https://github.com/didit-protocol/mcp",
+  "url": "https://mcp.didit.me/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 3,
+  "searchText": "Didit. KYC, KYB, AML screening, age, phone and email verification, transaction monitoring, authentication."
+}

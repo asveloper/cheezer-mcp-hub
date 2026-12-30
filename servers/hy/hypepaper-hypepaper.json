@@ -1,0 +1,13 @@
+{
+  "name": "HypePaper",
+  "description": "Find research papers, compare their results and see who knows a field well.",
+  "publisher": "HypePaper",
+  "website": "https://hypepaper.app/",
+  "repository": "https://github.com/ca1773130n/hypepaper-plugin",
+  "url": "https://api.hypepaper.app/api/v1/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "HypePaper. A knowledge graph for each research subfield, new papers added daily. Your agent asks, it cites."
+}

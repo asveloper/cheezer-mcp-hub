@@ -1,0 +1,10 @@
+{
+  "name": "stock.estate",
+  "description": "Look up campaigns for loans to building projects on stock.estate from Romania. It only reads.",
+  "publisher": "stock.estate",
+  "website": "https://stock.estate/",
+  "url": "https://mcp.stock.estate/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true
+}

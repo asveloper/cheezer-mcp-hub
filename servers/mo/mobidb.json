@@ -1,0 +1,10 @@
+{
+  "name": "MobiDB",
+  "description": "Look up which parts of a protein have no fixed shape in the database MobiDB. It only reads.",
+  "publisher": "University of Padua",
+  "website": "https://mobidb.org/",
+  "url": "https://mcp.mobidb.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true
+}

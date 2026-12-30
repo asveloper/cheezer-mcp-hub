@@ -1,0 +1,11 @@
+{
+  "name": "OpenClaw Agent by Nova (CIVAI)",
+  "description": "Hand a task to a personal agent that keeps its context.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/openclaw-agent",
+  "repository": "https://github.com/civai-technologies/openclaw-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/openclaw-agent",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

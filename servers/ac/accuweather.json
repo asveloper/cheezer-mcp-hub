@@ -1,0 +1,22 @@
+{
+  "name": "AccuWeather",
+  "description": "Get current weather, hourly and daily forecasts and alerts for any place, from AccuWeather.",
+  "publisher": "AccuWeather",
+  "website": "https://www.accuweather.com/",
+  "url": "https://dataservice.accuweather.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "AccuWeather API key",
+      "hint": "On the subscriptions page of developer.accuweather.com. The free trial and the Elite plan include it.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

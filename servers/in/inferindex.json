@@ -1,0 +1,12 @@
+{
+  "name": "InferIndex",
+  "description": "Compare what language models cost at more than 170 providers and work out your bill in InferIndex.",
+  "publisher": "InferIndex",
+  "website": "https://inferindex.dev/",
+  "repository": "https://github.com/InferIndex/inferindex-docs",
+  "url": "https://mcp.inferindex.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "InferIndex. LLM API prices across 170+ providers: cheapest offers, history, rankings, market index, GPU rentals."
+}

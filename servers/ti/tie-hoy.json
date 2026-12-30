@@ -1,0 +1,11 @@
+{
+  "name": "TIE Hoy",
+  "description": "See whether your residence card is ready at your police office in Spain.",
+  "publisher": "TIE Hoy",
+  "website": "https://tiehoy.com/",
+  "url": "https://api.tiehoy.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TIE Hoy. Spain TIE card pickup lote by police office, and when a given lote will be ready."
+}

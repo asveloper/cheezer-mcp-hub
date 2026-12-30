@@ -1,0 +1,11 @@
+{
+  "name": "clip.video",
+  "description": "Get short upright clips with captions out of a long video, or its words as text.",
+  "publisher": "clip.video",
+  "website": "https://clip.video/",
+  "url": "https://clip.video/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "clip.video. Turn long videos into short vertical captioned clips, captions or transcripts."
+}

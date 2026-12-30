@@ -1,0 +1,12 @@
+{
+  "name": "Kismet Travel",
+  "description": "Search hotels by what you wish for, with free rooms and prices.",
+  "publisher": "Kismet",
+  "website": "https://kismet.travel/",
+  "repository": "https://github.com/kismet-tech/kismet-travel-mcp-v2",
+  "url": "https://mcp.kismet.travel/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Semantic hotel search with real-time availability and price comparison for Kismet Travel. travel, booking, trips"
+}

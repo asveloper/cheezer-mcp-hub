@@ -1,0 +1,11 @@
+{
+  "name": "Realry",
+  "description": "Compare fashion prices, sizes and stock of over 1,000 shops on Realry.",
+  "publisher": "Realry",
+  "website": "https://realry.com/",
+  "url": "https://realry.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Realry — fashion price comparison. Search fashion across 1,000+ retailers; compare prices, sizes and stock by country."
+}

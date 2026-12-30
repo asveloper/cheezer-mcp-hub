@@ -1,0 +1,10 @@
+{
+  "name": "eToro Trading",
+  "description": "Look up markets, your portfolio and watchlists and trade on eToro, first on a demo account.",
+  "publisher": "eToro",
+  "repository": "https://github.com/NunoMotaRicardo/e-toro-plugin-ai",
+  "url": "https://mcp.public-api.etoro.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

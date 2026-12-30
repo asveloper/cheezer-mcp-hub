@@ -1,0 +1,23 @@
+{
+  "name": "PreReason",
+  "description": "Get the state of the financial markets with the results of listed companies.",
+  "publisher": "PreReason",
+  "website": "https://www.prereason.com/",
+  "repository": "https://github.com/PreReason/mcp",
+  "url": "https://api.prereason.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "PreReason API key, pasted as is with no prefix. Optional: without it the catalogue tools work.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 9
+}

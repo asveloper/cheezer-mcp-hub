@@ -1,0 +1,10 @@
+{
+  "name": "Bill Alps",
+  "description": "Look up and manage bills in your Bill Alps account.",
+  "publisher": "wap-sarl",
+  "repository": "https://github.com/wap-sarl/bill-alps-gemini-cli",
+  "url": "https://api.bill-alps.ch/mcp",
+  "category": "development",
+  "signIn": ["own_app"],
+  "stars": 0
+}

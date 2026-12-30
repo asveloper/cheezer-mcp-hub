@@ -1,0 +1,12 @@
+{
+  "name": "Lukka Compliance",
+  "description": "Check blockchain addresses for risk, sanctions and signs of money laundering with Lukka.",
+  "publisher": "Lukka",
+  "website": "https://lukka.tech/",
+  "url": "https://aml.mcp.lukka.tech",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Lukka Blockchain Analytics & Compliance MCP. Blockchain address risk scoring, AML reports, sanctions screening and counterparty exposure."
+}

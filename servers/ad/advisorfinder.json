@@ -1,0 +1,12 @@
+{
+  "name": "AdvisorFinder",
+  "description": "Find and check registered financial advisors in the U.S.: record, fees and credentials.",
+  "publisher": "AdvisorFinder",
+  "website": "https://advisorfinder.com/",
+  "repository": "https://github.com/drew-keever/advisorfinder-mcp",
+  "url": "https://mcp.advisorfinder.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search and vet SEC-registered financial advisors: profiles, disclosures, firm fees, credentials."
+}

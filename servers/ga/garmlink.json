@@ -1,0 +1,11 @@
+{
+  "name": "Garmlink",
+  "description": "Garmin watch data: activities, sleep, HRV, recovery. Never writes to Garmin.",
+  "publisher": "Garmlink",
+  "website": "https://garmlink.ai/",
+  "repository": "https://github.com/garmlink/garmlink.ai",
+  "url": "https://api.garmlink.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

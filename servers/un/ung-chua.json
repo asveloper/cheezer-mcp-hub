@@ -1,0 +1,12 @@
+{
+  "name": "Đúng Chưa?",
+  "description": "Learn the tones of Vietnamese, as spoken in Hanoi and in Saigon.",
+  "publisher": "Đúng Chưa?",
+  "website": "https://dungchua.app/",
+  "repository": "https://github.com/venkork/dungchua-mcp",
+  "url": "https://dungchua.app/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Đúng Chưa?. Vietnamese tone pitch-contour guides and acoustic recording gate checks via Remote MCP."
+}

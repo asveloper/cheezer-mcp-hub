@@ -1,0 +1,12 @@
+{
+  "name": "Journey Foods",
+  "description": "Find food ingredients, their suppliers and raw material prices at Journey Foods. It only reads.",
+  "publisher": "Journey Foods",
+  "website": "https://journeyfoods.io/",
+  "repository": "https://github.com/JourneyFoodsDev/journey-mcp",
+  "url": "https://mcp.journeyfoods.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Journey. Read-only food supplier, ingredient, commodity and novel price data from Journey Foods."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "TelcoData",
+  "description": "Look up carriers, areas and history of phone numbers in North America.",
+  "publisher": "TelcoData",
+  "website": "https://www.telcodata.us/",
+  "url": "https://api.telcodata.us/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TelcoData API key",
+      "hint": "Your TelcoData.US API key (token)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "North American telephone numbering data: carriers, rate centers, OCNs, and number history."
+}

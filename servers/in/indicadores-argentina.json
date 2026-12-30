@@ -1,0 +1,11 @@
+{
+  "name": "Indicadores Argentina",
+  "description": "Look up Argentine companies, public tenders, the dollar and inflation.",
+  "publisher": "Indicadores Argentina",
+  "website": "https://indicadores.ar/api-empresas",
+  "url": "https://indicadores.ar/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Indicadores Argentina. Empresas argentinas por CUIT, licitaciones del Estado y series económicas: dólar, inflación y UVA."
+}

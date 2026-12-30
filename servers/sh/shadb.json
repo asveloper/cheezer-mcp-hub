@@ -1,0 +1,13 @@
+{
+  "name": "ShaDB",
+  "description": "Look up any of 5.8 million companies in Japan in official records, with their changes.",
+  "publisher": "ShaDB",
+  "website": "https://shadb.com/",
+  "repository": "https://github.com/n-asuy/shadb-mcp",
+  "url": "https://shadb.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "ShaDB. Search and verify 5.83M Japanese corporations from NTA, gBizINFO, and EDINET on shadb.com."
+}

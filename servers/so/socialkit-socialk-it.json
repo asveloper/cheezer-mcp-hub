@@ -1,0 +1,23 @@
+{
+  "name": "SocialKit (socialk.it)",
+  "description": "Draft, schedule and publish posts on X, LinkedIn, Instagram, TikTok, YouTube and 6 more networks.",
+  "publisher": "socialk-it",
+  "website": "https://socialk.it/",
+  "repository": "https://github.com/socialk-it/socialkit-mcp",
+  "url": "https://app.socialk.it/core/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "socialkit_key",
+      "label": "Social Kit personal key",
+      "hint": "Create it at app.socialk.it, user menu, API.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

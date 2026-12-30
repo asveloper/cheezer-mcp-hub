@@ -1,0 +1,10 @@
+{
+  "name": "ZeroMark",
+  "description": "Your taste in X: what you kept, let go and concluded in ZeroMark. Read-only.",
+  "publisher": "asheus",
+  "repository": "https://github.com/asheus/zeromark-gemini-extension",
+  "url": "https://www.zeromark.io/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

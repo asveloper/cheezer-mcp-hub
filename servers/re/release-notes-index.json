@@ -1,0 +1,10 @@
+{
+  "name": "Release Notes Index",
+  "description": "Look up what is new in software products, from the release notes of many makers.",
+  "publisher": "Release Notes Index",
+  "website": "https://releases.sh/",
+  "url": "https://mcp.releases.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

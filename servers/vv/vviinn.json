@@ -1,0 +1,22 @@
+{
+  "name": "VVIINN",
+  "description": "Search your shop's products by words or pictures with VVIINN.",
+  "publisher": "VVIINN",
+  "website": "https://vviinn.com/",
+  "url": "https://api.vviinn.com/mcp",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "VVIINN API key",
+      "hint": "Issued in your vviinn site settings.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Context layer with semantic and visual search and discovery for agentic commerce — by vviinn.. e-commerce, ecommerce, online store"
+}

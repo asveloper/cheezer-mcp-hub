@@ -1,0 +1,11 @@
+{
+  "name": "StoreMundi",
+  "description": "European webshop data for GTM agents: platform, tools, switches, company and contact details.",
+  "publisher": "StoreMundi",
+  "website": "https://storemundi.eu/",
+  "repository": "https://github.com/storemundi/storemundi-mcp",
+  "url": "https://storemundi.eu/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

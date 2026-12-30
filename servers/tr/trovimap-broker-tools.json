@@ -1,0 +1,10 @@
+{
+  "name": "Trovimap Broker Tools",
+  "description": "Find out what homes in Spain are worth with your broker account at Trovimap.",
+  "publisher": "Trovimap",
+  "website": "https://trovimap.com/",
+  "url": "https://mcp.trovimap.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

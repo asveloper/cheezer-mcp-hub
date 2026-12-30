@@ -1,0 +1,13 @@
+{
+  "name": "Notis",
+  "description": "Work with your notes and automations in Notis and with the apps you connected to it.",
+  "publisher": "Notis",
+  "website": "https://www.notis.ai/developers/",
+  "repository": "https://github.com/mindtheflo/notis-skills",
+  "url": "https://mcp.notis.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Connect AI agents to Notis memory, skills, automations and 1,700+ apps."
+}

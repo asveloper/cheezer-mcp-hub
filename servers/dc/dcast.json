@@ -1,0 +1,11 @@
+{
+  "name": "DCAST",
+  "description": "Live streams, multistreaming, video hosting and embeddable players on your own DCAST account.",
+  "publisher": "dcast-tv",
+  "website": "https://dcast.pro/",
+  "repository": "https://github.com/dcast-tv/dcast-mcp",
+  "url": "https://api.dcast.pro/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

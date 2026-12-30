@@ -1,0 +1,11 @@
+{
+  "name": "APRO",
+  "description": "Ask about the tills and daily business of your restaurant or hotel in APRO from Austria.",
+  "publisher": "APRO Kassensysteme",
+  "website": "https://apro.at/",
+  "url": "https://mcp.apro.at/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Baseconnect",
+  "description": "Look up companies in Japan with their offices, shops, managers and open jobs in Baseconnect.",
+  "publisher": "Baseconnect",
+  "website": "https://baseconnect.in/",
+  "url": "https://mcp.baseconnect.in/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Zowie EU",
+  "description": "Look into customer service chats and set up the assistant in Zowie, for accounts in the EU.",
+  "publisher": "Zowie",
+  "website": "https://getzowie.com/",
+  "url": "https://eu1-mcp.api.getzowie.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

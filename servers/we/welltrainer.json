@@ -1,0 +1,12 @@
+{
+  "name": "Welltrainer",
+  "description": "Plan workouts and diets for your clients as a personal trainer in Brazil and send them bills.",
+  "publisher": "Welltrainer",
+  "website": "https://welltrainer.com.br/",
+  "repository": "https://github.com/welltrainer/mcp-server",
+  "url": "https://api.welltrainer.com.br/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Welltrainer: app para personal trainer. App de personal trainer no ChatGPT e no Claude: treino, dieta e cobrança. Plano Escala, R$ 97/mês."
+}

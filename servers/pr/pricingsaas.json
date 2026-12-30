@@ -1,0 +1,11 @@
+{
+  "name": "PricingSaaS",
+  "description": "See how over 5,000 software companies change their prices and plans, in PricingSaaS.",
+  "publisher": "PricingSaaS",
+  "website": "https://pricingsaas.com/",
+  "url": "https://mcp.pricingsaas.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

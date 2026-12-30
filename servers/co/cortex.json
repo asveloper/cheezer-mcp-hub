@@ -1,0 +1,11 @@
+{
+  "name": "Cortex",
+  "description": "See which services your company runs, who owns them and how healthy they are in Cortex.",
+  "publisher": "Cortex",
+  "website": "https://cortex.io/",
+  "url": "https://mcp.cortex.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

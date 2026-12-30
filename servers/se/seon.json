@@ -1,0 +1,11 @@
+{
+  "name": "SEON",
+  "description": "Look into customers, payments and devices that look like fraud in SEON.",
+  "publisher": "SEON",
+  "website": "https://seon.io/",
+  "url": "https://mcp.seon.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

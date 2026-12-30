@@ -1,0 +1,11 @@
+{
+  "name": "Big Balls Sports Data",
+  "description": "Get scores, tables and player numbers of eight sports from Big Balls Sports Data.",
+  "publisher": "Big Balls Sports Data",
+  "website": "https://bigballsdata.com/",
+  "url": "https://mcp.bigballsdata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Big Balls Sports Data. Sports data across 8 sports under one canonical schema — scores, stats, standings, Elo, odds"
+}

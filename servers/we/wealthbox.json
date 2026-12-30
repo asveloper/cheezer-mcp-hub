@@ -1,0 +1,12 @@
+{
+  "name": "Wealthbox",
+  "description": "Search and update contacts, tasks, notes and deals in the Wealthbox CRM for advisers.",
+  "publisher": "Wealthbox",
+  "website": "https://www.wealthbox.com/",
+  "url": "https://mcp.crmworkspace.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "CRM"
+}

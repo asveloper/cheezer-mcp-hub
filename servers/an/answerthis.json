@@ -1,0 +1,12 @@
+{
+  "name": "AnswerThis",
+  "description": "Search research papers and write drafts with sources in AnswerThis.",
+  "publisher": "AnswerThis",
+  "website": "https://answerthis.io/",
+  "url": "https://api.answerthis.io/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AnswerThis. Search academic papers, read your saved library and write cited drafts in AnswerThis."
+}

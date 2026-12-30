@@ -1,0 +1,11 @@
+{
+  "name": "Ansvar",
+  "description": "Cited EU & global law, regulations & security frameworks via Ansvar Gateway. OAuth, free + paid.",
+  "publisher": "Ansvar-Systems",
+  "website": "https://ansvar.eu/",
+  "repository": "https://github.com/Ansvar-Systems/ansvar-gemini-extension",
+  "url": "https://gateway.ansvar.eu/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

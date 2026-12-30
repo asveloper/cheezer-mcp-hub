@@ -1,0 +1,11 @@
+{
+  "name": "Databento",
+  "description": "Get live and past market data on shares, futures and options from Databento.",
+  "publisher": "Databento",
+  "website": "https://databento.com/",
+  "url": "https://mcp.databento.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

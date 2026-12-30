@@ -1,0 +1,11 @@
+{
+  "name": "Customermates",
+  "description": "Manage contacts, inbox and company knowledge in the Customermates CRM.",
+  "publisher": "benjiwagner",
+  "website": "https://customermates.com/",
+  "repository": "https://github.com/benjiwagner/customermates-plugins",
+  "url": "https://customermates.com/api/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

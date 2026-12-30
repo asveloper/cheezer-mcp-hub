@@ -1,0 +1,11 @@
+{
+  "name": "Civis Analytics",
+  "description": "Ask questions of your data, write code and share reports in Civis Analytics.",
+  "publisher": "Civis Analytics",
+  "website": "https://civisanalytics.com/",
+  "url": "https://mcp.civisanalytics.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

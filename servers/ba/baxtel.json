@@ -1,0 +1,11 @@
+{
+  "name": "Baxtel",
+  "description": "Find and compare data centres around the world with Baxtel.",
+  "publisher": "Baxtel",
+  "website": "https://baxtel.com/",
+  "url": "https://mcp.baxtel.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,239 @@
+{
+  "name": "Paperless-ngx by baruchiro",
+  "description": "Search the scanned documents in a Paperless-ngx, read them and sort them by tags, senders and types.",
+  "publisher": "baruchiro",
+  "repository": "https://github.com/baruchiro/paperless-mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "paperless_url",
+      "label": "Address of your Paperless",
+      "hint": "Such as https://paperless.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "PAPERLESS_URL"
+    },
+    {
+      "id": "paperless_api_key",
+      "label": "Paperless API token",
+      "hint": "In Paperless under My Profile.",
+      "secret": true,
+      "in": "env",
+      "variable": "PAPERLESS_API_KEY"
+    },
+    {
+      "id": "paperless_api_version",
+      "label": "API version",
+      "hint": "Only for an older Paperless-ngx, such as 7 for its version 2.14. 9 when empty.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "PAPERLESS_API_VERSION"
+    }
+  ],
+  "stars": 163,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@baruchiro/paperless-mcp",
+      "version": "2.3.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "paperless-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 45535232
+  },
+  "tools": [
+    {
+      "name": "bulk_edit_documents",
+      "description": "Perform bulk operations on multiple documents. Note: 'remove_tag' removes a tag from specific documents (tag remains in system), while 'delete_tag' permanently deletes a tag from the entire system…"
+    },
+    {
+      "name": "post_document",
+      "description": "Upload a new document to Paperless-NGX with optional metadata like title, correspondent, document type, tags, and custom fields. Provide either 'file' (base64-encoded content) or 'file_path'…"
+    },
+    {
+      "name": "list_documents",
+      "description": "List and filter documents with pagination and common Paperless filters such as title search, correspondent, document type, tag, storage path, creation date, archive serial number, and simple custom…"
+    },
+    {
+      "name": "query_documents",
+      "description": "Query documents using the full-text query engine plus structured Paperless filters. Use this for complex filtering, custom field conditions, or any documented /api/documents/ query parameters that…"
+    },
+    {
+      "name": "get_document",
+      "description": "Get a specific document by ID with full details including correspondent, document type, tags, and custom fields. Note: Document content is excluded from results by default. Use 'get_document_content'…"
+    },
+    {
+      "name": "get_document_content",
+      "description": "Get the text content of a specific document by ID. Use this when you need to read or analyze the actual document text."
+    },
+    {
+      "name": "search_documents",
+      "description": "Deprecated compatibility wrapper for full-text document search. Use 'query_documents' with the 'query' argument for new integrations. Note: Document content is excluded from results by default. Use…"
+    },
+    {
+      "name": "download_document",
+      "description": "Download a document file by ID. Returns a paperless:// resource URI; read the resource to fetch the file content."
+    },
+    {
+      "name": "get_document_thumbnail",
+      "description": "Get a document thumbnail (image preview) by ID. Returns a paperless:// resource URI; read the resource to fetch the image content."
+    },
+    {
+      "name": "update_document",
+      "description": "Update a specific document with new values (title, correspondent, document type, storage path, tags, custom fields, and more). Top-level fields you omit are left unchanged. IMPORTANT: custom_fields…"
+    },
+    {
+      "name": "list_document_notes",
+      "description": "List all notes attached to a document. Notes are free-text comments on a document and are the natural place for an audit trail (e.g. \"invoice paid on X from account Y\") or progress notes on an action…"
+    },
+    {
+      "name": "create_document_note",
+      "description": "Add a note to a document. Use this to record an audit trail or progress note directly on the document. Returns the document's full list of notes after the note is added."
+    },
+    {
+      "name": "delete_document_note",
+      "description": "DESTRUCTIVE: Permanently delete a single note from a document by its note ID. This operation is irreversible. Returns the document's remaining notes."
+    },
+    {
+      "name": "list_tags",
+      "description": "List all tags. IMPORTANT: When a user query may refer to a tag or document type, you should fetch all tags and all document types up front (with a large enough page_size), cache them for the session…"
+    },
+    {
+      "name": "create_tag",
+      "description": "Create a new tag with optional color, matching pattern, and matching algorithm for automatic document tagging."
+    },
+    {
+      "name": "update_tag",
+      "description": "Update an existing tag's name, color, matching pattern, or matching algorithm."
+    },
+    {
+      "name": "delete_tag",
+      "description": "DESTRUCTIVE: Permanently delete a tag from the entire system. This will remove the tag from ALL documents that use it. Use with extreme caution."
+    },
+    {
+      "name": "bulk_edit_tags",
+      "description": "Bulk edit tags. WARNING: 'delete' operation permanently removes tags from the entire system. Use with caution."
+    },
+    {
+      "name": "list_correspondents",
+      "description": "List all correspondents with optional filtering and pagination. Correspondents represent entities that send or receive documents."
+    },
+    {
+      "name": "get_correspondent",
+      "description": "Get a specific correspondent by ID with full details including matching rules."
+    },
+    {
+      "name": "create_correspondent",
+      "description": "Create a new correspondent with optional matching pattern and algorithm for automatic document assignment."
+    },
+    {
+      "name": "update_correspondent",
+      "description": "Update an existing correspondent's name, matching pattern, or matching algorithm."
+    },
+    {
+      "name": "delete_correspondent",
+      "description": "DESTRUCTIVE: Permanently delete a correspondent from the entire system. This will affect ALL documents that use this correspondent."
+    },
+    {
+      "name": "bulk_edit_correspondents",
+      "description": "Bulk edit correspondents. WARNING: 'delete' operation permanently removes correspondents from the entire system."
+    },
+    {
+      "name": "list_document_types",
+      "description": "List all document types. IMPORTANT: When a user query may refer to a document type or tag, you should fetch all document types and all tags up front (with a large enough page_size), cache them for…"
+    },
+    {
+      "name": "get_document_type",
+      "description": "Get a specific document type by ID with full details including matching rules."
+    },
+    {
+      "name": "create_document_type",
+      "description": "Create a new document type with optional matching pattern and algorithm for automatic document classification."
+    },
+    {
+      "name": "update_document_type",
+      "description": "Update an existing document type's name, matching pattern, or matching algorithm."
+    },
+    {
+      "name": "delete_document_type",
+      "description": "DESTRUCTIVE: Permanently delete a document type from the entire system. This will affect ALL documents that use this type."
+    },
+    {
+      "name": "bulk_edit_document_types",
+      "description": "Bulk edit document types. WARNING: 'delete' operation permanently removes document types from the entire system."
+    },
+    {
+      "name": "list_custom_fields",
+      "description": "List all custom fields. IMPORTANT: When a user query may refer to a custom field, you should fetch all custom fields up front (with a large enough page_size), cache them for the session, and search…"
+    },
+    {
+      "name": "get_custom_field",
+      "description": "Get a specific custom field by ID with full details including data type and extra configuration."
+    },
+    {
+      "name": "create_custom_field",
+      "description": "Create a new custom field with a specified data type (string, url, date, boolean, integer, float, monetary, documentlink, or select). For monetary fields, values must use currency code prefix format…"
+    },
+    {
+      "name": "update_custom_field",
+      "description": "Update an existing custom field's name, data type, or extra configuration data."
+    },
+    {
+      "name": "delete_custom_field",
+      "description": "DESTRUCTIVE: Permanently delete a custom field from the entire system. This will remove the field from ALL documents that use it."
+    },
+    {
+      "name": "bulk_edit_custom_fields",
+      "description": "Bulk edit custom fields. WARNING: 'delete' operation permanently removes custom fields from the entire system."
+    },
+    {
+      "name": "list_mail_accounts",
+      "description": "List Paperless mail accounts for selecting the account ID needed by mail rules. Does not expose account passwords."
+    },
+    {
+      "name": "get_mail_account",
+      "description": "Get one Paperless mail account by ID. Password/token fields are redacted if the server returns them."
+    },
+    {
+      "name": "process_mail_account",
+      "description": "Manually run Paperless mail processing for one account. This can consume matching mails according to enabled Paperless mail rules."
+    },
+    {
+      "name": "list_mail_rules",
+      "description": "List Paperless mail rules with optional pagination."
+    },
+    {
+      "name": "get_mail_rule",
+      "description": "Get one Paperless mail rule by ID."
+    },
+    {
+      "name": "create_mail_rule",
+      "description": "Create a Paperless mail rule. Use list_mail_accounts first to choose account. Prefer attachment-only rules for invoices unless the full mail must be archived."
+    },
+    {
+      "name": "update_mail_rule",
+      "description": "Patch an existing Paperless mail rule. Only supplied fields are changed."
+    },
+    {
+      "name": "delete_mail_rule",
+      "description": "Delete one Paperless mail rule. This changes future mail ingestion behavior but does not delete documents."
+    },
+    {
+      "name": "list_storage_paths",
+      "description": "List storage paths with optional filtering and pagination. Returns one page of path IDs, names, path templates and matching rules without modifying storage paths or documents."
+    },
+    {
+      "name": "list_tasks",
+      "description": "List Paperless consumer-queue tasks, including failed uploads (unsupported file type, duplicate of an existing document, unreadable file). Each task has its status, result message (the failure…"
+    },
+    {
+      "name": "acknowledge_tasks",
+      "description": "Mark tasks as acknowledged (seen and handled) by their numeric task IDs from list_tasks. This only sets the acknowledged flag; it does not delete tasks or retry them. Returns the number of tasks…"
+    }
+  ]
+}

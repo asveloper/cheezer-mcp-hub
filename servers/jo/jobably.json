@@ -1,0 +1,10 @@
+{
+  "name": "Jobably",
+  "description": "Search jobs, see how well they fit you and adapt your CV to them with Jobably.",
+  "publisher": "Jobably",
+  "website": "https://jobably.com/",
+  "url": "https://mcp.jobably.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

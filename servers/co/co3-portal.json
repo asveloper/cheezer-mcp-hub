@@ -1,0 +1,10 @@
+{
+  "name": "CO3 portal",
+  "description": "CO3 portal data: trackings, assets, ETA, cold chain, driver hours, CO₂.",
+  "publisher": "CO3-Tech",
+  "repository": "https://github.com/CO3-Tech/co3-portal-mcp",
+  "url": "https://mcp.co3.tech/portal-mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BasePic",
+  "description": "Upload, edit and share pictures by link on BasePic, without an account.",
+  "publisher": "BasePic",
+  "website": "https://basepic.com/developers",
+  "url": "https://basepic.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "BasePic. Upload, edit and share images by link: free image hosting for AI agents, no API key."
+}

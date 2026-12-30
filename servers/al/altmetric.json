@@ -1,0 +1,13 @@
+{
+  "name": "Altmetric",
+  "description": "See how much attention a paper gets in news, policy and social media, from Altmetric.",
+  "publisher": "Digital Science",
+  "website": "https://altmetric.com/",
+  "repository": "https://github.com/altmetric/altmetric-mcp",
+  "url": "https://mcp.altmetric.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "MCP server for Altmetric APIs - track research attention across news, policy, social media, and more"
+}

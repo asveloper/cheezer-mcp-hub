@@ -1,0 +1,45 @@
+{
+  "name": "Primary Source Tracer",
+  "description": "Trace a claim back to its primary source and tell which articles only copy one another.",
+  "publisher": "FelipeRomeroDUOC",
+  "repository": "https://github.com/FelipeRomeroDUOC/primary-source-tracer",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "FelipeRomeroDUOC/primary-source-tracer",
+      "commit": "005e025bbf8c59b9f07cc79441369fe1a4875fc4",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "with": ["pypdf>=4.0.0", "pymupdf>=1.24.0", "youtube-transcript-api>=1.0.0"]
+      }
+    },
+    "command": "python3",
+    "args": ["primary_source_tracer/server.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 270688256
+  },
+  "tools": [
+    {
+      "name": "search_web_candidates",
+      "description": "Ejecuta consultas web dinámicas definidas por el agente para descubrir fuentes candidatas (100% agnóstico al tema). Incluye consultas para el registro fundacional y para réplicas/contrastes…"
+    },
+    {
+      "name": "inspect_and_classify_source",
+      "description": "Inspecciona una URL (HTML, PDF, imagen directa PNG/JPG/WEBP o video de YouTube) o archivo local sin necesidad de navegador. Evalúa señales estructurales (primaria vs. secundaria/falso primario…"
+    },
+    {
+      "name": "compare_echo_and_trace",
+      "description": "Inspecciona en lote múltiples fuentes sin navegador, detecta clústeres de eco (artículos clonados por similitud TF-IDF), sigue enlaces salientes desde fuentes puente o copias abiertas OpenAlex hacia…"
+    },
+    {
+      "name": "generate_evidence_html",
+      "description": "LLAMA SIEMPRE a esta herramienta al finalizar una auditoría de fuentes primarias (salvo que el usuario pida solo texto plano) para generar el dossier HTML autocontenido y seguro contra XSS con…"
+    }
+  ]
+}

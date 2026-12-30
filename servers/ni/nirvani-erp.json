@@ -1,0 +1,10 @@
+{
+  "name": "Nirvani ERP",
+  "description": "Connect to your Nirvani ERP workspace for sales, scheduling, billing, reporting, and operations.",
+  "publisher": "Nirvani-Company",
+  "repository": "https://github.com/Nirvani-Company/nirvani-claude-plugin",
+  "url": "https://mcp.nirvani.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

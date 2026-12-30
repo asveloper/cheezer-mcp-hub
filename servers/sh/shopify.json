@@ -1,0 +1,12 @@
+{
+  "name": "Shopify",
+  "description": "Build and manage your Shopify store: products, orders, pages and reports.",
+  "publisher": "Shopify",
+  "website": "https://www.shopify.com/",
+  "url": "https://setup.shopify.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "e-commerce, ecommerce, online store"
+}

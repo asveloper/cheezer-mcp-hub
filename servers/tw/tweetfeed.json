@@ -1,0 +1,12 @@
+{
+  "name": "TweetFeed",
+  "description": "Check an address, IP or file against threats that security researchers report on X.",
+  "publisher": "TweetFeed",
+  "website": "https://tweetfeed.live/",
+  "repository": "https://github.com/0xDanielLopez/tweetfeed-mcp",
+  "url": "https://mcp.tweetfeed.live/",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TweetFeed. IOCs (URLs, domains, IPs, hashes) shared by the infosec community on X/Twitter. No auth, CC0."
+}

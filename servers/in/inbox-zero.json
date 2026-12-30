@@ -1,0 +1,13 @@
+{
+  "name": "Inbox Zero",
+  "description": "Find mail in Gmail or Outlook, prepare answers and let rules sort your inbox with Inbox Zero.",
+  "publisher": "Inbox Zero",
+  "website": "https://www.getinboxzero.com/",
+  "repository": "https://github.com/elie222/inbox-zero",
+  "url": "https://www.getinboxzero.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Inbox Zero. Search Gmail and Outlook, save drafts, manage email rules, and view email stats."
+}

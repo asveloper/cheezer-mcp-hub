@@ -1,0 +1,11 @@
+{
+  "name": "Tedix",
+  "description": "Connect to your Tedix organization’s tasks, knowledge, apps, and results.",
+  "publisher": "Tedix",
+  "website": "https://docs.tedix.dev/",
+  "repository": "https://github.com/tedix-hq/tedix-plugins",
+  "url": "https://connect.mcp.tedix.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

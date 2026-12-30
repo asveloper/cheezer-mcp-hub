@@ -1,0 +1,11 @@
+{
+  "name": "Sera FX",
+  "description": "Stablecoin FX: live rates, corridors, quotes and unsigned settlement intents.",
+  "publisher": "sera-cx",
+  "website": "https://agents.sera.cx/",
+  "repository": "https://github.com/sera-cx/sera-agents",
+  "url": "https://agents.sera.cx/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "stars": 20
+}

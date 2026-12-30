@@ -1,0 +1,10 @@
+{
+  "name": "Betterleap",
+  "description": "Find nurses and other staff for hospitals and write to them in Betterleap.",
+  "publisher": "Betterleap",
+  "website": "https://betterleap.com/",
+  "url": "https://mcp.betterleap.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

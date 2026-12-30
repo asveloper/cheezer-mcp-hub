@@ -1,0 +1,11 @@
+{
+  "name": "Stryd",
+  "description": "See your runs with their power and plan your workouts in Stryd.",
+  "publisher": "Stryd",
+  "website": "https://stryd.com/",
+  "url": "https://mcp.endurance.stryd.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

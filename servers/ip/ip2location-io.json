@@ -1,0 +1,25 @@
+{
+  "name": "IP2Location.io",
+  "description": "Find the place, network and time zone of an IP address with IP2Location.io.",
+  "publisher": "IP2Location",
+  "website": "https://ip2location.io/",
+  "repository": "https://github.com/ip2location/mcp-ip2location-io",
+  "url": "https://mcp.ip2location.io/",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "IP2Location.io API key",
+      "hint": "Your IP2Location.io API key for detailed geolocation information.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "IP Geolocation MCP server that query the geolocation information using IP2Location.io API."
+}

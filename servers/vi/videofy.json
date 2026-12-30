@@ -1,0 +1,11 @@
+{
+  "name": "Videofy",
+  "description": "Make a short motion graphics video for your product from one sentence.",
+  "publisher": "DevinoSolutions",
+  "website": "https://videofy.now/",
+  "repository": "https://github.com/DevinoSolutions/mcp-servers",
+  "url": "https://app.videofy.now/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

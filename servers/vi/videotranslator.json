@@ -1,0 +1,10 @@
+{
+  "name": "VideoTranslator",
+  "description": "Translate videos into 31 languages as subtitles or with a new voice.",
+  "publisher": "VideoTranslator",
+  "website": "https://videotranslator.org/",
+  "url": "https://videotranslator.org/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

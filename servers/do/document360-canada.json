@@ -1,0 +1,11 @@
+{
+  "name": "Document360 Canada",
+  "description": "Search, read and change the articles of a knowledge base in Document360, for projects in Canada.",
+  "publisher": "Document360",
+  "website": "https://document360.io/",
+  "url": "https://mcp.ca.document360.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

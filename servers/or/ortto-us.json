@@ -1,0 +1,10 @@
+{
+  "name": "Ortto US",
+  "description": "Look into your customers, campaigns and reports in Ortto, for accounts in the US.",
+  "publisher": "Ortto",
+  "website": "https://ortto.app/",
+  "url": "https://mcp-api-us.ortto.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,44 @@
+{
+  "name": "DoodleHoot",
+  "description": "Find free step-by-step drawing lessons on paper for children from 4 to 12.",
+  "publisher": "DoodleHoot",
+  "website": "https://doodlehoot.com/",
+  "repository": "https://github.com/DoodleHoot/doodlehoot-mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@doodlehoot/mcp",
+      "version": "0.1.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "doodlehoot-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28553216
+  },
+  "tools": [
+    {
+      "name": "search_drawing_lessons",
+      "title": "Search Kids Step-by-Step Drawing Lessons",
+      "description": "Search free step-by-step drawing lessons on paper for kids ages 4-12 on DoodleHoot (updated weekly) across English (en), Simplified Chinese (zh), Japanese (ja), and Spanish (es). Filter by keyword…",
+      "readOnly": true
+    },
+    {
+      "name": "get_drawing_lesson",
+      "title": "Get Step-by-Step Drawing Lesson Instructions",
+      "description": "Retrieve the full step-by-step spoken teaching guide, materials, practiced skills, stroke counts, and printable worksheet preview link for a specific DoodleHoot drawing lesson ID in en, zh, ja, or es.",
+      "readOnly": true
+    },
+    {
+      "name": "recommend_drawing_activity",
+      "title": "Recommend a 10-Minute Kids Paper Drawing Activity",
+      "description": "Plan an age-appropriate 10-minute paper-and-pencil drawing activity for a child (ages 4-6, 7-9, or 10-12) with a warm-up starter lesson, a main drawing, parent coaching tips, and guide links.",
+      "readOnly": true
+    }
+  ]
+}

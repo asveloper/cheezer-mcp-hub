@@ -1,0 +1,12 @@
+{
+  "name": "Circleback",
+  "description": "Search meeting notes, transcripts and action items recorded with Circleback.",
+  "publisher": "Circleback",
+  "website": "https://circleback.ai/",
+  "url": "https://circleback.ai/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Circleback. Search and use your Circleback meeting notes, transcripts, and action items in AI tools. meeting notes, transcription"
+}

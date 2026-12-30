@@ -1,0 +1,10 @@
+{
+  "name": "Socialstats",
+  "description": "Explore authorized creator, audience, social performance, and post analytics with Socialstats.",
+  "publisher": "Songstats",
+  "repository": "https://github.com/Songstats/socialstats-ai-plugin",
+  "url": "https://api.socialstats.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

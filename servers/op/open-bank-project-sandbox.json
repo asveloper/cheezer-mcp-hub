@@ -1,0 +1,11 @@
+{
+  "name": "Open Bank Project Sandbox",
+  "description": "Try out the bank APIs of the Open Bank Project with test accounts.",
+  "publisher": "TESOBE",
+  "website": "https://openbankproject.com/",
+  "url": "https://apisandbox-mcp.openbankproject.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

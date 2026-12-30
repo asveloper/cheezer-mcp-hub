@@ -1,0 +1,29 @@
+{
+  "name": "Klisten SchemaShield",
+  "description": "Save snapshots of JSON structures and compare them.",
+  "publisher": "daehoonkwon-hash",
+  "website": "https://klisten.co.kr/customer-guide",
+  "repository": "https://github.com/daehoonkwon-hash/klisten-schemashield-gemini-extension",
+  "url": "https://api.klisten.co.kr/mcp/schemashield",
+  "category": "development",
+  "signIn": ["key", "own_app"],
+  "fields": [
+    {
+      "id": "klisten_schemashield_api_key",
+      "label": "Schema Shield API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": [
+    "schemashield_register",
+    "schemashield_observe",
+    "schemashield_snapshot",
+    "schemashield_list",
+    "schemashield_read",
+    "schemashield_delete"
+  ]
+}

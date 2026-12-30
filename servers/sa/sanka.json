@@ -1,0 +1,12 @@
+{
+  "name": "Sanka",
+  "description": "Work with deals, orders, invoices and approvals in the business software Sanka.",
+  "publisher": "Sanka",
+  "website": "https://sanka.com/",
+  "repository": "https://github.com/sankaHQ/sanka-mcp",
+  "url": "https://mcp.sanka.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Sanka. Sanka Bot AI actions, Sanka Flow CRM/billing/approvals, and Sanka Migrate via OAuth 2.1 MCP."
+}

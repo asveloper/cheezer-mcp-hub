@@ -1,0 +1,11 @@
+{
+  "name": "GeoRuler",
+  "description": "Reconstruct property deeds, check 1:N closure, calculate WGS84 acres/ha & sync mobile GPS.",
+  "publisher": "davimaciel1",
+  "website": "https://georuler.app/",
+  "repository": "https://github.com/davimaciel1/georuler-mcp",
+  "url": "https://georuler.app/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

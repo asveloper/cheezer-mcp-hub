@@ -1,0 +1,22 @@
+{
+  "name": "NodeFlare",
+  "description": "Look up blocks, balances and transactions on Ethereum and similar chains through NodeFlare.",
+  "publisher": "NodeFlare",
+  "website": "https://nodeflare.app/",
+  "url": "https://mcp.nodeflare.app/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "NodeFlare API key",
+      "hint": "Optional, for the heavy calls: a key of your NodeFlare account. It starts with nf_live_.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

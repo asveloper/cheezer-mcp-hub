@@ -1,0 +1,11 @@
+{
+  "name": "Archbee",
+  "description": "Search and edit the documentation you keep in Archbee.",
+  "publisher": "Archbee",
+  "website": "https://archbee.com/",
+  "url": "https://api.archbee.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

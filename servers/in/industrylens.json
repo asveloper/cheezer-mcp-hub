@@ -1,0 +1,11 @@
+{
+  "name": "IndustryLens",
+  "description": "B2B SaaS competitor pricing changes, strategic moves, market landscapes, reports and comparisons.",
+  "publisher": "IndustryLensOp",
+  "website": "https://industry-lens.com/",
+  "repository": "https://github.com/IndustryLensOp/industrylens-mcp-docs",
+  "url": "https://api.industry-lens.com/mcp/public",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

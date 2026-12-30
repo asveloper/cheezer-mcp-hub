@@ -1,0 +1,11 @@
+{
+  "name": "Probo",
+  "description": "Work on SOC 2, ISO 27001 and HIPAA in Probo: audits, assets and access reviews.",
+  "publisher": "Probo",
+  "website": "https://probo.com/",
+  "url": "https://us.probo.com/api/mcp/v1",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

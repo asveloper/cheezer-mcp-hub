@@ -1,0 +1,10 @@
+{
+  "name": "Conduit Docs",
+  "description": "Learn how to run your own blockchain on top of another one with Conduit.",
+  "publisher": "Conduit",
+  "website": "https://conduit.xyz/",
+  "url": "https://docs.conduit.xyz/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

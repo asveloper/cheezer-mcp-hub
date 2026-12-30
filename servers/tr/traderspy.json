@@ -1,0 +1,12 @@
+{
+  "name": "TraderSpy",
+  "description": "AI crypto signals, whale positions, 19 technical indicators, derivatives, screener and backtests.",
+  "publisher": "target1m",
+  "website": "https://traderspy.app/",
+  "repository": "https://github.com/target1m/traderspy-mcp",
+  "url": "https://mcp.traderspy.app/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "aliases": ["traderspy"],
+  "stars": 3
+}

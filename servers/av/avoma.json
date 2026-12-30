@@ -1,0 +1,12 @@
+{
+  "name": "Avoma",
+  "description": "Search the recordings, notes and transcripts of your meetings in Avoma.",
+  "publisher": "Avoma",
+  "website": "https://avoma.com/",
+  "url": "https://mcp.avoma.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "meeting notes, transcription"
+}

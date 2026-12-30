@@ -1,0 +1,13 @@
+{
+  "name": "Whop",
+  "description": "Look after what you sell on Whop, from courses and memberships to payments and figures.",
+  "publisher": "Whop",
+  "website": "https://whop.com/",
+  "repository": "https://github.com/whopio/whop-mcp-server",
+  "url": "https://mcp.whop.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Whop. Run a Whop business from an AI agent: products, payments, members, courses, analytics."
+}

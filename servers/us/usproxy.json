@@ -1,0 +1,11 @@
+{
+  "name": "USProxy",
+  "description": "Ask for proxies in a chat: lines by country, state, city or provider, from your USProxy plans.",
+  "publisher": "USProxy",
+  "website": "https://usproxy.io/",
+  "repository": "https://github.com/USProxy/usproxy-mcp",
+  "url": "https://usproxy.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

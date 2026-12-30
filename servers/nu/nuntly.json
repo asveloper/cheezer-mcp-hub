@@ -1,0 +1,12 @@
+{
+  "name": "Nuntly",
+  "description": "Send, read and answer email from your app and look after its domains and inboxes in Nuntly.",
+  "publisher": "Nuntly",
+  "website": "https://nuntly.com/docs/guides/ai-agents",
+  "repository": "https://github.com/nuntly/nuntly-mcp",
+  "url": "https://mcp.nuntly.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nuntly. Email API for AI agents: send, receive and reply to email, manage domains, inboxes and broadcasts."
+}

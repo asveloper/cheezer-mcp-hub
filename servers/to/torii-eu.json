@@ -1,0 +1,11 @@
+{
+  "name": "Torii EU",
+  "description": "See your company's software, licenses, contracts and costs in Torii, for accounts in the EU.",
+  "publisher": "Torii",
+  "website": "https://toriihq.com/",
+  "url": "https://api.euc.toriihq.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

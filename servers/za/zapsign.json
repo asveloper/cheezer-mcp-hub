@@ -1,0 +1,11 @@
+{
+  "name": "ZapSign",
+  "description": "Send documents to be signed with ZapSign from Brazil and see who has signed.",
+  "publisher": "ZapSign",
+  "website": "https://zapsign.com.br/",
+  "url": "https://mcp.zapsign.com.br/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FormTimer",
+  "description": "Set an exam or quiz with a time limit, send people the link and read their scores and times.",
+  "publisher": "FormTimer",
+  "website": "https://form-timer.com/",
+  "url": "https://app.form-timer.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FormTimer. Create timed quizzes and exams, share the link, and see each respondent's time and score."
+}

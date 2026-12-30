@@ -1,0 +1,11 @@
+{
+  "name": "Jortt",
+  "description": "Look up the invoices, customers and books of your firm in Jortt, used in the Netherlands.",
+  "publisher": "Jortt",
+  "website": "https://jortt.nl/",
+  "url": "https://mcp.jortt.nl/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

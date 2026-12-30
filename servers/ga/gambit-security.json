@@ -1,0 +1,11 @@
+{
+  "name": "Gambit Security",
+  "description": "See which apps your company depends on and how well they could survive a failure, in Gambit.",
+  "publisher": "Gambit Security",
+  "website": "https://gambit.security/",
+  "url": "https://app.gambit.security/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

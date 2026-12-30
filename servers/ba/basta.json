@@ -1,0 +1,10 @@
+{
+  "name": "Basta",
+  "description": "Run online auctions with their lots and bids through Basta.",
+  "publisher": "Basta",
+  "website": "https://basta.app/",
+  "url": "https://mcp.api.basta.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

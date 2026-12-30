@@ -1,0 +1,10 @@
+{
+  "name": "FutureClinic",
+  "description": "Choose a licensed doctor and get care by chat at FutureClinic.",
+  "publisher": "FutureClinic",
+  "website": "https://futureclinic.com/",
+  "url": "https://mcp.futureclinic.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

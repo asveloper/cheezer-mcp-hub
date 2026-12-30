@@ -1,0 +1,11 @@
+{
+  "name": "Tattoodo",
+  "description": "Find tattoo artists near you, see their work and reviews and how to book them on Tattoodo.",
+  "publisher": "Tattoodo",
+  "website": "https://tattoodo.com/",
+  "url": "https://mcp.tattoodo.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

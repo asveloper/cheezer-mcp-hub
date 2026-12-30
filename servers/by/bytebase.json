@@ -1,0 +1,11 @@
+{
+  "name": "Bytebase",
+  "description": "Work with the databases of your team in Bytebase, where changes are reviewed before they run.",
+  "publisher": "Bytebase",
+  "website": "https://bytebase.com/",
+  "url": "https://cloud.bytebase.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

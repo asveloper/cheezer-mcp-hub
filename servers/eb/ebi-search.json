@@ -1,0 +1,12 @@
+{
+  "name": "EBI Search",
+  "description": "Search EMBL-EBI's databases of genes, proteins, molecules and papers.",
+  "publisher": "EMBL-EBI",
+  "repository": "https://github.com/ebi-wp/ebisearch-mcp#readme",
+  "url": "https://www.ebi.ac.uk/ebisearch/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "EBI Search. Search EMBL-EBI's biological databases through EBI Search: domains, entries and cross-references."
+}

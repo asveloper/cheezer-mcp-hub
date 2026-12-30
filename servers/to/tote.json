@@ -1,0 +1,10 @@
+{
+  "name": "Tote",
+  "description": "Find products and deals for your sizes and taste, check if a sale is real, save items to lists, and set price alerts.",
+  "publisher": "generalmachines",
+  "repository": "https://github.com/generalmachines/tote-plugin",
+  "url": "https://tote.machinecommerce.co/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 3
+}

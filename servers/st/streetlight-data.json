@@ -1,0 +1,11 @@
+{
+  "name": "StreetLight Data",
+  "description": "Look up how many cars, bikes and people on foot use roads in the US and Canada in StreetLight.",
+  "publisher": "StreetLight Data",
+  "website": "https://streetlightdata.com/",
+  "url": "https://mcp.streetlightdata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

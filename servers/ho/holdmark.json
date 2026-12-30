@@ -1,0 +1,11 @@
+{
+  "name": "Holdmark",
+  "description": "Does this store deliver and refund? Measured with carriers and payment processors.",
+  "publisher": "aletheia-software",
+  "website": "https://holdmark.org/api",
+  "repository": "https://github.com/aletheia-software/holdmark-gemini-extension",
+  "url": "https://holdmark.org/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0
+}

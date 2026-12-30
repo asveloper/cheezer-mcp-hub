@@ -1,0 +1,12 @@
+{
+  "name": "CloudBees Unify",
+  "description": "Manage feature flags, builds, releases and security findings in CloudBees Unify.",
+  "publisher": "CloudBees",
+  "website": "https://cloudbees.com/",
+  "url": "https://mcp.cloudbees.io/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "CloudBees Unify MCP Server. Connect AI agents to CloudBees Unify: feature flags, CI/CD, release orchestration, and security"
+}

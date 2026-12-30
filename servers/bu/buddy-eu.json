@@ -1,0 +1,11 @@
+{
+  "name": "Buddy EU",
+  "description": "Look after the pipelines, deployments and projects of your team in Buddy, for accounts in the EU.",
+  "publisher": "Buddy",
+  "website": "https://buddy.works/",
+  "url": "https://mcp.eu.buddy.works/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

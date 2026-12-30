@@ -1,0 +1,12 @@
+{
+  "name": "Meridian for QuickBooks",
+  "description": "Read and change invoices, bills and reports in QuickBooks Online for one or more companies.",
+  "publisher": "Pilot",
+  "website": "https://meridian.pilot.com/",
+  "url": "https://qbo-connector.meridian.pilot.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "QuickBooks Connector by Meridian. Connect QuickBooks Online to AI agents with secure read or write access across multiple companies."
+}

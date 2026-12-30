@@ -1,0 +1,11 @@
+{
+  "name": "SPEKTRUM",
+  "description": "Look up zones, building rules and planning law of over 2,000 Swiss municipalities in SPEKTRUM.",
+  "publisher": "SPEKTRUM",
+  "website": "https://lab.spekt.ch/",
+  "url": "https://mcp.spekt.ch/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SPEKTRUM MCP – Swiss spatial planning. Swiss zoning, ÖREB cadastre, building rules of 2,000+ municipalities, planning law and case law"
+}

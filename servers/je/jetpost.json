@@ -1,0 +1,11 @@
+{
+  "name": "Jetpost",
+  "description": "Pass messages, documents and memory between agents of different apps and send emails.",
+  "publisher": "Jetpost",
+  "website": "https://www.jetpost.com/",
+  "url": "https://www.jetpost.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Jetpost. Notes your team and their agents build on together: write, share, comment and edit."
+}

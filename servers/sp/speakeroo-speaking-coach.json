@@ -1,0 +1,11 @@
+{
+  "name": "Speakeroo speaking coach",
+  "description": "AI speaking coach: feedback on speeches from text or audio, plus topics, pronunciation and rubrics.",
+  "publisher": "chocopie8",
+  "website": "https://speakeroo.app/",
+  "repository": "https://github.com/chocopie8/speakeroo-mcp",
+  "url": "https://mcp.speakeroo.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Auteo",
+  "description": "Generate AI videos, images, music, and speech.",
+  "publisher": "Auteo",
+  "website": "https://auteo.ai/",
+  "repository": "https://github.com/AuteoAI/auteo-mcp",
+  "url": "https://auteo.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "auteo_api_key",
+      "label": "Auteo API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

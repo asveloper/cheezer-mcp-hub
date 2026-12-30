@@ -1,0 +1,11 @@
+{
+  "name": "Apiiro Guardian",
+  "description": "Find and fix code security risks, exposed secrets and vulnerable dependencies with Apiiro context.",
+  "publisher": "Apiiro",
+  "website": "https://apiiro.com/",
+  "repository": "https://github.com/apiiro/mcp-server",
+  "url": "https://mcp.apiiro.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 7
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Mercury",
+  "description": "Review balances and transactions and prepare payments for approval in your Mercury bank account.",
+  "publisher": "Mercury",
+  "website": "https://mercury.com/",
+  "url": "https://mcp.mercury.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

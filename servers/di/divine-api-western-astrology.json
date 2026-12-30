@@ -1,0 +1,31 @@
+{
+  "name": "Divine API Western Astrology",
+  "description": "Calculate Western astrology charts: natal, synastry, transits and progressions.",
+  "publisher": "Divine API",
+  "repository": "https://github.com/DivineAPI/mcp-western-astrology",
+  "url": "https://mcp.divineapi.com/western/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "divine_api_key",
+      "label": "Divine API API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Divine-Api-Key",
+      "template": "{value}"
+    },
+    {
+      "id": "divine_auth_token",
+      "label": "Divine API auth token",
+      "hint": "From your DivineAPI dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Divine-Auth-Token",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

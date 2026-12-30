@@ -1,0 +1,11 @@
+{
+  "name": "WalletConnect",
+  "description": "Check your crypto wallet's balances and prepare transfers that you approve in the wallet.",
+  "publisher": "WalletConnect",
+  "website": "https://walletconnect.com/",
+  "url": "https://mcp.walletconnect.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

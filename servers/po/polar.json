@@ -1,0 +1,10 @@
+{
+  "name": "Polar",
+  "description": "Sell subscriptions and digital products and look up orders and customers in Polar.",
+  "publisher": "polarsource",
+  "repository": "https://github.com/polarsource/agent-toolkit",
+  "url": "https://mcp.polar.sh/mcp/polar-mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 10
+}

@@ -1,0 +1,215 @@
+{
+  "name": "Zotero by 54yyyu",
+  "description": "Search your Zotero library, read its papers and notes, and add new ones by DOI or address.",
+  "publisher": "54yyyu",
+  "repository": "https://github.com/54yyyu/zotero-mcp",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "zotero_library_id",
+      "label": "Your user ID",
+      "hint": "The number at zotero.org under Settings, Security. For a group, its number.",
+      "secret": false,
+      "in": "env",
+      "variable": "ZOTERO_LIBRARY_ID"
+    },
+    {
+      "id": "zotero_api_key",
+      "label": "Zotero API key",
+      "hint": "At zotero.org under Settings, Security.",
+      "secret": true,
+      "in": "env",
+      "variable": "ZOTERO_API_KEY"
+    },
+    {
+      "id": "zotero_library_type",
+      "label": "Kind of library",
+      "hint": "group for a group's library. Without it: user.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ZOTERO_LIBRARY_TYPE"
+    }
+  ],
+  "stars": 6736,
+  "excludeTools": ["zotero_get_attachment_path", "zotero_authorize_local_writes", "zotero_write_capabilities"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "zotero-mcp-server",
+      "version": "0.18.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "zotero-mcp",
+    "args": ["serve"],
+    "env": {
+      "ZOTERO_LOCAL": "false",
+      "ZOTERO_NO_CLAUDE": "true"
+    },
+    "lives": true,
+    "bytes": 98242560
+  },
+  "tools": [
+    {
+      "name": "zotero_get_annotations",
+      "title": "Zotero Get Annotations",
+      "description": "Get PDF/EPUB annotations (highlights and their comments) for one item, or for the whole active library when item_key is omitted (can be thousands, so pass item_key when you know it). item_key: the…"
+    },
+    {
+      "name": "zotero_get_notes",
+      "title": "Zotero Get Notes",
+      "description": "Read notes in the active library. Without query it LISTS notes: an item's child notes with item_key, else notes library-wide. With query it SEARCHES note and annotation text (case-insensitive…"
+    },
+    {
+      "name": "zotero_manage_note",
+      "title": "Zotero Manage Note",
+      "description": "Create, update or trash a note. item_key: the PARENT item for action='create'; the NOTE's own key for 'update' and 'delete' (zotero_get_notes finds it). note_text: Markdown with $math$ plus (or…"
+    },
+    {
+      "name": "zotero_create_annotation",
+      "title": "Zotero Create Annotation",
+      "description": "Annotate a PDF (EPUB: highlights and underlines only). One mode per call: text= highlights that exact text (underline=True underlines it), matched against the text layer (scanned PDFs will not…"
+    },
+    {
+      "name": "zotero_get_page_layout",
+      "title": "Zotero Get Page Layout",
+      "description": "Detect figure, table and display-equation regions on one PDF page and return their boxes (x, y, width, height, normalized 0-1), each with its caption or equation number, a confidence and a ready-made…"
+    },
+    {
+      "name": "zotero_update_annotation",
+      "title": "Zotero Update Annotation",
+      "description": "Update an existing Zotero annotation. Editable fields: text (highlight text), comment, color (hex like '#ffd400'), and tags. Tags can be replaced wholesale via tags, or edited incrementally via…"
+    },
+    {
+      "name": "zotero_delete_annotation",
+      "title": "Zotero Delete Annotation",
+      "description": "Permanently delete a Zotero annotation. This cannot be undone. Annotations are deleted outright, as Zotero's own PDF reader does: a trashed annotation stays visible in the reader with no way to…"
+    },
+    {
+      "name": "zotero_get_item_metadata",
+      "title": "Zotero Get Item Metadata",
+      "description": "Metadata for ONE item by its 8-character key (not a DOI or title): title, creators, date, DOI, tags, abstract, URL, collections (as keys). format: 'markdown' (default), 'json' (the Zotero record) or…"
+    },
+    {
+      "name": "zotero_get_item_fulltext",
+      "title": "Zotero Get Item Fulltext",
+      "description": "Return the extracted text of an item's PDF or EPUB: most of the paper, often 10K+ tokens. Use it only when the user wants the paper READ, never to search (zotero_semantic_search, zotero_search_items)…"
+    },
+    {
+      "name": "zotero_get_collections",
+      "title": "Zotero Get Collections",
+      "description": "List every collection in the active library as an indented tree with keys. To find one collection by name, zotero_search_collections is cheaper. limit: default 100, up to 5000. include_trashed=True…"
+    },
+    {
+      "name": "zotero_get_collection_items",
+      "title": "Zotero Get Collection Items",
+      "description": "List the items in one collection. detail: 'keys_only', 'summary' (default, no abstracts) or 'full' (with abstracts). include_subcollections=True adds items in nested collections. Page with limit…"
+    },
+    {
+      "name": "zotero_get_item_children",
+      "title": "Zotero Get Item Children",
+      "description": "List the child attachments and notes of one or more items. Use it to get the attachment key that zotero_create_annotation and zotero_get_page_layout need. item_key: one key or an array of keys; pass…"
+    },
+    {
+      "name": "zotero_get_tags",
+      "title": "Zotero Get Tags",
+      "description": "List every tag in the active library, one per line. Use it to find tag names before filtering with zotero_search_items(tag=...) or editing with zotero_batch_update. limit: default all."
+    },
+    {
+      "name": "zotero_list_libraries",
+      "title": "Zotero List Libraries",
+      "description": "List the libraries you can switch to: the personal library, group libraries (with group IDs) and, in local mode, RSS feeds, each with its item count. Use it to get an ID for zotero_switch_library…"
+    },
+    {
+      "name": "zotero_switch_library",
+      "title": "Zotero Switch Library",
+      "description": "Set the library that every later tool call reads and writes, for the rest of the session. library_id: an ID from zotero_list_libraries ('user' or '0' for the personal library). library_type: 'group'…"
+    },
+    {
+      "name": "zotero_get_recent",
+      "title": "Zotero Get Recent",
+      "description": "List the most recently ADDED items, newest first, in the active library or one collection (collection_key). For 'what did I add lately', not topic search or a collection's full contents. Includes…"
+    },
+    {
+      "name": "zotero_set_item_parent",
+      "title": "Zotero Set Item Parent",
+      "description": "Set or clear the parent of a Zotero item. Pass a parent item key to assign or change the parent, or null to make the item top-level. Zotero validates whether the requested parent-child relationship…"
+    },
+    {
+      "name": "zotero_read_pdf_pages",
+      "title": "Zotero Read Pdf Pages",
+      "description": "Read chosen pages of an item's PDF, e.g. after zotero_get_pdf_outline. item_key: the paper or its PDF attachment. Reads start_page through end_page (1-indexed; omit end_page for one page)…"
+    },
+    {
+      "name": "zotero_search_items",
+      "title": "Zotero Search Items",
+      "description": "Keyword search of item metadata: substring match on title, creators and year (qmode='everything' adds abstracts). Keep queries short, like 'Brewer 2011' or a surname: every extra word narrows the…"
+    },
+    {
+      "name": "zotero_search_by_citation_key",
+      "title": "Zotero Search By Citation Key",
+      "description": "Find the one item with this BetterBibTeX citation key (exact, case-sensitive), e.g. 'smith2024'. Checks Zotero's citationKey field, then 'Citation Key:' lines in Extra. For partial keys or free text…"
+    },
+    {
+      "name": "zotero_advanced_search",
+      "title": "Zotero Advanced Search",
+      "description": "Search with structured field conditions, for what zotero_search_items cannot express: date ranges, item types, matches on one field. conditions: a list of {field, operation, value}. Fields include…"
+    },
+    {
+      "name": "zotero_synthesize_annotations",
+      "title": "Zotero Synthesize Annotations",
+      "description": "Gather highlights, comments and child notes across a scope into a per-paper digest for YOU to synthesize; no LLM is called. collection_key: only papers in that collection; omit for the whole active…"
+    },
+    {
+      "name": "zotero_export_bibliography",
+      "title": "Zotero Export Bibliography",
+      "description": "Format references with Zotero's CSL engine. item_keys: up to 100 item keys (takes precedence); or collection_key; neither exports the active library's top-level items. style: a CSL style short name…"
+    },
+    {
+      "name": "zotero_batch_update",
+      "title": "Zotero Batch Update",
+      "description": "Edit many items in one call: add or remove tags, and set or remove Key: value lines in Extra (BetterBibTeX keys, tex.* fields). Select by item_keys, or by query and/or tag (ANDed; a list of tags…"
+    },
+    {
+      "name": "zotero_manage_collection",
+      "title": "Zotero Manage Collection",
+      "description": "Create, update or delete a collection. action='create': name, and optionally parent_collection for a subcollection. 'update': collection_key plus a new name, a new parent_collection, or…"
+    },
+    {
+      "name": "zotero_search_collections",
+      "title": "Zotero Search Collections",
+      "description": "Find collections by name in the active library; returns their keys and parents. Case-insensitive substring on the collection's own name, and every word must match ('reading list' needs both)…"
+    },
+    {
+      "name": "zotero_set_item_collections",
+      "title": "Zotero Set Item Collections",
+      "description": "Add items to, or remove them from, collections, leaving their other memberships alone. item_keys: an array of item keys. add_to / remove_from: arrays of collection keys, names or 'Parent/Child'…"
+    },
+    {
+      "name": "zotero_update_item",
+      "title": "Zotero Update Item",
+      "description": "Change metadata on one item; only what you pass changes. fields: {name: value} with snake_case names (title, date, doi, url, abstract, publication_title, short_title, book_title, citation_key…"
+    },
+    {
+      "name": "zotero_delete_item",
+      "title": "Zotero Delete Item",
+      "description": "Move an item to the Trash (recoverable in Zotero). Any item type, but for notes use zotero_manage_note(action='delete'), or pass allow_note=True."
+    },
+    {
+      "name": "zotero_get_pdf_outline",
+      "title": "Zotero Get Pdf Outline",
+      "description": "Return a PDF's table of contents with page numbers, usually under 200 tokens: find the pages you need, then read them with zotero_read_pdf_pages instead of the full text. item_key: the parent item or…"
+    },
+    {
+      "name": "zotero_attach_file",
+      "title": "Zotero Attach File",
+      "description": "Attach a file to an EXISTING regular item (not an attachment or note). To create a new item from a file, use zotero_add_item(source= ). Give exactly one of file_path (absolute; any regular file, no…"
+    },
+    {
+      "name": "zotero_add_item",
+      "title": "Zotero Add Item",
+      "description": "Add items from a DOI, URL, ISBN, PMID, BibTeX, CSL JSON or a local file; use it for every 'add this to Zotero' request. source: the identifier, URL, citation text or ABSOLUTE file path…"
+    }
+  ]
+}

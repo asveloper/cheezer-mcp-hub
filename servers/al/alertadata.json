@@ -1,0 +1,24 @@
+{
+  "name": "Alertadata",
+  "description": "Look up public tenders, job offers and the dates of economic figures from official sources.",
+  "publisher": "Alertadata",
+  "website": "https://alertadata.com/",
+  "repository": "https://github.com/alertadata/alertadata-mcp",
+  "url": "https://alertadata.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Alertadata API key",
+      "hint": "Not needed for catalog, schemas and free samples.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Alertadata. Job postings, public tenders and official economic calendar: count first, then fetch rows."
+}

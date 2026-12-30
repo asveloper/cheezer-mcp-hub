@@ -1,0 +1,190 @@
+{
+  "name": "Microsoft Clarity",
+  "description": "Ask Clarity how people use your website: visits, recordings, clicks, scrolling and where they get stuck.",
+  "publisher": "Microsoft",
+  "website": "https://clarity.microsoft.com/",
+  "repository": "https://github.com/microsoft/clarity-mcp-server",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "clarity_api_token",
+      "label": "Clarity API token",
+      "hint": "At clarity.microsoft.com, in your project under Settings, Data export.",
+      "secret": true,
+      "in": "env",
+      "variable": "clarity_api_token"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 164,
+  "excludeTools": ["login", "login-status", "logout", "list-projects"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@microsoft/clarity-mcp-server",
+      "version": "3.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "clarity-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28864512
+  },
+  "tools": [
+    {
+      "name": "query-analytics-dashboard",
+      "title": "Query Analytics Dashboard",
+      "description": "Fetch Microsoft Clarity analytics data using a simplified natural language search query. The query should be focused on one specific data retrieval or aggregation task. Avoid complex multi-purpose…",
+      "readOnly": true
+    },
+    {
+      "name": "list-session-recordings",
+      "title": "List Session Recordings",
+      "description": "List Microsoft Clarity session recordings based on specified filters. The filters allow you to narrow down the recordings by various criteria such as URLs, device types, browser, OS, country, city…",
+      "readOnly": true
+    },
+    {
+      "name": "get-citation-overview",
+      "title": "Get Citation Overview",
+      "description": "Get an AI Visibility citations overview for the Clarity project, including citation counts, share of authority, branded and non-branded citation shares, AI referred traffic, topic availability, and…",
+      "readOnly": true
+    },
+    {
+      "name": "list-citation-queries",
+      "title": "List Citation Queries",
+      "description": "List the AI queries that cite the Clarity project's verified domain, ranked by citation count. Returns query topic, citation count, share of authority, and branded status. Supports citation filters…",
+      "readOnly": true
+    },
+    {
+      "name": "list-citation-topics",
+      "title": "List Citation Topics",
+      "description": "List AI query topics that cite the Clarity project's verified domain, ranked by citation count. Returns citation count and share of authority. Supports citation filters and pagination.",
+      "readOnly": true
+    },
+    {
+      "name": "list-top-cited-pages",
+      "title": "List Top Cited Pages",
+      "description": "List pages from the Clarity project's verified domain that were cited in AI answers, ranked by citation count. Supports citation filters and pagination.",
+      "readOnly": true
+    },
+    {
+      "name": "get-citation-metric-trends",
+      "title": "Get Citation Metric Trends",
+      "description": "Get AI Visibility citation trends over time for whole-project metrics: total citations or share of authority. Returns one series of dated values. Does not take selected items.",
+      "readOnly": true
+    },
+    {
+      "name": "get-citation-item-trends",
+      "title": "Get Citation Item Trends",
+      "description": "Get AI Visibility citation trends over time for specific queries or cited pages. Requires values containing exact values previously returned by list-citation-queries or list-top-cited-pages for the…",
+      "readOnly": true
+    },
+    {
+      "name": "get-bot-activity-overview",
+      "title": "Get Bot Activity Overview",
+      "description": "Get Bot Activity (also called Crawling Activity or AI crawler activity) summary metrics for the Clarity project. Use this and the other Bot Activity tools - not the analytics dashboard tool - for any…",
+      "readOnly": true
+    },
+    {
+      "name": "list-ai-crawlers",
+      "title": "List AI Crawlers",
+      "description": "List AI crawlers and their request counts for the Clarity project. Supports Bot Activity filters plus labelColumn and itemColumn grouping.",
+      "readOnly": true
+    },
+    {
+      "name": "list-bot-path-requests",
+      "title": "List Bot Activity Paths",
+      "description": "List the paths requested by AI bots for the Clarity project, ranked by request count. Each row includes count and its percent share. Supports Bot Activity filters, pagination, sorting, and optional…",
+      "readOnly": true
+    },
+    {
+      "name": "get-bot-activity-distribution",
+      "title": "Get Bot Activity Distribution",
+      "description": "Get a Bot Activity distribution for one dimension: content type, page type, or HTTP status code. Each entry includes count and its percent share of the distribution total. Supports all Bot Activity…",
+      "readOnly": true
+    },
+    {
+      "name": "get-bot-activity-metric-trends",
+      "title": "Get Bot Activity Metric Trends",
+      "description": "Get Bot Activity trends over time for whole-project metrics: total AI requests, unique site pages crawled, or robots.txt violations. Returns one dated series where value is the filtered metric…",
+      "readOnly": true
+    },
+    {
+      "name": "get-bot-activity-item-trends",
+      "title": "Get Bot Activity Item Trends",
+      "description": "Get Bot Activity trends over time for specific crawled paths, HTTP status codes, or content types. Requires values containing exact values previously returned by list-bot-path-requests (its full url…",
+      "readOnly": true
+    },
+    {
+      "name": "get-ai-crawler-trends",
+      "title": "Get AI Crawler Trends",
+      "description": "Get Bot Activity trends over time for specific AI crawlers. Requires values containing exact label and item values previously returned by list-ai-crawlers, using the same labelColumn and itemColumn…",
+      "readOnly": true
+    },
+    {
+      "name": "get-scrape-to-referral-ratio",
+      "title": "Get Scrape To Referral Ratio",
+      "description": "Get the scrape-to-referral ratio for the Clarity project: how many AI scrapes each operator performed for every visit it referred back. Returns per-provider ratios, referrer breakdowns, the domains…",
+      "readOnly": true
+    },
+    {
+      "name": "list-connected-cdn-providers",
+      "title": "List Connected CDN Providers",
+      "description": "List the CDN providers connected to the Clarity project, with each provider's connection status and the domain its bot logs cover. Use this to explain missing Bot Activity data before analyzing crawl…",
+      "readOnly": true
+    },
+    {
+      "name": "get-topic-insight-constraints",
+      "title": "Get Topic Insight Constraints",
+      "description": "Get the current validation rules for Topic Insights: the maximum topic name length, the allowed range of questions per topic, the allowed question length, the maximum number of reports a project can…",
+      "readOnly": true
+    },
+    {
+      "name": "list-topic-insights",
+      "title": "List Topic Insights",
+      "description": "List the Topic Insight (AI Economy simulation) topics for the Clarity project. Returns two groups matching the dashboard: topics (the user's own topics - approved or already generated) and…",
+      "readOnly": true
+    },
+    {
+      "name": "get-topic-insight-report",
+      "title": "Get Topic Insight Report",
+      "description": "Get a completed Topic Insight report for one topic (topicId required, runId optional for a specific run; omitted selects the latest completed run). Returns the resolved runId, status, dataReady…",
+      "readOnly": true
+    },
+    {
+      "name": "get-topic-insight-status",
+      "title": "Get Topic Insight Status",
+      "description": "Get the generation status for one or more Topic Insight runs (runIds required). Returns each run's status, progress percentage, and - once completed - its citation rate and competitive share. Poll…",
+      "readOnly": true
+    },
+    {
+      "name": "create-topic-insight-report",
+      "title": "Create Topic Insight Report",
+      "description": "Create a new Topic Insight topic and start generating its report. Call get-topic-insight-constraints first and state its rules to the user before collecting the topic name and questions. Returns the…"
+    },
+    {
+      "name": "regenerate-topic-insight-report",
+      "title": "Regenerate Topic Insight Report",
+      "description": "Regenerate the report for an existing Topic Insight topic (topicId and topicName required). Returns the new generation runId to poll with get-topic-insight-status. If the topic is within its 7-day…"
+    },
+    {
+      "name": "delete-topic-insight",
+      "title": "Delete Topic Insight",
+      "description": "Delete a Topic Insight topic and its reports (topicId required). This is destructive and cannot be undone - confirm with the user before calling. Requires a verified AI Visibility domain."
+    },
+    {
+      "name": "select-project",
+      "title": "Select Clarity Project",
+      "description": "Select the user's default Microsoft Clarity project: the one the Clarity data tools (such as query-analytics-dashboard and list-session-recordings) query when no projectId is passed. The choice is…"
+    },
+    {
+      "name": "query-documentation-resources",
+      "title": "Query Documentation Resources",
+      "description": "Retrieve Microsoft Clarity documentation snippets for finding answers to user questions including step-by-step screenshots for setup guides, features, usage, troubleshooting, and integration…",
+      "readOnly": true
+    }
+  ]
+}

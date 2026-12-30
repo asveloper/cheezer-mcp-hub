@@ -1,0 +1,10 @@
+{
+  "name": "CallerAPI",
+  "description": "Check whether a phone number is known for spam calls with CallerAPI.",
+  "publisher": "CallerAPI",
+  "website": "https://callerapi.com/",
+  "url": "https://mcp.callerapi.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

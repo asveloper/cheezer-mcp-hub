@@ -1,0 +1,10 @@
+{
+  "name": "Hook",
+  "description": "See which customers may leave you and what to do about it in Hook.",
+  "publisher": "Hook",
+  "website": "https://hook.co/",
+  "url": "https://mcp-connector.hook.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

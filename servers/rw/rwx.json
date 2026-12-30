@@ -1,0 +1,11 @@
+{
+  "name": "RWX",
+  "description": "See how the automatic builds and tests of your code went in RWX. It only reads.",
+  "publisher": "RWX",
+  "website": "https://rwx.com/",
+  "url": "https://mcp.rwx.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

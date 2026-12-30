@@ -1,0 +1,11 @@
+{
+  "name": "Wiz",
+  "description": "Ask about risks, issues and resources that Wiz has found in your company's cloud.",
+  "publisher": "Wiz",
+  "website": "https://wiz.io/",
+  "url": "https://mcp.app.wiz.io/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

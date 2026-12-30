@@ -1,0 +1,12 @@
+{
+  "name": "SFX Engine",
+  "description": "Describe a sound or a tune in words and get it as audio for your game, app or video.",
+  "publisher": "SFX Engine",
+  "website": "https://sfxengine.com/",
+  "url": "https://api.sfxengine.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SFX Engine. Generate sound effects and music from text for games, apps and videos. Returns audio file URLs."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "isGenAI",
+  "description": "Check whether a picture, text or link was made by AI, and see the marks that show it.",
+  "publisher": "isGenAI",
+  "website": "https://isgenai.com/",
+  "repository": "https://github.com/vagabond11/isgenai-mcp",
+  "url": "https://isgenai.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "isGenAI. AI detector for images, text and links: reads C2PA, AI labels and saved prompts, adds an AI score."
+}

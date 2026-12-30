@@ -1,0 +1,11 @@
+{
+  "name": "SeaPing",
+  "description": "Work out sea routes and distances between ports, also around canals and risk areas.",
+  "publisher": "BWES",
+  "website": "https://seaping.bwesglobal.com/",
+  "url": "https://seaping.bwesglobal.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SeaPing sea routes. Sea routes and port distances in nautical miles. Avoid canals, straits and risk areas."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RateDeed",
+  "description": "Find contractors for work on your home in the U.S., plan the project and ask for quotes.",
+  "publisher": "RateDeed",
+  "website": "https://www.ratedeed.com/",
+  "url": "https://www.ratedeed.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "RateDeed. Find U.S. contractors, plan home projects and send quote requests to escrow-enabled pros"
+}

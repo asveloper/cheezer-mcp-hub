@@ -1,0 +1,11 @@
+{
+  "name": "ELLIO",
+  "description": "Look up which internet addresses scan and attack networks right now, in ELLIO. It only reads.",
+  "publisher": "ELLIO",
+  "website": "https://ellio.tech/",
+  "url": "https://mcp.ellio.tech/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Hyperproof EU",
+  "description": "Manage security rules, proof and tasks for audits in Hyperproof, for accounts in the EU.",
+  "publisher": "Hyperproof",
+  "website": "https://hyperproof.eu/",
+  "url": "https://api.hyperproof.eu/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

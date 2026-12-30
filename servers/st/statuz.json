@@ -1,0 +1,11 @@
+{
+  "name": "Statuz",
+  "description": "Schedule and publish posts to X, Bluesky, Mastodon, LinkedIn and Reddit.",
+  "publisher": "Intenseloop",
+  "website": "https://statuz.app/docs/agents",
+  "repository": "https://github.com/Intenseloop/statuz-agents",
+  "url": "https://api.statuz.cloud/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

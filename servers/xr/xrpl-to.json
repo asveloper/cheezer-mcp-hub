@@ -1,0 +1,24 @@
+{
+  "name": "XRPL.to",
+  "description": "Look up tokens, pools, NFTs, holders and trades on the XRP Ledger.",
+  "publisher": "XRPL.to",
+  "website": "https://xrpl.to/",
+  "url": "https://api.xrpl.to/v1/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "XRPL.to API key",
+      "hint": "Xrpl.to API key on a paid plan (Developer, Business or Professional), from xrpl.to/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "XRPL.to Token Analytics. XRP Ledger tokens, AMM pools, NFTs, accounts and transactions: prices, holders, trades and history"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cotador Simplificado",
+  "description": "See quotes and commissions for health plans in Cotador Simplificado, from Brazil. It only reads.",
+  "publisher": "Cotador Simplificado",
+  "website": "https://cotadorsimplificado.com.br/",
+  "url": "https://mcp.cotadorsimplificado.com.br/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "A-Leads",
+  "description": "Find work emails, phone numbers and company data of possible buyers in A-Leads. It only reads.",
+  "publisher": "A-Leads",
+  "website": "https://a-leads.co/",
+  "url": "https://mcp.a-leads.co/",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

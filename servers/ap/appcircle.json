@@ -1,0 +1,23 @@
+{
+  "name": "Appcircle",
+  "description": "Work with the builds, tests and releases of your mobile apps in Appcircle.",
+  "publisher": "Appcircle",
+  "website": "https://appcircle.io/",
+  "repository": "https://github.com/appcircleio/appcircle-mcp",
+  "url": "https://mcp.appcircle.io",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Appcircle access token",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Appcircle MCP. MCP server for Appcircle mobile CI/CD platform."
+}

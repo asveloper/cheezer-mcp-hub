@@ -1,0 +1,12 @@
+{
+  "name": "Lukka News",
+  "description": "Search news on digital assets by mood and quality and read daily summaries from Lukka.",
+  "publisher": "Lukka",
+  "website": "https://lukka.tech/",
+  "url": "https://news.mcp.lukka.tech",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Lukka Digital Asset News MCP. AI-curated digital asset news: search, sentiment and quality filters, AI-generated daily digests."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "givemeanode",
+  "description": "Rent computers with GPUs by the minute and run machine learning jobs on them.",
+  "publisher": "givemeanode",
+  "website": "https://givemeanode.com/",
+  "url": "https://mcp.givemeanode.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "givemeanode. On-demand GPU nodes for agents: create nodes, run commands, and submit jobs, billed by the minute."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "StellaDock",
+  "description": "Run agents and teams from one operations center.",
+  "publisher": "StellaDock",
+  "website": "https://stelladock.com/",
+  "repository": "https://github.com/stelladock/stelladock-plugin",
+  "url": "https://app.stelladock.com/api/mcp/full",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

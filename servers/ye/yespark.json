@@ -1,0 +1,12 @@
+{
+  "name": "Yespark",
+  "description": "Find and book a parking space for a short stay in France with Yespark.",
+  "publisher": "Yespark",
+  "website": "https://docs.yespark.com/",
+  "url": "https://mcp-public.yespark.fr/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Yespark. Parkings Yespark réservables en courte durée en France : prix ferme et lien de réservation."
+}

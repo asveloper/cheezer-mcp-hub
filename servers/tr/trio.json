@@ -1,0 +1,10 @@
+{
+  "name": "Trio",
+  "description": "Read balances, statements, Pix payments, receivables and corporate cards from your Trio account.",
+  "publisher": "Trio",
+  "repository": "https://github.com/trioHQ/ai-plugins",
+  "url": "https://mcp.trio.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Kutsh Info",
+  "description": "Look up which building rules hold for a plot of land in France with Kutsh Info.",
+  "publisher": "Kutsh",
+  "website": "https://kutsh.fr/",
+  "url": "https://lazone-mcp.kutsh.fr/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

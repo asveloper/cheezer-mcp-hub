@@ -1,0 +1,11 @@
+{
+  "name": "ASO Skill",
+  "description": "Current App Store rankings, keyword metrics, app metadata, and credit balances.",
+  "publisher": "ASO Skill",
+  "website": "https://www.asoskill.com/",
+  "repository": "https://github.com/ASO-Skill/aso-skill",
+  "url": "https://api.asoskill.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

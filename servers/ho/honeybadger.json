@@ -1,0 +1,11 @@
+{
+  "name": "Honeybadger",
+  "description": "Investigate errors, query logs and manage dashboards and alarms in Honeybadger.",
+  "publisher": "Honeybadger",
+  "website": "https://www.honeybadger.io/",
+  "url": "https://mcp.honeybadger.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

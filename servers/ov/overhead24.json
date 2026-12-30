@@ -1,0 +1,11 @@
+{
+  "name": "overhead24",
+  "description": "See which satellites pass over a place, close approaches and launches on overhead24. It only reads.",
+  "publisher": "overhead24",
+  "website": "https://overhead24.com/",
+  "url": "https://mcp.overhead24.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "overhead24. Military satellites: passes over any country, orbit changes, close approaches and a daily brief."
+}

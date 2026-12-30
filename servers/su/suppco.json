@@ -1,0 +1,12 @@
+{
+  "name": "SuppCo",
+  "description": "Look up supplements, their brands and quality scores, and manage your own on SuppCo.",
+  "publisher": "SuppCo",
+  "website": "https://supp.co/developers",
+  "url": "https://api.supp.co/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SuppCo. Supplement research, product and brand TrustScores, and your SuppCo stack and Buying Club cart."
+}

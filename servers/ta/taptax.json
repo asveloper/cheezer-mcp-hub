@@ -1,0 +1,12 @@
+{
+  "name": "TapTax",
+  "description": "Work out UK taxes and take-home pay, keep your books and write invoices in TapTax.",
+  "publisher": "TapTax",
+  "website": "https://taptax.co.uk/",
+  "repository": "https://github.com/udohsolomon/taptax-mcp",
+  "url": "https://api.taptax.co.uk/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TapTax. UK tax: take-home pay, reliefs, self-employed and company tax, VAT, stamp duty, invoices and MTD.. accounting, bookkeeping"
+}

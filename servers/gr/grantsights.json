@@ -1,0 +1,12 @@
+{
+  "name": "GrantSights",
+  "description": "Find grants and foundations in the U.S. for your nonprofit, town or school, and until when to ask.",
+  "publisher": "GrantSights",
+  "website": "https://grantsights.com/",
+  "repository": "https://github.com/grantsights/grantsights-mcp",
+  "url": "https://mcp.grantsights.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "GrantSights. Find US grants and private foundations for nonprofits, with deadlines and official sources."
+}

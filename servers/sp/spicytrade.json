@@ -1,0 +1,12 @@
+{
+  "name": "spicytrade",
+  "description": "Look up stock option prices, expected swings and coming events, and read a daily brief.",
+  "publisher": "spicytrade",
+  "website": "https://spicy.trade/",
+  "repository": "https://github.com/ferdousbhai/spicytrade",
+  "url": "https://spicy.trade/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "spicytrade. Options quotes, IV rank and term structure, a catalyst calendar and a daily options brief."
+}

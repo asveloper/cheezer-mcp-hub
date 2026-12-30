@@ -1,0 +1,11 @@
+{
+  "name": "Agora Home Cleaning Marketplace",
+  "description": "Find independent UK solo cleaners: quotes, £0 customer booking fee, protected with Stripe.",
+  "publisher": "DaJaffaMan",
+  "website": "https://agora.cleaning/",
+  "repository": "https://github.com/DaJaffaMan/agora-cleaning-mcp",
+  "url": "https://api.agora.cleaning/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

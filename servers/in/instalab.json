@@ -1,0 +1,10 @@
+{
+  "name": "Instalab",
+  "description": "Look after your health tests and supplements in your Instalab account.",
+  "publisher": "Instalab",
+  "website": "https://instalab.com/",
+  "url": "https://mcp.instalab.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

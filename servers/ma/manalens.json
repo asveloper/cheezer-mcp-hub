@@ -1,0 +1,12 @@
+{
+  "name": "Manalens",
+  "description": "See which campaigns bring players, wishlists and sales to your game on Steam and itch.io.",
+  "publisher": "Manalens",
+  "website": "https://manalens.dev/",
+  "repository": "https://github.com/manalens/mcp",
+  "url": "https://api.manalens.dev/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Manalens. Game analytics and Steam marketing tools: wishlist attribution, funnels, crashes, and launch plans."
+}

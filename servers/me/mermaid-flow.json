@@ -1,0 +1,13 @@
+{
+  "name": "Mermaid Flow",
+  "description": "Draw a work process as a flowchart and let Mermaid's cloud carry it out.",
+  "publisher": "Mermaid",
+  "website": "https://mermaid.ai/",
+  "repository": "https://github.com/Mermaid-Chart/mcp-servers",
+  "url": "https://api.mermaid.ai/mcp/flow",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Mermaid Flow. Agentic workflows drawn as flowcharts: built and fixed by your AI assistant, run in our cloud."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "PlagDoc",
+  "description": "Check text for plagiarism and AI-generated writing with your PlagDoc account.",
+  "publisher": "PlagDoc",
+  "website": "https://plagdoc.com/",
+  "repository": "https://github.com/plagdoc-app/mcp",
+  "url": "https://api.plagdoc.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

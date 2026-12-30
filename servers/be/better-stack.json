@@ -1,0 +1,12 @@
+{
+  "name": "Better Stack",
+  "description": "Query logs and metrics, check uptime and manage incidents and dashboards in Better Stack.",
+  "publisher": "Better Stack",
+  "website": "https://betterstack.com/",
+  "url": "https://mcp.betterstack.com",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "monitoring, observability"
+}

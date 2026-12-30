@@ -1,0 +1,10 @@
+{
+  "name": "Holistic",
+  "description": "See all your accounts, shares, homes and loans together in Holistic from Germany.",
+  "publisher": "Holistic",
+  "website": "https://holistic.capital/",
+  "url": "https://mcp.holistic.capital/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

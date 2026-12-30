@@ -1,0 +1,11 @@
+{
+  "name": "Segue",
+  "description": "Keep project briefs, decisions, and handoffs available across connected AI assistants.",
+  "publisher": "CSA-Intelligence",
+  "website": "https://segue.ai/",
+  "repository": "https://github.com/CSA-Intelligence/segue-gemini-extension",
+  "url": "https://segue.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

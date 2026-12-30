@@ -1,0 +1,23 @@
+{
+  "name": "Taiwan SMS by Crescendo Lab",
+  "description": "Send text messages to phones in Taiwan under the rules of its regulator NCC.",
+  "publisher": "Crescendo Lab",
+  "website": "https://cresclab.com/",
+  "repository": "https://github.com/jinhsueh/cresclab-sms-self-serve",
+  "url": "https://sms.cresclab.com/api/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Taiwan SMS by Crescendo Lab API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Taiwan SMS MCP server for Claude Code, Codex and Cursor. NCC-compliant, 30 free SMS on signup."
+}

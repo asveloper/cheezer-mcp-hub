@@ -1,0 +1,10 @@
+{
+  "name": "GSS Analytix",
+  "description": "See how cooling, power and fuel tanks at your sites are doing in GSS Analytix, a tool in Spanish.",
+  "publisher": "GSS Analytix",
+  "website": "https://gssanalytix.com/",
+  "url": "https://mcp.gssanalytix.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

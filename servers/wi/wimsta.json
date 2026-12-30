@@ -1,0 +1,12 @@
+{
+  "name": "WIMSTA",
+  "description": "Work out body figures such as BMI, body fat, calories and protein needs, given as ranges.",
+  "publisher": "WIMSTA",
+  "website": "https://wimsta.com/tools/#calculation-api",
+  "repository": "https://github.com/getwimsta/wimsta-mcp",
+  "url": "https://wimsta.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "WIMSTA body calculators. 17 body & fitness calculators (BMI, body fat, TDEE, protein, VO2max…) as ranges across formulas."
+}

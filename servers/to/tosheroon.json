@@ -1,0 +1,23 @@
+{
+  "name": "Tosheroon",
+  "description": "Search Amazon products and see live prices, 90 days of price history and price drops.",
+  "publisher": "Tosheroon",
+  "website": "https://tosheroon.com/",
+  "url": "https://tosheroon.com/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Tosheroon API key",
+      "hint": "API key for higher rate limits (120/min vs 20/min). Get one at tosheroon.com/tools/mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Tosheroon. Real-time Amazon prices, product search, 90-day history, AI forecasts, and price drop alerts."
+}

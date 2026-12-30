@@ -1,0 +1,12 @@
+{
+  "name": "Wego",
+  "description": "Search live flight and hotel prices on Wego, with schedules and public holidays.",
+  "publisher": "Wego",
+  "website": "https://agents.wego.com/",
+  "url": "https://mcp.wego.com/public-app/v1/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Wego. Search live flight and hotel prices on Wego. Get schedules, public holidays and booking links.. travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Datawrapper",
+  "description": "Make charts, maps and tables with Datawrapper and publish them.",
+  "publisher": "Datawrapper",
+  "website": "https://datawrapper.de/",
+  "url": "https://mcp.datawrapper.de/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Cloady",
+  "description": "Deploy apps and databases, inspect logs, and manage cloud resources on Cloady.",
+  "publisher": "Cloady",
+  "website": "https://cloady.com/",
+  "repository": "https://github.com/Cloady/cloady-mcp",
+  "url": "https://cloady.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

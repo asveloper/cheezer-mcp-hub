@@ -1,0 +1,11 @@
+{
+  "name": "MindMapist",
+  "description": "Read and edit your MindMapist mind maps: branches, notes, styles and tables.",
+  "publisher": "Leogatsby",
+  "website": "https://www.mindmapistai.com/docs/ai",
+  "repository": "https://github.com/Leogatsby/mindmapist-mcp",
+  "url": "https://app.mindmapistai.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

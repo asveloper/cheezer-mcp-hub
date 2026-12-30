@@ -1,0 +1,11 @@
+{
+  "name": "Mindmetrics",
+  "description": "Unified ad and marketing data from 30+ platforms: query it, build reports, manage campaigns.",
+  "publisher": "Mindmetrics",
+  "website": "https://mindmetrics.ai/",
+  "repository": "https://github.com/MindmetricsHQ/mindmetrics",
+  "url": "https://app.mindmetrics.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

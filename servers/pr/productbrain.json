@@ -1,0 +1,23 @@
+{
+  "name": "ProductBrain",
+  "description": "Read and update your product plan in ProductBrain: goals, needs, bets and jobs.",
+  "publisher": "ProductBrain",
+  "website": "https://productbrain.com/",
+  "repository": "https://github.com/moxzas/productbrain-plugin",
+  "url": "https://productbrain.com/api/v1/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "ProductBrain API key",
+      "hint": "At productbrain.com, under Settings, API Keys. It starts with pb_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0
+}

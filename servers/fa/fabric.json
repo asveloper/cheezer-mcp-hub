@@ -1,0 +1,12 @@
+{
+  "name": "Fabric",
+  "description": "Search and add notes, files and links in your Fabric space.",
+  "publisher": "Fabric",
+  "website": "https://fabric.so/",
+  "url": "https://mcp.api.fabric.so/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Official Fabric MCP server"
+}

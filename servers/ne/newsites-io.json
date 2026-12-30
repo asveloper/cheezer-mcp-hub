@@ -1,0 +1,12 @@
+{
+  "name": "newsites.io",
+  "description": "Find websites that went online in the last 30 days by what they do.",
+  "publisher": "newsites.io",
+  "website": "https://newsites.io/",
+  "repository": "https://github.com/ABTdomain/newsites-mcp",
+  "url": "https://api.newsites.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "newsites.io. New websites list for AI assistants: search newly launched websites from the last 30 days."
+}

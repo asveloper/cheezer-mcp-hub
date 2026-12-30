@@ -1,0 +1,11 @@
+{
+  "name": "Juro",
+  "description": "Search, create and follow contracts through review and signing in Juro.",
+  "publisher": "Juro",
+  "website": "https://juro.com/",
+  "url": "https://integrations.app.juro.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

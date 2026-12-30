@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Playwright",
+  "description": "Hosted Playwright: test how a public web page looks and works, on a desktop or a phone.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/playwright/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

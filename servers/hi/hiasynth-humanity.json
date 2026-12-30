@@ -1,0 +1,11 @@
+{
+  "name": "Hiasynth Humanity",
+  "description": "Europe's population layer: demographic and market data to 1 km², shaped into your own tools.",
+  "publisher": "hi-synth",
+  "website": "https://hiasynth.co/",
+  "repository": "https://github.com/hi-synth/hiasynth-mcp-server",
+  "url": "https://mcp.hiasynth.co",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

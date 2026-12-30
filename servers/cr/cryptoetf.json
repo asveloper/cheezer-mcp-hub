@@ -1,0 +1,13 @@
+{
+  "name": "CryptoETF",
+  "description": "See how much money goes into and out of the U.S. funds that hold Bitcoin and 16 other coins.",
+  "publisher": "CryptoETF",
+  "website": "https://cryptoetf.today/en/api",
+  "repository": "https://github.com/zerosix-studio/cryptoetf-mcp",
+  "url": "https://mcp.cryptoetf.today/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Spot crypto ETF flows for 17 assets and their funds, WSMI and CEFI, prices, stablecoins and RWA."
+}

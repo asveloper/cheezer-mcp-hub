@@ -1,0 +1,12 @@
+{
+  "name": "Swarmia",
+  "description": "See how your software team works, from its code changes and tasks, in Swarmia.",
+  "publisher": "Swarmia",
+  "website": "https://www.swarmia.com/",
+  "url": "https://app.swarmia.com/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Swarmia. Query engineering data with Swarmia: pull requests, issues, agent sessions, teams, and DORA metrics."
+}

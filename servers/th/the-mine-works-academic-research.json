@@ -1,0 +1,22 @@
+{
+  "name": "The Mine Works Academic Research",
+  "description": "Scholarly search: OpenAlex, Crossref, arXiv, OpenCitations and PubMed in one endpoint.",
+  "publisher": "themineworks",
+  "repository": "https://github.com/themineworks/gemini-cli-extension",
+  "url": "https://themineworks--academic-research-mcp.apify.actor/mcp",
+  "category": "science",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your Apify API token, from console.apify.com/account/integrations. Tool calls are pay per call, billed to your own Apify account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

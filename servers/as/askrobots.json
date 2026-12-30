@@ -1,0 +1,23 @@
+{
+  "name": "AskRobots",
+  "description": "Work with tasks, notes, files, contacts and mail in AskRobots.",
+  "publisher": "AskRobots",
+  "website": "https://askrobots.com/",
+  "url": "https://askrobots.com/api/mcp/",
+  "category": "productivity",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AskRobots API key",
+      "hint": "Needs the Professional plan or wallet money.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AskRobots. Your AskRobots account for AI agents: tasks, notes, files, contacts, time, mail and bookkeeping."
+}

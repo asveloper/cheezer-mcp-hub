@@ -1,0 +1,10 @@
+{
+  "name": "CoinCircuit",
+  "description": "Take crypto payments and send invoices to customers in Africa with CoinCircuit.",
+  "publisher": "CoinCircuit",
+  "website": "https://coincircuit.io/",
+  "url": "https://mcp.coincircuit.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

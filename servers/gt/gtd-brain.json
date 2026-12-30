@@ -1,0 +1,11 @@
+{
+  "name": "GTD Brain",
+  "description": "Getting Things Done (GTD) board: capture to Inbox, next actions by context, projects, waiting-for.",
+  "publisher": "minosin",
+  "website": "https://gtdbrain.com/connect",
+  "repository": "https://github.com/minosin/gtdbrain-gemini-extension",
+  "url": "https://mcp.gtdbrain.com/api/gtdbrain/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ShieldLabs",
+  "description": "See which users of your web app share accounts, have several or are bots, in ShieldLabs.",
+  "publisher": "ShieldLabs",
+  "website": "https://shieldlabs.ai/",
+  "url": "https://mcp.shieldlabs.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

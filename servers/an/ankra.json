@@ -1,0 +1,12 @@
+{
+  "name": "Ankra",
+  "description": "Set up Kubernetes clusters, put apps on them and read their logs in Ankra.",
+  "publisher": "Ankra",
+  "website": "https://docs.ankra.ai/",
+  "repository": "https://github.com/ankraio/cursor-plugin",
+  "url": "https://platform.ankra.app/api/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Ankra. Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Calendly Docs",
+  "description": "Read how to build on Calendly, where others book a time with you.",
+  "publisher": "Calendly",
+  "website": "https://calendly.com/",
+  "url": "https://developer.calendly.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5
+}

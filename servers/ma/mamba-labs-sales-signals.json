@@ -1,0 +1,135 @@
+{
+  "name": "Mamba Labs Sales Signals",
+  "description": "Check a company you name for signs that it may buy: hiring, new tools, funding and growth.",
+  "publisher": "Mamba Labs",
+  "repository": "https://github.com/mambalabsdev/mamba-labs-skills",
+  "category": "sales",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "At console.apify.com, under Settings, API & Integrations. Each run is billed to your Apify account.",
+      "secret": true,
+      "in": "env",
+      "variable": "APIFY_TOKEN"
+    }
+  ],
+  "stars": 1,
+  "excludeTools": ["push_leads_to_sequencer"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@mambalabsdev/mcp-gtm-suite",
+      "version": "1.14.18",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp-gtm-suite",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25358336
+  },
+  "tools": [
+    {
+      "name": "scan_gtm_hiring_signals",
+      "title": "Scan GTM Hiring Signals",
+      "description": "Scan company career pages to detect GTM hiring activity. Returns sales, marketing, and revenue operations job postings across Greenhouse, Lever, and Ashby as a flat, Clay-ready JSON row. Use this for…"
+    },
+    {
+      "name": "detect_gtm_tech_stack",
+      "title": "Detect GTM Tech Stack",
+      "description": "Detect which GTM tools a company uses from its public website. Returns CRM, sequencer, and marketing automation signals with per-tool boolean flags as a flat, Clay-ready JSON row. Reads public data…"
+    },
+    {
+      "name": "aggregate_gtm_signals",
+      "title": "Aggregate GTM Signals",
+      "description": "Aggregate a company's GTM signals into one composite score. Runs hiring and tech-stack detection by default, plus funding, events, or workplace when named in sources, in one call and returns a…"
+    },
+    {
+      "name": "scan_job_board_keywords",
+      "title": "Scan Job Board Keywords",
+      "description": "Scan a company's job board for roles in chosen categories across Greenhouse, Lever, Ashby, Workday, and Rippling. Returns matched role counts and titles per category as a flat, Clay-ready JSON row…"
+    },
+    {
+      "name": "resolve_linkedin_url",
+      "title": "Resolve LinkedIn URL",
+      "description": "Resolve a company domain or name to its LinkedIn company URL, with a 0-100 confidence_score, social links, and optional firmographics from search snippets, as a flat, Clay-ready JSON row. A URL is…"
+    },
+    {
+      "name": "score_icp_fit",
+      "title": "Score ICP Fit",
+      "description": "Score a company against your ideal customer profile (ICP) using weighted signals. Returns a 0 to 100 icp_score, an A to D icp_tier, and a per-signal breakdown as a flat, Clay-ready JSON row. Define…"
+    },
+    {
+      "name": "resolve_company_identity",
+      "title": "Resolve Company Identity",
+      "description": "Resolve any combination of company name, domain, or LinkedIn URL into one canonical company identity: the name, primary domain, and LinkedIn company URL, each with a 0-100 confidence score plus an…"
+    },
+    {
+      "name": "enrich_company_firmographics",
+      "title": "Enrich Company Firmographics",
+      "description": "Enrich a company domain into structured firmographics: employee band, industry, HQ, founded year, revenue estimate, logo, and description, with source provenance. Parsed from the company's…"
+    },
+    {
+      "name": "map_company_social_presence",
+      "title": "Map Company Social Presence",
+      "description": "Map a company's social media presence across LinkedIn, X, Instagram, Facebook, and YouTube. Returns profile URLs and follower counts in flat Clay-ready JSON. Profiles are discovered from the…"
+    },
+    {
+      "name": "get_funding_press_signals",
+      "title": "Get Funding and Press Signals",
+      "description": "Scan Google News and PR wires for funding rounds, executive moves, product launches, and acquisitions at any company domain. Returns deduplicated, dated events in flat Clay-ready JSON. Reads public…"
+    },
+    {
+      "name": "get_company_changes",
+      "title": "Get Company Changes",
+      "description": "Monitor a company domain for changes across hiring, tech stack, funding, firmographics, and social since the last run. Returns only what changed as typed change events in flat, Clay-ready JSON. Pass…"
+    },
+    {
+      "name": "detect_ai_tooling",
+      "title": "Detect AI Tooling",
+      "description": "Given a company domain, determine how far that company has gone with AI. Returns an ai_maturity tier of none, declared (says AI but nothing observable is running), deployed (AI tooling is live on the…"
+    },
+    {
+      "name": "fingerprint_outbound_infrastructure",
+      "title": "Fingerprint Outbound Infrastructure",
+      "description": "Given a company domain, determine whether that company runs cold email outbound and on what stack. Returns a runs_outbound verdict of program (a deliberate cold outbound setup), light (one weak…"
+    },
+    {
+      "name": "track_publication_cadence",
+      "title": "Track Publication Cadence",
+      "description": "Given a company domain, measure how much long-form work that company publishes and whether the rate is rising or falling. Returns post counts for the last 30 days, 90 days and 12 months, a monthly…"
+    },
+    {
+      "name": "audit_agent_accessibility",
+      "title": "Audit Agent Accessibility",
+      "description": "Give it a domain and it returns whether an AI agent can read that site, and what the site's policy says, as one flat row of 42 fields across five families: the llms.txt family including llms-full.txt…"
+    },
+    {
+      "name": "classify_contact",
+      "title": "Classify Contact",
+      "description": "One contact in, one classified row out. Give it a job title and it returns the department, the seniority level, a seniority_rank from 1 to 12 you can filter with a comparison, and…"
+    },
+    {
+      "name": "map_company_event_presence",
+      "title": "Map Company Event Presence",
+      "description": "Give it a company domain. It returns the third party conferences and trade shows that company publicly says it attends, with a year for each where one can be resolved, as one flat row. The search…"
+    },
+    {
+      "name": "resolve_legal_entity",
+      "title": "Resolve Legal Entity",
+      "description": "Give it a company domain and it returns the registered legal entity behind it: legal name, company number, jurisdiction, status, entity type, LEI and VAT number, as one flat row with a full audit…"
+    },
+    {
+      "name": "monitor_public_awards",
+      "title": "Monitor Public Awards",
+      "description": "Pick a public award register and a time window and it returns the companies that won public work in it, one flat row per winning company rather than one per award, with award count, total value…"
+    },
+    {
+      "name": "capture_linkedin_posts_and_commenters",
+      "title": "Capture LinkedIn Posts and Commenters",
+      "description": "Point it at LinkedIn person profiles or company pages and it returns the posts a search engine has indexed for each one, as flat rows: permalink, author, a text excerpt, and the publish date decoded…"
+    }
+  ]
+}

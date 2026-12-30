@@ -1,0 +1,11 @@
+{
+  "name": "Pidgin Host",
+  "description": "Look after your cloud servers, DNS, domains and storage at Pidgin Host, a host in Romania.",
+  "publisher": "Pidgin Host",
+  "website": "https://pidginhost.com/",
+  "url": "https://mcp.pidginhost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

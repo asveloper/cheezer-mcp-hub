@@ -1,0 +1,11 @@
+{
+  "name": "MyDigiMenu",
+  "description": "Look after the digital menu and the QR orders of your restaurant in MyDigiMenu.",
+  "publisher": "MyDigiMenu",
+  "website": "https://mydigimenu.com/",
+  "url": "https://mcp.mydigimenu.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

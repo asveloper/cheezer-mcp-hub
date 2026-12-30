@@ -1,0 +1,12 @@
+{
+  "name": "Alpha Vantage",
+  "description": "Get stock, option, currency and commodity prices, company fundamentals, earnings and news.",
+  "publisher": "Alpha Vantage",
+  "website": "https://alphavantage.co/",
+  "url": "https://mcp.alphavantage.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Real-time financial market data: stocks, forex, crypto, commodities, and economic indicators"
+}

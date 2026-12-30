@@ -1,0 +1,10 @@
+{
+  "name": "MyClients365",
+  "description": "Look up the cases and files of your law firm in MyClients365. It only reads.",
+  "publisher": "MyClients365",
+  "website": "https://myclients365.com/",
+  "url": "https://mcp.myclients365.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

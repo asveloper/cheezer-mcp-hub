@@ -1,0 +1,12 @@
+{
+  "name": "Bolagskvarnen",
+  "description": "Look up Swedish companies: their board, who may sign, their accounts and history.",
+  "publisher": "Bolagskvarnen",
+  "website": "https://bolagskvarnen.se/",
+  "repository": "https://github.com/gradientvibe/bolagskvarnen-examples",
+  "url": "https://app.bolagskvarnen.se/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bolagskvarnen. Swedish company data for AI agents: search, board, history, financials. Sandbox: fictional firms."
+}

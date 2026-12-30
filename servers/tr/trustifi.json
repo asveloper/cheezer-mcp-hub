@@ -1,0 +1,12 @@
+{
+  "name": "Trustifi",
+  "description": "Look into and manage your company's email security in Trustifi.",
+  "publisher": "Trustifi",
+  "website": "https://trustifi.com/",
+  "url": "https://be.trustifi.com/api/i/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Trustifi. Investigate and manage email security across Trustifi plans using AI."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Proof",
+  "description": "Sign and notarize documents online and prove who you are with Proof.",
+  "publisher": "Proof",
+  "website": "https://proof.com/",
+  "url": "https://mcp.proof.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

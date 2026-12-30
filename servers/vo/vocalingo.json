@@ -1,0 +1,11 @@
+{
+  "name": "VocaLingo",
+  "description": "Video summaries, voice message transcription and translation in the same voice, your own voice TTS.",
+  "publisher": "umakhanpro",
+  "website": "https://vocalingo.app/",
+  "repository": "https://github.com/umakhanpro/vocalingo-mcp",
+  "url": "https://nodejs.vocalingo.app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

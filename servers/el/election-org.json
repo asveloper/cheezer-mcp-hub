@@ -1,0 +1,12 @@
+{
+  "name": "Election.org",
+  "description": "Look up U.S. candidates, offices, campaign money and election results with sources.",
+  "publisher": "Election.org",
+  "website": "https://election.org/",
+  "repository": "https://github.com/theguysaccount/mcp-catalog",
+  "url": "https://election.org/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Election.org. Search U.S. candidates, offices, campaign finance filings and election results with source links.. recruiting, hiring, careers"
+}

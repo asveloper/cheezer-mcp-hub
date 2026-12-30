@@ -1,0 +1,11 @@
+{
+  "name": "Webull",
+  "description": "View your Webull account and market data for stocks, options and funds, and trade.",
+  "publisher": "Webull",
+  "website": "https://www.webull.com/",
+  "url": "https://api.webull.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

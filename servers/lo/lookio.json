@@ -1,0 +1,11 @@
+{
+  "name": "Lookio",
+  "description": "Upload documents and ask about them. Each answer shows the exact passage it comes from.",
+  "publisher": "Lookio",
+  "website": "https://lookio.app/",
+  "url": "https://mcp.lookio.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lookio. Ask AI assistants that answer from your own documents and cite the exact source passage."
+}

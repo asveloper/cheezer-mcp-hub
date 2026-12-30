@@ -1,0 +1,10 @@
+{
+  "name": "Liftosaur",
+  "description": "Log your strength workouts in Liftosaur, change your program and see your progress.",
+  "publisher": "Liftosaur",
+  "website": "https://liftosaur.com/",
+  "url": "https://www.liftosaur.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

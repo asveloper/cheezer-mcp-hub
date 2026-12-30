@@ -1,0 +1,23 @@
+{
+  "name": "Nyria",
+  "description": "Send trade alerts to your broker: stocks, options, futures, crypto and perps.",
+  "publisher": "Nyria-LLC",
+  "website": "https://nyria.io/",
+  "repository": "https://github.com/Nyria-LLC/nyria-mcp",
+  "url": "https://api.nyria.io/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "nyria_mcp_token",
+      "label": "Nyria strategy token",
+      "hint": "MCP token for one Nyria strategy. Copy it from the strategy's Integration tab (MCP).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

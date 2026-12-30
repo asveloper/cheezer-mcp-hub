@@ -1,0 +1,12 @@
+{
+  "name": "WebDecoy",
+  "description": "Keep bots off your website with WebDecoy and find out which robots came by.",
+  "publisher": "WebDecoy",
+  "website": "https://webdecoy.com/integrations/",
+  "repository": "https://github.com/WebDecoy/claude-plugins",
+  "url": "https://mcp.webdecoy.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "WebDecoy. Install bot detection, verify site reporting, and investigate crawler traffic on authorized sites."
+}

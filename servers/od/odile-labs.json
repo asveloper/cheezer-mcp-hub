@@ -1,0 +1,10 @@
+{
+  "name": "Odile Labs",
+  "description": "Look up a business by phone number, send it a message or book a time.",
+  "publisher": "tolga-boop",
+  "repository": "https://github.com/tolga-boop/odile-mcp",
+  "url": "https://odilelabs.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

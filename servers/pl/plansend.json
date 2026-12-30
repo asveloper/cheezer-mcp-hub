@@ -1,0 +1,11 @@
+{
+  "name": "PlanSend",
+  "description": "Approval-first social media scheduler across 9 networks with no-login client review links.",
+  "publisher": "alik472",
+  "website": "https://plansend.io/",
+  "repository": "https://github.com/alik472/plansend-gemini-extension",
+  "url": "https://plansend.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

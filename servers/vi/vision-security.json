@@ -1,0 +1,10 @@
+{
+  "name": "Vision Security",
+  "description": "Look up the servers and domains that attackers set up before an attack.",
+  "publisher": "Vision Security",
+  "website": "https://visionheight.com/",
+  "url": "https://mcp.visionheight.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

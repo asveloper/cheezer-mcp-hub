@@ -1,0 +1,11 @@
+{
+  "name": "MyShop",
+  "description": "Match a restaurant to a MyShop solution and send a real, signable $89/month quote by email.",
+  "publisher": "itsikzizov",
+  "website": "https://myshoptechnologies.com/",
+  "repository": "https://github.com/itsikzizov/myshop-mcp-connector",
+  "url": "https://grow-usa-mcp-production.up.railway.app/mcp",
+  "category": "sales",
+  "signIn": ["none"],
+  "stars": 0
+}

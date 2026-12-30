@@ -1,0 +1,11 @@
+{
+  "name": "Airspeed",
+  "description": "Ask about your sales calls, emails and deals in Airspeed.",
+  "publisher": "Airspeed",
+  "website": "https://goairspeed.com/",
+  "url": "https://mcp.goairspeed.com/mcp-oauth",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

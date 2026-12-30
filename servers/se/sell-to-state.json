@@ -1,0 +1,11 @@
+{
+  "name": "Sell to State",
+  "description": "Government tenders, contract awards, buyers and suppliers from official sources in 60+ countries.",
+  "publisher": "getbeton",
+  "website": "https://www.selltostate.com/",
+  "repository": "https://github.com/getbeton/selltostate-skills",
+  "url": "https://app.selltostate.com/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

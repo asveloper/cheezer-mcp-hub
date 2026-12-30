@@ -1,0 +1,11 @@
+{
+  "name": "Accuris",
+  "description": "Look up engineering standards and data on electronic parts in Accuris.",
+  "publisher": "Accuris",
+  "website": "https://accuristech.com/",
+  "url": "https://mcp.accuristech.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

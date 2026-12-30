@@ -1,0 +1,44 @@
+{
+  "name": "Unsplash by hellokaton",
+  "description": "Find free photos on Unsplash by word, colour and shape.",
+  "publisher": "hellokaton",
+  "repository": "https://github.com/hellokaton/unsplash-mcp-server",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "unsplash_access_key",
+      "label": "Unsplash access key",
+      "hint": "Of an app of yours at unsplash.com/oauth/applications.",
+      "secret": true,
+      "in": "env",
+      "variable": "UNSPLASH_ACCESS_KEY"
+    }
+  ],
+  "stars": 240,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "hellokaton/unsplash-mcp-server",
+      "commit": "69455db9ab7162b431518ea9d530d6f57b66407e",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "python",
+        "from": ".",
+        "python": "3.12",
+        "with": ["mcp<2"]
+      }
+    },
+    "command": "python",
+    "args": ["server.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 174317568
+  },
+  "tools": [
+    {
+      "name": "search_photos",
+      "description": "Search for Unsplash photos"
+    }
+  ]
+}

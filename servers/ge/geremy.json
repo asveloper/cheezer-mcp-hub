@@ -1,0 +1,10 @@
+{
+  "name": "Geremy",
+  "description": "Read the minutes of your meetings and ask about them in Geremy, from France.",
+  "publisher": "Geremy.ai",
+  "website": "https://geremy.ai/",
+  "url": "https://mcp.geremy.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

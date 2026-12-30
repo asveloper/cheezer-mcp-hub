@@ -1,0 +1,10 @@
+{
+  "name": "Signatura",
+  "description": "Look up the documents you sent out to be signed with Signatura. It only reads.",
+  "publisher": "Signatura",
+  "website": "https://getsignatura.com/",
+  "url": "https://mcp.getsignatura.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

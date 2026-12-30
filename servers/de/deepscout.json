@@ -1,0 +1,12 @@
+{
+  "name": "DeepScout",
+  "description": "Get the goods and prices of other online shops and match them with yours in DeepScout.",
+  "publisher": "DeepScout",
+  "website": "https://deepscout.ai/en/dev",
+  "repository": "https://github.com/deepscout-ai/deepscout-mcp",
+  "url": "https://mcp.deepscout.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DeepScout. Scrape any e-shop and match products across shops without EAN. API & MCP for AI agents.. e-commerce, ecommerce, online store"
+}

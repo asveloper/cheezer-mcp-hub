@@ -1,0 +1,10 @@
+{
+  "name": "MillionSend",
+  "description": "Send email and newsletters from your app through MillionSend and look after your readers.",
+  "publisher": "MillionSend",
+  "website": "https://millionsend.com/",
+  "url": "https://api.millionsend.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

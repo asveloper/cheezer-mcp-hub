@@ -1,0 +1,11 @@
+{
+  "name": "ARClip",
+  "description": "Build, edit and publish live 3D, AR and game scenes in ARClip.",
+  "publisher": "ARClip",
+  "website": "https://arclip.design/",
+  "repository": "https://github.com/arclip/mcp",
+  "url": "https://editor.arclip.design/api/mcp/v1",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,13 @@
+{
+  "name": "DronaHQ",
+  "description": "Build and publish your company's own apps on its databases and APIs in DronaHQ.",
+  "publisher": "DronaHQ",
+  "website": "https://www.dronahq.com/",
+  "repository": "https://github.com/dronahq/dronahq-mcp",
+  "url": "https://studio.dronahq.com/api/vibe/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DronaHQ. Build and publish governed internal apps on your databases and APIs, without exposing credentials."
+}

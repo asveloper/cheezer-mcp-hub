@@ -1,0 +1,13 @@
+{
+  "name": "Klever VM",
+  "description": "Search knowledge on smart contracts for the Klever blockchain and have a contract checked.",
+  "publisher": "Klever",
+  "website": "https://klever.org/",
+  "repository": "https://github.com/klever-io/mcp-klever-vm",
+  "url": "https://mcp.klever.org/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MCP server for Klever blockchain smart contract development."
+}

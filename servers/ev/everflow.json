@@ -1,0 +1,22 @@
+{
+  "name": "Everflow",
+  "description": "Look after the partners, offers and reports of your affiliate network in Everflow.",
+  "publisher": "Everflow",
+  "website": "https://www.everflow.io/",
+  "url": "https://mcp.eflow.team/",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Everflow Network API key",
+      "hint": "In Everflow under Control Center, Security. The keys of partners and advertisers do not work here.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Eflow-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

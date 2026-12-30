@@ -1,0 +1,12 @@
+{
+  "name": "GearHost",
+  "description": "Publish a website to GearHost and manage it, also without an account.",
+  "publisher": "GearHost",
+  "website": "https://octane.gearhost.com/preview/integrations/",
+  "url": "https://mcp.gearhost.com/",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "GearHost. Publish a website to a live HTTPS URL in seconds, no account needed. Keep it free on GearHost."
+}

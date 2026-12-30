@@ -1,0 +1,55 @@
+{
+  "name": "Angular CLI",
+  "description": "Search Angular's documentation, read its current best practices and learn the framework with a built-in tutor.",
+  "publisher": "Google",
+  "website": "https://angular.dev/",
+  "repository": "https://github.com/angular/angular-cli",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "stars": 27020,
+  "excludeTools": [
+    "list_projects",
+    "onpush_zoneless_migration",
+    "run_target",
+    "devserver_start",
+    "devserver_stop",
+    "devserver_wait_for_build"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@angular/cli",
+      "version": "22.3.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ng",
+    "args": ["mcp"],
+    "env": {
+      "NG_CLI_ANALYTICS": "false"
+    },
+    "lives": false,
+    "bytes": 77045760
+  },
+  "tools": [
+    {
+      "name": "ai_tutor",
+      "title": "Start Angular AI Tutor",
+      "description": "Loads the core instructions, curriculum, and persona for the Angular AI Tutor. This tool acts as a RAG (Retrieval-Augmented Generation) source, effectively reprogramming the assistant to become a…",
+      "readOnly": true
+    },
+    {
+      "name": "get_best_practices",
+      "title": "Get Angular Coding Best Practices Guide",
+      "description": "Retrieves the official Angular Best Practices Guide. This guide contains the essential rules and conventions that must be followed for any task involving the creation, analysis, or modification of…",
+      "readOnly": true
+    },
+    {
+      "name": "search_documentation",
+      "title": "Search Angular Documentation (angular.dev)",
+      "description": "Searches the official Angular documentation (angular.dev) to answer questions about APIs, tutorials, concepts, and conventions. Answering questions about Angular concepts (e.g., standalone…",
+      "readOnly": true
+    }
+  ]
+}

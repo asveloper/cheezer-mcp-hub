@@ -1,0 +1,11 @@
+{
+  "name": "APIAI.me",
+  "description": "Run image and video AI tools and pipelines of your own.",
+  "publisher": "antonstroberg",
+  "website": "https://apiai.me/",
+  "repository": "https://github.com/antonstroberg/apiai-plugins",
+  "url": "https://apiai.me/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "DefenseStorm",
+  "description": "Look up the security alerts and risks of your bank or credit union in the US in DefenseStorm.",
+  "publisher": "DefenseStorm",
+  "website": "https://defensestorm.com/",
+  "url": "https://mcp.defensestorm.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Hackbait",
+  "description": "Check website security from the outside. Get a grade, issues and fix steps.",
+  "publisher": "Hackbait",
+  "website": "https://hackbait.com/developers",
+  "repository": "https://github.com/hackbait/hackbait-mcp",
+  "url": "https://hackbait.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

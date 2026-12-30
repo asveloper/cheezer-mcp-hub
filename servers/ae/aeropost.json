@@ -1,0 +1,11 @@
+{
+  "name": "Aeropost",
+  "description": "Work with your parcels at Aeropost, which ships from the U.S. to more than 30 countries.",
+  "publisher": "Aeropost",
+  "website": "https://aeropost.com/",
+  "url": "https://mcp.aeropost.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

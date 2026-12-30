@@ -1,0 +1,23 @@
+{
+  "name": "Turbo Notify",
+  "description": "Your AI agent answers customers, sends reminders and reads groups on your own WhatsApp number.",
+  "publisher": "Turbo Notify",
+  "website": "https://docs.turbonotify.com/",
+  "repository": "https://github.com/turbo-notify/agent-skills",
+  "url": "https://mcp.turbonotify.com",
+  "category": "communication",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "No account yet? Use Install below: your app opens the Turbo Notify sign-in, where you create your account and link your number. Have an API key? Paste it here, limited to what you need.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

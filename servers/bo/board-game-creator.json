@@ -1,0 +1,11 @@
+{
+  "name": "Board Game Creator",
+  "description": "Create board games, play with friends online, and when ready, play at the table on our board set.",
+  "publisher": "thelastboardgame",
+  "website": "https://create.thelastboardgame.com/",
+  "repository": "https://github.com/thelastboardgame/board-game-creator",
+  "url": "https://mcp.thelastboardgame.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

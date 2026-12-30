@@ -1,0 +1,11 @@
+{
+  "name": "Cherami",
+  "description": "Email inboxes for recurring agent work. Read, search, reply, draft and organize correspondence.",
+  "publisher": "cherami-mail",
+  "website": "https://cherami.to/",
+  "repository": "https://github.com/cherami-mail/cherami-mcp",
+  "url": "https://cherami.to/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

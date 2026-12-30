@@ -1,0 +1,11 @@
+{
+  "name": "Ada Docs",
+  "description": "Look up how to build a helper that answers customers on its own with Ada.",
+  "publisher": "Ada",
+  "website": "https://ada.cx/",
+  "url": "https://developers.ada.cx/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Gracenote",
+  "description": "Look up films, series, actors and TV programs in the data of Gracenote.",
+  "publisher": "Nielsen",
+  "website": "https://gracenote.com/",
+  "url": "https://video.mcp.gracenote.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

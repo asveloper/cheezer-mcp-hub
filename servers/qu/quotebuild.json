@@ -1,0 +1,18 @@
+{
+  "name": "QuoteBuild",
+  "description": "UK building calculators, estimate comparisons and account-scoped quoting and job costs.",
+  "publisher": "joea836",
+  "website": "https://www.quotebuild.co.uk/chat-integrations",
+  "repository": "https://github.com/joea836/quotebuild-calculators",
+  "url": "https://mcp.quotebuild.co.uk/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": [
+    "discover_calculators",
+    "prepare_calculation",
+    "run_calculation",
+    "compare_calculations",
+    "review_estimate_scope"
+  ]
+}

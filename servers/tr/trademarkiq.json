@@ -1,0 +1,12 @@
+{
+  "name": "TrademarkIQ",
+  "description": "Search trademarks, patents and designs worldwide with the Brazilian TrademarkIQ.",
+  "publisher": "TrademarkIQ",
+  "website": "https://trademarkiq.com.br/",
+  "repository": "https://github.com/trademarkiq/trademarkiq-plugin",
+  "url": "https://mcp.trademarkiq.com.br",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TrademarkIQ. Inteligência global de marcas, patentes e desenhos / Global trademark, patent and design data"
+}

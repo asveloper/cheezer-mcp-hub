@@ -1,0 +1,12 @@
+{
+  "name": "Ava Advisor",
+  "description": "See which shares, currencies and raw materials a news story moves, and why.",
+  "publisher": "Ava",
+  "website": "https://ava.fund/",
+  "repository": "https://github.com/ava-fund/ava-advisor-mcp",
+  "url": "https://mcp.ava.fund/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Ava Advisor. Your AI watches the markets so you can live your life. Financial intelligence for everybody."
+}

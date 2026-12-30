@@ -1,0 +1,11 @@
+{
+  "name": "BlindPay",
+  "description": "Stablecoin payouts, payins, quotes and customers for global payments.",
+  "publisher": "BlindPay",
+  "website": "https://blindpay.com/",
+  "repository": "https://github.com/blindpaylabs/blindpay-mcp",
+  "url": "https://mcp.blindpay.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 10
+}

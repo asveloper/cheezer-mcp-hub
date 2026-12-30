@@ -1,0 +1,23 @@
+{
+  "name": "Gaduin",
+  "description": "Read-only flight, train, airport and chokepoint status plus prediction markets on transport delays.",
+  "publisher": "chebyrash",
+  "website": "https://gaduin.com/agents",
+  "repository": "https://github.com/chebyrash/gaduin-mcp",
+  "url": "https://gaduin.com/mcp",
+  "category": "travel",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Only the account tools (positions, balance) need it; every other tool is public. All tools are read-only.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

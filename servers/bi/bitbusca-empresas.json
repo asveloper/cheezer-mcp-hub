@@ -1,0 +1,11 @@
+{
+  "name": "BitBusca Empresas",
+  "description": "Look up Brazilian companies, court notices, deadlines, tenders and lawyers.",
+  "publisher": "BitBusca",
+  "website": "https://bitbusca.net/desenvolvedores/conectores",
+  "repository": "https://github.com/bitbusca/bitbusca-mcp",
+  "url": "https://api.bitbusca.net/api/v1/mcp/empresas",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

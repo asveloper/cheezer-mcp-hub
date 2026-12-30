@@ -1,0 +1,10 @@
+{
+  "name": "Legaluga",
+  "description": "Check with Legaluga whether quoted decisions of Turkish courts are real.",
+  "publisher": "Legaluga",
+  "website": "https://legaluga.com/",
+  "url": "https://mcp.legaluga.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

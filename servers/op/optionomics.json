@@ -1,0 +1,22 @@
+{
+  "name": "Optionomics",
+  "description": "Follow option trades, dark pools and deals of insiders and politicians in U.S. stocks.",
+  "publisher": "Optionomics",
+  "website": "https://optionomics.ai/",
+  "url": "https://optionomics.ai/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Optionomics API key",
+      "hint": "An API key issued in the Optionomics developer console.",
+      "secret": true,
+      "in": "header",
+      "header": "X-USER-TOKEN",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Optionomics. Options flow, unusual activity, dark pool, insider and politician trades for US stocks. Read-only."
+}

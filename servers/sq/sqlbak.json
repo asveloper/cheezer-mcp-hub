@@ -1,0 +1,10 @@
+{
+  "name": "SqlBak",
+  "description": "Set up and check the backups of your SQL Server, MySQL and PostgreSQL databases in SqlBak.",
+  "publisher": "SqlBak",
+  "website": "https://sqlbak.com/",
+  "url": "https://mcp.sqlbak.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

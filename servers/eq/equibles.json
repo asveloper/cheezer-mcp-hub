@@ -1,0 +1,11 @@
+{
+  "name": "Equibles",
+  "description": "SEC filings, company financials, holdings, earnings calls, stock prices, options and macro data.",
+  "publisher": "daniel3303",
+  "website": "https://equibles.com/",
+  "repository": "https://github.com/daniel3303/stock-market-mcp-server",
+  "url": "https://mcp.equibles.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 10
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Qase",
+  "description": "Manage test cases, runs, suites and defects in Qase.",
+  "publisher": "Qase",
+  "website": "https://qase.io/",
+  "repository": "https://github.com/qase-tms/qase-mcp-server",
+  "url": "https://mcp.qase.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Qase Test Management. Official MCP server for Qase — manage test cases, runs, suites, defects via AI tools."
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Prometheus by pab1it0",
+  "description": "Ask a Prometheus server for its metrics with PromQL, now or over a time, and see what it watches.",
+  "publisher": "pab1it0",
+  "repository": "https://github.com/pab1it0/prometheus-mcp-server",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "prometheus_url",
+      "label": "Address of your Prometheus",
+      "hint": "Such as https://prometheus.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "PROMETHEUS_URL"
+    },
+    {
+      "id": "prometheus_username",
+      "label": "User name",
+      "hint": "Only when it asks for one.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "PROMETHEUS_USERNAME"
+    },
+    {
+      "id": "prometheus_password",
+      "label": "Password",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "PROMETHEUS_PASSWORD"
+    },
+    {
+      "id": "prometheus_token",
+      "label": "Token",
+      "hint": "Instead of a user name and a password.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "PROMETHEUS_TOKEN"
+    }
+  ],
+  "stars": 528,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "prometheus-mcp-server",
+      "version": "1.6.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "prometheus-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 70717440
+  },
+  "tools": [
+    {
+      "name": "health_check",
+      "title": "Health Check",
+      "description": "Health check endpoint for container monitoring and status verification",
+      "readOnly": true
+    },
+    {
+      "name": "execute_query",
+      "title": "Execute PromQL Query",
+      "description": "Execute a PromQL instant query against Prometheus",
+      "readOnly": true
+    },
+    {
+      "name": "execute_range_query",
+      "title": "Execute PromQL Range Query",
+      "description": "Execute a PromQL range query with start time, end time, and step interval",
+      "readOnly": true
+    },
+    {
+      "name": "list_metrics",
+      "title": "List Available Metrics",
+      "description": "List all available metrics in Prometheus with optional pagination support",
+      "readOnly": true
+    },
+    {
+      "name": "get_metric_metadata",
+      "title": "Get Metric Metadata",
+      "description": "Get metadata (type, help, unit) for metrics. Returns all metric metadata when no metric name is provided. Use filter_pattern to search metric names and descriptions.",
+      "readOnly": true
+    },
+    {
+      "name": "get_targets",
+      "title": "Get Scrape Targets",
+      "description": "Get scrape targets, with state/pool filtering and optional pagination",
+      "readOnly": true
+    }
+  ]
+}

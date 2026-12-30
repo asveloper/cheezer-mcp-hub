@@ -1,0 +1,12 @@
+{
+  "name": "YouxAI",
+  "description": "Search new jobs from employers' own sites and check who sponsors visas in the U.S. with YouxAI.",
+  "publisher": "YouxAI",
+  "website": "https://youxai.app/docs/assistant",
+  "repository": "https://github.com/Ar5en1c/youxai-mcp",
+  "url": "https://mcp.youxai.app/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "YouxAI. Fresh roles from employers' own sites, an H-1B filing lookup, and your job search in one place."
+}

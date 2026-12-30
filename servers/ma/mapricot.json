@@ -1,0 +1,11 @@
+{
+  "name": "Mapricot",
+  "description": "Find places and addresses, plan routes and locate IP addresses with Mapricot.",
+  "publisher": "Mapricot",
+  "website": "https://mapricot.com/",
+  "url": "https://api.mapricot.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Mapricot. Geocoding, places, routing, and IP geolocation for AI agents."
+}

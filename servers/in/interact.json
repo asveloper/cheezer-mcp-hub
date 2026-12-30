@@ -1,0 +1,11 @@
+{
+  "name": "Interact",
+  "description": "Make forms that collect contacts, from a template or your own questions, with Interact.",
+  "publisher": "Interact",
+  "website": "https://tryinteract.com/",
+  "url": "https://mcp.tryinteract.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

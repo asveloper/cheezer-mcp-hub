@@ -1,0 +1,130 @@
+{
+  "name": "AWS IAM",
+  "description": "See who may do what in your AWS account: users, roles, groups and policies. It only reads.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/",
+  "repository": "https://github.com/awslabs/mcp",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "aws_access_key_id",
+      "label": "Access key ID",
+      "hint": "Of a user with only the rights this needs, in the AWS console under IAM.",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_ACCESS_KEY_ID"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "label": "Secret access key",
+      "secret": true,
+      "in": "env",
+      "variable": "AWS_SECRET_ACCESS_KEY"
+    },
+    {
+      "id": "aws_session_token",
+      "label": "Session token",
+      "hint": "Only for temporary keys.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "AWS_SESSION_TOKEN"
+    },
+    {
+      "id": "aws_region",
+      "label": "Region",
+      "hint": "Such as eu-central-1.",
+      "secret": false,
+      "in": "env",
+      "variable": "AWS_REGION"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 10084,
+  "excludeTools": [
+    "create_user",
+    "delete_user",
+    "create_role",
+    "attach_user_policy",
+    "detach_user_policy",
+    "create_access_key",
+    "delete_access_key",
+    "create_group",
+    "delete_group",
+    "add_user_to_group",
+    "remove_user_from_group",
+    "attach_group_policy",
+    "detach_group_policy",
+    "put_user_policy",
+    "delete_user_policy",
+    "put_role_policy",
+    "delete_role_policy"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "awslabs.iam-mcp-server",
+      "version": "1.1.5",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "awslabs.iam-mcp-server",
+    "args": [],
+    "env": {
+      "FASTMCP_LOG_LEVEL": "ERROR"
+    },
+    "lives": false,
+    "bytes": 75747328
+  },
+  "tools": [
+    {
+      "name": "list_users",
+      "description": "List IAM users in the account. This tool retrieves a list of IAM users from your AWS account with optional filtering. Use this to get an overview of all users or find specific users by path prefix…"
+    },
+    {
+      "name": "get_user",
+      "description": "Get detailed information about a specific IAM user. This tool retrieves comprehensive information about an IAM user including attached policies, group memberships, and access keys. Use this to get a…"
+    },
+    {
+      "name": "list_roles",
+      "description": "List IAM roles in the account. Args: path_prefix: Optional path prefix to filter roles max_items: Maximum number of roles to return Returns: Dictionary containing list of roles and metadata"
+    },
+    {
+      "name": "list_policies",
+      "description": "List IAM policies in the account. Args: scope: Scope of policies to list (\"All\", \"AWS\", or \"Local\") only_attached: Only return policies that are attached path_prefix: Optional path prefix to filter…"
+    },
+    {
+      "name": "get_managed_policy_document",
+      "description": "Retrieve the policy document for a managed policy. This tool retrieves the policy document for a specific managed policy version. Use this to examine the actual permissions and wildcards in managed…"
+    },
+    {
+      "name": "simulate_principal_policy",
+      "description": "Simulate IAM policy evaluation for a principal. Args: policy_source_arn: ARN of the user or role to simulate action_names: List of actions to simulate resource_arns: Optional list of resource ARNs to…"
+    },
+    {
+      "name": "list_groups",
+      "description": "List IAM groups in the account. This tool retrieves a list of IAM groups from your AWS account with optional filtering. Use this to get an overview of all groups or find specific groups by path…"
+    },
+    {
+      "name": "get_group",
+      "description": "Get detailed information about a specific IAM group. This tool retrieves comprehensive information about an IAM group including group members, attached policies, and inline policies. Use this to get…"
+    },
+    {
+      "name": "get_user_policy",
+      "description": "Retrieve an inline policy for an IAM user. This tool retrieves the policy document for a specific inline policy attached to a user. Args: user_name: The name of the IAM user policy_name: The name of…"
+    },
+    {
+      "name": "get_role_policy",
+      "description": "Retrieve an inline policy for an IAM role. This tool retrieves the policy document for a specific inline policy attached to a role. Args: role_name: The name of the IAM role policy_name: The name of…"
+    },
+    {
+      "name": "list_user_policies",
+      "description": "List all inline policies for an IAM user. This tool retrieves the names of all inline policies attached to the specified user. Args: user_name: The name of the IAM user Returns…"
+    },
+    {
+      "name": "list_role_policies",
+      "description": "List all inline policies for an IAM role. This tool retrieves the names of all inline policies attached to the specified role. Args: role_name: The name of the IAM role Returns…"
+    }
+  ]
+}

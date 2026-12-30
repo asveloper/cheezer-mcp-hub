@@ -1,0 +1,11 @@
+{
+  "name": "Piratefly",
+  "description": "Check whether a flight's price is good, from 90 days of observed fares.",
+  "publisher": "Piratefly",
+  "website": "https://piratefly.com/",
+  "url": "https://piratefly.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Piratefly Flight Price Judge. Is this flight price good right now? Verdicts from 90 days of observed fares on 500+ routes.. travel, booking, trips"
+}

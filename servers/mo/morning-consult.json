@@ -1,0 +1,11 @@
+{
+  "name": "Morning Consult",
+  "description": "Query daily survey data on brands, consumers, the economy and politics worldwide.",
+  "publisher": "Morning Consult",
+  "website": "https://morningconsult.com/",
+  "url": "https://api.morningconsult.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

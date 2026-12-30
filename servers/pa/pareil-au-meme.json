@@ -1,0 +1,12 @@
+{
+  "name": "Pareil au même",
+  "description": "Check whether a name looks or sounds like a trademark that is in force in France.",
+  "publisher": "Pareil au même",
+  "website": "https://pareil-au-meme.fr/",
+  "repository": "https://github.com/samuelbelolo/pareil-au-meme-mcp",
+  "url": "https://pareil-au-meme.fr/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Pareil au même. Checks a name against French trademarks in force, by spelling and by sound. Free, no account."
+}

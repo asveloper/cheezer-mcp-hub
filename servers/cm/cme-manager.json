@@ -1,0 +1,22 @@
+{
+  "name": "CME Manager",
+  "description": "Manage medical conferences and continuing medical education in Vietnam.",
+  "publisher": "quochuydn",
+  "repository": "https://github.com/quochuydn/cme-manager-gemini-extension",
+  "url": "https://apiv2.cmemanager.vn/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "cme_access_token",
+      "label": "Token Kết nối AI (CME Personal Access Token)",
+      "hint": "Token truy cập cá nhân được cấp từ hệ thống CME (CMS -> Cài đặt tài khoản -> Kết nối AI -> Tạo Token Kết nối AI).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

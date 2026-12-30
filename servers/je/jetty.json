@@ -1,0 +1,23 @@
+{
+  "name": "Jetty",
+  "description": "Build AI workflows on Jetty, run them and look into each run.",
+  "publisher": "Jetty",
+  "website": "https://jetty.io/",
+  "repository": "https://github.com/jettyio/jettyio-skills",
+  "url": "https://mcp.jetty.io/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Jetty API token",
+      "hint": "At jetty.io, under Settings, API Tokens. It starts with mlc_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "stars": 4
+}

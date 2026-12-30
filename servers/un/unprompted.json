@@ -1,0 +1,51 @@
+{
+  "name": "Unprompted",
+  "description": "Checks web designs and their code against a declared direction, for contrast and for generic looks.",
+  "publisher": "mocasus",
+  "repository": "https://github.com/mocasus/unprompted",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 751,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "mocasus/unprompted",
+      "commit": "f95fbbe3981930662dda9f75a0332d3550d0fec7",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["mcp/server.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 4317184
+  },
+  "tools": [
+    {
+      "name": "unprompted_audit",
+      "description": "Scan frontend/code files or an inline code snippet across the v4 Direction Protocol (25 automated checks + 42 evidence checks across UI, copywriting, accessibility, mobile reflow, motion, and code…"
+    },
+    {
+      "name": "unprompted_contrast",
+      "description": "Compute exact WCAG 2.2 AA/AAA contrast ratios for a foreground/background hex pair (with automatic hue-preserving accessible hex fixes) or audit an entire CSS custom-properties sheet."
+    },
+    {
+      "name": "unprompted_validate_design",
+      "description": "Validate a project's DESIGN.md file for required structural sections and verify WCAG 2.2 AA contrast across all declared color tokens."
+    },
+    {
+      "name": "unprompted_init_design",
+      "description": "Generate a contrast-verified DESIGN.md specification and matching CSS, Tailwind v4 (@theme), or shadcn/ui theme tokens from a curated archetype preset."
+    },
+    {
+      "name": "unprompted_fix",
+      "description": "Deterministically auto-fix safe anti-slop issues (ASCII banner comments, emoji log prefixes, transition-all, hover:scale-105, missing focus-visible on outline-none, and 100vh -> 100dvh) in an inline…"
+    },
+    {
+      "name": "unprompted_telegram",
+      "description": "Audit Telegram bot and Mini App sources against 20 deterministic TG rules: callback_data budget, answerCallbackQuery, keyboard density, token leakage, webhook secret, initData HMAC, MainButton…"
+    }
+  ]
+}

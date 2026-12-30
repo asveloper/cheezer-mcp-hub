@@ -1,0 +1,11 @@
+{
+  "name": "NPMScan",
+  "description": "Detect malicious or vulnerable npm packages: registry search, OSV.dev and GitHub advisory lookups.",
+  "publisher": "salemalem",
+  "website": "https://npmscan.com/",
+  "repository": "https://github.com/salemalem/npmscan-mcp-plugin",
+  "url": "https://npmscan.com/api/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 149
+}

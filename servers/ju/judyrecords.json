@@ -1,0 +1,11 @@
+{
+  "name": "judyrecords",
+  "description": "Search over 700 million court cases from the United States on judyrecords.",
+  "publisher": "judyrecords",
+  "website": "https://judyrecords.com/",
+  "url": "https://mcp.judyrecords.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

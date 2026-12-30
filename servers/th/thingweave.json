@@ -1,0 +1,11 @@
+{
+  "name": "ThingWeave",
+  "description": "Cross-vendor electrical checks, region-aware BOM sourcing, and local part substitutions.",
+  "publisher": "ThingWeave",
+  "website": "https://thingweave.com/",
+  "repository": "https://github.com/thingweave/gemini-cli-thingweave",
+  "url": "https://thingweave.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

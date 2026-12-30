@@ -1,0 +1,10 @@
+{
+  "name": "Passem",
+  "description": "Lets a local shop owner check their Wallet loyalty program, members and visits, see which regulars went quiet, and prepare win-back drafts the owner approves in Passem before anything sends.",
+  "publisher": "arboroffice",
+  "repository": "https://github.com/arboroffice/passem-mcp",
+  "url": "https://passem.app/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "stars": 0
+}

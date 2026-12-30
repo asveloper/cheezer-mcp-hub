@@ -1,0 +1,13 @@
+{
+  "name": "JapanFold",
+  "description": "Predict the shape of a protein and how well a molecule sticks to it, and design new binders.",
+  "publisher": "JapanFold",
+  "website": "https://japanfold.aiand.com/",
+  "repository": "https://github.com/japanfold/japanfold",
+  "url": "https://api.japanfold.aiand.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "JapanFold. Fold proteins, co-fold ligands with binding affinity, design binders and embed sequences."
+}

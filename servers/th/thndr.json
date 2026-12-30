@@ -1,0 +1,11 @@
+{
+  "name": "Thndr",
+  "description": "See your stocks, gold and funds in Thndr, an investing app in Egypt.",
+  "publisher": "Thndr",
+  "website": "https://thndr.app/",
+  "url": "https://mcp.thndr.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

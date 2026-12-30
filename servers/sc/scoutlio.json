@@ -1,0 +1,11 @@
+{
+  "name": "Scoutlio",
+  "description": "Watch any web page or price and get alerts when it changes. 14-day free trial, no card.",
+  "publisher": "onkostal-alza",
+  "website": "https://scoutlio.com/en/use-cases/ai-assistants",
+  "repository": "https://github.com/onkostal-alza/scoutlio-mcp",
+  "url": "https://scoutlio.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

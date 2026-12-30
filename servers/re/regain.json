@@ -1,0 +1,10 @@
+{
+  "name": "Regain",
+  "description": "Start a study timer in Regain and see how long you have studied.",
+  "publisher": "Regain",
+  "website": "https://regainapp.ai/",
+  "url": "https://mcp.regainapp.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

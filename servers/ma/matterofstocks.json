@@ -1,0 +1,10 @@
+{
+  "name": "MatterOfStocks",
+  "description": "Look into U.S. stocks: quality scores, warning signs in the accounts and research reports.",
+  "publisher": "MatterOfStocks",
+  "website": "https://matterofstocks.com/",
+  "url": "https://matterofstocks.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

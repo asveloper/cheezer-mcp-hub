@@ -1,0 +1,10 @@
+{
+  "name": "Flagright Docs",
+  "description": "Look up how to check payments and customers for money laundering with Flagright.",
+  "publisher": "Flagright",
+  "website": "https://flagright.com/",
+  "url": "https://docs.flagright.com/_mcp/server",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

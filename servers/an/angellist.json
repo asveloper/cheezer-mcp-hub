@@ -1,0 +1,11 @@
+{
+  "name": "AngelList",
+  "description": "Ask about your fund on AngelList: portfolio companies, investors, capital calls and documents.",
+  "publisher": "AngelList",
+  "website": "https://www.angellist.com/",
+  "url": "https://mcp.angellist.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

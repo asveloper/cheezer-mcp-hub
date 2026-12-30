@@ -1,0 +1,12 @@
+{
+  "name": "DNS Spy",
+  "description": "Watch the DNS of your domains, see who owns one and find names that look like yours.",
+  "publisher": "DNS Spy",
+  "website": "https://dnsspy.io/",
+  "url": "https://dnsspy.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DNS Spy. DNS monitoring and domain security: live DNS, WHOIS/RDAP, SSL, look-alike domains and Web Watch."
+}

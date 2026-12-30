@@ -1,0 +1,222 @@
+{
+  "name": "Astra DB",
+  "description": "Work with an Astra DB database: its collections and tables, their records and searches by meaning.",
+  "publisher": "DataStax",
+  "website": "https://www.datastax.com/",
+  "repository": "https://github.com/datastax/astra-db-mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "astra_db_application_token",
+      "label": "Application token",
+      "hint": "At astra.datastax.com, on your database's page.",
+      "secret": true,
+      "in": "env",
+      "variable": "ASTRA_DB_APPLICATION_TOKEN"
+    },
+    {
+      "id": "astra_db_api_endpoint",
+      "label": "API endpoint",
+      "hint": "On the same page, such as https://...apps.astra.datastax.com.",
+      "secret": false,
+      "in": "env",
+      "variable": "ASTRA_DB_API_ENDPOINT"
+    },
+    {
+      "id": "astra_db_keyspace",
+      "label": "Keyspace",
+      "hint": "default_keyspace when empty.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ASTRA_DB_KEYSPACE"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 43,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@datastax/astra-db-mcp",
+      "version": "1.3.4",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "astra-db-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 191746048
+  },
+  "tools": [
+    {
+      "name": "GetCollections",
+      "description": "Get all collections in the active Astra DB keyspace"
+    },
+    {
+      "name": "GetCollectionInfo",
+      "description": "Get metadata, options, vector settings, and defaultId type of a collection"
+    },
+    {
+      "name": "CreateCollection",
+      "description": "Create a new collection with optional vector, metric, auto-vectorize service, or indexing options"
+    },
+    {
+      "name": "UpdateCollection",
+      "description": "Update an existing collection in the database"
+    },
+    {
+      "name": "DeleteCollection",
+      "description": "Delete a collection from the database"
+    },
+    {
+      "name": "EstimateDocumentCount",
+      "description": "Estimate the number of documents in a collection using a fast, approximate count method"
+    },
+    {
+      "name": "ListRecords",
+      "description": "List records from a collection with optional sorting, pagination, and projection"
+    },
+    {
+      "name": "GetRecord",
+      "description": "Get a specific record from a collection by ID"
+    },
+    {
+      "name": "CreateRecord",
+      "description": "Create a new record in a collection"
+    },
+    {
+      "name": "UpdateRecord",
+      "description": "Update an existing record in a collection"
+    },
+    {
+      "name": "DeleteRecord",
+      "description": "Delete a record from a collection"
+    },
+    {
+      "name": "FindRecord",
+      "description": "Find records in a collection by a single field value"
+    },
+    {
+      "name": "FindDistinctValues",
+      "description": "Find distinct values for a field in a collection"
+    },
+    {
+      "name": "FindWithFilter",
+      "description": "Find records in a collection using rich MongoDB-style filter expressions ($and, $or, $gt, $in, $exists, etc.) with sorting and pagination"
+    },
+    {
+      "name": "FindWithVector",
+      "description": "Find records via vector similarity search using raw vector embeddings"
+    },
+    {
+      "name": "FindWithVectorize",
+      "description": "Find records in a vectorized collection using plain text (auto-vectorization using collection's embedding service)"
+    },
+    {
+      "name": "FindAndRerank",
+      "description": "Perform hybrid (lexical + vector) search with optional reranking on a collection"
+    },
+    {
+      "name": "BulkCreateRecords",
+      "description": "Create multiple records in a collection at once"
+    },
+    {
+      "name": "BulkUpdateRecords",
+      "description": "Update multiple records in a collection at once"
+    },
+    {
+      "name": "BulkDeleteRecords",
+      "description": "Delete multiple records from a collection at once"
+    },
+    {
+      "name": "ListTables",
+      "description": "List all tables in the current keyspace"
+    },
+    {
+      "name": "CreateTable",
+      "description": "Create a structured table with typed columns and primary key in Astra DB"
+    },
+    {
+      "name": "AlterTable",
+      "description": "Alter a table schema (add columns, drop columns, add vector columns)"
+    },
+    {
+      "name": "DropTable",
+      "description": "Drop a table from the current keyspace"
+    },
+    {
+      "name": "QueryTable",
+      "description": "Query rows in a table with filter, sorting, pagination, and projection"
+    },
+    {
+      "name": "InsertTableRow",
+      "description": "Insert a single row or multiple rows into a table"
+    },
+    {
+      "name": "UpdateTableRow",
+      "description": "Update one or multiple rows matching a filter in a table"
+    },
+    {
+      "name": "DeleteTableRow",
+      "description": "Delete one or multiple rows matching a filter from a table"
+    },
+    {
+      "name": "CreateTableIndex",
+      "description": "Create a regular secondary index on a table column"
+    },
+    {
+      "name": "CreateTableVectorIndex",
+      "description": "Create a vector index on a vector column in a table"
+    },
+    {
+      "name": "ListKeyspaces",
+      "description": "List all keyspaces in the Astra DB database"
+    },
+    {
+      "name": "CreateKeyspace",
+      "description": "Create a new keyspace in the Astra DB database"
+    },
+    {
+      "name": "DropKeyspace",
+      "description": "Drop a keyspace from the Astra DB database"
+    },
+    {
+      "name": "UseKeyspace",
+      "description": "Switch the active working keyspace for subsequent queries"
+    },
+    {
+      "name": "GetCurrentKeyspace",
+      "description": "Get the currently active keyspace"
+    },
+    {
+      "name": "ListEmbeddingProviders",
+      "description": "List all available vector embedding providers and models supported by Astra DB Vectorize"
+    },
+    {
+      "name": "ListRerankingProviders",
+      "description": "List all available reranking providers and models supported by Astra DB for hybrid search"
+    },
+    {
+      "name": "GetDatabaseInfo",
+      "description": "Get database environment metadata (id, name, region, environment, status, keyspaces)"
+    },
+    {
+      "name": "VectorSearch",
+      "description": "Search for records in a collection using vector similarity"
+    },
+    {
+      "name": "HybridSearch",
+      "description": "Search for records using both vector similarity and text matching"
+    },
+    {
+      "name": "OpenBrowser",
+      "description": "Open a web browser to a specific URL"
+    },
+    {
+      "name": "HelpAddToClient",
+      "description": "Help the user add the Astra DB client to their MCP client"
+    }
+  ]
+}

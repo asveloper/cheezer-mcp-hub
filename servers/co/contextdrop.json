@@ -1,0 +1,11 @@
+{
+  "name": "ContextDrop",
+  "description": "Persistent shared project memory across AI coding sessions and clients.",
+  "publisher": "bharathkumarsaravanan",
+  "website": "https://usecontextdrop.com/",
+  "repository": "https://github.com/bharathkumarsaravanan/contextdrop-plugin",
+  "url": "https://mcp.usecontextdrop.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

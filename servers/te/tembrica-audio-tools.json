@@ -1,0 +1,13 @@
+{
+  "name": "Tembrica Audio Tools",
+  "description": "Clean, cut and join sound files, take the voice out of a song or turn speech into text.",
+  "publisher": "Tembrica",
+  "website": "https://tembrica.com/docs/api",
+  "repository": "https://github.com/tembrica/tembrica-mcp",
+  "url": "https://tembrica.com/mcp/audio",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Tembrica Audio Tools. Transcribe, separate vocals, clean speech, convert, cut, join, master audio, text to speech."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NPI Who",
+  "description": "Look up U.S. health care providers by NPI number, name or phone.",
+  "publisher": "NPI Who",
+  "website": "https://npiwho.com/",
+  "repository": "https://github.com/npiwho/mcp",
+  "url": "https://npiwho.com/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "NPI Who. US health care providers by NPI, name or phone, with payments, Medicare, OIG and facility data."
+}

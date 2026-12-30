@@ -1,0 +1,11 @@
+{
+  "name": "EasyEngine",
+  "description": "Look after WordPress sites on your own cloud servers from the EasyEngine control panel.",
+  "publisher": "EasyEngine",
+  "website": "https://easyengine.io/",
+  "url": "https://mcp.easyengine.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

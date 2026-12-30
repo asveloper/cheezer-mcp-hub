@@ -1,0 +1,23 @@
+{
+  "name": "Pulsix Intelligence",
+  "description": "Look up facts on U.S. properties for insurance, building work, loans or choosing a site.",
+  "publisher": "Pulsix",
+  "website": "https://mcp.pulsixai.io/",
+  "url": "https://mcp.pulsixai.io/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Pulsix Intelligence API key",
+      "hint": "Free tools work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Pulsix Intelligence. US property answers for insurance, CRE, contractors, lenders and site selection. Free previews."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "CoreHu GPU Cloud",
+  "description": "Find, price and rent cloud GPUs for AI jobs, get GPU recommendations and manage CoreHu machines.",
+  "publisher": "halituzun",
+  "website": "https://corehu.com/",
+  "repository": "https://github.com/halituzun/corehu-mcp",
+  "url": "https://corehu.com/api/mcp/account",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

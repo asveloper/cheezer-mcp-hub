@@ -1,0 +1,12 @@
+{
+  "name": "InsightLeap",
+  "description": "See the sales, prices and Buy Box of what you sell on Amazon in InsightLeap. It only reads.",
+  "publisher": "InsightLeap",
+  "website": "https://insightleap.com/",
+  "repository": "https://github.com/insightleap/insightleap-mcp",
+  "url": "https://mcp.insightleap.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "InsightLeap. Read-only Amazon seller and vendor data: buy box, 3P offers, MAP breaches, content changes, sales."
+}

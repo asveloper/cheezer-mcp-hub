@@ -1,0 +1,11 @@
+{
+  "name": "TrendsAGI",
+  "description": "Trend intelligence, paid-media reports and approval-gated agent actions with headless opt-in.",
+  "publisher": "TrendsAGI",
+  "website": "https://trendsagi.com/",
+  "repository": "https://github.com/TrendsAGI/TrendsAGI",
+  "url": "https://api.trendsagi.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

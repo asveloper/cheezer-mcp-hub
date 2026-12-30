@@ -1,0 +1,159 @@
+{
+  "name": "LyraShield",
+  "description": "Check with LyraShield whether an app is ready to be released, with the evidence for each finding.",
+  "publisher": "LyraShield",
+  "website": "https://lyrashieldai.com/",
+  "repository": "https://github.com/ecryptoguru/lyrashield-marketplace",
+  "category": "security",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "lyrashield_api_key",
+      "label": "LyraShield API key",
+      "hint": "In LyraShield, under the settings of your workspace.",
+      "secret": true,
+      "in": "env",
+      "variable": "LYRASHIELD_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@lyrashield/mcp",
+      "version": "0.2.14",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "lyrashield-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 56623104
+  },
+  "tools": [
+    {
+      "name": "lyrashield_list_workspaces",
+      "title": "List workspaces",
+      "description": "List the workspaces this API key can access. Use this first to find the workspaceId the other tools need.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_list_targets",
+      "title": "List targets",
+      "description": "List a page of registered targets (repos / apps / APIs). Follow nextCursor with cursor to reach later pages.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_get_scan_status",
+      "title": "Get scan status",
+      "description": "Get the current status, timing and event trail of a scan by its scanId. Poll this after starting a scan. Supply operationId instead of scanId to inspect durable retry status and recovery.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_get_scan_quality",
+      "title": "Get scan evidence quality",
+      "description": "Get a scan's measured evidence-quality surface: stored-evidence facts (finding verification tiers, coverage receipts, manifest checksum), labeled heuristics and the per-surface parity table…",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_get_scan_eligibility",
+      "title": "Check scan eligibility (advisory preflight)",
+      "description": "Advisory read-only preflight for a security scan on a registered target: whether POST /api/scans would currently admit the requested review — same permission, plan, domain-proof and entitlement…",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_get_setup_health",
+      "title": "Check setup health (advisory)",
+      "description": "Read the versioned, cross-client setup-health snapshot for a proposed review. The result uses the same server-owned reason and recovery codes as the web app and CLI. It is advisory and performs no…",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_scan_target",
+      "title": "Run a LyraShield scan",
+      "description": "Trigger a security scan on a registered target. Provide targetId or provide repo (owner/repo) and/or auto=true to detect and auto-create a repo target. Workflow REVIEW_CHANGES on a repository target…"
+    },
+    {
+      "name": "lyrashield_cancel_scan",
+      "title": "Cancel a scan",
+      "description": "Request cancellation of a queued or running scan. Stops further engine work and billing shortly after the request lands; already-recorded findings are preserved. If the scan is already terminal or…"
+    },
+    {
+      "name": "lyrashield_get_findings",
+      "title": "Get findings",
+      "description": "Retrieve a page of security findings. Follow nextCursor with cursor until it is absent.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_get_launch_readiness",
+      "title": "Get launch readiness",
+      "description": "Get the versioned release-gate result for one target. READY is enforceable only when a matching commit or artifact digest is supplied.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_create_report",
+      "title": "Create security report",
+      "description": "Generate a shareable security report from scan findings. Pass targetId to use that target's latest completed scan or pass scanId for an exact scan."
+    },
+    {
+      "name": "lyrashield_check_diff",
+      "title": "Check a diff",
+      "description": "Fast ADVISORY heuristic scan of a code diff for obviously risky patterns (hardcoded secrets, eval, unsafe HTML, SQL concatenation), plus structural WebMCP checks when optional full-file snapshots are…",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_run_pr_scan",
+      "title": "Run a pull-request scan",
+      "description": "Start a PR-focused security scan (goal CHECK_PR) on a registered target. Provide targetId or provide repo (owner/repo) and/or auto=true to detect and auto-create a repo target. Pass baseRef/headRef…"
+    },
+    {
+      "name": "lyrashield_explain_finding",
+      "title": "Explain a finding",
+      "description": "Get the full detail and plain-language explanation (what it is, why it matters, how to fix) for a single finding by its findingId.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_generate_fix_plan",
+      "title": "Generate a fix plan",
+      "description": "Assemble a remediation plan for a finding from its recorded detail, recommended fix and plain-language explanation. Read-only — records nothing. Use lyrashield_record_fix_proposal to persist a…",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_record_fix_proposal",
+      "title": "Record a fix proposal",
+      "description": "Record a fix proposal on a finding (the remediation summary you intend to apply). Requires write scope; current connection permissions apply."
+    },
+    {
+      "name": "lyrashield_verify_fix",
+      "title": "Verify a fix",
+      "description": "Queue a retest of a finding to verify a fix. The retest re-runs against the finding's original target and mode. Returns the retest/scan reference to poll."
+    },
+    {
+      "name": "lyrashield_create_pr_security_recap",
+      "title": "Create pull-request security recap",
+      "description": "Assemble a PR-ready security recap for one target: the effective release-gate result and unresolved findings by severity. Read-only — paste the result into a PR comment.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_list_scan_attachments",
+      "title": "List scan attachments",
+      "description": "List the workspace's active scan attachments (id, filename, media type, size, checksum). Attachments are immutable input evidence referenced by id in scan runs — never host paths.",
+      "readOnly": true
+    },
+    {
+      "name": "lyrashield_upload_scan_attachment",
+      "title": "Upload a scan attachment",
+      "description": "Upload a UTF-8 text attachment as workspace input evidence for future scans. content is the attachment's literal text — never a local file path, URL, or binary (NUL bytes are rejected). Allowed…"
+    },
+    {
+      "name": "lyrashield_delete_scan_attachment",
+      "title": "Delete a scan attachment",
+      "description": "Delete a workspace scan attachment by id. The row is removed so it can never be attached to a new scan; the stored encrypted object is removed durably. Deleting is permanent."
+    },
+    {
+      "name": "lyrashield_request_fix_pr",
+      "title": "Request a fix pull request",
+      "description": "Request a pull request for a recorded fix proposal's server-generated patch. Nothing is merged automatically. The outcome is honest: pending_approval returns an approval URL for a human to confirm…"
+    }
+  ]
+}

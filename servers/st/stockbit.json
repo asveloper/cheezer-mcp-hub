@@ -1,0 +1,11 @@
+{
+  "name": "Stockbit",
+  "description": "Look up stocks and market data from Indonesia on Stockbit. It only reads.",
+  "publisher": "Stockbit",
+  "website": "https://stockbit.com/",
+  "url": "https://mcp.stockbit.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

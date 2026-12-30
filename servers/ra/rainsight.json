@@ -1,0 +1,10 @@
+{
+  "name": "Rainsight",
+  "description": "See each day what changed for your products on Amazon and why, in Rainsight. It only reads.",
+  "publisher": "Rainsight",
+  "website": "https://rainsight.io/",
+  "url": "https://mcp.rainsight.io/",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

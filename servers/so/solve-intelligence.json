@@ -1,0 +1,11 @@
+{
+  "name": "Solve Intelligence",
+  "description": "Search patents, draft applications and make claim charts in Solve Intelligence.",
+  "publisher": "Solve Intelligence",
+  "website": "https://www.solveintelligence.com/",
+  "url": "https://api.solveintelligence.com/mcp/",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 1
+}

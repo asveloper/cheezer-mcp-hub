@@ -1,0 +1,11 @@
+{
+  "name": "PostDaily",
+  "description": "Draft, schedule and publish social media posts.",
+  "publisher": "GalaxyWayAI",
+  "website": "https://www.postdaily.app/",
+  "repository": "https://github.com/GalaxyWayAI/postdaily-gemini-extension",
+  "url": "https://mcp.postdaily.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

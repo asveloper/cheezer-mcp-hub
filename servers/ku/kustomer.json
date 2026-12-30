@@ -1,0 +1,10 @@
+{
+  "name": "Kustomer",
+  "description": "Search customers and support conversations in Kustomer.",
+  "publisher": "Kustomer",
+  "website": "https://kustomerapp.com/",
+  "url": "https://server.mcp.kustomerapp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

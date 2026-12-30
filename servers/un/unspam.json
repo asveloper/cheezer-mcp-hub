@@ -1,0 +1,12 @@
+{
+  "name": "Unspam",
+  "description": "Check whether your email would land in the spam folder and how it looks to its readers.",
+  "publisher": "Unspam",
+  "website": "https://unspam.email/",
+  "url": "https://api.unspam.email/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Unspam. Spam tests, inbox placement, email previews, email verification and DMARC reports."
+}

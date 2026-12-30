@@ -1,0 +1,22 @@
+{
+  "name": "SiteFabric",
+  "description": "Manage SiteFabric CMS pages, technical SEO, lead forms, CRM leads, deployments, and apps.",
+  "publisher": "sitefabric-space",
+  "website": "https://docs.sitefabric.space/",
+  "repository": "https://github.com/sitefabric-space/sitefabric-mcp",
+  "url": "https://mcp.sitefabric.space",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "sitefabric_token",
+      "label": "Sitefabric token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

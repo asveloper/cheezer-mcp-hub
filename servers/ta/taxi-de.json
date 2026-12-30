@@ -1,0 +1,11 @@
+{
+  "name": "taxi.de",
+  "description": "Check for a free taxi in Germany, see what the trip will cost and order it.",
+  "publisher": "taxi.de",
+  "website": "https://taxi.de/",
+  "url": "https://mcp.taxi.de/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

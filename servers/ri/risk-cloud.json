@@ -1,0 +1,19 @@
+{
+  "name": "Risk Cloud",
+  "description": "Manage risks, controls and assessments in LogicGate Risk Cloud.",
+  "publisher": "LogicGate",
+  "url": "https://{company}.logicgate.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "fields": [
+    {
+      "id": "company",
+      "label": "Risk Cloud address",
+      "hint": "The first part of the address you sign in at: acme in acme.logicgate.com.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 2
+}

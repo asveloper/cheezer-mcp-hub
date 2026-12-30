@@ -1,0 +1,10 @@
+{
+  "name": "FollowIncome",
+  "description": "Manage company operations, tasks, analytics, pricing, memories, and runbooks through FollowIncome.",
+  "publisher": "newcoolstudioteam",
+  "repository": "https://github.com/newcoolstudioteam/followincome-gemini-extension",
+  "url": "https://followincome.com/mcp/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

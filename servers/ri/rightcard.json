@@ -1,0 +1,12 @@
+{
+  "name": "RightCard",
+  "description": "Find out which of your U.S. credit cards gives most back at a shop, with RightCard. It only reads.",
+  "publisher": "RightCard",
+  "website": "https://rightcard.ai/",
+  "repository": "https://github.com/rightcard/rightcard-mcp",
+  "url": "https://mcp.rightcard.ai/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RightCard. Which of your credit cards to use at any store, from verified bank data. No bank login."
+}

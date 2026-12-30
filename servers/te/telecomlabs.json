@@ -1,0 +1,11 @@
+{
+  "name": "TelecomLabs",
+  "description": "Compare 5G coverage between the departments of France.",
+  "publisher": "TelecomLabs",
+  "website": "https://www.telecomlabs.fr/",
+  "url": "https://www.telecomlabs.fr/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TelecomLabs. French departmental 5G data, department comparison and dataset discovery."
+}

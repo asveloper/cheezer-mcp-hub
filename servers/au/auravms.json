@@ -1,0 +1,11 @@
+{
+  "name": "AuraVMS",
+  "description": "Procurement: manage suppliers, send RFQs, compare supplier quotes and place purchase orders.",
+  "publisher": "barotdhrumil21",
+  "website": "https://www.auravms.com/",
+  "repository": "https://github.com/barotdhrumil21/auravms-gemini-extension",
+  "url": "https://mcp.auravms.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

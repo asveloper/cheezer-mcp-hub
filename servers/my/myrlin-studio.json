@@ -1,0 +1,11 @@
+{
+  "name": "Myrlin Studio",
+  "description": "Model blocky figures for Minecraft, Hytale or your 3D printer, animate and export them.",
+  "publisher": "Myrlin",
+  "website": "https://myrlin.io/",
+  "url": "https://api.myrlin.io/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Myrlin Studio MCP. Build, edit, animate & export 3D models for Minecraft, Blockbench (.bbmodel), Hytale & 3D printing."
+}

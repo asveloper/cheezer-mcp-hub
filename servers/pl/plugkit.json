@@ -1,0 +1,11 @@
+{
+  "name": "PlugKit",
+  "description": "Publish, reply to messages and comments, and read analytics on your social accounts.",
+  "publisher": "plugkitco",
+  "website": "https://plugkit.co/",
+  "repository": "https://github.com/plugkitco/plugkit-docs",
+  "url": "https://api.plugkit.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

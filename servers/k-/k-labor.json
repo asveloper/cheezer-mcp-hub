@@ -1,0 +1,12 @@
+{
+  "name": "노동 업무 도구 (k-labor)",
+  "description": "Korean labor law tools: wage, severance, leave and tax calculators, contract checks, HR forms.",
+  "publisher": "seojaehong",
+  "website": "https://yellowenvelope.kr/ai-tools",
+  "repository": "https://github.com/seojaehong/k-labor-gemini",
+  "url": "https://yellowenvelope.kr/api/mcp/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["calc_holiday_pay", "list_hr_forms"]
+}

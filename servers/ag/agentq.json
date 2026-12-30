@@ -1,0 +1,23 @@
+{
+  "name": "AgentQ",
+  "description": "Look after the test cases and test runs of your app in AgentQ.",
+  "publisher": "AgentQ",
+  "website": "https://agentq.id/",
+  "url": "https://mcp.agentq.id/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AgentQ API key",
+      "hint": "Token Authentication. Use your AgentQ MCP access token.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AgentQ MCP Server. AgentQ MCP Server - AI-Powered Software Quality Assurance Platform"
+}

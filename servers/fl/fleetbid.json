@@ -1,0 +1,12 @@
+{
+  "name": "FleetBid",
+  "description": "Search auctions of U.S. government and fleet vehicles, past prices and VIN reports.",
+  "publisher": "FleetBid",
+  "website": "https://fleetbid.co/",
+  "repository": "https://github.com/footcarts/fleetbid-mcp",
+  "url": "https://api.fleetbid.co/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FleetBid. Search government and fleet vehicle auctions, sold prices and VIN reports. Read-only, no sign-in."
+}

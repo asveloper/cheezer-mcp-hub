@@ -1,0 +1,125 @@
+{
+  "name": "Drafted",
+  "description": "Put research, copy, designs and code on a canvas that your team and your agents share. It sends you a link to sign in.",
+  "publisher": "ddfourtwo",
+  "repository": "https://github.com/ddfourtwo/drafted-plugin",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "drafted",
+      "version": "1.26.12",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "drafted-mcp",
+    "args": ["--no-local-files"],
+    "env": {
+      "DRAFTED_SERVER": "https://drafted.live",
+      "DRAFTED_TELEMETRY": "0"
+    },
+    "lives": true,
+    "bytes": 32899072
+  },
+  "tools": [
+    {
+      "name": "auth",
+      "title": "Sign in",
+      "description": "Sign in to Drafted. action=get_link ALWAYS returns a sign-in URL. This is the action to use when you are an agent: you cannot complete a sign-in, so put the URL in your reply and stop — the human…"
+    },
+    {
+      "name": "whoami",
+      "title": "Session identity",
+      "description": "Return THIS agent session's identity: its server-assigned human-readable name (the correlation key between an agent window and its web-app session tab), sessionId, userId, orgId, active projectId…",
+      "readOnly": true
+    },
+    {
+      "name": "session",
+      "title": "Session",
+      "description": "Manage THIS agent session. action=\"name\" sets/renames it — the name is what the user sees on your surface tab, so pick a short 2-3 word description of the work (e.g. \"beoflow backend\"); it persists…"
+    },
+    {
+      "name": "trigger",
+      "title": "Flow triggers",
+      "description": "Start a skill's flow in Drafted: on a schedule, when an outcome in a project changes status, or now (run_flow). Dispatch by action: create (a start condition), update (pause/resume), deliveries (run…"
+    },
+    {
+      "name": "tour",
+      "title": "Guided tours",
+      "description": "Play or stop an agent-authored guided tour (driver.js) on the project surface for all connected clients. Tours live on a frame's metadata.tour — author them with fs(write, metadata={tour: {title…"
+    },
+    {
+      "name": "action",
+      "title": "Propose an action",
+      "description": "Propose an outward effect for a HUMAN to approve — sharing a project or file, changing someone's role, minting a public link, or @mentioning someone in a comment. These are the operations that reach…"
+    },
+    {
+      "name": "comment",
+      "title": "Comments",
+      "description": "Read and write review comments on frames. Comments are notes ABOUT THE WORK: they attach to a frame, optionally to one element inside it, and anyone who can see the frame sees them. Dispatch by…"
+    },
+    {
+      "name": "mail",
+      "title": "Connected email threads",
+      "description": "Connect a Gmail thread to a project so a reply to it is noticed. Drafted never reads mail: the user's own computer checks connected threads with their read-only gws sign-in and tells Drafted only…"
+    },
+    {
+      "name": "email",
+      "title": "Workspace email",
+      "description": "Send email AS THE WORKSPACE, from its own address — no Gmail connection, no mailbox to set up. Every workspace has (or an owner can create) one sending identity: @ out of the box, or a domain the…"
+    },
+    {
+      "name": "outcomes",
+      "title": "Outcomes",
+      "description": "Read and write WORK ITEMS as OUTCOMES — an end state of the world plus a done-check somebody who did not do the work can run. An outcome is a work item with a check attached: what the world looks…"
+    },
+    {
+      "name": "frame_db",
+      "title": "Frame documents",
+      "description": "Read and write an app frame's documents — the same store the frame's own JavaScript uses through drafted.db. An app frame has a document store now (collection → document, one document per row of…"
+    },
+    {
+      "name": "focus",
+      "title": "Focus on target",
+      "description": "Pan the canvas viewport for connected clients to a frame, lane, or layer."
+    },
+    {
+      "name": "screenshot",
+      "title": "Screenshot",
+      "description": "Render an image via headless browser. scope=frame captures a single frame, scaled to at most width and 1568px on the long side (PNG, or JPEG when the PNG is too large for an agent image budget…",
+      "readOnly": true
+    },
+    {
+      "name": "minion",
+      "title": "Minions",
+      "description": "Manage Minions: Drafted's agent for people OUTSIDE the org (bidders, clients, suppliers). A visitor opens a shareable /c/ - link (issued only to a person in Drafted — create returns url:null to an…"
+    },
+    {
+      "name": "fs",
+      "title": "Filesystem",
+      "description": "Navigate Drafted like a local filesystem. A FOLDER is the single container and the org is the folder at depth 0: fs(ls, path=\"/\") lists the orgs you can address, /o/ is that org, and every folder…"
+    },
+    {
+      "name": "repo",
+      "title": "Git repos",
+      "description": "Registered git repos — the org index of .agents/ skills + identities. A connected repo is the source of truth for its skills (git owns content, Drafted renders + indexes). Dispatch by action: - list…"
+    },
+    {
+      "name": "members",
+      "title": "Members",
+      "description": "The org roster — who you can assign work to and @mention. action=list returns each member's { userId, email, name, role }; assign a work item by putting a member's EMAIL in drafted:assignee: (or pass…",
+      "readOnly": true
+    },
+    {
+      "name": "anchors",
+      "title": "Anchored skills",
+      "description": "Anchored skills — the org's agent rules, authored and read through the MCP (Settings Anchoring is the same API, not a separate privilege). A rule binds a SKILL to a scope (the org, a folder, or one…"
+    },
+    {
+      "name": "drive",
+      "title": "Drive conflicts",
+      "description": "The org's Google Drive mirror: its state, and the conflicts a human would otherwise clear by hand one button at a time. Org-wide (org members only) — dispatch by action: - status — connection mode…"
+    }
+  ]
+}

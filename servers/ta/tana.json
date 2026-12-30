@@ -1,0 +1,13 @@
+{
+  "name": "Tana",
+  "description": "Search the meetings, decisions, tasks and documents you keep in Tana.",
+  "publisher": "Tana Labs",
+  "website": "https://tana.inc/",
+  "repository": "https://github.com/tanainc/tana-plugin",
+  "url": "https://home.tana.inc/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 0
+}

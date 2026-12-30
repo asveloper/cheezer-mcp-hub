@@ -1,0 +1,12 @@
+{
+  "name": "Hellotracks",
+  "description": "See where your field team is, send them jobs and plan their routes in Hellotracks.",
+  "publisher": "Hellotracks",
+  "website": "https://hellotracks.com/en/ai-apps/",
+  "repository": "https://github.com/Hellotracks/hellotracks-cli",
+  "url": "https://mcp.hellotracks.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Hellotracks. GPS tracking and job dispatch for field teams: see where everyone is, send jobs, plan routes."
+}

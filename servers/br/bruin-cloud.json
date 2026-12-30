@@ -1,0 +1,11 @@
+{
+  "name": "Bruin Cloud",
+  "description": "Work with your data pipelines, quality checks and data questions in Bruin Cloud.",
+  "publisher": "Bruin",
+  "website": "https://getbruin.com/",
+  "url": "https://cloud.getbruin.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

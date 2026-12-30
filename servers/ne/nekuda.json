@@ -1,0 +1,11 @@
+{
+  "name": "nekuda",
+  "description": "Learn which AI assistants come to your website and what they do there, with nekuda.",
+  "publisher": "nekuda",
+  "website": "https://app.nekuda.ai/",
+  "url": "https://api.nekuda.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "nekuda. See which AI agents use your website and what they do there, and manage its WebMCP tools."
+}

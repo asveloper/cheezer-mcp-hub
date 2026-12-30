@@ -1,0 +1,10 @@
+{
+  "name": "Descrybe Legal Engine",
+  "description": "Research U.S. case law and statutes and verify citations in Descrybe.",
+  "publisher": "Descrybe",
+  "website": "https://descrybe.com/",
+  "url": "https://mcp.descrybe.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

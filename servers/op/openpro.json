@@ -1,0 +1,10 @@
+{
+  "name": "OpenPro",
+  "description": "Find a job near you in France, or people for your company, in the free app OpenPro.",
+  "publisher": "OpenPro",
+  "website": "https://openpro.ai/",
+  "url": "https://mcp.openpro.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

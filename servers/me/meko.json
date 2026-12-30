@@ -1,0 +1,10 @@
+{
+  "name": "Meko",
+  "description": "Give your agents a shared memory of knowledge and past decisions in Meko.",
+  "publisher": "Yugabyte",
+  "website": "https://www.mekodata.ai/",
+  "url": "https://mcp.mekodata.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

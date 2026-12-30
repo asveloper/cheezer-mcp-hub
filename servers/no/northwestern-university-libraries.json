@@ -1,0 +1,13 @@
+{
+  "name": "Northwestern University Libraries",
+  "description": "Search and view works and collections of Northwestern University's digital library.",
+  "publisher": "Northwestern University",
+  "website": "https://northwestern.edu/",
+  "repository": "https://github.com/nulib/dc-api-v2",
+  "url": "https://api.dc.library.northwestern.edu/api/v2/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Northwestern University Libraries Digital Collections API. Agent integration with the Northwestern University Libraries Digital Collections API"
+}

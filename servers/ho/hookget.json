@@ -1,0 +1,10 @@
+{
+  "name": "HookGet",
+  "description": "Webhook delivery, live dashboards and job monitoring: sources, retries, replay and alerts. Sign in with OAuth.",
+  "publisher": "shai-source",
+  "repository": "https://github.com/shai-source/hookget-integrations",
+  "url": "https://api.hookget.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Intercom EU",
+  "description": "Search customer conversations, contacts and help articles in Intercom, for workspaces in the EU.",
+  "publisher": "Intercom",
+  "website": "https://intercom.com/",
+  "url": "https://mcp.eu.intercom.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "helpdesk, help desk, customer support"
+}

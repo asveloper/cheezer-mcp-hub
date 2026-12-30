@@ -1,0 +1,11 @@
+{
+  "name": "DrillerDB",
+  "description": "Drilling jobs, customers, invoices, crews, schedules, and well logs for well contractors.",
+  "publisher": "DrillerDB",
+  "website": "https://drillerdb.com/",
+  "repository": "https://github.com/DrillerDB/drillerdb-mcp",
+  "url": "https://mcp.drillerdb.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Beancount.io",
+  "description": "Keep your books in Beancount.io: reports, entries and bank imports.",
+  "publisher": "Beancount.io",
+  "website": "https://beancount.io/",
+  "repository": "https://github.com/bex-co/beancount-io",
+  "url": "https://beancount.io/api-gateway/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Beancount.io. Hosted bookkeeping at Beancount.io: BQL, reports, ledger edits, reconciliation, and bank imports.. accounting, bookkeeping"
+}

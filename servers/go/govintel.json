@@ -1,0 +1,10 @@
+{
+  "name": "GovIntel",
+  "description": "Find U.S. government contracts, see who won them before and look up companies in GovIntel.",
+  "publisher": "GovIntel",
+  "website": "https://govintel.ai/",
+  "url": "https://mcp.govintel.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

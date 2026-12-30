@@ -1,0 +1,11 @@
+{
+  "name": "Weekday",
+  "description": "Search open jobs that companies want to fill through the recruiting service Weekday.",
+  "publisher": "Weekday",
+  "website": "https://weekday.works/",
+  "url": "https://mcp.weekday.works/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

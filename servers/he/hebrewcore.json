@@ -1,0 +1,23 @@
+{
+  "name": "HebrewCore",
+  "description": "Translate into Hebrew and keep prices, names and dates exact.",
+  "publisher": "baba",
+  "website": "https://hc.itsbaba.com/",
+  "repository": "https://github.com/isaachorowitz/hebrewcore",
+  "url": "https://hc.itsbaba.com/mcp",
+  "category": "communication",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "HebrewCore API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "HebrewCore by baba Hebrew. Hebrew translation that keeps prices, names and dates exact, RTL display, nikud, clinical Hebrew."
+}

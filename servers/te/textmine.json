@@ -1,0 +1,22 @@
+{
+  "name": "TextMine",
+  "description": "Search the contracts and papers your company keeps in TextMine and start its workflows.",
+  "publisher": "TextMine",
+  "website": "https://docs.textmine.com/",
+  "url": "https://mcp.textmine.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TextMine API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TextMine MCP. Search, read, and automate TextMine documents, records, workflows, integrations, and agent tasks."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Readray",
+  "description": "Get summaries of the papers, videos and articles you read, in Readray.",
+  "publisher": "Readray",
+  "website": "https://readray.ai/",
+  "url": "https://mcp.readray.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

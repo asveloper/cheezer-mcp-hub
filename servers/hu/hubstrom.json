@@ -1,0 +1,10 @@
+{
+  "name": "HubStrom",
+  "description": "See the clients, tasks and papers of your accounting office in HubStrom, from Brazil.",
+  "publisher": "HubStrom",
+  "website": "https://hubstrom.com/",
+  "url": "https://mcp.hubstrom.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

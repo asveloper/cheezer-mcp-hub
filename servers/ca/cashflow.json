@@ -1,0 +1,12 @@
+{
+  "name": "Cashflow",
+  "description": "Connect your bank and ask about your spending, your bills and the money you will have left.",
+  "publisher": "Cashflow",
+  "website": "https://cashflow.tech/docs",
+  "repository": "https://github.com/adam-messinger/cashflow",
+  "url": "https://cashflow.tech/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Personal finance ledger for AI agents — query spending, track bills, forecast cash flow."
+}

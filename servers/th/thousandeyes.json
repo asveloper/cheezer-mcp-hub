@@ -1,0 +1,12 @@
+{
+  "name": "ThousandEyes",
+  "description": "Look into network outages, alerts, events and test results in ThousandEyes.",
+  "publisher": "Cisco",
+  "website": "https://www.thousandeyes.com/",
+  "url": "https://api.thousandeyes.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "ThousandEyes MCP. ThousandEyes MCP Server for network intelligence: outages, anomalies, alerts, events, and tests."
+}

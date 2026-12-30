@@ -1,0 +1,11 @@
+{
+  "name": "Buckaroo",
+  "description": "Work with the payments of your shop at Buckaroo, a payment service in the Netherlands.",
+  "publisher": "Buckaroo",
+  "website": "https://buckaroo.io/",
+  "url": "https://mcp.buckaroo.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

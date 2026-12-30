@@ -1,0 +1,24 @@
+{
+  "name": "Bright Security",
+  "description": "Scan APIs and web apps for security holes with Bright Security.",
+  "publisher": "Bright Security",
+  "website": "https://docs.brightsec.com/",
+  "repository": "https://github.com/NeuraLegion/mcp",
+  "url": "https://app.brightsec.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Bright Security API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Api-Key {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Bright Security. AI-powered application security testing — scan APIs, discover endpoints, and find vulnerabilities."
+}

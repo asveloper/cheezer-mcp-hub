@@ -1,0 +1,11 @@
+{
+  "name": "Runheed",
+  "description": "Production errors your coding agent can read: search, stack traces, releases, resolve, setup.",
+  "publisher": "getrunheed",
+  "website": "https://runheed.com/",
+  "repository": "https://github.com/getrunheed/runheed-plugin",
+  "url": "https://runheed.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

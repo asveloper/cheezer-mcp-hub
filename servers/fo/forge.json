@@ -1,0 +1,10 @@
+{
+  "name": "Forge",
+  "description": "Build Atlassian Forge apps with guides, docs and checks.",
+  "publisher": "atlassian",
+  "repository": "https://github.com/atlassian/forge-skills",
+  "url": "https://mcp.atlassian.com/v1/forge/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 40
+}

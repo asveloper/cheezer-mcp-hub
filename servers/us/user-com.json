@@ -1,0 +1,11 @@
+{
+  "name": "User.com",
+  "description": "See the contacts and campaigns of your company in User.com. It only reads.",
+  "publisher": "User.com",
+  "website": "https://user.com/",
+  "url": "https://mcp.user.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

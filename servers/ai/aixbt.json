@@ -1,0 +1,12 @@
+{
+  "name": "AIXBT",
+  "description": "See which crypto projects people talk about and read reports on them from AIXBT.",
+  "publisher": "AIXBT",
+  "website": "https://docs.aixbt.tech/",
+  "url": "https://api.aixbt.tech/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AIXBT. Crypto market intelligence for Projects, Topics, Intel, Reports, and Clusters."
+}

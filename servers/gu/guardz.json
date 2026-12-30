@@ -1,0 +1,11 @@
+{
+  "name": "Guardz EU",
+  "description": "Rank security risks, look into attacks and report to clients in Guardz, for accounts in the EU.",
+  "publisher": "Guardz",
+  "website": "https://guardz.com/",
+  "url": "https://mcp.eu.guardz.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

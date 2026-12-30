@@ -1,0 +1,22 @@
+{
+  "name": "Pinax",
+  "description": "Look up token transfers, balances and trades on Ethereum, Solana and more.",
+  "publisher": "Pinax",
+  "website": "https://app.pinax.network/",
+  "url": "https://mcp.pinax.network",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Pinax API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Pinax MCP Server. Token, DEX, Polymarket and Hyperliquid data for AI agents, across Ethereum, Solana and more."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Levels.fyi",
+  "description": "Salary, level and job data from 1M+ pay reports. Benchmark pay, evaluate offers, search open jobs.",
+  "publisher": "Levels.fyi",
+  "website": "https://www.levels.fyi/",
+  "repository": "https://github.com/Levels-fyi/levels-fyi-plugin",
+  "url": "https://mcp.levels.fyi/",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

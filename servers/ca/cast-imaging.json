@@ -1,0 +1,12 @@
+{
+  "name": "CAST Imaging",
+  "description": "See how the parts of your software depend on each other and what a change touches.",
+  "publisher": "CAST",
+  "website": "https://www.castsoftware.com/imaging",
+  "url": "https://castimaging.io/imaging/mcp/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "aliases": ["imaging-impact-analysis", "imaging-structural-quality", "imaging-structural-search"],
+  "reviewed": true,
+  "known": 2
+}

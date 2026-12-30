@@ -1,0 +1,10 @@
+{
+  "name": "Airfield Directory",
+  "description": "Search airfields worldwide with their facilities, fees, weather, webcams and pilot reports.",
+  "publisher": "Airfield Directory",
+  "website": "https://airfield.directory/",
+  "url": "https://airfield.directory/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

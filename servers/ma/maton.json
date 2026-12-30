@@ -1,0 +1,10 @@
+{
+  "name": "Maton",
+  "description": "Reach the online apps you work with through one connection in Maton.",
+  "publisher": "Maton",
+  "website": "https://maton.ai/",
+  "url": "https://mcp.maton.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

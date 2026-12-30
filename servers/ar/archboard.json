@@ -1,0 +1,11 @@
+{
+  "name": "Archboard",
+  "description": "Create, read and edit architecture, flow and ER diagrams on a live canvas shared with your team.",
+  "publisher": "getarchboard",
+  "website": "https://getarchboard.app/ai-agents",
+  "repository": "https://github.com/getarchboard/archboard-plugin",
+  "url": "https://getarchboard.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 0
+}

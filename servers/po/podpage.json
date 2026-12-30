@@ -1,0 +1,12 @@
+{
+  "name": "Podpage",
+  "description": "Manage your podcast's website, episodes and pages in Podpage.",
+  "publisher": "Podpage",
+  "website": "https://www.podpage.com/",
+  "url": "https://mcp.podpage.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Podpage. Read and manage the podcast websites your Podpage account can access: episodes, pages, and more."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Aimogen Pro",
+  "description": "Write posts and pages on your WordPress site and look after its shop with this plugin.",
+  "publisher": "CodeRevolution",
+  "website": "https://coderevolution.ro/",
+  "repository": "https://github.com/CodeRevolutionPlugins/AimogenMCP",
+  "url": "https://coderevolution.ro/wp-json/aimogen-relay/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Aimogen Pro. Manage your WordPress site from your AI assistant: posts, pages, media, comments and WooCommerce."
+}

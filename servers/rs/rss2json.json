@@ -1,0 +1,11 @@
+{
+  "name": "rss2json",
+  "description": "Read, search and manage your RSS feeds in rss2json.",
+  "publisher": "rss2json",
+  "website": "https://rss2json.com/",
+  "url": "https://mcp.rss2json.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "rss2json. Read, search and manage your RSS and Atom feeds from Claude, ChatGPT and other AI apps."
+}

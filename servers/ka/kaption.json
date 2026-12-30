@@ -1,0 +1,12 @@
+{
+  "name": "Kaption",
+  "description": "Read and send messages of your own WhatsApp account through Kaption.",
+  "publisher": "Kaption",
+  "website": "https://kaptionai.com/",
+  "repository": "https://github.com/Kaption-AI/mcp-extension-remote",
+  "url": "https://mcp.kaptionai.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kaption WhatsApp MCP. WhatsApp MCP for your personal account via WhatsApp Web. No Business API, no bulk sending."
+}

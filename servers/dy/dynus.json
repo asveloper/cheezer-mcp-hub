@@ -1,0 +1,10 @@
+{
+  "name": "Dynus",
+  "description": "Control devices of your Dynus smart home, with a person approving each change.",
+  "publisher": "Dynus-warren",
+  "repository": "https://github.com/Dynus-warren/dynus-connect",
+  "url": "https://www.dynus.tech/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

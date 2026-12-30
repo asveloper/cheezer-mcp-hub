@@ -1,0 +1,10 @@
+{
+  "name": "Vektor TMS",
+  "description": "See the loads, tracking and bills of your freight company in Vektor TMS. It only reads.",
+  "publisher": "Vektor TMS",
+  "website": "https://vektortms.com/",
+  "url": "https://mcp.vektortms.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

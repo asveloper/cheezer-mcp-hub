@@ -1,0 +1,10 @@
+{
+  "name": "Captain",
+  "description": "Search the files in your storage buckets and cloud drives with Captain.",
+  "publisher": "Captain",
+  "website": "https://captain.dev/",
+  "url": "https://mcp.captain.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "TrackingTime",
+  "description": "Log hours and manage timesheets, time off and invoices in TrackingTime.",
+  "publisher": "TrackingTime",
+  "website": "https://trackingtime.co/",
+  "repository": "https://github.com/TrackingTime/mcp",
+  "url": "https://mcp.trackingtime.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "TrackingTime. Official TrackingTime MCP server: log hours, timers, timesheets, time off, and invoices from any AI.. HR, human resources"
+}

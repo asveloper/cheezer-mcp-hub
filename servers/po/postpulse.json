@@ -1,0 +1,11 @@
+{
+  "name": "PostPulse",
+  "description": "Publish and plan posts on ten social networks from your PostPulse account.",
+  "publisher": "PostPulse",
+  "website": "https://post-pulse.com/",
+  "url": "https://mcp.post-pulse.com/",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PostPulse. Social media scheduler for Instagram, Facebook, YouTube, TikTok, LinkedIn, X, Bluesky, and Telegram."
+}

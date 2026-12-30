@@ -1,0 +1,11 @@
+{
+  "name": "Northflank",
+  "description": "Run and look after the services, jobs and databases you have on Northflank.",
+  "publisher": "Northflank",
+  "website": "https://northflank.com/",
+  "url": "https://mcp.northflank.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

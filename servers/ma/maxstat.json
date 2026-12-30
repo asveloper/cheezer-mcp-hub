@@ -1,0 +1,21 @@
+{
+  "name": "MaxStat",
+  "description": "Search 408K+ MAX channels and 86M+ posts; metrics, reactions, forwards, webhooks and usage.",
+  "publisher": "fbmdata",
+  "website": "https://maxstat.ru/",
+  "repository": "https://github.com/fbmdata/maxstat-mcp",
+  "url": "https://maxstat.ru/api/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "maxstat_api_token",
+      "label": "Max Stat API token",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Token",
+      "template": "{value}"
+    }
+  ],
+  "stars": 3
+}

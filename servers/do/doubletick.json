@@ -1,0 +1,11 @@
+{
+  "name": "DoubleTick",
+  "description": "Look up the WhatsApp chats and contacts of your sales or support team in DoubleTick.",
+  "publisher": "DoubleTick",
+  "website": "https://doubletick.io/",
+  "url": "https://mcp.doubletick.io/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Pazarluk",
+  "description": "Compare prices, offers and leaflets of supermarkets in North Macedonia on Pazarluk.",
+  "publisher": "Pazarluk",
+  "website": "https://pazarluk.mk/",
+  "url": "https://mcp.pazarluk.mk/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "uniwire",
+  "description": "Draw electrical diagrams from a description and check them against the rules with uniwire.",
+  "publisher": "uniwire",
+  "website": "https://uniwire.sh/docs/assistants/",
+  "repository": "https://github.com/uniwire-dev/uniwire",
+  "url": "https://mcp.uniwire.sh/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "uniwire. Electrical single-line and multi-line diagrams: build, check (NF C 15-100, IEC 60364), draw, PDF."
+}

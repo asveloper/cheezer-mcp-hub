@@ -1,0 +1,10 @@
+{
+  "name": "Marketproof",
+  "description": "Look up buildings, sales and new homes in New York in Marketproof.",
+  "publisher": "Marketproof",
+  "website": "https://marketproof.com/",
+  "url": "https://mcp.marketproof.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

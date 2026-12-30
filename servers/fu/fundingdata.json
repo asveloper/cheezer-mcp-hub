@@ -1,0 +1,12 @@
+{
+  "name": "FundingData",
+  "description": "Look up who funded which startup, when and with how much, with a source for each record.",
+  "publisher": "FundingData",
+  "website": "https://fundingdata.com/agents",
+  "repository": "https://github.com/foresmedia/fundingdata-mcp",
+  "url": "https://fundingdata.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "FundingData. Startup funding rounds, companies and investors worldwide; every record carries its sources."
+}

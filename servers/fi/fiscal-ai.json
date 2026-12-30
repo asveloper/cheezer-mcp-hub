@@ -1,0 +1,11 @@
+{
+  "name": "Fiscal.ai",
+  "description": "Get standardized financials, key figures and ratios of listed companies worldwide.",
+  "publisher": "Fiscal.ai",
+  "website": "https://fiscal.ai/",
+  "url": "https://api.fiscal.ai/mcp/sse",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

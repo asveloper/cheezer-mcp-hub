@@ -1,0 +1,11 @@
+{
+  "name": "ShopBack",
+  "description": "Find shops with cashback in Asia and Australia, compare offers and track your shopping trips.",
+  "publisher": "ShopBack",
+  "website": "https://shopback.com/",
+  "url": "https://connect.shopback.com/shopping-agent/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

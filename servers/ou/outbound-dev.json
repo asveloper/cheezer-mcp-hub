@@ -1,0 +1,12 @@
+{
+  "name": "outbound.dev",
+  "description": "Find customers among companies, with their work emails, and write to them there or on LinkedIn.",
+  "publisher": "outbound.dev",
+  "website": "https://outbound.dev/",
+  "repository": "https://github.com/fuse-ai-mcp/outbound",
+  "url": "https://mcp.outbound.dev",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "outbound.dev. Find B2B prospects, get verified work emails and phone numbers, and run email and LinkedIn outreach."
+}

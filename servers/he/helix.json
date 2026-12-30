@@ -1,0 +1,12 @@
+{
+  "name": "Helix",
+  "description": "Follow up people who write to you on WhatsApp and Instagram, and book meetings, in the CRM Helix.",
+  "publisher": "Helix",
+  "website": "https://gethelix.es/conecta-tu-ia",
+  "repository": "https://github.com/liltrickz/helix-mcp",
+  "url": "https://mcp.gethelix.es/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Connect AI agents to Helix CRM, WhatsApp Business, Instagram DMs, and calendar booking."
+}

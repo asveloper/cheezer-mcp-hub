@@ -1,0 +1,14 @@
+{
+  "name": "Wix",
+  "description": "Create and manage websites, online stores, bookings and domains on Wix.",
+  "publisher": "Wix",
+  "website": "https://www.wix.com/",
+  "repository": "https://github.com/wix/skills",
+  "url": "https://mcp.wix.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "stars": 27,
+  "searchText": "A Model Context Protocol server for Wix AI tools. e-commerce, ecommerce, online store"
+}

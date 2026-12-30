@@ -1,0 +1,11 @@
+{
+  "name": "Macaly",
+  "description": "Build and publish websites and web apps with a database and user accounts on Macaly.",
+  "publisher": "Macaly",
+  "website": "https://macaly.com/",
+  "url": "https://www.macaly.com/api/cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

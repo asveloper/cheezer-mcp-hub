@@ -1,0 +1,13 @@
+{
+  "name": "Harness",
+  "description": "Run pipelines, deployments, feature flags and security checks on Harness.",
+  "publisher": "Harness",
+  "website": "https://www.harness.io/",
+  "repository": "https://github.com/harness/mcp-server",
+  "url": "https://mcp.harness.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 125
+}

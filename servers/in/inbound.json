@@ -1,0 +1,10 @@
+{
+  "name": "inbound",
+  "description": "Set up email addresses for your app and send, receive and answer email through inbound.",
+  "publisher": "inbound",
+  "website": "https://inbound.new/",
+  "url": "https://inbound.new/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

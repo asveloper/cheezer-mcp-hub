@@ -1,0 +1,11 @@
+{
+  "name": "LaneRoute",
+  "description": "Plan multi-stop delivery routes over real roads and dispatch zero-app mobile driver links.",
+  "publisher": "celados",
+  "website": "https://laneroute.com/",
+  "repository": "https://github.com/celados/laneroute-mcp",
+  "url": "https://mcp.laneroute.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

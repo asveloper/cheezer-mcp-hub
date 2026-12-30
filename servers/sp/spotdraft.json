@@ -1,0 +1,11 @@
+{
+  "name": "SpotDraft US",
+  "description": "Search, review and manage the contracts of your company in SpotDraft, for accounts in the US.",
+  "publisher": "SpotDraft",
+  "website": "https://spotdraft.com/",
+  "url": "https://mcp.us.spotdraft.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

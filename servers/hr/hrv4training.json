@@ -1,0 +1,11 @@
+{
+  "name": "HRV4Training",
+  "description": "See your heart rate variability and how training affects you in HRV4Training. It only reads.",
+  "publisher": "HRV4Training",
+  "website": "https://hrv4training.com/",
+  "url": "https://mcp.hrv4training.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

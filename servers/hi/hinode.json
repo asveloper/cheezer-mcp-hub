@@ -1,0 +1,10 @@
+{
+  "name": "Hinode",
+  "description": "Rent a cloud server with graphics cards by the minute and keep your files there, at Hinode.",
+  "publisher": "Hinode",
+  "website": "https://hinode.sh/",
+  "url": "https://mcp.hinode.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

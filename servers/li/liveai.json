@@ -1,0 +1,10 @@
+{
+  "name": "LiveAI",
+  "description": "Read your notes, tables and slides in the Russian office platform LiveAI. It only reads.",
+  "publisher": "LiveAI",
+  "website": "https://liveai.ru/",
+  "url": "https://mcp.liveai.ru/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

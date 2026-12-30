@@ -1,0 +1,23 @@
+{
+  "name": "Lician Financial Data",
+  "description": "SEC-verified US company data: financial statements, verified EPS, earnings calendar, earnings-call transcripts and takeaways, FINRA short data, insider and 13F holdings, Lician Quant grades.",
+  "publisher": "SebastianBO",
+  "website": "https://lician.com/",
+  "repository": "https://github.com/SebastianBO/lician-gemini-extension",
+  "url": "https://lician.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "lician_api_key",
+      "label": "Lician API key",
+      "hint": "Your Lician API key (starts with lc_). Create one at lician.com/developers/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

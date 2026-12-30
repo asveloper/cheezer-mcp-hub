@@ -1,0 +1,11 @@
+{
+  "name": "Amplemarket",
+  "description": "Search people and companies, complete their contact data and run sales emails in Amplemarket.",
+  "publisher": "Amplemarket",
+  "website": "https://amplemarket.com/",
+  "url": "https://mcp.amplemarket.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Internet Computer",
+  "description": "Use apps that run on the Internet Computer, a blockchain, with your Internet Identity.",
+  "publisher": "DFINITY Foundation",
+  "website": "https://dfinity.org/",
+  "url": "https://mcp.internetcomputer.org/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "aliases": ["icp"],
+  "reviewed": true,
+  "known": 3
+}

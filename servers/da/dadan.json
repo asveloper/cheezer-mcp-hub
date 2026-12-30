@@ -1,0 +1,11 @@
+{
+  "name": "Dadan",
+  "description": "Screen recording & video platform: search, share, transcribe, translate videos & AI meeting notes.",
+  "publisher": "Dadan",
+  "website": "https://mcp.dadan.io/",
+  "repository": "https://github.com/dadan-hq/dadan-mcp",
+  "url": "https://mcp.dadan.io/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

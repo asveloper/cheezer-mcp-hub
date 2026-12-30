@@ -1,0 +1,11 @@
+{
+  "name": "Slabline",
+  "description": "Look up what graded sports and Pokemon cards sold for and where selling pays most.",
+  "publisher": "Slabline",
+  "website": "https://slabline.ai/",
+  "url": "https://slabline.ai/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Slabline. Graded + raw card values (sports, Pokémon/TCG) from real sales; net after fees by venue. Free."
+}

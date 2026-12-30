@@ -1,0 +1,12 @@
+{
+  "name": "Yap Factory",
+  "description": "Find people who make videos about products, run campaigns with them and plan the posts.",
+  "publisher": "Yap Factory",
+  "website": "https://yapfactory.com/",
+  "repository": "https://github.com/shehrum/yapfactory-plugin",
+  "url": "https://yapfactory.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Yap Factory: UGC creators and campaigns. Find UGC creators, run campaigns, keep deals moving and schedule TikTok and Instagram posts."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RSVPify",
+  "description": "Manage events, guest lists, invitations, tickets and check-in in RSVPify.",
+  "publisher": "RSVPify",
+  "website": "https://rsvpify.com/",
+  "url": "https://mcp.rsvpify.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

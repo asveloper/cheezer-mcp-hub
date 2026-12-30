@@ -1,0 +1,11 @@
+{
+  "name": "CellarTracker",
+  "description": "Keep track of the wines in your cellar and your tasting notes in CellarTracker.",
+  "publisher": "CellarTracker",
+  "website": "https://cellartracker.com/",
+  "url": "https://mcp.cellartracker.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

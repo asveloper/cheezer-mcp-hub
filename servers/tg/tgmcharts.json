@@ -1,0 +1,11 @@
+{
+  "name": "TGMCharts",
+  "description": "Look up statements, valuation and charts of about 4,000 U.S. stocks on TGMCharts.",
+  "publisher": "TGMCharts",
+  "website": "https://tgmcharts.com/",
+  "url": "https://tgmcharts.com/api/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "TGMCharts. US stock fundamentals: SEC financial statements, valuation series, summaries, screens, chart images."
+}

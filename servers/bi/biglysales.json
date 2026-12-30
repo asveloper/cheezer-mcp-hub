@@ -1,0 +1,11 @@
+{
+  "name": "BiglySales",
+  "description": "Configure the AI sales assistant (voice, SMS, follow-ups, web calling) of your BiglySales workspace.",
+  "publisher": "BiglySales",
+  "website": "https://docs.biglysales.com/",
+  "repository": "https://github.com/Bigly-Sales/biglysales-mcp",
+  "url": "https://app.biglysales.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

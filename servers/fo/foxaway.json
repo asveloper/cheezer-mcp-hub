@@ -1,0 +1,12 @@
+{
+  "name": "FoxAway",
+  "description": "Find cheap flights from your city, compare the dates and get an alert when a price drops.",
+  "publisher": "FoxAway",
+  "website": "https://getfoxaway.com/",
+  "repository": "https://github.com/foxaway-ltd/mcp",
+  "url": "https://getfoxaway.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "FoxAway — cheap flights worldwide. Compare flight dates, find a meeting city for a group, estimate daily costs and set price alerts.. travel, booking, trips"
+}

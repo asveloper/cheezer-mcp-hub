@@ -1,0 +1,12 @@
+{
+  "name": "RecallRadar",
+  "description": "Check whether a product was recalled, in the notices of eight official authorities.",
+  "publisher": "RecallRadar",
+  "website": "https://recallradar.dev/",
+  "repository": "https://github.com/vanja-ivancevic/all-db-system",
+  "url": "https://api.recallradar.dev/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "RecallRadar. Historical consumer-product recalls and safety notices from official sources."
+}

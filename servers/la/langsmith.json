@@ -1,0 +1,12 @@
+{
+  "name": "LangSmith",
+  "description": "Look into traces, datasets, prompts and experiments of your AI apps in LangSmith.",
+  "publisher": "LangChain",
+  "website": "https://www.langchain.com/langsmith",
+  "url": "https://api.smith.langchain.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "monitoring, observability"
+}

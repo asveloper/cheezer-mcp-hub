@@ -1,0 +1,11 @@
+{
+  "name": "CloudCrane",
+  "description": "Ask your assistant for an app and it lands on your phone: offline, data on the phone.",
+  "publisher": "CloudCrane",
+  "website": "https://cloudcrane.ai/",
+  "repository": "https://github.com/cloudcrane-dev/cloudcrane-mcp",
+  "url": "https://cloudcrane.ai/api/apps/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

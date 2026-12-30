@@ -1,0 +1,12 @@
+{
+  "name": "Journalit",
+  "description": "Keep a trading journal in Obsidian and ask about your trades. You approve each change.",
+  "publisher": "Journalit",
+  "website": "https://journalit.co/docs/ai-apps",
+  "repository": "https://github.com/Cursivez/journalit",
+  "url": "https://api.journalit.co/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Journalit. Trading journal in Obsidian. Ask Claude or ChatGPT about your trades; edits are previewed first."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "OneFirewall",
+  "description": "Check whether an IP address or domain is known for attacks, with OneFirewall.",
+  "publisher": "OneFirewall",
+  "website": "https://onefirewall.com/",
+  "url": "https://mcp.onefirewall.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true
+}

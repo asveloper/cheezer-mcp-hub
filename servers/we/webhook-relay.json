@@ -1,0 +1,11 @@
+{
+  "name": "Webhook Relay",
+  "description": "Receive webhooks, change them and pass them on to public or private addresses.",
+  "publisher": "Webhook Relay",
+  "website": "https://webhookrelay.com/",
+  "url": "https://my.webhookrelay.com/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

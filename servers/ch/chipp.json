@@ -1,0 +1,12 @@
+{
+  "name": "Chipp",
+  "description": "Build, publish and analyze your own AI assistants in Chipp.",
+  "publisher": "Chipp",
+  "website": "https://chipp.ai/",
+  "url": "https://build.chipp.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Chipp. Every Chipp tool in one MCP (large). For one area at a time, use the ai.chipp/chipp-* servers."
+}

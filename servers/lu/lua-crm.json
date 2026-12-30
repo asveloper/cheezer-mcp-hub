@@ -1,0 +1,10 @@
+{
+  "name": "Lua CRM",
+  "description": "Look after contacts, tickets and appointments of a small business in Lua CRM.",
+  "publisher": "Lua CRM",
+  "website": "https://luacrm.com/",
+  "url": "https://mcp.luacrm.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

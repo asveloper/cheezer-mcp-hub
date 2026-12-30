@@ -1,0 +1,11 @@
+{
+  "name": "Arkham",
+  "description": "Arkham blockchain intelligence: entities, labels, balances, transfers, tokens and Polymarket.",
+  "publisher": "arkhamintelligence",
+  "website": "https://arkm.com/api/docs",
+  "repository": "https://github.com/arkhamintelligence/arkham-mcp",
+  "url": "https://mcp.arkm.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 1
+}

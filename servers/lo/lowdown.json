@@ -1,0 +1,10 @@
+{
+  "name": "Lowdown",
+  "description": "Check an MCP server's registry entry, packages and terms every day.",
+  "publisher": "PetShopBros",
+  "repository": "https://github.com/PetShopBros/lowdown-proxy",
+  "url": "https://lowdown-proxy.vercel.app/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1
+}

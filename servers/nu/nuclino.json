@@ -1,0 +1,11 @@
+{
+  "name": "Nuclino",
+  "description": "Search, read and write the pages of your team's wiki in Nuclino.",
+  "publisher": "Nuclino",
+  "website": "https://nuclino.com/",
+  "url": "https://api.nuclino.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

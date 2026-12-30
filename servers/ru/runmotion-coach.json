@@ -1,0 +1,11 @@
+{
+  "name": "RunMotion Coach",
+  "description": "See your training plan and your runs in RunMotion Coach and suggest changes to the plan.",
+  "publisher": "RunMotion",
+  "website": "https://run-motion.com/",
+  "url": "https://mcp.run-motion.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

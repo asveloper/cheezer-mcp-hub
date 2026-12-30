@@ -1,0 +1,24 @@
+{
+  "name": "LogoKit",
+  "description": "Get logos, colors, industry, size and social links of companies by domain or stock symbol.",
+  "publisher": "LogoKit",
+  "website": "https://logokit.com/",
+  "repository": "https://github.com/logo-kit/logokit-mcp",
+  "url": "https://mcp.logokit.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "LogoKit secret key",
+      "hint": "The secret key of a Startup, Scale or Enterprise plan, not the publishable one.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LogoKit Brand & Company Data. Company & brand data by domain or ticker/ISIN: industry, headcount, HQ, social, colors, logos."
+}

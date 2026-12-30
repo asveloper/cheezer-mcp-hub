@@ -1,0 +1,12 @@
+{
+  "name": "TradeTi.me",
+  "description": "See when 30 stock exchanges open, close and rest, in your own time. It only reads.",
+  "publisher": "TradeTi.me",
+  "website": "https://tradeti.me/",
+  "repository": "https://github.com/NicolaiJohannesen/global_trading_timeline",
+  "url": "https://mcp.tradeti.me/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TradeTi.me — Market Hours. Read-only trading hours for 30 stock exchanges — open now, next open, holidays, sessions."
+}

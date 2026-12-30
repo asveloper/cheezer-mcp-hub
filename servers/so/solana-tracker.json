@@ -1,0 +1,11 @@
+{
+  "name": "Solana Tracker",
+  "description": "Look up prices, trades and wallets on Solana with Solana Tracker. It only reads.",
+  "publisher": "Solana Tracker",
+  "website": "https://solanatracker.io/",
+  "url": "https://mcp.solanatracker.io/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

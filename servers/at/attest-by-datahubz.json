@@ -1,0 +1,11 @@
+{
+  "name": "Attest by DataHubz",
+  "description": "Track agreements sent for signature, remind signers, verify signed documents and share proofs.",
+  "publisher": "DataHubz",
+  "website": "https://attest.datahubz.com/",
+  "repository": "https://github.com/DataHubz/attest-mcp",
+  "url": "https://attest.datahubz.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

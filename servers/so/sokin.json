@@ -1,0 +1,11 @@
+{
+  "name": "Sokin",
+  "description": "Work with your company's accounts and payments in many currencies at Sokin.",
+  "publisher": "Sokin",
+  "website": "https://sokin.com/",
+  "url": "https://mcp.sokin.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

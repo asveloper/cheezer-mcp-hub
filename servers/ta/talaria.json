@@ -1,0 +1,11 @@
+{
+  "name": "Talaria",
+  "description": "Errors, traces, replays and logs from Talaria for coding agents.",
+  "publisher": "newtalaria",
+  "website": "https://www.newtalaria.com/",
+  "repository": "https://github.com/newtalaria/talaria-agent-plugin",
+  "url": "https://api.newtalaria.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

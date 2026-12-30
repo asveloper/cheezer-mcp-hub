@@ -1,0 +1,12 @@
+{
+  "name": "Exploratory",
+  "description": "Look into the data and charts your team published on Exploratory and write pages about them.",
+  "publisher": "Exploratory",
+  "repository": "https://github.com/exploratory-io/exploratory/blob/main/docs/mcp.md",
+  "url": "https://exploratory.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Exploratory Server. Search, read and query content published on Exploratory, and create, edit or delete Pages."
+}

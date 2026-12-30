@@ -1,0 +1,11 @@
+{
+  "name": "SpyWords",
+  "description": "See which search words and ads your rivals use in Russia with SpyWords. It only reads.",
+  "publisher": "SpyWords",
+  "website": "https://spywords.ru/",
+  "url": "https://mcp.spywords.ru/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

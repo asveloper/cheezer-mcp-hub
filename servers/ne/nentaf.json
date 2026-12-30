@@ -1,0 +1,12 @@
+{
+  "name": "Nentaf",
+  "description": "Track your expenses and budgets in several currencies in Nentaf.",
+  "publisher": "Nentaf",
+  "website": "https://expense-budget-tracker.com/",
+  "repository": "https://github.com/kirill-markin/expense-budget-tracker",
+  "url": "https://mcp.expense-budget-tracker.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Expense Budget Tracker. Track expenses, budgets, balances, transfers, and multi-currency reports with OAuth-secured tools.. accounting, bookkeeping"
+}

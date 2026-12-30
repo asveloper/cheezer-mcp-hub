@@ -1,0 +1,12 @@
+{
+  "name": "Lodgix",
+  "description": "Work with the calendar, bookings and guest messages of your holiday homes in Lodgix.",
+  "publisher": "Lodgix",
+  "website": "https://lodgix.com/",
+  "url": "https://mcp.lodgix.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "travel, booking, trips"
+}

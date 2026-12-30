@@ -1,0 +1,10 @@
+{
+  "name": "OpenKnowledge",
+  "description": "Read, search and edit the pages of your team in OpenKnowledge, an open source wiki in Markdown.",
+  "publisher": "Inkeep",
+  "website": "https://openknowledge.com/",
+  "url": "https://app.openknowledge.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

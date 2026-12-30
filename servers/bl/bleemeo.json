@@ -1,0 +1,10 @@
+{
+  "name": "Bleemeo",
+  "description": "Watch over your servers, apps and alerts in Bleemeo, hosted in the EU. It only reads.",
+  "publisher": "Bleemeo",
+  "website": "https://bleemeo.com/",
+  "url": "https://mcp.bleemeo.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Docsy",
+  "description": "Read versioned developer documentation with original source links.",
+  "publisher": "getremcp",
+  "website": "https://docsy.remcp.site/",
+  "repository": "https://github.com/getremcp/docsy",
+  "url": "https://docsy.remcp.site/mcp/registry",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

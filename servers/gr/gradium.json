@@ -1,0 +1,12 @@
+{
+  "name": "Gradium",
+  "description": "Turn text into speech with the voices of Gradium.",
+  "publisher": "Gradium",
+  "website": "https://docs.gradium.ai/",
+  "url": "https://mcp.gradium.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Gradium MCP. Browse Gradium voices, generate speech, and check your credit balance."
+}

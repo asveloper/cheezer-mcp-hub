@@ -1,0 +1,11 @@
+{
+  "name": "SKS-Auto",
+  "description": "Search buses from Saint Petersburg on 34 routes, pick seats and get a link to pay.",
+  "publisher": "SKS-Auto",
+  "website": "https://sks-auto.ru/lp/",
+  "url": "https://sks-auto.ru/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "СКСавто (SKS-Auto) — Автобусы из Санкт-Петербурга. Автобусы из СПб без комиссии (34 маршрута): поиск рейсов, выбор мест и ссылки на оплату."
+}

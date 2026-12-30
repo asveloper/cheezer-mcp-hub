@@ -1,0 +1,11 @@
+{
+  "name": "Inboxapp",
+  "description": "Answer direct messages from LinkedIn, X, WhatsApp and Telegram as a team in one inbox.",
+  "publisher": "Inboxapp",
+  "website": "https://inboxapp.com/",
+  "url": "https://mcp.inboxapp.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Inboxapp. Shared inbox and CRM for your team's DMs on LinkedIn, X, Instagram, WhatsApp, Telegram and email."
+}

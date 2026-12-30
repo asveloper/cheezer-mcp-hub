@@ -1,0 +1,10 @@
+{
+  "name": "Woot.ro",
+  "description": "Look after the parcels that you send with many carriers through Woot.ro in Romania.",
+  "publisher": "Woot.ro",
+  "website": "https://woot.ro/",
+  "url": "https://mcp.woot.ro/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

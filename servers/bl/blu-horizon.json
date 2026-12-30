@@ -1,0 +1,11 @@
+{
+  "name": "Blu Horizon",
+  "description": "Bilingual business service and software quotation checks from The Blu Horizon.",
+  "publisher": "ahmadtahamaharmeh-hub",
+  "repository": "https://github.com/ahmadtahamaharmeh-hub/dont-pay-yet",
+  "url": "https://thebluhorizon.com/service-quote-mcp.php",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["review_software_quote", "review_service_quote", "get_human_review_link"]
+}

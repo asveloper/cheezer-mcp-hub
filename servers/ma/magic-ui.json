@@ -1,0 +1,37 @@
+{
+  "name": "Magic UI",
+  "description": "Find Magic UI's animated components for React and Tailwind CSS and get their code.",
+  "publisher": "Magic UI",
+  "website": "https://magicui.design/",
+  "repository": "https://github.com/magicuidesign/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "stars": 238,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@magicuidesign/mcp",
+      "version": "3.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25387008
+  },
+  "tools": [
+    {
+      "name": "listRegistryItems",
+      "description": "Lists the name and description of Magic UI registry items, all components by default. Pick the items that fit from this list, then call getRegistryItem for install instructions, source, and examples.",
+      "readOnly": true
+    },
+    {
+      "name": "getRegistryItem",
+      "description": "Gets detailed information for a single Magic UI registry item.",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Riipen",
+  "description": "Work with your courses, projects and learners in Riipen, where students do real tasks for companies.",
+  "publisher": "Riipen",
+  "website": "https://www.riipen.com/",
+  "url": "https://mcp.riipen.com/",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Riipen secret key",
+      "hint": "In Riipen open Settings of your portal or company, then Keys under Advanced. Take the secret key, it starts with sk_.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "project management, to-do lists, todo"
+}

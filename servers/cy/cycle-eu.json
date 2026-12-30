@@ -1,0 +1,11 @@
+{
+  "name": "Cycle EU",
+  "description": "Run containers and virtual machines on your own or rented servers with Cycle.",
+  "publisher": "Cycle",
+  "website": "https://cycle.io/",
+  "url": "https://eu.mcp.cycle.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

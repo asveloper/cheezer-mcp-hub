@@ -1,0 +1,11 @@
+{
+  "name": "Insightly",
+  "description": "Work with your customers, deals and projects in the CRM Insightly.",
+  "publisher": "Insightly",
+  "website": "https://insightly.com/",
+  "url": "https://mcp.insightly.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

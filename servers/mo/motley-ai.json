@@ -1,0 +1,10 @@
+{
+  "name": "Motley AI",
+  "description": "Query business data by agreed metrics and build dashboards and reports in Motley.",
+  "publisher": "Motley Stories",
+  "website": "https://motley.ai/",
+  "url": "https://app.motley.ai/api/v1/mcp-directory",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

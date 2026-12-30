@@ -1,0 +1,10 @@
+{
+  "name": "Profundis",
+  "description": "Look up hosts, DNS, certificates and owners of domains in Profundis. It only reads.",
+  "publisher": "Profundis",
+  "website": "https://profundis.io/",
+  "url": "https://mcp.profundis.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

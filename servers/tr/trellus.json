@@ -1,0 +1,12 @@
+{
+  "name": "Trellus",
+  "description": "Read call activity, results and sessions of your sales reps in Trellus.",
+  "publisher": "Trellus",
+  "website": "https://www.trellus.ai/",
+  "url": "https://mcp.trellus.ai/rpt/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Trellus. Read-only Trellus call reporting: call activity, rep results, sessions and call details."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Loopwise",
+  "description": "Look after the courses, members and orders of the site you run on Loopwise.",
+  "publisher": "Loopwise",
+  "website": "https://docs.loopwise.com/",
+  "repository": "https://github.com/kaikhq/manekineko",
+  "url": "https://mcp.loopwise.com/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Loopwise MCP Server. Read and manage courses, members, orders, events, posts, and settings for Loopwise-powered sites."
+}

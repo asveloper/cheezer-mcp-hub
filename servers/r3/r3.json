@@ -1,0 +1,11 @@
+{
+  "name": "R3",
+  "description": "Build 3D web apps: physics, audio, music, Blender import. Live edits, undo, versions, publishing.",
+  "publisher": "r3js-official",
+  "website": "https://r3js.org/",
+  "repository": "https://github.com/r3js-official/r3-gemini-extension",
+  "url": "https://mcp.r3js.org/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

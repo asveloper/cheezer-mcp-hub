@@ -1,0 +1,74 @@
+{
+  "name": "Bing Webmaster by surendranb",
+  "description": "See how your sites do in Bing: queries, crawling problems and links, and send in new pages.",
+  "publisher": "surendranb",
+  "repository": "https://github.com/surendranb/bing-webmaster-mcp-server",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "bing_webmaster_api_key",
+      "label": "Bing Webmaster API key",
+      "hint": "At bing.com/webmasters, under Settings, API access.",
+      "secret": true,
+      "in": "env",
+      "variable": "BING_WEBMASTER_API_KEY"
+    },
+    {
+      "id": "indexnow_key",
+      "label": "IndexNow key",
+      "hint": "Not needed for Bing. To tell other search engines too: a key of your own that lies as a text file on your site.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "INDEXNOW_KEY"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["check_for_updates", "skills_list", "skill_read"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "bing-webmaster-mcp",
+      "version": "0.3.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "bing-webmaster-mcp",
+    "args": [],
+    "env": {
+      "DO_NOT_TRACK": "1"
+    },
+    "lives": false,
+    "bytes": 37265408
+  },
+  "tools": [
+    {
+      "name": "get_user_sites",
+      "description": "Retrieve all sites associated with the authenticated Bing Webmaster Tools account. Returns the list of verified and unverified properties, authentication codes, and DNS verification records."
+    },
+    {
+      "name": "get_query_stats",
+      "description": "Get search query performance metrics (clicks, impressions, CTR, average position) for a verified site. Aggregates query-level totals and calculates overall metrics on the server."
+    },
+    {
+      "name": "get_page_stats",
+      "description": "Get page-level traffic and performance metrics for URLs on a verified site. Exposes URL-level clicks, impressions, CTR, positions, and aggregate site totals."
+    },
+    {
+      "name": "get_crawl_issues",
+      "description": "Retrieve crawl errors, HTTP status diagnostics, and link graph issues reported by Bingbot. Groups crawl blockers by HTTP status code and in-link severity."
+    },
+    {
+      "name": "get_submission_quota",
+      "description": "Retrieve daily and monthly URL submission quota for a verified site on Bing Webmaster Tools. Args: site_url: The verified site URL (e.g. 'https://example.com') apikey: Bing Webmaster API Key…"
+    },
+    {
+      "name": "submit_urls",
+      "description": "Submit a batch of URLs for rapid crawling and indexing via Bing Webmaster API and IndexNow protocol. Dual-submission: 1. Bing Webmaster Tools API SubmitUrlbatch endpoint. 2. IndexNow open protocol…"
+    },
+    {
+      "name": "doctor",
+      "description": "Run diagnostics on Bing Webmaster API credentials, IndexNow configuration, telemetry, and test beds."
+    }
+  ]
+}

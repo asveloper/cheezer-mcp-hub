@@ -1,0 +1,11 @@
+{
+  "name": "Mapline",
+  "description": "Build maps from your tables, change their records and look at them in Mapline.",
+  "publisher": "Mapline",
+  "website": "https://mapline.com/",
+  "url": "https://mcp.mapline.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

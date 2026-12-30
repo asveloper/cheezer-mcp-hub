@@ -1,0 +1,14 @@
+{
+  "name": "Jobiba Jobs",
+  "description": "Find a job in any country, see what it pays and send a CV that fits it through Jobiba.",
+  "publisher": "Jobiba",
+  "website": "https://jobiba.com/developers",
+  "repository": "https://github.com/Bhagsa123/jobiba-mcp",
+  "url": "https://jobiba.com/mcp/jobs",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0,
+  "searchText": "Jobiba Jobs: Job Search, Salary, CV & Apply. Search live jobs worldwide, check salaries, tailor your CV and apply with your OK."
+}

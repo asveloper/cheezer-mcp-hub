@@ -1,0 +1,11 @@
+{
+  "name": "Palaner",
+  "description": "Find local events that fit you on Palaner.",
+  "publisher": "Palaner",
+  "website": "https://palaner.com/",
+  "url": "https://api.palaner.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Palaner. 250,000+ real, local, future events, ranked for the signed-in person. Free to connect."
+}

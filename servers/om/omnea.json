@@ -1,0 +1,11 @@
+{
+  "name": "Omnea",
+  "description": "Keep track of what your company buys, from the request to the payment, in Omnea.",
+  "publisher": "Omnea",
+  "website": "https://omnea.co/",
+  "url": "https://mcp.omnea.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

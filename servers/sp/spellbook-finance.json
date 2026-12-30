@@ -1,0 +1,11 @@
+{
+  "name": "SpellBook Finance",
+  "description": "Find deals in MTG, Pokémon and Riftbound. Rank MTG boxes by value vs. price and price bulk for sale.",
+  "publisher": "sreimer15",
+  "website": "https://spellbook-finance.com/",
+  "repository": "https://github.com/sreimer15/spellbook-finance",
+  "url": "https://api.spellbook-finance.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

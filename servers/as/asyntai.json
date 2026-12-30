@@ -1,0 +1,11 @@
+{
+  "name": "Asyntai",
+  "description": "Run your website's AI support agent: knowledge, conversations, leads and live replies.",
+  "publisher": "Asyntai",
+  "website": "https://asyntai.com/",
+  "repository": "https://github.com/asyntai/mcp-bridge",
+  "url": "https://asyntai.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

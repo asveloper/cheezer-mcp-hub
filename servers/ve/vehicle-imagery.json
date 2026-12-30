@@ -1,0 +1,91 @@
+{
+  "name": "Vehicle Imagery",
+  "description": "Find pictures of cars by brand, model, year, trim and paint.",
+  "publisher": "Vehicle Imagery",
+  "website": "https://vehicleimagery.com/",
+  "repository": "https://github.com/vehicleimagery/vehicleimagery-mcp",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "vi_api_key",
+      "label": "Vehicle Imagery API key",
+      "hint": "From vehicleimagery.com/contact.",
+      "secret": true,
+      "in": "env",
+      "variable": "VI_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 1,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "vehicleimagery-mcp",
+      "version": "1.0.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "vehicleimagery-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25604096
+  },
+  "tools": [
+    {
+      "name": "search_vehicles",
+      "title": "Search vehicles",
+      "description": "Fuzzy search across all vehicle brands and models by free text. Start here when the user names a car. Returns matches with the exact brand and model spelling to use with the other tools."
+    },
+    {
+      "name": "list_brands",
+      "title": "List brands",
+      "description": "List every vehicle brand available in the catalog."
+    },
+    {
+      "name": "list_models",
+      "title": "List models",
+      "description": "List the models available for a brand."
+    },
+    {
+      "name": "list_years",
+      "title": "List years",
+      "description": "List the model years available for a brand and model. If the exact requested year is missing, the image endpoints automatically fall back to the nearest available year."
+    },
+    {
+      "name": "list_variants",
+      "title": "List variants",
+      "description": "List the body or trim line variants available for a brand, model and year."
+    },
+    {
+      "name": "list_trims",
+      "title": "List trims",
+      "description": "List the trims available for a brand, model, year and variant."
+    },
+    {
+      "name": "get_vehicle_config",
+      "title": "Get vehicle configuration",
+      "description": "Get everything about one full vehicle configuration in a single call: which camera views exist, which paint colors are available, and which delivery features (shadow, transparency, mirroring) are…"
+    },
+    {
+      "name": "get_vehicle_image",
+      "title": "Get vehicle image",
+      "description": "Resolve a signed CDN image URL for one vehicle configuration and camera view, with optional transforms (format, size, aspect ratio, paint color, shadow, transparent background, grounding, floor…"
+    },
+    {
+      "name": "list_reference_views",
+      "title": "List all view names",
+      "description": "List every camera view name that exists in the catalog with its geometric type. Note that a given vehicle usually supports only a subset, check get_vehicle_config for the vehicle specific list."
+    },
+    {
+      "name": "list_reference_colors",
+      "title": "List all paint colors",
+      "description": "List every paint color name known to the service with the make that defines it. House colors are available on all vehicles, brand colors only on that brand. Check get_vehicle_config for the vehicle…"
+    },
+    {
+      "name": "get_account_info",
+      "title": "Get account info",
+      "description": "Show what the configured API key is allowed to do: permitted formats, resolutions, ratios, views, colors and brands, plus plan restrictions and CDN delivery details."
+    }
+  ]
+}

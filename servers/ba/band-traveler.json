@@ -1,0 +1,11 @@
+{
+  "name": "Band Traveler",
+  "description": "Manage band tours, itineraries, gigs, hotels, flights, setlists, and merch inventory via OAuth 2.1.",
+  "publisher": "dingsboms",
+  "website": "https://bandtraveler.com/",
+  "repository": "https://github.com/dingsboms/band-traveler-gemini-extension",
+  "url": "https://mcp.bandtraveler.com",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

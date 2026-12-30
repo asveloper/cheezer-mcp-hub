@@ -1,0 +1,23 @@
+{
+  "name": "LovedOne",
+  "description": "Keep the mail about the care of your parents in one place for the whole family.",
+  "publisher": "LovedOne",
+  "website": "https://inbox.lovedone.app/agents",
+  "repository": "https://github.com/Terahertz-Inc/sandwich-platform",
+  "url": "https://api.lovedone.app/mcp/v1",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "LovedOne API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "LovedOne Family MCP. Authenticated MCP for one household: senior tech support and shared Family Inbox coordination."
+}

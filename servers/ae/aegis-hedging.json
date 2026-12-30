@@ -1,0 +1,11 @@
+{
+  "name": "AEGIS Hedging",
+  "description": "Work with the deals that shield your company from price swings of raw materials at AEGIS Hedging.",
+  "publisher": "AEGIS Hedging",
+  "website": "https://aegis-hedging.com/",
+  "url": "https://mcp.aegis-hedging.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

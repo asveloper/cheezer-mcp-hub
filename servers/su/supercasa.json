@@ -1,0 +1,12 @@
+{
+  "name": "SUPERCASA",
+  "description": "Find homes to buy or rent in Portugal on SUPERCASA and see what homes cost there.",
+  "publisher": "SUPERCASA",
+  "website": "https://supercasa.pt/",
+  "url": "https://mcp.supercasa.pt/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "real estate, property"
+}

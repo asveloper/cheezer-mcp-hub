@@ -1,0 +1,11 @@
+{
+  "name": "Nova by CIVAI",
+  "description": "One connector for every Nova feature: agents, chats, leads, outreach, ads, products and payments.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/nova",
+  "repository": "https://github.com/civai-technologies/nova-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/nova",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

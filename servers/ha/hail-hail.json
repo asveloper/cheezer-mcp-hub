@@ -1,0 +1,11 @@
+{
+  "name": "Hail",
+  "description": "Place and answer phone calls and send texts and emails from a number of your own at Hail.",
+  "publisher": "Hail",
+  "website": "https://hail.so/",
+  "url": "https://mcp.hail.so/",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Hail. Customers answered 24/7, leads chased, calls made for you. Get an AI agent or connect yours by MCP."
+}

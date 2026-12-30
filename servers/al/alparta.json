@@ -1,0 +1,23 @@
+{
+  "name": "ALPARTA",
+  "description": "Find car parts by number, the parts that replace them and the cars they fit, or decode a VIN.",
+  "publisher": "ALPARTA",
+  "website": "https://alparta.com/",
+  "repository": "https://github.com/snickersoid/alparta-mcp",
+  "url": "https://mcp.alparta.com/mcp",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ALPARTA API key",
+      "hint": "Token with your ALPARTA API key (ak_live_...). Get one at app.alparta.com/cabinet.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ALPARTA Auto Parts Data. Auto parts data for AI agents: part search, crosses, vehicle fitment, vehicle search, VIN decoding."
+}

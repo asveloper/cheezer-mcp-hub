@@ -1,0 +1,39 @@
+{
+  "name": "C4X",
+  "description": "Check, tidy and draw architecture diagrams (C4 model) written in C4X.",
+  "publisher": "jpantsjoha",
+  "repository": "https://github.com/jpantsjoha/c4x-vscode-extension",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 2,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "jpantsjoha/c4x-vscode-extension",
+      "commit": "c3bcd22a31880e42399fc8c2879bd2951d57cc59",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["plugins/c4x/server/c4x-mcp.cjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 61001728
+  },
+  "tools": [
+    {
+      "name": "validate_c4x",
+      "description": "Validates a C4X DSL diagram code snippet. Parses the code and returns either success or a structured parsing/syntax error with line and column numbers. Does NOT fix the code, only reports validity…"
+    },
+    {
+      "name": "lint_c4x",
+      "description": "Checks a C4X DSL diagram against the C4X notation rules (C4X-L001 onwards: missing descriptions and technologies, unlabelled relationships, elements illegal at the view level, disconnected elements)…"
+    },
+    {
+      "name": "render_c4x",
+      "description": "Draws a C4X DSL diagram as SVG with the same parser, model builder, layout and renderer as the C4X VS Code extension's preview, and reports the syntax, model, element-style and lint findings found on…"
+    }
+  ]
+}

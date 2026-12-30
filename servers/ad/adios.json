@@ -1,0 +1,12 @@
+{
+  "name": "Adios",
+  "description": "Read news of all large Croatian news sites by topic or place, with daily summaries.",
+  "publisher": "Adios",
+  "website": "https://adios.hr/",
+  "repository": "https://github.com/Shame625/adios-mcp",
+  "url": "https://adios.hr/api/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Adios: Croatian news. Croatian news from every major portal: latest, near any place, daily summaries, story timelines."
+}

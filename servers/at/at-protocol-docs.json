@@ -1,0 +1,10 @@
+{
+  "name": "AT Protocol Docs",
+  "description": "Get answers from the docs of the AT Protocol, the open network behind Bluesky.",
+  "publisher": "Bluesky",
+  "website": "https://kapa.ai/",
+  "url": "https://atproto.mcp.kapa.ai/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

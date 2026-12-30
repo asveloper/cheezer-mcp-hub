@@ -1,0 +1,11 @@
+{
+  "name": "Emboss",
+  "description": "Make any PDF form fillable, fill it from data or documents, read it back, and fax the result.",
+  "publisher": "GetEmboss-ai",
+  "website": "https://getemboss.ai/",
+  "repository": "https://github.com/GetEmboss-ai/emboss-gemini-extension",
+  "url": "https://api.getemboss.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

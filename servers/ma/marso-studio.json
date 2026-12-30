@@ -1,0 +1,10 @@
+{
+  "name": "Marso Studio",
+  "description": "Make 3D models and materials from a single picture in Marso Studio.",
+  "publisher": "Marso",
+  "website": "https://marso.app/",
+  "url": "https://mcp.api.marso.app/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

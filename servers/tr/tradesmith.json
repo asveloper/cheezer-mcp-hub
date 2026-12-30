@@ -1,0 +1,11 @@
+{
+  "name": "TradeSmith",
+  "description": "See your share portfolio and its risk in TradeSmith, a tool for private investors in the US.",
+  "publisher": "TradeSmith",
+  "website": "https://tradesmith.com/",
+  "url": "https://mcp.tradesmith.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

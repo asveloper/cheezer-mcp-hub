@@ -1,0 +1,10 @@
+{
+  "name": "OutFlo",
+  "description": "Write to people on LinkedIn from the accounts of your team and answer them in OutFlo.",
+  "publisher": "OutFlo",
+  "website": "https://outflo.io/",
+  "url": "https://mcp.outflo.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

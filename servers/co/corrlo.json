@@ -1,0 +1,12 @@
+{
+  "name": "Corrlo",
+  "description": "Work on the tasks, customers and staff list of your firm in Corrlo.",
+  "publisher": "Corrlo",
+  "website": "https://www.corrlo.com/",
+  "repository": "https://github.com/corrlo/copilot-plugins",
+  "url": "https://mcp.corrlo.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Corrlo. Corrlo Task & CRM Workspace via App Connect OAuth (tasks, CRM, employees)."
+}

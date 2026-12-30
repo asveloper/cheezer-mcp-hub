@@ -1,0 +1,10 @@
+{
+  "name": "TeselaGen",
+  "description": "Look up the DNA sequences, samples and lab results of your team in TeselaGen.",
+  "publisher": "TeselaGen",
+  "website": "https://teselagen.com/",
+  "url": "https://mcp.teselagen.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

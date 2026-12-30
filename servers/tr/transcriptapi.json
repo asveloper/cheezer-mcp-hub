@@ -1,0 +1,13 @@
+{
+  "name": "TranscriptAPI",
+  "description": "Read what is said in YouTube videos as text and find videos, channels and playlists.",
+  "publisher": "TranscriptAPI",
+  "website": "https://transcriptapi.com/",
+  "repository": "https://github.com/ZeroPointRepo/youtube-mcp",
+  "url": "https://transcriptapi.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TranscriptAPI: YouTube Transcript and Search MCP. TranscriptAPI.com: hosted YouTube transcripts, search, channels and playlists for AI agents"
+}

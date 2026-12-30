@@ -1,0 +1,13 @@
+{
+  "name": "Jellypod",
+  "description": "Create, import and publish podcast episodes in Jellypod.",
+  "publisher": "Jellypod",
+  "website": "https://www.jellypod.com/",
+  "repository": "https://github.com/jellypod-inc/frontend-website-v2",
+  "url": "https://mcp.jellypod.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Jellypod. Create, import, and publish Jellypod podcast episodes from your AI assistant."
+}

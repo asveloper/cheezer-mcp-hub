@@ -1,0 +1,10 @@
+{
+  "name": "Brimble",
+  "description": "Put your apps online and look after them on the cloud platform Brimble.",
+  "publisher": "Brimble",
+  "website": "https://brimble.io/",
+  "url": "https://mcp.brimble.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

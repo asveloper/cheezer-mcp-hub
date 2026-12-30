@@ -1,0 +1,11 @@
+{
+  "name": "CryptoQuant",
+  "description": "Bitcoin & crypto on-chain data: exchange flows, MVRV, SOPR.",
+  "publisher": "CryptoQuant",
+  "website": "https://cryptoquant.com/",
+  "repository": "https://github.com/CryptoQuantOfficial/cryptoquant-mcp",
+  "url": "https://mcp.cryptoquant.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 10
+}

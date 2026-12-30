@@ -1,0 +1,11 @@
+{
+  "name": "RedReplier",
+  "description": "Find leads in Reddit, HN, X, Bluesky and Facebook group mentions, scored by AI.",
+  "publisher": "RedReplier",
+  "website": "https://redreplier.com/",
+  "repository": "https://github.com/RedReplier/agent",
+  "url": "https://mcp.redreplier.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 1
+}

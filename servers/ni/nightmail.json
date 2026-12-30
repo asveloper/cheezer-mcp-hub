@@ -1,0 +1,10 @@
+{
+  "name": "nightmail",
+  "description": "Send the emails of your app and newsletters through nightmail and look after your account.",
+  "publisher": "nightmail",
+  "website": "https://nightmail.dev/",
+  "url": "https://nightmail.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

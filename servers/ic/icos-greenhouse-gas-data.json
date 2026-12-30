@@ -1,0 +1,13 @@
+{
+  "name": "ICOS Greenhouse Gas Data",
+  "description": "Find and quote greenhouse gas measurements of air, ocean and land from ICOS.",
+  "publisher": "ICOS",
+  "website": "https://mcp.icos-cp.eu/",
+  "repository": "https://github.com/ICOS-Carbon-Portal/icos-mcp",
+  "url": "https://mcp.icos-cp.eu/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "ICOS carbon and greenhouse-gas observations. ICOS atmosphere, ocean and ecosystem greenhouse-gas observations, with citation and DOI per answer"
+}

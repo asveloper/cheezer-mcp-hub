@@ -1,0 +1,14 @@
+{
+  "name": "PandaSuite",
+  "description": "Build and edit interactive apps and presentations in PandaSuite and search its docs.",
+  "publisher": "PandaSuite",
+  "website": "https://pandasuite.com/",
+  "repository": "https://github.com/pandasuite/ai-plugin",
+  "url": "https://mcp.pandasuite.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0,
+  "searchText": "PandaSuite. Build, read, and edit interactive experiences in PandaSuite Studio, and search its documentation."
+}

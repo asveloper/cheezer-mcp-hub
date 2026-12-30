@@ -1,0 +1,11 @@
+{
+  "name": "Euromonitor Passport",
+  "description": "Look up market sizes, brand shares and consumer trends by country in Euromonitor Passport.",
+  "publisher": "Euromonitor International",
+  "website": "https://www.euromonitor.com/",
+  "url": "https://mcp.passport.euromonitor.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

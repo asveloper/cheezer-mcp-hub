@@ -1,0 +1,11 @@
+{
+  "name": "ERPipe for Odoo",
+  "description": "Read and change the data of your Odoo, with your approval for each change.",
+  "publisher": "ERPipe",
+  "website": "https://erpipe.com/",
+  "url": "https://mcp.erpipe.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ERPipe — Odoo MCP for Claude & ChatGPT. Hosted Odoo 16-20 & Odoo Online Custom MCP: OAuth remote, write approvals, multi-DB workspaces"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Salesmessage",
+  "description": "Look up the text messages, calls and contacts of your sales or support team in Salesmessage.",
+  "publisher": "Salesmessage",
+  "website": "https://salesmessage.com/",
+  "url": "https://mcp.salesmessage.com/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

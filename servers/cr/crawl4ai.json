@@ -1,0 +1,12 @@
+{
+  "name": "Crawl4AI",
+  "description": "Read pages, search the web and look up people and companies with Crawl4AI.",
+  "publisher": "Crawl4AI",
+  "website": "https://crawl4ai.com/",
+  "url": "https://api.crawl4ai.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Crawl4AI. Crawl4AI's tools for AI agents: pages, search, people, companies and named sites, with one key."
+}

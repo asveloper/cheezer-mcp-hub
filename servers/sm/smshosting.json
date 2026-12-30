@@ -1,0 +1,21 @@
+{
+  "name": "Smshosting",
+  "description": "Send text, WhatsApp and email messages to customers from your account at Smshosting in Italy.",
+  "publisher": "Smshosting",
+  "website": "https://smshosting.it/",
+  "url": "https://mcp.smshosting.it/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "credentials",
+      "label": "AUTH_KEY:AUTH_SECRET",
+      "hint": "In Smshosting under Sviluppatori, Api Rest, Http, Soap. Write the key and the secret with a colon between them.",
+      "secret": true,
+      "in": "header",
+      "header": "x-smsh-credentials",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

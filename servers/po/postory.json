@@ -1,0 +1,11 @@
+{
+  "name": "Postory",
+  "description": "AI posts, images and videos: schedule and publish to X, Instagram, Facebook, LinkedIn and more.",
+  "publisher": "Postory",
+  "website": "https://postory.io/",
+  "repository": "https://github.com/postory-io/postory-agent",
+  "url": "https://postory.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 3
+}

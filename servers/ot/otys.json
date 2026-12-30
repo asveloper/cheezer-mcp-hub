@@ -1,0 +1,11 @@
+{
+  "name": "OTYS",
+  "description": "Keep track of the candidates, jobs and clients of your recruitment agency in OTYS.",
+  "publisher": "OTYS",
+  "website": "https://otys.com/",
+  "url": "https://mcp.otys.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

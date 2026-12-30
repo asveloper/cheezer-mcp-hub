@@ -1,0 +1,11 @@
+{
+  "name": "LandAxis",
+  "description": "See what may be built on a plot of land in Curitiba, Brazil, and what the plot is worth.",
+  "publisher": "LandAxis",
+  "website": "https://www.land-axis.com/conector-ia",
+  "url": "https://www.land-axis.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "LandAxis. Zoning, buildable area and estimated value of any urban land lot in Curitiba, Brazil."
+}

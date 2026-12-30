@@ -1,0 +1,10 @@
+{
+  "name": "EdgeStore",
+  "description": "Look after the projects and storage for the file uploads of your web apps in EdgeStore.",
+  "publisher": "EdgeStore",
+  "website": "https://edgestore.dev/",
+  "url": "https://api.edgestore.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Newsadoo",
+  "description": "Follow news from many sources, sorted by topic, in Newsadoo, a service in German.",
+  "publisher": "Newsadoo",
+  "website": "https://newsadoo.com/",
+  "url": "https://mcp.newsadoo.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

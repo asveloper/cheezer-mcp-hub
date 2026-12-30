@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Epubcheck",
+  "description": "Hosted EPUBCheck: check an EPUB file against the EPUB specification and list every error.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/epubcheck/",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 2
+}

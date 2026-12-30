@@ -1,0 +1,22 @@
+{
+  "name": "MagicSlides",
+  "description": "Create presentations, docs, sheets and meeting notes from chat. Hosted link, editor, PPTX & PDF.",
+  "publisher": "IndianAppGuy",
+  "website": "https://www.magicslides.app/",
+  "repository": "https://github.com/IndianAppGuy/magicslides-agent",
+  "url": "https://www.magicslides.app/api/mcp/mcp",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "magicslides_api_key",
+      "label": "Magic Slides API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

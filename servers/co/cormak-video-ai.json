@@ -1,0 +1,31 @@
+{
+  "name": "Cormak Video AI",
+  "description": "Generate AI product and marketing videos from prompts or photos with Cormak. Compare models and recover MP4 results.",
+  "publisher": "ecabpro-sudo",
+  "repository": "https://github.com/ecabpro-sudo/cormak-video-ai",
+  "url": "https://mcp.cormak.app/mcp/video",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "list_video_models",
+    "get_model_details",
+    "recommend_video_model",
+    "get_user_credits",
+    "get_usage_limits",
+    "get_generation_settings",
+    "generate_video",
+    "text_to_video",
+    "image_to_video",
+    "animate_image",
+    "generate_video_variations",
+    "check_generation_status",
+    "get_generation_result",
+    "list_generations",
+    "cancel_generation",
+    "upload_image",
+    "upload_reference_image",
+    "get_asset_details",
+    "list_user_assets"
+  ]
+}

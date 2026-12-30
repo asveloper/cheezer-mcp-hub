@@ -1,0 +1,12 @@
+{
+  "name": "Qaf",
+  "description": "Find passages in classical books of Islam, in Arabic, and read them on Qaf.",
+  "publisher": "Qaf",
+  "website": "https://docs.qaf.ai/",
+  "repository": "https://github.com/qaf-ai/plugins",
+  "url": "https://api.qaf.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Qaf. Search and read classical Islamic books in Arabic. Sign in with a Qaf account."
+}

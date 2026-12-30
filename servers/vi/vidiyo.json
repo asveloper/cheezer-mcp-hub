@@ -1,0 +1,13 @@
+{
+  "name": "Vidiyo",
+  "description": "See what is on Vidiyo's free TV channels or run a channel of your own.",
+  "publisher": "Vidiyo",
+  "website": "https://vidiyo.com/developers/connect",
+  "repository": "https://github.com/vidiyodotcom/vidiyo-connector",
+  "url": "https://mcp.vidiyo.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "Vidiyo. Find what's on Vidiyo's free TV channels, keep a watchlist, and run your own channel."
+}

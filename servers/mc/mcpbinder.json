@@ -1,0 +1,12 @@
+{
+  "name": "MCPBinder",
+  "description": "Read project context and manage tasks in MCPBinder, with access you control.",
+  "publisher": "ReedStories",
+  "website": "https://www.mcpbinder.com/",
+  "repository": "https://github.com/ReedStories/mcpbinder-plugins",
+  "url": "https://www.mcpbinder.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "excludeTools": ["create_task_form", "edit_task_form"]
+}

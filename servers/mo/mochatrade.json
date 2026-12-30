@@ -1,0 +1,10 @@
+{
+  "name": "Mochatrade",
+  "description": "Trade futures and options on U.S. shares from India and pay in rupees with Mochatrade.",
+  "publisher": "Mochatrade",
+  "website": "https://mochatrade.com/",
+  "url": "https://mcp.mochatrade.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Intento",
+  "description": "Translate texts with more than 40 translation engines through Intento Language Hub.",
+  "publisher": "Intento",
+  "website": "https://inten.to/",
+  "url": "https://mcp.inten.to/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

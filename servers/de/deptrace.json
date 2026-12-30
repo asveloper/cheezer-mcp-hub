@@ -1,0 +1,12 @@
+{
+  "name": "Deptrace",
+  "description": "See which parts of your software hang on each other and what a change would hit, in Deptrace.",
+  "publisher": "Deptrace",
+  "website": "https://docs.deptrace.io/automation-and-integrations/connecting-an-ai-assistant",
+  "repository": "https://github.com/deptrace/deptrace-mcp",
+  "url": "https://api.deptrace.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Deptrace. Read your Deptrace dependency maps: impact, routes, decisions, flows. AI edits go into drafts."
+}

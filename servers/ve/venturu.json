@@ -1,0 +1,11 @@
+{
+  "name": "Venturu",
+  "description": "Search companies for sale around the world and write to their owners and brokers.",
+  "publisher": "Venturu",
+  "website": "https://venturu.com/",
+  "url": "https://www.venturu.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "The Venturu MCP server. Search and contact business listings and brokers on Venturu."
+}

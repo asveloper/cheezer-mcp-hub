@@ -1,0 +1,12 @@
+{
+  "name": "Print Pronto Data",
+  "description": "Check what custom stickers and labels cost in the U.S. and whether a quote is fair.",
+  "publisher": "Print Pronto",
+  "website": "https://printpronto.com/custom-sticker-pricing",
+  "repository": "https://github.com/printpronto/print-pronto-data",
+  "url": "https://data.printpronto.com/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Print Pronto Data. US price ranges for custom stickers and labels; check if a print quote is fair."
+}

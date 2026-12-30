@@ -1,0 +1,23 @@
+{
+  "name": "Across Docs",
+  "description": "Find answers in the docs of Across, which moves crypto tokens between blockchains.",
+  "publisher": "Across Protocol",
+  "website": "https://across.to/",
+  "url": "https://mcp.across.to/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Across API key",
+      "hint": "Optional: only prices and transfers need it, the docs do not. Across gives it out on request.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

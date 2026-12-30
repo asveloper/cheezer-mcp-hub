@@ -1,0 +1,10 @@
+{
+  "name": "Linkmcp",
+  "description": "Your own LinkedIn account. 36 tools for search, profiles, inbox, posts, company pages and email finding, and 7 skills for prospect lists with work emails, hiring signal leads, candidate shortlists, prospect search, call prep.",
+  "publisher": "Linkmcp",
+  "repository": "https://github.com/linkmcp-io/linkmcp",
+  "url": "https://app.linkmcp.io/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 4
+}

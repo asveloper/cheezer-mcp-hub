@@ -1,0 +1,23 @@
+{
+  "name": "listingsAPI",
+  "description": "Manage business listings, reviews, posts and local analytics across 50 plus sites.",
+  "publisher": "listingsAPI",
+  "website": "https://www.listingsapi.com/",
+  "repository": "https://github.com/listings-api/listingsapi-mcp",
+  "url": "https://listingsapi.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Your listingsAPI key, sent as: API. Get one on a paid plan at listingsapi.com/pricing, or try the free 24-hour sandbox day pass at listingsapi.com/signup.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

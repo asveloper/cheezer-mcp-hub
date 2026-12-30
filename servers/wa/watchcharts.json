@@ -1,0 +1,11 @@
+{
+  "name": "WatchCharts",
+  "description": "Look up market prices of wristwatches on WatchCharts. It only reads.",
+  "publisher": "WatchCharts",
+  "website": "https://watchcharts.com/",
+  "url": "https://mcp.watchcharts.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

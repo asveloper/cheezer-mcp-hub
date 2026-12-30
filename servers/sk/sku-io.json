@@ -1,0 +1,12 @@
+{
+  "name": "SKU.io",
+  "description": "Manage stock, orders and purchasing for shops that sell on several channels.",
+  "publisher": "SKU.io",
+  "website": "https://www.sku.io/",
+  "repository": "https://github.com/skuio/sku-mcp",
+  "url": "https://mcp.sku.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "SKU.io. Inventory, orders, purchasing and accounting for multi-channel e-commerce businesses."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ClickFile",
+  "description": "Look up Russian companies by tax number: finances, taxes, debts and risks.",
+  "publisher": "ClickFile",
+  "website": "https://clickfile.ru/api",
+  "url": "https://clickfile.ru/api/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ClickFile API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ClickFile — проверка контрагентов. Компании и ИП России по ИНН и ОГРН: ЕГРЮЛ, финансы, налоги, ФССП, риски. Поиск — без ключа"
+}

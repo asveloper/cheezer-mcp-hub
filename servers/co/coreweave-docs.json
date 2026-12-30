@@ -1,0 +1,11 @@
+{
+  "name": "CoreWeave Docs",
+  "description": "Look up CoreWeave's cloud and Weights & Biases, which keeps track of training models.",
+  "publisher": "CoreWeave",
+  "website": "https://coreweave.com/",
+  "url": "https://docs.coreweave.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

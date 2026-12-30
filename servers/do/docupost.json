@@ -1,0 +1,11 @@
+{
+  "name": "DocuPost",
+  "description": "Send real letters and postcards by U.S. mail, see the price first and follow them.",
+  "publisher": "DocuPost",
+  "website": "https://docupost.com/",
+  "url": "https://api.docupost.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DocuPost. Mail letters and postcards through USPS by asking: get prices, send, track and cancel mail."
+}

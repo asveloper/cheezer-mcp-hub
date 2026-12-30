@@ -1,0 +1,10 @@
+{
+  "name": "Pilae",
+  "description": "Run open source apps on your own servers or in the cloud and keep them up to date with Pilae.",
+  "publisher": "Pilae",
+  "website": "https://pilae.com/",
+  "url": "https://mcp.pilae.com/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

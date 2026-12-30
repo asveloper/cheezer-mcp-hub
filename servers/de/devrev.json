@@ -1,0 +1,11 @@
+{
+  "name": "DevRev",
+  "description": "Search and update tickets, issues, customers and product parts in DevRev.",
+  "publisher": "DevRev",
+  "website": "https://devrev.ai/",
+  "url": "https://api.devrev.ai/mcp/v1",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

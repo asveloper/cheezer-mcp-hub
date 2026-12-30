@@ -1,0 +1,11 @@
+{
+  "name": "Fastah",
+  "description": "Make and check the location data that a network publishes for its IP addresses.",
+  "publisher": "Fastah",
+  "website": "https://fastah.ai/",
+  "url": "https://mcp.fastah.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "aliases": ["fastah"],
+  "reviewed": true
+}

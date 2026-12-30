@@ -1,0 +1,11 @@
+{
+  "name": "Netflix",
+  "description": "Find something to watch on Netflix and check whether a show or film is there in your country.",
+  "publisher": "Netflix",
+  "website": "https://netflix.com/",
+  "url": "https://mcp.netflix.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 7
+}

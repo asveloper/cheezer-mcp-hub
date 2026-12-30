@@ -1,0 +1,12 @@
+{
+  "name": "ktozvonil.net",
+  "description": "Look up an unknown caller on the Russian site ktozvonil.net: operator, reviews, spam rating.",
+  "publisher": "ktozvonil.net",
+  "website": "https://ktozvonil.net/",
+  "repository": "https://github.com/ktozvonil/mcp-server-ktozvonil",
+  "url": "https://ktozvonil.net/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Who-called phone lookups: community verdict, spam rating, operator and reviews (ktozvonil.net)."
+}

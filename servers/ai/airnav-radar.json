@@ -1,0 +1,12 @@
+{
+  "name": "AirNav Radar",
+  "description": "Follow live and past flights and look up aircraft, airports and airlines on AirNav Radar.",
+  "publisher": "AirNav Systems",
+  "website": "https://www.airnavradar.com/",
+  "url": "https://mcp.airnavradar.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "AirNav Radar. Live and historical flight tracking, aircraft, airport and airline data from AirNav Radar. travel, booking, trips"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Simvito eSIM",
+  "description": "Compare travel eSIM plans and their local networks, check your phone and get a link to buy.",
+  "publisher": "Simvito",
+  "website": "https://simvito.com/ai/",
+  "repository": "https://github.com/SimvitoTeam/simvito-mcp",
+  "url": "https://mcp.simvito.com/mcp?src=registry",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Simvito eSIM. Compare travel eSIM plans and each local network (4G/5G), check phone support, get payment links."
+}

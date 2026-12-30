@@ -1,0 +1,11 @@
+{
+  "name": "CopilotKit Docs",
+  "description": "Search the docs and the code of CopilotKit, which puts assistants into apps.",
+  "publisher": "CopilotKit",
+  "website": "https://copilotkit.ai/",
+  "url": "https://mcp.copilotkit.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

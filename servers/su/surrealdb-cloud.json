@@ -1,0 +1,11 @@
+{
+  "name": "SurrealDB Cloud",
+  "description": "Create and manage databases in SurrealDB's cloud, see their state and your bills.",
+  "publisher": "SurrealDB",
+  "website": "https://surrealdb.com/",
+  "url": "https://mcp.surrealdb.com/",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

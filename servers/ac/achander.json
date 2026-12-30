@@ -1,0 +1,153 @@
+{
+  "name": "Achander",
+  "description": "Audits web pages for accessibility barriers (WCAG 2.2), suggests better colors and compares two versions of a page.",
+  "publisher": "kinti",
+  "repository": "https://github.com/kinti/achander",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 30,
+  "excludeTools": [
+    "a11y_audit_dom",
+    "a11y_snapshot",
+    "a11y_diff_urls",
+    "a11y_reflow",
+    "a11y_keyboard",
+    "a11y_scroll",
+    "a11y_forms",
+    "a11y_hover",
+    "a11y_sr_transcript",
+    "a11y_contrast_dom",
+    "a11y_reduced_motion",
+    "a11y_forced_colors",
+    "a11y_contrast_image",
+    "a11y_audit_pdf",
+    "a11y_docx_screen"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "a11y-toolkit",
+      "version": "5.93.16",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "a11y-toolkit-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 2277376
+  },
+  "tools": [
+    {
+      "name": "a11y_audit_url",
+      "title": "a11y-toolkit: Express WCAG audit",
+      "description": "Express WCAG 2.2 audit of a URL or raw HTML: 20+ automated signals with a weighted 0-100 score (missing alt, unnamed controls, unlabeled fields, bad autocomplete, unknown ARIA, blocked zoom, generic…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_locate",
+      "title": "a11y-toolkit: Locate element by accessible name",
+      "description": "Find an element by its accessible name and get its deterministic route selector (the same tag:nth-of-type identity annotate() uses): controls, headings, images with alt, iframes with title, fields…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_patches",
+      "title": "a11y-toolkit: Sealed patch-set (sha-keyed)",
+      "description": "Build a11y-patches/2 with source and corrected HTML SHA-256 digests. Verify by replaying the recorded parameters against the supplied HTML. A different source is stale. Legacy /1 verifies only the…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_contrast_pair",
+      "title": "a11y-toolkit: Contrast ratio + verdicts",
+      "description": "WCAG contrast for an 8-bit sRGB pair: per-criterion verdicts 1.4.3 (AA), 1.4.6 (AAA), 1.4.11 (non-text). Accepts #hex, rgb(), hsl(), transparent and CSS names. Alpha backgrounds use a white base. For…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_suggest_color",
+      "title": "a11y-toolkit: Passing color (two-ray search)",
+      "description": "Opaque color that reaches the target ratio against bg (4.5 default): the search walks the straight line from fg towards white and towards black (400 steps each) and keeps the closer passing step — an…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_diff",
+      "title": "a11y-toolkit: Snapshot regression diff",
+      "description": "Regression diff between two accessibility snapshots (before/after a deploy): added/removed/renamed interactives and focus-order changes. Incomplete walks return ok=false and focus_inconclusive=true…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_aria_live_snippet",
+      "title": "a11y-toolkit: aria-live monitor snippet",
+      "description": "Returns injectable JavaScript for an aria-live announcement monitor (bookmarklet or page.evaluate): logs every dynamic-region announcement with time, politeness, role and text — what a screen reader…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_badge",
+      "title": "a11y-toolkit: Honest SVG badge",
+      "description": "Returns an HONEST accessibility badge as accessible SVG: score, date and scope (automated screening ≈ 1/3 of WCAG), color-coded by score. Deliberately does NOT say \"conformant\" — the honest seal…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_autofix",
+      "title": "a11y-toolkit: Deterministic safe auto-fixes",
+      "description": "Deterministic safe auto-fixes on HTML: a short closed list of fixes where the correct answer is unique (unblock viewport zoom, exact autocomplete token, missing html lang, empty title when provided)…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_scope",
+      "title": "a11y-toolkit: Applicability scope (semi-automatic)",
+      "description": "Semi-automatic applicability scoping between audit and conformance claim (Government of Canada CIO wizard pattern). Reads the features the reports saw, proposes structural exclusions (no video…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_html_validate",
+      "title": "a11y-toolkit: W3C Nu validation",
+      "description": "The W3C's own parser as a toolkit mode: checks a URL or raw HTML against the Nu Html Checker (validator.w3.org/nu) — doctype, encoding, structural validity, plus alt/lang/role issues from the…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_disprove",
+      "title": "a11y-toolkit: Disprover: re-verify findings",
+      "description": "Re-audits the original live page and returns its current findings, score and coverage. Rendered reports are rechecked under their recorded browser, color scheme and session type. Matching findings…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_ledger",
+      "title": "a11y-toolkit: Coverage ledger (persistent)",
+      "description": "Coverage ledger (from Cloudflare's security-audit-skill): persistent record of what has been audited, when, and with what result. Actions: record (add audit result), gaps (what has never been checked…"
+    },
+    {
+      "name": "a11y_criterion",
+      "title": "a11y-toolkit: WCAG criterion explained",
+      "description": "Explains a WCAG 2.2 criterion in plain language: what it requires, typical failures, and which toolkit tool automates which part, with the official Understanding link. Give a finding signal id…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_journey_verdict",
+      "title": "a11y-toolkit: Blindfold journey verdict",
+      "description": "Blindfold journey verdict: after a real keyboard and accessibility-tree attempt at a task (sign up, checkout, password reset), turns the friction log into a scored verdict. Pass means the task is…"
+    },
+    {
+      "name": "a11y_vtt_check",
+      "title": "a11y-toolkit: WebVTT caption quality",
+      "description": "WebVTT caption quality (1.2.2), not just presence: downloads and parses the .vtt and judges what viewers get: malformed timing lines, empty cues, overlaps, impossible reading speed and coverage…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_wcag3_preview",
+      "title": "a11y-toolkit: WCAG 3 draft preview (no score)",
+      "description": "Regroups WCAG 2.2 audit findings under the outcomes of the WCAG 3 Working Draft. Informative only: WCAG 3 is not a completed standard, no official 2-to-3 mapping exists and no score is produced. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_route",
+      "title": "a11y-toolkit: Tool router (goal or page to steps)",
+      "description": "Start here when unsure which tool solves the task: state the goal in plain language and get the ordered tool sequence with why each step (deterministic index over the catalog, honest fallback). With…",
+      "readOnly": true
+    },
+    {
+      "name": "a11y_oracle",
+      "title": "a11y-toolkit: Oracle record (engine asks, someone answers)",
+      "description": "Semi-automatic oracle for three approved ACT rules (qt1vmo image name descriptive, c4a8a4 title descriptive, 0va7u6 images contain no text) and proposal b49b2e (heading describes the first meaningful…",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "We Are Distributed",
+  "description": "Find remote jobs, see from where you can apply and what they pay at We Are Distributed.",
+  "publisher": "We Are Distributed",
+  "website": "https://wearedistributed.org/",
+  "url": "https://mcp.wearedistributed.org/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

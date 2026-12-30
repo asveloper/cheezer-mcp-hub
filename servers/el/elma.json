@@ -1,0 +1,23 @@
+{
+  "name": "Elma",
+  "description": "Send emails from your app, run campaigns and look after your contacts in Elma.",
+  "publisher": "Elma",
+  "website": "https://elma.sh/docs",
+  "url": "https://api.elma.sh/mcp",
+  "category": "communication",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Elma API key",
+      "hint": "Your Elma project API key, sent (test keys start sk_test_). See elma.sh/docs.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Elma. Email platform for agents: transactional sending, campaigns and automation on one contact graph."
+}

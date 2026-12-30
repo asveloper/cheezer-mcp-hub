@@ -1,0 +1,11 @@
+{
+  "name": "InfoVizion",
+  "description": "Ask about the sales and stock of your store chain in InfoVizion, a data tool from Russia. It only reads.",
+  "publisher": "InfoVizion",
+  "website": "https://infovizion.ru/",
+  "url": "https://mcp.infovizion.ru/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

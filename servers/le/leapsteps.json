@@ -1,0 +1,11 @@
+{
+  "name": "LeapSteps",
+  "description": "Your LeapSteps goals, to-do list and focus timer: plan the day, add tasks and move goals forward.",
+  "publisher": "zestroot",
+  "website": "https://leapsteps.ai/ai-assistants",
+  "repository": "https://github.com/zestroot/leapsteps-plugin",
+  "url": "https://leapsteps.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 1
+}

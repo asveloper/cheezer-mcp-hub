@@ -1,0 +1,11 @@
+{
+  "name": "Gurkerl",
+  "description": "Look up groceries, your cart and your orders at Gurkerl, an online supermarket in Austria.",
+  "publisher": "Rohlik Group",
+  "website": "https://gurkerl.at/",
+  "url": "https://mcp.gurkerl.at/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

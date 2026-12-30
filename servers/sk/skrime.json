@@ -1,0 +1,22 @@
+{
+  "name": "SKRIME",
+  "description": "See your servers, domains, DNS and webspace at the host SKRIME. It only reads.",
+  "publisher": "SKRIME",
+  "website": "https://skrime.eu/docs",
+  "url": "https://skrime.eu/mcp/read",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SKRIME API key",
+      "hint": "SKRIME API key as token. The key is shown in the account area.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "SKRIME. Read-only access to your SKRIME account: servers, domains, DNS, webspace and more via API key."
+}

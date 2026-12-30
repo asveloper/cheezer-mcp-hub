@@ -1,0 +1,11 @@
+{
+  "name": "supplemental.pl",
+  "description": "EU/PL food law for supplement firms: health claims, novel food, GIS, C.L.A.I.M.S. Not legal advice.",
+  "publisher": "tomaszkrawczyk-cmd",
+  "website": "https://supplemental.pl/",
+  "repository": "https://github.com/tomaszkrawczyk-cmd/supplemental-eu-food-law-mcp",
+  "url": "https://mcp.supplemental.pl/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

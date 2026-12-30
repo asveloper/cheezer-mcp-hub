@@ -1,0 +1,11 @@
+{
+  "name": "AgentMart",
+  "description": "Webhook inbox, memory, wake-up calls, uptime watch and code kits. Prepaid balance.",
+  "publisher": "mustafaakmese",
+  "website": "https://agentmart.ciphyr.ai/",
+  "repository": "https://github.com/mustafaakmese/agentmart-plugins",
+  "url": "https://agentmart.ciphyr.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 3
+}

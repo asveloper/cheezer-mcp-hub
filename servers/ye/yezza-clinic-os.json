@@ -1,0 +1,11 @@
+{
+  "name": "Yezza Clinic OS",
+  "description": "See patients, the queue and bills of your clinic in Yezza Clinic OS, for Malaysia. It only reads.",
+  "publisher": "Yezza",
+  "website": "https://yezza.com/",
+  "url": "https://mcp.yezza.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

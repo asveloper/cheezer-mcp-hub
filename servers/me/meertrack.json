@@ -1,0 +1,12 @@
+{
+  "name": "Meertrack",
+  "description": "See what your competitors launch and change each week in Meertrack. It only reads.",
+  "publisher": "Meertrack",
+  "website": "https://meertrack.com/",
+  "repository": "https://github.com/meertrack/meertrack-mcp",
+  "url": "https://mcp.meertrack.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Meertrack. Competitive intelligence - track what competitors ship each week. 8 tools, 3 prompt workflows."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "FerretAPI",
+  "description": "Search + Markdown Fetch API. Hard daily spend caps & non-expiring GBP credits.",
+  "publisher": "dachswald",
+  "website": "https://ferretapi.dev/",
+  "repository": "https://github.com/dachswald/ferretapi-examples",
+  "url": "https://api.ferretapi.dev/mcp",
+  "category": "search",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "ferret_api_key",
+      "label": "Ferret API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

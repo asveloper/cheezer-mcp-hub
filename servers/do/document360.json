@@ -1,0 +1,11 @@
+{
+  "name": "Document360",
+  "description": "Search, read and change the articles of your company's knowledge base in Document360.",
+  "publisher": "Document360",
+  "website": "https://document360.io/",
+  "url": "https://mcp.document360.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

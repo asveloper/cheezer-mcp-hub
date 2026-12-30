@@ -1,0 +1,12 @@
+{
+  "name": "Alpic",
+  "description": "Manage the servers and apps you host on Alpic: deployments, logs and usage figures.",
+  "publisher": "Alpic",
+  "website": "https://alpic.ai/",
+  "url": "https://mcp.alpic.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Alpic. Manage your projects, debug deployments, and check analytics for any MCP server you host with Alpic."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Spinach",
+  "description": "Search summaries, transcripts and action items of meetings recorded with Spinach.",
+  "publisher": "Spinach AI",
+  "website": "https://www.spinach.ai/",
+  "url": "https://mcp.spinach.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

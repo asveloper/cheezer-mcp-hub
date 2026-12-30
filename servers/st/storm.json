@@ -1,0 +1,10 @@
+{
+  "name": "Storm",
+  "description": "Look after the customers, chats and contracts of your credit brokerage in Storm, from Brazil.",
+  "publisher": "Storm",
+  "website": "https://stormfin.com.br/",
+  "url": "https://mcp.stormfin.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

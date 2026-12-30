@@ -1,0 +1,11 @@
+{
+  "name": "Duvo",
+  "description": "Create, run and watch automated business processes of your team in Duvo.",
+  "publisher": "Duvo",
+  "website": "https://duvo.ai/",
+  "url": "https://api.duvo.ai/v2/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Patentstyret",
+  "description": "Search trademarks, patents and designs registered in Norway.",
+  "publisher": "Norwegian Industrial Property Office",
+  "website": "https://developer.patentstyret.no/",
+  "url": "https://api.patentstyret.no/external/open-data/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Patentstyret API key",
+      "hint": "Your Patentstyret Open Data subscription key. Get one at developer.patentstyret.no/docs-get-access.",
+      "secret": true,
+      "in": "header",
+      "header": "Ocp-Apim-Subscription-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Patentstyret Open Data. Search Norwegian trademarks, patents and designs, and company IP portfolios (Patentstyret/NIPO)."
+}

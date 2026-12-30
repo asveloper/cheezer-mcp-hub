@@ -1,0 +1,1139 @@
+{
+  "name": "Microsoft 365 by Softeria",
+  "description": "Read and write Outlook mail, calendars, OneDrive files, Excel, OneNote, To Do and Planner. The tool login gives you a code to sign in with.",
+  "publisher": "Softeria",
+  "repository": "https://github.com/softeria/ms-365-mcp-server",
+  "category": "productivity",
+  "signIn": ["none"],
+  "fields": [
+    {
+      "id": "ms365_mcp_client_id",
+      "label": "Application ID",
+      "hint": "Only for an app of your own in Microsoft Entra.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "MS365_MCP_CLIENT_ID"
+    },
+    {
+      "id": "ms365_mcp_tenant_id",
+      "label": "Tenant ID",
+      "hint": "consumers for a personal account such as Outlook.com. Empty for a work or school account.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "MS365_MCP_TENANT_ID"
+    }
+  ],
+  "stars": 1241,
+  "excludeTools": ["delete-mail-message-skip-deleted-items"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@softeria/ms-365-mcp-server",
+      "version": "0.209.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ms-365-mcp-server",
+    "args": [],
+    "env": {
+      "MS365_MCP_TOKEN_CACHE_PATH": "{home}/token-cache.json",
+      "MS365_MCP_SELECTED_ACCOUNT_PATH": "{home}/account.json",
+      "MS365_MCP_LOG_DIR": "{home}/logs"
+    },
+    "lives": true,
+    "bytes": 95092736
+  },
+  "tools": [
+    {
+      "name": "login",
+      "title": "login",
+      "description": "Authenticate with Microsoft account"
+    },
+    {
+      "name": "logout",
+      "title": "logout",
+      "description": "Log out from Microsoft account"
+    },
+    {
+      "name": "verify-login",
+      "title": "verify-login",
+      "description": "Check current Microsoft authentication status",
+      "readOnly": true
+    },
+    {
+      "name": "list-accounts",
+      "title": "list-accounts",
+      "description": "List all Microsoft accounts configured in this server. Use this to discover available account emails before making tool calls. Reflects accounts added mid-session via --login.",
+      "readOnly": true
+    },
+    {
+      "name": "select-account",
+      "title": "select-account",
+      "description": "Select a Microsoft account as the default. Accepts email address (e.g. user@outlook.com) or account ID. Use list-accounts to discover available accounts."
+    },
+    {
+      "name": "remove-account",
+      "title": "remove-account",
+      "description": "Remove a Microsoft account from the cache. Accepts email address (e.g. user@outlook.com) or account ID. Use list-accounts to discover available accounts."
+    },
+    {
+      "name": "graph-batch",
+      "title": "graph-batch",
+      "description": "Combine up to 20 Graph requests into a single HTTP call. Body: { requests: [{ id: '1', method: 'GET'|'POST'|'PATCH'|'DELETE', url: '/me/messages?$top=5', headers?: {...}, body?: {...}, dependsOn?…"
+    },
+    {
+      "name": "get-drive-item",
+      "title": "get-drive-item",
+      "description": "All items contained in the drive. Read-only. Nullable. TIP: Gets metadata for a file or folder: name, size, lastModifiedDateTime, createdBy, webUrl, file (mimeType, hashes), folder (childCount)…",
+      "readOnly": true
+    },
+    {
+      "name": "move-rename-onedrive-item",
+      "title": "move-rename-onedrive-item",
+      "description": "Move or rename a OneDrive item. TIP: Move and/or rename a file or folder. To move, provide parentReference with the target folder's id. To rename, provide a new name. Both can be done in a single…"
+    },
+    {
+      "name": "delete-onedrive-file",
+      "title": "delete-onedrive-file",
+      "description": "Delete a OneDrive file."
+    },
+    {
+      "name": "list-folder-files",
+      "title": "list-folder-files",
+      "description": "Return a collection of DriveItems in the children relationship of a DriveItem. DriveItems with a non-null folder or package facet can have one or more child DriveItems.",
+      "readOnly": true
+    },
+    {
+      "name": "create-onedrive-folder",
+      "title": "create-onedrive-folder",
+      "description": "Create a OneDrive folder. TIP: Creates a new folder inside the specified drive item. Body must include name (string) and folder ({}) fields. Use @microsoft.graph.conflictBehavior to control behavior…"
+    },
+    {
+      "name": "upload-file-content",
+      "title": "upload-file-content",
+      "description": "The content stream, if the item represents a file. TIP: Body is a base64-encoded string of the file bytes; the server decodes it before PUT. Graph accepts up to 250MB here, but the whole string…"
+    },
+    {
+      "name": "copy-drive-item",
+      "title": "copy-drive-item",
+      "description": "Copy a drive item. TIP: Asynchronously copy a file or folder to a new location and/or name. Body: { parentReference: { driveId: '...', id: '...' }, name?: 'New Name.xlsx' }. Returns 202 Accepted with…"
+    },
+    {
+      "name": "create-drive-item-share-link",
+      "title": "create-drive-item-share-link",
+      "description": "Create a link to share a driveItem driveItem. The createLink action creates a new sharing link if the specified link type doesn't already exist for the calling application. If a sharing link of the…"
+    },
+    {
+      "name": "create-upload-session",
+      "title": "create-upload-session",
+      "description": "Create an upload session. TIP: For large file uploads (up to 250 GB; no minimum, unlike the Outlook attachment session). Returns a pre-authenticated uploadUrl; the caller PUTs the bytes there itself…"
+    },
+    {
+      "name": "get-drive-delta",
+      "title": "get-drive-delta",
+      "description": "Track changes in a driveItem and its children over time. Your app begins by calling delta without any parameters. The service starts enumerating the drive's hierarchy, returning pages of items and…",
+      "readOnly": true
+    },
+    {
+      "name": "share-drive-item",
+      "title": "share-drive-item",
+      "description": "Send a sharing invitation for a driveItem. A sharing invitation provides permissions to the recipients and, optionally, sends them an email to notify them that the item was shared. TIP: Shares a file…"
+    },
+    {
+      "name": "list-drive-item-permissions",
+      "title": "list-drive-item-permissions",
+      "description": "The set of permissions for the item. Read-only. Nullable. TIP: Lists sharing permissions (sharing links, direct access, inherited) on a file or folder. A non-owner only sees the permissions that…",
+      "readOnly": true
+    },
+    {
+      "name": "delete-drive-item-permission",
+      "title": "delete-drive-item-permission",
+      "description": "Delete a drive item permission. TIP: Removes a specific permission from a file or folder. Only permissions that are not inherited can be deleted. Use list-drive-item-permissions first to find the…"
+    },
+    {
+      "name": "create-drive-item-preview",
+      "title": "create-drive-item-preview",
+      "description": "Create a drive item preview. TIP: Generate a short-lived embeddable preview URL for a file (Office docs, PDFs, images). Body: { page?: number | string, zoom?: number, viewer?: 'onedrive' | 'office'…"
+    },
+    {
+      "name": "list-drive-item-thumbnails",
+      "title": "list-drive-item-thumbnails",
+      "description": "Collection of thumbnailSet objects associated with the item. For more information, see getting thumbnails. Read-only. Nullable. TIP: Lists thumbnail sets for a file. Each set contains small (96px)…",
+      "readOnly": true
+    },
+    {
+      "name": "list-drive-item-versions",
+      "title": "list-drive-item-versions",
+      "description": "The list of previous versions of the item. For more info, see getting previous versions. Read-only. Nullable. TIP: Lists versions of a file, newest first; the first is the current version. $orderby…",
+      "readOnly": true
+    },
+    {
+      "name": "list-excel-tables",
+      "title": "list-excel-tables",
+      "description": "Represents a collection of tables associated with the workbook. Read-only. TIP: Lists all named tables in a workbook. Each table has id, name, showHeaders, showTotals, columns, and style. Use the…",
+      "readOnly": true
+    },
+    {
+      "name": "get-excel-table",
+      "title": "get-excel-table",
+      "description": "Represents a collection of tables associated with the workbook. Read-only. TIP: Gets a specific table by name or ID. Returns table properties including columns, showHeaders, showTotals, and style.",
+      "readOnly": true
+    },
+    {
+      "name": "list-excel-table-rows",
+      "title": "list-excel-table-rows",
+      "description": "The list of all the rows in the table. Read-only. TIP: Lists all rows in a table. Each row has index and values (array of cell values). Use $top and $skip for pagination on large tables.",
+      "readOnly": true
+    },
+    {
+      "name": "add-excel-table-rows",
+      "title": "add-excel-table-rows",
+      "description": "Add Excel table rows. TIP: Adds rows to a table. Body: { values: [['col1val', 'col2val', 'col3val'], ['row2col1', 'row2col2', 'row2col3']] }. Each inner array is one row. Values must match the number…"
+    },
+    {
+      "name": "update-excel-table-row",
+      "title": "update-excel-table-row",
+      "description": "Update an Excel table row. TIP: Update a single row in a formal Excel table by zero-based row index. Body: { values: [[...]] } with one inner array matching the column count."
+    },
+    {
+      "name": "delete-excel-table-row",
+      "title": "delete-excel-table-row",
+      "description": "Delete an Excel table row. TIP: Delete a single row from a formal Excel table by zero-based row index."
+    },
+    {
+      "name": "list-excel-worksheets",
+      "title": "list-excel-worksheets",
+      "description": "Represents a collection of worksheets associated with the workbook. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "create-excel-chart",
+      "title": "create-excel-chart",
+      "description": "Creates a new chart."
+    },
+    {
+      "name": "sort-excel-range",
+      "title": "sort-excel-range",
+      "description": "Sort an Excel range."
+    },
+    {
+      "name": "get-excel-range",
+      "title": "get-excel-range",
+      "description": "Get an Excel range.",
+      "readOnly": true
+    },
+    {
+      "name": "update-excel-range",
+      "title": "update-excel-range",
+      "description": "Update an Excel range. TIP: Set cell values, formulas, or number format on any range — does NOT require the worksheet to be a formal Excel table. Body: { values: [['v1','v2','v3']] } for a single…"
+    },
+    {
+      "name": "clear-excel-range",
+      "title": "clear-excel-range",
+      "description": "Clear an Excel range. TIP: Clear cell contents and/or formatting on the given range. Body: { applyTo: 'All' | 'Formats' | 'Contents' }. 'Contents' wipes values but keeps formatting; 'Formats' resets…"
+    },
+    {
+      "name": "delete-excel-range",
+      "title": "delete-excel-range",
+      "description": "Delete an Excel range. TIP: Delete cells at the given range, shifting remaining content. Body: { shift: 'Up' } or { shift: 'Left' }. Use 'Up' to delete entire rows."
+    },
+    {
+      "name": "get-excel-range-format",
+      "title": "get-excel-range-format",
+      "description": "Returns a format object, encapsulating the range's font, fill, borders, alignment, and other properties. Read-only. TIP: Reads a range's format: alignment, wrapText, columnWidth, rowHeight. Font…",
+      "readOnly": true
+    },
+    {
+      "name": "format-excel-range",
+      "title": "format-excel-range",
+      "description": "Format an Excel range. TIP: Apply rangeFormat properties to a specific range. Required path param 'address' (e.g. 'A1:E5' or 'Sheet1!A1:E5'). Body: { horizontalAlignment, verticalAlignment, wrapText…"
+    },
+    {
+      "name": "format-excel-range-border",
+      "title": "format-excel-range-border",
+      "description": "Format an Excel range border. TIP: Sets one border side. The {sideIndex} path param selects which side: EdgeTop, EdgeBottom, EdgeLeft, EdgeRight, InsideVertical, InsideHorizontal, DiagonalDown, or…"
+    },
+    {
+      "name": "format-excel-range-fill",
+      "title": "format-excel-range-fill",
+      "description": "Format an Excel range fill. TIP: Set the background fill color of a range's cells."
+    },
+    {
+      "name": "format-excel-range-font",
+      "title": "format-excel-range-font",
+      "description": "Format an Excel range font. TIP: Set font formatting on a range: bold, italic, underline, size, color, and font name."
+    },
+    {
+      "name": "insert-excel-range",
+      "title": "insert-excel-range",
+      "description": "Insert an Excel range. TIP: Insert blank cells at the given range, shifting existing content. Body: { shift: 'Down' } or { shift: 'Right' }. Use 'Down' to insert blank rows above existing data."
+    },
+    {
+      "name": "merge-excel-range",
+      "title": "merge-excel-range",
+      "description": "Merge an Excel range. TIP: Merge the cells in the given range into a single cell. Body: { across: false } merges the entire range into one cell; { across: true } merges each row separately. Useful…"
+    },
+    {
+      "name": "unmerge-excel-range",
+      "title": "unmerge-excel-range",
+      "description": "Unmerge an Excel range. TIP: Unmerge any merged cells within the given range back into individual cells. No request body. Inverse of merge-excel-range."
+    },
+    {
+      "name": "create-excel-table",
+      "title": "create-excel-table",
+      "description": "Create a new table. The range source address determines the worksheet under which the table will be added. If the table can't be added (for example, because the address is invalid, or the table would…"
+    },
+    {
+      "name": "get-excel-used-range",
+      "title": "get-excel-used-range",
+      "description": "Get an Excel used range. TIP: Get the smallest range that encompasses any cells with values or formatting on the worksheet. Returns address, values, formulas, numberFormat, rowCount, columnCount. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "get-drive-root-item",
+      "title": "get-drive-root-item",
+      "description": "The root folder of the drive. Read-only.",
+      "readOnly": true
+    },
+    {
+      "name": "search-onedrive-files",
+      "title": "search-onedrive-files",
+      "description": "Search the hierarchy of items for items matching a query. You can search within a folder hierarchy, a whole drive, or files shared with the current user. TIP: Searches for files in a drive by name or…",
+      "readOnly": true
+    },
+    {
+      "name": "list-group-planner-plans",
+      "title": "list-group-planner-plans",
+      "description": "Retrieve a list of plannerPlan objects owned by a group object. TIP: Lists the plans owned by a Microsoft 365 group. For a team, the group id is the team id.",
+      "readOnly": true
+    },
+    {
+      "name": "get-current-user",
+      "title": "get-current-user",
+      "description": "Retrieve the properties and relationships of user object. This operation returns by default only a subset of the more commonly used properties for each user. These default properties are noted in the…",
+      "readOnly": true
+    },
+    {
+      "name": "list-my-calendar-permissions",
+      "title": "list-my-calendar-permissions",
+      "description": "The permissions of the users with whom the calendar is shared. TIP: Lists share recipients and delegates on the user's primary calendar. Returns calendarPermission objects with id, role ('none' |…",
+      "readOnly": true
+    },
+    {
+      "name": "create-my-calendar-permission",
+      "title": "create-my-calendar-permission",
+      "description": "Create a calendarPermission resource to specify the identity and role of the user with whom the specified calendar is being shared or delegated. TIP: Shares the user's primary calendar with another…"
+    },
+    {
+      "name": "update-my-calendar-permission",
+      "title": "update-my-calendar-permission",
+      "description": "Update my calendar permission. TIP: Changes the role (permission level) granted to an existing share recipient or delegate. Body: { role: 'read' | 'write' | 'delegateWithoutPrivateEventAccess' |…"
+    },
+    {
+      "name": "delete-my-calendar-permission",
+      "title": "delete-my-calendar-permission",
+      "description": "Delete my calendar permission. TIP: Revokes a calendar share or delegate access. Get the permission id via list-my-calendar-permissions. Permissions where isRemovable=false (e.g. the implicit 'My…"
+    },
+    {
+      "name": "list-calendars",
+      "title": "list-calendars",
+      "description": "Get all the user's calendars (/calendars navigation property), get the calendars from the default calendar group or from a specific calendar group.",
+      "readOnly": true
+    },
+    {
+      "name": "create-calendar",
+      "title": "create-calendar",
+      "description": "Create a new calendar for a user. TIP: Creates a new personal calendar. Body: { name: 'My Calendar', color: 'auto' }. Available colors: auto, lightBlue, lightGreen, lightOrange, lightGray…"
+    },
+    {
+      "name": "update-calendar",
+      "title": "update-calendar",
+      "description": "Update a calendar. TIP: Updates a calendar's properties. Body: { name: 'New Name', color: 'lightBlue' }. Cannot update the default calendar's name."
+    },
+    {
+      "name": "delete-calendar",
+      "title": "delete-calendar",
+      "description": "Delete a calendar other than the default calendar. TIP: Deletes a calendar and all its events. The default calendar cannot be deleted. This action cannot be undone."
+    },
+    {
+      "name": "get-specific-calendar-view",
+      "title": "get-specific-calendar-view",
+      "description": "List the occurrences, exceptions, and single instances of events over a time range, from one of the signed-in user's calendars addressed by calendar ID. TIP: Returns expanded recurring event…",
+      "readOnly": true
+    },
+    {
+      "name": "list-specific-calendar-events",
+      "title": "list-specific-calendar-events",
+      "description": "List events from one of the signed-in user's calendars, addressed by calendar ID. TIP: WARNING: Does NOT expand recurring events — only returns seriesMaster. Use get-specific-calendar-view instead.",
+      "readOnly": true
+    },
+    {
+      "name": "create-specific-calendar-event",
+      "title": "create-specific-calendar-event",
+      "description": "Create a calendar event on a specific calendar. Requires calendarId (the target calendar's ID). Times use nested {dateTime, timeZone} objects — do NOT use startDateTime/startTimeZone. UTC is simplest…"
+    },
+    {
+      "name": "get-specific-calendar-event",
+      "title": "get-specific-calendar-event",
+      "description": "Get a single event from one of the signed-in user's calendars, addressed by calendar ID and event ID. Any calendar can be addressed this way, including the default one.",
+      "readOnly": true
+    },
+    {
+      "name": "update-specific-calendar-event",
+      "title": "update-specific-calendar-event",
+      "description": "Update a specific calendar event. Requires calendarId (from list-calendars) and eventId (from list-specific-calendar-events or get-specific-calendar-view for that same calendar). Times use nested…"
+    },
+    {
+      "name": "delete-specific-calendar-event",
+      "title": "delete-specific-calendar-event",
+      "description": "Delete a specific calendar event. Requires calendarId (the target calendar's ID) and eventId (the event's own ID). TIP: Deleting a seriesMaster deletes ALL occurrences. To cancel a single occurrence…"
+    },
+    {
+      "name": "list-calendar-event-instances",
+      "title": "list-calendar-event-instances",
+      "description": "The occurrences of a recurring series, if the event is a series master. This property includes occurrences that are part of the recurrence pattern, and exceptions modified, but doesn't include…",
+      "readOnly": true
+    },
+    {
+      "name": "get-calendar-view",
+      "title": "get-calendar-view",
+      "description": "List the occurrences, exceptions, and single instances of events over a time range, from the signed-in user's own default calendar only. TIP: Returns expanded recurring event instances (not just…",
+      "readOnly": true
+    },
+    {
+      "name": "list-calendar-view-delta",
+      "title": "list-calendar-view-delta",
+      "description": "Get a set of event resources that have been added, deleted, or updated in a calendarView (a range of events defined by start and end dates) of the user's primary calendar. Typically, synchronizing…",
+      "readOnly": true
+    },
+    {
+      "name": "list-contact-folders",
+      "title": "list-contact-folders",
+      "description": "Get the contact folder collection in the default Contacts folder of the signed-in user. TIP: Lists the user's Outlook contact folders (the named buckets that organize contacts). Always includes the…",
+      "readOnly": true
+    },
+    {
+      "name": "create-contact-folder",
+      "title": "create-contact-folder",
+      "description": "Create a new contactFolder under the user's default contacts folder. You can also create a new contactfolder as a child of any specified contact folder. TIP: Creates a new contact folder under the…"
+    },
+    {
+      "name": "update-contact-folder",
+      "title": "update-contact-folder",
+      "description": "Update the properties of contactfolder object. TIP: Updates a contact folder. Body: { displayName?: 'New name', parentFolderId?: ' ' } — both displayName (rename) and parentFolderId (move) are…"
+    },
+    {
+      "name": "delete-contact-folder",
+      "title": "delete-contact-folder",
+      "description": "Delete contactFolder other than the default contactFolder. TIP: Deletes a contact folder. The default 'Contacts' folder cannot be deleted — Graph returns an error. The folder (and its contents)…"
+    },
+    {
+      "name": "list-contact-folder-child-folders",
+      "title": "list-contact-folder-child-folders",
+      "description": "Get a collection of child folders under the specified contact folder. TIP: Lists immediate sub-folders under a given contact folder. Returns id, displayName, parentFolderId. Use list-contact-folders…",
+      "readOnly": true
+    },
+    {
+      "name": "create-contact-child-folder",
+      "title": "create-contact-child-folder",
+      "description": "Create a new contactFolder as a child of a specified folder. You can also create a new contactFolder under the user's default contact folder. TIP: Creates a sub-folder under an existing contact…"
+    },
+    {
+      "name": "list-contact-folder-contacts",
+      "title": "list-contact-folder-contacts",
+      "description": "Get a contact collection from the default Contacts folder of the signed-in user (.../me/contacts), or from the specified contact folder. TIP: Lists contacts inside a specific folder. Pair with…",
+      "readOnly": true
+    },
+    {
+      "name": "create-contact-in-folder",
+      "title": "create-contact-in-folder",
+      "description": "Add a contact to the root Contacts folder or to the contacts endpoint of another contact folder. TIP: Creates a contact inside a specific folder (instead of the default Contacts folder). Body is a…"
+    },
+    {
+      "name": "list-outlook-contacts",
+      "title": "list-outlook-contacts",
+      "description": "Get a contact collection from the default contacts folder of the signed-in user. There are two scenarios where an app can get contacts in another user's contact folder: TIP: To match an exact email…",
+      "readOnly": true
+    },
+    {
+      "name": "create-outlook-contact",
+      "title": "create-outlook-contact",
+      "description": "Add a contact to the root Contacts folder or to the contacts endpoint of another contact folder."
+    },
+    {
+      "name": "get-outlook-contact",
+      "title": "get-outlook-contact",
+      "description": "Retrieve the properties and relationships of a contact object. There are two scenarios where an app can get a contact in another user's contact folder:",
+      "readOnly": true
+    },
+    {
+      "name": "update-outlook-contact",
+      "title": "update-outlook-contact",
+      "description": "Update the properties of a contact object. TIP: emailAddresses array is replaced entirely — include all addresses, not just new ones."
+    },
+    {
+      "name": "delete-outlook-contact",
+      "title": "delete-outlook-contact",
+      "description": "Delete a contact."
+    },
+    {
+      "name": "list-drives",
+      "title": "list-drives",
+      "description": "Retrieve the list of Drive resources available for a target User, Group, or Site.",
+      "readOnly": true
+    },
+    {
+      "name": "list-calendar-events",
+      "title": "list-calendar-events",
+      "description": "Get a list of event objects in the user's mailbox. The list contains single instance meetings and series masters. To get expanded event instances, you can get the calendar view, or get the instances…",
+      "readOnly": true
+    },
+    {
+      "name": "create-calendar-event",
+      "title": "create-calendar-event",
+      "description": "Create (schedule) a new calendar event — a meeting or appointment — on the user's calendar. Times use nested objects, not flat fields: start: {dateTime, timeZone}, end: {dateTime, timeZone}. Do NOT…"
+    },
+    {
+      "name": "get-calendar-event",
+      "title": "get-calendar-event",
+      "description": "Get the properties and relationships of the specified event object. Currently, this operation returns event bodies in only HTML format. There are two scenarios where an app can get an event in…",
+      "readOnly": true
+    },
+    {
+      "name": "update-calendar-event",
+      "title": "update-calendar-event",
+      "description": "Update an event on the default calendar. Requires eventId (the event's ID from get-calendar-view or list-calendar-events). Times use nested {dateTime, timeZone} objects. UTC is simplest for one-off…"
+    },
+    {
+      "name": "delete-calendar-event",
+      "title": "delete-calendar-event",
+      "description": "Removes the specified event from the containing calendar. If the event is a meeting, deleting the event on the organizer's calendar sends a cancellation message to the meeting attendees. TIP…"
+    },
+    {
+      "name": "accept-calendar-event",
+      "title": "accept-calendar-event",
+      "description": "Accept the specified event in a user calendar. TIP: Accepts a meeting invitation. Optional body: { sendResponse: true, comment: 'I will attend.' }. Set sendResponse to false to accept silently…"
+    },
+    {
+      "name": "add-calendar-event-attachment",
+      "title": "add-calendar-event-attachment",
+      "description": "Use this API to add an attachment to an existing event. This operation limits the size of the attachment you can add to under 3 MB. If an organizer adds an attachment to a meeting event, the…"
+    },
+    {
+      "name": "create-calendar-event-attachment-upload-session",
+      "title": "create-calendar-event-attachment-upload-session",
+      "description": "Create an upload session that allows an app to iteratively upload ranges of a file, so as to attach the file to the specified Outlook item. The item can be a message or event. Use this approach to…"
+    },
+    {
+      "name": "cancel-calendar-event",
+      "title": "cancel-calendar-event",
+      "description": "This action allows the organizer of a meeting to send a cancellation message and cancel the event. The action moves the event to the Deleted Items folder. The organizer can also cancel an occurrence…"
+    },
+    {
+      "name": "decline-calendar-event",
+      "title": "decline-calendar-event",
+      "description": "Decline invitation to the specified event in a user calendar. If the event allows proposals for new times, on declining the event, an invitee can choose to suggest an alternative time by including…"
+    },
+    {
+      "name": "dismiss-calendar-event-reminder",
+      "title": "dismiss-calendar-event-reminder",
+      "description": "Dismiss a reminder that has been triggered for an event in a user calendar. TIP: Dismisses a triggered event reminder so it won't re-fire. No request body required. Pair with list-calendar-events or…"
+    },
+    {
+      "name": "forward-calendar-event",
+      "title": "forward-calendar-event",
+      "description": "This action allows the organizer or attendee of a meeting event to forward the meeting request to a new recipient. If the meeting event is forwarded from an attendee's Microsoft 365 mailbox to…"
+    },
+    {
+      "name": "snooze-calendar-event-reminder",
+      "title": "snooze-calendar-event-reminder",
+      "description": "Postpone a reminder for an event in a user calendar until a new time. TIP: Postpones a triggered event reminder. Body: { NewReminderTime: { dateTime (ISO 8601), timeZone (IANA or Windows, e.g…"
+    },
+    {
+      "name": "tentatively-accept-calendar-event",
+      "title": "tentatively-accept-calendar-event",
+      "description": "Tentatively accept the specified event in a user calendar. If the event allows proposals for new times, on responding tentative to the event, an invitee can choose to suggest an alternative time by…"
+    },
+    {
+      "name": "list-calendar-events-delta",
+      "title": "list-calendar-events-delta",
+      "description": "Incremental sync of events in the signed-in user's mailbox, not a calendarView. startDateTime sets the earliest event start to include; a new sync without it returns every event. Each event has only…",
+      "readOnly": true
+    },
+    {
+      "name": "get-mail-tips",
+      "title": "get-mail-tips",
+      "description": "Get the MailTips of one or more recipients as available to the signed-in user. Note that by making a POST call to the getMailTips action, you can request specific types of MailTips to be returned for…",
+      "readOnly": true
+    },
+    {
+      "name": "list-focused-inbox-overrides",
+      "title": "list-focused-inbox-overrides",
+      "description": "Get the overrides that a user has set up to always classify messages from certain senders in specific ways. Each override corresponds to an SMTP address of a sender. Initially, a user doesn't have…",
+      "readOnly": true
+    },
+    {
+      "name": "create-focused-inbox-override",
+      "title": "create-focused-inbox-override",
+      "description": "Create an override for a sender identified by an SMTP address. Future messages from that SMTP address will be consistently classified as specified in the override. Note TIP: Creates a Focused Inbox…"
+    },
+    {
+      "name": "update-focused-inbox-override",
+      "title": "update-focused-inbox-override",
+      "description": "Change the classifyAs field of an override as specified. You cannot use PATCH to change any other fields in an inferenceClassificationOverride instance. If an override exists for a sender and the…"
+    },
+    {
+      "name": "delete-focused-inbox-override",
+      "title": "delete-focused-inbox-override",
+      "description": "Delete an override specified by its ID. TIP: Deletes a Focused Inbox override. Future messages from that sender revert to the Outlook ML classifier's default behavior. Use…"
+    },
+    {
+      "name": "get-mailbox-settings",
+      "title": "get-mailbox-settings",
+      "description": "Get the user's mailboxSettings. You can view all mailbox settings, or get specific settings. Users can set the following settings for their mailboxes through an Outlook client: Users can set their…",
+      "readOnly": true
+    },
+    {
+      "name": "update-mailbox-settings",
+      "title": "update-mailbox-settings",
+      "description": "Enable, configure, or disable one or more of the following settings as part of a user's mailboxSettings: When updating the preferred date or time format for a user, specify it in respectively, the…"
+    },
+    {
+      "name": "list-mail-folders",
+      "title": "list-mail-folders",
+      "description": "Get the mail folder collection directly under the root folder of the signed-in user. The returned collection includes any mail search folders directly under the root. By default, this operation…",
+      "readOnly": true
+    },
+    {
+      "name": "create-mail-folder",
+      "title": "create-mail-folder",
+      "description": "Use this API to create a new mail folder in the root folder of the user's mailbox. If you intend a new folder to be hidden, you must set the isHidden property to true on creation. TIP: Creates a…"
+    },
+    {
+      "name": "update-mail-folder",
+      "title": "update-mail-folder",
+      "description": "Update the properties of mailfolder object. TIP: Renames a mail folder by updating its displayName. Use list-mail-folders to find the folder ID."
+    },
+    {
+      "name": "delete-mail-folder",
+      "title": "delete-mail-folder",
+      "description": "Delete the specified mailFolder. The folder can be a mailSearchFolder. You can specify a mail folder by its folder ID, or by its well-known folder name, if one exists. TIP: Deletes a mail folder and…"
+    },
+    {
+      "name": "list-mail-child-folders",
+      "title": "list-mail-child-folders",
+      "description": "Get the folder collection under the specified folder. You can use the .../me/mailFolders shortcut to get the top-level folder collection and navigate to another folder. By default, this operation…",
+      "readOnly": true
+    },
+    {
+      "name": "create-mail-child-folder",
+      "title": "create-mail-child-folder",
+      "description": "Use this API to create a new child mailFolder. If you intend a new folder to be hidden, you must set the isHidden property to true on creation. TIP: Creates a subfolder inside an existing mail…"
+    },
+    {
+      "name": "list-mail-rules",
+      "title": "list-mail-rules",
+      "description": "Get all the messageRule objects defined for the user's inbox. TIP: Lists all message rules for a mail folder. Use the Inbox folder ID (get it from list-mail-folders) for inbox rules. Each rule has…",
+      "readOnly": true
+    },
+    {
+      "name": "create-mail-rule",
+      "title": "create-mail-rule",
+      "description": "Create a messageRule object by specifying a set of conditions and actions. Outlook carries out those actions if an incoming message in the user's Inbox meets the specified conditions. TIP: Creates a…"
+    },
+    {
+      "name": "update-mail-rule",
+      "title": "update-mail-rule",
+      "description": "Change writable properties on a messageRule object and save the changes. TIP: Updates an existing message rule. Use the Inbox folder ID (get it from list-mail-folders) for inbox rules. Send only the…"
+    },
+    {
+      "name": "delete-mail-rule",
+      "title": "delete-mail-rule",
+      "description": "Delete the specified messageRule object. TIP: Deletes a message rule permanently. Use the Inbox folder ID (get it from list-mail-folders) for inbox rules."
+    },
+    {
+      "name": "list-mail-folder-messages",
+      "title": "list-mail-folder-messages",
+      "description": "List, search, and filter the email messages in one mail folder of the signed-in user's own mailbox only. TIP: List read search Outlook emails within a specific mail folder. CRITICAL: When searching…",
+      "readOnly": true
+    },
+    {
+      "name": "list-mail-folder-messages-delta",
+      "title": "list-mail-folder-messages-delta",
+      "description": "Get a set of messages added, deleted, or updated in a specified folder. A delta function call for messages in a folder is similar to a GET request, except that by appropriately applying state tokens…",
+      "readOnly": true
+    },
+    {
+      "name": "list-mail-messages",
+      "title": "list-mail-messages",
+      "description": "List, search, and filter Outlook email messages in the signed-in user's mailbox across all folders. Returns message metadata (subject, from, receivedDateTime, isRead, hasAttachments) plus a body…",
+      "readOnly": true
+    },
+    {
+      "name": "create-draft-email",
+      "title": "create-draft-email",
+      "description": "Create a draft Outlook email message in the signed-in user's Drafts folder. Set subject, body, toRecipients, ccRecipients, and importance. The draft is saved, not sent — use send-mail to send a…"
+    },
+    {
+      "name": "get-mail-message",
+      "title": "get-mail-message",
+      "description": "Get a single Outlook email message by its message ID, including full subject, sender, recipients, body, and attachment flags. Use list-mail-messages first to obtain the message ID.",
+      "readOnly": true
+    },
+    {
+      "name": "update-mail-message",
+      "title": "update-mail-message",
+      "description": "Update an existing Outlook email message by its message ID — for example mark it read or unread (isRead), flag it (flag), change its categories, importance, or edit a draft's subject, body, or…"
+    },
+    {
+      "name": "get-mail-message-mime",
+      "title": "get-mail-message-mime",
+      "description": "Download the raw MIME source (RFC 5322 .eml content) of an Outlook email message by its message ID. Returns the complete original message including headers and encoded attachments. TIP: Download an…",
+      "readOnly": true
+    },
+    {
+      "name": "list-mail-attachments",
+      "title": "list-mail-attachments",
+      "description": "Retrieve a list of attachment objects. TIP: Lists attachments on a message: id, name, contentType, size, isInline. For document reading with --enable-attachment-urls in HTTP mode, prefer…",
+      "readOnly": true
+    },
+    {
+      "name": "add-mail-attachment",
+      "title": "add-mail-attachment",
+      "description": "Use this API to create a new Attachment. An attachment can be one of the following types: All these types of attachment resources are derived from the attachment resource. TIP: The only path for…"
+    },
+    {
+      "name": "delete-mail-attachment",
+      "title": "delete-mail-attachment",
+      "description": "Delete a mail attachment."
+    },
+    {
+      "name": "get-mail-attachment-content",
+      "title": "get-mail-attachment-content",
+      "description": "Download the raw bytes of a file attachment of an Outlook message in the signed-in user's mailbox, by message ID and attachment ID. TIP: Find the attachment id with list-mail-attachments first. With…",
+      "readOnly": true
+    },
+    {
+      "name": "create-mail-attachment-upload-session",
+      "title": "create-mail-attachment-upload-session",
+      "description": "Create an upload session that allows an app to iteratively upload ranges of a file, so as to attach the file to the specified Outlook item. The item can be a message or event. Use this approach to…"
+    },
+    {
+      "name": "copy-mail-message",
+      "title": "copy-mail-message",
+      "description": "Copy a message to a folder within the user's mailbox. TIP: Copies a message to another mail folder. Body: { DestinationId: ' ' }. Returns the newly created message (with a new id) in the destination…"
+    },
+    {
+      "name": "create-forward-draft",
+      "title": "create-forward-draft",
+      "description": "Create a forward draft. TIP: Create a forward draft (does not send). Useful when user wants to review before sending."
+    },
+    {
+      "name": "create-reply-draft",
+      "title": "create-reply-draft",
+      "description": "Create a draft to reply to the sender of a message in either JSON or MIME format. When using JSON format: - Specify either a comment or the body property of the message parameter. Specifying both…"
+    },
+    {
+      "name": "create-reply-all-draft",
+      "title": "create-reply-all-draft",
+      "description": "Create a draft to reply to the sender and all recipients of a message in either JSON or MIME format. When using JSON format: - Specify either a comment or the body property of the message parameter…"
+    },
+    {
+      "name": "forward-mail-message",
+      "title": "forward-mail-message",
+      "description": "Forward a message using either JSON or MIME format. When using JSON format, you can: - Specify either a comment or the body property of the message parameter. Specifying both will return an HTTP 400…"
+    },
+    {
+      "name": "move-mail-message",
+      "title": "move-mail-message",
+      "description": "Move a message to another folder within the specified user's mailbox. This creates a new copy of the message in the destination folder and removes the original message. TIP: destinationId accepts…"
+    },
+    {
+      "name": "reply-mail-message",
+      "title": "reply-mail-message",
+      "description": "Reply to the sender of a message using either JSON or MIME format. When using JSON format: Specify either a comment or the body property of the message parameter. Specifying both will return an HTTP…"
+    },
+    {
+      "name": "reply-all-mail-message",
+      "title": "reply-all-mail-message",
+      "description": "Reply to all recipients of a message using either JSON or MIME format. When using JSON format: - Specify either a comment or the body property of the message parameter. Specifying both will return an…"
+    },
+    {
+      "name": "send-draft-message",
+      "title": "send-draft-message",
+      "description": "Send an existing draft message. The draft message can be a new message draft, reply draft, reply-all draft, or a forward draft. This method saves the message in the Sent Items folder. Alternatively…"
+    },
+    {
+      "name": "list-onenote-notebooks",
+      "title": "list-onenote-notebooks",
+      "description": "Retrieve a list of notebook objects.",
+      "readOnly": true
+    },
+    {
+      "name": "create-onenote-notebook",
+      "title": "create-onenote-notebook",
+      "description": "Create a new OneNote notebook. TIP: Creates a new OneNote notebook. Body: { displayName: 'Notebook Name' }. The name must be unique across the user's notebooks."
+    },
+    {
+      "name": "list-onenote-notebook-sections",
+      "title": "list-onenote-notebook-sections",
+      "description": "Retrieve a list of onenoteSection objects from the specified notebook.",
+      "readOnly": true
+    },
+    {
+      "name": "create-onenote-section",
+      "title": "create-onenote-section",
+      "description": "Create a new onenoteSection in the specified notebook. TIP: Creates a new section in a notebook. Body: { displayName: 'Section Name' }."
+    },
+    {
+      "name": "list-onenote-pages",
+      "title": "list-onenote-pages",
+      "description": "Retrieve a list of page objects. TIP: Lists all OneNote pages across every notebook and section the user has access to — transverse alternative to walking notebooks → sections → pages. Default…",
+      "readOnly": true
+    },
+    {
+      "name": "create-onenote-page",
+      "title": "create-onenote-page",
+      "description": "Create a new OneNote page in the default section of the default notebook. To create a page in a different section in the default notebook, you can use the sectionName query parameter. Example…"
+    },
+    {
+      "name": "delete-onenote-page",
+      "title": "delete-onenote-page",
+      "description": "Delete a OneNote page. TIP: Deletes a OneNote page permanently. This cannot be undone."
+    },
+    {
+      "name": "get-onenote-page-content",
+      "title": "get-onenote-page-content",
+      "description": "The page's HTML content.",
+      "readOnly": true
+    },
+    {
+      "name": "update-onenote-page-content",
+      "title": "update-onenote-page-content",
+      "description": "Update OneNote page content."
+    },
+    {
+      "name": "list-onenote-section-groups",
+      "title": "list-onenote-section-groups",
+      "description": "Retrieve a list of sectionGroup objects. TIP: Lists all OneNote section groups (subfolders inside notebooks that contain their own sections and nested section groups) for the user. A section group is…",
+      "readOnly": true
+    },
+    {
+      "name": "list-all-onenote-sections",
+      "title": "list-all-onenote-sections",
+      "description": "Retrieve a list of onenoteSection objects. TIP: Lists all sections across all notebooks. Use list-onenote-notebook-sections to list sections within a specific notebook instead.",
+      "readOnly": true
+    },
+    {
+      "name": "list-onenote-section-pages",
+      "title": "list-onenote-section-pages",
+      "description": "Retrieve a list of page objects from the specified section.",
+      "readOnly": true
+    },
+    {
+      "name": "create-onenote-section-page",
+      "title": "create-onenote-section-page",
+      "description": "Create a new page in the specified section. TIP: Body must be a full HTML document (with ... ... ). Partial HTML fails silently."
+    },
+    {
+      "name": "list-outlook-categories",
+      "title": "list-outlook-categories",
+      "description": "Get all the categories that have been defined for a user. TIP: Lists the user's Outlook categories (colored labels) used to tag messages, events, contacts, and tasks. Each category has displayName…",
+      "readOnly": true
+    },
+    {
+      "name": "create-outlook-category",
+      "title": "create-outlook-category",
+      "description": "Create an outlookCategory object in the user's master list of categories. TIP: Creates a new Outlook category. Body: { displayName (unique), color (one of: none, preset0 … preset24 — maps to red…"
+    },
+    {
+      "name": "list-supported-languages",
+      "title": "list-supported-languages",
+      "description": "Get the list of locales and languages that are supported for the user, as configured on the user's mailbox server. When setting up an Outlook client, the user selects the preferred language from this…",
+      "readOnly": true
+    },
+    {
+      "name": "list-supported-time-zones",
+      "title": "list-supported-time-zones",
+      "description": "Get the list of time zones that are supported for the user, as configured on the user's mailbox server. You can explicitly specify to have time zones returned in the Windows time zone format or…",
+      "readOnly": true
+    },
+    {
+      "name": "upload-my-profile-photo",
+      "title": "upload-my-profile-photo",
+      "description": "Update the photo for the specified contact, group, team, or user in a tenant. The size of the photo you can update to is limited to 4 MB. You can use either PATCH or PUT for this operation. TIP…"
+    },
+    {
+      "name": "list-planner-tasks",
+      "title": "list-planner-tasks",
+      "description": "Retrieve a list of plannertask objects assigned to a User. TIP: Priority is 0-10 (lower = higher priority); Planner's own UI presets are 1=Urgent, 3=Important, 5=Medium, 9=Low.",
+      "readOnly": true
+    },
+    {
+      "name": "send-mail",
+      "title": "send-mail",
+      "description": "Send the message specified in the request body using either JSON or MIME format. When using JSON format, you can include a file attachment in the same sendMail action call. When using MIME format…"
+    },
+    {
+      "name": "list-todo-task-lists",
+      "title": "list-todo-task-lists",
+      "description": "Get a list of the todoTaskList objects and their properties. TIP: If it returns only 'Flagged Emails', use list-todo-task-lists-delta instead.",
+      "readOnly": true
+    },
+    {
+      "name": "create-todo-task-list",
+      "title": "create-todo-task-list",
+      "description": "Create a new lists object. TIP: Creates a new Microsoft To Do task list (the named buckets shown in the To Do app sidebar). Body: { displayName: 'My new list' }. Returns the created todoTaskList with…"
+    },
+    {
+      "name": "update-todo-task-list",
+      "title": "update-todo-task-list",
+      "description": "Update the properties of a todoTaskList object. TIP: Renames a Microsoft To Do task list. Body: { displayName: 'New name' }. Only displayName is writable. Built-in lists (Flagged emails, the default…"
+    },
+    {
+      "name": "delete-todo-task-list",
+      "title": "delete-todo-task-list",
+      "description": "Deletes a todoTaskList object. TIP: Deletes a Microsoft To Do task list. Built-in lists (Flagged emails, the default Tasks list) cannot be deleted — the API returns an error for those. Get list ids…"
+    },
+    {
+      "name": "list-todo-tasks",
+      "title": "list-todo-tasks",
+      "description": "Get the todoTask resources from the tasks navigation property of a specified todoTaskList. TIP: Lists tasks in a To Do list. Requires todoTaskList-id — use list-todo-task-lists to find it. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "create-todo-task",
+      "title": "create-todo-task",
+      "description": "Create a new task object in a specified todoTaskList. TIP: Creates a new task in a Microsoft To Do list. Body: { title: \"...\" }; optional dueDateTime, reminderDateTime, importance, body (notes)…"
+    },
+    {
+      "name": "get-todo-task",
+      "title": "get-todo-task",
+      "description": "Read the properties and relationships of a todoTask object. TIP: Returns a single To Do task. Use $expand=linkedResources to include linked email/resource. Returns body content (HTML format)…",
+      "readOnly": true
+    },
+    {
+      "name": "update-todo-task",
+      "title": "update-todo-task",
+      "description": "Update the properties of a todoTask object. TIP: Updates a Microsoft To Do task. Use this to mark a to-do item complete or done (body: { status: \"completed\" }), reopen it (status: \"notStarted\")…"
+    },
+    {
+      "name": "delete-todo-task",
+      "title": "delete-todo-task",
+      "description": "Delete a todoTask object."
+    },
+    {
+      "name": "list-todo-checklist-items",
+      "title": "list-todo-checklist-items",
+      "description": "Get the checklistItem resources associated to a todoTask from the checklistItems navigation property. TIP: Lists the steps (checklist items) of a To Do task. Each item has id, displayName, isChecked…",
+      "readOnly": true
+    },
+    {
+      "name": "create-todo-checklist-item",
+      "title": "create-todo-checklist-item",
+      "description": "Create a new checklistItem object. TIP: Adds a step (checklist item) to an existing To Do task. Body: { displayName: \"...\" }; optional isChecked (defaults to false). Returns the new item with its id…"
+    },
+    {
+      "name": "update-todo-checklist-item",
+      "title": "update-todo-checklist-item",
+      "description": "Update the properties of a checklistItem object. TIP: Updates a step (checklist item) of a To Do task. Use this to check a step off (body: { isChecked: true }), uncheck it (isChecked: false), or…"
+    },
+    {
+      "name": "delete-todo-checklist-item",
+      "title": "delete-todo-checklist-item",
+      "description": "Delete a checklistItem object. TIP: Deletes a step (checklist item) from a To Do task. This cannot be undone. Requires checklistItemId from list-todo-checklist-items."
+    },
+    {
+      "name": "list-todo-linked-resources",
+      "title": "list-todo-linked-resources",
+      "description": "Get information of one or more items in a partner application, based on which a specified task was created. The information is represented in a linkedResource object for each item. It includes an…",
+      "readOnly": true
+    },
+    {
+      "name": "create-todo-linked-resource",
+      "title": "create-todo-linked-resource",
+      "description": "Create a linkedResource object to associate a specified task with an item in a partner application. For example, you can associate a task with an email item in Outlook that spurred the task, and you…"
+    },
+    {
+      "name": "delete-todo-linked-resource",
+      "title": "delete-todo-linked-resource",
+      "description": "Delete a linkedResource object. TIP: Removes a linked resource from a To Do task."
+    },
+    {
+      "name": "list-todo-task-lists-delta",
+      "title": "list-todo-task-lists-delta",
+      "description": "Get a set of todoTaskList resources that have been added, deleted, or removed in Microsoft To Do. A delta function call for todoTaskList is similar to a GET request, except that by appropriately…",
+      "readOnly": true
+    },
+    {
+      "name": "create-planner-bucket",
+      "title": "create-planner-bucket",
+      "description": "Create a new plannerBucket object."
+    },
+    {
+      "name": "get-planner-bucket",
+      "title": "get-planner-bucket",
+      "description": "Retrieve the properties and relationships of a plannerBucket object. TIP: Response includes @odata.etag — required as If-Match for update-planner-bucket and delete-planner-bucket. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "update-planner-bucket",
+      "title": "update-planner-bucket",
+      "description": "Update the properties of plannerbucket object. TIP: CRITICAL: Requires If-Match header with ETag from get-planner-bucket (use includeHeaders=true)."
+    },
+    {
+      "name": "delete-planner-bucket",
+      "title": "delete-planner-bucket",
+      "description": "Delete plannerBucket. TIP: CRITICAL: Requires If-Match header with ETag from get-planner-bucket (use includeHeaders=true)."
+    },
+    {
+      "name": "create-planner-plan",
+      "title": "create-planner-plan",
+      "description": "Create a new plannerPlan object. TIP: Body: {\"container\": {\"url\": \"https://graph.microsoft.com/v1.0/groups/{group-id}\"}, \"title\": \"...\"}. For a team, the group id is the team id. The signed-in user…"
+    },
+    {
+      "name": "get-planner-plan",
+      "title": "get-planner-plan",
+      "description": "Retrieve the properties and relationships of a plannerplan object.",
+      "readOnly": true
+    },
+    {
+      "name": "update-planner-plan",
+      "title": "update-planner-plan",
+      "description": "Update the properties of a plannerPlan object. TIP: CRITICAL: Requires If-Match header with ETag from get-planner-plan (use includeHeaders=true)."
+    },
+    {
+      "name": "list-plan-buckets",
+      "title": "list-plan-buckets",
+      "description": "Retrieve a list of plannerBucket objects contained by a plannerPlan object.",
+      "readOnly": true
+    },
+    {
+      "name": "list-plan-tasks",
+      "title": "list-plan-tasks",
+      "description": "Retrieve a list of plannerTask objects associated with a plannerPlan object. TIP: Priority is 0-10 (lower = higher priority); Planner's own UI presets are 1=Urgent, 3=Important, 5=Medium, 9=Low.",
+      "readOnly": true
+    },
+    {
+      "name": "create-planner-task",
+      "title": "create-planner-task",
+      "description": "Create a new plannerTask."
+    },
+    {
+      "name": "get-planner-task",
+      "title": "get-planner-task",
+      "description": "Retrieve the properties and relationships of plannerTask object. TIP: Response includes @odata.etag — save it, required as If-Match header for update-planner-task. Use includeHeaders=true to capture…",
+      "readOnly": true
+    },
+    {
+      "name": "update-planner-task",
+      "title": "update-planner-task",
+      "description": "Update the properties of plannerTask object. TIP: CRITICAL: Requires If-Match header with the task's @odata.etag value, otherwise returns 412 Precondition Failed. Get the ETag from get-planner-task…"
+    },
+    {
+      "name": "get-planner-task-details",
+      "title": "get-planner-task-details",
+      "description": "Retrieve the properties and relationships of a plannerTaskDetails object. TIP: Response includes @odata.etag — required for update-planner-task-details. Use includeHeaders=true.",
+      "readOnly": true
+    },
+    {
+      "name": "update-planner-task-details",
+      "title": "update-planner-task-details",
+      "description": "Update the properties of plannerTaskDetails object. TIP: CRITICAL: Requires If-Match header with ETag from get-planner-task-details (use includeHeaders=true). Checklist items use GUID keys…"
+    },
+    {
+      "name": "list-subscriptions",
+      "title": "list-subscriptions",
+      "description": "Retrieve the properties and relationships of webhook subscriptions, based on the app ID, the user, and the user's role with a tenant. The content of the response depends on the context in which the…",
+      "readOnly": true
+    },
+    {
+      "name": "create-subscription",
+      "title": "create-subscription",
+      "description": "Subscribes a listener application to receive change notifications when the requested type of changes occur to the specified resource in Microsoft Graph. To identify the resources for which you can…"
+    },
+    {
+      "name": "get-subscription",
+      "title": "get-subscription",
+      "description": "Retrieve the properties and relationships of a subscription. See the table in the Permissions section for the list of resources that support subscribing to change notifications. TIP: Gets a specific…",
+      "readOnly": true
+    },
+    {
+      "name": "update-subscription",
+      "title": "update-subscription",
+      "description": "Renew a subscription by extending its expiry time. The table in the Permissions section lists the resources that support subscribing to change notifications. Subscriptions expire after a length of…"
+    },
+    {
+      "name": "delete-subscription",
+      "title": "delete-subscription",
+      "description": "Delete a subscription. For the list of resources that support subscribing to change notifications, see the table in the Permissions section. TIP: Deletes a webhook subscription. No further change…"
+    },
+    {
+      "name": "reauthorize-subscription",
+      "title": "reauthorize-subscription",
+      "description": "Reauthorize a subscription when you receive a reauthorizationRequired challenge. TIP: Reauthorizes a subscription after receiving a 'reauthorizationRequired' lifecycle notification from Microsoft…"
+    },
+    {
+      "name": "get-my-profile",
+      "title": "get-my-profile",
+      "description": "[beta] Retrieve the properties and relationships of a profile object for a given user. The profile resource exposes various rich properties that are descriptive of the user as relationships, for…",
+      "readOnly": true
+    },
+    {
+      "name": "list-planner-task-messages",
+      "title": "list-planner-task-messages",
+      "description": "[beta] Retrieve a list of plannerTaskChatMessage objects associated with a plannerTask. TIP: Lists messages in a Planner task's chat — the modern Planner 'task chat', distinct from the legacy…",
+      "readOnly": true
+    },
+    {
+      "name": "create-planner-task-message",
+      "title": "create-planner-task-message",
+      "description": "[beta] Create a new plannerTaskChatMessage on a plannerTask. TIP: Posts a message to a Planner task's chat (the modern 'task chat', not the legacy conversationThreadId comment). Task chat is…"
+    },
+    {
+      "name": "delete-planner-task-message",
+      "title": "delete-planner-task-message",
+      "description": "[beta] Delete a plannerTaskChatMessage object. TIP: Deletes a message from a Planner task's chat. No request body; If-Match is optional if you want conditional deletion; returns 204. BETA Graph API…"
+    },
+    {
+      "name": "delete-mail-message",
+      "title": "delete-mail-message",
+      "description": "Delete an Outlook email message by its message ID, the way Delete in Outlook does: the message moves to the Deleted Items folder, where the user can see and restore it. Returns the moved message…"
+    },
+    {
+      "name": "get-upload-url",
+      "title": "get-upload-url",
+      "description": "Mint a short-lived, single-use URL that this server serves for uploading a file as an attachment to a draft message or an event, or as a file in a OneDrive/SharePoint folder, so the bytes go straight…"
+    },
+    {
+      "name": "parse-teams-url",
+      "title": "parse-teams-url",
+      "description": "Converts any Teams meeting URL format (short /meet/, full /meetup-join/, or recap ?threadId=) into a standard joinWebUrl. Use this before list-online-meetings when the user provides a recap or short…",
+      "readOnly": true
+    },
+    {
+      "name": "read-mail-text",
+      "title": "read-mail-text",
+      "description": "Triage view of up to 20 mail messages at once, as text with the bulk junk removed: invisible padding, image placeholders and quoted reply history (forwards, and replies written between or under \">\"…",
+      "readOnly": true
+    },
+    {
+      "name": "download-bytes",
+      "title": "download-bytes",
+      "description": "Download binary content from Microsoft Graph and return it as base64. Single tool for any binary read: drive file content, mail attachment, profile photo, Teams hosted content, meeting recording…",
+      "readOnly": true
+    },
+    {
+      "name": "download-bytes-to-file",
+      "title": "download-bytes-to-file",
+      "description": "Write authenticated Microsoft Graph byte content to a local file on the server, returning { path, contentType, bytesWritten } instead of base64. An out-of-band way to save mail attachments and…"
+    },
+    {
+      "name": "get-download-url",
+      "title": "get-download-url",
+      "description": "Resolve a short-lived, pre-authenticated download URL for Microsoft Graph binary content that exposes one (drive/SharePoint file content). The returned URL streams the bytes with NO Authorization…",
+      "readOnly": true
+    }
+  ]
+}

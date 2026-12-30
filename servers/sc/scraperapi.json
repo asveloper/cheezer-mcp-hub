@@ -1,0 +1,22 @@
+{
+  "name": "ScraperAPI",
+  "description": "Fetch web pages and search results from your chat through ScraperAPI.",
+  "publisher": "ScraperAPI",
+  "website": "https://www.scraperapi.com/",
+  "url": "https://mcp.scraperapi.com/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "ScraperAPI key",
+      "hint": "On your dashboard at dashboard.scraperapi.com.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

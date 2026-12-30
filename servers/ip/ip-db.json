@@ -1,0 +1,11 @@
+{
+  "name": "IP-DB",
+  "description": "Check whether an IP address is reported for abuse, on blocklists or behind Tor or a VPN.",
+  "publisher": "IP-DB",
+  "website": "https://ip-db.com/en/api-docs",
+  "url": "https://ip-db.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "IP-DB IP Reputation. Free abuse IP check: reputation score, threat-feed blacklist matches, Tor/VPN flags, domain WHOIS."
+}

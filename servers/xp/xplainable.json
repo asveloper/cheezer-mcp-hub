@@ -1,0 +1,12 @@
+{
+  "name": "xplainable",
+  "description": "Train models on your data that show why they decide as they do in xplainable.",
+  "publisher": "xplainable",
+  "website": "https://xplainable.io/",
+  "repository": "https://github.com/xplainable/xplainable-mcp-server",
+  "url": "https://mcp.xplainable.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Train, explain, optimise and deploy transparent glass-box ML models via workflow tools."
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Carbium",
+  "description": "Read the Solana chain, get prices and quotes and have swaps prepared, which you sign yourself.",
+  "publisher": "Carbium",
+  "website": "https://carbium.sh/",
+  "repository": "https://github.com/carbium-sh/carbium-js",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "carbium_key",
+      "label": "Carbium service key",
+      "hint": "For all methods. At carbium.sh, on your dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "CARBIUM_KEY"
+    },
+    {
+      "id": "carbium_account_key",
+      "label": "Carbium account key",
+      "hint": "To see your usage and invoices.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "CARBIUM_ACCOUNT_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@carbium/mcp",
+      "version": "0.1.17",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "carbium-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 18010112
+  },
+  "tools": [
+    {
+      "name": "carbium_docs_search",
+      "title": "Search Carbium docs",
+      "description": "Search Carbium's own guide (methods, limits, errors, retry rules, plans). Keyless. Returns the best-matching sections. BEST FOR: how a Carbium method, limit or error works. PREFER carbium_rpc to read…",
+      "readOnly": true
+    },
+    {
+      "name": "carbium_tokens",
+      "title": "Token metadata",
+      "description": "Token names, symbols, decimals, logos and volume from tokens.carbium.io. Keyless. Actions: lookup (one mint), search (free text or empty for the top list), batch (up to 500 mints), image_url (the…",
+      "readOnly": true
+    },
+    {
+      "name": "carbium_dca",
+      "title": "DCA (dollar-cost averaging) on the Carbium dex",
+      "description": "Reads and unsigned transaction builds for the DCA API at dex.carbium.io. Keyless. Actions: quote, positions (owner), history (owner), position (address), health, build_open, build_update…",
+      "readOnly": true
+    },
+    {
+      "name": "carbium_rpc",
+      "title": "Solana JSON-RPC read",
+      "description": "Any served Solana JSON-RPC read method on services.carbium.sh, with positional params as in the Solana docs. Methods: getAccountInfo, getAgGenesisCert, getBalance, getBlock, getBlockCommitment…",
+      "readOnly": true
+    },
+    {
+      "name": "carbium_das",
+      "title": "Digital Asset Standard reads",
+      "description": "NFT and token data from Carbium's DAS index (Helius field names), 1 credit per call. Methods: getAsset, getAssetBatch, getAssets, getAssetsByAuthority, getAssetsByCreator, getAssetsByGroup…",
+      "readOnly": true
+    },
+    {
+      "name": "carbium_swap",
+      "title": "Swap quote, prices and unsigned swap build",
+      "description": "The quote plane on services.carbium.sh (at your plan's limits when the account has the free Quote module, else asked without the key at the public 30 calls a minute per IP address). Actions: quote…",
+      "readOnly": true
+    },
+    {
+      "name": "carbium_account",
+      "title": "Carbium account: usage, keys, webhooks",
+      "description": "Reads on the carbium.sh account API with the account key (never a service key). Actions: whoami (this key's access and scopes), overview (account and balance), balance, keys_list (service keys…",
+      "readOnly": true
+    }
+  ]
+}

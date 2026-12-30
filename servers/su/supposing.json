@@ -1,0 +1,12 @@
+{
+  "name": "Supposing",
+  "description": "See how a simulated audience reacts to your ads, messages and offers before you pay for them.",
+  "publisher": "Supposing",
+  "website": "https://supposing.app/",
+  "repository": "https://github.com/simulplatform-ai/supposing",
+  "url": "https://api.supposing.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Supposing. Rank documents with LLM judges, and simulate how people respond on the hosted API."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ClickUp",
+  "description": "Create and update tasks, docs, goals and time entries in ClickUp.",
+  "publisher": "ClickUp",
+  "website": "https://clickup.com/",
+  "url": "https://mcp.clickup.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Vibecode",
+  "description": "Build native iPhone apps and web apps by chatting. Vibecode's agent writes, builds and tests them.",
+  "publisher": "Vibecode",
+  "website": "https://www.vibecodeapp.com/",
+  "repository": "https://github.com/vibecode/vibecode",
+  "url": "https://api.vibecodeapp.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

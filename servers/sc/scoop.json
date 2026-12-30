@@ -1,0 +1,10 @@
+{
+  "name": "Scoop",
+  "description": "Find creators for your brand and run campaigns with them in Scoop.",
+  "publisher": "Scoop",
+  "website": "https://scoop.app/",
+  "url": "https://mcp.scoop.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

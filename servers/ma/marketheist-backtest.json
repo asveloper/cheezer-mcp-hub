@@ -1,0 +1,10 @@
+{
+  "name": "MarketHeist Backtest",
+  "description": "Backtest and analyze any portfolio, incl. nested multi-strategy ones: returns, risk, factors, guides.",
+  "publisher": "MarketHeist",
+  "repository": "https://github.com/marketheist/mcp",
+  "url": "https://api.marketheist.io/api/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0
+}

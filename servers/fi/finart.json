@@ -1,0 +1,11 @@
+{
+  "name": "FinArt",
+  "description": "Ask about your spending, budgets, bills and income in the app FinArt. It only reads.",
+  "publisher": "FinArt",
+  "website": "https://finart.app/ai/",
+  "url": "https://mcp.finart.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FinArt. Ask about spending, budgets, bills, income and balances tracked automatically in FinArt. Read-only."
+}

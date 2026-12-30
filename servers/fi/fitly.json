@@ -1,0 +1,10 @@
+{
+  "name": "Fitly",
+  "description": "Write down meals and workouts and follow your plan in Fitly.",
+  "publisher": "Fitly",
+  "website": "https://fitly.chat/",
+  "url": "https://mcp.fitly.chat/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

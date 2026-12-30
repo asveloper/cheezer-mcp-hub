@@ -1,0 +1,10 @@
+{
+  "name": "JsonCut",
+  "description": "Make videos and pictures from templates, clips or a short description with JsonCut.",
+  "publisher": "JsonCut",
+  "website": "https://jsoncut.com/",
+  "url": "https://mcp.jsoncut.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

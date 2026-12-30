@@ -1,0 +1,22 @@
+{
+  "name": "Krutrim Cloud",
+  "description": "Look after your servers and networks in the Indian cloud Krutrim.",
+  "publisher": "Krutrim",
+  "website": "https://www.olakrutrim.com/",
+  "url": "https://mcp.olakrutrim.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Krutrim Cloud API key",
+      "hint": "In the Krutrim Cloud Console under Administration, API keys, Create API Key.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

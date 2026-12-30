@@ -1,0 +1,11 @@
+{
+  "name": "TrackAd",
+  "description": "Ask about your marketing sources and channels and which ads brought sales in TrackAd.",
+  "publisher": "TrackAd",
+  "website": "https://trackad.ai/",
+  "url": "https://trackad-common.trackad.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TrackAd. Ask about your TrackAd marketing data: sources, channels, UTMs, publishers and attribution."
+}

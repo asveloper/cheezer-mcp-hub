@@ -1,0 +1,10 @@
+{
+  "name": "EliseAI Docs",
+  "description": "Search the help of EliseAI, which answers renters for owners of flats.",
+  "publisher": "EliseAI",
+  "website": "https://meetelise.com/",
+  "url": "https://support.meetelise.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

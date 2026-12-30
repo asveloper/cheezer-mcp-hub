@@ -1,0 +1,11 @@
+{
+  "name": "Pinto Notes",
+  "description": "Search, read and edit your notes in Pinto Notes (formerly Amber Notes): checklists and tables.",
+  "publisher": "Pinto Notes",
+  "website": "https://pintonotes.com/",
+  "repository": "https://github.com/pinto-notes/pinto-notes",
+  "url": "https://mcp.ambernotes.app",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 52
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Served",
+  "description": "Create SQLite databases at Served, run SQL on them and download them as a file.",
+  "publisher": "Served",
+  "website": "https://served.dev/",
+  "url": "https://api.served.dev/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Served API key",
+      "hint": "Your Served API key, made at app.served.dev/dashboard.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Served. Hosted SQLite: create databases, run SQL on them, and download the file."
+}

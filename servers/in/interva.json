@@ -1,0 +1,11 @@
+{
+  "name": "Interva",
+  "description": "Get statistics by country and year with their sources.",
+  "publisher": "Interva",
+  "website": "https://interva.co/developers",
+  "url": "https://api.interva.co/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Interva. Harmonised, cited statistics by country and year. Free, no key, up to 2,000 requests a day."
+}

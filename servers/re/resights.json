@@ -1,0 +1,10 @@
+{
+  "name": "Resights",
+  "description": "Look up data on properties and building projects in Denmark in Resights. It only reads.",
+  "publisher": "Resights",
+  "website": "https://resights.dk/",
+  "url": "https://mcp.resights.dk/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

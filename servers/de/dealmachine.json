@@ -1,0 +1,11 @@
+{
+  "name": "DealMachine",
+  "description": "Find US property owners, including LLCs, plus owner phones and emails. Needs a DealMachine account.",
+  "publisher": "DealMachine",
+  "website": "https://www.dealmachine.com/",
+  "repository": "https://github.com/DealMachine/dealmachine-cli",
+  "url": "https://mcp.dealmachine.com",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

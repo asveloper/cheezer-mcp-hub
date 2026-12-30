@@ -1,0 +1,21 @@
+{
+  "name": "BGeometrics",
+  "description": "Look up and compare figures on the Bitcoin network in BGeometrics. Needs a paid plan.",
+  "publisher": "BGeometrics",
+  "website": "https://bitcoin-data.com/",
+  "url": "https://mcp.bitcoin-data.com/mcp",
+  "category": "crypto",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_token",
+      "label": "BGeometrics API token",
+      "hint": "On your BGeometrics profile page. The free plan is not enough, it takes Advanced or higher.",
+      "secret": true,
+      "in": "header",
+      "header": "x-bgapi-token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true
+}

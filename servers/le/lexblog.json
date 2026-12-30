@@ -1,0 +1,11 @@
+{
+  "name": "LexBlog",
+  "description": "Search and read what lawyers write in their blogs, in LexBlog's library.",
+  "publisher": "LexBlog",
+  "website": "https://lexblog.com/",
+  "url": "https://mcp.lexblog.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

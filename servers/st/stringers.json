@@ -1,0 +1,12 @@
+{
+  "name": "Stringers",
+  "description": "See estimates, store reviews, paywalls and ads of mobile apps to learn why they grow.",
+  "publisher": "Stringers",
+  "website": "https://stringers.io/en/",
+  "repository": "https://github.com/komako-workshop/stringers",
+  "url": "https://stringers.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Stringers. App market estimates, store reviews, paywall flows, ads, ASO and UI references for app builders."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "RentalReady",
+  "description": "Manage bookings, tasks, guest messages and finances of holiday homes in RentalReady.",
+  "publisher": "RentalReady",
+  "website": "https://www.rentalready.com/",
+  "url": "https://mcp-maia.rentalready.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "RentalReady. Official RentalReady PMS MCP: reservations, properties, tasks, guest messages, reviews, finance.. travel, booking, trips"
+}

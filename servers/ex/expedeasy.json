@@ -1,0 +1,10 @@
+{
+  "name": "ExpedEasy",
+  "description": "Follow your parcels and pallets and see your bills at ExpedEasy in France.",
+  "publisher": "ExpedEasy",
+  "website": "https://expedeasy.com/",
+  "url": "https://mcp.expedeasy.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

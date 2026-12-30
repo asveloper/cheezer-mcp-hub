@@ -1,0 +1,10 @@
+{
+  "name": "iHatePosting",
+  "description": "Schedule and publish to 14 social networks (X, LinkedIn, Instagram, Facebook, TikTok, YouTube, Threads, Bluesky, Pinterest, Mastodon, Telegram, Discord, Tumblr and Slack): check a draft against each network's limits, then post now.",
+  "publisher": "iHatePosting",
+  "repository": "https://github.com/iHatePostingOrg/agent-skill",
+  "url": "https://ihateposting.com/mcp/oauth",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 2
+}

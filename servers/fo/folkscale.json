@@ -1,0 +1,23 @@
+{
+  "name": "Folkscale",
+  "description": "Try out products, prices and ad texts on made-up buyers who answer like those of a country.",
+  "publisher": "Folkscale",
+  "website": "https://folkscale.com/",
+  "url": "https://mcp.folkscale.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Folkscale API key",
+      "hint": "Folkscale sandbox or live API key. Get a key at folkscale.com/docs.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Folkscale. Test products, prices and ad copy with country-calibrated synthetic consumer panels."
+}

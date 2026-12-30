@@ -1,0 +1,10 @@
+{
+  "name": "ITGallery",
+  "description": "Look after the artworks, contacts and sales of your gallery in ITGallery.",
+  "publisher": "ITGallery",
+  "website": "https://itgalleryapp.com/",
+  "url": "https://mcp.itgalleryapp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

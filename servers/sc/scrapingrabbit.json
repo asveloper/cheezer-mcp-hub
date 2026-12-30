@@ -1,0 +1,56 @@
+{
+  "name": "ScrapingRabbit",
+  "description": "Get public data of YouTube, Google Maps, TikTok, Instagram, Amazon and other sites as structured results.",
+  "publisher": "ScrapingRabbit",
+  "website": "https://scrapingrabbit.com/",
+  "repository": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+  "category": "search",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "scrapingrabbit_api_key",
+      "label": "ScrapingRabbit API key",
+      "hint": "At scrapingrabbit.com, on your dashboard. It starts with sr_live_.",
+      "secret": true,
+      "in": "env",
+      "variable": "SCRAPINGRABBIT_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "scrapingrabbit-mcp",
+      "version": "0.10.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "scrapingrabbit-mcp",
+    "args": [],
+    "env": {
+      "SCRAPINGRABBIT_TOOLS": "search"
+    },
+    "lives": false,
+    "bytes": 28844032
+  },
+  "tools": [
+    {
+      "name": "find_endpoints",
+      "title": "Find ScrapingRabbit endpoints",
+      "description": "Search the 215 read-only endpoints of the ScrapingRabbit web data API by a few words. Returns up to 10 names with what they return and what they cost. Free. Then read the parameters with…",
+      "readOnly": true
+    },
+    {
+      "name": "describe_endpoint",
+      "title": "Show an endpoint's parameters",
+      "description": "The full description, the cost and the parameters of one endpoint. Free. Read this before call_endpoint.",
+      "readOnly": true
+    },
+    {
+      "name": "call_endpoint",
+      "title": "Call an endpoint",
+      "description": "Call one endpoint and get its JSON answer. A successful call costs the credits that describe_endpoint shows; a failed call is free. Every endpoint only reads public data.",
+      "readOnly": true
+    }
+  ]
+}

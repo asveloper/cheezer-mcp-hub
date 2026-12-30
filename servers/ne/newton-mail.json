@@ -1,0 +1,13 @@
+{
+  "name": "Newton Mail",
+  "description": "Find, write and sort your Gmail, Outlook and other mail in Newton Mail.",
+  "publisher": "Newton Mail",
+  "website": "https://newtonhq.com/",
+  "repository": "https://github.com/newtonmail/newton-mcp",
+  "url": "https://account.newtonhq.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Newton Mail. Read, search, send and organize your Gmail, Outlook and IMAP mail from any AI assistant."
+}

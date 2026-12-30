@@ -1,0 +1,12 @@
+{
+  "name": "Haystack Jobs",
+  "description": "Search live jobs from employers' own career pages in the US, UK, Canada and Europe.",
+  "publisher": "Haystack",
+  "website": "https://haystackapp.io/",
+  "url": "https://haystackapp.io/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Haystack Jobs. Search live jobs from employers' own careers sites in the US, UK, Canada, Australia and Europe."
+}

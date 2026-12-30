@@ -1,0 +1,11 @@
+{
+  "name": "FlowFuse",
+  "description": "Work on the Node-RED flows and devices your company runs in FlowFuse.",
+  "publisher": "FlowFuse",
+  "website": "https://flowfuse.com/",
+  "url": "https://app.flowfuse.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

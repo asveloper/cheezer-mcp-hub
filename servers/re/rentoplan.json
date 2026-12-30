@@ -1,0 +1,11 @@
+{
+  "name": "Rentoplan",
+  "description": "Search homes, rooms and hotels to rent or buy in many countries on Rentoplan.",
+  "publisher": "Rentoplan",
+  "website": "https://rentoplan.com/",
+  "url": "https://mcp.rentoplan.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Rentoplan. Search homes, rooms and hotels to rent or buy in many countries, and ask owners to book.. travel, booking, trips"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "APIContext",
+  "description": "Check whether your APIs and web apps answer as they should, in APIContext.",
+  "publisher": "APIContext",
+  "website": "https://apicontext.com/",
+  "url": "https://mcp.apicontext.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

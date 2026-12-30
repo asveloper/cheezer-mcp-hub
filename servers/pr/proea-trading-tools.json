@@ -1,0 +1,11 @@
+{
+  "name": "ProEA trading tools",
+  "description": "Prop firm rules and accounts (FTMO, Topstep, Apex), backtests on your bars, sizes, Pine checks.",
+  "publisher": "srarr",
+  "website": "https://proea.app/",
+  "repository": "https://github.com/srarr/proea-agent-kit",
+  "url": "https://proea.app/api/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0
+}

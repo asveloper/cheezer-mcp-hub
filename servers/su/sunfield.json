@@ -1,0 +1,12 @@
+{
+  "name": "Sunfield",
+  "description": "Build and render 3D scenes in Blender on fast computers in the cloud.",
+  "publisher": "Sunfield",
+  "website": "https://sunfield.dev/",
+  "repository": "https://github.com/Strange-Metal/sunfield-sdk",
+  "url": "https://sunfield.dev/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Sunfield Blender MCP (Cloud RTX GPU Sandboxes, No Local Blender). Cloud Blender 5.2 GPU sandboxes for AI agents (no local Blender): 19 MCP tools, bpy & Cycles."
+}

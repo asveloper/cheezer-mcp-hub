@@ -1,0 +1,22 @@
+{
+  "name": "Launch Ready",
+  "description": "Scan a website for mistakes in SEO, analytics and forms before it goes live.",
+  "publisher": "Launch Ready",
+  "website": "https://uselaunchready.com/",
+  "url": "https://uselaunchready.com/api/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Launch Ready API key",
+      "hint": "Use env LAUNCH_READY_KEY in clients.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Launch Ready. Pre-launch website QA: deterministic rule-based scans, readiness score, and blockers for agents."
+}

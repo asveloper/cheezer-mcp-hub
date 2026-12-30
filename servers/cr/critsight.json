@@ -1,0 +1,11 @@
+{
+  "name": "Critsight",
+  "description": "What Twitch streamers say about your game: findings, takes, verbatim quotes and clips.",
+  "publisher": "Critsight",
+  "website": "https://critsight.com/",
+  "repository": "https://github.com/Critsight/critsight-agent-plugins",
+  "url": "https://app.critsight.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

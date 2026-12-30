@@ -1,0 +1,12 @@
+{
+  "name": "PLCs.ai",
+  "description": "Look into the control programs of machines (Rockwell, Siemens, CODESYS) and find faults with PLCs.ai.",
+  "publisher": "PLCs.ai",
+  "website": "https://www.plcs.ai/",
+  "repository": "https://github.com/PLCsai/plcs-ai-mcp",
+  "url": "https://mcp.plcs.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "PLCs.ai. Query Allen-Bradley, Siemens and CODESYS V3 PLC projects, live tags and analyses in plain English."
+}

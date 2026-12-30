@@ -1,0 +1,25 @@
+{
+  "name": "ColorBliss",
+  "description": "Make coloring pages to print from an idea or from one of your photos with ColorBliss.",
+  "publisher": "ColorBliss",
+  "website": "https://colorbliss.com/",
+  "repository": "https://github.com/colorbliss-ai/colorbliss-mcp",
+  "url": "https://colorbliss.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ColorBliss API key",
+      "hint": "Leave unset to sign in with ColorBliss. For API-key access, use a scoped ColorBliss key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ColorBliss. Make printable coloring pages with ColorBliss right from your chat."
+}

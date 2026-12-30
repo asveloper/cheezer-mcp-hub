@@ -1,0 +1,11 @@
+{
+  "name": "Get Shouting",
+  "description": "Social, email, SMS, CRM, paid ads, analytics. OAuth; confirm before send/spend.",
+  "publisher": "whatnologist",
+  "website": "https://www.getshouting.com/",
+  "repository": "https://github.com/whatnologist/gemini-cli-extension",
+  "url": "https://www.getshouting.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

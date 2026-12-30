@@ -1,0 +1,13 @@
+{
+  "name": "Sendblue",
+  "description": "Send iMessage, RCS and SMS messages and read the replies with Sendblue.",
+  "publisher": "Sendblue",
+  "website": "https://www.sendblue.com/",
+  "repository": "https://github.com/sendblue-api/sendblue-grok-plugin",
+  "url": "https://api.sendblue.co/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Sendblue — iMessage, RCS & SMS Text Messaging. iMessage, RCS, and SMS text messaging: send texts, read replies, and check delivery in Sendblue."
+}

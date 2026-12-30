@@ -1,0 +1,11 @@
+{
+  "name": "Voxer",
+  "description": "Catch up on the voice messages and chats of your Voxer walkie-talkie app.",
+  "publisher": "Voxer",
+  "website": "https://voxer.com/",
+  "url": "https://mcp.voxer.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Product Museum",
+  "description": "Discover weekly product launches, browse 32 3D museum rooms, and draft launches via OAuth 2.1.",
+  "publisher": "Sam11774",
+  "website": "https://theproductmuseum.com/",
+  "repository": "https://github.com/Sam11774/the-product-museum-mcp",
+  "url": "https://theproductmuseum.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

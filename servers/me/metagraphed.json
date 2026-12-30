@@ -1,0 +1,12 @@
+{
+  "name": "Metagraphed",
+  "description": "Look up the subnets, blocks and events of the Bittensor network. Not made by Bittensor itself.",
+  "publisher": "Metagraphed",
+  "website": "https://metagraph.sh/",
+  "repository": "https://github.com/JSONbored/metagraphed",
+  "url": "https://api.metagraph.sh/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "metagraphed — Bittensor subnet operational registry. Live operational + integration registry for Bittensor subnets: APIs, schemas, health."
+}

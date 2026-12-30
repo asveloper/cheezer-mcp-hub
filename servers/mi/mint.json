@@ -1,0 +1,11 @@
+{
+  "name": "Mint",
+  "description": "Make and revise 3D models (GLB), plus PBR materials and asset packs. Paid Credits.",
+  "publisher": "mintdotgg",
+  "website": "https://mcp.mint.gg/",
+  "repository": "https://github.com/mintdotgg/mint-antigravity-plugin",
+  "url": "https://mcp.mint.gg/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

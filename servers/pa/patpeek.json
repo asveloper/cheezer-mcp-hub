@@ -1,0 +1,11 @@
+{
+  "name": "PatPeek",
+  "description": "Worldwide patent search and monitoring: 100+ patent offices, watches and legal status.",
+  "publisher": "finalpat-ip",
+  "website": "https://patpeek.com/",
+  "repository": "https://github.com/finalpat-ip/patpeek",
+  "url": "https://patpeek.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "MSCI",
+  "description": "Query MSCI's data on indexes, sustainability, risk and private assets.",
+  "publisher": "MSCI",
+  "website": "https://msci.com/",
+  "url": "https://mcp.msci.com/mcp/v1.0/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

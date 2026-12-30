@@ -1,0 +1,11 @@
+{
+  "name": "Replit",
+  "description": "Make, change and publish apps with Replit.",
+  "publisher": "Replit",
+  "website": "https://replit.com/",
+  "url": "https://replit-mcp.com/server/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

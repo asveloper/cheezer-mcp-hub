@@ -1,0 +1,23 @@
+{
+  "name": "TidesAtlas",
+  "description": "Plan a day at sea: tides, sea weather, water temperature, sun and moon for 13,000 ports.",
+  "publisher": "TidesAtlas",
+  "website": "https://tidesatlas.com/en/api/docs",
+  "repository": "https://github.com/TidesAtlas/tidesatlas-api",
+  "url": "https://tidesatlas.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TidesAtlas API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TidesAtlas. Worldwide tide times and heights, marine weather, sea temperature, sun and moon for 13,000+ ports."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TraxAgent",
+  "description": "See what your team spends on AI services, by person, team and key. It only reads.",
+  "publisher": "TraxAgent",
+  "website": "https://www.traxagent.io/",
+  "url": "https://www.traxagent.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TraxAgent. AI spend by team, developer and API key for Claude, OpenAI, Gemini and coding agents."
+}

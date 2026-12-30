@@ -1,0 +1,10 @@
+{
+  "name": "Bachs",
+  "description": "Look up the payments, balances, customers and bills of your company in Bachs. It only reads.",
+  "publisher": "Bachs",
+  "website": "https://bachs.io/",
+  "url": "https://mcp.bachs.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "API Direct",
+  "description": "Search social media, reviews, app stores, jobs and news: LinkedIn, X, Reddit, Yelp, G2, Crunchbase.",
+  "publisher": "API Direct",
+  "website": "https://apidirect.io/",
+  "repository": "https://github.com/apidirect/agent-kit",
+  "url": "https://apidirect.io/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_direct_api_key",
+      "label": "API Direct API key",
+      "hint": "Your API Direct API key (starts with ak_live_). Get one at apidirect.io/dashboard/keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

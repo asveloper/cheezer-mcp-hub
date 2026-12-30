@@ -1,0 +1,11 @@
+{
+  "name": "castLabs",
+  "description": "Work with the copy protection and players for your videos at castLabs.",
+  "publisher": "castLabs",
+  "website": "https://castlabs.com/",
+  "url": "https://mcp.castlabs.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

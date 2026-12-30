@@ -1,0 +1,11 @@
+{
+  "name": "Zite",
+  "description": "Query and manage the databases behind the apps you built with Zite.",
+  "publisher": "Zite",
+  "website": "https://www.zite.com/",
+  "url": "https://mcp.zite.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BankBridge",
+  "description": "Look at your bank accounts, spending and investments. It only reads.",
+  "publisher": "bankbridge-money",
+  "website": "https://bankbridge.money/",
+  "repository": "https://github.com/bankbridge-money/bankbridge-plugin",
+  "url": "https://bankbridge.money/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

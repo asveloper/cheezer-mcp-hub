@@ -1,0 +1,32 @@
+{
+  "name": "Aspro.Cloud",
+  "description": "Work with tasks, projects, customers and deals in the Russian service Aspro.Cloud.",
+  "publisher": "Aspro",
+  "website": "https://aspro.cloud/",
+  "url": "https://mcp.aspro.cloud/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Aspro.Cloud API key",
+      "hint": "In Aspro.Cloud under Настройки системы, Настройки API (System settings, API settings).",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "account_code",
+      "label": "Account code",
+      "hint": "The first part of your address: for company.aspro.cloud it is company.",
+      "secret": false,
+      "in": "header",
+      "header": "x-account-code",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "project management, to-do lists, todo"
+}

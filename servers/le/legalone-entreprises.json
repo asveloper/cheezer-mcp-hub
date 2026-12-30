@@ -1,0 +1,12 @@
+{
+  "name": "LegalOne Entreprises",
+  "description": "Look up companies in France, their official notices and what a legal notice costs with LegalOne.",
+  "publisher": "LegalOne",
+  "website": "https://legalone.fr/developers",
+  "repository": "https://github.com/legalone-fr/entreprises",
+  "url": "https://mcp.legalone.fr/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "LegalOne Entreprises. French company data from public registers (Sirene, RNE, BODACC) and French legal notices."
+}

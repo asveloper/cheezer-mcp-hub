@@ -1,0 +1,10 @@
+{
+  "name": "Slipstream",
+  "description": "Find songs and sound effects with a license for your videos on Slipstream.",
+  "publisher": "Slipstream",
+  "website": "https://slipstreammusic.com/",
+  "url": "https://mcp.slipstreammusic.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

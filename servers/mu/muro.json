@@ -1,0 +1,11 @@
+{
+  "name": "Muro",
+  "description": "Find and compare paint colors of 35 brands and see them on a photo of your room with Muro.",
+  "publisher": "Muro",
+  "website": "https://usemuro.com/en/developers",
+  "url": "https://mcp.usemuro.com/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Muro Paint Colors. Real paint colours from 35 brands, free; paint a room photo with a Muro account."
+}

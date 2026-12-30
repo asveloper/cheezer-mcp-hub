@@ -1,0 +1,10 @@
+{
+  "name": "Landstack",
+  "description": "Look up data on land in the UK for building projects in Landstack.",
+  "publisher": "Landstack",
+  "website": "https://landstack.co.uk/",
+  "url": "https://mcp.landstack.co.uk/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

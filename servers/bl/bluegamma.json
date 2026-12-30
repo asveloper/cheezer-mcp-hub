@@ -1,0 +1,12 @@
+{
+  "name": "BlueGamma",
+  "description": "Look up interest rates, forward curves and swap prices in BlueGamma.",
+  "publisher": "BlueGamma",
+  "website": "https://bluegamma.io/",
+  "repository": "https://github.com/Blue-Gamma/bluegamma-mcp",
+  "url": "https://mcp.bluegamma.io/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BlueGamma - Real-time Interest Rate Data. Interest rate data and pricing: swap rates and curves, fixings, FX, caps, swaptions for 60+ indices."
+}

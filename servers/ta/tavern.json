@@ -1,0 +1,11 @@
+{
+  "name": "Tavern",
+  "description": "Your tabletop campaign's journal, wiki, map, character sheets and combat tracker.",
+  "publisher": "jakehandy",
+  "website": "https://gettavern.app/developers",
+  "repository": "https://github.com/jakehandy/tavern-mcp",
+  "url": "https://gettavern.app/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

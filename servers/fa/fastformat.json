@@ -1,0 +1,11 @@
+{
+  "name": "FastFormat",
+  "description": "Format academic papers to Brazil's ABNT rules, with references and PDF.",
+  "publisher": "FastFormat",
+  "website": "https://fastformat.co/",
+  "repository": "https://github.com/fastformat/gemini-extension",
+  "url": "https://fastformat.co/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

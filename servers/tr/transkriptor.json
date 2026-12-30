@@ -1,0 +1,11 @@
+{
+  "name": "Transkriptor",
+  "description": "Find and read the transcripts of your recordings and meetings in Transkriptor.",
+  "publisher": "Transkriptor",
+  "website": "https://transkriptor.com/",
+  "url": "https://mcp.transkriptor.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

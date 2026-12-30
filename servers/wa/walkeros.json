@@ -1,0 +1,12 @@
+{
+  "name": "walkerOS",
+  "description": "Set up, test and run the tracking of your website with the open tool walkerOS.",
+  "publisher": "walkerOS",
+  "website": "https://www.walkeros.io/",
+  "repository": "https://github.com/elbwalker/walkerOS",
+  "url": "https://app.walkeros.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "walkerOS Flow. Local flow tools: validate, simulate, bundle, push. Remote: projects, saved flows, deployments."
+}

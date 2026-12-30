@@ -1,0 +1,11 @@
+{
+  "name": "Reyda",
+  "description": "Search public tenders, buyers and suppliers in the EU, the UK and Switzerland.",
+  "publisher": "Reyda",
+  "website": "https://reyda.ai/",
+  "url": "https://api.reyda.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Reyda MCP. Search EU, UK and Swiss public tenders, buyers and suppliers. No account needed; sign in for more."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ConvertAudioToText",
+  "description": "Transcribe audio and video links and summarize the transcripts.",
+  "publisher": "ConvertAudioToText",
+  "website": "https://convertaudiototext.com/",
+  "url": "https://api.convertaudiototext.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ConvertAudioToText. Transcribe audio and video links, read transcripts and summarize them, signed in with your account."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tgly short links",
+  "description": "Create short links with if/else redirect rules and read click analytics on tgly.link.",
+  "publisher": "launchwithahmad-beep",
+  "website": "https://tgly.link/developers/",
+  "repository": "https://github.com/launchwithahmad-beep/tgly-mcp",
+  "url": "https://tgly.link/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

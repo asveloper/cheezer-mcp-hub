@@ -1,0 +1,43 @@
+{
+  "name": "Embodied AI Radar",
+  "description": "Search a curated collection of papers on robots and embodied AI, and see what is new on arXiv.",
+  "publisher": "hu-zlatan",
+  "repository": "https://github.com/hu-zlatan/embodied-ai-radar",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 18,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "hu-zlatan/embodied-ai-radar",
+      "commit": "d773945d4657d31afa882a1ad6ac0b96bbb5ad57",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "python3",
+    "args": ["scripts/radar_mcp.py"],
+    "env": {},
+    "lives": false,
+    "bytes": 18812928
+  },
+  "tools": [
+    {
+      "name": "radar_search",
+      "description": "Search Embodied AI Radar's 2,000+ curated papers/code/datasets and 4,700+ recent arXiv robotics papers (EN/ZH, supports pi0/π0, repo names, authors, and filters)."
+    },
+    {
+      "name": "radar_trending",
+      "description": "Get trending embodied AI research: Hugging Face Daily Papers upvotes, GitHub 7-day rising repos, most-starred open-source robotics repos, and newest curated picks."
+    },
+    {
+      "name": "radar_paper_detail",
+      "description": "Look up a robotics paper by arXiv ID to get its curated rating, EN/ZH takeaways, verified code repo, GitHub stars, venue, and canonical radar page."
+    },
+    {
+      "name": "radar_daily_feed",
+      "description": "Fetch the latest (or specific YYYY-MM-DD) daily arXiv embodied AI & robotics paper intake, optionally filtered by topic or code availability."
+    }
+  ]
+}

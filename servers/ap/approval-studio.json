@@ -1,0 +1,24 @@
+{
+  "name": "Approval Studio",
+  "description": "Show designs to clients and your team in Approval Studio and collect their comments.",
+  "publisher": "Approval Studio",
+  "website": "https://approval.studio/",
+  "url": "https://mcp.approval.studio/",
+  "category": "design",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Approval Studio API key",
+      "hint": "Token for authentication. Use the.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Approval Studio. Approval Studio is an online proofing software for creative teams and everyone working with designs"
+}

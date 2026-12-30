@@ -1,0 +1,11 @@
+{
+  "name": "1club.me",
+  "description": "Find sports clubs, courts, gyms, coaches and events near you and book them.",
+  "publisher": "1club",
+  "website": "https://1club.me/",
+  "url": "https://mcp.1club.me/",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "1club. Find and book sports clubs, courts, classes and coaches on 1club.me."
+}

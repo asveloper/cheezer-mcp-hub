@@ -1,0 +1,11 @@
+{
+  "name": "transcribe.so",
+  "description": "Transcribe YouTube videos, podcasts and recordings. Find who said what and exactly when, by speaker.",
+  "publisher": "shsunmoonlee",
+  "website": "https://transcribe.so/",
+  "repository": "https://github.com/shsunmoonlee/transcribe-so-claude-plugin",
+  "url": "https://transcribe.so/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 1
+}

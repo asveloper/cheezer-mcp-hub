@@ -1,0 +1,12 @@
+{
+  "name": "Enigma",
+  "description": "Look up the identity and activity of U.S. businesses with Enigma.",
+  "publisher": "Enigma",
+  "website": "https://enigma.com/",
+  "url": "https://mcp.enigma.com/http",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "An MCP server that provides access to trusted data about business identity and activity"
+}

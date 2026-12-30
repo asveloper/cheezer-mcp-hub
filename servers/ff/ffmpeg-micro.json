@@ -1,0 +1,11 @@
+{
+  "name": "FFmpeg Micro",
+  "description": "Convert and change videos with FFmpeg in the cloud through FFmpeg Micro.",
+  "publisher": "FFmpeg Micro",
+  "website": "https://ffmpeg-micro.com/",
+  "url": "https://mcp.ffmpeg-micro.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MCP server for the FFmpeg Micro video transcoding API — create, monitor, download transcodes."
+}

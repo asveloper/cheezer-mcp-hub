@@ -1,0 +1,11 @@
+{
+  "name": "The 0700 Brief",
+  "description": "Get a summary of what happened in the markets every morning by seven.",
+  "publisher": "ANTEVO-CH",
+  "website": "https://antevo.ch/",
+  "repository": "https://github.com/ANTEVO-CH/antevo-mcp",
+  "url": "https://api.antevo.ch/mcp/0700/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

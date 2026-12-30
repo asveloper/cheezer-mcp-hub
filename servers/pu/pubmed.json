@@ -1,0 +1,11 @@
+{
+  "name": "PubMed",
+  "description": "Search medical papers on PubMed, read them in full and get their citations.",
+  "publisher": "Casey Hand",
+  "website": "https://caseyjhand.com/",
+  "url": "https://pubmed.caseyjhand.com/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms.. medicine, healthcare"
+}

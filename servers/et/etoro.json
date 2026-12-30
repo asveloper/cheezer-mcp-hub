@@ -1,0 +1,11 @@
+{
+  "name": "eToro",
+  "description": "View your eToro portfolio and look up markets, instruments and other investors. It only reads.",
+  "publisher": "eToro",
+  "website": "https://etoro.com/",
+  "url": "https://mcp-readonly.public-api.etoro.com",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

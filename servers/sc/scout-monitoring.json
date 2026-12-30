@@ -1,0 +1,12 @@
+{
+  "name": "Scout Monitoring",
+  "description": "Find slow endpoints, traces and errors of your app in Scout Monitoring.",
+  "publisher": "Scout APM",
+  "website": "https://scoutapm.com/",
+  "url": "https://scoutapm.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Scout Monitoring. Scout Monitoring data for AI assistants: slow endpoints, traces, N+1 queries, and errors.. monitoring, observability"
+}

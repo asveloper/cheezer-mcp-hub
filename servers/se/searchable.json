@@ -1,0 +1,10 @@
+{
+  "name": "Searchable",
+  "description": "AI visibility, site audits, and content tools for your Searchable workspace (OAuth sign-in).",
+  "publisher": "Searchable",
+  "repository": "https://github.com/Searchable-Inc/searchable-plugin",
+  "url": "https://app.searchable.com/api/mcp-server/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

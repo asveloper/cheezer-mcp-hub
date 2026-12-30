@@ -1,0 +1,23 @@
+{
+  "name": "Rockmoon",
+  "description": "Look up figures of companies in the U.S., Japan and South Korea, each with its filing. It only reads.",
+  "publisher": "Rockmoon",
+  "website": "https://rockmoon.ai/",
+  "url": "https://mcp.rockmoon.ai/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Rockmoon API key",
+      "hint": "Rockmoon API key (get one at rockmoon.ai)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Rockmoon Financial Data. Cross-market (US/JP/KR) structured financials, segments, ownership & metrics, traceable to filings."
+}

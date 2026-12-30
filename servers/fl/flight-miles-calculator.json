@@ -1,0 +1,12 @@
+{
+  "name": "Flight Miles Calculator",
+  "description": "Work out the distance, flight time and CO2 of a flight between two airports.",
+  "publisher": "MileArc",
+  "website": "https://flightmilecalculator.com/",
+  "repository": "https://github.com/victorjones2027/flight-miles-geodesic",
+  "url": "https://flightmilecalculator.com/api/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MileArc Flight Miles, Airport Distance & Aircraft Range MCP. Stateless WGS-84 flight distance, flight time, ICAO v13.1 CO2 proxy, EU261 bands & 4,080+ airports.. travel, booking, trips"
+}

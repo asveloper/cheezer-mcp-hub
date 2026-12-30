@@ -1,0 +1,10 @@
+{
+  "name": "Swarm",
+  "description": "Work in shared spaces with sources, tasks and runs.",
+  "publisher": "blackscaletech",
+  "repository": "https://github.com/blackscaletech/swarm-gemini-cli",
+  "url": "https://api.swarm.services/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

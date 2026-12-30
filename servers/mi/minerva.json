@@ -1,0 +1,10 @@
+{
+  "name": "Minerva",
+  "description": "Check customers against sanctions lists, politicians and bad news in Minerva.",
+  "publisher": "Minerva",
+  "website": "https://gominerva.com/",
+  "url": "https://mcp.gominerva.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

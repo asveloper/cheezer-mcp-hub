@@ -1,0 +1,11 @@
+{
+  "name": "SocialRobot",
+  "description": "Schedule and analyze posts on 10 social networks. 25 tools, free on every plan.",
+  "publisher": "SocialRobot",
+  "website": "https://socialrobot.io/",
+  "repository": "https://github.com/socialrobot-io/socialrobot-mcp",
+  "url": "https://socialrobot.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

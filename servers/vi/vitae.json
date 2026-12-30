@@ -1,0 +1,11 @@
+{
+  "name": "Vitae",
+  "description": "Work with candidates, clients and open jobs of your recruiting agency in Vitae.",
+  "publisher": "Vitae",
+  "website": "https://vitae.ai/",
+  "url": "https://mcp.vitae.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "recruiting, hiring, careers"
+}

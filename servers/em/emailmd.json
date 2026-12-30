@@ -1,0 +1,13 @@
+{
+  "name": "emailmd",
+  "description": "Write an email in Markdown and get HTML that looks right in Gmail, Outlook and Apple Mail.",
+  "publisher": "emailmd",
+  "website": "https://emailmd.dev/",
+  "repository": "https://github.com/anypost/emailmd",
+  "url": "https://www.emailmd.dev/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "emailmd. Render markdown into email-safe HTML, lint drafts for deliverability problems, and preview emails."
+}

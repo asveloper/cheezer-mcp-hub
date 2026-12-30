@@ -1,0 +1,23 @@
+{
+  "name": "AFrame",
+  "description": "Keep track of property sales in AFrame: the people, what is due when, notes and files.",
+  "publisher": "AFrame",
+  "website": "https://www.aframeonline.com/",
+  "url": "https://api.aframeonline.com/api-pub/mcp",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AFrame API key",
+      "hint": "Your AFrame API key, created under My Profile.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-AFrame-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AFrame Real Estate Transaction Management + CRM. Manage real estate transactions, contacts, tasks, dates, notes and files, and search AFrame help."
+}

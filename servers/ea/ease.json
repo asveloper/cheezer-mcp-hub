@@ -1,0 +1,11 @@
+{
+  "name": "EASE",
+  "description": "See the audits in your factory and what they found, in EASE. It only reads.",
+  "publisher": "Ease.io",
+  "website": "https://ease.io/",
+  "url": "https://mcp.ease.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

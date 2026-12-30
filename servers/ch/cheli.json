@@ -1,0 +1,10 @@
+{
+  "name": "Cheli",
+  "description": "Read, build and update your Cheli checklists: create lists, add and tick items, see what is overdue.",
+  "publisher": "72pxperinch",
+  "repository": "https://github.com/72pxperinch/cheli-gemini-extension",
+  "url": "https://api.cheli.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "oik.ai",
+  "description": "Search court rulings, current laws and company data of Finland at their source.",
+  "publisher": "oik.ai",
+  "website": "https://oik.ai/",
+  "url": "https://oik.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

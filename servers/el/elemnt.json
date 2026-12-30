@@ -1,0 +1,329 @@
+{
+  "name": "ELEMNT",
+  "description": "Import map data into ELEMNT, build tiles, ask for features and places and make maps.",
+  "publisher": "ELEMNT",
+  "website": "https://elemnt.earth/",
+  "repository": "https://github.com/elemnt-earth/elemnt-skill",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "elemnt_api_key",
+      "label": "ELEMNT API key",
+      "hint": "At app.elemnt.earth, under the settings of your project or organization, API keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "ELEMNT_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "excludeTools": ["configure", "logout", "upload_files", "download_output", "export_collection", "make_map"],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "elemnt-earth/elemnt-skill",
+      "commit": "e92e15f11409bfe726c18b0e8968c610bdbaf536",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "python3",
+    "args": ["skills/elemnt/elemnt.py", "mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 581632
+  },
+  "tools": [
+    {
+      "name": "whoami",
+      "description": "Verify the stored credential and show the active org/project (secrets masked).",
+      "readOnly": true
+    },
+    {
+      "name": "use_project",
+      "description": "Set the default org/project for later calls."
+    },
+    {
+      "name": "health",
+      "description": "Liveness of the Management, Process and Features services (no auth).",
+      "readOnly": true
+    },
+    {
+      "name": "list_orgs",
+      "description": "Organizations visible to the credential.",
+      "readOnly": true
+    },
+    {
+      "name": "list_projects",
+      "description": "Projects in the org.",
+      "readOnly": true
+    },
+    {
+      "name": "get_project",
+      "description": "Project details.",
+      "readOnly": true
+    },
+    {
+      "name": "list_collections",
+      "description": "Collections in the project (OGC collections object).",
+      "readOnly": true
+    },
+    {
+      "name": "get_collection",
+      "description": "One collection (metadata, extent, schema, links).",
+      "readOnly": true
+    },
+    {
+      "name": "create_collection",
+      "description": "Create an empty collection (an API key is enough)."
+    },
+    {
+      "name": "update_collection",
+      "description": "Patch collection metadata (title, description, extent, schema, keywords)."
+    },
+    {
+      "name": "delete_collection",
+      "description": "Delete a collection. Default soft (restorable). DESTRUCTIVE with mode=hard."
+    },
+    {
+      "name": "restore_collection",
+      "description": "Restore a soft-deleted collection."
+    },
+    {
+      "name": "get_schema",
+      "description": "JSON Schema of a collection (user fields plus the read-only system fields).",
+      "readOnly": true
+    },
+    {
+      "name": "suggest_schema",
+      "description": "Propose a schema for a collection that already holds data (samples it; nothing is applied). Review it with the user, then save with update_collection schema= .",
+      "readOnly": true
+    },
+    {
+      "name": "collection_stats",
+      "description": "Feature count and summary statistics of a collection (Features API).",
+      "readOnly": true
+    },
+    {
+      "name": "list_datastores",
+      "description": "Datastores registered in the org.",
+      "readOnly": true
+    },
+    {
+      "name": "get_features",
+      "description": "Query features (GeoJSON). Extra keys pass through as OGC query params.",
+      "readOnly": true
+    },
+    {
+      "name": "get_feature",
+      "description": "One feature by id.",
+      "readOnly": true
+    },
+    {
+      "name": "add_features",
+      "description": "Insert features: a Feature, FeatureCollection, or path to a .geojson file."
+    },
+    {
+      "name": "update_feature",
+      "description": "Partial update (merge) of properties and/or geometry."
+    },
+    {
+      "name": "replace_feature",
+      "description": "Full replacement of a feature."
+    },
+    {
+      "name": "delete_feature",
+      "description": "Delete one feature. Soft by default; hard=true is permanent."
+    },
+    {
+      "name": "conformance",
+      "description": "OGC conformance classes of the project's Features API.",
+      "readOnly": true
+    },
+    {
+      "name": "list_jobs",
+      "description": "Recent jobs.",
+      "readOnly": true
+    },
+    {
+      "name": "get_job",
+      "description": "Job status, heartbeat, failure detail and outputs.",
+      "readOnly": true
+    },
+    {
+      "name": "job_progress",
+      "description": "Run log of a job (system stages + module output).",
+      "readOnly": true
+    },
+    {
+      "name": "wait_job",
+      "description": "Block until a job finishes (success returns the job).",
+      "readOnly": true
+    },
+    {
+      "name": "cancel_job",
+      "description": "Dismiss / cancel a job."
+    },
+    {
+      "name": "collection_jobs",
+      "description": "Jobs that read or wrote one collection (import, export, tiles).",
+      "readOnly": true
+    },
+    {
+      "name": "import_data",
+      "description": "Import vector data into a collection and GENERATE TILES (default). source = local file(s)/folder/.zip, http(s) GeoJSON URL, or an uploads/ /datasets/ prefix."
+    },
+    {
+      "name": "generate_tiles",
+      "description": "Build the collection's PMTiles tileset. A collection keeps ONE tileset: the first run makes it, later runs rebuild it in place (same id)."
+    },
+    {
+      "name": "regenerate_tiles",
+      "description": "Re-tile an EXISTING tileset in place from current features (after edits)."
+    },
+    {
+      "name": "list_tilesets",
+      "description": "Tilesets of a collection.",
+      "readOnly": true
+    },
+    {
+      "name": "get_tileset",
+      "description": "Tileset metadata / TileJSON.",
+      "readOnly": true
+    },
+    {
+      "name": "delete_tileset",
+      "description": "Delete a tileset and its files. DESTRUCTIVE: confirm with the user first."
+    },
+    {
+      "name": "update_tileset",
+      "description": "Patch tileset title/config."
+    },
+    {
+      "name": "list_modules",
+      "description": "Process modules (source=catalog for global ones like import-features, generate-pmtiles).",
+      "readOnly": true
+    },
+    {
+      "name": "get_module",
+      "description": "Module metadata + latest spec (inputs/outputs).",
+      "readOnly": true
+    },
+    {
+      "name": "run_module",
+      "description": "Execute any module (custom id or global name)."
+    },
+    {
+      "name": "register_module",
+      "description": "Register a new module, or publish a new version when module is given."
+    },
+    {
+      "name": "delete_module",
+      "description": "Delete a module and all versions. DESTRUCTIVE."
+    },
+    {
+      "name": "list_files",
+      "description": "Files in project storage.",
+      "readOnly": true
+    },
+    {
+      "name": "list_views",
+      "description": "Map views in the project.",
+      "readOnly": true
+    },
+    {
+      "name": "get_style",
+      "description": "MapLibre style.json of a view.",
+      "readOnly": true
+    },
+    {
+      "name": "get_view",
+      "description": "One map view (camera, layers, styles).",
+      "readOnly": true
+    },
+    {
+      "name": "create_view",
+      "description": "Save a map view on the platform: a camera plus styled layers over collections. The platform compiles and serves its MapLibre style.json (get_style)."
+    },
+    {
+      "name": "update_view",
+      "description": "Patch a view: name, description, camera, layers (layers replace the stored list)."
+    },
+    {
+      "name": "delete_view",
+      "description": "Archive a view (restorable with restore_view)."
+    },
+    {
+      "name": "restore_view",
+      "description": "Restore an archived view."
+    },
+    {
+      "name": "list_pipelines",
+      "description": "Pipelines saved in the project.",
+      "readOnly": true
+    },
+    {
+      "name": "get_pipeline",
+      "description": "One saved pipeline (its steps and globals).",
+      "readOnly": true
+    },
+    {
+      "name": "save_pipeline",
+      "description": "Save a pipeline, or replace one when pipeline is given. A pipeline runs several modules as one job."
+    },
+    {
+      "name": "delete_pipeline",
+      "description": "Delete a saved pipeline. Confirm with the user first."
+    },
+    {
+      "name": "run_pipeline",
+      "description": "Run a saved pipeline (pipeline= ) or an ad hoc one (steps=[...]) as ONE job."
+    },
+    {
+      "name": "api",
+      "description": "Raw call for any endpoint not wrapped above."
+    },
+    {
+      "name": "place_search",
+      "description": "Full text place search over Overture places (place.elemnt.earth). No key needed.",
+      "readOnly": true
+    },
+    {
+      "name": "place_autocomplete",
+      "description": "Search-as-you-type suggestions (prefix match, typo tolerant).",
+      "readOnly": true
+    },
+    {
+      "name": "place_nearby",
+      "description": "Places around a point within a radius.",
+      "readOnly": true
+    },
+    {
+      "name": "place_reverse",
+      "description": "Coordinate to nearest place / address.",
+      "readOnly": true
+    },
+    {
+      "name": "place_get",
+      "description": "One place by id.",
+      "readOnly": true
+    },
+    {
+      "name": "place_types",
+      "description": "Place types (layer_type) with counts.",
+      "readOnly": true
+    },
+    {
+      "name": "carto_styles",
+      "description": "List ELEMNT Cartographer basemap styles (carto.elemnt.earth). No key needed.",
+      "readOnly": true
+    },
+    {
+      "name": "carto_style",
+      "description": "Get a basemap style URL (and optionally download the JSON).",
+      "readOnly": true
+    }
+  ]
+}

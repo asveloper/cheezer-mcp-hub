@@ -1,0 +1,10 @@
+{
+  "name": "Realie",
+  "description": "Look up homes and land in the U.S.: owners, sales, mortgages and similar homes nearby.",
+  "publisher": "Realie",
+  "website": "https://realie.ai/",
+  "url": "https://app.realie.ai/api/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

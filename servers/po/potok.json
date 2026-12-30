@@ -1,0 +1,10 @@
+{
+  "name": "Potok",
+  "description": "Work with the texts you dictated in Potok, a Russian program for voice input.",
+  "publisher": "Potok",
+  "website": "https://potok.now/",
+  "url": "https://api.potok.now/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

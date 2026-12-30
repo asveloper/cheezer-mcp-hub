@@ -1,0 +1,12 @@
+{
+  "name": "HYPD AI",
+  "description": "Ask about your figures in Google Ads, Meta Ads, GA4 and Merchant Center with HYPD.",
+  "publisher": "HYPD AI",
+  "website": "https://www.hypd.ai/",
+  "repository": "https://github.com/HYPD-AI/hypd-mcp-registry",
+  "url": "https://mcp.hypd.ai/mcp/latest",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "HYPD AI - Paid Ads & Analytics. Google Ads, Meta (Facebook) Ads, GA4 and Merchant Center analysis in plain language."
+}

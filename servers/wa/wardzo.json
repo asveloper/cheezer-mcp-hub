@@ -1,0 +1,23 @@
+{
+  "name": "Wardzo",
+  "description": "Scan a live website for leaked keys, open files, missing protection and SEO faults, and watch it.",
+  "publisher": "Wardzo",
+  "website": "https://wardzo.com/",
+  "url": "https://wardzo.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Wardzo API key",
+      "hint": "API key from wardzo.com/app/keys for your monitored sites. Without it, scan_site and get_report return a summary only (score, issue counts, top finding).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Wardzo. Scan and monitor websites for leaked keys, exposed files, security headers, SEO issues and uptime."
+}

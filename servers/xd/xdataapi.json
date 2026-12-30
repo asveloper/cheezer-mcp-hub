@@ -1,0 +1,12 @@
+{
+  "name": "xdataapi",
+  "description": "Look up public profiles, posts, threads and followers on X. It only reads.",
+  "publisher": "xdataapi.io",
+  "website": "https://xdataapi.io/",
+  "repository": "https://github.com/xdataapi/xdataapi",
+  "url": "https://api.xdataapi.io/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "xdataapi: X (Twitter) data. Read-only public X (Twitter) data: profiles, tweets, threads, followers, search. Pay per result."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Mailtwine",
+  "description": "Sort mail, draft answers and follow up in your own mailboxes with Mailtwine.",
+  "publisher": "Mailtwine",
+  "website": "https://mailtwine.com/",
+  "url": "https://mcp.mailtwine.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

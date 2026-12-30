@@ -1,0 +1,11 @@
+{
+  "name": "Firecrawl by Nova (CIVAI)",
+  "description": "Scrape, crawl and search web pages through Nova.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-firecrawl-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-firecrawl",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

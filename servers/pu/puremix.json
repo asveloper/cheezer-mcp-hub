@@ -1,0 +1,10 @@
+{
+  "name": "Puremix",
+  "description": "Find video lessons on mixing, mastering and recording music at Puremix.",
+  "publisher": "Puremix",
+  "website": "https://puremix.com/",
+  "url": "https://mcp.puremix.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

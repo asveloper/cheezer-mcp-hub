@@ -1,0 +1,11 @@
+{
+  "name": "MyLens",
+  "description": "Turn texts, files and links into charts and other visuals with MyLens.",
+  "publisher": "MyLens",
+  "website": "https://mylens.ai/",
+  "url": "https://mcp.mylens.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

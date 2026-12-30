@@ -1,0 +1,23 @@
+{
+  "name": "PanchangSaathi",
+  "description": "Look up the Hindu calendar, sunrise and daily timings for cities in India.",
+  "publisher": "PanchangSaathi",
+  "website": "https://panchangsaathi.com/",
+  "repository": "https://github.com/sairajanaveen/panchangsaathi-mcp",
+  "url": "https://panchangsaathi.com/mcp/",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "PanchangSaathi API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "PanchangSaathi. City Panchang, Rahu Kaal, sunrise, vrat context and source-linked temple timings for India."
+}

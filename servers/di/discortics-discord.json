@@ -1,0 +1,11 @@
+{
+  "name": "Discortics Discord",
+  "description": "Discord for setting up channels, roles, tickets and verification from an AI chat.",
+  "publisher": "Discortics",
+  "website": "https://discortics.com/",
+  "repository": "https://github.com/Discortics/discortics-mcp",
+  "url": "https://api.discortics.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 15
+}

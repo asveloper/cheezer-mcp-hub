@@ -1,0 +1,14 @@
+{
+  "name": "Warden Token Terminal",
+  "description": "Find tokens, compare prices and swap them on Base, BNB Chain, Solana and other chains.",
+  "publisher": "Warden Protocol",
+  "website": "https://wardenprotocol.org/",
+  "repository": "https://github.com/warden-protocol/warden-mcp",
+  "url": "https://tokens.wardenprotocol.org/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "aliases": ["warden"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Warden Token Terminal. Find tokens, price swaps and trade onchain on Base, BNB Chain, Robinhood Chain, Arc and Solana."
+}

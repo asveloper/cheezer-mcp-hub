@@ -1,0 +1,12 @@
+{
+  "name": "Nutrition Value",
+  "description": "Look up nutrition facts of 1.9 million foods and keep a food diary, recipes and goals.",
+  "publisher": "NutritionValue.org",
+  "website": "https://www.nutritionvalue.org/integrations.php",
+  "url": "https://api.nutritionvalue.org/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Nutrition Value. Nutrition facts for 1.9M foods, plus your food diary, recipes, custom foods and goals."
+}

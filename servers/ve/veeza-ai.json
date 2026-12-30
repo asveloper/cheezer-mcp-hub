@@ -1,0 +1,10 @@
+{
+  "name": "Veeza AI",
+  "description": "Check whether you need a visa for Europe, the UK or the U.S. and plan the application with Veeza.",
+  "publisher": "Veeza",
+  "website": "https://veeza.ai/",
+  "url": "https://mcp.veeza.ai/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

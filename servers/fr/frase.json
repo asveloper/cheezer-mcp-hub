@@ -1,0 +1,13 @@
+{
+  "name": "Frase",
+  "description": "Research, write and publish articles and follow your visibility in AI answers with Frase.",
+  "publisher": "Frase",
+  "website": "https://www.frase.io/",
+  "repository": "https://github.com/frase-io/mcp-server",
+  "url": "https://next.frase.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Frase. Research, write and publish on FraseCMS. Track AI visibility and traffic. Get ranked next steps."
+}

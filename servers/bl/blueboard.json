@@ -1,0 +1,10 @@
+{
+  "name": "Blueboard",
+  "description": "Look after your managed server from Blueboard, a host in the Czech Republic.",
+  "publisher": "Blueboard",
+  "website": "https://miniserver.cz/",
+  "url": "https://mcp.miniserver.cz/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

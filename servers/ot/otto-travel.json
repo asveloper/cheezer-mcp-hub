@@ -1,0 +1,11 @@
+{
+  "name": "Otto Travel",
+  "description": "Plan, book and manage business trips with flights and hotels through Otto.",
+  "publisher": "Otto Trip",
+  "website": "https://www.ottotheagent.com/",
+  "url": "https://api.ottotheagent.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Otto Travel. Plan, book, and manage business travel.. travel, booking, trips"
+}

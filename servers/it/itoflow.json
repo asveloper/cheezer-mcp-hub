@@ -1,0 +1,11 @@
+{
+  "name": "Itoflow",
+  "description": "Agent stack for portfolio management: quant research, backtests, factor risk and monitoring.",
+  "publisher": "Itoflow",
+  "website": "https://docs.itoflow.ai/",
+  "repository": "https://github.com/itoflow/skills",
+  "url": "https://mcp.itoflow.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 1
+}

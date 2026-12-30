@@ -1,0 +1,10 @@
+{
+  "name": "NervesCloud",
+  "description": "Send new firmware to your IoT devices and see how they are doing in NervesCloud.",
+  "publisher": "NervesCloud",
+  "website": "https://nervescloud.com/",
+  "url": "https://mcp.nervescloud.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "NETZFABRIK",
+  "description": "Look after your hosting, change DNS entries and place orders at the German host NETZFABRIK.",
+  "publisher": "NETZFABRIK",
+  "website": "https://netzfabrik.com/",
+  "url": "https://mcp.netzfabrik.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

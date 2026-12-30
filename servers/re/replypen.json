@@ -1,0 +1,11 @@
+{
+  "name": "ReplyPen",
+  "description": "Grounded support investigation for ReplyPen customers. Sign in with your ReplyPen account.",
+  "publisher": "ReplyPen",
+  "website": "https://replypen.com/",
+  "repository": "https://github.com/replypen/replypen-gemini-extension",
+  "url": "https://app.replypen.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

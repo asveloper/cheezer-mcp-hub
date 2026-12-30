@@ -1,0 +1,101 @@
+{
+  "name": "Accessibility Agents",
+  "description": "Check HTML, links, forms and colors against WCAG 2.2 and get accessibility guidelines for each kind of component.",
+  "publisher": "Community Access",
+  "repository": "https://github.com/Community-Access/accessibility-agents",
+  "category": "design",
+  "signIn": ["none"],
+  "stars": 483,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "Community-Access/accessibility-agents",
+      "commit": "a538edc9edfb98cdd8bae96d6b79542874b478f7",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["mcp-server/dist/stdio.mjs"],
+    "env": {
+      "A11Y_MCP_TOOLSET": "hosted"
+    },
+    "lives": false,
+    "bytes": 6164480
+  },
+  "tools": [
+    {
+      "name": "check_contrast",
+      "title": "Check Contrast Ratio",
+      "description": "Calculate WCAG contrast ratio between two colors. Returns the ratio and whether it passes AA for normal text (4.5:1), large text (3:1), and UI components (3:1).",
+      "readOnly": true
+    },
+    {
+      "name": "check_apca_contrast",
+      "title": "Check APCA Contrast (Experimental)",
+      "description": "Calculate APCA lightness contrast between two colours, an experimental perceptual method that no WCAG standard, and not the current WCAG 3.0 draft, includes.",
+      "readOnly": true
+    },
+    {
+      "name": "get_accessibility_guidelines",
+      "title": "Get Accessibility Guidelines",
+      "description": "Get detailed WCAG AA accessibility guidelines for a specific component type. Returns requirements, code examples, and common mistakes.",
+      "readOnly": true
+    },
+    {
+      "name": "check_heading_structure",
+      "title": "Check Heading Structure",
+      "description": "Analyze HTML content for heading hierarchy issues: skipped levels, multiple H1s, missing H1, empty headings.",
+      "readOnly": true
+    },
+    {
+      "name": "check_link_text",
+      "title": "Check Link Text",
+      "description": "Analyze HTML for ambiguous or missing link text. Checks for 'click here', 'read more', empty links.",
+      "readOnly": true
+    },
+    {
+      "name": "check_form_labels",
+      "title": "Check Form Labels",
+      "description": "Analyze HTML form inputs for missing accessible labels. Checks , aria-label, aria-labelledby, and title.",
+      "readOnly": true
+    },
+    {
+      "name": "check_color_blindness",
+      "title": "Check Color Blindness",
+      "description": "Simulate how a color pair looks under different types of color vision deficiency (protanopia, deuteranopia, tritanopia, achromatopsia). Returns simulated colors and whether distinction is maintained.",
+      "readOnly": true
+    },
+    {
+      "name": "check_reading_level",
+      "title": "Check Reading Level",
+      "description": "Estimate the reading level of a passage and report whether it meets the requested grade.",
+      "readOnly": true
+    },
+    {
+      "name": "scan_uploaded_document",
+      "title": "Scan an uploaded document",
+      "description": "Scan a Word, Excel, PowerPoint, PDF, ePub, Markdown or HTML file, sent as base64, for accessibility problems; the file is deleted after the scan.",
+      "readOnly": true
+    },
+    {
+      "name": "get_specialist",
+      "title": "Get a specialist's instructions",
+      "description": "Return one Accessibility Agents specialist's full instructions, such as word-accessibility, so you can review the way it does; with no name, list them all.",
+      "readOnly": true
+    },
+    {
+      "name": "extract_document_images",
+      "title": "Extract a document's pictures",
+      "description": "Return the pictures in a Word, PowerPoint, Excel, ePub or PDF file as images you can see, each with a key, its place and current alt text, for writing alt text.",
+      "readOnly": true
+    },
+    {
+      "name": "write_document_alt_text",
+      "title": "Write alt text into a document",
+      "description": "Put alt text into the pictures of a Word, PowerPoint, Excel or ePub file, by the keys extract_document_images gave, and return the file.",
+      "readOnly": true
+    }
+  ]
+}

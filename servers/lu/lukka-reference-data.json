@@ -1,0 +1,12 @@
+{
+  "name": "Lukka Reference Data",
+  "description": "Look up how digital assets are classed and scored and which companies deal in them.",
+  "publisher": "Lukka",
+  "website": "https://lukka.tech/",
+  "url": "https://refdata.mcp.lukka.tech",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Lukka Reference Data MCP. Institutional asset taxonomy, scores, entity and VASP directories, mappings and crypto actions."
+}

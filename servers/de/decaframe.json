@@ -1,0 +1,85 @@
+{
+  "name": "decaframe",
+  "description": "Rewrite and lay out decks, reports and one-pagers that are kept in your decaframe workspace. It sends you a link to sign in.",
+  "publisher": "decaframe",
+  "website": "https://decaframe.com/",
+  "repository": "https://github.com/decaframe/decaframe",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true,
+  "stars": 0,
+  "searchText": "e-signature, electronic signature",
+  "excludeTools": ["export_html"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "decaframe",
+      "version": "0.4.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "deca",
+    "args": ["mcp"],
+    "env": {
+      "DECAFRAME_NO_BROWSER": "1"
+    },
+    "lives": true,
+    "bytes": 313987072
+  },
+  "tools": [
+    {
+      "name": "describe_block",
+      "title": "The block menu, or one block in depth",
+      "description": "LIST every block — THE BLOCK MENU — when called with no type: one short row per block — what it is, when to pick it, how many entries it is designed for, which slots it draws, and its styles, shapes…"
+    },
+    {
+      "name": "get_document",
+      "title": "Read the document",
+      "description": "The whole document: every page with its id, heading and blocks, and every block with its id, type and entries. Entry ids are what set_block and set_page match on — echo one back to change that entry…"
+    },
+    {
+      "name": "list_templates",
+      "title": "List the templates",
+      "description": "The composed page designs on the shelf, each with the content it suits and the look it wears. Add one with add_page and its templateId — or add a blank page and compose it yourself with add_block…"
+    },
+    {
+      "name": "add_page",
+      "title": "Add a page",
+      "description": "Append a page, or insert one before another. TWO WAYS, and the CONTENT decides: pass a templateId from list_templates for a page that arrives COMPOSED — heading, blocks, shape and design already…"
+    },
+    {
+      "name": "remove",
+      "title": "Remove a page or a block",
+      "description": "Delete or remove by id — a PAGE and everything on it, or a BLOCK and everything in it (a layout included, with every block in its columns). This is how the blank page a document starts with goes, if…"
+    },
+    {
+      "name": "open_document",
+      "title": "Open or name the document file",
+      "description": "Choose the file this document is saved in. If the file exists it is OPENED and becomes the document you are working on; if it does not, it is where this document will be saved. Call it BEFORE…"
+    },
+    {
+      "name": "sign_in",
+      "title": "Sign the person in to their decaframe account",
+      "description": "ONLY when the person asks to sign in, or open_document refused a workspace document as signed out — NEVER to start authoring, which needs no account. FIRST CALL: returns a link — show it to the…"
+    },
+    {
+      "name": "set_document",
+      "title": "Set the document's title, shape or palette",
+      "description": "Change facts that belong to the WHOLE document rather than to one page: its title, its frame shape, where content sits in each frame, and which palette it is designed in. Omitted fields are left…"
+    },
+    {
+      "name": "set_page",
+      "title": "Set a page's heading, look or block content",
+      "description": "Update a page's own heading and look, and FILL ITS BLOCKS IN ONE CALL. Omitted fields are left alone; an empty string removes that heading slot. blocks takes the payload each block's archetype takes…"
+    },
+    {
+      "name": "add_block",
+      "title": "Add a block to a page",
+      "description": "Put ONE block on a page, or inside a layout's column — any block in the catalogue, chosen by type for what the content IS: a passage of prose (paragraphs, headings, lists, a quote — content, one line…"
+    },
+    {
+      "name": "set_block",
+      "title": "Change a block: its content, its type, its shape or its style",
+      "description": "Update, edit or rewrite one block in place by id — its content, what it IS, and how it looks, in one call; omitted fields are left alone. CONTENT: send the payload its archetype takes. entries…"
+    }
+  ]
+}

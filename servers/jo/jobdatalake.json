@@ -1,0 +1,10 @@
+{
+  "name": "JobDataLake",
+  "description": "Search jobs from the career pages of companies by pay, skills and place in JobDataLake.",
+  "publisher": "JobDataLake",
+  "website": "https://jobdatalake.com/",
+  "url": "https://mcp.jobdatalake.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

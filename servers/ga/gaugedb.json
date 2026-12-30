@@ -1,0 +1,11 @@
+{
+  "name": "GaugeDB",
+  "description": "Look up Steam games: players, reviews, prices in each region, deals and coming games.",
+  "publisher": "GaugeDB",
+  "website": "https://gaugedb.com/",
+  "url": "https://gaugedb.com/integrations/public-games/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GaugeDB. Steam players, reviews, regional prices and lows, deals, top and upcoming games, and history."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TrendWidget",
+  "description": "See what people search for right now in South Korea, the U.S. and Japan.",
+  "publisher": "TrendWidget",
+  "website": "https://www.trendwidget.app/",
+  "url": "https://api.trendwidget.app/mcp",
+  "category": "search",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "실검위젯 (TrendWidget) — 실시간 검색어. 실시간 검색어(실검) 순위·AI 요약·속보. Live trending searches for Korea, US, Japan with AI summaries."
+}

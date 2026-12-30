@@ -1,0 +1,11 @@
+{
+  "name": "Judaro",
+  "description": "Look up Israeli laws, court decisions and how lawyers work with them, in Judaro. It only reads.",
+  "publisher": "Judaro",
+  "website": "https://judaro.com/connect/en/",
+  "url": "https://mcp.judaro.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Judaro: Israeli Law & Legal Know-How. Israeli law for lawyers: statutes, case law, playbooks and legal skills by domain. Read-only, OAuth."
+}

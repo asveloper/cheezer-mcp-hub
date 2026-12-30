@@ -1,0 +1,11 @@
+{
+  "name": "GameAnalytics",
+  "description": "Ask how people play your games, with the figures GameAnalytics collects.",
+  "publisher": "GameAnalytics",
+  "website": "https://gameanalytics.com/",
+  "url": "https://mcp.gameanalytics.com/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

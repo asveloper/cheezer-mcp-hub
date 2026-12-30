@@ -1,0 +1,11 @@
+{
+  "name": "Nexqual",
+  "description": "See prices, insider trades and fund holdings of U.S. stocks on Nexqual. It only reads.",
+  "publisher": "Nexqual",
+  "website": "https://mcp.nexqual.com/",
+  "url": "https://mcp.nexqual.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Nexqual. US stock quotes, analyst targets, superinvestor 13F, insider buys and earnings from SEC filings"
+}

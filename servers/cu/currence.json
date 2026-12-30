@@ -1,0 +1,11 @@
+{
+  "name": "Currence",
+  "description": "Look up new power plants, data centers and other energy projects in the market data of Currence.",
+  "publisher": "Currence",
+  "website": "https://currence.ai/",
+  "url": "https://mcp.currence.ai/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

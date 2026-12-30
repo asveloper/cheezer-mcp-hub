@@ -1,0 +1,11 @@
+{
+  "name": "CueFrame",
+  "description": "Turn footage into finished video: reframing, captions behind the subject, motion graphics, renders.",
+  "publisher": "CueFrame",
+  "website": "https://cueframe.ai/",
+  "repository": "https://github.com/cueframe-ai/cueframe-mcp",
+  "url": "https://api.cueframe.ai/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

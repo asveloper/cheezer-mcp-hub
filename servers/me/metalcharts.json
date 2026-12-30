@@ -1,0 +1,12 @@
+{
+  "name": "MetalCharts",
+  "description": "Follow live and past metal prices, warehouse stocks and traders' positions.",
+  "publisher": "MetalCharts",
+  "website": "https://metalcharts.org/",
+  "url": "https://api.metalcharts.org/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MetalCharts. Live and historical metal prices, COMEX inventory, CFTC positioning and Shanghai premiums."
+}

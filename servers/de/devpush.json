@@ -1,0 +1,10 @@
+{
+  "name": "devpush",
+  "description": "Deploy your GitHub projects to your own servers with devpush and read their logs.",
+  "publisher": "devpush",
+  "website": "https://devpu.sh/",
+  "url": "https://app.devpu.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

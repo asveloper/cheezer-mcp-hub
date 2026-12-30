@@ -1,0 +1,12 @@
+{
+  "name": "Fathom",
+  "description": "Search summaries, transcripts and action items of meetings recorded with Fathom.",
+  "publisher": "Fathom",
+  "website": "https://fathom.ai/",
+  "url": "https://api.fathom.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Give your AI assistant real meeting context via Fathom so every output grounded in your work"
+}

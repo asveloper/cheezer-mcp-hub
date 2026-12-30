@@ -1,0 +1,11 @@
+{
+  "name": "RareCloud",
+  "description": "Start and look after cloud servers in Europe on RareCloud.",
+  "publisher": "RareCloud",
+  "website": "https://rarecloud.io/",
+  "url": "https://api.rarecloud.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

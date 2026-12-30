@@ -1,0 +1,11 @@
+{
+  "name": "Codex Reset",
+  "description": "Read-only Codex usage-limit reset data: 24/48h reset forecast, dated reset record, service status.",
+  "publisher": "suvadadepolo-blip",
+  "website": "https://codex-reset.com/developers",
+  "repository": "https://github.com/suvadadepolo-blip/codex-reset-mcp",
+  "url": "https://codex-reset.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1
+}

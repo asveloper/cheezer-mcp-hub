@@ -1,0 +1,10 @@
+{
+  "name": "CircuitPlan",
+  "description": "Turn a circuit drawing into a breadboard layout, step by step, and check it for common mistakes.",
+  "publisher": "CircuitPlan",
+  "website": "https://circuitplan.com/",
+  "url": "https://circuitplan.com/mcp",
+  "category": "design",
+  "signIn": ["none"],
+  "reviewed": true
+}

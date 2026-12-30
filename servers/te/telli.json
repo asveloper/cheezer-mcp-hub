@@ -1,0 +1,11 @@
+{
+  "name": "telli",
+  "description": "See the phone calls that the voice bots of telli make and take for your company.",
+  "publisher": "telli",
+  "website": "https://telli.com/",
+  "url": "https://mcp.telli.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

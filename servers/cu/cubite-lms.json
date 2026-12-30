@@ -1,0 +1,11 @@
+{
+  "name": "Cubite LMS",
+  "description": "LMS (learning management system): manage courses, SCORM/xAPI, learners, certificates and reports.",
+  "publisher": "amirtds",
+  "website": "https://cubite.io/",
+  "repository": "https://github.com/amirtds/cubite-mcp",
+  "url": "https://cubite.io/api/mcp/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

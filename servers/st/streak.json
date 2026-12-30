@@ -1,0 +1,12 @@
+{
+  "name": "Streak",
+  "description": "Look up and update the deals and contacts of the CRM you keep in Gmail with Streak.",
+  "publisher": "Streak",
+  "website": "https://streak.com/",
+  "url": "https://api.streak.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "CRM"
+}

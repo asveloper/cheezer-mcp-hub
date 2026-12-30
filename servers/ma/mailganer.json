@@ -1,0 +1,25 @@
+{
+  "name": "Mailganer",
+  "description": "Read email campaign results and manage segments and templates in Mailganer.",
+  "publisher": "Mailganer",
+  "website": "https://mailganer.com/",
+  "repository": "https://github.com/dkanster/MCP-Mailganer",
+  "url": "https://mcp.mailganer.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Mailganer API key",
+      "hint": "Token with your Mailganer account API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Mailganer MCP. Mailganer: email campaign and trigger analytics, audience segments, and HTML email templates.. email marketing, newsletters, mailing"
+}

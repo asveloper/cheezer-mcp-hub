@@ -1,0 +1,11 @@
+{
+  "name": "Bills AI",
+  "description": "Convert bank statement PDFs to CSV and read saved statements and transactions. Read-only, OAuth.",
+  "publisher": "airdropfi",
+  "website": "https://billsai.cc/",
+  "repository": "https://github.com/airdropfi/billsai-gemini-extension",
+  "url": "https://billsai.cc/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "CREHQ Location Intelligence",
+  "description": "Look up brands with their sites, franchises, credit and who belongs to whom in CREHQ.",
+  "publisher": "CREHQ",
+  "website": "https://crehq.com/",
+  "repository": "https://github.com/groundroof/crehq-mcp-server",
+  "url": "https://mcp.crehq.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CREHQ Location Intelligence. CREHQ entity affiliation, brand, site, franchise, credit, and location-intelligence tools."
+}

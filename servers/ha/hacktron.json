@@ -1,0 +1,11 @@
+{
+  "name": "Hacktron",
+  "description": "See the security holes that Hacktron found in your code and apps.",
+  "publisher": "Hacktron",
+  "website": "https://hacktron.ai/",
+  "url": "https://mcp.hacktron.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

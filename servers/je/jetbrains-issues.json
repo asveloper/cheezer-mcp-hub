@@ -1,0 +1,11 @@
+{
+  "name": "JetBrains Issues",
+  "description": "Search and report bugs and wishes for JetBrains products in their public YouTrack.",
+  "publisher": "JetBrains",
+  "website": "https://jetbrains.com/",
+  "url": "https://youtrack.jetbrains.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

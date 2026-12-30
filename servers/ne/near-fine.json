@@ -1,0 +1,11 @@
+{
+  "name": "Near Fine",
+  "description": "Search booksellers worldwide for any book, new or used, and get a message when a copy turns up.",
+  "publisher": "Near Fine",
+  "website": "https://nearfine.com/assistants",
+  "url": "https://nearfine.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Near Fine. Search booksellers worldwide for any book, new or used, and set alerts for copies not listed yet."
+}

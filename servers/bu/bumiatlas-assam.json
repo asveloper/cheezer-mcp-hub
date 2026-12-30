@@ -1,0 +1,12 @@
+{
+  "name": "BumiAtlas Assam",
+  "description": "Look up a plot of land in Assam, India, by its place, with pictures from space.",
+  "publisher": "BumiAtlas",
+  "website": "https://bumiatlas.com/",
+  "repository": "https://github.com/BumiAtlas/assam-dag-parcels-mcp",
+  "url": "https://bumiatlas.com/mcp/assam",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Assam Dag Parcels (Bhuvan). Assam cadastral dag parcels from Bhuvan by coordinates, with satellite map images."
+}

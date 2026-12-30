@@ -1,0 +1,13 @@
+{
+  "name": "AudioPod AI",
+  "description": "Take the noise out of a recording, split a song into its parts or turn speech into text.",
+  "publisher": "AudioPod",
+  "website": "https://docs.audiopod.ai/agents",
+  "repository": "https://github.com/AudiopodAI/audiopod-mcp",
+  "url": "https://mcp.audiopod.ai/core",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AudioPod AI (core). Transcribe with speaker labels, split stems, remove noise, separate speakers, convert audio to MIDI."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Zomato Restaurant Scraper & API",
+  "description": "Look up restaurants on Zomato by city and cuisine, with phone numbers.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/zomato-restaurant-scraper",
+  "repository": "https://github.com/AnshumanAtrey/zomato-restaurant-scraper",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/zomato-restaurant-scraper",
+  "category": "lifestyle",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

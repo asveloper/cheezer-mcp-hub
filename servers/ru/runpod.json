@@ -1,0 +1,9 @@
+{
+  "name": "Runpod",
+  "description": "Start and manage cloud GPUs, serverless endpoints and storage on Runpod.",
+  "publisher": "Runpod",
+  "url": "https://mcp.getrunpod.io",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

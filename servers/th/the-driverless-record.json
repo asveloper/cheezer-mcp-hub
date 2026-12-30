@@ -1,0 +1,23 @@
+{
+  "name": "The Driverless Record",
+  "description": "Look up self-driving services worldwide: who runs them, who is aboard and what went wrong.",
+  "publisher": "The Driverless Record",
+  "website": "https://driverlessrecord.com/",
+  "url": "https://driverlessrecord.com/mcp",
+  "category": "knowledge",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "The Driverless Record API key",
+      "hint": "Only for the four paid tools; the open tools need no key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "The Driverless Record. Self-driving services worldwide: who runs each, who is aboard, and whether launch dates were kept"
+}

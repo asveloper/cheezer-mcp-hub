@@ -1,0 +1,33 @@
+{
+  "name": "Clickwise Affiliate Network",
+  "description": "Affiliate links, programs, deals and product search. Clickwise may earn a commission.",
+  "publisher": "softdevfz",
+  "website": "https://partners.clickwise.net/developers/",
+  "repository": "https://github.com/softdevfz/clickwise-api",
+  "url": "https://partners.clickwise.net/api/v1/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Clickwise API key, optional. Program discovery, deals, catalog stats and tracked links work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    },
+    {
+      "id": "key1",
+      "label": "API key",
+      "hint": "Merchant token, optional. Only the merchant tools that say \"Merchant token required\" use it: tracking test link, conversions key, integration status and results.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 3
+}

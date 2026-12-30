@@ -1,0 +1,11 @@
+{
+  "name": "Udemy Business",
+  "description": "Search the courses, videos and learning paths of your Udemy Business library.",
+  "publisher": "Udemy",
+  "website": "https://www.udemy.com/",
+  "url": "https://api.udemy.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

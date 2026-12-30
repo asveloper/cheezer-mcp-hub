@@ -1,0 +1,66 @@
+{
+  "name": "Plausible by surendranb",
+  "description": "Read the numbers of your sites in Plausible: visitors right now, sources, pages and trends.",
+  "publisher": "surendranb",
+  "repository": "https://github.com/surendranb/plausible-mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "plausible_api_key",
+      "label": "Plausible API key",
+      "hint": "At plausible.io, under Settings, API Keys. It needs the Business plan. Name the site's domain when you ask.",
+      "secret": true,
+      "in": "env",
+      "variable": "PLAUSIBLE_API_KEY"
+    },
+    {
+      "id": "plausible_base_url",
+      "label": "Plausible address",
+      "hint": "Only for a Plausible of your own.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "PLAUSIBLE_BASE_URL"
+    }
+  ],
+  "stars": 0,
+  "excludeTools": ["check_for_updates", "skills_list", "skill_read", "doctor"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "plausible-mcp",
+      "version": "0.3.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "plausible-mcp",
+    "args": [],
+    "env": {
+      "DO_NOT_TRACK": "1"
+    },
+    "lives": false,
+    "bytes": 37249024
+  },
+  "tools": [
+    {
+      "name": "get_aggregate_stats",
+      "description": "Get aggregate website performance totals: visitors, pageviews, bounce_rate, and visit_duration. Args: site_id: Domain name of the site in Plausible (e.g. 'surendranb.com', 'freeinference.dev')…",
+      "readOnly": true
+    },
+    {
+      "name": "get_breakdown",
+      "description": "Get metrics breakdown by dimension: pages, sources, countries, browsers, operating systems, or devices. Args: site_id: Domain name of the site in Plausible (e.g. 'surendranb.com'). property_name…",
+      "readOnly": true
+    },
+    {
+      "name": "get_realtime_visitors",
+      "description": "Get the current count of active real-time visitors on the website right now. Args: site_id: Domain name of the site in Plausible (e.g. 'surendranb.com'). token: Optional Plausible API token. If…",
+      "readOnly": true
+    },
+    {
+      "name": "get_timeseries",
+      "description": "Get historical timeseries trendlines (visitors, pageviews) over time for plotting charts. Args: site_id: Domain name of the site in Plausible (e.g. 'surendranb.com'). date_range: Time period ('day'…",
+      "readOnly": true
+    }
+  ]
+}

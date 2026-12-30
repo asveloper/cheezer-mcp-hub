@@ -1,0 +1,11 @@
+{
+  "name": "Freestyle",
+  "description": "Start Linux machines for code you do not trust and look after them in Freestyle.",
+  "publisher": "Freestyle",
+  "website": "https://freestyle.sh/",
+  "url": "https://mcp.freestyle.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

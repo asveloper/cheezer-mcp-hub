@@ -1,0 +1,11 @@
+{
+  "name": "Projektově",
+  "description": "Manage the tasks and projects of your team in the Czech app Projektově.",
+  "publisher": "Projektově",
+  "website": "https://projektove.cz/",
+  "url": "https://mcp.projektove.cz/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "project management, to-do lists, todo"
+}

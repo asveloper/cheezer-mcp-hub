@@ -1,0 +1,12 @@
+{
+  "name": "Feedbk",
+  "description": "Build surveys that ask people further by themselves, with Feedbk from Germany.",
+  "publisher": "Feedbk",
+  "website": "https://feedbk.ai/",
+  "repository": "https://github.com/feedbk-ai/feedbk-mcp-server",
+  "url": "https://mcp.feedbk.ai/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Create AI surveys with dynamic follow-up probing directly from your AI assistant."
+}

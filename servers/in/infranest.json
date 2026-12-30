@@ -1,0 +1,11 @@
+{
+  "name": "InfraNest",
+  "description": "Monitor websites, servers, domains and SSL with InfraNest, and ask your AI assistant what is down.",
+  "publisher": "InfraNest-Infrastructure-Organized",
+  "website": "https://infranest.io/",
+  "repository": "https://github.com/InfraNest-Infrastructure-Organized/infranest-mcp",
+  "url": "https://api.infranest.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

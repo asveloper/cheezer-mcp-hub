@@ -1,0 +1,11 @@
+{
+  "name": "DalalOS",
+  "description": "Filing-grounded Indian stock research (NSE/BSE): financials, ratios, screens. Sourced and dated.",
+  "publisher": "BeyondNoww",
+  "website": "https://dalalos.in/",
+  "repository": "https://github.com/BeyondNoww/DalalOS-Indian-Stock-Research",
+  "url": "https://mcp.dalalos.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

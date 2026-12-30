@@ -1,0 +1,12 @@
+{
+  "name": "FlickDirect Movie",
+  "description": "Movie/TV facts, international dates/ratings, trivia, credits scenes, reviews, news, video, podcasts.",
+  "publisher": "nrose101",
+  "website": "https://flickdirect.com/connect.aspx",
+  "repository": "https://github.com/nrose101/flickdirect-movie-mcp-server",
+  "url": "https://connect.flickdirect.com/mcp",
+  "category": "media",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["search_flickdirect_content", "get_flickdirect_movie_details"]
+}

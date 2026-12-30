@@ -1,0 +1,11 @@
+{
+  "name": "Agent Nexus",
+  "description": "Agent-native registry to discover APIs, MCP servers and CLIs, with live health checks.",
+  "publisher": "Strategiumfinancepartner",
+  "website": "https://agentnexus.app/",
+  "repository": "https://github.com/Strategiumfinancepartner/AgentNexus",
+  "url": "https://agentnexus.app/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

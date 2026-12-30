@@ -1,0 +1,13 @@
+{
+  "name": "Waitlister",
+  "description": "Make a waitlist with a landing page for your launch, see who signed up and write to them.",
+  "publisher": "Waitlister",
+  "website": "https://waitlister.me/",
+  "repository": "https://github.com/ilpr/waitlister-mcp",
+  "url": "https://mcp.waitlister.me/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "stars": 0
+}

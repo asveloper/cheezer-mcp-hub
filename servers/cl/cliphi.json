@@ -1,0 +1,22 @@
+{
+  "name": "Cliphi",
+  "description": "Turn your long video into ready-to-post vertical clips with captions. Free previews first; renders report their exact cost.",
+  "publisher": "Cliphi",
+  "repository": "https://github.com/cliphiapp/cliphi-gemini-extension",
+  "url": "https://www.cliphi.com/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "cliphi_api_key",
+      "label": "API Key",
+      "hint": "Your Cliphi API key (chp_live_...). Create one at cliphi.com/studio/settings/api-keys.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

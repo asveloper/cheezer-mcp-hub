@@ -1,0 +1,11 @@
+{
+  "name": "Incapto",
+  "description": "See and change your coffee subscription at Incapto, which sells freshly roasted beans.",
+  "publisher": "Incapto",
+  "website": "https://incapto.com/",
+  "url": "https://mcp.incapto.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

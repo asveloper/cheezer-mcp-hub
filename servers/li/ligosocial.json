@@ -1,0 +1,12 @@
+{
+  "name": "LigoSocial",
+  "description": "Write LinkedIn posts that sound like you and have LiGo put them online now or later.",
+  "publisher": "LiGo",
+  "website": "https://ligosocial.com/",
+  "url": "https://ligosocial.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LigoSocial (LiGo) for LinkedIn. Draft LinkedIn posts in your voice, then schedule or publish them through LinkedIn's official API."
+}

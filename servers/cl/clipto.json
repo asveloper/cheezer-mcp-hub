@@ -1,0 +1,11 @@
+{
+  "name": "Clipto",
+  "description": "Search the videos, recordings and documents you keep in Clipto. It only reads.",
+  "publisher": "Clipto",
+  "website": "https://clipto.com/",
+  "url": "https://mcp.clipto.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Airwallex",
+  "description": "Check balances and manage payments, cards and transfers in your Airwallex business account.",
+  "publisher": "Airwallex",
+  "website": "https://www.airwallex.com/",
+  "url": "https://mcp.airwallex.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

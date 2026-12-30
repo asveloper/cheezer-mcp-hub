@@ -1,0 +1,11 @@
+{
+  "name": "Speech Revolutions",
+  "description": "Transcribe audio and video with word timestamps, language detection and speaker labels.",
+  "publisher": "Speech Revolutions",
+  "website": "https://docs.speechrevolutions.com/",
+  "repository": "https://github.com/SpeechRevolutions/mcp-server",
+  "url": "https://mcp.speechrevolutions.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

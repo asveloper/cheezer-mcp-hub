@@ -1,0 +1,30 @@
+{
+  "name": "BoldSign (EU, Canada, Australia)",
+  "description": "Send documents to sign and see who has signed in BoldSign, for accounts in the EU, Canada or Australia.",
+  "publisher": "BoldSign",
+  "website": "https://boldsign.com/",
+  "url": "https://mcp-{region}.boldsign.com/mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "BoldSign region",
+      "hint": "eu, ca or au: where your BoldSign account is.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "BoldSign API key",
+      "hint": "In BoldSign under API, API Key.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "e-signature, electronic signature"
+}

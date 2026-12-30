@@ -1,0 +1,23 @@
+{
+  "name": "Parcel GPS",
+  "description": "Find the borders and register number of a piece of land in Spain, Italy and 25 more countries.",
+  "publisher": "Parcel GPS",
+  "website": "https://www.catastrogps.es/developers",
+  "repository": "https://github.com/TheHiddenPandaDev/catastro_gps_mcp",
+  "url": "https://mcp.parcelgps.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Parcel GPS API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Catastro GPS. Official cadastral parcels of 27 European countries by reference and coordinates, partial in UK, SE"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Invompt",
+  "description": "Write invoices from what you tell about your work, check them and send them to clients.",
+  "publisher": "Invompt",
+  "website": "https://invompt.com/",
+  "repository": "https://github.com/Invompt/invompt-mcp",
+  "url": "https://mcp.invompt.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Continue as guest on hosted MCP; review invoices before send."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "3Dstudio AI Render",
+  "description": "Turn a view from SketchUp, Revit or Rhino, a sketch or a photo into a realistic render.",
+  "publisher": "3Dstudio",
+  "website": "https://3dstudio.co/",
+  "url": "https://app.3dstudio.co/api/mcp/auth",
+  "category": "design",
+  "signIn": ["oauth"],
+  "aliases": ["3dstudio"],
+  "reviewed": true,
+  "searchText": "3Dstudio.co AI Render Studio. Turn a 3D model screenshot into a photoreal architectural render; change, relight, list renders."
+}

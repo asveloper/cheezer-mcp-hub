@@ -1,0 +1,11 @@
+{
+  "name": "EatFirst",
+  "description": "Find caterers for your office or your event on EatFirst.",
+  "publisher": "EatFirst",
+  "website": "https://eatfirst.com/",
+  "url": "https://mcp.eatfirst.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

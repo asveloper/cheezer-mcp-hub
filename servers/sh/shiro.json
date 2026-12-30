@@ -1,0 +1,11 @@
+{
+  "name": "Shiro",
+  "description": "Work on your book: scenes, outline, World, every change kept in History.",
+  "publisher": "meetshiro",
+  "website": "https://meetshiro.com/agents/",
+  "repository": "https://github.com/meetshiro/shiro-mcp",
+  "url": "https://api.meetshiro.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 1
+}

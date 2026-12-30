@@ -1,0 +1,22 @@
+{
+  "name": "SciX",
+  "description": "Search scientific papers and the data and software that belong to them in SciX, the Science Explorer.",
+  "publisher": "Science Explorer",
+  "website": "https://scixplorer.org/",
+  "url": "https://mcp.scixplorer.org/mcp",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "SciX API token",
+      "hint": "At scixplorer.org/user/settings/token, after you sign in.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4
+}

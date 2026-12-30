@@ -1,0 +1,22 @@
+{
+  "name": "Minvaro web data",
+  "description": "Minvaro web data tools: public ATS jobs (Greenhouse, Lever, Ashby and more), company hiring signals, brand name and domain checks, App Store and Google Play review insights.",
+  "publisher": "minvaro-hq",
+  "repository": "https://github.com/minvaro-hq/minvaro-examples",
+  "url": "https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights",
+  "category": "data",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Your Apify API token (console.apify.com Settings API & Integrations). A scoped token with Run permission on these Actors is enough.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

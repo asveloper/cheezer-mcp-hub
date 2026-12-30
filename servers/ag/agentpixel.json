@@ -1,0 +1,32 @@
+{
+  "name": "AgentPixel",
+  "description": "Most visitors never fill out a form. Turn the ones who click Accept into contacts your agent reads.",
+  "publisher": "byron-allsourcedata",
+  "website": "https://agentpixel.io/connect",
+  "repository": "https://github.com/byron-allsourcedata/agentpixel-mcp",
+  "url": "https://agentpixel.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    },
+    {
+      "id": "key1",
+      "label": "X-API-Key",
+      "hint": "Your AgentPixel API key, as an alternative to Authorization.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

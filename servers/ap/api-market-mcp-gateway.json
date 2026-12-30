@@ -1,0 +1,11 @@
+{
+  "name": "API.market MCP Gateway",
+  "description": "Connect to 580+ APIs with OAuth or API-key auth. Hosted gateway; API pricing varies.",
+  "publisher": "Noveum",
+  "website": "https://api.market/",
+  "repository": "https://github.com/Noveum/api-market-agent-integrations",
+  "url": "https://api.market/api/mcp/gateway",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Replicate",
+  "description": "Find AI models on Replicate, run them and manage your own models and deployments.",
+  "publisher": "Replicate",
+  "website": "https://replicate.com/",
+  "url": "https://mcp.replicate.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

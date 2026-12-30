@@ -1,0 +1,23 @@
+{
+  "name": "Qelka",
+  "description": "Check phone numbers, email and IP addresses, bank and VAT numbers and more with Qelka.",
+  "publisher": "Qelka",
+  "website": "https://qelka.com/",
+  "url": "https://mcp.qelka.com/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Qelka API key",
+      "hint": "In your Qelka account. 100 credits a month cost nothing.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Qelka. Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN, LEI and sanctions with one key."
+}

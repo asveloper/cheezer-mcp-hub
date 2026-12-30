@@ -1,0 +1,11 @@
+{
+  "name": "Construction Company Software",
+  "description": "Construction scheduling and project management: jobs, schedules, subs, budgets, RFIs, daily logs.",
+  "publisher": "Construction Company Software",
+  "website": "https://www.construction-company-software.com/",
+  "repository": "https://github.com/constructioncompanysoftware/mcp",
+  "url": "https://www.construction-company-software.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "BlueCargo",
+  "description": "Check the bills of your freight companies for mistakes in BlueCargo.",
+  "publisher": "BlueCargo",
+  "website": "https://bluecargo.io/",
+  "url": "https://mcp.bluecargo.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

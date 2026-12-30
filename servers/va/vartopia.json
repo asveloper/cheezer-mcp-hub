@@ -1,0 +1,10 @@
+{
+  "name": "Vartopia",
+  "description": "Register sales deals with the makers you sell for and follow them in Vartopia.",
+  "publisher": "Vartopia",
+  "website": "https://vartopia.com/",
+  "url": "https://mcp.vartopia.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

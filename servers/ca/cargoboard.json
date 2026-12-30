@@ -1,0 +1,10 @@
+{
+  "name": "Cargoboard",
+  "description": "Look up freight shipments and their prices at Cargoboard, an online forwarder in Germany.",
+  "publisher": "Cargoboard",
+  "website": "https://cargoboard.com/",
+  "url": "https://mcp.cargoboard.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

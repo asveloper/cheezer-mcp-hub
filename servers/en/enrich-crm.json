@@ -1,0 +1,22 @@
+{
+  "name": "Enrich CRM",
+  "description": "People and company lookups for sales and marketing: profiles, work e-mails, firmographics.",
+  "publisher": "Enrich CRM",
+  "website": "https://enrich-crm.com/",
+  "repository": "https://github.com/enrich-crm/enrich-crm",
+  "url": "https://api.enrich-crm.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

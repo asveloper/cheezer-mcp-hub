@@ -1,0 +1,12 @@
+{
+  "name": "WorkOS",
+  "description": "Manage organizations, users, single sign-on and directory sync in WorkOS.",
+  "publisher": "WorkOS",
+  "website": "https://workos.com/",
+  "url": "https://mcp.workos.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "WorkOS. Manage your WorkOS workspace in plain language: orgs, users, SSO, Directory Sync, and AuthKit."
+}

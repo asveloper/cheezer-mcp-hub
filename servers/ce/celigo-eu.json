@@ -1,0 +1,11 @@
+{
+  "name": "Celigo EU",
+  "description": "Manage the data flows between your business apps in Celigo, for accounts in the EU.",
+  "publisher": "Celigo",
+  "repository": "https://github.com/celigo/ai/blob/main/docs/connect-mcp.md",
+  "url": "https://api.eu.integrator.io/celigo-mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Celigo. Manage your Celigo integrator.io account: integrations, flows, connections, errors, and jobs."
+}

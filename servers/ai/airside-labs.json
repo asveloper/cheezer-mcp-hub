@@ -1,0 +1,11 @@
+{
+  "name": "Airside Labs",
+  "description": "Look up airports, aircraft, airlines, delays and notices to pilots, each with its source.",
+  "publisher": "Airside Labs",
+  "website": "https://airsidelabs.com/tools/docs",
+  "url": "https://mcp.airsidelabs.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Airside Labs Aviation Tools. Airports, aircraft, airlines, NOTAMs, delays and AI use cases, each answer with source and date"
+}

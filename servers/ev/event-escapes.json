@@ -1,0 +1,12 @@
+{
+  "name": "Event Escapes",
+  "description": "Find tickets for sport and concerts with hotels nearby as one trip at Event Escapes.",
+  "publisher": "Event Escapes",
+  "website": "https://eventescapes.com/ai",
+  "repository": "https://github.com/eventescapes/eventescapes-mcp-server",
+  "url": "https://mcp.eventescapes.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Event Escapes. Event travel for AI agents: sports and concert events, hotels near venues, packages, payment links.. travel, booking, trips"
+}

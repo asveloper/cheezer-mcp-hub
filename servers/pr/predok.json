@@ -1,0 +1,10 @@
+{
+  "name": "Predok",
+  "description": "Genealogy research in Ukraine with Predok (predok.ai): the research method as a skill and the Predok with people, parishes, places and archival files with call numbers and scans, each fact tied to its source.",
+  "publisher": "solvek",
+  "repository": "https://github.com/solvek/predok",
+  "url": "https://api.predok.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 1
+}

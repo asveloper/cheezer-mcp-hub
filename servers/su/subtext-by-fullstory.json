@@ -1,0 +1,13 @@
+{
+  "name": "Subtext by Fullstory",
+  "description": "Investigate a recorded user session with its screens, console and network to find a bug.",
+  "publisher": "Fullstory",
+  "website": "https://subtext.fullstory.com/",
+  "repository": "https://github.com/fullstorydev/subtext",
+  "url": "https://api.fullstory.com/mcp/subtext",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "stars": 80
+}

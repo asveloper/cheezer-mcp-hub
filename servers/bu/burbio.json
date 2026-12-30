@@ -1,0 +1,11 @@
+{
+  "name": "Burbio",
+  "description": "Look up the spending, contacts and plans of school districts in the US in Burbio.",
+  "publisher": "Burbio",
+  "website": "https://burbio.com/",
+  "url": "https://mcp.burbio.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

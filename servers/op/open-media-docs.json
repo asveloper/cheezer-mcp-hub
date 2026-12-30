@@ -1,0 +1,10 @@
+{
+  "name": "Open Media Docs",
+  "description": "Read the docs of Open Media's feed and search.",
+  "publisher": "Manifest-Startup",
+  "repository": "https://github.com/Manifest-Startup/OpenMedia",
+  "url": "https://api.openmedia.site/docs/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

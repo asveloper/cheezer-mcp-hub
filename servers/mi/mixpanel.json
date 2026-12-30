@@ -1,0 +1,11 @@
+{
+  "name": "Mixpanel",
+  "description": "Analyze events, funnels, retention and experiments of your product in Mixpanel.",
+  "publisher": "Mixpanel",
+  "website": "https://mixpanel.com/",
+  "url": "https://mcp.mixpanel.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

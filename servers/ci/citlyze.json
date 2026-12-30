@@ -1,0 +1,21 @@
+{
+  "name": "Citlyze",
+  "description": "Read-only access to your Citlyze workspace: AI search visibility, citations, and recommendations.",
+  "publisher": "Citlyze",
+  "website": "https://www.citlyze.com/",
+  "repository": "https://github.com/Citlyze/citlyze-mcp",
+  "url": "https://app.citlyze.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "citlyze_api_key",
+      "label": "Citlyze API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

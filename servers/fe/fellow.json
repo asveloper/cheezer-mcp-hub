@@ -1,0 +1,12 @@
+{
+  "name": "Fellow",
+  "description": "Search meeting notes, transcripts and action items in Fellow.",
+  "publisher": "Fellow.ai",
+  "website": "https://fellow.ai/",
+  "url": "https://fellow.app/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "meeting notes, transcription"
+}

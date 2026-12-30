@@ -1,0 +1,10 @@
+{
+  "name": "Navia",
+  "description": "See your investments at the Indian stock broker Navia and place orders.",
+  "publisher": "Navia",
+  "website": "https://navia.co.in/",
+  "url": "https://mcp.navia.co.in/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

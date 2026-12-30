@@ -1,0 +1,11 @@
+{
+  "name": "Scopable",
+  "description": "Write quotes and reviews for the clients of your IT service firm in Scopable.",
+  "publisher": "Scopable",
+  "website": "https://scopable.io/",
+  "url": "https://mcp.scopable.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Scopable. Scopable MSP API: clients, quotes, assessments, compliance, QBRs. OAuth 2.1, read-only or read-write"
+}

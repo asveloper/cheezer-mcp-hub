@@ -1,0 +1,12 @@
+{
+  "name": "Nameshift",
+  "description": "Search domain names for sale on Nameshift and get a checkout link to buy one.",
+  "publisher": "Nameshift",
+  "website": "https://nameshift.com/",
+  "url": "https://api.nameshift.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Search domains for sale on Nameshift, check pricing, and buy one via a hosted checkout link."
+}

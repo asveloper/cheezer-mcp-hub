@@ -1,0 +1,10 @@
+{
+  "name": "Swif",
+  "description": "See the computers and phones of your company and whether they are safe, in Swif.",
+  "publisher": "Swif",
+  "website": "https://swifteam.com/",
+  "url": "https://mcp.swifteam.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

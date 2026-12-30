@@ -1,0 +1,10 @@
+{
+  "name": "SleepHQ",
+  "description": "See how you breathe at night from the data of your CPAP machine in SleepHQ.",
+  "publisher": "SleepHQ",
+  "website": "https://sleephq.com/",
+  "url": "https://mcp.sleephq.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

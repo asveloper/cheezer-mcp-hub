@@ -1,0 +1,11 @@
+{
+  "name": "LiveRamp",
+  "description": "Work with the audiences and customer data your company keeps in LiveRamp.",
+  "publisher": "LiveRamp",
+  "website": "https://liveramp.com/",
+  "url": "https://mcp.liveramp.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

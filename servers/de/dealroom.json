@@ -1,0 +1,11 @@
+{
+  "name": "Dealroom",
+  "description": "Look up startups, their funding rounds and their investors in Dealroom.",
+  "publisher": "Dealroom",
+  "website": "https://dealroom.co/",
+  "url": "https://mcp.dealroom.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

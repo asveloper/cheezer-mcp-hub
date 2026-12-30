@@ -1,0 +1,11 @@
+{
+  "name": "Scribe Mail",
+  "description": "Email signature management finally simple and measurable. Built for teams & AI agents.",
+  "publisher": "Scribe Mail",
+  "website": "https://www.scribe-mail.com/",
+  "repository": "https://github.com/scribemail/gemini-cli-extension",
+  "url": "https://mcp.scribe-mail.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

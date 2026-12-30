@@ -1,0 +1,164 @@
+{
+  "name": "Ozon by ilyautov",
+  "description": "Sales, orders, stock and prices of a seller's account at Ozon.",
+  "publisher": "ilyautov",
+  "repository": "https://github.com/ilyautov/marketplaces-mcp-ru",
+  "category": "commerce",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "ozon_client_id",
+      "label": "Ozon client ID",
+      "hint": "At seller.ozon.ru, under Settings, API keys.",
+      "secret": false,
+      "in": "env",
+      "variable": "OZON_CLIENT_ID"
+    },
+    {
+      "id": "ozon_api_key",
+      "label": "Ozon API key",
+      "hint": "Beside the client ID.",
+      "secret": true,
+      "in": "env",
+      "variable": "OZON_API_KEY"
+    }
+  ],
+  "stars": 84,
+  "excludeTools": [
+    "ozon_list_cabinets",
+    "ozon_add_cabinet",
+    "ozon_set_key",
+    "ozon_use_cabinet",
+    "ozon_remove_cabinet"
+  ],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "marketplaces-mcp-ru",
+      "version": "0.10.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "ozon-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 36802560
+  },
+  "tools": [
+    {
+      "name": "ozon_check_auth",
+      "title": "OZON check credentials",
+      "description": "Check whether the required credentials are present in the environment. Does NOT reveal secret values — only reports which variables are set. Returns JSON: {\"ready\": bool, \"missing\": [str]…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_list_sections",
+      "title": "OZON list sections",
+      "description": "List API sections and how many catalog endpoints each contains.",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_get_section",
+      "title": "OZON get section",
+      "description": "List all endpoints in one section. Args: section: section name (see ozon_list_sections), e.g. \"statistics\". Returns JSON list of {operation_id, method, path, safety, summary}.",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_search_methods",
+      "title": "OZON search methods",
+      "description": "Search the endpoint catalog by keyword (works in Russian and English). Args: query: free text, e.g. \"остатки\", \"stocks\", \"update price\". limit: max results (1-50). Returns JSON list of matching…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_map",
+      "title": "OZON capabilities map",
+      "description": "The big picture: business entities this API covers and the go-to methods for each. Call with no args to see the whole map (\"you are here\"); pass entity=\"reviews\" (or stocks/prices/orders/…) to list…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_describe_method",
+      "title": "OZON describe method",
+      "description": "Return the full catalog record for one endpoint: method, host, path, scope, safety level, pagination style, rate limit, params and doc URL.",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_call_method",
+      "title": "OZON read catalog method",
+      "description": "Execute one READ endpoint from the catalog by operation_id. Target API: https://docs.ozon.ru/api/seller/. Reads only: nothing here changes data, so it runs without confirmation. To change data use…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_write_method",
+      "title": "OZON write catalog method",
+      "description": "Execute one WRITE endpoint from the catalog: create or update data. Target API: https://docs.ozon.ru/api/seller/. Requires confirm_write=true; nothing is sent without it. Irreversible operations live…"
+    },
+    {
+      "name": "ozon_delete_method",
+      "title": "OZON destructive catalog method",
+      "description": "Execute one DESTRUCTIVE endpoint: deletes or irreversibly changes data. Target API: https://docs.ozon.ru/api/seller/. Both confirm_write=true and i_understand_this_modifies_data=true are required…"
+    },
+    {
+      "name": "ozon_get_raw",
+      "title": "OZON read raw path",
+      "description": "Read ANY endpoint by path, including ones missing from the catalog. Target API: https://docs.ozon.ru/api/seller/. Safe verbs only (GET, HEAD, OPTIONS). To change data use ozon_write_raw, to delete…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_write_raw",
+      "title": "OZON write raw path",
+      "description": "Create or update data at ANY path, including paths not in the catalog. Target API: https://docs.ozon.ru/api/seller/. POST, PUT and PATCH only; requires confirm_write=true. Args: method: POST, PUT or…"
+    },
+    {
+      "name": "ozon_delete_raw",
+      "title": "OZON destructive raw path",
+      "description": "Delete data at ANY path, including paths not in the catalog. Target API: https://docs.ozon.ru/api/seller/. DELETE only. Both confirm_write=true and i_understand_this_modifies_data=true are required…"
+    },
+    {
+      "name": "ozon_fetch_all",
+      "title": "OZON fetch all pages",
+      "description": "Auto-paginate a read endpoint and return every row in one response. Handles offset, last_id, cursor (Ozon v4/v5), page, WB lastChangeDate and WB adverts next cursor styles. The array path is taken…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_list_workflows",
+      "title": "OZON list workflows",
+      "description": "List ready-made analytical workflows (recipes) for this marketplace. Returns JSON: [{name, category, when_to_use}]. Use {svc}_get_workflow to fetch the full step-by-step plan for one.",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_get_workflow",
+      "title": "OZON get workflow",
+      "description": "Return the full plan for one workflow: ordered steps (each naming a catalog operation_id and why), interpretation guidance, and common mistakes to avoid. Args: name: workflow name (see…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_get_products",
+      "title": "Ozon product list",
+      "description": "List Ozon products (one page). Args: visibility: ALL | VISIBLE | INVISIBLE | ARCHIVED | IN_SALE ... limit: page size (<=1000). last_id: cursor from a previous page (empty for first page). Returns…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_get_stocks",
+      "title": "Ozon stocks",
+      "description": "Get available + reserved stock per product (v4/product/info/stocks). Args: visibility: product visibility filter (default ALL). limit: page size (<=1000). last_id: cursor for pagination. Returns JSON…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_get_prices",
+      "title": "Ozon prices",
+      "description": "Get prices, commissions and price indexes per product (v5/product/info/prices). Args: visibility: product visibility filter (default ALL). limit: page size (<=1000). cursor: pagination cursor from a…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_get_fbs_unfulfilled",
+      "title": "Ozon unfulfilled FBS orders",
+      "description": "List new/unprocessed FBS shipments awaiting assembly (v4/posting/fbs/unfulfilled/list). Args: cutoff_from: ISO datetime lower bound, e.g. \"2026-06-01T00:00:00Z\". cutoff_to: ISO datetime upper bound…",
+      "readOnly": true
+    },
+    {
+      "name": "ozon_set_price",
+      "title": "Ozon set price",
+      "description": "Set the price for ONE product by offer_id (v1/product/import/prices). WRITE. Requires confirm_write=true. Ozon limits price updates to ~10/product/hour. Prices are strings. old_price=\"0\" clears the…"
+    }
+  ]
+}

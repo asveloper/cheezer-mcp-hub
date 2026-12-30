@@ -1,0 +1,21 @@
+{
+  "name": "LetsCloud",
+  "description": "Create, start and delete cloud servers at LetsCloud and look after their keys and snapshots.",
+  "publisher": "LetsCloud",
+  "website": "https://www.letscloud.io/",
+  "url": "https://mcp.letscloud.io/",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "LetsCloud API key",
+      "hint": "In the LetsCloud panel under Account, API.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true
+}

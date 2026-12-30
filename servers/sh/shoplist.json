@@ -1,0 +1,12 @@
+{
+  "name": "Shoplist",
+  "description": "Find Shopify shops by the apps they use and see which were added or dropped, with Shoplist.",
+  "publisher": "Shoplist",
+  "website": "https://shoplist.co/",
+  "repository": "https://github.com/shoplist-org/shoplist-mcp",
+  "url": "https://app.shoplist.co/api/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Shoplist. Find the Shopify stores running any app, who just added or dropped it, and every app's momentum.. e-commerce, ecommerce, online store"
+}

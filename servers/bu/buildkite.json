@@ -1,0 +1,13 @@
+{
+  "name": "Buildkite",
+  "description": "Look into and run pipelines, builds, jobs and tests in Buildkite.",
+  "publisher": "Buildkite",
+  "website": "https://buildkite.com/",
+  "repository": "https://github.com/buildkite/buildkite-mcp-server",
+  "url": "https://mcp.buildkite.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "MCP server exposing Buildkite API data (pipelines, builds, jobs, tests) to AI tooling and editors."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "justicelibre",
+  "description": "Search over 3.9 million French and European court decisions and laws for free.",
+  "publisher": "justicelibre",
+  "website": "https://justicelibre.org/",
+  "repository": "https://github.com/Dahliyaal/justicelibre",
+  "url": "https://justicelibre.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "MCP juridique : jurisprudence et lois françaises, 3,9 M+ décisions, 19 outils, accès libre"
+}

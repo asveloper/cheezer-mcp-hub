@@ -1,0 +1,12 @@
+{
+  "name": "Festapp",
+  "description": "Make events, plan their program and seats and sell tickets with Festapp.",
+  "publisher": "Festapp",
+  "website": "https://festapp.net/",
+  "repository": "https://github.com/festappnet/festapp",
+  "url": "https://mcp.festapp.net/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Festapp. Create events, plan programs and seating, set ticket prices and track sales with your AI assistant."
+}

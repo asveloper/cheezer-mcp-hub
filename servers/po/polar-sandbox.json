@@ -1,0 +1,10 @@
+{
+  "name": "Polar Sandbox",
+  "description": "Try Polar's payments and subscriptions with test data.",
+  "publisher": "polarsource",
+  "repository": "https://github.com/polarsource/agent-toolkit",
+  "url": "https://mcp.polar.sh/mcp/polar-sandbox",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 10
+}

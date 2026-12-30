@@ -1,0 +1,12 @@
+{
+  "name": "Gem",
+  "description": "Search candidates, jobs and hiring figures in the Gem recruiting system.",
+  "publisher": "Gem",
+  "website": "https://www.gem.com/",
+  "url": "https://mcp.gem.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "recruiting, hiring, careers"
+}

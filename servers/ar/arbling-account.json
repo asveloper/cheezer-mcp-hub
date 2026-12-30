@@ -1,0 +1,23 @@
+{
+  "name": "Arbling Account",
+  "description": "Read-only: your Arbling site, audits and reports, audit prices, and your saved blog articles.",
+  "publisher": "yev-arbling",
+  "website": "https://arbling.com/",
+  "repository": "https://github.com/yev-arbling/arbling-gemini-extension",
+  "url": "https://api.arbling.com/api/mcp/account",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "arbling_account_read",
+      "label": "Arbling read key",
+      "hint": "A read key from your Arbling cabinet: Settings -> Tracking code -> Read access for your own AI agents -> Your AI assistant. It reads your own workspace; it cannot order, pay, approve or publish.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "EasyGerber",
+  "description": "Design circuit boards: layout, routing and Gerber files.",
+  "publisher": "EasyGerber",
+  "website": "https://www.easygerber.com/agents",
+  "repository": "https://github.com/EasyGerber/easygerber-agent-plugin",
+  "url": "https://www.easygerber.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "stars": 11
+}

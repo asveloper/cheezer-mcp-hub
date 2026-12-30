@@ -1,0 +1,11 @@
+{
+  "name": "Camly",
+  "description": "Ask your cameras questions and get live pictures, alerts and evidence.",
+  "publisher": "Camly",
+  "website": "https://camly.ai/",
+  "repository": "https://github.com/camly-ai/camly-gemini-extension",
+  "url": "https://mcp.camly.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Synapse",
+  "description": "Search the datasets of the Synapse research platform and read their descriptions.",
+  "publisher": "Sage Bionetworks",
+  "website": "https://sagebionetworks.org/",
+  "url": "https://mcp.synapse.org/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

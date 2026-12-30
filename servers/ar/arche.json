@@ -1,0 +1,11 @@
+{
+  "name": "Arche",
+  "description": "SEC EDGAR fundamentals: filings, XBRL facts and normalized statements, point-in-time by acceptance.",
+  "publisher": "arche-mcp-api",
+  "website": "https://arche.fi/",
+  "repository": "https://github.com/arche-mcp-api/arche-mcp",
+  "url": "https://api.arche.fi/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

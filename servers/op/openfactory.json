@@ -1,0 +1,12 @@
+{
+  "name": "OpenFactory",
+  "description": "Build your own Linux images from recipes and test them in virtual machines.",
+  "publisher": "OpenFactory",
+  "website": "https://docs.openfactory.tech/",
+  "repository": "https://github.com/openFactory-ai/openfactory-codex-plugin",
+  "url": "https://console.openfactory.tech/api/mcp-stream/plugin/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "OpenFactory. Build custom Linux OS images from recipes and test them in VMs with your OpenFactory account."
+}

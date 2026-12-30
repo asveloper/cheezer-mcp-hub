@@ -1,0 +1,11 @@
+{
+  "name": "Sóley",
+  "description": "Book licensed Icelandic tours and stays, with live Iceland roads, weather, aurora and buses.",
+  "publisher": "RagnarAgustsson",
+  "website": "https://soley.travel/",
+  "repository": "https://github.com/RagnarAgustsson/soley-mcp",
+  "url": "https://api.soley.travel/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "stars": 0
+}

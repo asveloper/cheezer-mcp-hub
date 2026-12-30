@@ -1,0 +1,11 @@
+{
+  "name": "Spotify",
+  "description": "Search music and podcasts, get recommendations and create playlists on Spotify.",
+  "publisher": "Spotify",
+  "website": "https://www.spotify.com/",
+  "url": "https://mcp-gateway-external-pilot.spotify.net/mcp",
+  "category": "media",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7
+}

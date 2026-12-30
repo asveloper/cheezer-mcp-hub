@@ -1,0 +1,47 @@
+{
+  "name": "ValidEmail",
+  "description": "Check whether an email address can receive mail, without sending one to it.",
+  "publisher": "ValidEmail",
+  "website": "https://validemail.net/",
+  "repository": "https://github.com/ReftechSoftware/validemail-mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "validemail_api_key",
+      "label": "ValidEmail API key",
+      "hint": "At validemail.net, on your dashboard.",
+      "secret": true,
+      "in": "env",
+      "variable": "VALIDEMAIL_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@validemail/mcp",
+      "version": "0.1.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "validemail-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28516352
+  },
+  "tools": [
+    {
+      "name": "verify_email",
+      "title": "Verify an email address",
+      "description": "Checks whether one email address can receive mail, without sending an email to it. Uses 1 credit of the user's ValidEmail account per address. Check only addresses the user has a reason to write to…"
+    },
+    {
+      "name": "get_credit_balance",
+      "title": "Get the credit balance",
+      "description": "Returns the number of credits left in the user's ValidEmail account. Free.",
+      "readOnly": true
+    }
+  ]
+}

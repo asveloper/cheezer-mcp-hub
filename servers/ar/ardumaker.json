@@ -1,0 +1,10 @@
+{
+  "name": "ArduMaker",
+  "description": "Run Linux servers and put your projects from GitHub online at ArduMaker.",
+  "publisher": "ArduMaker",
+  "website": "https://ardumaker.com/",
+  "url": "https://mcp.ardumaker.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

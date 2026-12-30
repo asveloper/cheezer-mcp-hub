@@ -1,0 +1,12 @@
+{
+  "name": "Lydie",
+  "description": "Search, read and edit the pages and databases in your Lydie workspace.",
+  "publisher": "Lydie",
+  "website": "https://developers.lydie.co/",
+  "repository": "https://github.com/lydiehq/lydie",
+  "url": "https://api.lydie.co/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lydie. Search, read and edit the pages and databases in your Lydie workspace, and leave notes beside them."
+}

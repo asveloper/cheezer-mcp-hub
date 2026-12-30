@@ -1,0 +1,32 @@
+{
+  "name": "Jumpseller",
+  "description": "Manage your Jumpseller store with AI. Products, orders, customers, and more.",
+  "publisher": "Jumpseller",
+  "repository": "https://github.com/Jumpseller/ai",
+  "url": "https://mcp.jumpseller.com",
+  "category": "commerce",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "jumpseller_login_key",
+      "label": "Jumpseller Login Key",
+      "hint": "Login key for the Jumpseller MCP server (Admin Panel → Account Settings → API Tokens).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-LOGIN-KEY",
+      "template": "{value}"
+    },
+    {
+      "id": "jumpseller_auth_token",
+      "label": "Jumpseller Auth Token",
+      "hint": "Auth token for the Jumpseller MCP server (Admin Panel → Account Settings → API Tokens).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-AUTH-TOKEN",
+      "template": "{value}"
+    }
+  ],
+  "stars": 1
+}

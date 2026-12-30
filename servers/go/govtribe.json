@@ -1,0 +1,12 @@
+{
+  "name": "GovTribe",
+  "description": "Search U.S. federal, state and local government tenders, contracts, agencies and vendors.",
+  "publisher": "GovTribe",
+  "website": "https://govtribe.com/",
+  "url": "https://govtribe.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "GovTribe. Search U.S. federal, state, and local government procurement data and intelligence."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Nilyo",
+  "description": "Your own LinkedIn, WhatsApp, Instagram, Telegram, Email and Calendar accounts, usable.",
+  "publisher": "Nilyo",
+  "website": "https://nilyo.com/setup-for-agents",
+  "repository": "https://github.com/nilyo-com/nilyo-gemini",
+  "url": "https://nilyo.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "nilyo_token",
+      "label": "Nilyo personal token",
+      "hint": "Create an individual revocable token at nilyo.com/account. Never use a Unipile API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0,
+  "includeTools": [
+    "list_connected_accounts",
+    "agent_capability_guide",
+    "agent_id_guide",
+    "linkedin_get_profile_from_url",
+    "linkedin_resolve_person",
+    "linkedin_search_people",
+    "linkedin_list_conversations",
+    "linkedin_read_conversation",
+    "message_resolve_chat",
+    "messaging_list_recent_messages",
+    "email_resolve_message",
+    "email_resolve_folder",
+    "email_read_message"
+  ]
+}

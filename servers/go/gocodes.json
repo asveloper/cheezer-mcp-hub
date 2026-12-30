@@ -1,0 +1,11 @@
+{
+  "name": "GoCodes",
+  "description": "See where the tools and machines of your company are in GoCodes. It only reads.",
+  "publisher": "GoCodes",
+  "website": "https://gocodes.com/",
+  "url": "https://mcp.gocodes.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

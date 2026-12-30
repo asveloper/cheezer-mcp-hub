@@ -1,0 +1,13 @@
+{
+  "name": "Finance Calendar",
+  "description": "See when economic figures and central bank decisions come out and when markets are closed.",
+  "publisher": "Finance Calendar",
+  "website": "https://www.financecalendar.com/",
+  "repository": "https://github.com/awarenessdays/financecalendar-api",
+  "url": "https://www.financecalendar.com/wp-json/fc-mcp/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Finance Calendar. Economic release dates, central-bank decisions and market holidays. Read-only with a linked account."
+}

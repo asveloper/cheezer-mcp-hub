@@ -1,0 +1,10 @@
+{
+  "name": "ODUS",
+  "description": "Work with your company's payments, subscriptions and payment providers in ODUS.",
+  "publisher": "ODUS",
+  "website": "https://odus.com/",
+  "url": "https://mcp.odus.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

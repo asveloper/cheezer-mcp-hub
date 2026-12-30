@@ -1,0 +1,11 @@
+{
+  "name": "Silicon Data",
+  "description": "See what graphics chips cost to rent and how fast they are, from Silicon Data. It only reads.",
+  "publisher": "Silicon Data",
+  "website": "https://silicondata.com/",
+  "url": "https://mcp.silicondata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

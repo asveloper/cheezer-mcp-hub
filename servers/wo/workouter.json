@@ -1,0 +1,11 @@
+{
+  "name": "Workouter",
+  "description": "Build workouts and training plans and send them to your Apple Watch with Workouter.",
+  "publisher": "Workouter",
+  "website": "https://workouter.co/",
+  "url": "https://workouter.co/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Workouter. Build structured workouts and training plans with AI and send them to Apple Watch."
+}

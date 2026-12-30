@@ -1,0 +1,10 @@
+{
+  "name": "Bota",
+  "description": "Search, read and play back the meetings and calls recorded with your Bota device.",
+  "publisher": "Bota",
+  "website": "https://getbota.com/",
+  "url": "https://mcp.getbota.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

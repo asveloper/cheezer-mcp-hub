@@ -1,0 +1,11 @@
+{
+  "name": "Grade",
+  "description": "Manage affiliate and creator programs with Grade.",
+  "publisher": "creatorcheck",
+  "website": "https://usegrade.com/",
+  "repository": "https://github.com/creatorcheck/grade-plugin",
+  "url": "https://mcp.usegrade.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

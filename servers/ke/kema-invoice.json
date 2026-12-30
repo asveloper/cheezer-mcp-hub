@@ -1,0 +1,12 @@
+{
+  "name": "Kema Invoice",
+  "description": "Write invoices that meet French law, send them out and see which are still open.",
+  "publisher": "Kema Studio",
+  "website": "https://invoice.kema-studio.com/",
+  "repository": "https://github.com/Kema-Studio/kema-invoice-mcp",
+  "url": "https://mcp.kema-studio.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kema Invoice. Compliant invoicing for businesses established in France: create, issue and track invoices by AI."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "AI Flowchart",
+  "description": "Draw flowcharts, mind maps and work instructions in the chat and go on changing them.",
+  "publisher": "AI Flowchart",
+  "website": "https://aiflowchart.io/",
+  "repository": "https://github.com/Vibinreji/aiflowchart-mcp",
+  "url": "https://mcp.aiflowchart.io/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "AI Flowchart. Flowcharts, UML/ER diagrams, mind maps, infographics and SOPs as editable, presentable boards"
+}

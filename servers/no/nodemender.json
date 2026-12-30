@@ -1,0 +1,11 @@
+{
+  "name": "NodeMender",
+  "description": "Check the state, services and logs of your own Linux servers through NodeMender.",
+  "publisher": "NodeMender",
+  "website": "https://nodemender.com/",
+  "url": "https://mcp.nodemender.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "NodeMender. DevOps for Linux VPS via OAuth. Check server status, systemd services and permitted logs."
+}

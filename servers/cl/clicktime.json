@@ -1,0 +1,11 @@
+{
+  "name": "ClickTime",
+  "description": "Track working time on projects and look up the hours of your team in ClickTime.",
+  "publisher": "ClickTime",
+  "website": "https://clicktime.com/",
+  "url": "https://mcp.clicktime.com/v1/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

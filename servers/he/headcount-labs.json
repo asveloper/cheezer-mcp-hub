@@ -1,0 +1,12 @@
+{
+  "name": "Headcount Labs",
+  "description": "Find and count open jobs from the career pages of companies, with pay and links.",
+  "publisher": "Headcount Labs",
+  "website": "https://headcountlabs.com/",
+  "repository": "https://github.com/HeadcountLabs/headcountlabs-mcp",
+  "url": "https://api.headcountlabs.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Headcount Labs. Job postings search: find, count and read open jobs from employer career sites, with pay and links."
+}

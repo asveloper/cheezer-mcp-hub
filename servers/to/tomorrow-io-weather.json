@@ -1,0 +1,11 @@
+{
+  "name": "Tomorrow.io Weather",
+  "description": "Show weather, air quality, pollen and wildfire risk for any place.",
+  "publisher": "Tomorrow.io",
+  "website": "https://www.tomorrow.io/",
+  "url": "https://api.tomorrow.io/v4/weather-intelligence/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ForwardMailTo",
+  "description": "Send and receive email using your own domain. Reply from your inbox, Slack, or Telegram.",
+  "publisher": "ForwardMailTo",
+  "website": "https://forwardmail.to/",
+  "repository": "https://github.com/ForwardMailTo/forwardmailto-gemini",
+  "url": "https://forwardmail.to/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

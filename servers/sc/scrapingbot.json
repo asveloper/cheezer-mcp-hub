@@ -1,0 +1,24 @@
+{
+  "name": "ScrapingBot",
+  "description": "Fetch any public web page, and results from Google, TikTok, Instagram and Amazon as data.",
+  "publisher": "ScrapingBot",
+  "website": "https://scrapingbot.io/",
+  "repository": "https://github.com/mike-scrapingbot/scrapingbot",
+  "url": "https://scrapingbot.io/api/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "ScrapingBot API key",
+      "hint": "Your ScrapingBot API key, from scrapingbot.io/dashboard/api-keys (100 free credits on sign-up).",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "ScrapingBot. Public web data for AI agents: scrape any page, plus Google, TikTok, Instagram and Amazon as JSON."
+}

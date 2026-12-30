@@ -1,0 +1,22 @@
+{
+  "name": "AnythingMD",
+  "description": "Turn PDF, Office files and pictures into Markdown text with AnythingMD.",
+  "publisher": "AnythingMD",
+  "website": "https://docs.anythingmd.com/",
+  "url": "https://mcp.anythingmd.com/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AnythingMD API key",
+      "hint": "Send as \"Authorization:. Create a key at anythingmd.com/settings/api-keys; export it as ANYTHINGMD_API_KEY.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AnythingMD. Convert PDFs, Office files, spreadsheets and images to clean Markdown, sized for agent context."
+}

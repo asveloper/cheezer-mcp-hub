@@ -1,0 +1,13 @@
+{
+  "name": "Loudly",
+  "description": "Make, remix, split and master music with Loudly.",
+  "publisher": "Loudly",
+  "website": "https://www.loudly.com/",
+  "repository": "https://github.com/Loudly-AI/loudly-mcp",
+  "url": "https://mcp.loudly.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Loudly. Generate, remix, restyle, separate, mix and master music with Loudly's AI tools."
+}

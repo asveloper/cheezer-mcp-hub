@@ -1,0 +1,13 @@
+{
+  "name": "DaySchedule",
+  "description": "See when people can book you in DaySchedule and make, move or call off appointments.",
+  "publisher": "DaySchedule",
+  "website": "https://dayschedule.com/",
+  "repository": "https://github.com/dayschedule/dayschedule-mcp",
+  "url": "https://api.dayschedule.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DaySchedule. Appointment scheduling: check availability, book, reschedule and cancel meetings, manage events."
+}

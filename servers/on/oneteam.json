@@ -1,0 +1,10 @@
+{
+  "name": "Oneteam",
+  "description": "Reach news, training and planning of your frontline staff in Oneteam.",
+  "publisher": "Oneteam",
+  "website": "https://www.oneteam.io/",
+  "url": "https://api.oneteam.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

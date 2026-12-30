@@ -1,0 +1,10 @@
+{
+  "name": "Carmore",
+  "description": "Compare prices of rental cars on the Korean island of Jeju on Carmore.",
+  "publisher": "Carmore",
+  "website": "https://carmore.kr/",
+  "url": "https://mcp.carmore.kr/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

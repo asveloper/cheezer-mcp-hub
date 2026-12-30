@@ -1,0 +1,23 @@
+{
+  "name": "Convert3D",
+  "description": "Convert 3D and CAD files between over 80 formats such as STL, OBJ, STEP and DWG.",
+  "publisher": "Convert3D",
+  "website": "https://convert3d.org/developer-api",
+  "url": "https://api.convert3d.org/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Convert3D API key",
+      "hint": "Without one: 25 MB per file, 10 conversions an hour, no uploads.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Convert3D. Convert 3D and CAD models from 80+ formats to STL, GLB, OBJ, FBX, STEP, DWG, 3MF, USDZ and more."
+}

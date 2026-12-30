@@ -1,0 +1,13 @@
+{
+  "name": "squirrelscan",
+  "description": "Check a website for faults in search, speed, safety and access, and see if they got repaired.",
+  "publisher": "squirrelscan",
+  "website": "https://squirrelscan.com/",
+  "repository": "https://github.com/squirrelscan/squirrelscan",
+  "url": "https://mcp.squirrelscan.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "squirrelscan. Website QA for your coding agent: audit SEO, performance, security, accessibility over MCP."
+}

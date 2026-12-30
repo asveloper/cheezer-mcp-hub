@@ -1,0 +1,10 @@
+{
+  "name": "Trustgrid",
+  "description": "Look after the network links between your apps and banks in Trustgrid.",
+  "publisher": "Trustgrid",
+  "website": "https://trustgrid.io/",
+  "url": "https://mcp.trustgrid.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

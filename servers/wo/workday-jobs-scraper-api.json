@@ -1,0 +1,23 @@
+{
+  "name": "Workday Jobs Scraper & API",
+  "description": "Search open jobs on career sites that run on Workday.",
+  "publisher": "AnshumanAtrey",
+  "website": "https://apify.com/anshumanatrey/workday-job-search",
+  "repository": "https://github.com/AnshumanAtrey/workday-job-search",
+  "url": "https://mcp.apify.com?tools=anshumanatrey/workday-job-search",
+  "category": "business",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "From Apify Console, Settings, API & Integrations. Runs bill to this account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Webshare",
+  "description": "Manage your Webshare proxies, usage, plans and billing. Sign in with OAuth, no API key.",
+  "publisher": "webshare-proxy",
+  "website": "https://apidocs.webshare.io/",
+  "repository": "https://github.com/webshare-proxy/skills",
+  "url": "https://mcp.webshare.io/",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 8
+}

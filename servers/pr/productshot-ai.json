@@ -1,0 +1,13 @@
+{
+  "name": "ProductShot AI",
+  "description": "Turn a snapshot of your product into a photo for a shop catalog, with its details unchanged.",
+  "publisher": "ProductShot AI",
+  "website": "https://productshotai.app/",
+  "repository": "https://github.com/1sadjlk/productshot-ai-mcp",
+  "url": "https://productshotai.app/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ProductShot AI. Remote MCP server & Agent Skills for detail-locked e-commerce product photography and upscaling."
+}

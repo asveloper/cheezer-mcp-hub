@@ -1,0 +1,11 @@
+{
+  "name": "OpenAccountants",
+  "description": "Tax and VAT. Official sources, accountant approval shown.",
+  "publisher": "OpenAccountants",
+  "website": "https://www.openaccountants.com/",
+  "repository": "https://github.com/openaccountants/gemini-cli-extension",
+  "url": "https://www.openaccountants.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

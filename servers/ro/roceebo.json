@@ -1,0 +1,11 @@
+{
+  "name": "Roceebo",
+  "description": "Roceebo receipts and expenses: read, plus edits, receipts and budgets you approve in Roceebo.",
+  "publisher": "Roceebo",
+  "website": "https://roceebo.com/",
+  "repository": "https://github.com/Roceebo/roceebo-mcp",
+  "url": "https://roceebo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

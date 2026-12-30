@@ -1,0 +1,11 @@
+{
+  "name": "SumZero",
+  "description": "Read investment ideas that people who work at funds share with each other on SumZero.",
+  "publisher": "SumZero",
+  "website": "https://sumzero.com/",
+  "url": "https://mcp.sumzero.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

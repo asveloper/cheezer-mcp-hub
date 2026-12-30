@@ -1,0 +1,10 @@
+{
+  "name": "Foxapis Connect",
+  "description": "Run checks on companies, vendors and people with your Foxapis account.",
+  "publisher": "OsakaSaul",
+  "repository": "https://github.com/OsakaSaul/fox-cursor-plugins",
+  "url": "https://foxapis.com/mcp/connect",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

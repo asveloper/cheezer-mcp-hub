@@ -1,0 +1,12 @@
+{
+  "name": "LoanGlass",
+  "description": "Compare today's mortgage and home equity rates of over 1,000 lenders in the US with LoanGlass.",
+  "publisher": "LoanGlass",
+  "website": "https://www.loanglass.com/",
+  "repository": "https://github.com/slpmdubois/loanglass-mcp",
+  "url": "https://mcp.loanglass.com/mcp",
+  "category": "finance",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "LoanGlass. Live US mortgage, HELOC and home equity rates from 1,000+ lenders, lender records, points cost."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ducky Stocks",
+  "description": "Form 4 buys & board links, Congress/OGE, 13F, options, dark pool & influencers.",
+  "publisher": "ssurmic",
+  "website": "https://duckystocks.ai/en/developers/",
+  "repository": "https://github.com/ssurmic/ducky-stocks-mcp",
+  "url": "https://api.duckystocks.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

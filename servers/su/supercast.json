@@ -1,0 +1,11 @@
+{
+  "name": "Supercast",
+  "description": "Look after the paying listeners and subscriptions of your podcast in Supercast.",
+  "publisher": "Supercast",
+  "website": "https://supercast.com/",
+  "url": "https://mcp.supercast.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

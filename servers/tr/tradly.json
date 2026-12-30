@@ -1,0 +1,10 @@
+{
+  "name": "Tradly",
+  "description": "Look after the products, orders and sellers of your online marketplace in Tradly.",
+  "publisher": "Tradly",
+  "website": "https://tradly.app/",
+  "url": "https://mcp.tradly.app/",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "TrulyInbox",
+  "description": "Look after the warm-up of new email accounts in TrulyInbox and see whether mails reach the inbox.",
+  "publisher": "TrulyInbox",
+  "website": "https://trulyinbox.com/",
+  "url": "https://mcp.trulyinbox.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

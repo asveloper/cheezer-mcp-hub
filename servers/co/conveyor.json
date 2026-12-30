@@ -1,0 +1,11 @@
+{
+  "name": "Conveyor",
+  "description": "Answer the security questions that your customers ask about your company, with Conveyor.",
+  "publisher": "Conveyor",
+  "website": "https://conveyor.com/",
+  "url": "https://mcp.conveyor.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,25 @@
+{
+  "name": "RentCast",
+  "description": "Look up homes in the U.S., what they are worth or rent for and how the market moves.",
+  "publisher": "RentCast",
+  "website": "https://developers.rentcast.io/",
+  "repository": "https://github.com/rentcast/mcp-server",
+  "url": "https://developers.rentcast.io/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "RentCast API key",
+      "hint": "Your RentCast API key for accessing property data. This key is not required to browse the API documentation.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "RentCast API. Official RentCast MCP server for US property, rental, listing and real estate market data."
+}

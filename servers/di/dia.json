@@ -1,0 +1,11 @@
+{
+  "name": "DIA",
+  "description": "Get prices of coins and other assets from the data feeds of DIA.",
+  "publisher": "DIA",
+  "website": "https://diadata.org/",
+  "url": "https://mcp.diadata.org/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Exporter",
+  "description": "Read the Apple notes, mail and health data that the app Exporter keeps as files. It only reads.",
+  "publisher": "Exporter",
+  "website": "https://exporter.dev/",
+  "url": "https://mcp.exporter.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

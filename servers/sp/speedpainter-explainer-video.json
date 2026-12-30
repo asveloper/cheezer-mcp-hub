@@ -1,0 +1,11 @@
+{
+  "name": "SpeedPainter Explainer Video",
+  "description": "Turn text, notes, or documents into narrated hand-drawn whiteboard explainer videos with subtitles.",
+  "publisher": "SpeedPainterOrg",
+  "website": "https://www.speedpainter.org/",
+  "repository": "https://github.com/SpeedPainterOrg/explainer-video",
+  "url": "https://api.speedpainter.org/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 65
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Zenmanage",
+  "description": "Zenmanage feature-flag reads and writes.",
+  "publisher": "Zenmanage",
+  "website": "https://zenmanage.com/",
+  "repository": "https://github.com/zenmanage/agent-kit",
+  "url": "https://mcp.zenmanage.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Leave it out to sign in. Otherwise a token: a Zenmanage Management API token (mgt_...). See zenmanage.com/developers/reference/mcp-server.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

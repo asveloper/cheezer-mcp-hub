@@ -1,0 +1,11 @@
+{
+  "name": "kbiz.fr",
+  "description": "Look up French companies: register data, officers, finances and notices.",
+  "publisher": "kbiz.fr",
+  "website": "https://www.kbiz.fr/",
+  "url": "https://mcp.kbiz.fr/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "kbiz.fr. Données légales et financières des entreprises françaises : fiches, recherche, dirigeants, BODACC."
+}

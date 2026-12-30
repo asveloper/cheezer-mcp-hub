@@ -1,0 +1,366 @@
+{
+  "name": "Alpaca",
+  "description": "Trade US stocks, options and crypto through your Alpaca account and read the markets. Paper money unless you say otherwise.",
+  "publisher": "Alpaca",
+  "website": "https://alpaca.markets/",
+  "repository": "https://github.com/alpacahq/alpaca-mcp-server",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "alpaca_api_key",
+      "label": "Alpaca API key",
+      "hint": "At app.alpaca.markets, on the start page.",
+      "secret": true,
+      "in": "env",
+      "variable": "ALPACA_API_KEY"
+    },
+    {
+      "id": "alpaca_secret_key",
+      "label": "Alpaca secret key",
+      "secret": true,
+      "in": "env",
+      "variable": "ALPACA_SECRET_KEY"
+    },
+    {
+      "id": "alpaca_paper_trade",
+      "label": "Paper money",
+      "hint": "true when empty. false trades with real money and needs the keys of your live account.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "ALPACA_PAPER_TRADE"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 1239,
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "alpaca-mcp-server",
+      "version": "2.4.1",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "alpaca-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 69828608
+  },
+  "tools": [
+    {
+      "name": "place_stock_order",
+      "title": "Place Stock Order",
+      "description": "Place a stock or ETF order."
+    },
+    {
+      "name": "place_crypto_order",
+      "title": "Place Crypto Order",
+      "description": "Place a cryptocurrency order."
+    },
+    {
+      "name": "place_option_order",
+      "title": "Place Option Order",
+      "description": "Place an options order (single-leg or multi-leg). For single-leg orders, provide symbol, side, and qty. For multi-leg orders, provide qty, legs, and optionally order_class=\"mleg\" (auto-inferred)…"
+    },
+    {
+      "name": "get_stock_bars",
+      "title": "Get Stock Bars",
+      "description": "Retrieve historical price bars (OHLCV) for one or more stocks. When start is omitted, it is automatically computed as now minus the days/hours/minutes lookback.",
+      "readOnly": true
+    },
+    {
+      "name": "get_stock_quotes",
+      "title": "Get Stock Quotes",
+      "description": "Retrieve historical bid/ask quotes (level 1) for one or more stocks. When start is omitted, it is automatically computed as now minus the days/hours/minutes lookback.",
+      "readOnly": true
+    },
+    {
+      "name": "get_stock_trades",
+      "title": "Get Stock Trades",
+      "description": "Retrieve historical trade data for one or more stocks. When start is omitted, it is automatically computed as now minus the days/hours/minutes lookback.",
+      "readOnly": true
+    },
+    {
+      "name": "get_crypto_bars",
+      "title": "Get Crypto Bars",
+      "description": "Retrieve historical price bars (OHLCV) for one or more cryptocurrencies. When start is omitted, it is automatically computed as now minus the days/hours/minutes lookback.",
+      "readOnly": true
+    },
+    {
+      "name": "get_crypto_quotes",
+      "title": "Get Crypto Quotes",
+      "description": "Retrieve historical bid/ask quotes for one or more cryptocurrencies. When start is omitted, it is automatically computed as now minus the days/hours/minutes lookback.",
+      "readOnly": true
+    },
+    {
+      "name": "get_crypto_trades",
+      "title": "Get Crypto Trades",
+      "description": "Retrieve historical trade data for one or more cryptocurrencies. When start is omitted, it is automatically computed as now minus the days/hours/minutes lookback.",
+      "readOnly": true
+    },
+    {
+      "name": "search_alpaca_docs",
+      "title": "Search Alpaca Docs",
+      "description": "Search Alpaca documentation pages and guides. Use for conceptual or product questions about setup, account rules, funding, trading, market data, events, or FAQs. Read-only; not for exact API…",
+      "readOnly": true
+    },
+    {
+      "name": "fetch_alpaca_doc",
+      "title": "Fetch Alpaca Doc",
+      "description": "Fetch one Alpaca ReadMe documentation page by page ID. Use after search_alpaca_docs returns a relevant page ID, or when a page ID is already known. Read-only; not for API endpoint lookup by method…",
+      "readOnly": true
+    },
+    {
+      "name": "search_alpaca_api_specs",
+      "title": "Search Alpaca API Specs",
+      "description": "Search Alpaca API reference endpoints by topic, operation, path fragment, parameter, or schema term. Use when the exact method and path are unknown. Read-only; does not execute endpoints; searches…",
+      "readOnly": true
+    },
+    {
+      "name": "list_alpaca_api_endpoints",
+      "title": "List Alpaca API Endpoints",
+      "description": "List endpoints for one allowed Alpaca OpenAPI spec. Use when browsing the available endpoint inventory for Trading API, Market Data API, or Authentication API before narrowing to a specific endpoint…",
+      "readOnly": true
+    },
+    {
+      "name": "get_alpaca_endpoint_docs",
+      "title": "Get Alpaca Endpoint Docs",
+      "description": "Fetch reference docs for one exact Alpaca API endpoint by method and path. Use when the endpoint is already resolved and details such as parameters, request shape, responses, or examples are needed…",
+      "readOnly": true
+    },
+    {
+      "name": "get_locates",
+      "description": "Returns locate requests for the account, filtered by status, symbol, or date range. Results are sorted by creation date descending. Not available in paper trading."
+    },
+    {
+      "name": "create_locate",
+      "description": "Creates a locate request for a short sale. Requires a symbol and quantity. Optionally set a limit price and all-or-none flag. Not available in paper trading."
+    },
+    {
+      "name": "get_locate",
+      "description": "Returns a single locate request by its ID. Not available in paper trading."
+    },
+    {
+      "name": "get_locate_quotes",
+      "description": "Returns locate availability and pricing for one or more symbols. Provide a comma-separated list of symbols. Not available in paper trading."
+    },
+    {
+      "name": "get_account_info",
+      "description": "Retrieves and formats the current account information including balances and status."
+    },
+    {
+      "name": "get_account_activities",
+      "description": "Returns a list of account activities such as fills, dividends, and transfers."
+    },
+    {
+      "name": "get_account_activities_by_type",
+      "description": "Returns account activity entries for a specific type of activity."
+    },
+    {
+      "name": "get_account_config",
+      "description": "Retrieves the current account configuration settings, including trading restrictions, margin settings, PDT checks, and options trading level."
+    },
+    {
+      "name": "update_account_config",
+      "description": "Updates one or more account configuration settings. Only the fields you provide will be changed; all others retain their current values."
+    },
+    {
+      "name": "get_portfolio_history",
+      "description": "Retrieves account portfolio history (equity and P/L) over a requested time window."
+    },
+    {
+      "name": "get_all_assets",
+      "description": "Get all available assets with optional filtering. WARNING: The unfiltered response is very large (thousands of assets). Always narrow results with the status, asset_class, or exchange parameters. To…"
+    },
+    {
+      "name": "get_asset",
+      "description": "Retrieves and formats detailed information about a specific asset."
+    },
+    {
+      "name": "get_calendar",
+      "description": "Retrieves and formats market calendar for specified date range. WARNING: Always provide start and end dates (YYYY-MM-DD). Without date bounds the response contains the entire multi-year calendar and…"
+    },
+    {
+      "name": "get_clock",
+      "description": "Retrieves and formats current market status and next open/close times."
+    },
+    {
+      "name": "get_corporate_action_announcements",
+      "description": "Retrieves corporate action announcements (dividends, mergers, splits, spinoffs). Use a narrow date range and filter by symbol when possible — broad queries can return very large responses."
+    },
+    {
+      "name": "get_corporate_action_announcement",
+      "description": "Retrieves a single corporate action announcement by ID."
+    },
+    {
+      "name": "get_option_contracts",
+      "description": "Retrieves option contracts for underlying symbol(s)."
+    },
+    {
+      "name": "get_option_contract",
+      "description": "Retrieves a single option contract by symbol or contract ID."
+    },
+    {
+      "name": "get_orders",
+      "description": "Retrieves and formats orders with the specified filters."
+    },
+    {
+      "name": "cancel_all_orders",
+      "description": "Cancel all open orders."
+    },
+    {
+      "name": "get_order_by_id",
+      "description": "Retrieves a single order by its ID."
+    },
+    {
+      "name": "cancel_order_by_id",
+      "description": "Cancel a specific order by its ID."
+    },
+    {
+      "name": "replace_order_by_id",
+      "description": "Replaces an existing open order with updated parameters. At least one optional field must be provided."
+    },
+    {
+      "name": "get_order_by_client_id",
+      "description": "Retrieves a single order specified by the client order ID. Note: if the order was replaced, this returns the original order (status \"replaced\") with a replaced_by field pointing to the new order ID."
+    },
+    {
+      "name": "get_all_positions",
+      "description": "Retrieves all current positions in the portfolio as JSON."
+    },
+    {
+      "name": "close_all_positions",
+      "description": "Closes all open long and short positions by placing a closing order for each. Returns one result per position: check every result's status, because a position that could not be closed is reported as…"
+    },
+    {
+      "name": "get_open_position",
+      "description": "Retrieves and formats details for a specific open position."
+    },
+    {
+      "name": "close_position",
+      "description": "Closes a specific position for a single symbol by placing a sell order. If the market is closed, the sell order will remain queued and execute at the next market open."
+    },
+    {
+      "name": "do_not_exercise_options_position",
+      "description": "Submits a do-not-exercise instruction for a held option contract."
+    },
+    {
+      "name": "exercise_options_position",
+      "description": "Exercises a held option contract, converting it into the underlying asset."
+    },
+    {
+      "name": "get_watchlists",
+      "description": "Get all watchlists for the account."
+    },
+    {
+      "name": "create_watchlist",
+      "description": "Creates a new watchlist with specified symbols."
+    },
+    {
+      "name": "get_watchlist_by_id",
+      "description": "Get a specific watchlist by its ID."
+    },
+    {
+      "name": "update_watchlist_by_id",
+      "description": "Update an existing watchlist. IMPORTANT: this replaces the entire watchlist. You must include the symbols parameter with the full list of desired symbols, otherwise all assets will be removed."
+    },
+    {
+      "name": "add_asset_to_watchlist_by_id",
+      "description": "Add an asset by symbol to a specific watchlist."
+    },
+    {
+      "name": "delete_watchlist_by_id",
+      "description": "Delete a specific watchlist by its ID."
+    },
+    {
+      "name": "remove_asset_from_watchlist_by_id",
+      "description": "Remove an asset by symbol from a specific watchlist."
+    },
+    {
+      "name": "get_fixed_income_latest_quotes",
+      "description": "Returns the latest quotes for fixed income securities (bonds, treasuries). Provide a comma-separated list of ISINs (e.g. 'US912797SX61,US912810SK51'). Returns bid/ask prices, sizes, and…"
+    },
+    {
+      "name": "get_news",
+      "description": "Retrieves news articles for stocks and crypto. Filter by symbols, date range, and sort order. Returns headlines, summaries, URLs, and associated ticker symbols."
+    },
+    {
+      "name": "get_option_bars",
+      "description": "Retrieves historical bar (OHLCV) data for one or more option contracts."
+    },
+    {
+      "name": "get_option_exchange_codes",
+      "description": "Retrieves the mapping of exchange codes to exchange names for option market data. Useful for interpreting exchange fields returned by other option data tools."
+    },
+    {
+      "name": "get_option_latest_quote",
+      "description": "Retrieves and formats the latest quote for one or more option contracts including bid/ask prices, sizes, and exchange information."
+    },
+    {
+      "name": "get_option_snapshot",
+      "description": "Retrieves comprehensive snapshots of option contracts including latest trade, quote, implied volatility, and Greeks."
+    },
+    {
+      "name": "get_option_chain",
+      "description": "Retrieves option chain data for an underlying symbol, including latest trade, quote, implied volatility, and greeks for each contract. The response can be very large. Use the type (call/put)…"
+    },
+    {
+      "name": "get_option_trades",
+      "description": "Retrieves historical trade data for one or more option contracts."
+    },
+    {
+      "name": "get_option_latest_trade",
+      "description": "Retrieves the latest trade for one or more option contracts."
+    },
+    {
+      "name": "get_market_movers",
+      "description": "Returns the top market movers (gainers and losers) based on real-time SIP data."
+    },
+    {
+      "name": "get_most_active_stocks",
+      "description": "Screens the market for most active stocks by volume or trade count."
+    },
+    {
+      "name": "get_crypto_latest_bar",
+      "description": "Returns the latest minute bar for one or more crypto symbols. The loc parameter is required — always set loc to \"us\"."
+    },
+    {
+      "name": "get_crypto_latest_orderbook",
+      "description": "Returns the latest orderbook for one or more crypto symbols. The loc parameter is required — always set loc to \"us\". Note: the response includes the full order book depth and can be large."
+    },
+    {
+      "name": "get_crypto_latest_quote",
+      "description": "Returns the latest quote for one or more crypto symbols. The loc parameter is required — always set loc to \"us\"."
+    },
+    {
+      "name": "get_crypto_latest_trade",
+      "description": "Returns the latest trade for one or more crypto symbols. The loc parameter is required — always set loc to \"us\"."
+    },
+    {
+      "name": "get_crypto_snapshot",
+      "description": "Returns a snapshot for one or more crypto symbols including latest trade, quote, minute bar, daily bar, and previous daily bar. The loc parameter is required — always set loc to \"us\"."
+    },
+    {
+      "name": "get_corporate_actions",
+      "description": "Retrieves and formats corporate action announcements."
+    },
+    {
+      "name": "get_stock_latest_bar",
+      "description": "Get the latest minute bar for one or more stocks."
+    },
+    {
+      "name": "get_stock_latest_quote",
+      "description": "Retrieves and formats the latest quote for one or more stocks."
+    },
+    {
+      "name": "get_stock_snapshot",
+      "description": "Retrieves comprehensive snapshots of stock symbols including latest trade, quote, minute bar, daily bar, and previous daily bar."
+    },
+    {
+      "name": "get_stock_latest_trade",
+      "description": "Get the latest trade for one or more stocks."
+    }
+  ]
+}

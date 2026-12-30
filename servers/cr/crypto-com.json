@@ -1,0 +1,12 @@
+{
+  "name": "Crypto.com",
+  "description": "Get live prices, order books, trades and candles from the Crypto.com exchange.",
+  "publisher": "Crypto.com",
+  "website": "https://crypto.com/",
+  "url": "https://mcp.crypto.com/market-data/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "aliases": ["crypto.com"],
+  "reviewed": true,
+  "known": 5
+}

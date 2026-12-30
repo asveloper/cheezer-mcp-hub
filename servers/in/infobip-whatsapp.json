@@ -1,0 +1,25 @@
+{
+  "name": "Infobip WhatsApp",
+  "description": "Write to your customers on WhatsApp through your Infobip account.",
+  "publisher": "Infobip",
+  "website": "https://infobip.com/",
+  "repository": "https://github.com/infobip/mcp",
+  "url": "https://mcp.infobip.com/whatsapp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Infobip WhatsApp API key",
+      "hint": "Infobip API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "App {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Infobip MCP server for omnichannel communication and messaging. SMS, RCS, WhatsApp, Viber and more."
+}

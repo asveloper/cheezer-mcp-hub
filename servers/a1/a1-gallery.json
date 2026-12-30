@@ -1,0 +1,11 @@
+{
+  "name": "A1 Gallery",
+  "description": "Search hand-curated website designs by style, font, colour, section and technology.",
+  "publisher": "A1 Gallery",
+  "website": "https://www.a1.gallery/",
+  "repository": "https://github.com/a1-gallery/a1-mcp",
+  "url": "https://www.a1.gallery/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "stars": 6
+}

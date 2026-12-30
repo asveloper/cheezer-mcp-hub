@@ -1,0 +1,24 @@
+{
+  "name": "Sharpe Terminal",
+  "description": "Follow funding rates, open interest, arbitrage and new listings of crypto futures on Sharpe.",
+  "publisher": "Sharpe",
+  "website": "https://www.sharpe.ai/",
+  "url": "https://www.sharpe.ai/api/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Sharpe Terminal API key",
+      "hint": "Your Sharpe API key, from sharpe.ai/dashboard/api-keys; leave it out to sign in with your Sharpe account.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Sharpe Terminal. Live crypto derivatives data: funding rates, open interest, basis, arbitrage and listings"
+}

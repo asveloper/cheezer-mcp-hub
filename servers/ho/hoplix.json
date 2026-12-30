@@ -1,0 +1,12 @@
+{
+  "name": "Hoplix",
+  "description": "Sell products with your own designs, order them and follow the parcels with Hoplix.",
+  "publisher": "Hoplix",
+  "website": "https://hoplix.com/",
+  "repository": "https://github.com/hoplix/hoplix-print-on-demand-mcp",
+  "url": "https://api.hoplix.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Hoplix Print on Demand. Print-on-demand: browse products, create campaigns with your designs, quote, order and track."
+}

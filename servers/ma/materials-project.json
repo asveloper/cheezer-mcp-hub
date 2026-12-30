@@ -1,0 +1,22 @@
+{
+  "name": "Materials Project",
+  "description": "Query the Materials Project: structures, band gaps, phonons and phase diagrams.",
+  "publisher": "forum-ai",
+  "repository": "https://github.com/forum-ai/mp-mcp",
+  "url": "https://mp.forum-ai.org/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "mp_api_key",
+      "label": "Materials Project API key",
+      "hint": "Your key from next-gen.materialsproject.org/api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "stars": 2
+}

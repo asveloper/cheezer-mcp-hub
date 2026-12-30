@@ -1,0 +1,12 @@
+{
+  "name": "imagic",
+  "description": "Pick out, edit and export RAW photos with the imagic program on your own computer.",
+  "publisher": "imagic",
+  "website": "https://imagic.ink/",
+  "repository": "https://github.com/Lukefen31/imagic-mcp",
+  "url": "https://mcp.imagic.ink/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "imagic. AI-cull, edit and export RAW photos locally with the imagic desktop app, from any MCP client."
+}

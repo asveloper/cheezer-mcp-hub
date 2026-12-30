@@ -1,0 +1,10 @@
+{
+  "name": "BotChatter",
+  "description": "Search your own WhatsApp and Telegram chats, catch up on recent messages and draft replies for approval. Connect through browser OAuth with an email code.",
+  "publisher": "coop-collective",
+  "repository": "https://github.com/coop-collective/botchatter-plugin",
+  "url": "https://botchatter.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

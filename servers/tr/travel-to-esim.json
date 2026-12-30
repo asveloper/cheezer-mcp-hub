@@ -1,0 +1,12 @@
+{
+  "name": "travel.to eSIM",
+  "description": "Get mobile data for a trip: see which eSIM plans travel.to has for a country and order one.",
+  "publisher": "travel.to",
+  "website": "https://travel.to/",
+  "url": "https://travel.to/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "travel.to. Find travel eSIM plans by country, check phone support, get a quote and a Stripe checkout link"
+}

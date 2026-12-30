@@ -1,0 +1,11 @@
+{
+  "name": "HackMyIP",
+  "description": "Free no-key IP intelligence: geolocation, VPN detection, IP purity, DNS, WHOIS, blacklists.",
+  "publisher": "0xvibly",
+  "website": "https://hackmyip.com/",
+  "repository": "https://github.com/0xvibly/hackmyip-mcp",
+  "url": "https://hackmyip.com/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BoxToPlay",
+  "description": "Manage Minecraft and other game servers hosted at BoxToPlay.",
+  "publisher": "BoxToPlay",
+  "website": "https://www.boxtoplay.com/",
+  "url": "https://api.boxtoplay.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "BoxToPlay. MCP-ready hosting provider for Minecraft, BungeeCord, TeamSpeak, VPS and many other game servers."
+}

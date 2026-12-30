@@ -1,0 +1,11 @@
+{
+  "name": "Classifier",
+  "description": "Sort up to 1,000 texts into your own labels with a calibrated confidence per answer. No API key.",
+  "publisher": "mrmps",
+  "website": "https://classifier.dev/",
+  "repository": "https://github.com/mrmps/classifier-plugin",
+  "url": "https://classifier.dev/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FamilyWall",
+  "description": "Look up the calendar, lists and tasks that your family shares in FamilyWall.",
+  "publisher": "FamilyWall",
+  "website": "https://familywall.com/",
+  "url": "https://mcp.familywall.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

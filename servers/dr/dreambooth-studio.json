@@ -1,0 +1,12 @@
+{
+  "name": "Dreambooth Studio",
+  "description": "See how your photo booths do in Dreambooth Studio: use, income and whether they work.",
+  "publisher": "Dreambooth Studio",
+  "website": "https://dreamboothstudio.com/",
+  "repository": "https://github.com/Dreambooth-Studio/dreambooth-mcp",
+  "url": "https://mcp.dreamboothstudio.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Dreambooth Studio. Ask about your Dreambooth Studio photobooths: sessions, revenue, credits, projects, device status."
+}

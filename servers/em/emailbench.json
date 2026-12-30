@@ -1,0 +1,11 @@
+{
+  "name": "EmailBench",
+  "description": "Compare email sending services such as Resend and Postmark by price and by what arrives.",
+  "publisher": "EmailBench",
+  "website": "https://emailbench.dev/",
+  "url": "https://emailbench.dev/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "EmailBench. Live transactional email deliverability, P50 latency, and 50k/mo pricing benchmark (IMAP 993)."
+}

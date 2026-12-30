@@ -1,0 +1,106 @@
+{
+  "name": "Pinecone",
+  "description": "Create indexes in Pinecone, add records, search them by meaning and look things up in Pinecone's documentation.",
+  "publisher": "Pinecone",
+  "website": "https://www.pinecone.io/",
+  "repository": "https://github.com/pinecone-io/pinecone-mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "pinecone_api_key",
+      "label": "Pinecone API key",
+      "hint": "At app.pinecone.io, under API keys. Without one only the documentation can be searched.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "PINECONE_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "stars": 72,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@pinecone-database/mcp",
+      "version": "0.4.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "pinecone-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 37310464
+  },
+  "tools": [
+    {
+      "name": "search-docs",
+      "title": "Search Pinecone Documentation",
+      "description": "Search the official Pinecone documentation for relevant information. Use this before writing Pinecone code or explaining Pinecone behavior, rather than relying on assumptions.",
+      "readOnly": true
+    },
+    {
+      "name": "list-indexes",
+      "title": "List Indexes",
+      "description": "List all Pinecone indexes in the project, including each index's configuration and readiness status. Use this to discover valid index names before calling other tools.",
+      "readOnly": true
+    },
+    {
+      "name": "describe-index",
+      "title": "Describe Index",
+      "description": "Describe the configuration of a Pinecone index, including its embedding model and the \"fieldMap\" that names the record field holding the text to embed. Call this before upsert-records to learn the…",
+      "readOnly": true
+    },
+    {
+      "name": "describe-index-stats",
+      "title": "Describe Index Stats",
+      "description": "Describe the statistics of a Pinecone index, including record counts per namespace. Use this to discover which namespaces exist in an index. Newly upserted records can take a few seconds to be…",
+      "readOnly": true
+    },
+    {
+      "name": "create-document-index",
+      "title": "Create Document Index",
+      "description": "Create a Pinecone document index: an index defined by a schema of searchable \"string\" fields. Each field can declare \"fullTextSearch\" (indexed for keyword search with BM25), \"embed\" (Pinecone embeds…"
+    },
+    {
+      "name": "upsert-documents",
+      "title": "Upsert Documents",
+      "description": "Insert or update documents in a Pinecone document index (one created with create-document-index). Each document needs an \"_id\" and plain text in every field the index declares with \"embed\"; Pinecone…"
+    },
+    {
+      "name": "search-document-index",
+      "title": "Search Document Index",
+      "description": "Search a Pinecone document index (one created with create-document-index). Call describe-index first to see which fields declare \"embed\", \"sparseEmbed\", or \"fullTextSearch\". Rank with one or more…",
+      "readOnly": true
+    },
+    {
+      "name": "create-index-for-model",
+      "title": "Create Index",
+      "description": "Create a Pinecone index with integrated inference, which automatically embeds the text field named in \"fieldMap\". Supports AWS, GCP, and Azure cloud providers. This call blocks until the index is…"
+    },
+    {
+      "name": "upsert-records",
+      "title": "Upsert Records",
+      "description": "Insert or update records in an integrated Pinecone index. For a document index, use upsert-documents instead. Text in the field named by the index's \"fieldMap\" is embedded automatically — call…"
+    },
+    {
+      "name": "search-records",
+      "title": "Search Records",
+      "description": "Search an index for records that are semantically similar to the query text. Only works with integrated-inference indexes (e.g. created with create-index-for-model), which embed the query…",
+      "readOnly": true
+    },
+    {
+      "name": "rerank-documents",
+      "title": "Rerank Documents",
+      "description": "Rerank a set of provided documents by relevance to a query. Use this for documents that did not come from a Pinecone search (e.g. externally sourced text). To rerank the results of a single-index…",
+      "readOnly": true
+    },
+    {
+      "name": "cascading-search",
+      "title": "Cascading Search",
+      "description": "Search across multiple indexes for records that are similar to the query text, then deduplicate and rerank the combined results. Reranking is required for this tool. Only works with…",
+      "readOnly": true
+    }
+  ]
+}

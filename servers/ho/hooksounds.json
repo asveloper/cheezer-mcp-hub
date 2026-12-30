@@ -1,0 +1,11 @@
+{
+  "name": "HookSounds",
+  "description": "Search music and sounds for your videos at HookSounds, keep playlists and download tracks.",
+  "publisher": "HookSounds",
+  "website": "https://hooksounds.com/",
+  "url": "https://mcp.hooksounds.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Video Highlight",
+  "description": "Get transcripts and summaries of videos, meetings and lectures in Video Highlight.",
+  "publisher": "Video Highlight",
+  "website": "https://videohighlight.com/",
+  "url": "https://mcp.videohighlight.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

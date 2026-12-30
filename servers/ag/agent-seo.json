@@ -1,0 +1,17 @@
+{
+  "name": "Agent SEO",
+  "description": "Audit docs, context token bills, prompt-injection risks, and contract breaking changes.",
+  "publisher": "agent-x-hub",
+  "website": "https://agent-seo.me/",
+  "repository": "https://github.com/agent-x-hub/agent-store-seo",
+  "url": "https://agent-seo.me/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": [
+    "agent_seo_audit_domain",
+    "agent_seo_generate_manifests",
+    "agent_seo_market_demand",
+    "agent_seo_selection_results"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mubert Cast",
+  "description": "Turn a raw podcast recording into a finished episode with licensed music.",
+  "publisher": "Mubert",
+  "website": "https://mubert.com/tools/cast",
+  "url": "https://cast-mcp.mubert.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Mubert Cast. Turn a raw podcast recording into a finished, licensed episode: edit, music, export."
+}

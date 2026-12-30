@@ -1,0 +1,10 @@
+{
+  "name": "SocialBu",
+  "description": "Manage SocialBu posts, accounts, queues, analytics, automations, media, and listening.",
+  "publisher": "SocialBu",
+  "repository": "https://github.com/socialbu/socialbu-agent",
+  "url": "https://socialbu.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 3
+}

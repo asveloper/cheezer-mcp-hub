@@ -1,0 +1,13 @@
+{
+  "name": "SVGMaker",
+  "description": "Describe a drawing and get it as an SVG, change it or turn other pictures into SVG.",
+  "publisher": "SVGMaker",
+  "website": "https://svgmaker.io/",
+  "repository": "https://github.com/GenWaveLLC/svgmaker-mcp",
+  "url": "https://mcp.svgmaker.io/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SVGMaker.io. Generate, edit and convert SVG images with AI. Official SVGMaker.io MCP server."
+}

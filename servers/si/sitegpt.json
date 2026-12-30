@@ -1,0 +1,13 @@
+{
+  "name": "SiteGPT",
+  "description": "Manage your website's SiteGPT chatbots and their sources.",
+  "publisher": "SiteGPT",
+  "website": "https://sitegpt.ai/",
+  "repository": "https://github.com/sitegpt/agent-skills",
+  "url": "https://sitegpt.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "SiteGPT. Manage SiteGPT chatbots and account resources through the SiteGPT API v2."
+}

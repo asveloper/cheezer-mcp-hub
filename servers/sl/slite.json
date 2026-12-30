@@ -1,0 +1,11 @@
+{
+  "name": "Slite",
+  "description": "Search, read and write the documents of your team in Slite.",
+  "publisher": "Slite",
+  "website": "https://slite.com/",
+  "url": "https://api.slite.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

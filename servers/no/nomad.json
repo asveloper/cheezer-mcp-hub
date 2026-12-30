@@ -1,0 +1,10 @@
+{
+  "name": "Nomad",
+  "description": "Look after homes, buyers and contracts as an estate agent in Nomad, from France.",
+  "publisher": "Nomad",
+  "website": "https://nomad.immo/",
+  "url": "https://mcp.nomad.immo/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

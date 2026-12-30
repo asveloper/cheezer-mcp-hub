@@ -1,0 +1,12 @@
+{
+  "name": "Zoom Admin",
+  "description": "Manage settings, users, groups and rights of your company's Zoom account.",
+  "publisher": "Zoom",
+  "website": "https://www.zoom.com/",
+  "url": "https://mcp.zoom.us/mcp/admin/streamable",
+  "category": "business",
+  "signIn": ["own_app"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "Zoom Admin MCP Server. Zoom Admin server for account settings, users, groups, and permissions."
+}

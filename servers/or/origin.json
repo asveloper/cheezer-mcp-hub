@@ -1,0 +1,11 @@
+{
+  "name": "Origin",
+  "description": "See what AI programs do on your company's computers and look into odd behavior, with Origin.",
+  "publisher": "Origin",
+  "website": "https://www.originhq.com/",
+  "url": "https://mcp.prod.originhq.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

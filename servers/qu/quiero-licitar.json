@@ -1,0 +1,12 @@
+{
+  "name": "Quiero Licitar",
+  "description": "Find public tenders in Spain and check which of them your company can win.",
+  "publisher": "Quiero Licitar",
+  "website": "https://quierolicitar.com/conectar",
+  "repository": "https://github.com/DrNicoM/quiero-licitar-conector",
+  "url": "https://quierolicitar.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Quiero Licitar. Licitaciones públicas de España: búsqueda, solvencia y encaje con tu empresa"
+}

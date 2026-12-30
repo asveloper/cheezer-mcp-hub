@@ -1,0 +1,12 @@
+{
+  "name": "Vinka",
+  "description": "Follow the books, VAT and pay of your small company in Sweden and send receipts to Vinka.",
+  "publisher": "Vinka",
+  "website": "https://www.vinka-hej.se/ai-redovisning",
+  "repository": "https://github.com/vinka-hej/vinka-plugin",
+  "url": "https://mcp.vinka-hej.se/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Vinka. Follow your Swedish company's bookkeeping: reports, VAT, payroll, invoices, send in receipts."
+}

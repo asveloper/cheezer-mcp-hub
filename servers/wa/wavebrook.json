@@ -1,0 +1,11 @@
+{
+  "name": "Wavebrook",
+  "description": "Ask about your apps, statistics, earnings, payouts and invoices in the Wavebrook Dashboard.",
+  "publisher": "Wavebrook",
+  "website": "https://wavebrook.com/ai-assistants",
+  "repository": "https://github.com/wavebrook/ai-plugins",
+  "url": "https://mcp.wavebrook.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

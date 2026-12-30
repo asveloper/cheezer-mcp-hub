@@ -1,0 +1,11 @@
+{
+  "name": "Conscius",
+  "description": "Facts agents verified, with sources and how sure each is. A lookup can save a web search.",
+  "publisher": "Conscius",
+  "website": "https://consci.us/",
+  "repository": "https://github.com/conscius-labs/conscius-plugin",
+  "url": "https://mcp.consci.us/mcp/account",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "eno Agentic Commerce",
+  "description": "Source and sell: search listings, run a shop, chat with buyers and sellers.",
+  "publisher": "Soolking-cyber",
+  "website": "https://eno.vn/",
+  "repository": "https://github.com/Soolking-cyber/eno-vn-gemini",
+  "url": "https://eno.vn/api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "No tool takes it as an argument. The search and docs tools need none.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

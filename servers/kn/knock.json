@@ -1,0 +1,11 @@
+{
+  "name": "Knock",
+  "description": "Manage notification workflows and the messages they send in Knock.",
+  "publisher": "Knock",
+  "website": "https://knock.app/",
+  "url": "https://mcp.knock.app/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

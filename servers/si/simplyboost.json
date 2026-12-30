@@ -1,0 +1,11 @@
+{
+  "name": "SimplyBoost",
+  "description": "Ask your SimplyBoost AI agents, work conversations and leads, and manage their knowledge.",
+  "publisher": "SimplyBoost-by-Crux-Digits",
+  "website": "https://simplyboost.io/",
+  "repository": "https://github.com/SimplyBoost-by-Crux-Digits/simplyboost-mcp",
+  "url": "https://get-api.simplyboost.io/api/v1/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

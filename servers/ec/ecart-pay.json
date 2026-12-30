@@ -1,0 +1,10 @@
+{
+  "name": "Ecart Pay",
+  "description": "Work with the online payments of your company at Ecart Pay, a service from Mexico.",
+  "publisher": "Ecart Pay",
+  "website": "https://ecartpay.com/",
+  "url": "https://mcp.ecartpay.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

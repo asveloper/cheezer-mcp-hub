@@ -1,0 +1,10 @@
+{
+  "name": "SaleCore",
+  "description": "See the clients and listings of your estate agency in SaleCore. It only reads.",
+  "publisher": "SaleCore",
+  "website": "https://salecore.com/",
+  "url": "https://mcp.salecore.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

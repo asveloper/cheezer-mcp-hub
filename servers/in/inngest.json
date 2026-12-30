@@ -1,0 +1,11 @@
+{
+  "name": "Inngest",
+  "description": "Look after your apps and their background jobs in Inngest and see how the runs went.",
+  "publisher": "Inngest",
+  "website": "https://inngest.com/",
+  "url": "https://api.inngest.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

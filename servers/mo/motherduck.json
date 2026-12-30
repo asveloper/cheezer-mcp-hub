@@ -1,0 +1,12 @@
+{
+  "name": "MotherDuck",
+  "description": "Explore your data and run DuckDB SQL queries on it in MotherDuck.",
+  "publisher": "MotherDuck",
+  "website": "https://motherduck.com/",
+  "url": "https://api.motherduck.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "MotherDuck. Hosted MotherDuck MCP server: explore data, run DuckDB SQL, and build Dives and Flights."
+}

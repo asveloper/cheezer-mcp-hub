@@ -1,0 +1,11 @@
+{
+  "name": "Artidrop",
+  "description": "Put a web page or text online in a moment and share it by link, without an account.",
+  "publisher": "Artidrop",
+  "website": "https://artidrop.ai/",
+  "url": "https://artidrop.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Publish HTML, Markdown, and multi-file sites as shareable URLs instantly via MCP."
+}

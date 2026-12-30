@@ -1,0 +1,10 @@
+{
+  "name": "Rapiboy",
+  "description": "Get prices for deliveries in Argentina at Rapiboy, order them and follow them.",
+  "publisher": "Rapiboy",
+  "website": "https://rapiboy.com/",
+  "url": "https://mcp.rapiboy.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

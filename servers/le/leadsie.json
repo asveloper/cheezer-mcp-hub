@@ -1,0 +1,12 @@
+{
+  "name": "Leadsie",
+  "description": "See which client accounts your agency may use through Leadsie, renew access and end it.",
+  "publisher": "Leadsie",
+  "website": "https://www.leadsie.com/",
+  "url": "https://app.leadsie.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Leadsie. Connect to an agency's Leadsie account to list, refresh, complete, and offboard client access."
+}

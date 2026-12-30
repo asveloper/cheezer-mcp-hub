@@ -1,0 +1,11 @@
+{
+  "name": "US Tariff Rates",
+  "description": "Look up U.S. customs codes and rulings and work out the duty on goods with US Tariff Rates.",
+  "publisher": "US Tariff Rates",
+  "website": "https://ustariffrates.com/",
+  "url": "https://mcp.ustariffrates.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "USTariffRates. US HTS search, origin-specific duty breakdowns, tariff sources and missing-fact guidance."
+}

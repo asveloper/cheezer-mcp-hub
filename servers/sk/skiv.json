@@ -1,0 +1,11 @@
+{
+  "name": "Skiv",
+  "description": "Search and look after the videos you host at Skiv, with transcripts and subtitles.",
+  "publisher": "Skiv",
+  "website": "https://skiv.com/",
+  "url": "https://mcp.skiv.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

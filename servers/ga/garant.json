@@ -1,0 +1,22 @@
+{
+  "name": "Garant",
+  "description": "Search Russian laws, court decisions and legal news in the legal system Garant.",
+  "publisher": "Garant",
+  "website": "https://www.garant.ru/",
+  "url": "https://mcp.garant.ru/mcp",
+  "category": "knowledge",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Garant API token",
+      "hint": "For customers of Garant: ask the company for a token of its API, Гарант Коннект.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 6
+}

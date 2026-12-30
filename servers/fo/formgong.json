@@ -1,0 +1,12 @@
+{
+  "name": "Formgong",
+  "description": "Make contact forms for your website and read what visitors sent through them.",
+  "publisher": "Formgong",
+  "website": "https://formgong.com/",
+  "repository": "https://github.com/formgong/mcp",
+  "url": "https://formgong.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Formgong. Create contact forms, get HTML/React/Next.js snippets and read recent submissions on Formgong."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Keytomic",
+  "description": "Keytomic AI SEO agent: SEO audits, Search Console, GA4, keyword research, articles and publishing.",
+  "publisher": "epicx-labs",
+  "website": "https://keytomic.com/",
+  "repository": "https://github.com/epicx-labs/keytomic-mcp",
+  "url": "https://app.keytomic.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

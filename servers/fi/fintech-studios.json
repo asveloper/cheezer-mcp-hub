@@ -1,0 +1,12 @@
+{
+  "name": "FinTech Studios",
+  "description": "Read news and rule changes in finance, each with its source, from FinTech Studios. It only reads.",
+  "publisher": "FinTech Studios",
+  "website": "https://studio.fintechstudios.com/",
+  "repository": "https://github.com/Fintech-Studios-Apps/FTS-Web",
+  "url": "https://mcp.fintechstudios.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Real-time financial news & regulatory intelligence: cited search, fetch, summaries, collections."
+}

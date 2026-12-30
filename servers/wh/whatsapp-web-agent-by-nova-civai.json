@@ -1,0 +1,11 @@
+{
+  "name": "WhatsApp Web Agent by Nova (CIVAI)",
+  "description": "Send and manage WhatsApp messages through your own linked session.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/whatsapp-web-agent",
+  "repository": "https://github.com/civai-technologies/whatsapp-web-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/whatsapp-web-agent",
+  "category": "communication",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,10 @@
+{
+  "name": "TranscriptLab",
+  "description": "Turn YouTube videos and audio or video files into searchable, exportable transcripts.",
+  "publisher": "hussamsi2040",
+  "repository": "https://github.com/hussamsi2040/transcriptlab-claude-plugin",
+  "url": "https://api.transcriptlab.dev/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

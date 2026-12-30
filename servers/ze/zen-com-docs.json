@@ -1,0 +1,10 @@
+{
+  "name": "ZEN.COM Docs",
+  "description": "Look up how to take payments online and send money with ZEN.COM.",
+  "publisher": "ZEN.COM",
+  "website": "https://zen.com/",
+  "url": "https://docs.zen.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

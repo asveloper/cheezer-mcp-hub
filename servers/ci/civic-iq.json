@@ -1,0 +1,11 @@
+{
+  "name": "Civic IQ",
+  "description": "Find U.S. state and local government tenders, contacts, meetings and vendor spending.",
+  "publisher": "Civic IQ",
+  "website": "https://civiciq.com/",
+  "url": "https://mcp.civiciq.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,24 @@
+{
+  "name": "FlowStudio",
+  "description": "Look into, repair and publish Power Automate flows and Power Apps with FlowStudio.",
+  "publisher": "FlowStudio",
+  "website": "https://flowstudio.app/",
+  "url": "https://mcp.flowstudio.app/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "FlowStudio API key",
+      "hint": "FlowStudio MCP API key (get one at mcp.flowstudio.app)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["flowstudio"],
+  "reviewed": true,
+  "searchText": "Power Automate MCP Server by FlowStudio. 40+ tools to debug, build and monitor Power Automate flows and Power Apps canvas apps (Preview)"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SignatureAPI",
+  "description": "E-signature API: send documents for signature, track envelopes, get signed files.",
+  "publisher": "SignatureAPI",
+  "website": "https://signatureapi.com/",
+  "repository": "https://github.com/signatureapi/skills",
+  "url": "https://mcp.signatureapi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

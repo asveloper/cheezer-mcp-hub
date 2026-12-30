@@ -1,0 +1,10 @@
+{
+  "name": "Gravl",
+  "description": "See your strength training plan and your workouts in Gravl and change them.",
+  "publisher": "Gravl",
+  "website": "https://gravl.ai/",
+  "url": "https://mcp.gravl.ai/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

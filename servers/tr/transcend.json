@@ -1,0 +1,11 @@
+{
+  "name": "Transcend",
+  "description": "Look after privacy requests, consent and personal data in Transcend.",
+  "publisher": "Transcend",
+  "website": "https://transcend.io/",
+  "url": "https://mcp.transcend.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

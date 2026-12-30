@@ -1,0 +1,23 @@
+{
+  "name": "TrustCheck by RecoupIQ",
+  "description": "Check facts and risks of UK companies with dated sources.",
+  "publisher": "RecoupIQ",
+  "website": "https://recoup-iq.tech/developers",
+  "url": "https://recoup-iq.tech/mcp",
+  "category": "business",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TrustCheck by RecoupIQ API key",
+      "hint": "API key. Six tools need no key: company_status, company_status_batch, check_company_seal, sector_payment_days, sector_staff_change and company_counts. The other tools need a key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TrustCheck by RecoupIQ: UK Company Facts. Dated UK company facts and a signed credential check. No API key needed to start."
+}

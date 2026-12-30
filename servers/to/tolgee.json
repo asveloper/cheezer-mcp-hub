@@ -1,0 +1,25 @@
+{
+  "name": "Tolgee",
+  "description": "Search, create and update the translations of your app in Tolgee.",
+  "publisher": "Tolgee",
+  "website": "https://docs.tolgee.io/",
+  "repository": "https://github.com/tolgee/tolgee-platform",
+  "url": "https://app.tolgee.io/mcp/developer",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Tolgee API key",
+      "hint": "Tolgee Personal Access Token (tgpat_...) or Project API Key (tgpak_...)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Tolgee. Your app's translations in Tolgee: search keys, create translations, trigger machine translation"
+}

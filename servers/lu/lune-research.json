@@ -1,0 +1,11 @@
+{
+  "name": "Lune Research",
+  "description": "Search full scientific papers, see who cites them and check whether a claim holds.",
+  "publisher": "Lune Research",
+  "website": "https://luneresearch.com/",
+  "url": "https://mcp.luneresearch.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Lune Research. Search peer-reviewed papers and research methodology guidance from your AI agent."
+}

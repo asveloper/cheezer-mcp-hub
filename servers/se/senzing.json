@@ -1,0 +1,13 @@
+{
+  "name": "Senzing",
+  "description": "Get help with code that finds records of the same person or firm, with Senzing's docs.",
+  "publisher": "Senzing",
+  "website": "https://senzing.com/",
+  "repository": "https://github.com/Senzing/mcp",
+  "url": "https://mcp.senzing.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Senzing. Entity resolution — data mapping, SDK code generation, docs search, and error troubleshooting"
+}

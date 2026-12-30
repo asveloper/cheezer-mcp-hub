@@ -1,0 +1,11 @@
+{
+  "name": "Lianex",
+  "description": "Australian price comparison across every store on lianex.ai/stores. Free, read-only.",
+  "publisher": "Lianex",
+  "website": "https://lianex.ai/developers",
+  "repository": "https://github.com/lianex-ai/lianex-mcp",
+  "url": "https://api.lianex.ai/api/public/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "stars": 0
+}

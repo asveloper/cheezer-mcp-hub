@@ -1,0 +1,11 @@
+{
+  "name": "Web2MD",
+  "description": "Turn web pages into Markdown.",
+  "publisher": "io-oi-ai",
+  "website": "https://web2md.org/",
+  "repository": "https://github.com/io-oi-ai/web2md-gemini-extension",
+  "url": "https://web2md.org/api/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

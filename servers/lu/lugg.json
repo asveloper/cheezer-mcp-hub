@@ -1,0 +1,11 @@
+{
+  "name": "Lugg",
+  "description": "Compare prices and times for movers with a truck in the U.S., book them and follow them.",
+  "publisher": "Lugg",
+  "website": "https://lugg.com/",
+  "url": "https://api.lugg.com/mcp/public",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

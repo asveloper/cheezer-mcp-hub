@@ -1,0 +1,11 @@
+{
+  "name": "OndaCast",
+  "description": "Find live radio stations, podcasts, free audiobooks and song charts on OndaCast.",
+  "publisher": "OndaCast",
+  "website": "https://ondacast.com/",
+  "url": "https://ondacast.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "OndaCast. Find live radio stations, podcasts, free audiobooks, song charts and the radio guide on OndaCast."
+}

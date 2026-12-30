@@ -1,0 +1,11 @@
+{
+  "name": "eClincher",
+  "description": "Publish posts, answer messages and see results on your social networks in eClincher.",
+  "publisher": "eClincher",
+  "website": "https://eclincher.com/",
+  "url": "https://app.eclincher.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

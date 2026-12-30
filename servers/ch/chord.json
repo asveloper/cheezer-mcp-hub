@@ -1,0 +1,11 @@
+{
+  "name": "Chord",
+  "description": "Market data, token checks and ready-to-sign swaps. The user's wallet signs. No key.",
+  "publisher": "getchordlabs",
+  "website": "https://getchord.xyz/",
+  "repository": "https://github.com/getchordlabs/chord",
+  "url": "https://api.getchord.xyz/v1/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "stars": 0
+}

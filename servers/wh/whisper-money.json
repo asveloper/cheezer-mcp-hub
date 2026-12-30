@@ -1,0 +1,10 @@
+{
+  "name": "Whisper Money",
+  "description": "Track your spending, make budgets and look after your money in Whisper Money.",
+  "publisher": "Whisper Money",
+  "website": "https://whisper.money/",
+  "url": "https://whisper.money/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

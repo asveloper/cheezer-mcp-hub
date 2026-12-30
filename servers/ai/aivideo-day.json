@@ -1,0 +1,11 @@
+{
+  "name": "AIVideo.day",
+  "description": "Make 2D videos and 3D films from a written brief, in your AIVideo.day account.",
+  "publisher": "lumorabuild",
+  "website": "https://aivideo.day/",
+  "repository": "https://github.com/lumorabuild/aivideo-mcp",
+  "url": "https://mcp.aivideo.day/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Open Waters AIS",
+  "description": "Find the live position of ships by name, number or area.",
+  "publisher": "Open Waters",
+  "website": "https://openwaters.io/",
+  "repository": "https://github.com/openwatersio/aiscast",
+  "url": "https://ais.openwaters.io/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Open Waters AIS. Live AIS vessel positions by MMSI, name, area, or radius, plus coverage. No sign-in, no key."
+}

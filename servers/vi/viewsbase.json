@@ -1,0 +1,12 @@
+{
+  "name": "ViewsBase",
+  "description": "Track views of creators' videos on TikTok, Reels and Shorts and work out what to pay them.",
+  "publisher": "ViewsBase",
+  "website": "https://viewsbase.com/",
+  "repository": "https://github.com/funCapital/viewsbase-mcp",
+  "url": "https://viewsbase.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ViewsBase. Track creator views on TikTok, Reels and Shorts, flag fake views and calculate clipping payouts."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "mymeet.ai",
+  "description": "Find the transcripts, summaries and tasks of your recorded meetings in mymeet.",
+  "publisher": "mymeet.ai",
+  "website": "https://mymeet.ai/",
+  "url": "https://mcp.mymeet.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

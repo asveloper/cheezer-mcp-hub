@@ -1,0 +1,11 @@
+{
+  "name": "TheMembers",
+  "description": "Manage courses, students and sales of your Brazilian TheMembers area.",
+  "publisher": "TheMembers",
+  "website": "https://themembers.com.br/",
+  "url": "https://api.themembers.com.br/mcp/themembers-ai",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "TheMembers. Gerencie sua área de membros TheMembers pelo chat: cursos, alunos, vendas, comunidade e CRM."
+}

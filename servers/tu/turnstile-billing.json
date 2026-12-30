@@ -1,0 +1,10 @@
+{
+  "name": "Turnstile Billing",
+  "description": "Look after the contracts, usage and bills of a software company in Turnstile.",
+  "publisher": "Turnstile",
+  "website": "https://turnstile.ai/",
+  "url": "https://mcp.app.turnstile.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

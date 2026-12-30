@@ -1,0 +1,11 @@
+{
+  "name": "Taskhold",
+  "description": "Shared task list: live progress per step, questions you answer.",
+  "publisher": "gettaskhold",
+  "website": "https://taskhold.com/",
+  "repository": "https://github.com/gettaskhold/taskhold-plugin",
+  "url": "https://taskhold.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

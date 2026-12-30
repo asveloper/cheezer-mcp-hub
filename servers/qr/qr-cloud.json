@@ -1,0 +1,12 @@
+{
+  "name": "QR Cloud",
+  "description": "Make QR codes and short links whose target you can change after printing, and count the scans.",
+  "publisher": "QR Cloud",
+  "website": "https://qr-cloud.com/",
+  "repository": "https://github.com/ritzelm/qr-cloud-mcp",
+  "url": "https://qr-cloud.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "QR Cloud. Dynamic QR codes, short links and QR Reviews (Google review QR) with scan statistics."
+}

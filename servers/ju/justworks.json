@@ -1,0 +1,12 @@
+{
+  "name": "Justworks",
+  "description": "Look up company, employee, payroll and time data in Justworks.",
+  "publisher": "Justworks",
+  "website": "https://www.justworks.com/",
+  "url": "https://mcp.justworks.com",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "HR, human resources"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LegitFit",
+  "description": "Read revenue, bookings, clients and memberships of your LegitFit business.",
+  "publisher": "LegitFit",
+  "website": "https://legitfit.com/",
+  "url": "https://legitfit.com/api/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "LegitFit. Access your LegitFit business data: revenue, payments, bookings, attendance, clients, memberships."
+}

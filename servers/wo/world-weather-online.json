@@ -1,0 +1,13 @@
+{
+  "name": "World Weather Online",
+  "description": "Get forecasts, past weather and marine, ski and moon data for any place.",
+  "publisher": "World Weather Online",
+  "website": "https://www.worldweatheronline.com/weather-api/",
+  "repository": "https://github.com/WorldWeatherOnline/wwo-mcp",
+  "url": "https://mcp.worldweatheronline.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "World Weather Online. Global weather API: forecasts, historical data, marine, ski, astronomy and timezone."
+}

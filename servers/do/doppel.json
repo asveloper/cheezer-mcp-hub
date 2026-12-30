@@ -1,0 +1,11 @@
+{
+  "name": "Doppel",
+  "description": "See the fake websites and accounts that misuse your brand, found by Doppel.",
+  "publisher": "Doppel",
+  "website": "https://doppel.com/",
+  "url": "https://mcp.doppel.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BillingPlatform",
+  "description": "Look up the customers, invoices and subscriptions of your company in BillingPlatform.",
+  "publisher": "BillingPlatform",
+  "website": "https://billingplatform.com/",
+  "url": "https://mcp.billingplatform.com/v1/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

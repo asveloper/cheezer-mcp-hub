@@ -1,0 +1,11 @@
+{
+  "name": "Sendcloud",
+  "description": "Create shipping labels, track parcels and handle returns in Sendcloud.",
+  "publisher": "Sendcloud",
+  "website": "https://sendcloud.com/",
+  "url": "https://mcp.sendcloud.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

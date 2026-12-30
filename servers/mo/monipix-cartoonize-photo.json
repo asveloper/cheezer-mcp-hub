@@ -1,0 +1,11 @@
+{
+  "name": "Monipix Cartoonize Photo",
+  "description": "Transform photos into anime, 3D, comic, watercolor, or vector cartoons while keeping likeness.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/",
+  "repository": "https://github.com/monipix/photo-to-cartoon-skill",
+  "url": "https://cartoonize-photo.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

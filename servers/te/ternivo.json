@@ -1,0 +1,10 @@
+{
+  "name": "Ternivo",
+  "description": "Ternivo Connect: authenticated social-delivery tools with connection health, preflight, delivery verification, retries, diagnostics, analytics, inbox, listening and calendar workflows.",
+  "publisher": "homesteadliving",
+  "repository": "https://github.com/homesteadliving/ternivo-gemini-extension",
+  "url": "https://ternivo.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

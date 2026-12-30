@@ -1,0 +1,23 @@
+{
+  "name": "AI Spend",
+  "description": "Free AI/LLM bill audit and model cost estimates; spend, savings plan, anomalies, budgets.",
+  "publisher": "tensorust-ai",
+  "website": "https://spend.tensorust.com/docs",
+  "repository": "https://github.com/tensorust-ai/llm-cost-audit-mcp",
+  "url": "https://spend.tensorust.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "AI Spend plan key for the overview, savings plan, anomaly and budget tools (plans at spend.tensorust.com). audit_ai_spend and estimate_model_cost work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

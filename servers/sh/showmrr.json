@@ -1,0 +1,11 @@
+{
+  "name": "ShowMRR",
+  "description": "Startup MRR lookups: search, history, leaderboards. Each figure labelled verified or self-reported.",
+  "publisher": "airdropfi",
+  "website": "https://showmrr.com/",
+  "repository": "https://github.com/airdropfi/showmrr-gemini-extension",
+  "url": "https://showmrr.com/api/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "stars": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CallGrid",
+  "description": "Follow the phone calls your ads bring in and what they earn in CallGrid.",
+  "publisher": "CallGrid",
+  "website": "https://callgrid.com/",
+  "url": "https://mcp.callgrid.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

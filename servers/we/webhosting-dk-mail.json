@@ -1,0 +1,11 @@
+{
+  "name": "Webhosting.dk Mail",
+  "description": "Read, sort and write the mail in your mailbox at Webhosting.dk in Denmark.",
+  "publisher": "Webhosting.dk",
+  "website": "https://webhosting.dk/",
+  "url": "https://mcp.webhosting.dk/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

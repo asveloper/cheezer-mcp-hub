@@ -1,0 +1,10 @@
+{
+  "name": "eGrow",
+  "description": "Look after orders paid on delivery, your goods and your buyers in eGrow.",
+  "publisher": "eGrow",
+  "website": "https://egrow.com/",
+  "url": "https://mcp.egrow.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

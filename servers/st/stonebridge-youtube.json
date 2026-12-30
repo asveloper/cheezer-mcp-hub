@@ -1,0 +1,98 @@
+{
+  "name": "StoneBridge YouTube",
+  "description": "Get the words of YouTube videos, search videos and comments, and look up channels and open jobs.",
+  "publisher": "StoneBridge",
+  "website": "https://stonebridgeapi.com/",
+  "repository": "https://github.com/stonebridgeapi/stonebridgeapi",
+  "category": "media",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "apify_token",
+      "label": "Apify API token",
+      "hint": "Free at console.apify.com, under Settings, API & Integrations. YouTube turns down requests without it.",
+      "secret": true,
+      "in": "env",
+      "variable": "APIFY_TOKEN"
+    },
+    {
+      "id": "rapidapi_key",
+      "label": "RapidAPI key",
+      "hint": "Only for the job tools. At rapidapi.com.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "RAPIDAPI_KEY"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "stonebridgeapi",
+      "version": "0.6.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "stonebridgeapi",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 180224
+  },
+  "tools": [
+    {
+      "name": "get_youtube_transcript",
+      "title": "Get YouTube transcript",
+      "description": "Get the transcript (captions/subtitles) of a YouTube video, with its title, channel and language. Works for regular videos, Shorts and live replays, in any language the video has, including…",
+      "readOnly": true
+    },
+    {
+      "name": "get_youtube_transcripts",
+      "title": "Get many YouTube transcripts",
+      "description": "Get transcripts for up to 50 YouTube videos in one call (faster than calling get_youtube_transcript repeatedly). Returns one short block per video: title, channel, language and transcript, or the…",
+      "readOnly": true
+    },
+    {
+      "name": "search_youtube",
+      "title": "Search YouTube",
+      "description": "Search YouTube like the search box and get the videos back: title, channel, views, length, upload time and link. Filters for upload date, length and sort by most viewed. Set include_transcripts to…",
+      "readOnly": true
+    },
+    {
+      "name": "get_youtube_comments",
+      "title": "Get YouTube comments",
+      "description": "Get the comments on a YouTube video: text, author, likes, reply count, posted time, and whether the creator pinned or hearted it. Top comments or newest first, optionally with replies. Use it to see…",
+      "readOnly": true
+    },
+    {
+      "name": "get_youtube_video_details",
+      "title": "Get YouTube video details",
+      "description": "Get details of YouTube videos: exact views and likes, comment count, publish date, length, full description, hashtags, channel and its subscribers. Accepts video links, or a channel or playlist link…",
+      "readOnly": true
+    },
+    {
+      "name": "get_youtube_channel_details",
+      "title": "Get YouTube channel details",
+      "description": "Get details of YouTube channels: subscribers, exact total views and video count, join date, country, verified badge, description, the links from the About section, and whether the channel has a…",
+      "readOnly": true
+    },
+    {
+      "name": "get_youtube_channel_transcripts",
+      "title": "Get transcripts from a YouTube channel",
+      "description": "Get the transcripts of the newest videos on a YouTube channel or playlist in one call. Use it to learn what a creator, course or podcast covers, or to research a channel without listing its videos…",
+      "readOnly": true
+    },
+    {
+      "name": "search_jobs",
+      "title": "Search jobs",
+      "description": "Search 350,000+ open jobs at 16,000+ companies, read from the companies' own career sites (Greenhouse, Lever, Ashby, Recruitee, Personio, Teamtailor, Pinpoint, Gem). Newest first, with location, pay…",
+      "readOnly": true
+    },
+    {
+      "name": "find_companies_hiring",
+      "title": "Find companies hiring",
+      "description": "Find companies that are hiring for a team, role, tool or country right now, one block per company: matching jobs with links, all open jobs, new jobs in 7 and 30 days, which teams are growing, and the…",
+      "readOnly": true
+    }
+  ]
+}

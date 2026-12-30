@@ -1,0 +1,12 @@
+{
+  "name": "ValueChecker",
+  "description": "Find out what a damaged or lost item was worth and what can replace it, for insurance claims.",
+  "publisher": "ValueChecker",
+  "website": "https://developer.valuechecker.ai/",
+  "repository": "https://github.com/ICSS-AB/vc-mcp-public",
+  "url": "https://mcp.valuechecker.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ValueChecker. Identify products, find like-for-like replacements and calculate ACV for contents insurance."
+}

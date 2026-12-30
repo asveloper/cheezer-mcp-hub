@@ -1,0 +1,23 @@
+{
+  "name": "Qovia",
+  "description": "Public data from 20+ platforms, including Douyin, Xiaohongshu, Weibo and TikTok, as structured JSON.",
+  "publisher": "Qovia",
+  "website": "https://qovia.ai/",
+  "repository": "https://github.com/qovia/qovia-mcp",
+  "url": "https://api.qovia.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "qovia_api_key",
+      "label": "Qovia API key",
+      "hint": "Create a key at qovia.ai/console (it starts with sk-qovia-). Without a key only the catalog tools work.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

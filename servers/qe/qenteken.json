@@ -1,0 +1,10 @@
+{
+  "name": "Qenteken",
+  "description": "Check a car in the Netherlands by its number plate, with mileage, owners and value, at Qenteken.",
+  "publisher": "Qenteken",
+  "website": "https://qenteken.nl/",
+  "url": "https://mcp.qenteken.nl/mcp",
+  "category": "data",
+  "signIn": ["none"],
+  "reviewed": true
+}

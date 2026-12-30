@@ -1,0 +1,23 @@
+{
+  "name": "WarpSearch",
+  "description": "Serverless full-text, vector and hybrid search for apps, RAG and agents. Elasticsearch-compatible.",
+  "publisher": "WarpSearch",
+  "website": "https://warpsearch.io/",
+  "repository": "https://github.com/warpsearchio/skills",
+  "url": "https://api.warpsearch.io/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Optional: without it, only the register and claim_registration tools are available, so an agent can sign its user up and get a key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

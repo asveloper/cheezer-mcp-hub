@@ -1,0 +1,11 @@
+{
+  "name": "BDK Native",
+  "description": "Turn a web app from Lovable, Bolt, Replit, Base44, Bubble or any stack into iOS and Android apps.",
+  "publisher": "gauraviitr",
+  "website": "https://thebdk.com/agent",
+  "repository": "https://github.com/gauraviitr/bdk-native-plugin",
+  "url": "https://mcp.thebdk.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "boat (boat.dev)",
+  "description": "Start Linux computers in the cloud with SSH and Docker at boat, paid by the second.",
+  "publisher": "boat",
+  "website": "https://boat.dev/",
+  "url": "https://mcp.boat.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

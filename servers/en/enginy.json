@@ -1,0 +1,11 @@
+{
+  "name": "Enginy",
+  "description": "Find people by job title, company and country, get their emails and phones, and write to them.",
+  "publisher": "Genesy-AI",
+  "website": "https://www.enginy.ai/",
+  "repository": "https://github.com/Genesy-AI/enginy-plugin",
+  "url": "https://openapi.enginy.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

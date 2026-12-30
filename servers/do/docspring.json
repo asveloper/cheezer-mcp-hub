@@ -1,0 +1,11 @@
+{
+  "name": "DocSpring",
+  "description": "Fill PDF and Word templates, generate PDFs and Word documents, and collect e-signatures.",
+  "publisher": "DocSpring",
+  "website": "https://docspring.com/connect-your-ai",
+  "repository": "https://github.com/DocSpring/skills",
+  "url": "https://mcp.docspring.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

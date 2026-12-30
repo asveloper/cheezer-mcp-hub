@@ -1,0 +1,11 @@
+{
+  "name": "MolDraw",
+  "description": "Draw molecules and chemical reactions, have them checked and save the result.",
+  "publisher": "MolDraw",
+  "website": "https://www.moldraw.com/",
+  "url": "https://mcp.moldraw.com/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MolDraw. Draw, edit, check and export chemical structures, reaction schemes and mechanisms."
+}

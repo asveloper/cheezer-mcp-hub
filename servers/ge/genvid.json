@@ -1,0 +1,11 @@
+{
+  "name": "Genvid",
+  "description": "Keep track of shots, costs and approvals when you make a film with generated video, in Genvid.",
+  "publisher": "Genvid",
+  "website": "https://genvid.com/",
+  "url": "https://mcp.genvid.com/",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

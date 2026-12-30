@@ -1,0 +1,11 @@
+{
+  "name": "Zerodha Kite",
+  "description": "See your shares, funds and orders at the Indian broker Zerodha and look up prices.",
+  "publisher": "Zerodha",
+  "website": "https://kite.trade/",
+  "url": "https://mcp.kite.trade/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

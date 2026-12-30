@@ -1,0 +1,11 @@
+{
+  "name": "Vanta EU",
+  "description": "Check controls, tests, documents and risks in Vanta, for accounts in the EU.",
+  "publisher": "Vanta",
+  "website": "https://vanta.com/",
+  "url": "https://mcp.eu.vanta.com/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

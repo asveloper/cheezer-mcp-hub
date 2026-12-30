@@ -1,0 +1,24 @@
+{
+  "name": "SpaceNexus",
+  "description": "Look up rocket launches, space companies, funding and space weather.",
+  "publisher": "SpaceNexus",
+  "website": "https://spacenexus.us/developer/ai",
+  "url": "https://spacenexus.us/api/mcp",
+  "category": "science",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "SpaceNexus API key",
+      "hint": "For the keyed tools. Keys: spacenexus.us/developer.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SpaceNexus space data. Read-only space industry data: launches, slips, funding, companies, space weather, Moon race, jobs."
+}

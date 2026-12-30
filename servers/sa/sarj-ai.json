@@ -1,0 +1,12 @@
+{
+  "name": "Sarj AI",
+  "description": "Place, schedule and track Arabic and English AI voice calls with Sarj AI.",
+  "publisher": "Sarj AI",
+  "website": "https://platform-docs.sarj.ai/",
+  "repository": "https://github.com/sarj-ai/mcp-integrations",
+  "url": "https://platform-api.sarj.ai/api/v1/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1,
+  "includeTools": ["listCalls", "getCall", "getCallTranscript", "getCallAnalysis"]
+}

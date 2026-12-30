@@ -1,0 +1,23 @@
+{
+  "name": "BeliefState",
+  "description": "Stock research by ticker or company name. Check earnings, filings, risks and cited investor views.",
+  "publisher": "Antcolombo",
+  "website": "https://docs.beliefstate.ai/",
+  "repository": "https://github.com/Antcolombo/beliefstate-agent-integrations",
+  "url": "https://beliefstate.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "BeliefState account API key. Research uses your account allowance or prepaid credit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

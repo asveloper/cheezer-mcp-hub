@@ -1,0 +1,22 @@
+{
+  "name": "KissMyPost",
+  "description": "Reddit analytics and audience research: find subreddits for a topic, see who is in them, the best time to post, posting rules and Reddit brand mentions.",
+  "publisher": "krutytskyi",
+  "repository": "https://github.com/krutytskyi/kissmypost-gemini",
+  "url": "https://kissmypost.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "kissmypost_api_key",
+      "label": "Kiss My Post API key",
+      "hint": "Starts with kmp_. Free account, create the key at kissmypost.com/mcp.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

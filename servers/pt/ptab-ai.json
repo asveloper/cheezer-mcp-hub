@@ -1,0 +1,10 @@
+{
+  "name": "PTAB.AI",
+  "description": "Search decisions on patent disputes from the patent office of the United States.",
+  "publisher": "PTAB.AI",
+  "website": "https://ptab.ai/",
+  "url": "https://mcp.ptab.ai/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

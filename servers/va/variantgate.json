@@ -1,0 +1,23 @@
+{
+  "name": "VariantGate",
+  "description": "Human approval: ask before a risky action, act only once a person approves.",
+  "publisher": "Clensh",
+  "website": "https://variantgate.com/",
+  "repository": "https://github.com/Clensh/variantgate-agent",
+  "url": "https://api.variantgate.com/mcp",
+  "category": "development",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "variantgate_key",
+      "label": "Agent key",
+      "hint": "An agent key (gl_...) from the Agents page of your workspace at variantgate.com/login. Free for 100 requests a month.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

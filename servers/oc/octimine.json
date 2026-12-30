@@ -1,0 +1,10 @@
+{
+  "name": "Octimine",
+  "description": "Search patents in your own words and have them summed up in Octimine.",
+  "publisher": "Dennemeyer",
+  "website": "https://octimine.com/",
+  "url": "https://mcp.octimine.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

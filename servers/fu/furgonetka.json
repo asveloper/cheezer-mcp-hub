@@ -1,0 +1,12 @@
+{
+  "name": "Furgonetka",
+  "description": "Track parcels and see your shipments and carriers on the Polish service Furgonetka.",
+  "publisher": "Furgonetka",
+  "website": "https://furgonetka.pl/",
+  "url": "https://api.furgonetka.pl/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Furgonetka. Śledzenie przesyłek, lista zamówionych paczek i przewoźników w Furgonetka.pl"
+}

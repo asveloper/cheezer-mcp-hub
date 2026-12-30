@@ -1,0 +1,11 @@
+{
+  "name": "SHIP",
+  "description": "Assign Linear, Jira or GitHub issues to an AI coding agent team that plans, builds, reviews, tests.",
+  "publisher": "letsship",
+  "website": "https://letsship.ai/",
+  "repository": "https://github.com/letsship/skills",
+  "url": "https://mcp.letsship.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

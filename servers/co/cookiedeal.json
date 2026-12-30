@@ -1,0 +1,10 @@
+{
+  "name": "CookieDeal",
+  "description": "Look up companies in South Korea, their finances, owners and partners, at CookieDeal.",
+  "publisher": "CookieDeal",
+  "website": "https://cookiedeal.io/",
+  "url": "https://mcp.cookiedeal.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

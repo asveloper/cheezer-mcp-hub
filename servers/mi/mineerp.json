@@ -1,0 +1,10 @@
+{
+  "name": "MineERP",
+  "description": "Look after stock, production, purchases and sales in MineERP, from Thailand.",
+  "publisher": "MineERP",
+  "website": "https://mineerp.com/",
+  "url": "https://mcp.mineerp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "SKULabs",
+  "description": "Keep track of stock and orders in your warehouse in SKULabs.",
+  "publisher": "SKULabs",
+  "website": "https://skulabs.com/",
+  "url": "https://mcp.skulabs.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

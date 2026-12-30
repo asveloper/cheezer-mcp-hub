@@ -1,0 +1,11 @@
+{
+  "name": "PCBEditor",
+  "description": "Design, route, check, review and export manufacturable PCBs from plain language; KiCad import.",
+  "publisher": "PCBEditor",
+  "website": "https://pcbeditor.com/",
+  "repository": "https://github.com/PCBEditor/pcbeditor-mcp",
+  "url": "https://mcp.pcbeditor.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

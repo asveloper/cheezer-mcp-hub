@@ -1,0 +1,10 @@
+{
+  "name": "AccessioAI",
+  "description": "Check whether people with disabilities can use your website and fix alt texts in AccessioAI.",
+  "publisher": "AccessioAI",
+  "website": "https://accessio.ai/",
+  "url": "https://mcp.accessio.ai/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

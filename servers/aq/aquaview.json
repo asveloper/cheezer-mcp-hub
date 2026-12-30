@@ -1,0 +1,11 @@
+{
+  "name": "AQUAVIEW",
+  "description": "Find ocean and environment datasets from many public sources and get them with AQUAVIEW.",
+  "publisher": "AQUAVIEW",
+  "website": "https://aquaview.org/",
+  "url": "https://mcp.aquaview.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "AQUAVIEW MCP Server - Search and access global oceanographic and environmental datasets."
+}

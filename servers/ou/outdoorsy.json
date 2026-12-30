@@ -1,0 +1,11 @@
+{
+  "name": "Outdoorsy",
+  "description": "Find campers, motorhomes and trailers to rent for a trip on Outdoorsy.",
+  "publisher": "Outdoorsy",
+  "website": "https://outdoorsy.com/",
+  "url": "https://mcp.outdoorsy.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

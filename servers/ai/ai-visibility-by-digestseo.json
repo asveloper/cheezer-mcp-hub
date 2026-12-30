@@ -1,0 +1,154 @@
+{
+  "name": "AI Visibility by DigestSEO",
+  "description": "Measures how often AI assistants mention and cite a brand, with your own keys.",
+  "publisher": "DigestSEO",
+  "website": "https://digestseo.com/geo-mcp/",
+  "repository": "https://github.com/AKzar1el/mcp-geo",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "openai_api_key",
+      "label": "OpenAI API key",
+      "hint": "For the answers of ChatGPT. One of these keys is enough, each adds one assistant.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "OPENAI_API_KEY"
+    },
+    {
+      "id": "anthropic_api_key",
+      "label": "Anthropic API key",
+      "hint": "For the answers of Claude, and to have prompts and content gaps written.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "ANTHROPIC_API_KEY"
+    },
+    {
+      "id": "gemini_api_key",
+      "label": "Gemini API key",
+      "hint": "For the answers of Gemini. At aistudio.google.com.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "GEMINI_API_KEY"
+    },
+    {
+      "id": "perplexity_api_key",
+      "label": "Perplexity API key",
+      "hint": "For the answers of Perplexity.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "PERPLEXITY_API_KEY"
+    },
+    {
+      "id": "xai_api_key",
+      "label": "xAI API key",
+      "hint": "For the answers of Grok. At console.x.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "XAI_API_KEY"
+    },
+    {
+      "id": "serpapi_api_key",
+      "label": "SerpApi key",
+      "hint": "For Google's AI Overviews. At serpapi.com.",
+      "secret": true,
+      "optional": true,
+      "in": "env",
+      "variable": "SERPAPI_API_KEY"
+    }
+  ],
+  "stars": 76,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@digestseo/mcp-geo",
+      "version": "0.4.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "digestseo-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 29048832
+  },
+  "tools": [
+    {
+      "name": "check_visibility",
+      "title": "Check AI visibility",
+      "description": "Read stored scores. engines selects surfaces; measurement_mode selects model-only or search-requested evidence. run_mode selects live/batch dispatch. Defaults retain history; no provider calls…",
+      "readOnly": true
+    },
+    {
+      "name": "get_visibility_history",
+      "title": "Get AI visibility history",
+      "description": "Stored trends. Optional engines and measurement_mode select AI surfaces and request mode; missing evidence is unmeasured. Identity/prompt filters apply to stored data. Defaults retain history…",
+      "readOnly": true
+    },
+    {
+      "name": "compare_competitors",
+      "title": "Compare competitor AI visibility",
+      "description": "Compare stored brand/competitor mentions and share of voice. Select engines, active buyer prompts or request mode for like-for-like evidence. No provider calls. Example: brand_id='acme'.",
+      "readOnly": true
+    },
+    {
+      "name": "get_citations",
+      "title": "Get AI citation evidence",
+      "description": "Page citations and ranked sources; look up one exact source domain past the cap. Lookup leaves citation pages and window counts unchanged. Includes run/response IDs for drilldown. No provider calls…",
+      "readOnly": true
+    },
+    {
+      "name": "get_observation_evidence",
+      "title": "Inspect one stored AI observation",
+      "description": "Inspect one stored response with redacted excerpt and up to five native links. Optional competitor or exact recorded redacted source URL focus. No provider calls or verified citations. Example…",
+      "readOnly": true
+    },
+    {
+      "name": "get_content_gaps",
+      "title": "Find AI visibility content gaps",
+      "description": "Prioritize stored competitor-winning prompts. engines and measurement_mode scope audit evidence. Provider-free unless ai_analysis=true opts into token-billed Claude. Example: brand_id='acme'.",
+      "readOnly": true
+    },
+    {
+      "name": "refresh_brand",
+      "title": "Refresh AI visibility scan",
+      "description": "Scan; return after completion. Provider API requests may incur charges. Retries rerun every active prompt, including prior successes. Set preview_only=true for a no-call scope preview. Example…"
+    },
+    {
+      "name": "track_brand",
+      "title": "Track a brand",
+      "description": "Track a brand with 3 provider-free starter prompts. Set prompt_generation='anthropic' for paid Claude generation (may retry). Example: brand_id='acme', name='Acme', domain='acme.com'."
+    },
+    {
+      "name": "update_brand",
+      "title": "Update tracked brand",
+      "description": "Change tracked-brand metadata without replacing prompts or history. Example: brand_id='acme', competitors=['rival.com'], refresh_frequency='manual' pauses cron scans but keeps manual refresh."
+    },
+    {
+      "name": "list_brands",
+      "title": "List tracked brands",
+      "description": "List tracked brands with metadata and active-prompt counts. Example: call before other tools when you need a brand_id.",
+      "readOnly": true
+    },
+    {
+      "name": "list_prompts",
+      "title": "List active prompts",
+      "description": "List a brand's active buyer-intent prompts without changing them. Example: brand_id='acme' before an audit or refresh.",
+      "readOnly": true
+    },
+    {
+      "name": "set_prompts",
+      "title": "Set active prompts",
+      "description": "Replace a brand's active prompts with an exact supplied set; history is preserved. Example: brand_id='acme', prompts=['What is the best X for Y?']."
+    },
+    {
+      "name": "generate_prompts",
+      "title": "Generate brand prompts",
+      "description": "Replace active prompts with Claude-Haiku-generated buyer-intent prompts; requires ANTHROPIC_API_KEY and preserves history. Example: brand_id='acme', count=20."
+    }
+  ]
+}

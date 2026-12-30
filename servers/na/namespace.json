@@ -1,0 +1,11 @@
+{
+  "name": "Namespace",
+  "description": "Investigate GitHub Actions jobs and builds, analyze CI usage, and manage Namespace Devboxes.",
+  "publisher": "Namespace",
+  "website": "https://namespace.so/",
+  "repository": "https://github.com/namespacelabs/agent-skills",
+  "url": "https://mcp.namespace.so/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

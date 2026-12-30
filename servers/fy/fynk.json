@@ -1,0 +1,11 @@
+{
+  "name": "Fynk",
+  "description": "Draft, find, analyze, update and sign contracts in fynk or any AI tool.",
+  "publisher": "Fynk",
+  "website": "https://fynk.com/",
+  "repository": "https://github.com/fynk-com/fynk-mcp-server",
+  "url": "https://app.fynk.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 13
+}

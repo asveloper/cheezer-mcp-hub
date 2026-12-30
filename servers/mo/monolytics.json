@@ -1,0 +1,11 @@
+{
+  "name": "Monolytics",
+  "description": "Search website visits, read visit summaries and replay links, and manage surveys in Monolytics.",
+  "publisher": "Monolytics",
+  "website": "https://monolytics.app/integrations/ai-assistants/",
+  "repository": "https://github.com/monolytics/monolytics-gemini-extension",
+  "url": "https://api.monolytics.app/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

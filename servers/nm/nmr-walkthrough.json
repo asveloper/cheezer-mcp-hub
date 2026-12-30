@@ -1,0 +1,57 @@
+{
+  "name": "NMR Walkthrough",
+  "description": "Read NMR peak lists, sort out their signals and check them against a structure.",
+  "publisher": "Felix Fu",
+  "repository": "https://github.com/FelixJiashengFu/nmr-walkthrough",
+  "category": "science",
+  "signIn": ["none"],
+  "stars": 6,
+  "excludeTools": [
+    "build_nmr_walkthrough",
+    "validate_nmr_walkthrough",
+    "export_nmr_publication",
+    "nmr_walkthrough_guide"
+  ],
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "FelixJiashengFu/nmr-walkthrough",
+      "commit": "ec45f1e4750c820857d0ee25adb6eec5ef1e66a6",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["server.mjs"],
+    "env": {},
+    "lives": false,
+    "bytes": 12697600
+  },
+  "tools": [
+    {
+      "name": "parse_nmr_peak_list",
+      "description": "Turn a peak list the user gave (or that you copied from a cited source) into spec spectra without retyping numbers. Reads literature style text in English or Chinese punctuation, automatically checks…"
+    },
+    {
+      "name": "import_nmr_file",
+      "description": "Import real NMR data from text formats (NMR-STAR .str, NMReDATA .sdf, JCAMP-DX .jdx, Bruker peaklist.xml, MestReNova CSV/TSV, NMRium .nmrium) or vendor binaries (Bruker TopSpin 1r/fid/acqus/procs…"
+    },
+    {
+      "name": "fetch_nmr_reference",
+      "description": "Fetch real, citable NMR & molecular reference records directly from open public databases (BMRB API v2, nmrXiv REST API, NMRShiftDB2, NP-MRD, or PubChem PUG-REST) with verbatim provenance covers and…"
+    },
+    {
+      "name": "layout_molecule",
+      "description": "Generate clean 2D molecular coordinates, wedge/dash stereobonds, collision-free atom numbering (numAt), 1-WL topological symmetry orbits, stereocenters and diastereotopic CH2 flags from SMILES or a…"
+    },
+    {
+      "name": "analyze_nmr_signals",
+      "description": "Run deterministic physical-organic, DSP, stereochemical & CASE computational utilities (explicitly tagged predicted/simulated/derived — never substitutes for measured data): Hoye J-deconvolution…"
+    },
+    {
+      "name": "verify_nmr_structure",
+      "description": "Run a unified Mnova-Verify / ACD-Spectrus style structure verification audit on a walkthrough spec: empirical HOSE ¹³C/¹H shift prediction, Δδ MAE/RMSD/R² & per-atom heatmap, DP4+/uDP4+/sDP4+…"
+    }
+  ]
+}

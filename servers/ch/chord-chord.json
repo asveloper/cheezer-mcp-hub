@@ -1,0 +1,11 @@
+{
+  "name": "Chord",
+  "description": "Ask questions about the data in your company's data warehouse through Chord.",
+  "publisher": "Chord",
+  "website": "https://chord.co/",
+  "url": "https://mcp.chord.co/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

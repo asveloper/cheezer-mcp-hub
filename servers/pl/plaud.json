@@ -1,0 +1,11 @@
+{
+  "name": "Plaud",
+  "description": "Search transcripts and summaries of recordings made with Plaud.",
+  "publisher": "Plaud",
+  "website": "https://www.plaud.ai/",
+  "url": "https://mcp.plaud.ai/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

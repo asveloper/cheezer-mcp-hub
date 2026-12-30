@@ -1,0 +1,11 @@
+{
+  "name": "HackMD",
+  "description": "Read and write your Markdown notes and those of your team in HackMD.",
+  "publisher": "HackMD",
+  "website": "https://hackmd.io/",
+  "url": "https://mcp.hackmd.io/",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

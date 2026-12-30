@@ -1,0 +1,13 @@
+{
+  "name": "Speakeasy Platform",
+  "description": "Secure and manage your company's MCP servers in Speakeasy.",
+  "publisher": "Speakeasy",
+  "website": "https://www.speakeasy.com/",
+  "repository": "https://github.com/speakeasy-api/gram",
+  "url": "https://ai.speakeasy.com/platform-mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Speakeasy Platform MCP. Secure and manage MCP servers through the Speakeasy AI Control Plane from your agent."
+}

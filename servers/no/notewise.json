@@ -1,0 +1,10 @@
+{
+  "name": "Notewise",
+  "description": "Look up and change your notes in Notewise, also those made from recordings and PDF files.",
+  "publisher": "Notewise",
+  "website": "https://notewise.dev/",
+  "url": "https://mcp.notewise.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

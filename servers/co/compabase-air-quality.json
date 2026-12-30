@@ -1,0 +1,12 @@
+{
+  "name": "Compabase Air Quality",
+  "description": "Check how clean the air is in a place in Poland, with smog warnings and pollen.",
+  "publisher": "Compabase",
+  "website": "https://compabase.com/",
+  "repository": "https://github.com/ContentWriterco/powietrze-mcp",
+  "url": "https://powietrze.compabase.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Air quality in Poland: live GIOŚ measurements, smog warnings, CAMS forecast and pollen"
+}

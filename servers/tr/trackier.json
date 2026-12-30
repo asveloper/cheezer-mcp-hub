@@ -1,0 +1,22 @@
+{
+  "name": "Trackier",
+  "description": "See how your affiliate and ad campaigns do in Trackier.",
+  "publisher": "Trackier",
+  "website": "https://trackier.com/",
+  "url": "https://mcp.trackier.io/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Trackier API key",
+      "hint": "In your Trackier panel, in the Automation module.",
+      "secret": true,
+      "in": "header",
+      "header": "x-trackier-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

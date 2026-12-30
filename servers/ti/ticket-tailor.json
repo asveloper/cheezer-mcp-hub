@@ -1,0 +1,12 @@
+{
+  "name": "Ticket Tailor",
+  "description": "Manage events, tickets, orders and check-in of your Ticket Tailor box office.",
+  "publisher": "Ticket Tailor",
+  "website": "https://www.tickettailor.com/",
+  "url": "https://mcp.tickettailor.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6,
+  "searchText": "Provides event organisers with tools to interact with a Ticket Tailor box office account."
+}

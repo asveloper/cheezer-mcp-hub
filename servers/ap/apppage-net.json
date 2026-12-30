@@ -1,0 +1,12 @@
+{
+  "name": "AppPage.net",
+  "description": "Look up apps on Google Play and the App Store and make a website for your app.",
+  "publisher": "AppPage.net",
+  "website": "https://apppage.net/developers",
+  "url": "https://apppage.net/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "AppPage.net - app websites & store data. App websites with privacy pages and app-ads.txt, plus Google Play & App Store app data."
+}

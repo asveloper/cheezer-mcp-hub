@@ -1,0 +1,11 @@
+{
+  "name": "ProPost",
+  "description": "Draft, schedule and publish social posts to 12 networks, in your own voice.",
+  "publisher": "Dinovix",
+  "website": "https://www.propost-ai.com/",
+  "repository": "https://github.com/Dinovix/propost-gemini-extension",
+  "url": "https://www.propost-ai.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Doad",
+  "description": "Run TikTok and Google ads: brief, media plan, campaigns, metrics.",
+  "publisher": "vibexsoft",
+  "website": "https://doad.ai/agents",
+  "repository": "https://github.com/vibexsoft/doad-plugin",
+  "url": "https://doad.ai/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "X-API-Key",
+      "hint": "Doad API key (lt_...). Create one at doad.ai/agents after sign-in.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

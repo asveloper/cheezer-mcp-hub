@@ -1,0 +1,12 @@
+{
+  "name": "AHG Archives",
+  "description": "Search and read the catalogues of archives, with links to cite.",
+  "publisher": "The Archive and Heritage Group",
+  "website": "https://www.atom-extensions.com/",
+  "repository": "https://github.com/ArchiveHeritageGroup/ahg-archives-mcp",
+  "url": "https://mcp.theahg.co.za/public/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "AHG Archives. Search and read AtoM archival catalogues with citable links; staff propose changes for review."
+}

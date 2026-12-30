@@ -1,0 +1,11 @@
+{
+  "name": "JTL",
+  "description": "Work with JTL, software from Germany for online shops, their orders and stock.",
+  "publisher": "JTL",
+  "website": "https://jtl-cloud.com/",
+  "url": "https://mcp.jtl-cloud.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

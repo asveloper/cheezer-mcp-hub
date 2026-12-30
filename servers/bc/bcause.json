@@ -1,0 +1,11 @@
+{
+  "name": "bcause",
+  "description": "Work with your bcause account in Germany, which holds money you set aside for good causes.",
+  "publisher": "bcause",
+  "website": "https://bcause.com/",
+  "url": "https://mcp.bcause.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

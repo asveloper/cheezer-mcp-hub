@@ -1,0 +1,12 @@
+{
+  "name": "Compabase Timetables",
+  "description": "Plan a trip through Poland by train, bus or city transport and see delays and fares.",
+  "publisher": "Compabase",
+  "website": "https://compabase.com/",
+  "repository": "https://github.com/ContentWriterco/rozklad-mcp",
+  "url": "https://rozklad.compabase.com/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Polish train, bus & city transit timetables: journeys, departures, live delays, fares"
+}

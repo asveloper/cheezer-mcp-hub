@@ -1,0 +1,51 @@
+{
+  "name": "Lex Machina: SAOS",
+  "description": "Search rulings of Polish courts in SAOS and check whether a case number exists.",
+  "publisher": "michaleiatrak-star",
+  "repository": "https://github.com/michaleiatrak-star/Lex-Machina",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 386,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "michaleiatrak-star/Lex-Machina",
+      "commit": "1c842da9da0b3c2bfac3238db0357376d46f1763",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["Wersja rozwojowa rozpakowana/prawo-polskie-v2/mcp-servers/dist/lex-mcp.mjs", "saos"],
+    "env": {},
+    "lives": false,
+    "bytes": 135966720
+  },
+  "tools": [
+    {
+      "name": "saos_search",
+      "title": "Wyszukiwanie orzeczeń w SAOS (System Analizy Orzeczeń Sądowych)",
+      "description": "SAOS REST API (ICM UW): sądy powszechne, SN, TK, KIO. BEZ NSA/WSA (użyj CBOSA). Parametr sygnatura = kontrola istnienia (dokładne dopasowanie caseNumber); fraza = wyszukiwanie treści (NIE potwierdza…",
+      "readOnly": true
+    },
+    {
+      "name": "saos_pobierz",
+      "title": "SAOS — treść orzeczenia po id, z osobnym uzasadnieniem",
+      "description": "Treść orzeczenia SAOS po id (z saos_search). Sądy powszechne publikują uzasadnienie jako osobny dokument (REASONS): narzędzie łączy wyrok i jego uzasadnienie (ten sam sąd, wydział i sygnatura) w…",
+      "readOnly": true
+    },
+    {
+      "name": "saos_cytator",
+      "title": "SAOS — czy orzeczenie jest nadal aprobowane (późniejsze cytowania + sygnały odstąpienia)",
+      "description": "Późniejsze orzeczenia (SP bieżąco; SN do 2016, TK do 2015, KIO do 2018 — zasięg SAOS) zawierające sygnaturę; PEŁNE treści najnowszych 60 kandydatów (+ każdego z sygnałem we fragmencie), sygnały…",
+      "readOnly": true
+    },
+    {
+      "name": "saos_przepis",
+      "title": "SAOS — orzeczenia powołujące przepis (art. N aktu)",
+      "description": "Orzeczenia SP/SN/TK/KIO z SAOS powołujące przepis: fraza 'art. N' zawężona do aktu po pozycji Dz.U. PUBLIKACJI PIERWOTNEJ (KK = 1997/553, KC = 1964/93; SAOS tak zapisuje też powołania t.j.)…",
+      "readOnly": true
+    }
+  ]
+}

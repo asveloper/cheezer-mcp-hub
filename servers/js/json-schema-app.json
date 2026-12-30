@@ -1,0 +1,10 @@
+{
+  "name": "JSON Schema App",
+  "description": "See which structured data your web pages give to search engines, in JSON Schema App. It only reads.",
+  "publisher": "JSON Schema App",
+  "website": "https://jsonschemaapp.com/",
+  "url": "https://mcp.jsonschemaapp.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

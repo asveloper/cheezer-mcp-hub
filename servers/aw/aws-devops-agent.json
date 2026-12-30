@@ -1,0 +1,30 @@
+{
+  "name": "AWS DevOps Agent",
+  "description": "Have AWS DevOps Agent look into incidents and give advice for one of your Agent Spaces.",
+  "publisher": "Amazon Web Services",
+  "website": "https://aws.amazon.com/devops-agent/",
+  "url": "https://connect.aidevops.{region}.api.aws/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "AWS region",
+      "hint": "The region of the Agent Space, such as us-east-1.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "AWS DevOps Agent access token",
+      "hint": "In the Agent Space under Settings, Access Tokens, once an administrator allows them.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "monitoring, observability"
+}

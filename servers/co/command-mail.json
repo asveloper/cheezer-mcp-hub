@@ -1,0 +1,11 @@
+{
+  "name": "Command Mail",
+  "description": "One inbox for all your addresses: your AI agent reads, sorts, drafts and sends with your permission.",
+  "publisher": "FYN-Labs",
+  "website": "https://commandmail.app/en",
+  "repository": "https://github.com/FYN-Labs/commandmail-plugin",
+  "url": "https://commandmail.app/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

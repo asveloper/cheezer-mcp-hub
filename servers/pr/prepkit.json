@@ -1,0 +1,24 @@
+{
+  "name": "PrepKit",
+  "description": "Build portable learning kits, then submit them to PrepKit for learner review and practice.",
+  "publisher": "garvincasimir",
+  "repository": "https://github.com/garvincasimir/prepkit-gemini-extension",
+  "url": "https://mcp.prepkit.cazimedia.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": [
+    "get_kitml_contract",
+    "get_learning_brief",
+    "validate_kitml",
+    "submit_private_kit",
+    "suggest_private_kit",
+    "list_private_kit_suggestions",
+    "get_submission",
+    "get_kit_progress",
+    "revise_private_kit",
+    "revoke_private_kit_submission",
+    "validate_kitml_source",
+    "submit_private_kit_source"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "BuildBetter",
+  "description": "Research customer feedback, calls, support, surveys and product usage with source citations.",
+  "publisher": "BuildBetter",
+  "website": "https://buildbetter.ai/",
+  "repository": "https://github.com/buildbetter-app/skills",
+  "url": "https://mcp.buildbetter.app",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 24
+}

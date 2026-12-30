@@ -1,0 +1,11 @@
+{
+  "name": "Cosign",
+  "description": "Find people, companies and jobs and manage your contacts in Cosign.",
+  "publisher": "Cosign",
+  "website": "https://cosign.co/",
+  "url": "https://api.cosign.co/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Cosign. Find people, companies, and jobs; manage your professional network with Cosign."
+}

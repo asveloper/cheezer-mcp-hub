@@ -1,0 +1,11 @@
+{
+  "name": "Zoho Analytics",
+  "description": "Query your business data and create reports and charts in Zoho Analytics.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://analytics.zohomcp.com/mcp/message",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

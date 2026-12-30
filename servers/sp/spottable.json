@@ -1,0 +1,12 @@
+{
+  "name": "Spottable",
+  "description": "Search Facebook Marketplace and check whether an offer has a fair price or is a fraud.",
+  "publisher": "Harbourside Apps",
+  "website": "https://spottableapp.com/",
+  "repository": "https://github.com/dannolan/spottable-mcp",
+  "url": "https://api.spottableapp.com/v1/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Spottable Marketplace MCP. Search Facebook Marketplace, inspect listings and analyse deals in Claude, ChatGPT, Codex or Cursor."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Monipix AI Headshot Generator",
+  "description": "Generate studio-grade LinkedIn, corporate, and executive AI headshots from casual photos.",
+  "publisher": "Monipix",
+  "website": "https://monipix.com/tools/image-to-image",
+  "repository": "https://github.com/monipix/ai-headshot-generator-skill",
+  "url": "https://ai-headshot-generator.plugins.monipix.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

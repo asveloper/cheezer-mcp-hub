@@ -1,0 +1,25 @@
+{
+  "name": "DirectIQ",
+  "description": "Send newsletters in DirectIQ and look after your readers, landing pages, forms and surveys.",
+  "publisher": "DirectIQ",
+  "website": "https://www.directiq.com/",
+  "repository": "https://github.com/directiq/mcp",
+  "url": "https://mcp.directiq.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "DirectIQ API key",
+      "hint": "DirectIQ API key (Dashboard Settings API Keys)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "DirectIQ. Manage DirectIQ contacts, campaigns, flows, landing pages, forms, surveys, and transactional email."
+}

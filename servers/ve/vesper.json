@@ -1,0 +1,11 @@
+{
+  "name": "Vesper",
+  "description": "Ask about the prices of farm goods and how they may change, in Vesper.",
+  "publisher": "Vesper",
+  "website": "https://vespertool.com/",
+  "url": "https://mcp.vespertool.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

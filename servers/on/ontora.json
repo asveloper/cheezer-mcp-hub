@@ -1,0 +1,10 @@
+{
+  "name": "Ontora",
+  "description": "Understand how work flows in your company and find bottlenecks with Ontora.",
+  "publisher": "Ontora",
+  "website": "https://ontora.com/",
+  "url": "https://api.eu.ontora.com/mcp/directory",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

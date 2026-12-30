@@ -1,0 +1,11 @@
+{
+  "name": "tl;dv",
+  "description": "Search transcripts, notes and action items of meetings recorded with tl;dv.",
+  "publisher": "tl;dv",
+  "website": "https://tldv.io/",
+  "url": "https://mcp.tldv.io/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

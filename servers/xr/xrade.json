@@ -1,0 +1,11 @@
+{
+  "name": "XRADE",
+  "description": "Look up who stands behind a tokenized share and what you really own when you buy it with XRADE.",
+  "publisher": "XRADE",
+  "website": "https://www.xrade.com/",
+  "url": "https://mcp.xrade.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "The XRADE record: what you actually own when you buy a tokenised asset. Read-only."
+}

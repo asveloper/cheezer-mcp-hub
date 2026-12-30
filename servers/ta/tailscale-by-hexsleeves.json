@@ -1,0 +1,163 @@
+{
+  "name": "Tailscale by HexSleeves",
+  "description": "See the devices of your Tailscale network, their routes, keys and access rules, and change them.",
+  "publisher": "HexSleeves",
+  "repository": "https://github.com/HexSleeves/tailscale-mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "tailscale_oauth_client_id",
+      "label": "OAuth client ID",
+      "hint": "At login.tailscale.com under Settings, Trust credentials.",
+      "secret": false,
+      "in": "env",
+      "variable": "TAILSCALE_OAUTH_CLIENT_ID"
+    },
+    {
+      "id": "tailscale_oauth_client_secret",
+      "label": "OAuth client secret",
+      "secret": true,
+      "in": "env",
+      "variable": "TAILSCALE_OAUTH_CLIENT_SECRET"
+    },
+    {
+      "id": "tailscale_allowed_tool_risk",
+      "label": "What it may do",
+      "hint": "read, write for devices, routes and rules, or admin for keys and webhooks too. Without it: read.",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "TAILSCALE_ALLOWED_TOOL_RISK"
+    }
+  ],
+  "stars": 161,
+  "excludeTools": [
+    "list_local_peers",
+    "get_network_status",
+    "connect_network",
+    "disconnect_network",
+    "ping_peer",
+    "get_version"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@hexsleeves/tailscale-mcp-server",
+      "version": "2.2.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "tailscale-mcp-server",
+    "args": ["--stdio"],
+    "env": {
+      "TAILSCALE_TAILNET": "-"
+    },
+    "lives": false,
+    "bytes": 34082816
+  },
+  "tools": [
+    {
+      "name": "list_devices",
+      "title": "List Devices",
+      "description": "List devices in the configured Tailscale tailnet.",
+      "readOnly": true
+    },
+    {
+      "name": "device_action",
+      "title": "Device Action",
+      "description": "Authorize, deauthorize, delete, or expire a device key."
+    },
+    {
+      "name": "manage_routes",
+      "title": "Manage Routes",
+      "description": "Enable or disable advertised routes for a device."
+    },
+    {
+      "name": "manage_acl",
+      "title": "Manage ACL",
+      "description": "Read, validate, or update the tailnet ACL policy."
+    },
+    {
+      "name": "manage_dns",
+      "title": "Manage DNS",
+      "description": "Read or update Tailscale DNS settings."
+    },
+    {
+      "name": "manage_keys",
+      "title": "Manage Auth Keys",
+      "description": "List, create, or delete Tailscale authentication keys."
+    },
+    {
+      "name": "manage_policy_file",
+      "title": "Manage Policy File",
+      "description": "Read or update the tailnet policy file."
+    },
+    {
+      "name": "get_tailnet_info",
+      "title": "Get Tailnet Info",
+      "description": "Get REST inventory and per-field sources for the configured tailnet, including verified local status when available.",
+      "readOnly": true
+    },
+    {
+      "name": "manage_file_sharing",
+      "title": "Manage File Sharing",
+      "description": "Read Taildrop status with get_status. Policy changes via enable and disable are unsupported."
+    },
+    {
+      "name": "manage_exit_nodes",
+      "title": "Manage Exit Nodes",
+      "description": "List exit nodes, set local exit node, or advertise routes."
+    },
+    {
+      "name": "manage_webhooks",
+      "title": "Manage Webhooks",
+      "description": "List, create, test, or delete Tailscale webhooks."
+    },
+    {
+      "name": "manage_device_tags",
+      "title": "Manage Device Tags",
+      "description": "Read or update tags for a device."
+    },
+    {
+      "name": "get_version_info",
+      "title": "Get Server Version Info",
+      "description": "Compatibility alias for server version details.",
+      "readOnly": true
+    },
+    {
+      "name": "get_taildrop_status",
+      "description": "Inspect verified local Taildrop destinations and the last successful file sharing change in the audit window. Historical evidence can be stale.",
+      "readOnly": true
+    },
+    {
+      "name": "tailnet_health",
+      "description": "Count REST devices by reported connectivity and authorization.",
+      "readOnly": true
+    },
+    {
+      "name": "diagnose_device",
+      "description": "Inspect one device and identify advertised routes awaiting approval.",
+      "readOnly": true
+    },
+    {
+      "name": "validate_policy",
+      "description": "Submit proposed HuJSON to Tailscale validation without saving it.",
+      "readOnly": true
+    },
+    {
+      "name": "preview_device_tags",
+      "description": "Compare a proposed replacement tag list with current tags without applying it.",
+      "readOnly": true
+    },
+    {
+      "name": "configuration_history",
+      "description": "Read recent configuration audit events in an inclusive RFC3339 window of up to one day.",
+      "readOnly": true
+    },
+    {
+      "name": "device_key_expiry",
+      "description": "Report expired or soon expiring device keys and count missing expiry data.",
+      "readOnly": true
+    }
+  ]
+}

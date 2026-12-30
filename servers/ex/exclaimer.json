@@ -1,0 +1,11 @@
+{
+  "name": "Exclaimer",
+  "description": "Look after the email signatures of everybody in your company in Exclaimer.",
+  "publisher": "Exclaimer",
+  "website": "https://exclaimer.net/",
+  "url": "https://mcp.exclaimer.net/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-signature, electronic signature"
+}

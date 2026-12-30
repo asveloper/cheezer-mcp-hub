@@ -1,0 +1,12 @@
+{
+  "name": "StoriesOnBoard",
+  "description": "Turn a product idea into a story map with clear steps your developers can build from.",
+  "publisher": "StoriesOnBoard",
+  "website": "https://storiesonboard.com/",
+  "url": "https://api.storiesonboard.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "StoriesOnBoard - structured specifications for AI Agents. Turn PRDs and product ideas into structured specs so coding agents build your intent, not theirs."
+}

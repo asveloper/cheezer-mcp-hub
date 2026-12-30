@@ -1,0 +1,11 @@
+{
+  "name": "SpecProof",
+  "description": "Search the standards of 3GPP, IETF and MPEG for mobile networks, internet and video in SpecProof.",
+  "publisher": "SpecProof",
+  "website": "https://specproof.ai/",
+  "url": "https://mcp.specproof.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SpecProof. SpecProof: Search standards specs with MCP-ready precision."
+}

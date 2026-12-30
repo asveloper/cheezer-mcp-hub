@@ -1,0 +1,11 @@
+{
+  "name": "Salesloft",
+  "description": "Look up deals, engagement and pipeline of your sales team in Salesloft.",
+  "publisher": "Salesloft",
+  "website": "https://www.salesloft.com/",
+  "url": "https://mcp.salesloft.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

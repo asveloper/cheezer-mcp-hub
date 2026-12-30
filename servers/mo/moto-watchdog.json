@@ -1,0 +1,10 @@
+{
+  "name": "Moto Watchdog",
+  "description": "See where your motorcycle or car is, look back on its trips and set alerts in Moto Watchdog.",
+  "publisher": "Moto Watchdog",
+  "website": "https://motowatchdog.com/",
+  "url": "https://mcp.motowatchdog.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "TenderLead",
+  "description": "Read your matched UK tender brief, search matched tenders and inspect saved BID or SKIP decisions.",
+  "publisher": "jlucwright",
+  "website": "https://tenderlead.co.uk/",
+  "repository": "https://github.com/jlucwright/tenderlead-agent-plugin",
+  "url": "https://tenderlead.co.uk/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "none"],
+  "stars": 0,
+  "includeTools": ["get_daily_brief", "search_tenders", "get_tender_decision"]
+}

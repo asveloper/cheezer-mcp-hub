@@ -1,0 +1,22 @@
+{
+  "name": "Volai",
+  "description": "Numbers, calls, SMS, voice agents, calendars and invoices.",
+  "publisher": "radekklein92",
+  "website": "https://volai.cz/",
+  "repository": "https://github.com/radekklein92/volai-plugin",
+  "url": "https://volai.cz/mcp",
+  "category": "communication",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "volai_api_key",
+      "label": "Volai API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

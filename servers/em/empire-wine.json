@@ -1,0 +1,12 @@
+{
+  "name": "Empire Wine",
+  "description": "Search the catalog of the U.S. shop Empire Wine and fill a cart.",
+  "publisher": "Empire Wine",
+  "website": "https://empirewine.com/",
+  "url": "https://api.empirewine.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Empire Wine. Shop Empire Wine: search the catalog, build a cart, and check out."
+}

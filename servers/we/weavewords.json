@@ -1,0 +1,10 @@
+{
+  "name": "WeaveWords",
+  "description": "A personal language tutor: course plans, lessons, quizzes and spaced-repetition reviews synced with your WeaveWords account.",
+  "publisher": "dim2e3",
+  "repository": "https://github.com/dim2e3/weavewords-skill",
+  "url": "https://api.weavewords.org/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

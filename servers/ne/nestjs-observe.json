@@ -1,0 +1,12 @@
+{
+  "name": "NestJS Observe",
+  "description": "Look into traces, errors, jobs and alerts of your NestJS apps.",
+  "publisher": "NestJS",
+  "website": "https://www.observe.nestjs.com/",
+  "url": "https://observe-api.nestjs.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "NestJS Observe. Production telemetry for NestJS apps: traces, errors, regressions, jobs and alerts.. monitoring, observability"
+}

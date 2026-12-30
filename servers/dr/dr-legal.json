@@ -1,0 +1,12 @@
+{
+  "name": "Dr.Legal",
+  "description": "Search 22 million court rulings and the laws of Taiwan and check citations. It only reads.",
+  "publisher": "Dr.Legal",
+  "website": "https://dr-legal.com.tw/",
+  "repository": "https://github.com/aa0101181514/tw-legal-rag",
+  "url": "https://tlr.dr-legal.com.tw/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Taiwan law MCP server: 22M court judgments, statutes, agency rulings, with citation checks"
+}

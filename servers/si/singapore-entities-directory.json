@@ -1,0 +1,12 @@
+{
+  "name": "Singapore Entities Directory",
+  "description": "Look up companies registered in Singapore by name or number.",
+  "publisher": "sgpbusiness.com",
+  "website": "https://sgpbusiness.com/",
+  "url": "https://mcp.sgpbusiness.com/mcp",
+  "category": "business",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Free, read-only lookup of Singapore registered entities by name or UEN, from ACRA/UEN open data."
+}

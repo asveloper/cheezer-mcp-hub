@@ -1,0 +1,11 @@
+{
+  "name": "Agent Verifier",
+  "description": "Check that totals and formulas in tables and Excel files add up, and get a receipt.",
+  "publisher": "zenoix888",
+  "website": "https://agent-verifier.agent-verifier.workers.dev/",
+  "repository": "https://github.com/zenoix888/agent-verifier",
+  "url": "https://agent-verifier.agent-verifier.workers.dev/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "OpenApps",
+  "description": "See charts and new launches of the app stores of AI assistants.",
+  "publisher": "theopenapps",
+  "website": "https://theopenapps.com/",
+  "repository": "https://github.com/theopenapps/openapps-mcp",
+  "url": "https://theopenapps.com/mcp/directory",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 1
+}

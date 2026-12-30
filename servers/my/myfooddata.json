@@ -1,0 +1,23 @@
+{
+  "name": "MyFoodData",
+  "description": "Look up the nutrition of over 3 million foods and work out that of a recipe.",
+  "publisher": "MyFoodData",
+  "website": "https://www.myfooddata.com/developers",
+  "url": "https://api.myfooddata.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MyFoodData API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "MyFoodData Nutrition. Search 3M+ foods and get nutrition by ID or barcode for apps and AI agents."
+}

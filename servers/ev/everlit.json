@@ -1,0 +1,13 @@
+{
+  "name": "Everlit",
+  "description": "Turn articles into narrated audio, playlists and podcast feeds with Everlit.",
+  "publisher": "Everlit",
+  "website": "https://everlit.audio/api",
+  "repository": "https://github.com/everlit-audio/everlit-mcp",
+  "url": "https://api.everlit.audio/v1/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Everlit. Turn articles and text into narrated audio, playlists and podcast feeds from your AI agent."
+}

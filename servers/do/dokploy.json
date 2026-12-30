@@ -1,0 +1,3291 @@
+{
+  "name": "Dokploy",
+  "description": "Manage what runs on your Dokploy: projects, applications, databases, domains, deployments and backups.",
+  "publisher": "Dokploy",
+  "website": "https://dokploy.com/",
+  "repository": "https://github.com/Dokploy/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "dokploy_url",
+      "label": "Address of your Dokploy",
+      "hint": "Such as https://dokploy.example.com. It must be reachable from the internet on port 443 or 80.",
+      "secret": false,
+      "in": "env",
+      "variable": "DOKPLOY_URL"
+    },
+    {
+      "id": "dokploy_api_key",
+      "label": "Dokploy API key",
+      "hint": "In Dokploy under Settings, Profile, API/CLI Keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "DOKPLOY_API_KEY"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 461,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@dokploy/mcp",
+      "version": "0.30.7",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "dokploy-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 29433856
+  },
+  "tools": [
+    {
+      "name": "admin-setupMonitoring",
+      "title": "Admin SetupMonitoring",
+      "description": "POST /admin.setupMonitoring"
+    },
+    {
+      "name": "application-create",
+      "title": "Application Create",
+      "description": "POST /application.create"
+    },
+    {
+      "name": "application-deployNginxQuickstart",
+      "title": "Application DeployNginxQuickstart",
+      "description": "POST /application.deployNginxQuickstart"
+    },
+    {
+      "name": "application-one",
+      "title": "Application One",
+      "description": "GET /application.one",
+      "readOnly": true
+    },
+    {
+      "name": "application-reload",
+      "title": "Application Reload",
+      "description": "POST /application.reload"
+    },
+    {
+      "name": "application-delete",
+      "title": "Application Delete",
+      "description": "POST /application.delete"
+    },
+    {
+      "name": "application-stop",
+      "title": "Application Stop",
+      "description": "POST /application.stop"
+    },
+    {
+      "name": "application-start",
+      "title": "Application Start",
+      "description": "POST /application.start"
+    },
+    {
+      "name": "application-redeploy",
+      "title": "Application Redeploy",
+      "description": "POST /application.redeploy"
+    },
+    {
+      "name": "application-saveEnvironment",
+      "title": "Application SaveEnvironment",
+      "description": "POST /application.saveEnvironment"
+    },
+    {
+      "name": "application-saveBuildType",
+      "title": "Application SaveBuildType",
+      "description": "POST /application.saveBuildType"
+    },
+    {
+      "name": "application-saveGithubProvider",
+      "title": "Application SaveGithubProvider",
+      "description": "POST /application.saveGithubProvider"
+    },
+    {
+      "name": "application-saveGitlabProvider",
+      "title": "Application SaveGitlabProvider",
+      "description": "POST /application.saveGitlabProvider"
+    },
+    {
+      "name": "application-saveBitbucketProvider",
+      "title": "Application SaveBitbucketProvider",
+      "description": "POST /application.saveBitbucketProvider"
+    },
+    {
+      "name": "application-saveGiteaProvider",
+      "title": "Application SaveGiteaProvider",
+      "description": "POST /application.saveGiteaProvider"
+    },
+    {
+      "name": "application-saveDockerProvider",
+      "title": "Application SaveDockerProvider",
+      "description": "POST /application.saveDockerProvider"
+    },
+    {
+      "name": "application-saveGitProvider",
+      "title": "Application SaveGitProvider",
+      "description": "POST /application.saveGitProvider"
+    },
+    {
+      "name": "application-disconnectGitProvider",
+      "title": "Application DisconnectGitProvider",
+      "description": "POST /application.disconnectGitProvider"
+    },
+    {
+      "name": "application-markRunning",
+      "title": "Application MarkRunning",
+      "description": "POST /application.markRunning"
+    },
+    {
+      "name": "application-update",
+      "title": "Application Update",
+      "description": "POST /application.update"
+    },
+    {
+      "name": "application-refreshToken",
+      "title": "Application RefreshToken",
+      "description": "POST /application.refreshToken"
+    },
+    {
+      "name": "application-deploy",
+      "title": "Application Deploy",
+      "description": "POST /application.deploy"
+    },
+    {
+      "name": "application-cleanQueues",
+      "title": "Application CleanQueues",
+      "description": "POST /application.cleanQueues"
+    },
+    {
+      "name": "application-clearDeployments",
+      "title": "Application ClearDeployments",
+      "description": "POST /application.clearDeployments"
+    },
+    {
+      "name": "application-killBuild",
+      "title": "Application KillBuild",
+      "description": "POST /application.killBuild"
+    },
+    {
+      "name": "application-readTraefikConfig",
+      "title": "Application ReadTraefikConfig",
+      "description": "GET /application.readTraefikConfig",
+      "readOnly": true
+    },
+    {
+      "name": "application-dropDeployment",
+      "title": "Application DropDeployment",
+      "description": "POST /application.dropDeployment"
+    },
+    {
+      "name": "application-updateTraefikConfig",
+      "title": "Application UpdateTraefikConfig",
+      "description": "POST /application.updateTraefikConfig"
+    },
+    {
+      "name": "application-readAppMonitoring",
+      "title": "Application ReadAppMonitoring",
+      "description": "GET /application.readAppMonitoring",
+      "readOnly": true
+    },
+    {
+      "name": "application-move",
+      "title": "Application Move",
+      "description": "POST /application.move"
+    },
+    {
+      "name": "application-cancelDeployment",
+      "title": "Application CancelDeployment",
+      "description": "POST /application.cancelDeployment"
+    },
+    {
+      "name": "application-search",
+      "title": "Application Search",
+      "description": "GET /application.search",
+      "readOnly": true
+    },
+    {
+      "name": "application-readLogs",
+      "title": "Application ReadLogs",
+      "description": "GET /application.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "backup-create",
+      "title": "Backup Create",
+      "description": "POST /backup.create"
+    },
+    {
+      "name": "backup-one",
+      "title": "Backup One",
+      "description": "GET /backup.one",
+      "readOnly": true
+    },
+    {
+      "name": "backup-update",
+      "title": "Backup Update",
+      "description": "POST /backup.update"
+    },
+    {
+      "name": "backup-remove",
+      "title": "Backup Remove",
+      "description": "POST /backup.remove"
+    },
+    {
+      "name": "backup-manualBackupPostgres",
+      "title": "Backup ManualBackupPostgres",
+      "description": "POST /backup.manualBackupPostgres"
+    },
+    {
+      "name": "backup-manualBackupMySql",
+      "title": "Backup ManualBackupMySql",
+      "description": "POST /backup.manualBackupMySql"
+    },
+    {
+      "name": "backup-manualBackupMariadb",
+      "title": "Backup ManualBackupMariadb",
+      "description": "POST /backup.manualBackupMariadb"
+    },
+    {
+      "name": "backup-manualBackupCompose",
+      "title": "Backup ManualBackupCompose",
+      "description": "POST /backup.manualBackupCompose"
+    },
+    {
+      "name": "backup-manualBackupMongo",
+      "title": "Backup ManualBackupMongo",
+      "description": "POST /backup.manualBackupMongo"
+    },
+    {
+      "name": "backup-manualBackupLibsql",
+      "title": "Backup ManualBackupLibsql",
+      "description": "POST /backup.manualBackupLibsql"
+    },
+    {
+      "name": "backup-manualBackupWebServer",
+      "title": "Backup ManualBackupWebServer",
+      "description": "POST /backup.manualBackupWebServer"
+    },
+    {
+      "name": "backup-listBackupFiles",
+      "title": "Backup ListBackupFiles",
+      "description": "GET /backup.listBackupFiles",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket-create",
+      "title": "Bitbucket Create",
+      "description": "POST /bitbucket.create"
+    },
+    {
+      "name": "bitbucket-one",
+      "title": "Bitbucket One",
+      "description": "GET /bitbucket.one",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket-bitbucketProviders",
+      "title": "Bitbucket BitbucketProviders",
+      "description": "GET /bitbucket.bitbucketProviders",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket-getBitbucketRepositories",
+      "title": "Bitbucket GetBitbucketRepositories",
+      "description": "GET /bitbucket.getBitbucketRepositories",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket-getBitbucketBranches",
+      "title": "Bitbucket GetBitbucketBranches",
+      "description": "GET /bitbucket.getBitbucketBranches",
+      "readOnly": true
+    },
+    {
+      "name": "bitbucket-testConnection",
+      "title": "Bitbucket TestConnection",
+      "description": "POST /bitbucket.testConnection"
+    },
+    {
+      "name": "bitbucket-update",
+      "title": "Bitbucket Update",
+      "description": "POST /bitbucket.update"
+    },
+    {
+      "name": "network-all",
+      "title": "Network All",
+      "description": "GET /network.all",
+      "readOnly": true
+    },
+    {
+      "name": "network-one",
+      "title": "Network One",
+      "description": "GET /network.one",
+      "readOnly": true
+    },
+    {
+      "name": "network-create",
+      "title": "Network Create",
+      "description": "POST /network.create"
+    },
+    {
+      "name": "network-networksToSync",
+      "title": "Network NetworksToSync",
+      "description": "GET /network.networksToSync",
+      "readOnly": true
+    },
+    {
+      "name": "network-import",
+      "title": "Network Import",
+      "description": "POST /network.import"
+    },
+    {
+      "name": "network-inspect",
+      "title": "Network Inspect",
+      "description": "GET /network.inspect",
+      "readOnly": true
+    },
+    {
+      "name": "network-recreate",
+      "title": "Network Recreate",
+      "description": "POST /network.recreate"
+    },
+    {
+      "name": "network-resync",
+      "title": "Network Resync",
+      "description": "POST /network.resync"
+    },
+    {
+      "name": "network-remove",
+      "title": "Network Remove",
+      "description": "POST /network.remove"
+    },
+    {
+      "name": "certificates-create",
+      "title": "Certificates Create",
+      "description": "POST /certificates.create"
+    },
+    {
+      "name": "certificates-one",
+      "title": "Certificates One",
+      "description": "GET /certificates.one",
+      "readOnly": true
+    },
+    {
+      "name": "certificates-remove",
+      "title": "Certificates Remove",
+      "description": "POST /certificates.remove"
+    },
+    {
+      "name": "certificates-all",
+      "title": "Certificates All",
+      "description": "GET /certificates.all",
+      "readOnly": true
+    },
+    {
+      "name": "certificates-update",
+      "title": "Certificates Update",
+      "description": "POST /certificates.update"
+    },
+    {
+      "name": "cluster-getNodes",
+      "title": "Cluster GetNodes",
+      "description": "GET /cluster.getNodes",
+      "readOnly": true
+    },
+    {
+      "name": "cluster-removeWorker",
+      "title": "Cluster RemoveWorker",
+      "description": "POST /cluster.removeWorker"
+    },
+    {
+      "name": "cluster-addWorker",
+      "title": "Cluster AddWorker",
+      "description": "GET /cluster.addWorker",
+      "readOnly": true
+    },
+    {
+      "name": "cluster-addManager",
+      "title": "Cluster AddManager",
+      "description": "GET /cluster.addManager",
+      "readOnly": true
+    },
+    {
+      "name": "compose-create",
+      "title": "Compose Create",
+      "description": "POST /compose.create"
+    },
+    {
+      "name": "compose-one",
+      "title": "Compose One",
+      "description": "GET /compose.one",
+      "readOnly": true
+    },
+    {
+      "name": "compose-update",
+      "title": "Compose Update",
+      "description": "POST /compose.update"
+    },
+    {
+      "name": "compose-saveEnvironment",
+      "title": "Compose SaveEnvironment",
+      "description": "POST /compose.saveEnvironment"
+    },
+    {
+      "name": "compose-delete",
+      "title": "Compose Delete",
+      "description": "POST /compose.delete"
+    },
+    {
+      "name": "compose-cleanQueues",
+      "title": "Compose CleanQueues",
+      "description": "POST /compose.cleanQueues"
+    },
+    {
+      "name": "compose-clearDeployments",
+      "title": "Compose ClearDeployments",
+      "description": "POST /compose.clearDeployments"
+    },
+    {
+      "name": "compose-killBuild",
+      "title": "Compose KillBuild",
+      "description": "POST /compose.killBuild"
+    },
+    {
+      "name": "compose-loadServices",
+      "title": "Compose LoadServices",
+      "description": "GET /compose.loadServices",
+      "readOnly": true
+    },
+    {
+      "name": "compose-loadMountsByService",
+      "title": "Compose LoadMountsByService",
+      "description": "GET /compose.loadMountsByService",
+      "readOnly": true
+    },
+    {
+      "name": "compose-fetchSourceType",
+      "title": "Compose FetchSourceType",
+      "description": "POST /compose.fetchSourceType"
+    },
+    {
+      "name": "compose-randomizeCompose",
+      "title": "Compose RandomizeCompose",
+      "description": "POST /compose.randomizeCompose"
+    },
+    {
+      "name": "compose-isolatedDeployment",
+      "title": "Compose IsolatedDeployment",
+      "description": "POST /compose.isolatedDeployment"
+    },
+    {
+      "name": "compose-getConvertedCompose",
+      "title": "Compose GetConvertedCompose",
+      "description": "GET /compose.getConvertedCompose",
+      "readOnly": true
+    },
+    {
+      "name": "compose-deploy",
+      "title": "Compose Deploy",
+      "description": "POST /compose.deploy"
+    },
+    {
+      "name": "compose-redeploy",
+      "title": "Compose Redeploy",
+      "description": "POST /compose.redeploy"
+    },
+    {
+      "name": "compose-stop",
+      "title": "Compose Stop",
+      "description": "POST /compose.stop"
+    },
+    {
+      "name": "compose-start",
+      "title": "Compose Start",
+      "description": "POST /compose.start"
+    },
+    {
+      "name": "compose-getDefaultCommand",
+      "title": "Compose GetDefaultCommand",
+      "description": "GET /compose.getDefaultCommand",
+      "readOnly": true
+    },
+    {
+      "name": "compose-refreshToken",
+      "title": "Compose RefreshToken",
+      "description": "POST /compose.refreshToken"
+    },
+    {
+      "name": "compose-deployTemplate",
+      "title": "Compose DeployTemplate",
+      "description": "POST /compose.deployTemplate"
+    },
+    {
+      "name": "compose-templates",
+      "title": "Compose Templates",
+      "description": "GET /compose.templates",
+      "readOnly": true
+    },
+    {
+      "name": "compose-getTags",
+      "title": "Compose GetTags",
+      "description": "GET /compose.getTags",
+      "readOnly": true
+    },
+    {
+      "name": "compose-disconnectGitProvider",
+      "title": "Compose DisconnectGitProvider",
+      "description": "POST /compose.disconnectGitProvider"
+    },
+    {
+      "name": "compose-move",
+      "title": "Compose Move",
+      "description": "POST /compose.move"
+    },
+    {
+      "name": "compose-processTemplate",
+      "title": "Compose ProcessTemplate",
+      "description": "POST /compose.processTemplate"
+    },
+    {
+      "name": "compose-previewTemplate",
+      "title": "Compose PreviewTemplate",
+      "description": "POST /compose.previewTemplate"
+    },
+    {
+      "name": "compose-import",
+      "title": "Compose Import",
+      "description": "POST /compose.import"
+    },
+    {
+      "name": "compose-cancelDeployment",
+      "title": "Compose CancelDeployment",
+      "description": "POST /compose.cancelDeployment"
+    },
+    {
+      "name": "compose-search",
+      "title": "Compose Search",
+      "description": "GET /compose.search",
+      "readOnly": true
+    },
+    {
+      "name": "compose-readLogs",
+      "title": "Compose ReadLogs",
+      "description": "GET /compose.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "deployment-all",
+      "title": "Deployment All",
+      "description": "GET /deployment.all",
+      "readOnly": true
+    },
+    {
+      "name": "deployment-allByCompose",
+      "title": "Deployment AllByCompose",
+      "description": "GET /deployment.allByCompose",
+      "readOnly": true
+    },
+    {
+      "name": "deployment-allByServer",
+      "title": "Deployment AllByServer",
+      "description": "GET /deployment.allByServer",
+      "readOnly": true
+    },
+    {
+      "name": "deployment-allCentralized",
+      "title": "Deployment AllCentralized",
+      "description": "GET /deployment.allCentralized",
+      "readOnly": true
+    },
+    {
+      "name": "deployment-queueList",
+      "title": "Deployment QueueList",
+      "description": "GET /deployment.queueList",
+      "readOnly": true
+    },
+    {
+      "name": "deployment-allByType",
+      "title": "Deployment AllByType",
+      "description": "GET /deployment.allByType",
+      "readOnly": true
+    },
+    {
+      "name": "deployment-killProcess",
+      "title": "Deployment KillProcess",
+      "description": "POST /deployment.killProcess"
+    },
+    {
+      "name": "deployment-removeDeployment",
+      "title": "Deployment RemoveDeployment",
+      "description": "POST /deployment.removeDeployment"
+    },
+    {
+      "name": "deployment-readLogs",
+      "title": "Deployment ReadLogs",
+      "description": "GET /deployment.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "destination-create",
+      "title": "Destination Create",
+      "description": "POST /destination.create"
+    },
+    {
+      "name": "destination-testConnection",
+      "title": "Destination TestConnection",
+      "description": "POST /destination.testConnection"
+    },
+    {
+      "name": "destination-one",
+      "title": "Destination One",
+      "description": "GET /destination.one",
+      "readOnly": true
+    },
+    {
+      "name": "destination-all",
+      "title": "Destination All",
+      "description": "GET /destination.all",
+      "readOnly": true
+    },
+    {
+      "name": "destination-remove",
+      "title": "Destination Remove",
+      "description": "POST /destination.remove"
+    },
+    {
+      "name": "destination-update",
+      "title": "Destination Update",
+      "description": "POST /destination.update"
+    },
+    {
+      "name": "dnsProvider-create",
+      "title": "DnsProvider Create",
+      "description": "POST /dnsProvider.create"
+    },
+    {
+      "name": "dnsProvider-update",
+      "title": "DnsProvider Update",
+      "description": "POST /dnsProvider.update"
+    },
+    {
+      "name": "dnsProvider-remove",
+      "title": "DnsProvider Remove",
+      "description": "POST /dnsProvider.remove"
+    },
+    {
+      "name": "dnsProvider-all",
+      "title": "DnsProvider All",
+      "description": "GET /dnsProvider.all",
+      "readOnly": true
+    },
+    {
+      "name": "dnsProvider-one",
+      "title": "DnsProvider One",
+      "description": "GET /dnsProvider.one",
+      "readOnly": true
+    },
+    {
+      "name": "dnsProvider-testConnection",
+      "title": "DnsProvider TestConnection",
+      "description": "POST /dnsProvider.testConnection"
+    },
+    {
+      "name": "dnsProvider-listZones",
+      "title": "DnsProvider ListZones",
+      "description": "GET /dnsProvider.listZones",
+      "readOnly": true
+    },
+    {
+      "name": "dnsProvider-listRecords",
+      "title": "DnsProvider ListRecords",
+      "description": "GET /dnsProvider.listRecords",
+      "readOnly": true
+    },
+    {
+      "name": "dnsProvider-createRecord",
+      "title": "DnsProvider CreateRecord",
+      "description": "POST /dnsProvider.createRecord"
+    },
+    {
+      "name": "dnsProvider-updateRecord",
+      "title": "DnsProvider UpdateRecord",
+      "description": "POST /dnsProvider.updateRecord"
+    },
+    {
+      "name": "dnsProvider-deleteRecord",
+      "title": "DnsProvider DeleteRecord",
+      "description": "POST /dnsProvider.deleteRecord"
+    },
+    {
+      "name": "docker-getContainers",
+      "title": "Docker GetContainers",
+      "description": "GET /docker.getContainers",
+      "readOnly": true
+    },
+    {
+      "name": "docker-getServerHealth",
+      "title": "Docker GetServerHealth",
+      "description": "GET /docker.getServerHealth",
+      "readOnly": true
+    },
+    {
+      "name": "docker-restartContainer",
+      "title": "Docker RestartContainer",
+      "description": "POST /docker.restartContainer"
+    },
+    {
+      "name": "docker-startContainer",
+      "title": "Docker StartContainer",
+      "description": "POST /docker.startContainer"
+    },
+    {
+      "name": "docker-stopContainer",
+      "title": "Docker StopContainer",
+      "description": "POST /docker.stopContainer"
+    },
+    {
+      "name": "docker-killContainer",
+      "title": "Docker KillContainer",
+      "description": "POST /docker.killContainer"
+    },
+    {
+      "name": "docker-removeContainer",
+      "title": "Docker RemoveContainer",
+      "description": "POST /docker.removeContainer"
+    },
+    {
+      "name": "docker-getConfig",
+      "title": "Docker GetConfig",
+      "description": "GET /docker.getConfig",
+      "readOnly": true
+    },
+    {
+      "name": "docker-getContainersByAppNameMatch",
+      "title": "Docker GetContainersByAppNameMatch",
+      "description": "GET /docker.getContainersByAppNameMatch",
+      "readOnly": true
+    },
+    {
+      "name": "docker-getContainersByAppLabel",
+      "title": "Docker GetContainersByAppLabel",
+      "description": "GET /docker.getContainersByAppLabel",
+      "readOnly": true
+    },
+    {
+      "name": "docker-getStackContainersByAppName",
+      "title": "Docker GetStackContainersByAppName",
+      "description": "GET /docker.getStackContainersByAppName",
+      "readOnly": true
+    },
+    {
+      "name": "docker-getServiceContainersByAppName",
+      "title": "Docker GetServiceContainersByAppName",
+      "description": "GET /docker.getServiceContainersByAppName",
+      "readOnly": true
+    },
+    {
+      "name": "docker-uploadFileToContainer",
+      "title": "Docker UploadFileToContainer",
+      "description": "POST /docker.uploadFileToContainer"
+    },
+    {
+      "name": "docker-listContainerFiles",
+      "title": "Docker ListContainerFiles",
+      "description": "GET /docker.listContainerFiles",
+      "readOnly": true
+    },
+    {
+      "name": "docker-readContainerFile",
+      "title": "Docker ReadContainerFile",
+      "description": "GET /docker.readContainerFile",
+      "readOnly": true
+    },
+    {
+      "name": "docker-writeContainerFile",
+      "title": "Docker WriteContainerFile",
+      "description": "POST /docker.writeContainerFile"
+    },
+    {
+      "name": "docker-deleteContainerFile",
+      "title": "Docker DeleteContainerFile",
+      "description": "POST /docker.deleteContainerFile"
+    },
+    {
+      "name": "docker-getEvents",
+      "title": "Docker GetEvents",
+      "description": "GET /docker.getEvents",
+      "readOnly": true
+    },
+    {
+      "name": "dockerDiskUsage-getDiskUsage",
+      "title": "DockerDiskUsage GetDiskUsage",
+      "description": "GET /dockerDiskUsage.getDiskUsage",
+      "readOnly": true
+    },
+    {
+      "name": "dockerDiskUsage-getBuildCache",
+      "title": "DockerDiskUsage GetBuildCache",
+      "description": "GET /dockerDiskUsage.getBuildCache",
+      "readOnly": true
+    },
+    {
+      "name": "dockerDiskUsage-pruneBuildCache",
+      "title": "DockerDiskUsage PruneBuildCache",
+      "description": "POST /dockerDiskUsage.pruneBuildCache"
+    },
+    {
+      "name": "dockerImage-getImages",
+      "title": "DockerImage GetImages",
+      "description": "GET /dockerImage.getImages",
+      "readOnly": true
+    },
+    {
+      "name": "dockerImage-getImageConfig",
+      "title": "DockerImage GetImageConfig",
+      "description": "GET /dockerImage.getImageConfig",
+      "readOnly": true
+    },
+    {
+      "name": "dockerImage-removeImage",
+      "title": "DockerImage RemoveImage",
+      "description": "POST /dockerImage.removeImage"
+    },
+    {
+      "name": "dockerVolume-getVolumes",
+      "title": "DockerVolume GetVolumes",
+      "description": "GET /dockerVolume.getVolumes",
+      "readOnly": true
+    },
+    {
+      "name": "dockerVolume-getVolumesSize",
+      "title": "DockerVolume GetVolumesSize",
+      "description": "GET /dockerVolume.getVolumesSize",
+      "readOnly": true
+    },
+    {
+      "name": "dockerVolume-listVolumeFiles",
+      "title": "DockerVolume ListVolumeFiles",
+      "description": "GET /dockerVolume.listVolumeFiles",
+      "readOnly": true
+    },
+    {
+      "name": "dockerVolume-readVolumeFile",
+      "title": "DockerVolume ReadVolumeFile",
+      "description": "GET /dockerVolume.readVolumeFile",
+      "readOnly": true
+    },
+    {
+      "name": "dockerVolume-writeVolumeFile",
+      "title": "DockerVolume WriteVolumeFile",
+      "description": "POST /dockerVolume.writeVolumeFile"
+    },
+    {
+      "name": "dockerVolume-deleteVolumeFile",
+      "title": "DockerVolume DeleteVolumeFile",
+      "description": "POST /dockerVolume.deleteVolumeFile"
+    },
+    {
+      "name": "dockerVolume-getVolumeConfig",
+      "title": "DockerVolume GetVolumeConfig",
+      "description": "GET /dockerVolume.getVolumeConfig",
+      "readOnly": true
+    },
+    {
+      "name": "dockerVolume-removeVolume",
+      "title": "DockerVolume RemoveVolume",
+      "description": "POST /dockerVolume.removeVolume"
+    },
+    {
+      "name": "domain-create",
+      "title": "Domain Create",
+      "description": "POST /domain.create"
+    },
+    {
+      "name": "domain-byApplicationId",
+      "title": "Domain ByApplicationId",
+      "description": "GET /domain.byApplicationId",
+      "readOnly": true
+    },
+    {
+      "name": "domain-byComposeId",
+      "title": "Domain ByComposeId",
+      "description": "GET /domain.byComposeId",
+      "readOnly": true
+    },
+    {
+      "name": "domain-generateDomain",
+      "title": "Domain GenerateDomain",
+      "description": "POST /domain.generateDomain"
+    },
+    {
+      "name": "domain-canGenerateTraefikMeDomains",
+      "title": "Domain CanGenerateTraefikMeDomains",
+      "description": "GET /domain.canGenerateTraefikMeDomains",
+      "readOnly": true
+    },
+    {
+      "name": "domain-update",
+      "title": "Domain Update",
+      "description": "POST /domain.update"
+    },
+    {
+      "name": "domain-toggleEnable",
+      "title": "Domain ToggleEnable",
+      "description": "POST /domain.toggleEnable"
+    },
+    {
+      "name": "domain-one",
+      "title": "Domain One",
+      "description": "GET /domain.one",
+      "readOnly": true
+    },
+    {
+      "name": "domain-delete",
+      "title": "Domain Delete",
+      "description": "POST /domain.delete"
+    },
+    {
+      "name": "domain-validateDomain",
+      "title": "Domain ValidateDomain",
+      "description": "POST /domain.validateDomain"
+    },
+    {
+      "name": "gitea-create",
+      "title": "Gitea Create",
+      "description": "POST /gitea.create"
+    },
+    {
+      "name": "gitea-one",
+      "title": "Gitea One",
+      "description": "GET /gitea.one",
+      "readOnly": true
+    },
+    {
+      "name": "gitea-giteaProviders",
+      "title": "Gitea GiteaProviders",
+      "description": "GET /gitea.giteaProviders",
+      "readOnly": true
+    },
+    {
+      "name": "gitea-getGiteaRepositories",
+      "title": "Gitea GetGiteaRepositories",
+      "description": "GET /gitea.getGiteaRepositories",
+      "readOnly": true
+    },
+    {
+      "name": "gitea-getGiteaBranches",
+      "title": "Gitea GetGiteaBranches",
+      "description": "GET /gitea.getGiteaBranches",
+      "readOnly": true
+    },
+    {
+      "name": "gitea-testConnection",
+      "title": "Gitea TestConnection",
+      "description": "POST /gitea.testConnection"
+    },
+    {
+      "name": "gitea-update",
+      "title": "Gitea Update",
+      "description": "POST /gitea.update"
+    },
+    {
+      "name": "gitea-getGiteaUrl",
+      "title": "Gitea GetGiteaUrl",
+      "description": "GET /gitea.getGiteaUrl",
+      "readOnly": true
+    },
+    {
+      "name": "gitProvider-getAll",
+      "title": "GitProvider GetAll",
+      "description": "GET /gitProvider.getAll",
+      "readOnly": true
+    },
+    {
+      "name": "gitProvider-toggleShare",
+      "title": "GitProvider ToggleShare",
+      "description": "POST /gitProvider.toggleShare"
+    },
+    {
+      "name": "gitProvider-allForPermissions",
+      "title": "GitProvider AllForPermissions",
+      "description": "GET /gitProvider.allForPermissions",
+      "readOnly": true
+    },
+    {
+      "name": "gitProvider-remove",
+      "title": "GitProvider Remove",
+      "description": "POST /gitProvider.remove"
+    },
+    {
+      "name": "github-one",
+      "title": "Github One",
+      "description": "GET /github.one",
+      "readOnly": true
+    },
+    {
+      "name": "github-getGithubRepositories",
+      "title": "Github GetGithubRepositories",
+      "description": "GET /github.getGithubRepositories",
+      "readOnly": true
+    },
+    {
+      "name": "github-getGithubBranches",
+      "title": "Github GetGithubBranches",
+      "description": "GET /github.getGithubBranches",
+      "readOnly": true
+    },
+    {
+      "name": "github-githubProviders",
+      "title": "Github GithubProviders",
+      "description": "GET /github.githubProviders",
+      "readOnly": true
+    },
+    {
+      "name": "github-testConnection",
+      "title": "Github TestConnection",
+      "description": "POST /github.testConnection"
+    },
+    {
+      "name": "github-update",
+      "title": "Github Update",
+      "description": "POST /github.update"
+    },
+    {
+      "name": "gitlab-create",
+      "title": "Gitlab Create",
+      "description": "POST /gitlab.create"
+    },
+    {
+      "name": "gitlab-one",
+      "title": "Gitlab One",
+      "description": "GET /gitlab.one",
+      "readOnly": true
+    },
+    {
+      "name": "gitlab-gitlabProviders",
+      "title": "Gitlab GitlabProviders",
+      "description": "GET /gitlab.gitlabProviders",
+      "readOnly": true
+    },
+    {
+      "name": "gitlab-getGitlabRepositories",
+      "title": "Gitlab GetGitlabRepositories",
+      "description": "GET /gitlab.getGitlabRepositories",
+      "readOnly": true
+    },
+    {
+      "name": "gitlab-getGitlabBranches",
+      "title": "Gitlab GetGitlabBranches",
+      "description": "GET /gitlab.getGitlabBranches",
+      "readOnly": true
+    },
+    {
+      "name": "gitlab-testConnection",
+      "title": "Gitlab TestConnection",
+      "description": "POST /gitlab.testConnection"
+    },
+    {
+      "name": "gitlab-update",
+      "title": "Gitlab Update",
+      "description": "POST /gitlab.update"
+    },
+    {
+      "name": "libsql-create",
+      "title": "Libsql Create",
+      "description": "POST /libsql.create"
+    },
+    {
+      "name": "libsql-one",
+      "title": "Libsql One",
+      "description": "GET /libsql.one",
+      "readOnly": true
+    },
+    {
+      "name": "libsql-start",
+      "title": "Libsql Start",
+      "description": "POST /libsql.start"
+    },
+    {
+      "name": "libsql-stop",
+      "title": "Libsql Stop",
+      "description": "POST /libsql.stop"
+    },
+    {
+      "name": "libsql-saveExternalPorts",
+      "title": "Libsql SaveExternalPorts",
+      "description": "POST /libsql.saveExternalPorts"
+    },
+    {
+      "name": "libsql-deploy",
+      "title": "Libsql Deploy",
+      "description": "POST /libsql.deploy"
+    },
+    {
+      "name": "libsql-changeStatus",
+      "title": "Libsql ChangeStatus",
+      "description": "POST /libsql.changeStatus"
+    },
+    {
+      "name": "libsql-remove",
+      "title": "Libsql Remove",
+      "description": "POST /libsql.remove"
+    },
+    {
+      "name": "libsql-saveEnvironment",
+      "title": "Libsql SaveEnvironment",
+      "description": "POST /libsql.saveEnvironment"
+    },
+    {
+      "name": "libsql-reload",
+      "title": "Libsql Reload",
+      "description": "POST /libsql.reload"
+    },
+    {
+      "name": "libsql-update",
+      "title": "Libsql Update",
+      "description": "POST /libsql.update"
+    },
+    {
+      "name": "libsql-move",
+      "title": "Libsql Move",
+      "description": "POST /libsql.move"
+    },
+    {
+      "name": "libsql-rebuild",
+      "title": "Libsql Rebuild",
+      "description": "POST /libsql.rebuild"
+    },
+    {
+      "name": "libsql-readLogs",
+      "title": "Libsql ReadLogs",
+      "description": "GET /libsql.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "mariadb-create",
+      "title": "Mariadb Create",
+      "description": "POST /mariadb.create"
+    },
+    {
+      "name": "mariadb-one",
+      "title": "Mariadb One",
+      "description": "GET /mariadb.one",
+      "readOnly": true
+    },
+    {
+      "name": "mariadb-start",
+      "title": "Mariadb Start",
+      "description": "POST /mariadb.start"
+    },
+    {
+      "name": "mariadb-stop",
+      "title": "Mariadb Stop",
+      "description": "POST /mariadb.stop"
+    },
+    {
+      "name": "mariadb-saveExternalPort",
+      "title": "Mariadb SaveExternalPort",
+      "description": "POST /mariadb.saveExternalPort"
+    },
+    {
+      "name": "mariadb-deploy",
+      "title": "Mariadb Deploy",
+      "description": "POST /mariadb.deploy"
+    },
+    {
+      "name": "mariadb-changeStatus",
+      "title": "Mariadb ChangeStatus",
+      "description": "POST /mariadb.changeStatus"
+    },
+    {
+      "name": "mariadb-remove",
+      "title": "Mariadb Remove",
+      "description": "POST /mariadb.remove"
+    },
+    {
+      "name": "mariadb-saveEnvironment",
+      "title": "Mariadb SaveEnvironment",
+      "description": "POST /mariadb.saveEnvironment"
+    },
+    {
+      "name": "mariadb-reload",
+      "title": "Mariadb Reload",
+      "description": "POST /mariadb.reload"
+    },
+    {
+      "name": "mariadb-update",
+      "title": "Mariadb Update",
+      "description": "POST /mariadb.update"
+    },
+    {
+      "name": "mariadb-changePassword",
+      "title": "Mariadb ChangePassword",
+      "description": "POST /mariadb.changePassword"
+    },
+    {
+      "name": "mariadb-move",
+      "title": "Mariadb Move",
+      "description": "POST /mariadb.move"
+    },
+    {
+      "name": "mariadb-rebuild",
+      "title": "Mariadb Rebuild",
+      "description": "POST /mariadb.rebuild"
+    },
+    {
+      "name": "mariadb-search",
+      "title": "Mariadb Search",
+      "description": "GET /mariadb.search",
+      "readOnly": true
+    },
+    {
+      "name": "mariadb-readLogs",
+      "title": "Mariadb ReadLogs",
+      "description": "GET /mariadb.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "mongo-create",
+      "title": "Mongo Create",
+      "description": "POST /mongo.create"
+    },
+    {
+      "name": "mongo-one",
+      "title": "Mongo One",
+      "description": "GET /mongo.one",
+      "readOnly": true
+    },
+    {
+      "name": "mongo-start",
+      "title": "Mongo Start",
+      "description": "POST /mongo.start"
+    },
+    {
+      "name": "mongo-stop",
+      "title": "Mongo Stop",
+      "description": "POST /mongo.stop"
+    },
+    {
+      "name": "mongo-saveExternalPort",
+      "title": "Mongo SaveExternalPort",
+      "description": "POST /mongo.saveExternalPort"
+    },
+    {
+      "name": "mongo-deploy",
+      "title": "Mongo Deploy",
+      "description": "POST /mongo.deploy"
+    },
+    {
+      "name": "mongo-changeStatus",
+      "title": "Mongo ChangeStatus",
+      "description": "POST /mongo.changeStatus"
+    },
+    {
+      "name": "mongo-reload",
+      "title": "Mongo Reload",
+      "description": "POST /mongo.reload"
+    },
+    {
+      "name": "mongo-remove",
+      "title": "Mongo Remove",
+      "description": "POST /mongo.remove"
+    },
+    {
+      "name": "mongo-saveEnvironment",
+      "title": "Mongo SaveEnvironment",
+      "description": "POST /mongo.saveEnvironment"
+    },
+    {
+      "name": "mongo-update",
+      "title": "Mongo Update",
+      "description": "POST /mongo.update"
+    },
+    {
+      "name": "mongo-changePassword",
+      "title": "Mongo ChangePassword",
+      "description": "POST /mongo.changePassword"
+    },
+    {
+      "name": "mongo-move",
+      "title": "Mongo Move",
+      "description": "POST /mongo.move"
+    },
+    {
+      "name": "mongo-rebuild",
+      "title": "Mongo Rebuild",
+      "description": "POST /mongo.rebuild"
+    },
+    {
+      "name": "mongo-search",
+      "title": "Mongo Search",
+      "description": "GET /mongo.search",
+      "readOnly": true
+    },
+    {
+      "name": "mongo-readLogs",
+      "title": "Mongo ReadLogs",
+      "description": "GET /mongo.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "mounts-create",
+      "title": "Mounts Create",
+      "description": "POST /mounts.create"
+    },
+    {
+      "name": "mounts-remove",
+      "title": "Mounts Remove",
+      "description": "POST /mounts.remove"
+    },
+    {
+      "name": "mounts-one",
+      "title": "Mounts One",
+      "description": "GET /mounts.one",
+      "readOnly": true
+    },
+    {
+      "name": "mounts-update",
+      "title": "Mounts Update",
+      "description": "POST /mounts.update"
+    },
+    {
+      "name": "mounts-allNamedByApplicationId",
+      "title": "Mounts AllNamedByApplicationId",
+      "description": "GET /mounts.allNamedByApplicationId",
+      "readOnly": true
+    },
+    {
+      "name": "mounts-listByServiceId",
+      "title": "Mounts ListByServiceId",
+      "description": "GET /mounts.listByServiceId",
+      "readOnly": true
+    },
+    {
+      "name": "mysql-create",
+      "title": "Mysql Create",
+      "description": "POST /mysql.create"
+    },
+    {
+      "name": "mysql-one",
+      "title": "Mysql One",
+      "description": "GET /mysql.one",
+      "readOnly": true
+    },
+    {
+      "name": "mysql-start",
+      "title": "Mysql Start",
+      "description": "POST /mysql.start"
+    },
+    {
+      "name": "mysql-stop",
+      "title": "Mysql Stop",
+      "description": "POST /mysql.stop"
+    },
+    {
+      "name": "mysql-saveExternalPort",
+      "title": "Mysql SaveExternalPort",
+      "description": "POST /mysql.saveExternalPort"
+    },
+    {
+      "name": "mysql-deploy",
+      "title": "Mysql Deploy",
+      "description": "POST /mysql.deploy"
+    },
+    {
+      "name": "mysql-changeStatus",
+      "title": "Mysql ChangeStatus",
+      "description": "POST /mysql.changeStatus"
+    },
+    {
+      "name": "mysql-reload",
+      "title": "Mysql Reload",
+      "description": "POST /mysql.reload"
+    },
+    {
+      "name": "mysql-remove",
+      "title": "Mysql Remove",
+      "description": "POST /mysql.remove"
+    },
+    {
+      "name": "mysql-saveEnvironment",
+      "title": "Mysql SaveEnvironment",
+      "description": "POST /mysql.saveEnvironment"
+    },
+    {
+      "name": "mysql-update",
+      "title": "Mysql Update",
+      "description": "POST /mysql.update"
+    },
+    {
+      "name": "mysql-changePassword",
+      "title": "Mysql ChangePassword",
+      "description": "POST /mysql.changePassword"
+    },
+    {
+      "name": "mysql-move",
+      "title": "Mysql Move",
+      "description": "POST /mysql.move"
+    },
+    {
+      "name": "mysql-rebuild",
+      "title": "Mysql Rebuild",
+      "description": "POST /mysql.rebuild"
+    },
+    {
+      "name": "mysql-search",
+      "title": "Mysql Search",
+      "description": "GET /mysql.search",
+      "readOnly": true
+    },
+    {
+      "name": "mysql-readLogs",
+      "title": "Mysql ReadLogs",
+      "description": "GET /mysql.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "notification-createSlack",
+      "title": "Notification CreateSlack",
+      "description": "POST /notification.createSlack"
+    },
+    {
+      "name": "notification-updateSlack",
+      "title": "Notification UpdateSlack",
+      "description": "POST /notification.updateSlack"
+    },
+    {
+      "name": "notification-testSlackConnection",
+      "title": "Notification TestSlackConnection",
+      "description": "POST /notification.testSlackConnection"
+    },
+    {
+      "name": "notification-createTelegram",
+      "title": "Notification CreateTelegram",
+      "description": "POST /notification.createTelegram"
+    },
+    {
+      "name": "notification-updateTelegram",
+      "title": "Notification UpdateTelegram",
+      "description": "POST /notification.updateTelegram"
+    },
+    {
+      "name": "notification-testTelegramConnection",
+      "title": "Notification TestTelegramConnection",
+      "description": "POST /notification.testTelegramConnection"
+    },
+    {
+      "name": "notification-createDiscord",
+      "title": "Notification CreateDiscord",
+      "description": "POST /notification.createDiscord"
+    },
+    {
+      "name": "notification-updateDiscord",
+      "title": "Notification UpdateDiscord",
+      "description": "POST /notification.updateDiscord"
+    },
+    {
+      "name": "notification-testDiscordConnection",
+      "title": "Notification TestDiscordConnection",
+      "description": "POST /notification.testDiscordConnection"
+    },
+    {
+      "name": "notification-createEmail",
+      "title": "Notification CreateEmail",
+      "description": "POST /notification.createEmail"
+    },
+    {
+      "name": "notification-updateEmail",
+      "title": "Notification UpdateEmail",
+      "description": "POST /notification.updateEmail"
+    },
+    {
+      "name": "notification-testEmailConnection",
+      "title": "Notification TestEmailConnection",
+      "description": "POST /notification.testEmailConnection"
+    },
+    {
+      "name": "notification-createResend",
+      "title": "Notification CreateResend",
+      "description": "POST /notification.createResend"
+    },
+    {
+      "name": "notification-updateResend",
+      "title": "Notification UpdateResend",
+      "description": "POST /notification.updateResend"
+    },
+    {
+      "name": "notification-testResendConnection",
+      "title": "Notification TestResendConnection",
+      "description": "POST /notification.testResendConnection"
+    },
+    {
+      "name": "notification-remove",
+      "title": "Notification Remove",
+      "description": "POST /notification.remove"
+    },
+    {
+      "name": "notification-one",
+      "title": "Notification One",
+      "description": "GET /notification.one",
+      "readOnly": true
+    },
+    {
+      "name": "notification-all",
+      "title": "Notification All",
+      "description": "GET /notification.all",
+      "readOnly": true
+    },
+    {
+      "name": "notification-receiveNotification",
+      "title": "Notification ReceiveNotification",
+      "description": "POST /notification.receiveNotification"
+    },
+    {
+      "name": "notification-createGotify",
+      "title": "Notification CreateGotify",
+      "description": "POST /notification.createGotify"
+    },
+    {
+      "name": "notification-updateGotify",
+      "title": "Notification UpdateGotify",
+      "description": "POST /notification.updateGotify"
+    },
+    {
+      "name": "notification-testGotifyConnection",
+      "title": "Notification TestGotifyConnection",
+      "description": "POST /notification.testGotifyConnection"
+    },
+    {
+      "name": "notification-createNtfy",
+      "title": "Notification CreateNtfy",
+      "description": "POST /notification.createNtfy"
+    },
+    {
+      "name": "notification-updateNtfy",
+      "title": "Notification UpdateNtfy",
+      "description": "POST /notification.updateNtfy"
+    },
+    {
+      "name": "notification-testNtfyConnection",
+      "title": "Notification TestNtfyConnection",
+      "description": "POST /notification.testNtfyConnection"
+    },
+    {
+      "name": "notification-createMattermost",
+      "title": "Notification CreateMattermost",
+      "description": "POST /notification.createMattermost"
+    },
+    {
+      "name": "notification-updateMattermost",
+      "title": "Notification UpdateMattermost",
+      "description": "POST /notification.updateMattermost"
+    },
+    {
+      "name": "notification-testMattermostConnection",
+      "title": "Notification TestMattermostConnection",
+      "description": "POST /notification.testMattermostConnection"
+    },
+    {
+      "name": "notification-createCustom",
+      "title": "Notification CreateCustom",
+      "description": "POST /notification.createCustom"
+    },
+    {
+      "name": "notification-updateCustom",
+      "title": "Notification UpdateCustom",
+      "description": "POST /notification.updateCustom"
+    },
+    {
+      "name": "notification-testCustomConnection",
+      "title": "Notification TestCustomConnection",
+      "description": "POST /notification.testCustomConnection"
+    },
+    {
+      "name": "notification-createLark",
+      "title": "Notification CreateLark",
+      "description": "POST /notification.createLark"
+    },
+    {
+      "name": "notification-updateLark",
+      "title": "Notification UpdateLark",
+      "description": "POST /notification.updateLark"
+    },
+    {
+      "name": "notification-testLarkConnection",
+      "title": "Notification TestLarkConnection",
+      "description": "POST /notification.testLarkConnection"
+    },
+    {
+      "name": "notification-createTeams",
+      "title": "Notification CreateTeams",
+      "description": "POST /notification.createTeams"
+    },
+    {
+      "name": "notification-updateTeams",
+      "title": "Notification UpdateTeams",
+      "description": "POST /notification.updateTeams"
+    },
+    {
+      "name": "notification-testTeamsConnection",
+      "title": "Notification TestTeamsConnection",
+      "description": "POST /notification.testTeamsConnection"
+    },
+    {
+      "name": "notification-createPushover",
+      "title": "Notification CreatePushover",
+      "description": "POST /notification.createPushover"
+    },
+    {
+      "name": "notification-updatePushover",
+      "title": "Notification UpdatePushover",
+      "description": "POST /notification.updatePushover"
+    },
+    {
+      "name": "notification-testPushoverConnection",
+      "title": "Notification TestPushoverConnection",
+      "description": "POST /notification.testPushoverConnection"
+    },
+    {
+      "name": "notification-getEmailProviders",
+      "title": "Notification GetEmailProviders",
+      "description": "GET /notification.getEmailProviders",
+      "readOnly": true
+    },
+    {
+      "name": "port-create",
+      "title": "Port Create",
+      "description": "POST /port.create"
+    },
+    {
+      "name": "port-one",
+      "title": "Port One",
+      "description": "GET /port.one",
+      "readOnly": true
+    },
+    {
+      "name": "port-delete",
+      "title": "Port Delete",
+      "description": "POST /port.delete"
+    },
+    {
+      "name": "port-update",
+      "title": "Port Update",
+      "description": "POST /port.update"
+    },
+    {
+      "name": "postgres-create",
+      "title": "Postgres Create",
+      "description": "POST /postgres.create"
+    },
+    {
+      "name": "postgres-one",
+      "title": "Postgres One",
+      "description": "GET /postgres.one",
+      "readOnly": true
+    },
+    {
+      "name": "postgres-start",
+      "title": "Postgres Start",
+      "description": "POST /postgres.start"
+    },
+    {
+      "name": "postgres-stop",
+      "title": "Postgres Stop",
+      "description": "POST /postgres.stop"
+    },
+    {
+      "name": "postgres-saveExternalPort",
+      "title": "Postgres SaveExternalPort",
+      "description": "POST /postgres.saveExternalPort"
+    },
+    {
+      "name": "postgres-deploy",
+      "title": "Postgres Deploy",
+      "description": "POST /postgres.deploy"
+    },
+    {
+      "name": "postgres-changeStatus",
+      "title": "Postgres ChangeStatus",
+      "description": "POST /postgres.changeStatus"
+    },
+    {
+      "name": "postgres-remove",
+      "title": "Postgres Remove",
+      "description": "POST /postgres.remove"
+    },
+    {
+      "name": "postgres-saveEnvironment",
+      "title": "Postgres SaveEnvironment",
+      "description": "POST /postgres.saveEnvironment"
+    },
+    {
+      "name": "postgres-reload",
+      "title": "Postgres Reload",
+      "description": "POST /postgres.reload"
+    },
+    {
+      "name": "postgres-update",
+      "title": "Postgres Update",
+      "description": "POST /postgres.update"
+    },
+    {
+      "name": "postgres-changePassword",
+      "title": "Postgres ChangePassword",
+      "description": "POST /postgres.changePassword"
+    },
+    {
+      "name": "postgres-move",
+      "title": "Postgres Move",
+      "description": "POST /postgres.move"
+    },
+    {
+      "name": "postgres-rebuild",
+      "title": "Postgres Rebuild",
+      "description": "POST /postgres.rebuild"
+    },
+    {
+      "name": "postgres-search",
+      "title": "Postgres Search",
+      "description": "GET /postgres.search",
+      "readOnly": true
+    },
+    {
+      "name": "postgres-readLogs",
+      "title": "Postgres ReadLogs",
+      "description": "GET /postgres.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "previewDeployment-all",
+      "title": "PreviewDeployment All",
+      "description": "GET /previewDeployment.all",
+      "readOnly": true
+    },
+    {
+      "name": "previewDeployment-one",
+      "title": "PreviewDeployment One",
+      "description": "GET /previewDeployment.one",
+      "readOnly": true
+    },
+    {
+      "name": "previewDeployment-delete",
+      "title": "PreviewDeployment Delete",
+      "description": "POST /previewDeployment.delete"
+    },
+    {
+      "name": "previewDeployment-redeploy",
+      "title": "PreviewDeployment Redeploy",
+      "description": "POST /previewDeployment.redeploy"
+    },
+    {
+      "name": "project-create",
+      "title": "Project Create",
+      "description": "POST /project.create"
+    },
+    {
+      "name": "project-one",
+      "title": "Project One",
+      "description": "GET /project.one",
+      "readOnly": true
+    },
+    {
+      "name": "project-all",
+      "title": "Project All",
+      "description": "GET /project.all",
+      "readOnly": true
+    },
+    {
+      "name": "project-allForPermissions",
+      "title": "Project AllForPermissions",
+      "description": "GET /project.allForPermissions",
+      "readOnly": true
+    },
+    {
+      "name": "project-homeStats",
+      "title": "Project HomeStats",
+      "description": "GET /project.homeStats",
+      "readOnly": true
+    },
+    {
+      "name": "project-onboardingStatus",
+      "title": "Project OnboardingStatus",
+      "description": "GET /project.onboardingStatus",
+      "readOnly": true
+    },
+    {
+      "name": "project-completeOnboarding",
+      "title": "Project CompleteOnboarding",
+      "description": "POST /project.completeOnboarding"
+    },
+    {
+      "name": "project-search",
+      "title": "Project Search",
+      "description": "GET /project.search",
+      "readOnly": true
+    },
+    {
+      "name": "project-remove",
+      "title": "Project Remove",
+      "description": "POST /project.remove"
+    },
+    {
+      "name": "project-update",
+      "title": "Project Update",
+      "description": "POST /project.update"
+    },
+    {
+      "name": "project-duplicate",
+      "title": "Project Duplicate",
+      "description": "POST /project.duplicate"
+    },
+    {
+      "name": "redirects-create",
+      "title": "Redirects Create",
+      "description": "POST /redirects.create"
+    },
+    {
+      "name": "redirects-one",
+      "title": "Redirects One",
+      "description": "GET /redirects.one",
+      "readOnly": true
+    },
+    {
+      "name": "redirects-delete",
+      "title": "Redirects Delete",
+      "description": "POST /redirects.delete"
+    },
+    {
+      "name": "redirects-update",
+      "title": "Redirects Update",
+      "description": "POST /redirects.update"
+    },
+    {
+      "name": "redis-create",
+      "title": "Redis Create",
+      "description": "POST /redis.create"
+    },
+    {
+      "name": "redis-one",
+      "title": "Redis One",
+      "description": "GET /redis.one",
+      "readOnly": true
+    },
+    {
+      "name": "redis-start",
+      "title": "Redis Start",
+      "description": "POST /redis.start"
+    },
+    {
+      "name": "redis-reload",
+      "title": "Redis Reload",
+      "description": "POST /redis.reload"
+    },
+    {
+      "name": "redis-stop",
+      "title": "Redis Stop",
+      "description": "POST /redis.stop"
+    },
+    {
+      "name": "redis-saveExternalPort",
+      "title": "Redis SaveExternalPort",
+      "description": "POST /redis.saveExternalPort"
+    },
+    {
+      "name": "redis-deploy",
+      "title": "Redis Deploy",
+      "description": "POST /redis.deploy"
+    },
+    {
+      "name": "redis-changeStatus",
+      "title": "Redis ChangeStatus",
+      "description": "POST /redis.changeStatus"
+    },
+    {
+      "name": "redis-remove",
+      "title": "Redis Remove",
+      "description": "POST /redis.remove"
+    },
+    {
+      "name": "redis-saveEnvironment",
+      "title": "Redis SaveEnvironment",
+      "description": "POST /redis.saveEnvironment"
+    },
+    {
+      "name": "redis-update",
+      "title": "Redis Update",
+      "description": "POST /redis.update"
+    },
+    {
+      "name": "redis-changePassword",
+      "title": "Redis ChangePassword",
+      "description": "POST /redis.changePassword"
+    },
+    {
+      "name": "redis-move",
+      "title": "Redis Move",
+      "description": "POST /redis.move"
+    },
+    {
+      "name": "redis-rebuild",
+      "title": "Redis Rebuild",
+      "description": "POST /redis.rebuild"
+    },
+    {
+      "name": "redis-search",
+      "title": "Redis Search",
+      "description": "GET /redis.search",
+      "readOnly": true
+    },
+    {
+      "name": "redis-readLogs",
+      "title": "Redis ReadLogs",
+      "description": "GET /redis.readLogs",
+      "readOnly": true
+    },
+    {
+      "name": "registry-create",
+      "title": "Registry Create",
+      "description": "POST /registry.create"
+    },
+    {
+      "name": "registry-remove",
+      "title": "Registry Remove",
+      "description": "POST /registry.remove"
+    },
+    {
+      "name": "registry-update",
+      "title": "Registry Update",
+      "description": "POST /registry.update"
+    },
+    {
+      "name": "registry-all",
+      "title": "Registry All",
+      "description": "GET /registry.all",
+      "readOnly": true
+    },
+    {
+      "name": "registry-one",
+      "title": "Registry One",
+      "description": "GET /registry.one",
+      "readOnly": true
+    },
+    {
+      "name": "registry-testRegistry",
+      "title": "Registry TestRegistry",
+      "description": "POST /registry.testRegistry"
+    },
+    {
+      "name": "registry-testRegistryById",
+      "title": "Registry TestRegistryById",
+      "description": "POST /registry.testRegistryById"
+    },
+    {
+      "name": "security-create",
+      "title": "Security Create",
+      "description": "POST /security.create"
+    },
+    {
+      "name": "security-one",
+      "title": "Security One",
+      "description": "GET /security.one",
+      "readOnly": true
+    },
+    {
+      "name": "security-delete",
+      "title": "Security Delete",
+      "description": "POST /security.delete"
+    },
+    {
+      "name": "security-update",
+      "title": "Security Update",
+      "description": "POST /security.update"
+    },
+    {
+      "name": "server-create",
+      "title": "Server Create",
+      "description": "POST /server.create"
+    },
+    {
+      "name": "server-one",
+      "title": "Server One",
+      "description": "GET /server.one",
+      "readOnly": true
+    },
+    {
+      "name": "server-getDefaultCommand",
+      "title": "Server GetDefaultCommand",
+      "description": "GET /server.getDefaultCommand",
+      "readOnly": true
+    },
+    {
+      "name": "server-getServices",
+      "title": "Server GetServices",
+      "description": "GET /server.getServices",
+      "readOnly": true
+    },
+    {
+      "name": "server-all",
+      "title": "Server All",
+      "description": "GET /server.all",
+      "readOnly": true
+    },
+    {
+      "name": "server-allForPermissions",
+      "title": "Server AllForPermissions",
+      "description": "GET /server.allForPermissions",
+      "readOnly": true
+    },
+    {
+      "name": "server-count",
+      "title": "Server Count",
+      "description": "GET /server.count",
+      "readOnly": true
+    },
+    {
+      "name": "server-withSSHKey",
+      "title": "Server WithSSHKey",
+      "description": "GET /server.withSSHKey",
+      "readOnly": true
+    },
+    {
+      "name": "server-buildServers",
+      "title": "Server BuildServers",
+      "description": "GET /server.buildServers",
+      "readOnly": true
+    },
+    {
+      "name": "server-setup",
+      "title": "Server Setup",
+      "description": "POST /server.setup"
+    },
+    {
+      "name": "server-validate",
+      "title": "Server Validate",
+      "description": "GET /server.validate",
+      "readOnly": true
+    },
+    {
+      "name": "server-security",
+      "title": "Server Security",
+      "description": "GET /server.security",
+      "readOnly": true
+    },
+    {
+      "name": "server-setupMonitoring",
+      "title": "Server SetupMonitoring",
+      "description": "POST /server.setupMonitoring"
+    },
+    {
+      "name": "server-remove",
+      "title": "Server Remove",
+      "description": "POST /server.remove"
+    },
+    {
+      "name": "server-update",
+      "title": "Server Update",
+      "description": "POST /server.update"
+    },
+    {
+      "name": "server-updateBuildsConcurrency",
+      "title": "Server UpdateBuildsConcurrency",
+      "description": "POST /server.updateBuildsConcurrency"
+    },
+    {
+      "name": "server-publicIp",
+      "title": "Server PublicIp",
+      "description": "GET /server.publicIp",
+      "readOnly": true
+    },
+    {
+      "name": "server-getServerTime",
+      "title": "Server GetServerTime",
+      "description": "GET /server.getServerTime",
+      "readOnly": true
+    },
+    {
+      "name": "server-getServerMetrics",
+      "title": "Server GetServerMetrics",
+      "description": "GET /server.getServerMetrics",
+      "readOnly": true
+    },
+    {
+      "name": "settings-getWebServerSettings",
+      "title": "Settings GetWebServerSettings",
+      "description": "GET /settings.getWebServerSettings",
+      "readOnly": true
+    },
+    {
+      "name": "settings-reloadServer",
+      "title": "Settings ReloadServer",
+      "description": "POST /settings.reloadServer"
+    },
+    {
+      "name": "settings-cleanAllDeploymentQueue",
+      "title": "Settings CleanAllDeploymentQueue",
+      "description": "POST /settings.cleanAllDeploymentQueue"
+    },
+    {
+      "name": "settings-reloadTraefik",
+      "title": "Settings ReloadTraefik",
+      "description": "POST /settings.reloadTraefik"
+    },
+    {
+      "name": "settings-toggleDashboard",
+      "title": "Settings ToggleDashboard",
+      "description": "POST /settings.toggleDashboard"
+    },
+    {
+      "name": "settings-cleanUnusedImages",
+      "title": "Settings CleanUnusedImages",
+      "description": "POST /settings.cleanUnusedImages"
+    },
+    {
+      "name": "settings-cleanUnusedVolumes",
+      "title": "Settings CleanUnusedVolumes",
+      "description": "POST /settings.cleanUnusedVolumes"
+    },
+    {
+      "name": "settings-cleanStoppedContainers",
+      "title": "Settings CleanStoppedContainers",
+      "description": "POST /settings.cleanStoppedContainers"
+    },
+    {
+      "name": "settings-cleanDockerBuilder",
+      "title": "Settings CleanDockerBuilder",
+      "description": "POST /settings.cleanDockerBuilder"
+    },
+    {
+      "name": "settings-cleanDockerPrune",
+      "title": "Settings CleanDockerPrune",
+      "description": "POST /settings.cleanDockerPrune"
+    },
+    {
+      "name": "settings-cleanAll",
+      "title": "Settings CleanAll",
+      "description": "POST /settings.cleanAll"
+    },
+    {
+      "name": "settings-cleanMonitoring",
+      "title": "Settings CleanMonitoring",
+      "description": "POST /settings.cleanMonitoring"
+    },
+    {
+      "name": "settings-getDockerDiskUsage",
+      "title": "Settings GetDockerDiskUsage",
+      "description": "GET /settings.getDockerDiskUsage",
+      "readOnly": true
+    },
+    {
+      "name": "settings-saveSSHPrivateKey",
+      "title": "Settings SaveSSHPrivateKey",
+      "description": "POST /settings.saveSSHPrivateKey"
+    },
+    {
+      "name": "settings-assignDomainServer",
+      "title": "Settings AssignDomainServer",
+      "description": "POST /settings.assignDomainServer"
+    },
+    {
+      "name": "settings-cleanSSHPrivateKey",
+      "title": "Settings CleanSSHPrivateKey",
+      "description": "POST /settings.cleanSSHPrivateKey"
+    },
+    {
+      "name": "settings-updateDockerCleanup",
+      "title": "Settings UpdateDockerCleanup",
+      "description": "POST /settings.updateDockerCleanup"
+    },
+    {
+      "name": "settings-updateRemoteServersOnly",
+      "title": "Settings UpdateRemoteServersOnly",
+      "description": "POST /settings.updateRemoteServersOnly"
+    },
+    {
+      "name": "settings-updateBuildsConcurrency",
+      "title": "Settings UpdateBuildsConcurrency",
+      "description": "POST /settings.updateBuildsConcurrency"
+    },
+    {
+      "name": "settings-updateEnforceSSO",
+      "title": "Settings UpdateEnforceSSO",
+      "description": "POST /settings.updateEnforceSSO"
+    },
+    {
+      "name": "settings-readTraefikConfig",
+      "title": "Settings ReadTraefikConfig",
+      "description": "GET /settings.readTraefikConfig",
+      "readOnly": true
+    },
+    {
+      "name": "settings-updateTraefikConfig",
+      "title": "Settings UpdateTraefikConfig",
+      "description": "POST /settings.updateTraefikConfig"
+    },
+    {
+      "name": "settings-readWebServerTraefikConfig",
+      "title": "Settings ReadWebServerTraefikConfig",
+      "description": "GET /settings.readWebServerTraefikConfig",
+      "readOnly": true
+    },
+    {
+      "name": "settings-updateWebServerTraefikConfig",
+      "title": "Settings UpdateWebServerTraefikConfig",
+      "description": "POST /settings.updateWebServerTraefikConfig"
+    },
+    {
+      "name": "settings-readMiddlewareTraefikConfig",
+      "title": "Settings ReadMiddlewareTraefikConfig",
+      "description": "GET /settings.readMiddlewareTraefikConfig",
+      "readOnly": true
+    },
+    {
+      "name": "settings-updateMiddlewareTraefikConfig",
+      "title": "Settings UpdateMiddlewareTraefikConfig",
+      "description": "POST /settings.updateMiddlewareTraefikConfig"
+    },
+    {
+      "name": "settings-getUpdateData",
+      "title": "Settings GetUpdateData",
+      "description": "POST /settings.getUpdateData"
+    },
+    {
+      "name": "settings-updateServer",
+      "title": "Settings UpdateServer",
+      "description": "POST /settings.updateServer"
+    },
+    {
+      "name": "settings-getDokployVersion",
+      "title": "Settings GetDokployVersion",
+      "description": "GET /settings.getDokployVersion",
+      "readOnly": true
+    },
+    {
+      "name": "settings-getReleaseTag",
+      "title": "Settings GetReleaseTag",
+      "description": "GET /settings.getReleaseTag",
+      "readOnly": true
+    },
+    {
+      "name": "settings-readDirectories",
+      "title": "Settings ReadDirectories",
+      "description": "GET /settings.readDirectories",
+      "readOnly": true
+    },
+    {
+      "name": "settings-updateTraefikFile",
+      "title": "Settings UpdateTraefikFile",
+      "description": "POST /settings.updateTraefikFile"
+    },
+    {
+      "name": "settings-readTraefikFile",
+      "title": "Settings ReadTraefikFile",
+      "description": "GET /settings.readTraefikFile",
+      "readOnly": true
+    },
+    {
+      "name": "settings-getIp",
+      "title": "Settings GetIp",
+      "description": "GET /settings.getIp",
+      "readOnly": true
+    },
+    {
+      "name": "settings-updateServerIp",
+      "title": "Settings UpdateServerIp",
+      "description": "POST /settings.updateServerIp"
+    },
+    {
+      "name": "settings-getOpenApiDocument",
+      "title": "Settings GetOpenApiDocument",
+      "description": "GET /settings.getOpenApiDocument",
+      "readOnly": true
+    },
+    {
+      "name": "settings-readTraefikEnv",
+      "title": "Settings ReadTraefikEnv",
+      "description": "GET /settings.readTraefikEnv",
+      "readOnly": true
+    },
+    {
+      "name": "settings-writeTraefikEnv",
+      "title": "Settings WriteTraefikEnv",
+      "description": "POST /settings.writeTraefikEnv"
+    },
+    {
+      "name": "settings-haveTraefikDashboardPortEnabled",
+      "title": "Settings HaveTraefikDashboardPortEnabled",
+      "description": "GET /settings.haveTraefikDashboardPortEnabled",
+      "readOnly": true
+    },
+    {
+      "name": "settings-haveActivateRequests",
+      "title": "Settings HaveActivateRequests",
+      "description": "GET /settings.haveActivateRequests",
+      "readOnly": true
+    },
+    {
+      "name": "settings-toggleRequests",
+      "title": "Settings ToggleRequests",
+      "description": "POST /settings.toggleRequests"
+    },
+    {
+      "name": "settings-isCloud",
+      "title": "Settings IsCloud",
+      "description": "GET /settings.isCloud",
+      "readOnly": true
+    },
+    {
+      "name": "settings-isUserSubscribed",
+      "title": "Settings IsUserSubscribed",
+      "description": "GET /settings.isUserSubscribed",
+      "readOnly": true
+    },
+    {
+      "name": "settings-health",
+      "title": "Settings Health",
+      "description": "GET /settings.health",
+      "readOnly": true
+    },
+    {
+      "name": "settings-checkInfrastructureHealth",
+      "title": "Settings CheckInfrastructureHealth",
+      "description": "GET /settings.checkInfrastructureHealth",
+      "readOnly": true
+    },
+    {
+      "name": "settings-setupGPU",
+      "title": "Settings SetupGPU",
+      "description": "POST /settings.setupGPU"
+    },
+    {
+      "name": "settings-checkGPUStatus",
+      "title": "Settings CheckGPUStatus",
+      "description": "GET /settings.checkGPUStatus",
+      "readOnly": true
+    },
+    {
+      "name": "settings-updateTraefikPorts",
+      "title": "Settings UpdateTraefikPorts",
+      "description": "POST /settings.updateTraefikPorts"
+    },
+    {
+      "name": "settings-getTraefikPorts",
+      "title": "Settings GetTraefikPorts",
+      "description": "GET /settings.getTraefikPorts",
+      "readOnly": true
+    },
+    {
+      "name": "settings-updateLogCleanup",
+      "title": "Settings UpdateLogCleanup",
+      "description": "POST /settings.updateLogCleanup"
+    },
+    {
+      "name": "settings-getLogCleanupStatus",
+      "title": "Settings GetLogCleanupStatus",
+      "description": "GET /settings.getLogCleanupStatus",
+      "readOnly": true
+    },
+    {
+      "name": "settings-getDokployCloudIps",
+      "title": "Settings GetDokployCloudIps",
+      "description": "GET /settings.getDokployCloudIps",
+      "readOnly": true
+    },
+    {
+      "name": "sshKey-create",
+      "title": "SshKey Create",
+      "description": "POST /sshKey.create"
+    },
+    {
+      "name": "sshKey-remove",
+      "title": "SshKey Remove",
+      "description": "POST /sshKey.remove"
+    },
+    {
+      "name": "sshKey-one",
+      "title": "SshKey One",
+      "description": "GET /sshKey.one",
+      "readOnly": true
+    },
+    {
+      "name": "sshKey-all",
+      "title": "SshKey All",
+      "description": "GET /sshKey.all",
+      "readOnly": true
+    },
+    {
+      "name": "sshKey-allForApps",
+      "title": "SshKey AllForApps",
+      "description": "GET /sshKey.allForApps",
+      "readOnly": true
+    },
+    {
+      "name": "sshKey-generate",
+      "title": "SshKey Generate",
+      "description": "POST /sshKey.generate"
+    },
+    {
+      "name": "sshKey-update",
+      "title": "SshKey Update",
+      "description": "POST /sshKey.update"
+    },
+    {
+      "name": "stripe-getCurrentPlan",
+      "title": "Stripe GetCurrentPlan",
+      "description": "GET /stripe.getCurrentPlan",
+      "readOnly": true
+    },
+    {
+      "name": "stripe-getBillingStatus",
+      "title": "Stripe GetBillingStatus",
+      "description": "GET /stripe.getBillingStatus",
+      "readOnly": true
+    },
+    {
+      "name": "stripe-startFreeTrial",
+      "title": "Stripe StartFreeTrial",
+      "description": "POST /stripe.startFreeTrial"
+    },
+    {
+      "name": "stripe-getProducts",
+      "title": "Stripe GetProducts",
+      "description": "GET /stripe.getProducts",
+      "readOnly": true
+    },
+    {
+      "name": "stripe-createCheckoutSession",
+      "title": "Stripe CreateCheckoutSession",
+      "description": "POST /stripe.createCheckoutSession"
+    },
+    {
+      "name": "stripe-createCustomerPortalSession",
+      "title": "Stripe CreateCustomerPortalSession",
+      "description": "POST /stripe.createCustomerPortalSession"
+    },
+    {
+      "name": "stripe-upgradeSubscription",
+      "title": "Stripe UpgradeSubscription",
+      "description": "POST /stripe.upgradeSubscription"
+    },
+    {
+      "name": "stripe-canCreateMoreServers",
+      "title": "Stripe CanCreateMoreServers",
+      "description": "GET /stripe.canCreateMoreServers",
+      "readOnly": true
+    },
+    {
+      "name": "stripe-updateInvoiceNotifications",
+      "title": "Stripe UpdateInvoiceNotifications",
+      "description": "POST /stripe.updateInvoiceNotifications"
+    },
+    {
+      "name": "stripe-getInvoices",
+      "title": "Stripe GetInvoices",
+      "description": "GET /stripe.getInvoices",
+      "readOnly": true
+    },
+    {
+      "name": "swarm-getNodes",
+      "title": "Swarm GetNodes",
+      "description": "GET /swarm.getNodes",
+      "readOnly": true
+    },
+    {
+      "name": "swarm-getNodeInfo",
+      "title": "Swarm GetNodeInfo",
+      "description": "GET /swarm.getNodeInfo",
+      "readOnly": true
+    },
+    {
+      "name": "swarm-getNodeApps",
+      "title": "Swarm GetNodeApps",
+      "description": "GET /swarm.getNodeApps",
+      "readOnly": true
+    },
+    {
+      "name": "swarm-getContainerStats",
+      "title": "Swarm GetContainerStats",
+      "description": "GET /swarm.getContainerStats",
+      "readOnly": true
+    },
+    {
+      "name": "user-all",
+      "title": "User All",
+      "description": "GET /user.all",
+      "readOnly": true
+    },
+    {
+      "name": "user-one",
+      "title": "User One",
+      "description": "GET /user.one",
+      "readOnly": true
+    },
+    {
+      "name": "user-session",
+      "title": "User Session",
+      "description": "GET /user.session",
+      "readOnly": true
+    },
+    {
+      "name": "user-get",
+      "title": "User Get",
+      "description": "GET /user.get",
+      "readOnly": true
+    },
+    {
+      "name": "user-getPermissions",
+      "title": "User GetPermissions",
+      "description": "GET /user.getPermissions",
+      "readOnly": true
+    },
+    {
+      "name": "user-listPasskeys",
+      "title": "User ListPasskeys",
+      "description": "GET /user.listPasskeys",
+      "readOnly": true
+    },
+    {
+      "name": "user-haveRootAccess",
+      "title": "User HaveRootAccess",
+      "description": "GET /user.haveRootAccess",
+      "readOnly": true
+    },
+    {
+      "name": "user-getBackups",
+      "title": "User GetBackups",
+      "description": "GET /user.getBackups",
+      "readOnly": true
+    },
+    {
+      "name": "user-getServerMetrics",
+      "title": "User GetServerMetrics",
+      "description": "GET /user.getServerMetrics",
+      "readOnly": true
+    },
+    {
+      "name": "user-update",
+      "title": "User Update",
+      "description": "POST /user.update"
+    },
+    {
+      "name": "user-listSessions",
+      "title": "User ListSessions",
+      "description": "GET /user.listSessions",
+      "readOnly": true
+    },
+    {
+      "name": "user-revokeSession",
+      "title": "User RevokeSession",
+      "description": "POST /user.revokeSession"
+    },
+    {
+      "name": "user-getUserByToken",
+      "title": "User GetUserByToken",
+      "description": "GET /user.getUserByToken",
+      "readOnly": true
+    },
+    {
+      "name": "user-getMetricsToken",
+      "title": "User GetMetricsToken",
+      "description": "GET /user.getMetricsToken",
+      "readOnly": true
+    },
+    {
+      "name": "user-remove",
+      "title": "User Remove",
+      "description": "POST /user.remove"
+    },
+    {
+      "name": "user-assignPermissions",
+      "title": "User AssignPermissions",
+      "description": "POST /user.assignPermissions"
+    },
+    {
+      "name": "user-getInvitations",
+      "title": "User GetInvitations",
+      "description": "GET /user.getInvitations",
+      "readOnly": true
+    },
+    {
+      "name": "user-getContainerMetrics",
+      "title": "User GetContainerMetrics",
+      "description": "GET /user.getContainerMetrics",
+      "readOnly": true
+    },
+    {
+      "name": "user-generateToken",
+      "title": "User GenerateToken",
+      "description": "POST /user.generateToken"
+    },
+    {
+      "name": "user-deleteApiKey",
+      "title": "User DeleteApiKey",
+      "description": "POST /user.deleteApiKey"
+    },
+    {
+      "name": "user-createApiKey",
+      "title": "User CreateApiKey",
+      "description": "POST /user.createApiKey"
+    },
+    {
+      "name": "user-checkUserOrganizations",
+      "title": "User CheckUserOrganizations",
+      "description": "GET /user.checkUserOrganizations",
+      "readOnly": true
+    },
+    {
+      "name": "user-createUserWithCredentials",
+      "title": "User CreateUserWithCredentials",
+      "description": "POST /user.createUserWithCredentials"
+    },
+    {
+      "name": "user-sendInvitation",
+      "title": "User SendInvitation",
+      "description": "POST /user.sendInvitation"
+    },
+    {
+      "name": "user-getBookmarkedTemplates",
+      "title": "User GetBookmarkedTemplates",
+      "description": "GET /user.getBookmarkedTemplates",
+      "readOnly": true
+    },
+    {
+      "name": "user-toggleTemplateBookmark",
+      "title": "User ToggleTemplateBookmark",
+      "description": "POST /user.toggleTemplateBookmark"
+    },
+    {
+      "name": "vaultProvider-create",
+      "title": "VaultProvider Create",
+      "description": "POST /vaultProvider.create"
+    },
+    {
+      "name": "vaultProvider-update",
+      "title": "VaultProvider Update",
+      "description": "POST /vaultProvider.update"
+    },
+    {
+      "name": "vaultProvider-remove",
+      "title": "VaultProvider Remove",
+      "description": "POST /vaultProvider.remove"
+    },
+    {
+      "name": "vaultProvider-all",
+      "title": "VaultProvider All",
+      "description": "GET /vaultProvider.all",
+      "readOnly": true
+    },
+    {
+      "name": "vaultProvider-one",
+      "title": "VaultProvider One",
+      "description": "GET /vaultProvider.one",
+      "readOnly": true
+    },
+    {
+      "name": "vaultProvider-testConnection",
+      "title": "VaultProvider TestConnection",
+      "description": "POST /vaultProvider.testConnection"
+    },
+    {
+      "name": "vaultProvider-listSecretNames",
+      "title": "VaultProvider ListSecretNames",
+      "description": "GET /vaultProvider.listSecretNames",
+      "readOnly": true
+    },
+    {
+      "name": "ai-one",
+      "title": "Ai One",
+      "description": "GET /ai.one",
+      "readOnly": true
+    },
+    {
+      "name": "ai-getModels",
+      "title": "Ai GetModels",
+      "description": "GET /ai.getModels",
+      "readOnly": true
+    },
+    {
+      "name": "ai-create",
+      "title": "Ai Create",
+      "description": "POST /ai.create"
+    },
+    {
+      "name": "ai-update",
+      "title": "Ai Update",
+      "description": "POST /ai.update"
+    },
+    {
+      "name": "ai-getAll",
+      "title": "Ai GetAll",
+      "description": "GET /ai.getAll",
+      "readOnly": true
+    },
+    {
+      "name": "ai-get",
+      "title": "Ai Get",
+      "description": "GET /ai.get",
+      "readOnly": true
+    },
+    {
+      "name": "ai-delete",
+      "title": "Ai Delete",
+      "description": "POST /ai.delete"
+    },
+    {
+      "name": "ai-getCustomProviders",
+      "title": "Ai GetCustomProviders",
+      "description": "GET /ai.getCustomProviders",
+      "readOnly": true
+    },
+    {
+      "name": "ai-saveCustomProviders",
+      "title": "Ai SaveCustomProviders",
+      "description": "POST /ai.saveCustomProviders"
+    },
+    {
+      "name": "ai-getEnabledProviders",
+      "title": "Ai GetEnabledProviders",
+      "description": "GET /ai.getEnabledProviders",
+      "readOnly": true
+    },
+    {
+      "name": "ai-analyzeLogs",
+      "title": "Ai AnalyzeLogs",
+      "description": "POST /ai.analyzeLogs"
+    },
+    {
+      "name": "ai-testConnection",
+      "title": "Ai TestConnection",
+      "description": "POST /ai.testConnection"
+    },
+    {
+      "name": "ai-suggest",
+      "title": "Ai Suggest",
+      "description": "POST /ai.suggest"
+    },
+    {
+      "name": "ai-deploy",
+      "title": "Ai Deploy",
+      "description": "POST /ai.deploy"
+    },
+    {
+      "name": "organization-create",
+      "title": "Organization Create",
+      "description": "POST /organization.create"
+    },
+    {
+      "name": "organization-all",
+      "title": "Organization All",
+      "description": "GET /organization.all",
+      "readOnly": true
+    },
+    {
+      "name": "organization-one",
+      "title": "Organization One",
+      "description": "GET /organization.one",
+      "readOnly": true
+    },
+    {
+      "name": "organization-update",
+      "title": "Organization Update",
+      "description": "POST /organization.update"
+    },
+    {
+      "name": "organization-delete",
+      "title": "Organization Delete",
+      "description": "POST /organization.delete"
+    },
+    {
+      "name": "organization-inviteMember",
+      "title": "Organization InviteMember",
+      "description": "POST /organization.inviteMember"
+    },
+    {
+      "name": "organization-allInvitations",
+      "title": "Organization AllInvitations",
+      "description": "GET /organization.allInvitations",
+      "readOnly": true
+    },
+    {
+      "name": "organization-removeInvitation",
+      "title": "Organization RemoveInvitation",
+      "description": "POST /organization.removeInvitation"
+    },
+    {
+      "name": "organization-updateMemberRole",
+      "title": "Organization UpdateMemberRole",
+      "description": "POST /organization.updateMemberRole"
+    },
+    {
+      "name": "organization-setDefault",
+      "title": "Organization SetDefault",
+      "description": "POST /organization.setDefault"
+    },
+    {
+      "name": "organization-active",
+      "title": "Organization Active",
+      "description": "GET /organization.active",
+      "readOnly": true
+    },
+    {
+      "name": "licenseKey-activate",
+      "title": "LicenseKey Activate",
+      "description": "POST /licenseKey.activate"
+    },
+    {
+      "name": "licenseKey-validate",
+      "title": "LicenseKey Validate",
+      "description": "POST /licenseKey.validate"
+    },
+    {
+      "name": "licenseKey-deactivate",
+      "title": "LicenseKey Deactivate",
+      "description": "POST /licenseKey.deactivate"
+    },
+    {
+      "name": "licenseKey-getEnterpriseSettings",
+      "title": "LicenseKey GetEnterpriseSettings",
+      "description": "GET /licenseKey.getEnterpriseSettings",
+      "readOnly": true
+    },
+    {
+      "name": "licenseKey-haveValidLicenseKey",
+      "title": "LicenseKey HaveValidLicenseKey",
+      "description": "GET /licenseKey.haveValidLicenseKey",
+      "readOnly": true
+    },
+    {
+      "name": "licenseKey-updateEnterpriseSettings",
+      "title": "LicenseKey UpdateEnterpriseSettings",
+      "description": "POST /licenseKey.updateEnterpriseSettings"
+    },
+    {
+      "name": "sso-showSignInWithSSO",
+      "title": "Sso ShowSignInWithSSO",
+      "description": "GET /sso.showSignInWithSSO",
+      "readOnly": true
+    },
+    {
+      "name": "sso-enforceSSO",
+      "title": "Sso EnforceSSO",
+      "description": "GET /sso.enforceSSO",
+      "readOnly": true
+    },
+    {
+      "name": "sso-listProviders",
+      "title": "Sso ListProviders",
+      "description": "GET /sso.listProviders",
+      "readOnly": true
+    },
+    {
+      "name": "sso-getTrustedOrigins",
+      "title": "Sso GetTrustedOrigins",
+      "description": "GET /sso.getTrustedOrigins",
+      "readOnly": true
+    },
+    {
+      "name": "sso-one",
+      "title": "Sso One",
+      "description": "GET /sso.one",
+      "readOnly": true
+    },
+    {
+      "name": "sso-update",
+      "title": "Sso Update",
+      "description": "POST /sso.update"
+    },
+    {
+      "name": "sso-deleteProvider",
+      "title": "Sso DeleteProvider",
+      "description": "POST /sso.deleteProvider"
+    },
+    {
+      "name": "sso-register",
+      "title": "Sso Register",
+      "description": "POST /sso.register"
+    },
+    {
+      "name": "sso-addTrustedOrigin",
+      "title": "Sso AddTrustedOrigin",
+      "description": "POST /sso.addTrustedOrigin"
+    },
+    {
+      "name": "sso-removeTrustedOrigin",
+      "title": "Sso RemoveTrustedOrigin",
+      "description": "POST /sso.removeTrustedOrigin"
+    },
+    {
+      "name": "sso-updateTrustedOrigin",
+      "title": "Sso UpdateTrustedOrigin",
+      "description": "POST /sso.updateTrustedOrigin"
+    },
+    {
+      "name": "scim-listProviders",
+      "title": "Scim ListProviders",
+      "description": "GET /scim.listProviders",
+      "readOnly": true
+    },
+    {
+      "name": "scim-generateToken",
+      "title": "Scim GenerateToken",
+      "description": "POST /scim.generateToken"
+    },
+    {
+      "name": "scim-deleteProvider",
+      "title": "Scim DeleteProvider",
+      "description": "POST /scim.deleteProvider"
+    },
+    {
+      "name": "forwardAuth-getAuthDomain",
+      "title": "ForwardAuth GetAuthDomain",
+      "description": "GET /forwardAuth.getAuthDomain",
+      "readOnly": true
+    },
+    {
+      "name": "forwardAuth-setAuthDomain",
+      "title": "ForwardAuth SetAuthDomain",
+      "description": "POST /forwardAuth.setAuthDomain"
+    },
+    {
+      "name": "forwardAuth-removeAuthDomain",
+      "title": "ForwardAuth RemoveAuthDomain",
+      "description": "POST /forwardAuth.removeAuthDomain"
+    },
+    {
+      "name": "forwardAuth-listProviders",
+      "title": "ForwardAuth ListProviders",
+      "description": "GET /forwardAuth.listProviders",
+      "readOnly": true
+    },
+    {
+      "name": "forwardAuth-serverStatus",
+      "title": "ForwardAuth ServerStatus",
+      "description": "GET /forwardAuth.serverStatus",
+      "readOnly": true
+    },
+    {
+      "name": "forwardAuth-deployOnServer",
+      "title": "ForwardAuth DeployOnServer",
+      "description": "POST /forwardAuth.deployOnServer"
+    },
+    {
+      "name": "forwardAuth-removeOnServer",
+      "title": "ForwardAuth RemoveOnServer",
+      "description": "POST /forwardAuth.removeOnServer"
+    },
+    {
+      "name": "forwardAuth-status",
+      "title": "ForwardAuth Status",
+      "description": "GET /forwardAuth.status",
+      "readOnly": true
+    },
+    {
+      "name": "forwardAuth-enable",
+      "title": "ForwardAuth Enable",
+      "description": "POST /forwardAuth.enable"
+    },
+    {
+      "name": "forwardAuth-disable",
+      "title": "ForwardAuth Disable",
+      "description": "POST /forwardAuth.disable"
+    },
+    {
+      "name": "whitelabeling-get",
+      "title": "Whitelabeling Get",
+      "description": "GET /whitelabeling.get",
+      "readOnly": true
+    },
+    {
+      "name": "whitelabeling-update",
+      "title": "Whitelabeling Update",
+      "description": "POST /whitelabeling.update"
+    },
+    {
+      "name": "whitelabeling-reset",
+      "title": "Whitelabeling Reset",
+      "description": "POST /whitelabeling.reset"
+    },
+    {
+      "name": "whitelabeling-getPublic",
+      "title": "Whitelabeling GetPublic",
+      "description": "GET /whitelabeling.getPublic",
+      "readOnly": true
+    },
+    {
+      "name": "customRole-all",
+      "title": "CustomRole All",
+      "description": "GET /customRole.all",
+      "readOnly": true
+    },
+    {
+      "name": "customRole-create",
+      "title": "CustomRole Create",
+      "description": "POST /customRole.create"
+    },
+    {
+      "name": "customRole-update",
+      "title": "CustomRole Update",
+      "description": "POST /customRole.update"
+    },
+    {
+      "name": "customRole-remove",
+      "title": "CustomRole Remove",
+      "description": "POST /customRole.remove"
+    },
+    {
+      "name": "customRole-membersByRole",
+      "title": "CustomRole MembersByRole",
+      "description": "GET /customRole.membersByRole",
+      "readOnly": true
+    },
+    {
+      "name": "customRole-getStatements",
+      "title": "CustomRole GetStatements",
+      "description": "GET /customRole.getStatements",
+      "readOnly": true
+    },
+    {
+      "name": "auditLog-all",
+      "title": "AuditLog All",
+      "description": "GET /auditLog.all",
+      "readOnly": true
+    },
+    {
+      "name": "schedule-create",
+      "title": "Schedule Create",
+      "description": "POST /schedule.create"
+    },
+    {
+      "name": "schedule-update",
+      "title": "Schedule Update",
+      "description": "POST /schedule.update"
+    },
+    {
+      "name": "schedule-delete",
+      "title": "Schedule Delete",
+      "description": "POST /schedule.delete"
+    },
+    {
+      "name": "schedule-list",
+      "title": "Schedule List",
+      "description": "GET /schedule.list",
+      "readOnly": true
+    },
+    {
+      "name": "schedule-one",
+      "title": "Schedule One",
+      "description": "GET /schedule.one",
+      "readOnly": true
+    },
+    {
+      "name": "schedule-runManually",
+      "title": "Schedule RunManually",
+      "description": "POST /schedule.runManually"
+    },
+    {
+      "name": "rollback-delete",
+      "title": "Rollback Delete",
+      "description": "POST /rollback.delete"
+    },
+    {
+      "name": "rollback-rollback",
+      "title": "Rollback Rollback",
+      "description": "POST /rollback.rollback"
+    },
+    {
+      "name": "volumeBackups-list",
+      "title": "VolumeBackups List",
+      "description": "GET /volumeBackups.list",
+      "readOnly": true
+    },
+    {
+      "name": "volumeBackups-create",
+      "title": "VolumeBackups Create",
+      "description": "POST /volumeBackups.create"
+    },
+    {
+      "name": "volumeBackups-one",
+      "title": "VolumeBackups One",
+      "description": "GET /volumeBackups.one",
+      "readOnly": true
+    },
+    {
+      "name": "volumeBackups-delete",
+      "title": "VolumeBackups Delete",
+      "description": "POST /volumeBackups.delete"
+    },
+    {
+      "name": "volumeBackups-update",
+      "title": "VolumeBackups Update",
+      "description": "POST /volumeBackups.update"
+    },
+    {
+      "name": "volumeBackups-runManually",
+      "title": "VolumeBackups RunManually",
+      "description": "POST /volumeBackups.runManually"
+    },
+    {
+      "name": "environment-create",
+      "title": "Environment Create",
+      "description": "POST /environment.create"
+    },
+    {
+      "name": "environment-one",
+      "title": "Environment One",
+      "description": "GET /environment.one",
+      "readOnly": true
+    },
+    {
+      "name": "environment-byProjectId",
+      "title": "Environment ByProjectId",
+      "description": "GET /environment.byProjectId",
+      "readOnly": true
+    },
+    {
+      "name": "environment-remove",
+      "title": "Environment Remove",
+      "description": "POST /environment.remove"
+    },
+    {
+      "name": "environment-update",
+      "title": "Environment Update",
+      "description": "POST /environment.update"
+    },
+    {
+      "name": "environment-duplicate",
+      "title": "Environment Duplicate",
+      "description": "POST /environment.duplicate"
+    },
+    {
+      "name": "environment-search",
+      "title": "Environment Search",
+      "description": "GET /environment.search",
+      "readOnly": true
+    },
+    {
+      "name": "tag-create",
+      "title": "Tag Create",
+      "description": "POST /tag.create"
+    },
+    {
+      "name": "tag-all",
+      "title": "Tag All",
+      "description": "GET /tag.all",
+      "readOnly": true
+    },
+    {
+      "name": "tag-one",
+      "title": "Tag One",
+      "description": "GET /tag.one",
+      "readOnly": true
+    },
+    {
+      "name": "tag-update",
+      "title": "Tag Update",
+      "description": "POST /tag.update"
+    },
+    {
+      "name": "tag-remove",
+      "title": "Tag Remove",
+      "description": "POST /tag.remove"
+    },
+    {
+      "name": "tag-assignToProject",
+      "title": "Tag AssignToProject",
+      "description": "POST /tag.assignToProject"
+    },
+    {
+      "name": "tag-removeFromProject",
+      "title": "Tag RemoveFromProject",
+      "description": "POST /tag.removeFromProject"
+    },
+    {
+      "name": "tag-bulkAssign",
+      "title": "Tag BulkAssign",
+      "description": "POST /tag.bulkAssign"
+    },
+    {
+      "name": "patch-create",
+      "title": "Patch Create",
+      "description": "POST /patch.create"
+    },
+    {
+      "name": "patch-one",
+      "title": "Patch One",
+      "description": "GET /patch.one",
+      "readOnly": true
+    },
+    {
+      "name": "patch-byEntityId",
+      "title": "Patch ByEntityId",
+      "description": "GET /patch.byEntityId",
+      "readOnly": true
+    },
+    {
+      "name": "patch-update",
+      "title": "Patch Update",
+      "description": "POST /patch.update"
+    },
+    {
+      "name": "patch-delete",
+      "title": "Patch Delete",
+      "description": "POST /patch.delete"
+    },
+    {
+      "name": "patch-toggleEnabled",
+      "title": "Patch ToggleEnabled",
+      "description": "POST /patch.toggleEnabled"
+    },
+    {
+      "name": "patch-ensureRepo",
+      "title": "Patch EnsureRepo",
+      "description": "POST /patch.ensureRepo"
+    },
+    {
+      "name": "patch-readRepoDirectories",
+      "title": "Patch ReadRepoDirectories",
+      "description": "GET /patch.readRepoDirectories",
+      "readOnly": true
+    },
+    {
+      "name": "patch-readRepoFile",
+      "title": "Patch ReadRepoFile",
+      "description": "GET /patch.readRepoFile",
+      "readOnly": true
+    },
+    {
+      "name": "patch-saveFileAsPatch",
+      "title": "Patch SaveFileAsPatch",
+      "description": "POST /patch.saveFileAsPatch"
+    },
+    {
+      "name": "patch-markFileForDeletion",
+      "title": "Patch MarkFileForDeletion",
+      "description": "POST /patch.markFileForDeletion"
+    },
+    {
+      "name": "patch-cleanPatchRepos",
+      "title": "Patch CleanPatchRepos",
+      "description": "POST /patch.cleanPatchRepos"
+    },
+    {
+      "name": "overview-services",
+      "title": "Overview Services",
+      "description": "GET /overview.services",
+      "readOnly": true
+    },
+    {
+      "name": "overview-backups",
+      "title": "Overview Backups",
+      "description": "GET /overview.backups",
+      "readOnly": true
+    },
+    {
+      "name": "overview-domains",
+      "title": "Overview Domains",
+      "description": "GET /overview.domains",
+      "readOnly": true
+    }
+  ]
+}

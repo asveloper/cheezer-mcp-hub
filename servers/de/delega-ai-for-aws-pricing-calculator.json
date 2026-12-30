@@ -1,0 +1,11 @@
+{
+  "name": "delega.ai for AWS Pricing Calculator",
+  "description": "Work out what a setup on AWS will cost and get a link to the estimate in Amazon's calculator.",
+  "publisher": "delega.ai",
+  "website": "https://calculator.delega.ai/start/client",
+  "url": "https://calculator.delega.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "delega.ai for AWS Pricing Calculator. Create AWS cost estimates and shareable AWS Pricing Calculator URLs."
+}

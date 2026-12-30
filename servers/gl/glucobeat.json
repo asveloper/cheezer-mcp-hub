@@ -1,0 +1,11 @@
+{
+  "name": "GlucoBeat",
+  "description": "Log glucose, meals, exercise and sleep in your GlucoBeat diary by chat, and look up your own data.",
+  "publisher": "dmbejar",
+  "website": "https://www.glucobeat.com/en/ai-assistants/",
+  "repository": "https://github.com/dmbejar/glucobeat-mcp",
+  "url": "https://mcp.glucobeat.com",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

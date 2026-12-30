@@ -1,0 +1,10 @@
+{
+  "name": "SendPlenty",
+  "description": "Run email marketing by chat: build contact lists, draft and schedule campaigns, send tests and read opens and clicks.",
+  "publisher": "SendPlenty",
+  "repository": "https://github.com/sendplenty/sendplenty-plugin",
+  "url": "https://app.sendplenty.com/api/v0/mcp/tools",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

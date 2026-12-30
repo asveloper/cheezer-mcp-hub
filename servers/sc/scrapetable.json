@@ -1,0 +1,12 @@
+{
+  "name": "ScrapeTable",
+  "description": "Search businesses on Google Maps with their emails and social pages.",
+  "publisher": "ScrapeTable",
+  "website": "https://www.scrapetable.com/",
+  "repository": "https://github.com/scrapetable/scrapetable-mcp",
+  "url": "https://www.scrapetable.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ScrapeTable. Google Maps business search, website emails and socials, and open data on chains, cars and more."
+}

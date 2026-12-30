@@ -1,0 +1,11 @@
+{
+  "name": "UserVoice",
+  "description": "See what your customers wish for in UserVoice and how much those wishes are worth.",
+  "publisher": "UserVoice",
+  "website": "https://uservoice.com/",
+  "url": "https://mcp.uservoice.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

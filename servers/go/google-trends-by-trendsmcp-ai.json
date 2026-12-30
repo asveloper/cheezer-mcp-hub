@@ -1,0 +1,25 @@
+{
+  "name": "Google Trends by trendsmcp.ai",
+  "description": "See how interest in a word grows or falls on Google, in web, news, picture and shop searches.",
+  "publisher": "trendsmcp.ai",
+  "website": "https://trendsmcp.ai/",
+  "repository": "https://github.com/trendsmcp-ai/google-trends-mcp",
+  "url": "https://google-trends.api.trendsmcp.ai/mcp",
+  "category": "data",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Google Trends by trendsmcp.ai API key",
+      "hint": "Token. Get your free API key at trendsmcp.ai.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Google Trends MCP. Google Trends: Search, Images, News, Shopping over time, growth metrics. Free key at trendsmcp.ai"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "CleanJobData",
+  "description": "Search live job ads from the career sites of companies with CleanJobData.",
+  "publisher": "CleanJobData",
+  "website": "https://cleanjobdata.com/",
+  "repository": "https://github.com/CleanJobData/cleanjobdata-mcp",
+  "url": "https://mcp.cleanjobdata.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Search live ATS job listings, unlock apply links, and look up company data via CleanJobData."
+}

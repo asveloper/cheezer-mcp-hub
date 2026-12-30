@@ -1,0 +1,32 @@
+{
+  "name": "Ringba",
+  "description": "Look after tracked phone calls, campaigns and where calls are sent in Ringba.",
+  "publisher": "Ringba",
+  "website": "https://www.ringba.com/",
+  "url": "https://mcp.ringba.com/mcp",
+  "category": "marketing",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Ringba API access token",
+      "hint": "In the Ringba portal under Security, API Access Tokens.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Token {value}"
+    },
+    {
+      "id": "account_id",
+      "label": "Ringba account ID",
+      "hint": "Starts with RA. With it you need not name the account in every question.",
+      "secret": false,
+      "optional": true,
+      "in": "header",
+      "header": "X-Ringba-Account-Id",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "LFX",
+  "description": "Work with the open source projects you look after at the Linux Foundation in its tools LFX.",
+  "publisher": "The Linux Foundation",
+  "website": "https://lfx.dev/",
+  "url": "https://mcp.lfx.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

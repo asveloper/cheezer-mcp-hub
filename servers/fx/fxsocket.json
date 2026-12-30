@@ -1,0 +1,23 @@
+{
+  "name": "FxSocket",
+  "description": "Read-only MetaTrader 4 and 5 accounts: balances, positions, trade history, quotes and candles.",
+  "publisher": "FxSocket",
+  "website": "https://fxsocket.com/",
+  "repository": "https://github.com/fxsocket-com/FxSocket-MCP",
+  "url": "https://mcp.fxsocket.com/mcp",
+  "category": "finance",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "fxsocket_api_key",
+      "label": "Fx Socket API key",
+      "hint": "A read-only key (fxs_ro_...) is enough. Create one at app.fxsocket.com/dashboard/api-key. Kept in the system keychain and sent only to mcp.fxsocket.com.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "stars": 0
+}

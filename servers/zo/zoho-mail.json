@@ -1,0 +1,11 @@
+{
+  "name": "Zoho Mail",
+  "description": "Search, read, sort and send email and manage folders in Zoho Mail.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://mail.zohomcp.com/mcp/message",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

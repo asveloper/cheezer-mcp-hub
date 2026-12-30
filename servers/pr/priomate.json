@@ -1,0 +1,11 @@
+{
+  "name": "Priomate",
+  "description": "Read and manage your Priomate tasks, notes, inbox, team projects and time tracking.",
+  "publisher": "Sunksnoek",
+  "website": "https://priomate.com/",
+  "repository": "https://github.com/Sunksnoek/priomate-integrations",
+  "url": "https://mcp.priomate.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

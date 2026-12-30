@@ -1,0 +1,11 @@
+{
+  "name": "CockroachDB Docs",
+  "description": "Search the docs of CockroachDB, an SQL database spread over many machines.",
+  "publisher": "Cockroach Labs",
+  "website": "https://cockroachlabs.com/",
+  "url": "https://docs.cockroachlabs.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Inflearn",
+  "description": "Find courses on programming, data, design and marketing on Inflearn, a learning site from Korea.",
+  "publisher": "Inflearn",
+  "website": "https://inflearn.com/",
+  "url": "https://mcp.inflearn.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

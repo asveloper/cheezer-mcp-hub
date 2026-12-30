@@ -1,0 +1,11 @@
+{
+  "name": "HumanCalls",
+  "description": "A real person phones a US or Canadian business for you and reports back what was said.",
+  "publisher": "Hire-Overseas",
+  "website": "https://humancalls.ai/",
+  "repository": "https://github.com/Hire-Overseas/humancalls-mcp",
+  "url": "https://humancalls.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Purchasely",
+  "description": "Purchasely SDK integration assistant — guides implementation, reviews code, and debugs issues across iOS, Android, React Native, Flutter, and Cordova.",
+  "publisher": "Purchasely",
+  "repository": "https://github.com/Purchasely/Purchasely-AI-Plugin",
+  "url": "https://mcp.purchasely.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

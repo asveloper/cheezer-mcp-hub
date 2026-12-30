@@ -1,0 +1,11 @@
+{
+  "name": "stub",
+  "description": "Manage invoices, bank transactions, payroll and taxes of a South African business in stub.",
+  "publisher": "stub",
+  "website": "https://stub.africa/",
+  "url": "https://api.stub.africa/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "HR, human resources"
+}

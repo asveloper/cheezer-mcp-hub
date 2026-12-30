@@ -1,0 +1,10 @@
+{
+  "name": "LaraBug",
+  "description": "See the errors, slow queries and failed jobs of your Laravel apps in LaraBug.",
+  "publisher": "LaraBug",
+  "website": "https://larabug.com/",
+  "url": "https://www.larabug.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

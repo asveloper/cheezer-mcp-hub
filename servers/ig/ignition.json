@@ -1,0 +1,11 @@
+{
+  "name": "Ignition",
+  "description": "Look up the clients, proposals and bills of your firm in Ignition.",
+  "publisher": "Ignition",
+  "website": "https://ignitionapp.com/",
+  "url": "https://mcp.ignitionapp.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

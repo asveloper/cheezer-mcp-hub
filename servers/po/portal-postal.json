@@ -1,0 +1,10 @@
+{
+  "name": "Portal Postal",
+  "description": "Follow parcels, bills and prices of a franchise post office in Brazil in Portal Postal. It only reads.",
+  "publisher": "Portal Postal",
+  "website": "https://portalpostal.com.br/",
+  "url": "https://mcp.portalpostal.com.br/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "HivePublish",
+  "description": "Automate answers to direct messages and publish posts to nine networks.",
+  "publisher": "Jebobbes",
+  "website": "https://hivepublish.com/developers",
+  "repository": "https://github.com/Jebobbes/hive-mcp",
+  "url": "https://hivepublish.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

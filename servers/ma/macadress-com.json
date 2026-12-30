@@ -1,0 +1,23 @@
+{
+  "name": "macadress.com",
+  "description": "Find out from its MAC address who made a network device, with macadress.com.",
+  "publisher": "macadress.com",
+  "website": "https://macadress.com/",
+  "repository": "https://github.com/samymassoud/macadress",
+  "url": "https://mcp.macadress.com/mcp",
+  "category": "development",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "macadress.com API key",
+      "hint": "In your macadress.com account.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "macadress. MAC address and OUI vendor lookup over Model Context Protocol."
+}

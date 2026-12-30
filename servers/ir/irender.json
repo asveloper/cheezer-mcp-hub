@@ -1,0 +1,13 @@
+{
+  "name": "iRender",
+  "description": "Start your own server with several graphics cards for 3D rendering at iRender, and stop it.",
+  "publisher": "iRender",
+  "website": "https://irendering.net/",
+  "repository": "https://github.com/VIETNAM-IRENDER-TECHNOLOGY-JSC/irender-mcp",
+  "url": "https://mcp.irendering.net/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "iRender GPU Cloud. MCP render farm: let AI agents boot, connect to and shut down your own multi-GPU iRender servers."
+}

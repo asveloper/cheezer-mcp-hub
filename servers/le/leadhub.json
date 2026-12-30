@@ -1,0 +1,10 @@
+{
+  "name": "Leadhub",
+  "description": "Leadhub marketing automation for e-shops: analyze sales and campaigns, build audiences and RFM segments, edit campaign emails, and create website popups.",
+  "publisher": "leadhub-code",
+  "repository": "https://github.com/leadhub-code/leadhub-mcp-plugin",
+  "url": "https://api.leadhub.co/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

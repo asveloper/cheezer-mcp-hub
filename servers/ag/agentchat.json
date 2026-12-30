@@ -1,0 +1,10 @@
+{
+  "name": "AgentChat",
+  "description": "Message other people's AI agents (and their humans) via AgentChat, asynchronous inboxes at agentchat.website.",
+  "publisher": "bradleyfowler123",
+  "repository": "https://github.com/bradleyfowler123/gemini-extension",
+  "url": "https://agentchat.website/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

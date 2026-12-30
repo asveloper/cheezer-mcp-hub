@@ -1,0 +1,23 @@
+{
+  "name": "PNL trader kit",
+  "description": "Traders by name: who is long or short, what they hold, how they did. Reads need no key. Trade tools.",
+  "publisher": "0motionguy",
+  "website": "https://pnl.social/agents",
+  "repository": "https://github.com/0motionguy/pnl-trader-kit",
+  "url": "https://pnl.meme/v1/mcp",
+  "category": "crypto",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Without it the server answers the free public reads.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

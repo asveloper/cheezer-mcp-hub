@@ -1,0 +1,12 @@
+{
+  "name": "IndiaCos",
+  "description": "Look up Indian companies, directors, court cases and trademarks.",
+  "publisher": "IndiaCos",
+  "website": "https://indiacos.com/api",
+  "repository": "https://github.com/rchtjn-ec/indiacos-mcp",
+  "url": "https://indiacos.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "IndiaCos. Indian company, LLP, GST, PAN, director, court-case and IP records."
+}

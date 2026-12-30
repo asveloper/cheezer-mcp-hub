@@ -1,0 +1,22 @@
+{
+  "name": "AI Video GT",
+  "description": "Make AI videos and images with your AI Video GT credits, check prices and find free video tools.",
+  "publisher": "ismailgalaxys25-del",
+  "website": "https://aivideogt.com/",
+  "repository": "https://github.com/ismailgalaxys25-del/aivideogt-mcp",
+  "url": "https://aivideogt.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "aivideogt_api_key",
+      "label": "Aivideogt API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

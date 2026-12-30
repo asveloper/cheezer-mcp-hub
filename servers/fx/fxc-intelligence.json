@@ -1,0 +1,11 @@
+{
+  "name": "FXC Intelligence",
+  "description": "Look up data on payments and money transfers between countries from FXC Intelligence.",
+  "publisher": "FXC Intelligence",
+  "website": "https://fxcintel.com/",
+  "url": "https://mcp.fxcintel.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

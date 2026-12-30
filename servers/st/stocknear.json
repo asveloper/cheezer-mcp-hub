@@ -1,0 +1,11 @@
+{
+  "name": "Stocknear",
+  "description": "Look up stock prices, company figures and analyst ratings on Stocknear.",
+  "publisher": "Stocknear",
+  "website": "https://stocknear.com/",
+  "url": "https://mcp.stocknear.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

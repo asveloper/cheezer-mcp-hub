@@ -1,0 +1,11 @@
+{
+  "name": "AgentStack (agentstack.tech)",
+  "description": "Use a hosted backend with storage, sign-in, payments and hundreds of other actions.",
+  "publisher": "agentstacktech",
+  "website": "https://agentstack.tech/",
+  "repository": "https://github.com/agentstacktech/agentstack-gemini-extension",
+  "url": "https://agentstack.tech/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

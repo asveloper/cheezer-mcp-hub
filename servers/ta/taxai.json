@@ -1,0 +1,11 @@
+{
+  "name": "TaxAI",
+  "description": "Calculate UAE VAT, check VAT registration thresholds and estimate corporate tax with TaxAI.",
+  "publisher": "marsolab",
+  "repository": "https://github.com/marsolab/taxai-mcp",
+  "url": "https://mcp.taxai.tech/calculators",
+  "category": "finance",
+  "signIn": ["none"],
+  "stars": 0,
+  "includeTools": ["compute_vat_return", "assess_vat_registration", "estimate_corporate_tax"]
+}

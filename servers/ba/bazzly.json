@@ -1,0 +1,11 @@
+{
+  "name": "Bazzly",
+  "description": "Find Reddit threads asking for a product like yours, draft replies in your voice and track leads.",
+  "publisher": "tmakersas",
+  "website": "https://www.bazzly.ai/",
+  "repository": "https://github.com/tmakersas/bazzly-plugin",
+  "url": "https://api.bazzly.ai/mcp/connect",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

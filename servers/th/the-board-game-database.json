@@ -1,0 +1,11 @@
+{
+  "name": "The Board Game Database",
+  "description": "Look up board games: rules, number of players, playing time, designers and awards.",
+  "publisher": "The Board Game Database",
+  "website": "https://theboardgamedb.com/",
+  "url": "https://mcp.theboardgamedb.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "The Board Game Database. Look up tens of thousands of board games: players, play time, designers, awards and rules."
+}

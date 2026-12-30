@@ -1,0 +1,12 @@
+{
+  "name": "ShipBob",
+  "description": "Look up orders, stock and shipments that ShipBob handles for your shop.",
+  "publisher": "ShipBob",
+  "website": "https://www.shipbob.com/",
+  "url": "https://api.shipbob.com/developer-api/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "e-commerce, ecommerce, online store"
+}

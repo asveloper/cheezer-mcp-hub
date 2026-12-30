@@ -1,0 +1,22 @@
+{
+  "name": "Sembly EU",
+  "description": "Look up your meetings and their tasks in Sembly, for accounts kept in the EU. It only reads.",
+  "publisher": "Sembly AI",
+  "website": "https://sembly.ai/",
+  "url": "https://mcp-eu.sembly.ai/mcp",
+  "category": "productivity",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Sembly MCP token",
+      "hint": "In your Sembly settings at webapp-eu.sembly.ai, on a Pro, Max or Enterprise plan. An admin has to allow MCP first under Settings, Notes, Automations.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

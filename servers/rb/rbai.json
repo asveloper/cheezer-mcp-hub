@@ -1,0 +1,280 @@
+{
+  "name": "RBAi",
+  "description": "Work with RBAi, a research assistant for the life sciences: projects, reviews, sources and figures.",
+  "publisher": "Dream Lab Innovations",
+  "repository": "https://github.com/Insightwithhari/rbai-cli",
+  "category": "science",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "rbai_api_key",
+      "label": "RBAi API key",
+      "hint": "In RBAi, under Settings, API keys.",
+      "secret": true,
+      "in": "env",
+      "variable": "RBAI_API_KEY"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "rbai-cli",
+      "version": "1.7.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "rbai",
+    "args": ["mcp", "serve"],
+    "env": {},
+    "lives": false,
+    "bytes": 2592768
+  },
+  "tools": [
+    {
+      "name": "rbai_specialist_list",
+      "title": "rbai specialist list",
+      "description": "The background agents of an RBAi chat: each one's state, credits used of its budget, latest note and any open question or request for more.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_specialist_show",
+      "title": "rbai specialist show",
+      "description": "One RBAi background agent with its task, notes, open question or request for more, and its report.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_project_list",
+      "title": "rbai project list",
+      "description": "List the user's RBAi research projects (id, title, status, chat and source counts).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_project_show",
+      "title": "rbai project show",
+      "description": "One RBAi project with its instructions and its 20 most recent chats.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_project_create",
+      "title": "rbai project create",
+      "description": "Create an RBAi research project. Returns the project with its id."
+    },
+    {
+      "name": "rbai_project_update",
+      "title": "rbai project update",
+      "description": "Change an RBAi project's title, description, instructions or status (draft, active, archived)."
+    },
+    {
+      "name": "rbai_review_list",
+      "title": "rbai review list",
+      "description": "List the user's RBAi literature reviews (running first, then finished), with status, paper count and query.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_review_show",
+      "title": "rbai review show",
+      "description": "One RBAi literature review: status, query, papers analysed, and (when finished) the full review text in result.finalData.literatureReview.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_review_create",
+      "title": "rbai review create",
+      "description": "Start an RBAi literature review for a research question (uses credits; takes minutes; level low, medium, high or max). Returns the review id; check it with rbai_review_show."
+    },
+    {
+      "name": "rbai_review_cancel",
+      "title": "rbai review cancel",
+      "description": "Stop a running RBAi literature review."
+    },
+    {
+      "name": "rbai_session_list",
+      "title": "rbai session list",
+      "description": "List the user's RBAi chat sessions (id, title, message count, last message), newest first.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_session_show",
+      "title": "rbai session show",
+      "description": "One RBAi chat session with all its messages (author, rawContent, parts).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_source_list",
+      "title": "rbai source list",
+      "description": "List an RBAi project's sources (files, papers, web pages, text) with their numbers and status.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_source_show",
+      "title": "rbai source show",
+      "description": "One source of an RBAi project, including its extracted text (content).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_source_add",
+      "title": "rbai source add",
+      "description": "Add a source to an RBAi project: a paper identifier (DOI, PMID, arXiv), a web page URL, or text."
+    },
+    {
+      "name": "rbai_studio_list",
+      "title": "rbai studio list",
+      "description": "List the Studio outputs of an RBAi project (kind, title, status).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_studio_show",
+      "title": "rbai studio show",
+      "description": "One Studio output of an RBAi project, with its content.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_studio_create",
+      "title": "rbai studio create",
+      "description": "Start a Studio output (e.g. a brief or an evidence table) from an RBAi project's sources (uses credits)."
+    },
+    {
+      "name": "rbai_slides_list",
+      "title": "rbai slides list",
+      "description": "The user's RBAi presentations (Slides), with their version and the AI's state.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_file_list",
+      "title": "rbai file list",
+      "description": "The RBAi account's storage use: plan quota, bytes used, and the 50 largest chats, library PDFs and projects.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_library_list",
+      "title": "rbai library list",
+      "description": "List the PDFs in the user's RBAi literature library (id, title, size).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_job_list",
+      "title": "rbai job list",
+      "description": "List the user's RBAi jobs (tool, status, times, error), newest first.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_job_show",
+      "title": "rbai job show",
+      "description": "One RBAi job with its arguments and result.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_job_cancel",
+      "title": "rbai job cancel",
+      "description": "Cancel a running RBAi job."
+    },
+    {
+      "name": "rbai_figure_list",
+      "title": "rbai figure list",
+      "description": "List the user's RBAi figures (graphical abstracts) with status and version, plus the month's allowance.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_figure_show",
+      "title": "rbai figure show",
+      "description": "One RBAi figure with its status and current version (or one version).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_figure_create",
+      "title": "rbai figure create",
+      "description": "Start drawing an RBAi figure (graphical abstract) from a literature review, project or page. Returns the figure; poll rbai_figure_show until status is ready."
+    },
+    {
+      "name": "rbai_manuscript_list",
+      "title": "rbai manuscript list",
+      "description": "List the user's RBAi Report Writer pages (manuscripts), owned and shared.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_manuscript_show",
+      "title": "rbai manuscript show",
+      "description": "One RBAi Report Writer page; with doc=true its document (ProseMirror JSON).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_manuscript_append",
+      "title": "rbai manuscript append",
+      "description": "Append Markdown to the end of an RBAi Report Writer page the user can edit."
+    },
+    {
+      "name": "rbai_coauthor_ask",
+      "title": "rbai coauthor ask",
+      "description": "Ask the RBAi co-author to write in a Report Writer page (uses credits; mode auto, edit or suggest). Returns the task; poll rbai_coauthor_show."
+    },
+    {
+      "name": "rbai_coauthor_show",
+      "title": "rbai coauthor show",
+      "description": "One RBAi co-author task: status (queued, running, completed, failed, cancelled), prompt, the co-author's reply or the error.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_galaxy_jobs",
+      "title": "rbai galaxy jobs",
+      "description": "Galaxy jobs RBAi tracks for the user (on any of their Galaxy servers), with their states.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_researcher_search",
+      "title": "rbai researcher search",
+      "description": "Find researchers (with their institutions and works) who work on a topic.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_skill_list",
+      "title": "rbai skill list",
+      "description": "List the skills (expert procedures) the RBAi assistant can use; mine=true for the user's own.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_tool_search",
+      "title": "rbai tool search",
+      "description": "Search the RBAi tool catalogue (biomedical databases and analyses) for tools relevant to a task. Use before rbai_tool_run.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_tool_run",
+      "title": "rbai tool run",
+      "description": "Run one RBAi tool (find it with rbai_tool_search) with a JSON object of arguments; returns its result."
+    },
+    {
+      "name": "rbai_model_list",
+      "title": "rbai model list",
+      "description": "The model the user's RBAi work runs on, the models their plan may choose, and the model of each part of the app.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_whoami",
+      "title": "rbai auth status",
+      "description": "The signed-in RBAi account: email, name, plan tier, profile and API URL.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_usage",
+      "title": "rbai usage show",
+      "description": "The RBAi account's plan, credits used and left (charges are each run's model cost), Code sandbox time and lab seat.",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_notifications",
+      "title": "rbai notification list",
+      "description": "The RBAi account's notifications (finished jobs, shares, messages).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_memory_files",
+      "title": "rbai memory files",
+      "description": "The files of the user's RBAi memory folder (/memories: profile.md, notes.md, background agents' reports), or of a project's (/project).",
+      "readOnly": true
+    },
+    {
+      "name": "rbai_agent_chat",
+      "title": "Ask RBAi",
+      "description": "Ask the RBAi assistant (the same agent as the web app's chat, with its biomedical tools, skills and the user's memory). The conversation is stored in the user's account: the result has session_id and…"
+    }
+  ]
+}

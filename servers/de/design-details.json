@@ -1,0 +1,23 @@
+{
+  "name": "Design Details",
+  "description": "Look at sections of real websites with their fonts and colors to get ideas for yours.",
+  "publisher": "Design Details",
+  "website": "https://designdetails.io/",
+  "url": "https://designdetails.io/api/mcp",
+  "category": "design",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Design Details API key",
+      "hint": "Your free Design Details key, from designdetails.io/account, sent as a token.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Design Details. Real website designs for AI tools: search sections, see crops, read measured CSS. Free key needed."
+}

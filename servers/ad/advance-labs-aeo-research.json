@@ -1,0 +1,11 @@
+{
+  "name": "Advance Labs AEO Research",
+  "description": "Run free audits of how AI answers cite a website, and check its backlinks. No sign-in.",
+  "publisher": "Advance-Labs",
+  "website": "https://aeo.advancelabs.dev/",
+  "repository": "https://github.com/Advance-Labs/aeo-toolkit",
+  "url": "https://aeo.advancelabs.dev/api/mcp/research/mcp",
+  "category": "marketing",
+  "signIn": ["none"],
+  "stars": 14
+}

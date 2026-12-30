@@ -1,0 +1,35 @@
+{
+  "name": "Linked API",
+  "description": "Write messages, invite people and read profiles on LinkedIn through your Linked API account.",
+  "publisher": "Linked API",
+  "website": "https://linkedapi.io/",
+  "repository": "https://github.com/Linked-API/linkedapi-mcp",
+  "url": "https://mcp.linkedapi.io/mcp",
+  "category": "sales",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "linked-api-token",
+      "hint": "Linked API access token from app.linkedapi.io.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "linked-api-token",
+      "template": "{value}"
+    },
+    {
+      "id": "key1",
+      "label": "identification-token",
+      "hint": "Identification token for the LinkedIn account from app.linkedapi.io.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "identification-token",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Linked API. Manage LinkedIn messages, connections, posts, and profile data through Linked API."
+}

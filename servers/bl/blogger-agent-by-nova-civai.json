@@ -1,0 +1,11 @@
+{
+  "name": "Blogger Agent by Nova (CIVAI)",
+  "description": "Write and manage posts on Google Blogger.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/blogger-agent",
+  "repository": "https://github.com/civai-technologies/blogger-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/blogger-agent",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

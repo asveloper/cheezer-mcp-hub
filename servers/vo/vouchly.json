@@ -1,0 +1,46 @@
+{
+  "name": "Vouchly",
+  "description": "Let agents ask before they spend: limits, allowed suppliers, approvals and draft invoices in Moneybird.",
+  "publisher": "Vouchly",
+  "repository": "https://github.com/vexel-one/vouchly-mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "vouchly_api_key",
+      "label": "Vouchly API key",
+      "hint": "In Vouchly, in your account. It starts with vch_live_.",
+      "secret": true,
+      "in": "env",
+      "variable": "VOUCHLY_API_KEY"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@vouchly/mcp-server",
+      "version": "0.1.2",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "vouchly-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 25288704
+  },
+  "tools": [
+    {
+      "name": "request_purchase_mandate",
+      "description": "Submit a pre-purchase mandate request to Vouchly before placing an order. Returns APPROVED (with a PO number), PENDING_APPROVAL (human approval triggered — pause and poll check_mandate_status), or…"
+    },
+    {
+      "name": "check_mandate_status",
+      "description": "Poll the current status of a previously submitted Vouchly purchase mandate (e.g. to check whether a PENDING_APPROVAL order has been approved or rejected by a human)."
+    },
+    {
+      "name": "get_spend_policy",
+      "description": "Inspect the active Vouchly spending policy, approved supplier whitelist, auto-approve threshold, remaining monthly budget, and plan quota before requesting a purchase."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AISMOND Exposure Management",
+  "description": "OSINT app vetting, CISA KEV advisories, and active port scans.",
+  "publisher": "aismond-security",
+  "website": "https://www.aismond.com/",
+  "repository": "https://github.com/aismond-security/aismond-mcp",
+  "url": "https://api.aismond.com/api/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

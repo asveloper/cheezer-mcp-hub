@@ -1,0 +1,13 @@
+{
+  "name": "Nomad Stays",
+  "description": "Find and book places for longer stays where you can work online, all over the world.",
+  "publisher": "Nomad Stays",
+  "website": "https://mcp.nomadstays.com/",
+  "repository": "https://github.com/nomadstays/nomadstays-mcp-server",
+  "url": "https://mcp.nomadstays.com/mcp",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Nomad Stays. Search remote-work accommodations worldwide; Trusted Stay Partners can manage their own listings."
+}

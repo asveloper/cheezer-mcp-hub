@@ -1,0 +1,11 @@
+{
+  "name": "Economatica",
+  "description": "Look up 40 years of figures on companies and markets in Economatica, from Brazil.",
+  "publisher": "Economatica",
+  "website": "https://economatica.com/",
+  "url": "https://mcp.economatica.com/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

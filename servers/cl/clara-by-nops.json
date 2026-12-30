@@ -1,0 +1,11 @@
+{
+  "name": "Clara by nOps",
+  "description": "FinOps assistant: query AWS, GCP and Azure cost, commitments, budgets and reports.",
+  "publisher": "nops-io",
+  "website": "https://www.nops.io/",
+  "repository": "https://github.com/nops-io/clara-mcp",
+  "url": "https://mcp.nops.io",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 2
+}

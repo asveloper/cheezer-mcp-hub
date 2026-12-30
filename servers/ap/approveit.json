@@ -1,0 +1,12 @@
+{
+  "name": "Approveit",
+  "description": "Ask for a go-ahead in Approveit, say yes or no to others and see what is still open.",
+  "publisher": "Approveit",
+  "website": "https://approveit.today/",
+  "url": "https://api.approveit.today/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Approveit. Build approval workflows, submit requests, approve or reject, and analyze approval activity."
+}

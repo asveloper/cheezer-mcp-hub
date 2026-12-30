@@ -1,0 +1,11 @@
+{
+  "name": "PitchBook",
+  "description": "Look up private companies, deals, investors and funds in PitchBook.",
+  "publisher": "PitchBook",
+  "website": "https://www.pitchbook.com/",
+  "url": "https://premium.mcp.pitchbook.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

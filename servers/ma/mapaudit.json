@@ -1,0 +1,10 @@
+{
+  "name": "MapAudit",
+  "description": "Check the Google Maps profile of a local business and compare it with its competitors.",
+  "publisher": "MapAudit",
+  "website": "https://mapaudit.io/",
+  "url": "https://mapaudit.io/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

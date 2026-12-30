@@ -1,0 +1,12 @@
+{
+  "name": "TrialBase DB",
+  "description": "Search clinical trials from five registries by illness, sponsor or status.",
+  "publisher": "TrialBase DB",
+  "website": "https://trialbase-db.org/",
+  "repository": "https://github.com/vanja-ivancevic/all-db-system",
+  "url": "https://api.trialbase-db.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "TrialBase DB. Clinical trials across multiple registries with identifiers and source links.. medicine, healthcare"
+}

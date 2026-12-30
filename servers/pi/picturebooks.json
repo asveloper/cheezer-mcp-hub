@@ -1,0 +1,11 @@
+{
+  "name": "PictureBooks",
+  "description": "Create and read private AI-illustrated storybooks with your PictureBooks account and credits.",
+  "publisher": "wgan",
+  "website": "https://picturebooks.io/developers",
+  "repository": "https://github.com/wgan/picturebooks-gemini",
+  "url": "https://picturebooks.io/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

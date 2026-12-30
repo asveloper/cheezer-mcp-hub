@@ -1,0 +1,10 @@
+{
+  "name": "Prelude",
+  "description": "Look into the phone checks and sign-ups of your app in Prelude.",
+  "publisher": "Prelude",
+  "website": "https://prelude.dev/",
+  "url": "https://mcp.prelude.dev/v1/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

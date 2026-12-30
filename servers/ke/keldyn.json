@@ -1,0 +1,11 @@
+{
+  "name": "Keldyn",
+  "description": "Check changes to your code against rules such as SOC 2 and ISO 27001 with Keldyn.",
+  "publisher": "Keldyn",
+  "website": "https://keldyn.ai/",
+  "url": "https://mcp.keldyn.ai/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "KeldynAI. An MCP server that provides agents access to the KeldynAI platform"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Mixpeek",
+  "description": "Search your own video, images, audio and documents indexed in Mixpeek, and get matching moments back with timestamps and source links. Read only; sign in with your Mixpeek account over OAuth.",
+  "publisher": "Mixpeek",
+  "repository": "https://github.com/mixpeek/mcp-server",
+  "url": "https://mcp.mixpeek.com/app/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 1
+}

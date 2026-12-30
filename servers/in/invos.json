@@ -1,0 +1,22 @@
+{
+  "name": "invos",
+  "description": "Look up your Taiwanese e-invoices in invos: spending, items and lottery wins. It only reads.",
+  "publisher": "invos",
+  "website": "https://invos.com.tw/ai-invoice/",
+  "repository": "https://github.com/mdata-group/invoice-mcp",
+  "url": "https://mdata-mcp.invos.com.tw/invoice/mcp",
+  "category": "finance",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "invos API key",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "發票存摺 MCP（invos MCP）. 用 AI 唯讀查詢你已歸戶的台灣電子發票，包括消費金額、品項與中獎狀態。需要發票存摺 App 帳號及金鑰。"
+}

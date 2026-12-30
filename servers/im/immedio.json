@@ -1,0 +1,11 @@
+{
+  "name": "immedio",
+  "description": "Turn visitors of your website into sales meetings with immedio, a service from Japan.",
+  "publisher": "immedio",
+  "website": "https://immedio.io/",
+  "url": "https://mcp.immedio.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

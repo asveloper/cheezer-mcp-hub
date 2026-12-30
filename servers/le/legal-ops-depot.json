@@ -1,0 +1,11 @@
+{
+  "name": "Legal Ops Depot",
+  "description": "U.S. law library for AI: court decisions, statutes, court rules and citation checks. Read-only.",
+  "publisher": "Legal Ops Depot",
+  "website": "https://www.legalopsdepot.com/",
+  "repository": "https://github.com/legalopsdepot/legal-ops-depot",
+  "url": "https://mcp.legalopsdepot.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

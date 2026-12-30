@@ -1,0 +1,11 @@
+{
+  "name": "SearchApi",
+  "description": "SearchApi: live search results as data from 100+ engines (Google, Bing, Maps, Shopping, Flights, News, YouTube, AI answers, ad libraries), the HTML of any public web page, and help moving code from other SERP APIs.",
+  "publisher": "SearchApi",
+  "repository": "https://github.com/SearchApi/Agent-skills",
+  "url": "https://www.searchapi.io/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "aliases": ["searchapi"],
+  "stars": 9
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Car Image API",
+  "description": "Make studio pictures and 3D models of any real car by make, model and year.",
+  "publisher": "Car Image API",
+  "website": "https://carimage.dev/",
+  "url": "https://carimage.dev/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Car Image API. Studio-quality images and 3D models of any real car, 1990-2027, by make, model, year or VIN."
+}

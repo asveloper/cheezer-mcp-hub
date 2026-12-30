@@ -1,0 +1,12 @@
+{
+  "name": "Domain Search King",
+  "description": "Find .com names that are still free, by words or by a pattern.",
+  "publisher": "Domain Search King",
+  "website": "https://domainsearchking.com/",
+  "repository": "https://github.com/johnsmalls22-rgb/domain-search-king-mcp",
+  "url": "https://domainsearchking.com/api/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Domain search MCP: .com names verified available live via Verisign RDAP - not AI guess lists"
+}

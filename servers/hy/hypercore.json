@@ -1,0 +1,10 @@
+{
+  "name": "Hypercore",
+  "description": "Look after the loans of your private credit fund in Hypercore.",
+  "publisher": "Hypercore",
+  "website": "https://hypercore.ai/",
+  "url": "https://mcp.hypercore.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

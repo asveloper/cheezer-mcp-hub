@@ -1,0 +1,10 @@
+{
+  "name": "Postal",
+  "description": "Sort your tracks, stems and playlists and share them safely in Postal.",
+  "publisher": "Postal",
+  "website": "https://postal.music/",
+  "url": "https://mcp.postal.music/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Creatify",
+  "description": "Turn a product link or an idea into a finished video ad with Creatify.",
+  "publisher": "Creatify",
+  "website": "https://creatify.ai/",
+  "repository": "https://github.com/creatify-ai/creatify-ad-agent-skill",
+  "url": "https://api.creatify.ai/ad_agent/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Turn a prompt, product link, or reference ad into a finished video ad via Creatify's Ad Agent."
+}

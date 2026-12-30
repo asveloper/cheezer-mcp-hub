@@ -1,0 +1,11 @@
+{
+  "name": "Glue",
+  "description": "Read and write in the chats of your team in Glue.",
+  "publisher": "Glue",
+  "website": "https://glue.ai/",
+  "url": "https://mcp.glue.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

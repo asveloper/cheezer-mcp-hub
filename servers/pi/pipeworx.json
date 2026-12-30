@@ -1,0 +1,11 @@
+{
+  "name": "Pipeworx",
+  "description": "Live data gateway for AI — 3,300+ tools across 750+ sources, with citations.",
+  "publisher": "Pipeworx",
+  "website": "https://pipeworx.io/",
+  "repository": "https://github.com/pipeworx-io/gemini-cli-extension",
+  "url": "https://gateway.pipeworx.io/pipeworx-catalog/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

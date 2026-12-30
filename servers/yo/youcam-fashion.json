@@ -1,0 +1,23 @@
+{
+  "name": "YouCam Fashion",
+  "description": "Try on clothes, jewelry and watches in photos with YouCam.",
+  "publisher": "Perfect Corp",
+  "website": "https://yce.perfectcorp.com/ai-api",
+  "url": "https://mcp-api-01.makeupar.com/mcp/fashion",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "YouCam Fashion API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "YouCam for Fashion & Retail. Provides YouCam API for virtual try-on of clothing, jewelry, and watches."
+}

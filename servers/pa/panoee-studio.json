@@ -1,0 +1,12 @@
+{
+  "name": "Panoee Studio",
+  "description": "Create, edit and publish 360-degree virtual tours in Panoee.",
+  "publisher": "Panoee",
+  "website": "https://panoee.com/",
+  "url": "https://studio-api.panoee.com/api/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Panoee Studio. Create, edit, check and publish 360° virtual tours in Panoee from an AI assistant."
+}

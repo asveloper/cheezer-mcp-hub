@@ -1,0 +1,10 @@
+{
+  "name": "TEIA",
+  "description": "See the leads and sales of your car dealership in TEIA, made for Brazil. It only reads.",
+  "publisher": "TEIA",
+  "website": "https://teiacrm.com.br/",
+  "url": "https://mcp.teiacrm.com.br/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

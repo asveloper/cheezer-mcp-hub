@@ -1,0 +1,23 @@
+{
+  "name": "OneSchema",
+  "description": "Work with your file imports and data checks in OneSchema.",
+  "publisher": "OneSchema",
+  "website": "https://www.oneschema.co/",
+  "url": "https://api.oneschema.co/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "OneSchema API key",
+      "hint": "Your OneSchema API key.",
+      "secret": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "OneSchema MCP Server. MCP server that lets AI assistants use all OneSchema features exposed via the public API."
+}

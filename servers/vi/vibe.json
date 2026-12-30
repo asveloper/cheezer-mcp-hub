@@ -1,0 +1,11 @@
+{
+  "name": "Vibe",
+  "description": "Search transcripts, summaries and action items from your Vibe meeting devices.",
+  "publisher": "Vibe",
+  "website": "https://vibe.us/",
+  "url": "https://mcp.vibe.us/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

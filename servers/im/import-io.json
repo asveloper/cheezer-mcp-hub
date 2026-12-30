@@ -1,0 +1,11 @@
+{
+  "name": "Import.io",
+  "description": "Get the data of web pages as tables with your Import.io account.",
+  "publisher": "Import.io",
+  "website": "https://import.io/",
+  "url": "https://mcp.import.io/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

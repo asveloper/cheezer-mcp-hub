@@ -1,0 +1,11 @@
+{
+  "name": "SummitScribe",
+  "description": "Read your SummitScribe meeting notes, transcripts and action items. Read-only.",
+  "publisher": "timmyk31",
+  "website": "https://summitscribe.app/developers/agents",
+  "repository": "https://github.com/timmyk31/summitscribe-agents",
+  "url": "https://summitscribe.app/api/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "stars": 0
+}

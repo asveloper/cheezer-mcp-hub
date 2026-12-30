@@ -1,0 +1,11 @@
+{
+  "name": "Stack Internal EU",
+  "description": "Search your company's own questions and answers in Stack Internal, for accounts in the EU.",
+  "publisher": "Stack Overflow",
+  "website": "https://stackoverflow.co/internal/",
+  "url": "https://mcp.eu.stackinternal.com",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5
+}

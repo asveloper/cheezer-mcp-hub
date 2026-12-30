@@ -1,0 +1,10 @@
+{
+  "name": "MRI Vault",
+  "description": "Look after the homes, contacts and sales of your estate agency in Australia in MRI Vault (VaultRE).",
+  "publisher": "MRI Software",
+  "website": "https://vaultre.com.au/",
+  "url": "https://mcp.vaultre.com.au/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

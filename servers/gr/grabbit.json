@@ -1,0 +1,12 @@
+{
+  "name": "Grabbit",
+  "description": "Find people on Reddit who look for what you sell and keep track of them in Grabbit.",
+  "publisher": "Grabbit",
+  "website": "https://www.grabbit.sh/",
+  "repository": "https://github.com/grabbit-sh/grabbit-mcp",
+  "url": "https://mcp.grabbit.sh/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Grabbit MCP. Find high-intent Reddit conversations and manage lead workflows from MCP-compatible AI agents."
+}

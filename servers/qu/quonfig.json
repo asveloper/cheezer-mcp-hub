@@ -1,0 +1,10 @@
+{
+  "name": "Quonfig",
+  "description": "Switch features of your software on and off and change its settings in Quonfig.",
+  "publisher": "Quonfig",
+  "website": "https://quonfig.com/",
+  "url": "https://mcp.quonfig.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

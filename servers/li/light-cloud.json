@@ -1,0 +1,13 @@
+{
+  "name": "Light Cloud",
+  "description": "Bring a web app, an API or a database online with Light Cloud and keep it running.",
+  "publisher": "Light Cloud",
+  "website": "https://light-cloud.com/",
+  "repository": "https://github.com/light-cloud-com/mcp-server",
+  "url": "https://mcp.light-cloud.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Deploy and run web apps, APIs and databases on Light Cloud from your AI agent."
+}

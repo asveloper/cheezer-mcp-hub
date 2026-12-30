@@ -1,0 +1,10 @@
+{
+  "name": "Mat3ra",
+  "description": "Design materials, run simulations of them and look up the results in Mat3ra.",
+  "publisher": "Mat3ra",
+  "website": "https://mat3ra.com/",
+  "url": "https://mcp.mat3ra.com/mcp",
+  "category": "science",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Stankoff",
+  "description": "Find and compare machine tools with prices in the Russian Stankoff catalog.",
+  "publisher": "Stankoff",
+  "website": "https://www.stankoff.ru/",
+  "url": "https://www.stankoff.ru/api/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Stankoff Machine Tool Catalog. Find and compare machine tools. Read public prices, verified availability, reviews and Q&A."
+}

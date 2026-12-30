@@ -1,0 +1,12 @@
+{
+  "name": "Boniforce",
+  "description": "Check how likely companies in Germany are to pay their bills in Boniforce.",
+  "publisher": "Boniforce",
+  "website": "https://www.boniforce.de/",
+  "repository": "https://github.com/Boniforce/boniforce-mcp",
+  "url": "https://mcp.boniforce.de/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Boniforce Credit Check. Get German company credit reports with a Boniscore calculated by Boniforce using a fixed formula."
+}

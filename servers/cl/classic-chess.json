@@ -1,0 +1,11 @@
+{
+  "name": "Classic Chess",
+  "description": "Search historic chess games, annotated books, lives of players and opening statistics.",
+  "publisher": "Classic Chess",
+  "website": "https://classicchess.com/",
+  "url": "https://classicchess.com/mcp/",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Classic Chess. Search historical chess games, annotated books, player biographies, and opening statistics."
+}

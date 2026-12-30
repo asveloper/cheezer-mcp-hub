@@ -1,0 +1,11 @@
+{
+  "name": "G2",
+  "description": "Look up software reviews and see which companies research your product on G2.",
+  "publisher": "G2",
+  "website": "https://g2.com/",
+  "url": "https://mcp.g2.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 6
+}

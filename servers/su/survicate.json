@@ -1,0 +1,11 @@
+{
+  "name": "Survicate",
+  "description": "Read and compare the answers to your customer surveys in Survicate.",
+  "publisher": "Survicate",
+  "website": "https://survicate.com/",
+  "url": "https://mcp.survicate.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

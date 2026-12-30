@@ -1,0 +1,10 @@
+{
+  "name": "Wooflash",
+  "description": "Work with your flashcards and quizzes in the learning app Wooflash.",
+  "publisher": "Wooclap",
+  "website": "https://wooflash.com/",
+  "url": "https://mcp.wooflash.com/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Scite",
+  "description": "Search scientific papers and see whether later studies support or dispute them.",
+  "publisher": "Scite",
+  "website": "https://scite.ai/",
+  "url": "https://api.scite.ai/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Scite. Ground answers in scientific literature. Search full text, evaluate trust, access full-text articles"
+}

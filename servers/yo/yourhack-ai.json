@@ -1,0 +1,23 @@
+{
+  "name": "yourhack.ai",
+  "description": "List an app, side project or AI tool on yourhack.ai, a free launch directory, straight from your AI.",
+  "publisher": "yourhack.ai",
+  "website": "https://yourhack.ai/",
+  "repository": "https://github.com/yourhack-ai/launch-skill",
+  "url": "https://yourhack.ai/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "yourhack_api_key",
+      "label": "yourhack API key",
+      "hint": "Your yourhack.ai API key, created on yourhack.ai/my. launch_project, project_status and fast_track need it; where_to_launch and the launch skill work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

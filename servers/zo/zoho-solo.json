@@ -1,0 +1,12 @@
+{
+  "name": "Zoho Solo",
+  "description": "Manage contacts, tasks, invoices and expenses of a one-person business in Zoho Solo.",
+  "publisher": "Zoho",
+  "website": "https://www.zoho.com/",
+  "url": "https://solopreneur.zohomcp.com/mcp/message",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7,
+  "searchText": "accounting, bookkeeping"
+}

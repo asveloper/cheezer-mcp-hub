@@ -1,0 +1,11 @@
+{
+  "name": "day3",
+  "description": "Draft, test and send newsletters and the emails of your app with day3.",
+  "publisher": "day3",
+  "website": "https://day3.app/features/api",
+  "url": "https://go.day3.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Day3 Email. Draft, test and send marketing and transactional email from your AI editor. Billed per send."
+}

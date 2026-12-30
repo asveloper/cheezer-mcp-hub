@@ -1,0 +1,10 @@
+{
+  "name": "GitDailies",
+  "description": "See how fast the pull requests of your team move and which ones wait, in GitDailies. It only reads.",
+  "publisher": "GitDailies",
+  "website": "https://gitdailies.com/",
+  "url": "https://mcp.gitdailies.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Overturo AI Gateway",
+  "description": "Check whether you may contact people, with an approval on record.",
+  "publisher": "Overturo",
+  "repository": "https://github.com/overturo/gemini-cli-extension",
+  "url": "https://overturo.com/mcp/v1/agent",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

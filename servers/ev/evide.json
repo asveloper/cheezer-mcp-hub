@@ -1,0 +1,90 @@
+{
+  "name": "EVIDE",
+  "description": "Deposit records of what your agents decided at EVIDE, so that they can serve as evidence later.",
+  "publisher": "EVIDE",
+  "website": "https://certifywebcontent.com/",
+  "repository": "https://github.com/emanuelcelano/evide-mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "evide_api_key",
+      "label": "EVIDE API key",
+      "hint": "At app.certifywebcontent.com, with a subscription. It starts with evd_.",
+      "secret": true,
+      "in": "env",
+      "variable": "EVIDE_API_KEY"
+    },
+    {
+      "id": "evide_dapi_number",
+      "label": "DAPI number",
+      "hint": "The ten digits of your verified identity, from dapi-certification.com.",
+      "secret": true,
+      "in": "env",
+      "variable": "EVIDE_DAPI_NUMBER"
+    },
+    {
+      "id": "evide_owner_id",
+      "label": "Owner ID",
+      "hint": "What you are called in your own system.",
+      "secret": false,
+      "in": "env",
+      "variable": "EVIDE_OWNER_ID"
+    },
+    {
+      "id": "evide_agent_system",
+      "label": "Agent system",
+      "secret": false,
+      "optional": true,
+      "in": "env",
+      "variable": "EVIDE_AGENT_SYSTEM"
+    }
+  ],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "emanuelcelano/evide-mcp",
+      "commit": "16f6d3cedd1dc15c507173f3040eb071c40d9883",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["dist/evide-mcp.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 872448
+  },
+  "tools": [
+    {
+      "name": "evide_intake",
+      "description": "Deposit a finalized AI decision into EVIDE as an independently verifiable evidentiary record. The deposit anchors the accountability of the agent owner (pre-configured via DAPI + API key) at the…"
+    },
+    {
+      "name": "evide_escalate",
+      "description": "Crystallize the current agent state as an independent evidentiary record when entering a high-stakes, contestable, legally ambiguous, semantically unstable, or governance-sensitive condition. Unlike…"
+    },
+    {
+      "name": "evide_owner_info",
+      "description": "Returns the configured owner identity for this EVIDE MCP instance. Shows accountable identity (owner) and execution identity (agent) separately. Does not expose the full API key."
+    },
+    {
+      "name": "evide_intake_esb",
+      "description": "Deposit a finalized decision AND open an Epistemic Stabilization Buffer over it. Same payload as evide_intake, sent to the ESB profile. The closure is anchored immediately, exactly as with a normal…"
+    },
+    {
+      "name": "evide_buffer_observe",
+      "description": "Record an intermediate observation on an open Epistemic Stabilization Buffer. Call this one or more times while the buffer is open, to record how the stabilization is evolving: whether it is settling…"
+    },
+    {
+      "name": "evide_buffer_close",
+      "description": "Close an open Epistemic Stabilization Buffer with a verdict. The verdict states whether the closure stabilized sufficiently to cross the boundary - NOT whether it is true. The server returns the…"
+    },
+    {
+      "name": "evide_check",
+      "description": "Returns verification guidance for a previously deposited EVIDE record. Provides instructions for verifying the intake_hash against the live registry."
+    }
+  ]
+}

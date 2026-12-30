@@ -1,0 +1,11 @@
+{
+  "name": "Callyzer",
+  "description": "See how many calls your sales team makes and how they go, from the call logs in Callyzer.",
+  "publisher": "Callyzer",
+  "website": "https://callyzer.co/",
+  "url": "https://mcp.callyzer.co/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

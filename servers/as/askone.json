@@ -1,0 +1,12 @@
+{
+  "name": "AskOne",
+  "description": "Run live polls, votes, quizzes and question rounds with an audience in AskOne.",
+  "publisher": "AskOne",
+  "website": "https://askone.org/",
+  "url": "https://askone.org/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "aliases": ["askone"],
+  "reviewed": true,
+  "searchText": "AskOne. Run AskOne live Q&A and polls with free AI moderation: start rooms, launch polls, draft a FAQ."
+}

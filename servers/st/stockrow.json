@@ -1,0 +1,12 @@
+{
+  "name": "stockrow",
+  "description": "Look up financial statements, screens and insider trades of U.S. listed companies.",
+  "publisher": "stockrow",
+  "website": "https://stockrow.com/",
+  "url": "https://stockrow.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "stockrow. Financial statements, metrics, screens and insider trades for US-listed companies."
+}

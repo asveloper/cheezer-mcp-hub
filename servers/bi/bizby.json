@@ -1,0 +1,10 @@
+{
+  "name": "Bizby",
+  "description": "Create and change whiteboards for your team in Bizby, which keeps its data in Canada.",
+  "publisher": "Bizby",
+  "website": "https://bizby.ca/",
+  "url": "https://mcp.bizby.ca/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Brevo by Nova (CIVAI)",
+  "description": "Look at Brevo campaigns, contacts and deals through Nova.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/",
+  "repository": "https://github.com/civai-technologies/mcp-brevo-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/mcp-brevo",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

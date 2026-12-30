@@ -1,0 +1,13 @@
+{
+  "name": "Blockscout",
+  "description": "Look up addresses, tokens, contracts and transactions on many blockchains with Blockscout.",
+  "publisher": "Blockscout",
+  "website": "https://blockscout.com/",
+  "repository": "https://github.com/blockscout/mcp-server",
+  "url": "https://mcp.blockscout.com/mcp",
+  "category": "crypto",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "MCP server for Blockscout"
+}

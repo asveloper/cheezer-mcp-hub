@@ -1,0 +1,12 @@
+{
+  "name": "Aient",
+  "description": "Ask what is broken in your running software and get a proposed fix on GitHub from Aient.",
+  "publisher": "Aient",
+  "website": "https://aient.ai/",
+  "repository": "https://github.com/haf/glimt",
+  "url": "https://aient.ai/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "MCP-native AI SRE: ask what's broken in production, get a reviewed GitHub fix PR."
+}

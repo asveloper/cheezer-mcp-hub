@@ -1,0 +1,11 @@
+{
+  "name": "Crawlapi",
+  "description": "Web scraping API, CLI. Any URL, JS page, or PDF to markdown or JSON.",
+  "publisher": "Crawlapi",
+  "website": "https://crawlapi.dev/",
+  "repository": "https://github.com/crawlapi-dev/crawl",
+  "url": "https://mcp.crawlapi.dev/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 2
+}

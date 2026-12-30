@@ -1,0 +1,11 @@
+{
+  "name": "Schooler",
+  "description": "Look after your online courses in Schooler, a system from Israel for selling courses.",
+  "publisher": "Schooler",
+  "website": "https://schooler.biz/",
+  "url": "https://my.schooler.biz/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

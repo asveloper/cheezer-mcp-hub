@@ -1,0 +1,12 @@
+{
+  "name": "Race Results",
+  "description": "See MotoGP, Moto2 and Moto3 results, standings, riders, the calendar and live timing.",
+  "publisher": "Race Results",
+  "website": "https://raceresultsapp.com/",
+  "repository": "https://github.com/manuelescrig/raceresults-mcp",
+  "url": "https://raceresultsapp.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "MotoGP (Race Results). Live MotoGP, Moto2 and Moto3 standings, results, calendar, riders, live timing and news."
+}

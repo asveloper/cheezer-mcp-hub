@@ -1,0 +1,11 @@
+{
+  "name": "miPOS",
+  "description": "See reports on the sales, stock and cash of your shop in Costa Rica in miPOS.",
+  "publisher": "miPOS",
+  "website": "https://mipos.co.cr/",
+  "url": "https://mcp.mipos.co.cr/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "e-commerce, ecommerce, online store"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Whooing",
+  "description": "Keep your household accounts in the Korean service Whooing, with budgets and reports.",
+  "publisher": "Whooing",
+  "website": "https://whooing.com/",
+  "url": "https://whooing.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "후잉가계부. 채팅으로 후잉 가계부를 관리하세요. 거래 입력·조회, 계정·예산 관리, 손익·재무 보고서를 지원합니다."
+}

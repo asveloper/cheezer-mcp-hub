@@ -1,0 +1,10 @@
+{
+  "name": "Tuyo",
+  "description": "See the money in your account at Tuyo and what you spent.",
+  "publisher": "Tuyo",
+  "website": "https://tuyo.com/",
+  "url": "https://mcp.tuyo.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

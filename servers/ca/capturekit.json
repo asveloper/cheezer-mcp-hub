@@ -1,0 +1,24 @@
+{
+  "name": "CaptureKit",
+  "description": "Take screenshots or PDFs of web pages and read their content, metadata and links.",
+  "publisher": "CaptureKit",
+  "website": "https://www.capturekit.dev/",
+  "url": "https://mcp.capturekit.dev/",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "CaptureKit API key",
+      "hint": "CaptureKit API key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "x-api-key",
+      "template": "{value}"
+    }
+  ],
+  "aliases": ["capturekit"],
+  "reviewed": true,
+  "searchText": "CaptureKit. Capture websites as PNG, JPEG, WebP or PDF, extract their content, or analyse them with AI."
+}

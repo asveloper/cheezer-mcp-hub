@@ -1,0 +1,11 @@
+{
+  "name": "Flashpoint",
+  "description": "Look up cyber threats, leaked data and fraud in Flashpoint. Only for its customers.",
+  "publisher": "Flashpoint",
+  "website": "https://flashpoint.io/",
+  "url": "https://api.flashpoint.io/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 4
+}

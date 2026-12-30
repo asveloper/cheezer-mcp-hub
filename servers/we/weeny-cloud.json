@@ -1,0 +1,11 @@
+{
+  "name": "Weeny Cloud",
+  "description": "Build and host apps from your AI chat on a persistent Linux server. Start free, no card required.",
+  "publisher": "Weeny Cloud",
+  "website": "https://weeny.cloud/connect",
+  "repository": "https://github.com/weeny-cloud/gemini-cli-extension",
+  "url": "https://weeny.cloud/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

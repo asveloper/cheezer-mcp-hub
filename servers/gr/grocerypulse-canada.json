@@ -1,0 +1,11 @@
+{
+  "name": "GroceryPulse Canada",
+  "description": "Compare what a shopping list costs at supermarkets in Canadian cities.",
+  "publisher": "GroceryPulse",
+  "website": "https://grocerypulse.ca/agents",
+  "url": "https://grocerypulse.ca/api/shopper/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "GroceryPulse Canada. Read-only grocery-list comparisons for supported Canadian cities, with dated prices and coverage."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "PublishPlenty",
+  "description": "Write, design, schedule and publish social posts and blog articles by chat: posts in your brand voice, graphics in your brand colors, a content calendar, and publishing to LinkedIn, Facebook, Instagram, X.",
+  "publisher": "PublishPlenty",
+  "repository": "https://github.com/publishplenty/publishplenty-plugin",
+  "url": "https://app.publishplenty.com/api/v0/mcp/tools",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

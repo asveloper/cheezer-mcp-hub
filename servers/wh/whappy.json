@@ -1,0 +1,20 @@
+{
+  "name": "Whappy",
+  "description": "Build and rehearse WhatsApp and Instagram AI-setter campaigns, and read leads, chats and results.",
+  "publisher": "Whappy",
+  "website": "https://whappy.ai/",
+  "repository": "https://github.com/whappyAI/gemini-cli-extension",
+  "url": "https://mcp.whappy.ai/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "excludeTools": [
+    "campaign_delete",
+    "context_delete",
+    "info_delete",
+    "funnel_delete_node",
+    "whatsapp_delete_template_draft",
+    "whatsapp_test_template",
+    "onboarding_generate_context_from_url"
+  ]
+}

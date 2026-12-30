@@ -1,0 +1,12 @@
+{
+  "name": "Enrich Layer",
+  "description": "Look up companies and people to sell to, with work email addresses, in Enrich Layer.",
+  "publisher": "Enrich Layer",
+  "website": "https://enrichlayer.com/",
+  "repository": "https://github.com/enrichlayer/mcp",
+  "url": "https://mcp.enrichlayer.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Enrich Layer v3. Person and company profiles, people and company search, company posts, work emails, email checks"
+}

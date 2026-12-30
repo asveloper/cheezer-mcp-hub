@@ -1,0 +1,12 @@
+{
+  "name": "NexHealth",
+  "description": "See the appointments, patients and forms of your dental or medical practice in NexHealth.",
+  "publisher": "NexHealth",
+  "website": "https://nexhealth.com/",
+  "url": "https://mcp.nexhealth.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "medicine, healthcare"
+}

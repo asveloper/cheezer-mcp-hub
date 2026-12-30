@@ -1,0 +1,11 @@
+{
+  "name": "Mojo Dialer",
+  "description": "See the sales calls you made with Mojo Dialer. It only reads.",
+  "publisher": "Mojo",
+  "website": "https://mojosells.com/",
+  "url": "https://mcp.mojosells.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

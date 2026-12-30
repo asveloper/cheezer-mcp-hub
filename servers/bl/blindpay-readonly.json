@@ -1,0 +1,11 @@
+{
+  "name": "Blindpay Readonly",
+  "description": "Look up stablecoin payouts, payins, quotes and customers. It only reads.",
+  "publisher": "blindpaylabs",
+  "website": "https://blindpay.com/",
+  "repository": "https://github.com/blindpaylabs/blindpay-mcp",
+  "url": "https://mcp.blindpay.com/mcp/readonly",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "stars": 10
+}

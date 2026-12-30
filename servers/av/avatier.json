@@ -1,0 +1,11 @@
+{
+  "name": "Avatier",
+  "description": "Unlock your account, reset a password or ask for access at a company that uses Avatier.",
+  "publisher": "Avatier",
+  "website": "https://avatier.com/",
+  "url": "https://mcp.avatier.com/mcp",
+  "category": "security",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

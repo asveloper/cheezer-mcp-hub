@@ -1,0 +1,10 @@
+{
+  "name": "CommPeak",
+  "description": "Look up the calls, phone numbers and campaigns of your call center in CommPeak.",
+  "publisher": "CommPeak",
+  "website": "https://commpeak.com/",
+  "url": "https://api.commpeak.com/portal/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

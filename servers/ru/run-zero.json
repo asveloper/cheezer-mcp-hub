@@ -1,0 +1,11 @@
+{
+  "name": "run.zero",
+  "description": "Deploy apps, APIs and Postgres. EU PaaS hosted in Germany, OAuth sign-in.",
+  "publisher": "getitdone-gmbh",
+  "website": "https://run-zero.de/",
+  "repository": "https://github.com/getitdone-gmbh/run-zero-mcp",
+  "url": "https://api.run-zero.de/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

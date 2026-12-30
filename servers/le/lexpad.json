@@ -1,0 +1,11 @@
+{
+  "name": "Lexpad",
+  "description": "Write down new words in your Lexpad notebook and practice them until they stick.",
+  "publisher": "Lexpad",
+  "website": "https://lexpad.app/features/assistants",
+  "url": "https://api.lexpad.app/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Lexpad. Your vocabulary notebook: save, browse, edit and practise your own words with spaced repetition."
+}

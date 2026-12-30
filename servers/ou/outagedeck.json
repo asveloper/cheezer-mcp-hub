@@ -1,0 +1,23 @@
+{
+  "name": "OutageDeck",
+  "description": "Live status for 172 cloud and SaaS vendors from their official feeds. Is it you, or is it them?",
+  "publisher": "OutageDeck",
+  "website": "https://outagedeck.com/",
+  "repository": "https://github.com/outagedeck/mcp",
+  "url": "https://outagedeck.com/api/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "aliases": ["outagedeck"],
+  "stars": 0,
+  "includeTools": [
+    "get_provider_status",
+    "check_my_stack",
+    "list_active_incidents",
+    "get_incident_details",
+    "get_uptime",
+    "get_outage_report",
+    "search_providers",
+    "search",
+    "fetch"
+  ]
+}

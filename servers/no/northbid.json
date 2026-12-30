@@ -1,0 +1,74 @@
+{
+  "name": "Northbid",
+  "description": "Search tenders, awarded contracts and standing offers of the Government of Canada, in English or French.",
+  "publisher": "hexacron",
+  "repository": "https://github.com/hexacron/northbid",
+  "category": "business",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "git",
+      "repository": "hexacron/northbid",
+      "commit": "765750887f64018731e4314be449f9a4379c0128",
+      "before": "2026-12-30T00:00:00.000Z",
+      "needs": {
+        "kind": "nothing"
+      }
+    },
+    "command": "node",
+    "args": ["server/index.js"],
+    "env": {},
+    "lives": false,
+    "bytes": 868352
+  },
+  "tools": [
+    {
+      "name": "search_tenders",
+      "title": "Search open federal tenders",
+      "description": "Search currently open Government of Canada tender notices from CanadaBuys (requests for proposal, standing offer and supply arrangement requests, requests for information, advance contract award…",
+      "readOnly": true
+    },
+    {
+      "name": "get_tender",
+      "title": "Get tender details",
+      "description": "Get the full record for one open tender notice: description, dates, buyer and end users, selection criteria, trade agreements, commodity codes, contact, attachments and links. Look it up by the…",
+      "readOnly": true
+    },
+    {
+      "name": "search_standing_offers",
+      "title": "Search standing offers and supply arrangements",
+      "description": "Search active federal standing offers and supply arrangements issued by Public Services and Procurement Canada: pre-qualified suppliers that departments can buy from without a new open competition…",
+      "readOnly": true
+    },
+    {
+      "name": "search_awards",
+      "title": "Search federal contract awards",
+      "description": "Search Government of Canada award notices published on CanadaBuys since August 2022: which supplier won a contract, standing offer or supply arrangement, from which buyer, when, and for how much. Use…",
+      "readOnly": true
+    },
+    {
+      "name": "get_award",
+      "title": "Get award details",
+      "description": "Get the full record for an award notice: supplier, value, contract dates, procurement method, selection criteria, limited tendering reason, trade agreements, commodity codes, description and contact…",
+      "readOnly": true
+    },
+    {
+      "name": "summarize_awards",
+      "title": "Summarize contract awards",
+      "description": "Count award notices and total their value by supplier, buyer or award year, using the same filters as search_awards. Use it to rank the suppliers winning a kind of work, see which organizations buy…",
+      "readOnly": true
+    },
+    {
+      "name": "data_status",
+      "title": "Show data status",
+      "description": "Report which CanadaBuys files are loaded in the local cache, how many records each holds, when the source published them and when they were last checked. Use it to tell the user how current the data…",
+      "readOnly": true
+    },
+    {
+      "name": "refresh_data",
+      "title": "Refresh data from CanadaBuys",
+      "description": "Check CanadaBuys now for newer versions of every data file and download those that changed, replacing the local cache. Searches already refresh on their own schedule (new tenders every 2 hours, open…"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "TripWorks",
+  "description": "Manage tour bookings, guests and sales reports in TripWorks.",
+  "publisher": "TripWorks",
+  "website": "https://help.tripworks.com/",
+  "repository": "https://github.com/tripworkscode/tripworks-mcp",
+  "url": "https://mcp.tripworks.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "TripWorks Tour and Activity Booking. Search and manage tour and activity bookings, guests, manifests and sales reports in TripWorks."
+}

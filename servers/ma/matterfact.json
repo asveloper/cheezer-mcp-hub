@@ -1,0 +1,11 @@
+{
+  "name": "Matterfact",
+  "description": "Do research on companies with podcasts and SEC filings in Matterfact, made for investors.",
+  "publisher": "Matterfact",
+  "website": "https://www.matterfact.com/",
+  "url": "https://mcp.matterfact.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "matterfact. Investment research superagent: podcasts, SEC filings, and no-code research pipelines."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "GitLaw",
+  "description": "Draft contracts, negotiate with tracked changes, comment, and e-sign.",
+  "publisher": "GitLaw-co",
+  "repository": "https://github.com/GitLaw-co/gitlaw-mcp",
+  "url": "https://be-public-api.git.law/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

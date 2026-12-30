@@ -1,0 +1,11 @@
+{
+  "name": "StaffPick",
+  "description": "Hire tested remote staff from anywhere: search, shortlist and send intros.",
+  "publisher": "anyrxo",
+  "website": "https://staffpick.ai/agents",
+  "repository": "https://github.com/anyrxo/staffpick-plugin",
+  "url": "https://staffpick.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 0
+}

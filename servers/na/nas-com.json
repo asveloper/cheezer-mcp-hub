@@ -1,0 +1,13 @@
+{
+  "name": "Nas.com",
+  "description": "Run your business on Nas.com: products, community, members and campaigns.",
+  "publisher": "Nas.com",
+  "website": "https://nas.com/",
+  "repository": "https://github.com/Nas-Company/nas-mcp",
+  "url": "https://mcp.nas.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "Nas.com. Official hosted MCP server for Nas.com, the AI marketing platform for SMBs."
+}

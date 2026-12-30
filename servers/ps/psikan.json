@@ -1,0 +1,11 @@
+{
+  "name": "Psikan",
+  "description": "Search Israeli court rulings in Hebrew for a legal point, with the court's own words.",
+  "publisher": "Psikan",
+  "website": "https://psikan.com/developers",
+  "url": "https://psikan.com/v1/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Psikan (פסיקן). Israeli case law in Hebrew: rulings for a legal proposition with the court's quotes, verified."
+}

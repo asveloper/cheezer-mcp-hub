@@ -1,0 +1,24 @@
+{
+  "name": "AIS Trail",
+  "description": "See where ships are and were, above all off Finland and Norway, and at which ports they called.",
+  "publisher": "AIS Trail",
+  "website": "https://aistrail.com/",
+  "repository": "https://github.com/aistrail/mcp",
+  "url": "https://api.aistrail.com/mcp",
+  "category": "data",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AIS Trail API key",
+      "hint": "For the archive tools (vessel_track, vessel_port_calls, port_calls, expected_arrivals, vessel_events, lookup_vessels). The live tools work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "AIS Trail. Live AIS ship positions, vessel history, port calls and events, plus sanctions flags. Read-only."
+}

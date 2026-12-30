@@ -1,0 +1,12 @@
+{
+  "name": "StartupHub.ai",
+  "description": "Search AI startups, their funding rounds and investors on StartupHub.ai.",
+  "publisher": "StartupHub.ai",
+  "website": "https://www.startuphub.ai/",
+  "url": "https://www.startuphub.ai/api/v1/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "StartupHub.ai. Funding rounds, AI startup and investor search, email discovery, agent-readiness. No API key."
+}

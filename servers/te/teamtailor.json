@@ -1,0 +1,12 @@
+{
+  "name": "Teamtailor",
+  "description": "Look up jobs, candidates, pipelines and to-dos in Teamtailor.",
+  "publisher": "Teamtailor",
+  "website": "https://teamtailor.com/",
+  "url": "https://mcp.teamtailor.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "recruiting, hiring, careers"
+}

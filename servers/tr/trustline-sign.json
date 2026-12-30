@@ -1,0 +1,23 @@
+{
+  "name": "Trustline Sign",
+  "description": "Agents send contracts, people sign on their phone.",
+  "publisher": "Versatly",
+  "website": "https://trustline.app/docs/agents",
+  "repository": "https://github.com/Versatly/trustline-mcp",
+  "url": "https://trustline.app/api/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "trustline_api_key",
+      "label": "Trustline API key",
+      "hint": "Your Trustline API key (tlk_...), from the dashboard under API & Agents.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

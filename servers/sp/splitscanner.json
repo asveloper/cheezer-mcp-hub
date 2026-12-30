@@ -1,0 +1,11 @@
+{
+  "name": "SplitScanner",
+  "description": "See which U.S. stocks will merge their shares (reverse split) and on what day, with SplitScanner.",
+  "publisher": "SplitScanner",
+  "website": "https://splitscanner.com/ai-agents",
+  "url": "https://mcp.splitscanner.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "SplitScanner. Reverse stock split calendar, history and source filings. Requires SplitScanner or Signal8 Pro."
+}

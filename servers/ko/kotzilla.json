@@ -1,0 +1,11 @@
+{
+  "name": "Kotzilla",
+  "description": "Find slow starts, freezes and slow screens in your Android app with Kotzilla.",
+  "publisher": "Kotzilla",
+  "website": "https://kotzilla.io/",
+  "url": "https://mcp.kotzilla.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Kotzilla. Production runtime data for Android and KMP apps (startup, ANRs, slow screens) for coding agents"
+}

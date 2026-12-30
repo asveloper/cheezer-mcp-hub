@@ -1,0 +1,11 @@
+{
+  "name": "MyCardFolio",
+  "description": "Look up sports cards, set lists and variants on MyCardFolio.",
+  "publisher": "MyCardFolio",
+  "website": "https://mycardfolio.com/",
+  "url": "https://mycardfolio.com/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Sports card database: card search, full set checklists, parallel lookup, card identification."
+}

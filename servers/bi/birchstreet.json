@@ -1,0 +1,11 @@
+{
+  "name": "BirchStreet",
+  "description": "Look after the purchases, stock and bills of your hotel in BirchStreet.",
+  "publisher": "BirchStreet Systems",
+  "website": "https://birchstreetsystems.com/",
+  "url": "https://mcp.birchstreetsystems.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

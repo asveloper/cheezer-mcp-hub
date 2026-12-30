@@ -1,0 +1,11 @@
+{
+  "name": "Clint",
+  "description": "Look up the contacts, deals and chats of your sales team in Clint, a CRM from Brazil.",
+  "publisher": "Clint",
+  "website": "https://clint.digital/",
+  "url": "https://mcp.clint.digital/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "CRM"
+}

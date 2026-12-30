@@ -1,0 +1,12 @@
+{
+  "name": "Dotekomanie",
+  "description": "Read articles, reviews and news of the Czech tech magazine Dotekomanie.",
+  "publisher": "Dotekomanie.cz",
+  "website": "https://dotekomanie.cz/",
+  "url": "https://dotekomanie.cz/mcp-api",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Dotekománie.cz. Read-only MCP server for Czech tech magazine Dotekomanie.cz — articles, reviews, news & OS stats."
+}

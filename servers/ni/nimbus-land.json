@@ -1,0 +1,11 @@
+{
+  "name": "Nimbus Land",
+  "description": "Deploy apps to hosting in Canada and read their logs, errors and builds.",
+  "publisher": "Nimbus Land",
+  "website": "https://nimbusland.ca/",
+  "url": "https://nimbusland.ca/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Nimbus Land. Deploy, debug and run web apps on Canadian hosting: builds, logs, errors, env vars and Postgres."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bookipi",
+  "description": "Invoices, payments, expenses, customers, deals, proposals, eSign and reports for small businesses.",
+  "publisher": "Bookipi-Group",
+  "website": "https://bookipi.com/",
+  "repository": "https://github.com/Bookipi-Group/bookipi-cli",
+  "url": "https://mcp.bookipi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

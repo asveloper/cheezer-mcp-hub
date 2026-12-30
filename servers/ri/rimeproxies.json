@@ -1,0 +1,11 @@
+{
+  "name": "RimeProxies",
+  "description": "Read-only access to a RimeProxies proxy account: targeted proxy lines, plan usage and proxy checks.",
+  "publisher": "RimeProxies",
+  "website": "https://rimeproxies.com/docs/account/ai-assistants",
+  "repository": "https://github.com/RimeProxies/rimeproxies-mcp",
+  "url": "https://rimeproxies.com/api/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 0
+}

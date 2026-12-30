@@ -1,0 +1,11 @@
+{
+  "name": "BiletyPlus",
+  "description": "Find train times and tickets in Russia on BiletyPlus and prepare a booking.",
+  "publisher": "BiletyPlus",
+  "website": "https://biletyplus.ru/",
+  "url": "https://mcp.biletyplus.ru/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1
+}

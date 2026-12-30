@@ -1,0 +1,12 @@
+{
+  "name": "Klipa",
+  "description": "Cut videos into clips, add moving subtitles, transcribe and translate them with Klipa.",
+  "publisher": "Klipa",
+  "website": "https://klipa.ai/",
+  "repository": "https://github.com/klipa-ai/klipa-mcp",
+  "url": "https://mcp.klipa.ai/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Klipa. Edit videos from your AI assistant: AI clips, animated subtitles, transcription, translation."
+}

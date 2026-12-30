@@ -1,0 +1,11 @@
+{
+  "name": "Kilo",
+  "description": "See the reports of your gym, such as on sales and members, in Kilo. It only reads.",
+  "publisher": "Kilo",
+  "website": "https://usekilo.com/",
+  "url": "https://mcp.usekilo.com/mcp/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

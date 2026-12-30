@@ -1,0 +1,23 @@
+{
+  "name": "AnswerLine",
+  "description": "See what chat assistants and Google tell buyers about your brand and which pages they cite.",
+  "publisher": "AnswerLine",
+  "website": "https://answerline.dev/",
+  "url": "https://mcp.answerline.dev/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "AnswerLine API key",
+      "hint": "AnswerLine API key (sk_...) â€” free 500-credit keys at answerline.dev.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "What ChatGPT, Gemini and Google answer — structured JSON with cited sources."
+}

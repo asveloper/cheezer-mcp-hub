@@ -1,0 +1,11 @@
+{
+  "name": "Sendcove",
+  "description": "Draft and schedule posts for X, Instagram, TikTok, Threads, Bluesky, YouTube, Facebook and LinkedIn.",
+  "publisher": "1forh",
+  "website": "https://www.sendcove.app/",
+  "repository": "https://github.com/1forh/sendcove-agent-plugins",
+  "url": "https://www.sendcove.app/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

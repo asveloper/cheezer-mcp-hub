@@ -1,0 +1,11 @@
+{
+  "name": "GiftList",
+  "description": "Make wish lists with things from any shop, share them and find ideas for presents on GiftList.",
+  "publisher": "GiftList",
+  "website": "https://giftlist.com/",
+  "url": "https://mcp.giftlist.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Gojiberry",
+  "description": "Find B2B leads with buying signals and run LinkedIn and email outreach.",
+  "publisher": "romangojiberryAI",
+  "website": "https://dev.gojiberry.ai/",
+  "repository": "https://github.com/romangojiberryAI/gojiberry-mcp",
+  "url": "https://mcp.gojiberry.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "gojiberry_api_key",
+      "label": "API Key",
+      "hint": "Gojiberry API key: app.gojiberry.ai → Settings → API → Create API Key.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 1
+}

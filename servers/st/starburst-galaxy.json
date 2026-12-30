@@ -1,0 +1,20 @@
+{
+  "name": "Starburst Galaxy",
+  "description": "Query data across your sources with SQL in Starburst Galaxy.",
+  "publisher": "Starburst",
+  "url": "https://{account}.mcp.galaxy.starburst.io",
+  "category": "data",
+  "signIn": ["oauth", "own_app"],
+  "access": "company_admin",
+  "fields": [
+    {
+      "id": "account",
+      "label": "Starburst Galaxy account",
+      "hint": "The first part of your account's address: acme in acme.galaxy.starburst.io.",
+      "secret": false,
+      "in": "url"
+    }
+  ],
+  "reviewed": true,
+  "known": 3
+}

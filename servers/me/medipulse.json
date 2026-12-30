@@ -1,0 +1,11 @@
+{
+  "name": "MediPulse",
+  "description": "See the finances of your medical practice in Germany in MediPulse. It only reads.",
+  "publisher": "MediPulse",
+  "website": "https://medipulse.de/",
+  "url": "https://mcp.medipulse.de/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

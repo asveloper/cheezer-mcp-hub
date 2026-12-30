@@ -1,0 +1,11 @@
+{
+  "name": "Plumbline Security",
+  "description": "Check whether an MCP server is safe before you use it, with signed results.",
+  "publisher": "Plumbline Security",
+  "website": "https://plumblinesecurity.com/tool/",
+  "repository": "https://github.com/plumblinesecurity/plumbline-trust",
+  "url": "https://mcptrust-api.fly.dev/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "stars": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Cloudless",
+  "description": "Work with the tools for code, teamwork and messages in your cloud at Cloudless in Norway.",
+  "publisher": "Cloudless",
+  "website": "https://cloudless.no/",
+  "url": "https://mcp.cloudless.no/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "e-Comet",
+  "description": "Look after ads and prices of your goods on the Russian marketplaces Wildberries and Ozon in e-Comet.",
+  "publisher": "e-Comet",
+  "website": "https://e-comet.io/",
+  "url": "https://mcp.e-comet.io/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

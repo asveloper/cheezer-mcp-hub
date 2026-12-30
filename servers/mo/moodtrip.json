@@ -1,0 +1,11 @@
+{
+  "name": "MoodTrip",
+  "description": "Describe the hotel you wish for, compare live prices and get a link to book it.",
+  "publisher": "MoodTrip",
+  "website": "https://moodtrip.ai/",
+  "url": "https://api.moodtrip.ai/api/mcp-http",
+  "category": "travel",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

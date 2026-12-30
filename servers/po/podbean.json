@@ -1,0 +1,11 @@
+{
+  "name": "Podbean",
+  "description": "Look after your podcast on Podbean: publish episodes and change its details.",
+  "publisher": "Podbean",
+  "website": "https://podbean.com/",
+  "url": "https://mcp.podbean.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

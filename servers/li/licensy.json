@@ -1,0 +1,12 @@
+{
+  "name": "Licensy",
+  "description": "Check whether a U.S. doctor or physician assistant has a valid license, with Licensy.",
+  "publisher": "Licensy",
+  "website": "https://licensy.ai/",
+  "repository": "https://github.com/licensyai/LicensyAI-MCP",
+  "url": "https://mcp.licensy.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Licensy. Real-time U.S. medical license verification across all 50 states + DC."
+}

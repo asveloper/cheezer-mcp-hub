@@ -1,0 +1,11 @@
+{
+  "name": "Cotlet",
+  "description": "Your own Chrome in the cloud, signed in to your sites, with automations and your own API.",
+  "publisher": "Cotlet",
+  "website": "https://cotlet.dev/",
+  "repository": "https://github.com/cotletdev/gemini-extension",
+  "url": "https://cotlet.dev/mcp/v1/connect",
+  "category": "search",
+  "signIn": ["oauth"],
+  "stars": 0
+}

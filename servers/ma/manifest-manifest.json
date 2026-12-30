@@ -1,0 +1,11 @@
+{
+  "name": "Manifest",
+  "description": "See what you own, what it is worth and its warranties, in Manifest. It only reads.",
+  "publisher": "Manifest",
+  "website": "https://manifestme.me/",
+  "url": "https://mcp.manifestme.me/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Manifest. Read-only access to your Manifest home inventory: items, values, rooms, warranties and gift cards."
+}

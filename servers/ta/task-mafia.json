@@ -1,0 +1,27 @@
+{
+  "name": "Task Mafia",
+  "description": "Read selected Task Mafia lists, capture tasks and shopping items, and propose changes for human review.",
+  "publisher": "rich-moore",
+  "repository": "https://github.com/rich-moore/task-mafia-integrations",
+  "url": "https://taskmafia.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0,
+  "includeTools": [
+    "get_connection_status",
+    "get_language_guide",
+    "list_projects",
+    "get_project",
+    "list_tasks",
+    "get_task_brief",
+    "capture_task",
+    "capture_items",
+    "propose_changes",
+    "propose_task_move",
+    "list_list_proposals",
+    "propose_list_creation",
+    "propose_list_update",
+    "organize_shopping_items",
+    "submit_feedback"
+  ]
+}

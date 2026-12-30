@@ -1,0 +1,10 @@
+{
+  "name": "FavCircles",
+  "description": "FavCircles: save favorite places into circles, see what friends recommend, and manage your store.",
+  "publisher": "Dommers-AI-Agents",
+  "repository": "https://github.com/Dommers-AI-Agents/favcircles-gemini-extension",
+  "url": "https://mcp.favcircles.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 0
+}

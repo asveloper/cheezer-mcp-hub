@@ -1,0 +1,11 @@
+{
+  "name": "RaryLib",
+  "description": "Culture catalogue: search, where to watch, guides. Linked account: library, agenda, group evenings.",
+  "publisher": "lumyo-studio",
+  "website": "https://rarylib.app/",
+  "repository": "https://github.com/lumyo-studio/rarylib-plugin",
+  "url": "https://rarylib.app/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

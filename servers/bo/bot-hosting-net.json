@@ -1,0 +1,11 @@
+{
+  "name": "Bot-Hosting.net",
+  "description": "Host Discord and Telegram bots, websites and databases on Bot-Hosting.net.",
+  "publisher": "Bot-Hosting.net",
+  "website": "https://bot-hosting.net/",
+  "url": "https://bot-hosting.net/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Bot-Hosting.net. Deploy and manage Discord bots, Telegram bots, websites, APIs and databases on Bot-Hosting.net"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "TinyFish",
+  "description": "Search the web, read pages and have a cloud browser fill in forms and collect data.",
+  "publisher": "TinyFish",
+  "website": "https://tinyfish.ai/",
+  "url": "https://agent.tinyfish.ai/mcp",
+  "category": "search",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "TinyFish AI Web Agent. AI-powered web automation. Navigate websites using AI agents for one page or a thousand"
+}

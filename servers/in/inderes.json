@@ -1,0 +1,11 @@
+{
+  "name": "Inderes",
+  "description": "Read stock research on listed companies in Finland and other Nordic countries on Inderes.",
+  "publisher": "Inderes",
+  "website": "https://inderes.com/",
+  "url": "https://mcp.inderes.com/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

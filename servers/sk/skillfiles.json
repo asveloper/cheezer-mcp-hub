@@ -1,0 +1,11 @@
+{
+  "name": "Skillfiles",
+  "description": "Versioned Agent Skills, with native discovery, scoped search and review.",
+  "publisher": "Skillfiles",
+  "website": "https://skillfiles.io/",
+  "repository": "https://github.com/skillfiles-dev/skillfiles-mcp",
+  "url": "https://skillfiles.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

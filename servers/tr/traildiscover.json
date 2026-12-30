@@ -1,0 +1,10 @@
+{
+  "name": "TrailDiscover",
+  "description": "Look up events in AWS CloudTrail and the attacks they were seen in, on TrailDiscover. It only reads.",
+  "publisher": "TrailDiscover",
+  "website": "https://traildiscover.cloud/",
+  "url": "https://mcp.traildiscover.cloud/mcp",
+  "category": "security",
+  "signIn": ["none"],
+  "reviewed": true
+}

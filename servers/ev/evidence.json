@@ -1,0 +1,11 @@
+{
+  "name": "Evidence",
+  "description": "Bring the world's data to your business: official data on companies, health, jobs and economy.",
+  "publisher": "Evidence",
+  "website": "https://evidence.so/",
+  "repository": "https://github.com/evidencehq/evidence-mcp",
+  "url": "https://mcp.evidence.so/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "stars": 0
+}

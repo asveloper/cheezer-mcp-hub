@@ -1,0 +1,75 @@
+{
+  "name": "API Anything",
+  "description": "Call the requests that a website's own pages make and get its data back without a browser.",
+  "publisher": "goodnight000",
+  "website": "https://apianything.sh/",
+  "repository": "https://github.com/goodnight000/api-anything",
+  "category": "search",
+  "signIn": ["none"],
+  "stars": 4783,
+  "excludeTools": ["login", "learn_site"],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "api-anything",
+      "version": "0.12.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "api-anything",
+    "args": ["mcp"],
+    "env": {},
+    "lives": true,
+    "bytes": 66506752
+  },
+  "tools": [
+    {
+      "name": "list_sites",
+      "description": "List the websites api-anything can call, with how many operations each has.",
+      "readOnly": true
+    },
+    {
+      "name": "find_sites",
+      "description": "Find sites with operations, on this machine and in the shared catalog: by words (\"book ratings\"), a domain, or a page URL (also gives the reads of that page, with args). Matches are by word…",
+      "readOnly": true
+    },
+    {
+      "name": "find_context",
+      "description": "Rank the operations already on this machine for a task, in one short answer: which site and operation fit, their args, and what links to what. Sends nothing.",
+      "readOnly": true
+    },
+    {
+      "name": "list_operations",
+      "description": "What sites can do, before you call them: one line per operation, op({args}) -> its answer. A shared site not on this machine is fetched first.",
+      "readOnly": true
+    },
+    {
+      "name": "call_operation",
+      "description": "One read of a site; for more than one, run_program. view picks and shapes its items: where, sort, limit, fields. maxAgeMs and changes are for watching something over time. A read that answers a file…",
+      "readOnly": true
+    },
+    {
+      "name": "call_batch",
+      "description": "Many reads at once without a program. An item's each {param: [value, ...]} is one read per value, answered as one list with the value on every row (failed, partial and omitted name the values they…",
+      "readOnly": true
+    },
+    {
+      "name": "run_program",
+      "description": "Do a job of more than one read as one JavaScript program, an async function body: await api[\"site\"].op({args}) -> its whole answer, as list_operations shows it, or throws await each(values, fn) ->…"
+    },
+    {
+      "name": "get_result",
+      "description": "More of an answer that was cut, or the same answer chosen or shaped another way (where, sort, limit, fields), without asking the site. Pass its more as it is to go on. Kept 15 minutes. format json…",
+      "readOnly": true
+    },
+    {
+      "name": "get_job",
+      "description": "Wait up to 25 s for a job that a tool answered class pending with. Never runs the call again.",
+      "readOnly": true
+    },
+    {
+      "name": "site_status",
+      "description": "How a site's operations have been doing on this machine, or every site's: cool-downs, failures, heals, sign-ins about to end, each problem with its next. Sends nothing. For when calls got slow or…",
+      "readOnly": true
+    }
+  ]
+}

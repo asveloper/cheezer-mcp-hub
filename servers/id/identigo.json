@@ -1,0 +1,10 @@
+{
+  "name": "identiGO",
+  "description": "Check your customers against sanctions lists, as Hungarian law asks, with identiGO.",
+  "publisher": "identiGO",
+  "website": "https://identigo.hu/",
+  "url": "https://mcp.identigo.hu/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

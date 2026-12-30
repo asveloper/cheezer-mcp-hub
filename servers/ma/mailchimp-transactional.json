@@ -1,0 +1,22 @@
+{
+  "name": "Mailchimp Transactional",
+  "description": "Send emails of your app with Mailchimp Transactional (Mandrill) and see how they were delivered.",
+  "publisher": "Intuit",
+  "website": "https://mailchimp.com/features/transactional-email/",
+  "url": "https://mandrillapp.com/mcp",
+  "category": "communication",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Mailchimp Transactional API key",
+      "hint": "In Mandrill under Settings, SMTP & API Info.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 7
+}

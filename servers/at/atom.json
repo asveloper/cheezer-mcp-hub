@@ -1,0 +1,13 @@
+{
+  "name": "Atom",
+  "description": "Find a name for your company, see whether the domain is free and what it costs on Atom.com.",
+  "publisher": "Atom.com",
+  "website": "https://www.atom.com/",
+  "repository": "https://github.com/atomdomains/atom-mcp-server",
+  "url": "https://mcp.atom.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "Atom.com — Premium Domains. Search, appraise, trademark-check, and buy premium brandable domain names from Atom.com."
+}

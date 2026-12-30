@@ -1,0 +1,10 @@
+{
+  "name": "aimock Docs",
+  "description": "Search the docs and code of aimock, a tool by CopilotKit that stands in for model services in tests.",
+  "publisher": "CopilotKit",
+  "website": "https://copilotkit.dev/",
+  "url": "https://mcp.aimock.copilotkit.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true
+}

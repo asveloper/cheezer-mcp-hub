@@ -1,0 +1,24 @@
+{
+  "name": "RhinoBid",
+  "description": "Prepare bids for public tenders in France and the EU, with the tasks and papers of your team.",
+  "publisher": "RhinoTenders",
+  "website": "https://bid.rhinotenders.com/integrations",
+  "repository": "https://github.com/Meridtechnology/rhinobid-connect",
+  "url": "https://mcp.rhinotenders.com/bid",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "RhinoBid API key",
+      "hint": "Revocable RhinoBid agent token generated in RhinoBid Governance Cockpit.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "RhinoBid Tender Workspace MCP. MCP server for RhinoBid tender workspace: bids, vault, BOAMP/TED, INSEE, DUME XML & 25 connectors."
+}

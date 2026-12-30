@@ -1,0 +1,13 @@
+{
+  "name": "Verse",
+  "description": "Let others walk through your 3D scene in their browser: put it online with Verse and send the link.",
+  "publisher": "Ctruh",
+  "website": "https://verse.ctruh.com/",
+  "repository": "https://github.com/dev-vinayagastya/verse-mcp",
+  "url": "https://verse.ctruh.com/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Verse. Publish 3D scenes, walkthroughs and worlds as links that open in any browser, via Verse Engine."
+}

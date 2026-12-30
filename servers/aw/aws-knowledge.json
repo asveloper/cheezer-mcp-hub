@@ -1,0 +1,10 @@
+{
+  "name": "AWS Knowledge",
+  "description": "Search AWS documentation, best practices and regional availability.",
+  "publisher": "Amazon Web Services",
+  "repository": "https://github.com/tractorjuice/arckit-gemini",
+  "url": "https://knowledge-mcp.global.api.aws",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 4
+}

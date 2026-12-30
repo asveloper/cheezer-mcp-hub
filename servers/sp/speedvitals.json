@@ -1,0 +1,12 @@
+{
+  "name": "SpeedVitals",
+  "description": "Test how quickly websites load and watch their Core Web Vitals.",
+  "publisher": "SpeedVitals",
+  "website": "https://speedvitals.com/",
+  "url": "https://api.speedvitals.com/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "SpeedVitals. Run Lighthouse & TTFB tests, manage synthetic monitors, and analyze RUM Core Web Vitals."
+}

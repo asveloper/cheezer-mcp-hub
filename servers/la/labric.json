@@ -1,0 +1,10 @@
+{
+  "name": "Labric",
+  "description": "Search the data that the instruments of your lab recorded, in Labric.",
+  "publisher": "Labric",
+  "website": "https://labric.co/",
+  "url": "https://mcp.labric.co/mcp",
+  "category": "science",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

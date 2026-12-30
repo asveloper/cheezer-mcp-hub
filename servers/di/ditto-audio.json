@@ -1,0 +1,12 @@
+{
+  "name": "ditto.audio",
+  "description": "Turn text into speech with a choice of voices on ditto.audio.",
+  "publisher": "ditto.audio",
+  "website": "https://ditto.audio/",
+  "repository": "https://github.com/ditto-audio/ditto-mcp",
+  "url": "https://mcp.ditto.audio",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "ditto.audio. Text-to-speech: browse voices and synthesize natural speech from text with ditto.audio."
+}

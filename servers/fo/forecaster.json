@@ -1,0 +1,10 @@
+{
+  "name": "Forecaster",
+  "description": "Look up prices, trades of company insiders and fair values of stocks and more in Forecaster.",
+  "publisher": "Forecaster",
+  "website": "https://forecaster.biz/",
+  "url": "https://mcp.forecaster.biz/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

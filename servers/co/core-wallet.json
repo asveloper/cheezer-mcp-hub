@@ -1,0 +1,11 @@
+{
+  "name": "Core Wallet",
+  "description": "See the tokens and activity of your crypto wallet Core, made for Avalanche and other blockchains.",
+  "publisher": "Ava Labs",
+  "website": "https://core.app/",
+  "url": "https://mcp.core.app/mcp",
+  "category": "crypto",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

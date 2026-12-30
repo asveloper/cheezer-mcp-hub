@@ -1,0 +1,10 @@
+{
+  "name": "PaperOffice",
+  "description": "Search, read, approve, sign and archive documents in your PaperOffice account.",
+  "publisher": "PaperOffice",
+  "website": "https://paperoffice.ai/",
+  "url": "https://mcp.paperoffice.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

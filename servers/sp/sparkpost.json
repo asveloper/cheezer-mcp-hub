@@ -1,0 +1,11 @@
+{
+  "name": "SparkPost",
+  "description": "Send emails through SparkPost and see whether they arrived.",
+  "publisher": "Bird",
+  "website": "https://sparkpost.com/",
+  "url": "https://mcp.sparkpost.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

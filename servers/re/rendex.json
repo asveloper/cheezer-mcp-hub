@@ -1,0 +1,12 @@
+{
+  "name": "Rendex",
+  "description": "Turn a web page, HTML or Markdown into a picture or PDF and get told when a page changes.",
+  "publisher": "Rendex",
+  "website": "https://rendex.dev/",
+  "repository": "https://github.com/copperline-labs/rendex-mcp",
+  "url": "https://mcp.rendex.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Rendex: Rendering API for Images, PDFs & Content Extraction. Render HTML, Markdown, or URLs to images, PDF, or branded artifacts; extract and watch pages."
+}

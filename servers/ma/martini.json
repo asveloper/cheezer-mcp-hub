@@ -1,0 +1,11 @@
+{
+  "name": "Martini",
+  "description": "Manage AI filmmaking projects, scenes, assets, and generations in Martini.",
+  "publisher": "Martini-Film",
+  "website": "https://www.martini.film/",
+  "repository": "https://github.com/Martini-Film/mcp",
+  "url": "https://www.martini.film/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 1
+}

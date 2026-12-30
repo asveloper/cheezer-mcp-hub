@@ -1,0 +1,11 @@
+{
+  "name": "Tiki",
+  "description": "Find goods on Tiki in Vietnam, compare them, read reviews and see your cart and orders.",
+  "publisher": "Tiki",
+  "website": "https://tiki.vn/",
+  "url": "https://mcp.tiki.vn/mcp",
+  "category": "commerce",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 4
+}

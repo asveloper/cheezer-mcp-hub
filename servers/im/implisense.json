@@ -1,0 +1,11 @@
+{
+  "name": "Implisense",
+  "description": "Look up every company in the German commercial register with data from Implisense.",
+  "publisher": "Implisense",
+  "website": "https://implisense.com/",
+  "url": "https://mcp.implisense.com/",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Backmaps",
+  "description": "Make travel maps and routes with many stops on OpenStreetMap, without an account.",
+  "publisher": "Backmaps",
+  "website": "https://backmaps.app/",
+  "repository": "https://github.com/backpack-travel/backmaps-mcp",
+  "url": "https://api.backmaps.app/mcp",
+  "category": "travel",
+  "signIn": ["none"],
+  "reviewed": true,
+  "searchText": "Backmaps — Free Interactive World Travel Maps. Free zero-API-key travel maps, multi-stop routes, 12 styles & embed widgets on OpenStreetMap."
+}

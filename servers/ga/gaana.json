@@ -1,0 +1,11 @@
+{
+  "name": "Gaana",
+  "description": "Find Indian music on Gaana, see its charts, make playlists and like songs.",
+  "publisher": "Gaana",
+  "website": "https://gaana.com/",
+  "url": "https://mcp.gaana.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 3
+}

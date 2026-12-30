@@ -1,0 +1,11 @@
+{
+  "name": "Density",
+  "description": "Ask how people use the rooms of your office, as Density's sensors count them.",
+  "publisher": "Density",
+  "website": "https://density.io/",
+  "url": "https://mcp.density.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

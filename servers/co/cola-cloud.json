@@ -1,0 +1,12 @@
+{
+  "name": "COLA Cloud",
+  "description": "Look up which beer, wine and spirit labels the U.S. approved and how long that takes now.",
+  "publisher": "COLA Cloud",
+  "website": "https://colacloud.us/",
+  "repository": "https://github.com/cola-cloud-us/colacloud-mcp-connector",
+  "url": "https://mcp.colacloud.us/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "COLA Cloud. Search US TTB alcohol label approvals, permittees and processing times. Read-only; account required."
+}

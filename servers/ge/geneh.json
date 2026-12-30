@@ -1,0 +1,11 @@
+{
+  "name": "Geneh",
+  "description": "See what dollars, gold and silver cost today at every bank in Egypt and set alerts in Geneh.",
+  "publisher": "Geneh",
+  "website": "https://geneh.app/",
+  "url": "https://mcp.geneh.app/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Geneh. Live Egyptian market prices: bank FX rates, gold, silver, transfers, certificates, T-bills, funds."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "GURZA Global Procurement Intelligence",
+  "description": "Global procurement intelligence. Search tenders and awards. Free gurza_preview.",
+  "publisher": "Izotop67",
+  "website": "https://gurza.kz/",
+  "repository": "https://github.com/Izotop67/gurza-gemini-extension",
+  "url": "https://gurza.kz/mcp",
+  "category": "sales",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Omit for gurza_preview. For live tools, use from gurza.kz/user with an active subscription.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

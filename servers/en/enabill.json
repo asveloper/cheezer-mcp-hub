@@ -1,0 +1,10 @@
+{
+  "name": "enabill",
+  "description": "See sales, stock and customers of your restaurant in enabill, made for the Gulf states. It only reads.",
+  "publisher": "enabill",
+  "website": "https://enabill.com/",
+  "url": "https://mcp.enabill.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

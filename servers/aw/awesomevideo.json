@@ -1,0 +1,11 @@
+{
+  "name": "AwesomeVideo",
+  "description": "Put captions on a video in one of 34 styles or have it spoken in another language.",
+  "publisher": "AwesomeVideo",
+  "website": "https://awesomevideoeditor.com/",
+  "url": "https://api.awesomevideoeditor.com/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "AwesomeVideo: video captions & subtitles. Add subtitles & captions to video: 34 styles, MP4+SRT/VTT, transcribe, translate, dub. REST+MCP."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Potloc",
+  "description": "Ask about the surveys your company runs with Potloc and what people answered.",
+  "publisher": "Potloc",
+  "website": "https://potloc.com/",
+  "url": "https://mcp.potloc.com/",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Oxygenserv",
+  "description": "Look after your rented servers for games such as Minecraft and Rust at Oxygenserv in France.",
+  "publisher": "Oxygenserv",
+  "website": "https://oxygenserv.com/",
+  "url": "https://mcp.oxygenserv.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

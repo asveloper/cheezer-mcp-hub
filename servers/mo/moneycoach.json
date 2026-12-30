@@ -1,0 +1,11 @@
+{
+  "name": "MoneyCoach",
+  "description": "Read-only access to your MoneyCoach budgets, accounts, bills, goals and spending (US and EU banks).",
+  "publisher": "MoneyCoach-UG",
+  "website": "https://moneycoach.ai/",
+  "repository": "https://github.com/MoneyCoach-UG/moneycoach-mcp-plugin",
+  "url": "https://mcp.moneycoach.ai/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

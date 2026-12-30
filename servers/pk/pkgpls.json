@@ -1,0 +1,37 @@
+{
+  "name": "pkgpls",
+  "description": "Names the Linux package that has a missing library, header or program. Name your release when you ask, it knows 22.",
+  "publisher": "lucas-gonzales-dev",
+  "repository": "https://github.com/lucas-gonzales-dev/pkgpls",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 3,
+  "excludeTools": ["scan_files", "where_runs", "verify_packages"],
+  "program": {
+    "source": {
+      "kind": "python",
+      "package": "pkgpls",
+      "version": "0.5.8",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "pkgpls",
+    "args": ["mcp"],
+    "env": {},
+    "lives": false,
+    "bytes": 14991360
+  },
+  "tools": [
+    {
+      "name": "find_package",
+      "title": "Package for a missing library, header, module or program",
+      "description": "Name the Linux package that provides what an error says is missing. Use it instead of guessing package names, apt-file, dnf provides or a web search, and before writing apt-get, dnf, apk, pacman or…",
+      "readOnly": true
+    },
+    {
+      "name": "needs_before_build",
+      "title": "Packages projects need to be built, before they fail",
+      "description": "Before pip, cargo, gem, npm, go, R, cpan or cabal builds projects from source on a bare system or in a Dockerfile, name the system packages they need, with one install command, instead of finding…",
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Freewrite",
+  "description": "Read the drafts and writing statistics from your Freewrite writing device.",
+  "publisher": "Astrohaus",
+  "website": "https://getfreewrite.com/",
+  "url": "https://mcp.getfreewrite.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

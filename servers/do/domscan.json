@@ -1,0 +1,12 @@
+{
+  "name": "DomScan",
+  "description": "Look up a domain: its owner, DNS, certificate, reputation and what it could be worth.",
+  "publisher": "DomScan",
+  "website": "https://domscan.net/",
+  "repository": "https://github.com/estevecastells/domscan-mcp",
+  "url": "https://domscan.net/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "DomScan. Domain intelligence for DNS, WHOIS/RDAP, TLS, reputation, valuation, and brand protection."
+}

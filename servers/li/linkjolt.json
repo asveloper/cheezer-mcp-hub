@@ -1,0 +1,11 @@
+{
+  "name": "LinkJolt",
+  "description": "For businesses that pay affiliates: set up and run your affiliate program.",
+  "publisher": "Efesop",
+  "website": "https://www.linkjolt.io/",
+  "repository": "https://github.com/Efesop/linkjolt-mcp-server",
+  "url": "https://www.linkjolt.io/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 2
+}

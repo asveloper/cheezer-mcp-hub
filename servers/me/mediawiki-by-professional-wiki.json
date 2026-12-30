@@ -1,0 +1,150 @@
+{
+  "name": "MediaWiki by Professional Wiki",
+  "description": "Search and read the pages of Wikipedia or any other wiki that runs on MediaWiki, with their history and files.",
+  "publisher": "Professional Wiki",
+  "repository": "https://github.com/ProfessionalWiki/MediaWiki-MCP-Server",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "stars": 156,
+  "excludeTools": [
+    "create-page",
+    "update-page",
+    "move-page",
+    "delete-page",
+    "undelete-page",
+    "protect-page",
+    "upload-file",
+    "upload-file-from-url",
+    "update-file",
+    "update-file-from-url",
+    "oauth-status",
+    "oauth-logout"
+  ],
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "@professional-wiki/mediawiki-mcp-server",
+      "version": "0.27.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "mediawiki-mcp-server",
+    "args": [],
+    "env": {},
+    "lives": true,
+    "bytes": 45371392
+  },
+  "tools": [
+    {
+      "name": "get-page",
+      "title": "Get page",
+      "description": "Returns a single wiki page (wikitext source, rendered HTML, or metadata only). If the title does not exist, an error is returned. Use metadata=true to retrieve the revision ID (for edit-conflict…",
+      "readOnly": true
+    },
+    {
+      "name": "get-pages",
+      "title": "Get pages",
+      "description": "Returns multiple wiki pages in one call (wikitext source or metadata only). Suited to reading a cluster of related pages, diffing a page family, or syncing pages to local storage. Accepts up to 50…",
+      "readOnly": true
+    },
+    {
+      "name": "get-page-history",
+      "title": "Get page history",
+      "description": "Returns revision metadata (revision ID, timestamp, user, comment, size, minor flag) for a wiki page, in segments of 20 revisions, newest first. Paginate with olderThan or newerThan (mutually…",
+      "readOnly": true
+    },
+    {
+      "name": "get-recent-changes",
+      "title": "Get recent changes",
+      "description": "Returns recent change events, newest first, in segments of 50. Defaults to edits and page creations; set types to include log actions, categorizations, or external changes. Each row includes title…",
+      "readOnly": true
+    },
+    {
+      "name": "search-page",
+      "title": "Search page",
+      "description": "Searches wiki page titles and page content (full-text) for the provided terms. Returns matching pages with a snippet, size, timestamp, and the namespace the match came from. Covers the namespaces the…",
+      "readOnly": true
+    },
+    {
+      "name": "search-page-by-prefix",
+      "title": "Search page by prefix",
+      "description": "Returns wiki page titles beginning with a given prefix (suited to autocomplete and title lookup). Only titles are returned — no snippets, sizes, or IDs. Accepts up to 500 titles per call (default…",
+      "readOnly": true
+    },
+    {
+      "name": "parse-wikitext",
+      "title": "Preview wikitext",
+      "description": "Renders wikitext through the live wiki without saving. Returns HTML, parse warnings, categories, wikilinks, templates, external URLs, and display title. Suited to dry-running a planned edit before…",
+      "readOnly": true
+    },
+    {
+      "name": "compare-pages",
+      "title": "Compare pages",
+      "description": "Returns the changes between two versions of a wiki page as a compact text diff. Each side accepts a revision ID, page title (latest revision), or supplied wikitext; text-vs-text is rejected. Only the…",
+      "readOnly": true
+    },
+    {
+      "name": "get-file",
+      "title": "Get file",
+      "description": "Returns metadata for a file (uploader, timestamp, size, MIME type) along with download URLs for a thumbnail and the original file. For the file itself through the server, as an image to look at, as…",
+      "readOnly": true
+    },
+    {
+      "name": "get-file-data",
+      "title": "Get file data",
+      "description": "Fetches a wiki file server-side and returns its content inline, for clients that cannot reach the wiki host (sandboxed or network-restricted). By default returns a scaled rendition sized by width, as…",
+      "readOnly": true
+    },
+    {
+      "name": "get-revision",
+      "title": "Get revision",
+      "description": "Returns a specific historical revision of a wiki page by revision ID (wikitext source, rendered HTML, or metadata only). If the revision ID does not exist, an error is returned. Content is truncated…",
+      "readOnly": true
+    },
+    {
+      "name": "get-site-info",
+      "title": "Get site info",
+      "description": "Returns key facts about the targeted wiki from its MediaWiki siteinfo: general settings (sitename, MediaWiki version, content language, page-title case-sensitivity, live read-only state, and…",
+      "readOnly": true
+    },
+    {
+      "name": "get-category-members",
+      "title": "Get category members",
+      "description": "Lists members of a category, returning each member's page ID, namespace ID, and wiki page title. Optionally filter by member type (page, file, subcat) or by namespace ID — filters apply server-side…",
+      "readOnly": true
+    },
+    {
+      "name": "get-links-here",
+      "title": "Get links here",
+      "description": "Lists pages that reference a target wiki page, returning each referencing page's title, page ID, namespace ID, and whether it is a redirect. The type parameter selects the relationship — wikilinks…",
+      "readOnly": true
+    },
+    {
+      "name": "get-random-pages",
+      "title": "Get random pages",
+      "description": "Returns randomly chosen wiki pages from one namespace, as each page's title, page ID, and namespace ID; the API counterpart of Special:Random. One call's pages are a fair random sample; separate…",
+      "readOnly": true
+    },
+    {
+      "name": "list-wikis",
+      "title": "List wikis",
+      "description": "Lists every configured wiki: its key (pass as the wiki argument to other tools), sitename, server URL, whether it is read-only or the default, whether it is currently reachable, and which…",
+      "readOnly": true
+    },
+    {
+      "name": "whoami",
+      "title": "Who am I",
+      "description": "Returns the identity the current session is authenticated as on the targeted wiki: the username (none for an anonymous session), whether the session is anonymous (no user is logged in), whether the…",
+      "readOnly": true
+    },
+    {
+      "name": "add-wiki",
+      "title": "Add wiki",
+      "description": "Registers a new wiki as an MCP resource by fetching its sitename and API configuration from any URL on the wiki (e.g. a page URL). The wiki becomes available at mcp://wikis/ and can be targeted by…"
+    },
+    {
+      "name": "remove-wiki",
+      "title": "Remove wiki",
+      "description": "Removes a wiki from the MCP resources. Clears any cached credentials and license metadata for the wiki. Fails if the specified wiki is the configured default wiki."
+    }
+  ]
+}

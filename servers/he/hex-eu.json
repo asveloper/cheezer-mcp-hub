@@ -1,0 +1,11 @@
+{
+  "name": "Hex EU",
+  "description": "Ask about your company's data and find the projects of your team in Hex, for accounts in the EU.",
+  "publisher": "Hex",
+  "website": "https://hex.tech/",
+  "url": "https://eu.hex.tech/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Continuum",
+  "description": "Look after meeting notes and client pages as a financial advisor in Canada in Continuum.",
+  "publisher": "Continuum",
+  "website": "https://oncontinuum.com/",
+  "url": "https://mcp.oncontinuum.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "meeting notes, transcription"
+}

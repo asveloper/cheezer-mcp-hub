@@ -1,0 +1,11 @@
+{
+  "name": "ManyCP",
+  "description": "Submit an MCP server to many directories and track each listing.",
+  "publisher": "dayyad",
+  "website": "https://manycp.com/",
+  "repository": "https://github.com/dayyad/manycp-mcp",
+  "url": "https://manycp.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

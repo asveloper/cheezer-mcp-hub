@@ -1,0 +1,11 @@
+{
+  "name": "MetaRun",
+  "description": "Run App Store Connect from your IDE: pricing, listings, screenshots, releases, AI visibility.",
+  "publisher": "MetaRun",
+  "website": "https://metarun.dev/",
+  "repository": "https://github.com/metarun/metarun-skills",
+  "url": "https://metarun.dev/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tinyworks",
+  "description": "Build, preview, host, and run business websites with forms, bookings, live data, and Stripe.",
+  "publisher": "christophersherman",
+  "website": "https://tinyworks.io/",
+  "repository": "https://github.com/christophersherman/tinyworks-gemini-extension",
+  "url": "https://app.tinyworks.io/api/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

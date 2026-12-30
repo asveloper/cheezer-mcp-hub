@@ -1,0 +1,13 @@
+{
+  "name": "CoinMarketCal",
+  "description": "Follow dated and sourced events of 14,000 crypto coins.",
+  "publisher": "CoinMarketCal",
+  "website": "https://coinmarketcal.com/",
+  "repository": "https://github.com/CoinMarketCal/coinmarketcal-api",
+  "url": "https://coinmarketcal.com/mcp",
+  "category": "crypto",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "CoinMarketCal. Crypto events calendar: dated, sourced and impact-scored events for 14,000+ coins."
+}

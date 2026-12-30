@@ -1,0 +1,12 @@
+{
+  "name": "ECDB",
+  "description": "Look up the sales of online shops, product groups and countries worldwide in ECDB.",
+  "publisher": "ECDB",
+  "website": "https://ecdb.com/",
+  "url": "https://mcp.ecdb.com/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "e-commerce, ecommerce, online store"
+}

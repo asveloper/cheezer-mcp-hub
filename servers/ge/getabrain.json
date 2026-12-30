@@ -1,0 +1,10 @@
+{
+  "name": "Getabrain",
+  "description": "Ask real people instead of guessing: your agent sends a question, verified US people answer it. Structured answers for 13 question types; sign in at getabrain.ai on first use.",
+  "publisher": "Guitarmaniac24",
+  "repository": "https://github.com/Guitarmaniac24/getabrain-mcp-server",
+  "url": "https://www.getabrain.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 1
+}

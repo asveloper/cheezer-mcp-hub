@@ -1,0 +1,11 @@
+{
+  "name": "Moesif",
+  "description": "See how your customers use your API and what they pay for it, in Moesif.",
+  "publisher": "Moesif",
+  "website": "https://moesif.com/",
+  "url": "https://api.moesif.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

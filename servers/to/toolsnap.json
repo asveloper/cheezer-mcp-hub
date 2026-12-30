@@ -1,0 +1,11 @@
+{
+  "name": "ToolSnap",
+  "description": "Use 50 small exact tools for text, numbers and files.",
+  "publisher": "ToolSnap",
+  "website": "https://mcp.toolsnap.app/",
+  "repository": "https://github.com/ToolSnap-app/toolsnap-gemini-extension",
+  "url": "https://mcp.toolsnap.app/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

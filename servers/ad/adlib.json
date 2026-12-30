@@ -1,0 +1,11 @@
+{
+  "name": "AdLib",
+  "description": "See the ads your rivals run on Meta, Google, TikTok, LinkedIn and more networks in AdLib.",
+  "publisher": "AdLib",
+  "website": "https://adlibapi.com/",
+  "url": "https://mcp.adlibapi.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Every public ad library in one API — 12 platforms, plus the ads that got removed."
+}

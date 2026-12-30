@@ -1,0 +1,11 @@
+{
+  "name": "AITWIRE account",
+  "description": "Review your AITWIRE recommendations and Brand Canon; file corrections for your approval.",
+  "publisher": "matthewjtherbert",
+  "website": "https://aitwire.com/",
+  "repository": "https://github.com/matthewjtherbert/aitwire-mcp",
+  "url": "https://api.aitwire.com/mcp/tenant",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "stars": 0
+}

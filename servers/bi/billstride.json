@@ -1,0 +1,11 @@
+{
+  "name": "Billstride",
+  "description": "Create, send and track invoices from a conversation, with e-invoices, reminders and DATEV export.",
+  "publisher": "Billstride",
+  "website": "https://billstride.com/",
+  "repository": "https://github.com/billstride-hq/gemini-cli-extension",
+  "url": "https://billstride.com/api/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "stars": 0
+}

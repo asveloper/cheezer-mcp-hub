@@ -1,0 +1,11 @@
+{
+  "name": "Braintrust",
+  "description": "Look into the experiments, logs, datasets and prompts of your AI apps in Braintrust.",
+  "publisher": "Braintrust",
+  "website": "https://www.braintrust.dev/",
+  "url": "https://api.braintrust.dev/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

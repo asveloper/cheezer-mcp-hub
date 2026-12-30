@@ -1,0 +1,10 @@
+{
+  "name": "Signal Advisors",
+  "description": "Work with your clients' annuities and life insurance as a U.S. adviser in Signal Advisors.",
+  "publisher": "Signal Advisors",
+  "website": "https://signaladvisors.com/",
+  "url": "https://mcp.signaladvisors.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

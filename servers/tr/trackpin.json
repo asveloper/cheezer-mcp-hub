@@ -1,0 +1,24 @@
+{
+  "name": "TrackPin",
+  "description": "Check the price history of products on Amazon in the U.S. and find deals.",
+  "publisher": "TrackPin",
+  "website": "https://trackpin.co/",
+  "repository": "https://github.com/trackpin-co/amazon-price-history-mcp",
+  "url": "https://trackpin.co/api/mcp",
+  "category": "commerce",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "TrackPin API key",
+      "hint": "TrackPin API key (get a free 50 req/day key at trackpin.co/developers/request)",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "TrackPin Amazon Price History & Deal Verdicts. Read-only Amazon US price history, 45-day normal selling prices, and deal verdicts."
+}

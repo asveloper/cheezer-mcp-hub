@@ -1,0 +1,13 @@
+{
+  "name": "Composio",
+  "description": "Work in over 1,000 apps, such as Gmail and Slack, with one sign-in. Composio keeps your access to them.",
+  "publisher": "Composio",
+  "website": "https://composio.dev/",
+  "url": "https://connect.composio.dev/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "aliases": ["rube"],
+  "reviewed": true,
+  "known": 4,
+  "searchText": "Composio. Connect AI agents to 1000+ apps with managed authentication and tool-calling."
+}

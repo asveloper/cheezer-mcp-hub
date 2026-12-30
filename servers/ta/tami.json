@@ -1,0 +1,11 @@
+{
+  "name": "TAMI",
+  "description": "Find out which payment services, carriers and shop systems companies use, with the data of TAMI.",
+  "publisher": "TAMI",
+  "website": "https://tami.ai/",
+  "url": "https://mcp.tami.ai/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

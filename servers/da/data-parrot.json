@@ -1,0 +1,11 @@
+{
+  "name": "Data Parrot",
+  "description": "Data Parrot brings AI revenue analysis of your HubSpot data into your AI tools.",
+  "publisher": "Data Parrot",
+  "website": "https://dataparrot.ai/",
+  "repository": "https://github.com/data-parrot/data-parrot-mcp",
+  "url": "https://api-v3.dataparrot.ai/api/v3/data-parrot/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

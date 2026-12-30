@@ -1,0 +1,24 @@
+{
+  "name": "Scanify",
+  "description": "Check links, files, QR codes and websites for viruses and fraud before you open them.",
+  "publisher": "Scanify",
+  "website": "https://scanify.to/developers/agents",
+  "repository": "https://github.com/techkar1m/scanify-mcp",
+  "url": "https://mcp.scanify.to/mcp",
+  "category": "security",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Scanify API key",
+      "hint": "Without it, each user gets a small free daily allowance.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Scanify. Agents check links before opening them, and pages before typing passwords or paying. No key needed."
+}

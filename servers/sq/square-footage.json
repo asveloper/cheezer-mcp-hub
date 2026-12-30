@@ -1,0 +1,59 @@
+{
+  "name": "Square Footage",
+  "description": "Work out the area of rooms and shapes and how much flooring, tile, paint or concrete they need.",
+  "publisher": "Mustafa77-7",
+  "repository": "https://github.com/Mustafa77-7/calculatessqft-mcp",
+  "category": "lifestyle",
+  "signIn": ["none"],
+  "stars": 0,
+  "program": {
+    "source": {
+      "kind": "npm",
+      "package": "calculatessqft-mcp",
+      "version": "1.0.0",
+      "before": "2026-12-30T00:00:00.000Z"
+    },
+    "command": "calculatessqft-mcp",
+    "args": [],
+    "env": {},
+    "lives": false,
+    "bytes": 28487680
+  },
+  "tools": [
+    {
+      "name": "square_footage",
+      "title": "Square footage of a shape",
+      "description": "Square footage of one area. Shapes and fields: rectangle (length, width); square (side); l_shape (length_a, width_a, length_b, width_b); triangle (base, height); circle (diameter (or radius))…"
+    },
+    {
+      "name": "rooms_total",
+      "title": "Total square footage of several rooms",
+      "description": "Add up rectangular rooms and subtract cutouts (closets, islands, stairs). Lengths accept feet and inches."
+    },
+    {
+      "name": "material_quantity",
+      "title": "Boxes, rolls or gallons to buy",
+      "description": "How many units of flooring, tile, carpet or paint to buy for an area, with a waste allowance. Take coverage_per_unit_sqft from the product label (sq ft per box, roll or gallon)."
+    },
+    {
+      "name": "volume_cubic_yards",
+      "title": "Cubic yards for concrete, gravel, mulch or topsoil",
+      "description": "Volume of a slab or bed from length, width and depth (depth defaults to inches)."
+    },
+    {
+      "name": "convert_area",
+      "title": "Convert area units",
+      "description": "Convert between sqft, sqin, sqyd, sqm, sqcm, acre (exact factors, 1 ft = 0.3048 m, 1 acre = 43,560 sq ft)."
+    },
+    {
+      "name": "price_per_square_foot",
+      "title": "Price per square foot",
+      "description": "Price per square foot (and per square meter) from a total price and an area in square feet."
+    },
+    {
+      "name": "parse_length",
+      "title": "Read a feet-and-inches length",
+      "description": "Turn a length like 12' 6 1/2\" or 3.5 m into decimal feet, inches and meters."
+    }
+  ]
+}

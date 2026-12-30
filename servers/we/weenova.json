@@ -1,0 +1,10 @@
+{
+  "name": "Weenova",
+  "description": "Work with the customers, calls and files of your insurance brokerage in Weenova from France.",
+  "publisher": "Weenova",
+  "website": "https://weenova.ai/",
+  "url": "https://mcp.weenova.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

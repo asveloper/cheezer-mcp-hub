@@ -1,0 +1,11 @@
+{
+  "name": "trialticker",
+  "description": "Find companies that plan clinical trials and may need your services, in trialticker.",
+  "publisher": "trialticker",
+  "website": "https://trialticker.com/",
+  "url": "https://mcp.trialticker.com/",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "medicine, healthcare"
+}

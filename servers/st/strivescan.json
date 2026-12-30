@@ -1,0 +1,11 @@
+{
+  "name": "StriveScan",
+  "description": "Work with the pupils you met at college fairs in the U.S., scanned with StriveScan.",
+  "publisher": "StriveScan",
+  "website": "https://strivescan.com/",
+  "url": "https://mcp.strivescan.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

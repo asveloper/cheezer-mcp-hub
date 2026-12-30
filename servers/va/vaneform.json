@@ -1,0 +1,24 @@
+{
+  "name": "Vaneform",
+  "description": "Check visits, traffic sources and top countries of any website.",
+  "publisher": "Vaneform",
+  "website": "https://vaneform.com/docs/api",
+  "repository": "https://github.com/vaneform/vaneform-mcp",
+  "url": "https://vaneform.com/mcp",
+  "category": "marketing",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "Vaneform API key",
+      "hint": "API key (free account works) from vaneform.com/account/api. X-API-Key is also accepted.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "Vaneform. Free website traffic checker: monthly visits, traffic sources, top countries and domain compares."
+}

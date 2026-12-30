@@ -1,0 +1,11 @@
+{
+  "name": "InvoiceVista",
+  "description": "See the income, unpaid invoices, open quotes and products of your businesses in InvoiceVista.",
+  "publisher": "InvoiceVista",
+  "website": "https://www.invoicevista.com/",
+  "url": "https://mcp.invoicevista.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "InvoiceVista Invoice Maker. See revenue, unpaid invoices, open quotes and your product catalog for each of your businesses."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CRED Platform",
+  "description": "Look up companies and the people who run them on the CRED Platform.",
+  "publisher": "CRED",
+  "website": "https://credplatform.com/",
+  "url": "https://mcp.credplatform.com/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

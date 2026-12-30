@@ -1,0 +1,22 @@
+{
+  "name": "Designers (All the Possibles)",
+  "description": "Checks, prompts and skills for designers working with AI: contrast, a11y, heuristics, critique.",
+  "publisher": "johnhowrey",
+  "website": "https://designers.allthepossibles.com/",
+  "repository": "https://github.com/johnhowrey/atp-design-skills",
+  "url": "https://designers.allthepossibles.com/mcp",
+  "category": "design",
+  "signIn": ["none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

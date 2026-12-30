@@ -1,0 +1,11 @@
+{
+  "name": "Sonnaru Human Help (public, read-only)",
+  "description": "Hire people in Korea from your AI: native Korean review, human judgment. Read-only quotes and info.",
+  "publisher": "angelon000",
+  "website": "https://sonnaru.com/connect",
+  "repository": "https://github.com/angelon000/sonnaru-mcp",
+  "url": "https://sonnaru.com/mcp/public",
+  "category": "business",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

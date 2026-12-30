@@ -1,0 +1,11 @@
+{
+  "name": "Elis Token Saver",
+  "description": "Task planner and token tracker: plan work into steps, save tokens, track AI usage and cost per task.",
+  "publisher": "noah22567",
+  "website": "https://www.elistokensaver.com/",
+  "repository": "https://github.com/noah22567/elis-token-saver-gemini",
+  "url": "https://api.tryelisai.com/api/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

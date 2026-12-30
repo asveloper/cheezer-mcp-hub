@@ -1,0 +1,11 @@
+{
+  "name": "Pagespool Crosswords",
+  "description": "Crossword maker: a printable crossword from a topic or a word list, with clues and answers.",
+  "publisher": "pagespool-com",
+  "website": "https://pagespool.com/",
+  "repository": "https://github.com/pagespool-com/pagespool",
+  "url": "https://api.pagespool.com/mcp/genxword/",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "stars": 2
+}

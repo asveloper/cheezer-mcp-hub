@@ -1,0 +1,11 @@
+{
+  "name": "Eventship",
+  "description": "Run in-person events from your AI: create events, manage tickets, attendees, broadcasts.",
+  "publisher": "Eventship",
+  "website": "https://eventship.com/",
+  "repository": "https://github.com/eventship/ai",
+  "url": "https://mcp.eventship.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "stars": 1
+}

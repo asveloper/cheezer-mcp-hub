@@ -1,0 +1,12 @@
+{
+  "name": "Dataddo",
+  "description": "Ask about the data Dataddo brings together from your CRM, databases and other apps.",
+  "publisher": "Dataddo",
+  "website": "https://dataddo.com/",
+  "url": "https://headless.dataddo.com/mcp-data",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Dataddo Data to AI. Connect LLMs to business data. Serve data from CRMs, databases, ERPs or SaaS apps via Dataddo MCP."
+}

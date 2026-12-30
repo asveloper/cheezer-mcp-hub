@@ -1,0 +1,24 @@
+{
+  "name": "BORME API",
+  "description": "Search Spain's company register gazette since 2009 and check VAT numbers.",
+  "publisher": "BORME API",
+  "website": "https://bormeapi.com/",
+  "repository": "https://github.com/bormeapi/borme-mcp",
+  "url": "https://mcp.bormeapi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "BORME API API key",
+      "hint": "Your BORME API key. Leave it out to use the free plan.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "BORME API. Spain's company registry gazette (BORME): more than 9.6 million events since 2009. API key or OAuth."
+}

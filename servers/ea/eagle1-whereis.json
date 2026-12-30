@@ -1,0 +1,10 @@
+{
+  "name": "Eagle1 Whereis",
+  "description": "Track a parcel or shipment across many carriers by its tracking number.",
+  "publisher": "Eagle1",
+  "website": "https://eagl.io/",
+  "url": "https://api.eagl.io/mcp",
+  "category": "commerce",
+  "signIn": ["none"],
+  "reviewed": true
+}

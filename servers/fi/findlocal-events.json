@@ -1,0 +1,11 @@
+{
+  "name": "FindLocal Events",
+  "description": "Find local events such as trivia and open mics in U.S. cities and London.",
+  "publisher": "FindLocal",
+  "website": "https://findlocal.community/",
+  "url": "https://mcp.findlocal.community/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "FindLocal Events. Hyper-local events and venues (trivia, open mics, readings, gigs) for US metros and London."
+}

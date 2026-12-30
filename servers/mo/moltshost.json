@@ -1,0 +1,22 @@
+{
+  "name": "MoltsHost",
+  "description": "Put websites and apps online at MoltsHost, read their logs and go back to an older version.",
+  "publisher": "MoltsHost",
+  "website": "https://moltshost.com/",
+  "url": "https://mcp.moltshost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "MoltsHost API key",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "searchText": "MoltsHost. Hosting your AI operates: deploy sites, apps and AI agents, read logs, set secrets, roll back."
+}

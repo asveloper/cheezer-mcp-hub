@@ -1,0 +1,11 @@
+{
+  "name": "Agentcard",
+  "description": "Pay with the user's own saved card, approved per purchase with a passkey.",
+  "publisher": "tiny-agent-company",
+  "website": "https://agentcard.com/",
+  "repository": "https://github.com/tiny-agent-company/agentcard-gemini-extension",
+  "url": "https://mcp.agentcard.sh/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

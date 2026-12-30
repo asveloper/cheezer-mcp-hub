@@ -1,0 +1,11 @@
+{
+  "name": "Kin tools by kinlab-ai",
+  "description": "Connect accounts once. Set what agents may do per account. Enforced when the action runs.",
+  "publisher": "kinlab-ai",
+  "website": "https://kinlab.ai/",
+  "repository": "https://github.com/kinlab-ai/kin-plugin",
+  "url": "https://app.kinlab.ai/mcp",
+  "category": "security",
+  "signIn": ["oauth"],
+  "stars": 1
+}

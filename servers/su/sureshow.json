@@ -1,0 +1,10 @@
+{
+  "name": "SureShow",
+  "description": "See who has confirmed an appointment and who is on the way in SureShow.",
+  "publisher": "SureShow",
+  "website": "https://sureshow.app/",
+  "url": "https://mcp.sureshow.app/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

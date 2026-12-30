@@ -1,0 +1,11 @@
+{
+  "name": "SNOMED CT",
+  "description": "Look up, check and expand clinical terms of the SNOMED CT vocabulary.",
+  "publisher": "SNOMED International",
+  "website": "https://snomed.org/",
+  "url": "https://snowstorm-mcp.snomedtools.org/mcp",
+  "category": "science",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 3
+}

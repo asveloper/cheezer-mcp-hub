@@ -1,0 +1,11 @@
+{
+  "name": "identifAI",
+  "description": "Check whether a picture, video or voice was made by a computer, with identifAI.",
+  "publisher": "identifAI",
+  "website": "https://identifai.net/",
+  "url": "https://mcp.identifai.net/",
+  "category": "security",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "identifAI MCP Server. Detect AI-generated images, videos, and audio with identifAI's deepfake detection tools."
+}

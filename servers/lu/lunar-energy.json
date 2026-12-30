@@ -1,0 +1,11 @@
+{
+  "name": "Lunar Energy",
+  "description": "See what your home battery and solar panels from Lunar Energy do. It only reads.",
+  "publisher": "Lunar Energy",
+  "website": "https://lunarenergy.com/",
+  "url": "https://mcp.lunarenergy.com/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

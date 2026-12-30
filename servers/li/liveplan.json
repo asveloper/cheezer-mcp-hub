@@ -1,0 +1,11 @@
+{
+  "name": "LivePlan",
+  "description": "Look up the business plan, forecasts and milestones of your company in LivePlan.",
+  "publisher": "Palo Alto Software",
+  "website": "https://liveplan.com/",
+  "url": "https://mcp.liveplan.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 3
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ThumbnailTest",
+  "description": "Find out which thumbnail and title bring your YouTube video more viewers.",
+  "publisher": "ThumbnailTest",
+  "website": "https://thumbnailtest.com/",
+  "url": "https://api.thumbnailtest.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "ThumbnailTest. A/B test YouTube thumbnails and titles: list tests, compare results and start new tests."
+}

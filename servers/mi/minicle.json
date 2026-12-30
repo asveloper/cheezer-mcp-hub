@@ -1,0 +1,11 @@
+{
+  "name": "Minicle",
+  "description": "Free AI mini-app marketplace: 140+ utilities, 30 dashboard packs, shared rooms & live data.",
+  "publisher": "Minicle",
+  "website": "https://minicle.app/",
+  "repository": "https://github.com/minicle-app/minicle-plugin",
+  "url": "https://api.minicle.app/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

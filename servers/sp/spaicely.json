@@ -1,0 +1,11 @@
+{
+  "name": "Spaicely",
+  "description": "Host static websites on your own domain in the EU: domains, DNS, deploys, forms, shop and mail.",
+  "publisher": "Spaicely",
+  "website": "https://spaicely.com/developers/",
+  "repository": "https://github.com/spaicely/agent-plugins",
+  "url": "https://mcp.spaicely.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 1
+}

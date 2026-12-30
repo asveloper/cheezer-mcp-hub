@@ -1,0 +1,11 @@
+{
+  "name": "S&P Global Kensho Data",
+  "description": "Query S&P Global's company financials, prices, transcripts and deals with exact functions.",
+  "publisher": "S&P Global",
+  "website": "https://www.spglobal.com/",
+  "url": "https://kfinance.kensho.com/integrations/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 7
+}

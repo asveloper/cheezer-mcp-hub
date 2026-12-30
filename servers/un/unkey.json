@@ -1,0 +1,11 @@
+{
+  "name": "Unkey",
+  "description": "Look after the API keys, rate limits and deployments of your apps in Unkey.",
+  "publisher": "Unkey",
+  "website": "https://unkey.com/",
+  "url": "https://mcp.unkey.com/v1/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

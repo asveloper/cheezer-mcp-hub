@@ -1,0 +1,11 @@
+{
+  "name": "Compute Screener",
+  "description": "GPU cloud pricing (H100, H200, B200 per hour) and AI model API pricing per 1M tokens, with history.",
+  "publisher": "RenshuBTC",
+  "website": "https://computescreener.com/connect",
+  "repository": "https://github.com/RenshuBTC/compute-screener",
+  "url": "https://computescreener.com/mcp",
+  "category": "development",
+  "signIn": ["none"],
+  "stars": 1
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Frontman for WordPress",
+  "description": "Change your WordPress site from the chat with Frontman. Needs a subscription or trial.",
+  "publisher": "Frontman",
+  "website": "https://frontman.sh/docs/integrations/wordpress/",
+  "repository": "https://github.com/frontman-ai/frontman",
+  "url": "https://api.frontman.sh/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "Frontman for WordPress. WordPress MCP; OAuth, connected site and eligible subscription or trial required."
+}

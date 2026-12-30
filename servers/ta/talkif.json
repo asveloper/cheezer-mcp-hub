@@ -1,0 +1,11 @@
+{
+  "name": "Talkif",
+  "description": "AI phone agents, calls and campaigns as tools, and messaging between your AI agent sessions.",
+  "publisher": "Talkif",
+  "website": "https://docs.talkif.ai/",
+  "repository": "https://github.com/Talkif-ai/skills",
+  "url": "https://api.talkif.ai/api/v1/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

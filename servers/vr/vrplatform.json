@@ -1,0 +1,11 @@
+{
+  "name": "VRPlatform",
+  "description": "Work with the books, bank records and owner statements of your holiday homes in VRPlatform.",
+  "publisher": "VRPlatform",
+  "website": "https://vrplatform.app/",
+  "url": "https://mcp.vrplatform.app/",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "travel, booking, trips"
+}

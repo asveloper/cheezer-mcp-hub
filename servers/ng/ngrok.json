@@ -1,0 +1,12 @@
+{
+  "name": "ngrok",
+  "description": "Put local apps and APIs online securely and inspect every request to them.",
+  "publisher": "ngrok",
+  "website": "https://ngrok.com/",
+  "url": "https://mcp.ngrok.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 5,
+  "searchText": "ngrok. Manage ngrok from your agent: endpoints, domains, and traffic policy."
+}

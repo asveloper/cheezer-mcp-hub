@@ -1,0 +1,11 @@
+{
+  "name": "AgentsVerify",
+  "description": "Verify emails and bulk lists, including catch-all addresses, with reason codes and flags.",
+  "publisher": "AgentsVerify",
+  "website": "https://docs.agentsverify.dev/",
+  "repository": "https://github.com/AgentsVerify/agentsverify-mcp",
+  "url": "https://api.agentsverify.dev/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

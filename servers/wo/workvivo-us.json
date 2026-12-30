@@ -1,0 +1,10 @@
+{
+  "name": "Workvivo US",
+  "description": "Read the news, posts and pages of your company in Workvivo, for accounts in the U.S.",
+  "publisher": "Zoom",
+  "website": "https://workvivo.us/",
+  "url": "https://mcp.workvivo.us/",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

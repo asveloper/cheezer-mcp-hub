@@ -1,0 +1,10 @@
+{
+  "name": "Vibe Retail",
+  "description": "Look up sales and customers and change goods and orders to suppliers in Vibe Retail.",
+  "publisher": "Vibe Retail",
+  "website": "https://viberetail.com/",
+  "url": "https://mcp.viberetail.com/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

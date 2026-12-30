@@ -1,0 +1,12 @@
+{
+  "name": "Stedi",
+  "description": "Check patients' health insurance in the US and follow claims through Stedi.",
+  "publisher": "Stedi",
+  "website": "https://stedi.com/",
+  "url": "https://mcp.us.stedi.com/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "medicine, healthcare"
+}

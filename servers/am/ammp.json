@@ -1,0 +1,10 @@
+{
+  "name": "AMMP",
+  "description": "Watch over your solar and battery plants and what they yield, in AMMP.",
+  "publisher": "AMMP Technologies",
+  "website": "https://ammp.io/",
+  "url": "https://mcp.ammp.io/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

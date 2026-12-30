@@ -1,0 +1,30 @@
+{
+  "name": "PolyAI Builder",
+  "description": "Build, test and publish voice assistants for customer calls in PolyAI.",
+  "publisher": "PolyAI",
+  "website": "https://poly.ai/",
+  "url": "https://api.{region}.poly.ai/builder-mcp",
+  "category": "business",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "region",
+      "label": "PolyAI region",
+      "hint": "us, uk, eu or studio: where your PolyAI workspace is.",
+      "secret": false,
+      "in": "url"
+    },
+    {
+      "id": "api_key",
+      "label": "PolyAI API key",
+      "hint": "In Agent Studio, on the tab API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-KEY",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "searchText": "PolyAI Builder MCP. Build, test and deploy PolyAI voice agents from your IDE or AI coding tool. Needs an API key."
+}

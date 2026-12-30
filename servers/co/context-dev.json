@@ -1,0 +1,11 @@
+{
+  "name": "Context.dev",
+  "description": "Find current sources, read pages, extract JSON, look up companies and people, and check credits.",
+  "publisher": "context-dot-dev",
+  "website": "https://docs.context.dev/",
+  "repository": "https://github.com/context-dot-dev/gemini-cli-context",
+  "url": "https://mcp.context.dev/mcp",
+  "category": "search",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "echowin",
+  "description": "Build and look after automatic phone and chat answers for your company or your clients in echowin.",
+  "publisher": "echowin",
+  "website": "https://echo.win/",
+  "url": "https://mcp.echo.win/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

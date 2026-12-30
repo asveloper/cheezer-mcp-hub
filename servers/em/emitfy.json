@@ -1,0 +1,10 @@
+{
+  "name": "Emitfy",
+  "description": "Issue Brazilian invoices for each sale at Hotmart, Kiwify and other shops with Emitfy.",
+  "publisher": "Emitfy",
+  "website": "https://emitfy.com/",
+  "url": "https://mcp.emitfy.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

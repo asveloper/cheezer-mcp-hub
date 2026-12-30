@@ -1,0 +1,10 @@
+{
+  "name": "Comethru",
+  "description": "Manage events, guests, parties and contacts and message guests in Comethru.",
+  "publisher": "The-Garber-Company",
+  "repository": "https://github.com/The-Garber-Company/comethru-gemini-extension",
+  "url": "https://www.comethru.app/api/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 0
+}

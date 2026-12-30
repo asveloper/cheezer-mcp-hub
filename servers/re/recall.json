@@ -1,0 +1,12 @@
+{
+  "name": "Recall",
+  "description": "Search the articles, videos, PDFs and notes you saved in Recall. It only reads.",
+  "publisher": "Recall",
+  "website": "https://docs.recall.it/",
+  "url": "https://backend.recall.it/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2,
+  "searchText": "Recall. Search and read the articles, videos, podcasts, PDFs and notes you saved in Recall. Read-only."
+}

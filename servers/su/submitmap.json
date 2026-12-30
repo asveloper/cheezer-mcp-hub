@@ -1,0 +1,12 @@
+{
+  "name": "SubmitMap",
+  "description": "Find launch sites and directories for your startup, with the rules and steps of each.",
+  "publisher": "SubmitMap",
+  "website": "https://submitmap.com/",
+  "repository": "https://github.com/FifthWye/submitmap-mcp",
+  "url": "https://submitmap.com/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "A directory of product launch platforms: where your product qualifies and how each form is filled."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Method",
+  "description": "See the loan and card accounts that your lending app has connected through Method. It only reads.",
+  "publisher": "Method Financial",
+  "website": "https://methodfi.com/",
+  "url": "https://mcp.methodfi.com/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

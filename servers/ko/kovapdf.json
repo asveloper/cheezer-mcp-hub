@@ -1,0 +1,11 @@
+{
+  "name": "KovaPDF",
+  "description": "Work on PDF files: compress, merge, split, convert, read scans, redact and check signatures.",
+  "publisher": "KovaPDF",
+  "website": "https://www.kovapdf.com/",
+  "repository": "https://github.com/KovaPDF/gemini-cli-extension",
+  "url": "https://mcp.kovapdf.com",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "stars": 0
+}

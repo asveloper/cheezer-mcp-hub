@@ -1,0 +1,11 @@
+{
+  "name": "ArabyHost Website Checks",
+  "description": "Check any site live: uptime, SSL, DNS, headers, WHOIS, host, SPF/DMARC, SEO, AI readiness. No key.",
+  "publisher": "ArabyHost",
+  "website": "https://arabyhost.com/en/guides/check-website-with-ai/",
+  "repository": "https://github.com/arabyhost/website-checks-mcp",
+  "url": "https://panel.arabyhost.com/mcp/website-checks",
+  "category": "development",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

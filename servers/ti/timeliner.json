@@ -1,0 +1,11 @@
+{
+  "name": "Timeliner",
+  "description": "Run a video agency's work in Timeliner: tasks, client reviews, approvals and posts.",
+  "publisher": "Timeliner",
+  "website": "https://timeliner.io/",
+  "url": "https://timeliner.io/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Timeliner. Video agency workflow from your AI assistant: tasks, client review, approvals and social posts."
+}

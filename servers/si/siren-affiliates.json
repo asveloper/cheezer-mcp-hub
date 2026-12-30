@@ -1,0 +1,11 @@
+{
+  "name": "Siren Affiliates",
+  "description": "Run programs in Siren that pay partners and customers for bringing in new ones.",
+  "publisher": "Siren",
+  "website": "https://www.sirenaffiliates.com/",
+  "url": "https://api.sirenaffiliates.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "Siren Affiliates. Build, manage, and analyze affiliate, referral, and partner incentive programs with AI."
+}

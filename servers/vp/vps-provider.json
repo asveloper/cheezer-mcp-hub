@@ -1,0 +1,11 @@
+{
+  "name": "VPS Provider",
+  "description": "Rent dedicated AMD and Intel servers and custom VPS: price list, sizing, orders, server management.",
+  "publisher": "manuelsegnana-00",
+  "website": "https://vpsprovider.io/",
+  "repository": "https://github.com/manuelsegnana-00/vpsprovider-mcp",
+  "url": "https://vpsprovider.io/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "stars": 0
+}

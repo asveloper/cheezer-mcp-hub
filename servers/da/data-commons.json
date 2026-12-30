@@ -1,0 +1,23 @@
+{
+  "name": "Data Commons",
+  "description": "Query public statistics on population, economy, health and climate from many official sources.",
+  "publisher": "Google",
+  "repository": "https://github.com/gemini-cli-extensions/datacommons",
+  "url": "https://api.datacommons.org/mcp",
+  "category": "data",
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "Data Commons API key",
+      "hint": "Free, on apikeys.datacommons.org.",
+      "secret": true,
+      "in": "header",
+      "header": "X-API-Key",
+      "template": "{value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 3,
+  "stars": 36
+}

@@ -1,0 +1,11 @@
+{
+  "name": "SimpleListen",
+  "description": "Turn articles, newsletters, notes, and finished AI answers into episodes in a personal podcast feed.",
+  "publisher": "CreafexLab",
+  "website": "https://simplelisten.com/",
+  "repository": "https://github.com/CreafexLab/simplelisten-mcp-plugin",
+  "url": "https://simplelisten.com/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,12 @@
+{
+  "name": "InstallTally",
+  "description": "See which of your links bring people to install your app, without any extra code in the app.",
+  "publisher": "InstallTally",
+  "website": "https://installtally.com/",
+  "repository": "https://github.com/InstallTally/installtally-ai-plugins",
+  "url": "https://api.installtally.com/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "InstallTally. Free, SDK-free app acquisition reports with shared campaign links and aggregate data."
+}

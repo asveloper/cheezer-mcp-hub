@@ -1,0 +1,11 @@
+{
+  "name": "Fluid CRM",
+  "description": "Simple sales CRM you update by telling your AI what happened: deals, contacts, follow-ups.",
+  "publisher": "Fluid CRM",
+  "website": "https://fluidcrm.io/",
+  "repository": "https://github.com/Fluid-CRM/fluid-crm",
+  "url": "https://mcp.fluidcrm.io/mcp",
+  "category": "sales",
+  "signIn": ["oauth"],
+  "stars": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "The Chancery Lane Project",
+  "description": "Find contract clauses that help the climate, with their terms and the laws behind them.",
+  "publisher": "The Chancery Lane Project",
+  "website": "https://chancerylaneproject.org/",
+  "repository": "https://github.com/thechancerylaneproject/tclp-mcp",
+  "url": "https://mcp.chancerylaneproject.org/mcp",
+  "category": "knowledge",
+  "signIn": ["none"],
+  "reviewed": true,
+  "known": 1,
+  "searchText": "MCP server for The Chancery Lane Project's climate-aligned contract clause knowledge graph."
+}

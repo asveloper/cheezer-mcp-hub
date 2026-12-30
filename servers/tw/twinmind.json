@@ -1,0 +1,11 @@
+{
+  "name": "TwinMind",
+  "description": "Search the conversations, notes and memories you captured with TwinMind.",
+  "publisher": "TwinMind",
+  "website": "https://twinmind.com/",
+  "url": "https://api.twinmind.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

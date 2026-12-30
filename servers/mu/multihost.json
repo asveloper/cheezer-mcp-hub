@@ -1,0 +1,11 @@
+{
+  "name": "MultiHOST",
+  "description": "Order and run servers in Russia, the Netherlands and other countries at MultiHOST.",
+  "publisher": "MultiHOST",
+  "website": "https://multihost.com/",
+  "url": "https://mcp.multihost.com/mcp",
+  "category": "development",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Rendi",
+  "description": "Convert, cut and change videos with FFmpeg in the cloud through Rendi.",
+  "publisher": "Rendi",
+  "website": "https://rendi.dev/",
+  "url": "https://mcp.rendi.dev/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

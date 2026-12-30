@@ -1,0 +1,11 @@
+{
+  "name": "RemoveDuplicates.org",
+  "description": "Remove duplicate lines or CSV/TSV rows from text. Stateless: processed per call, never stored.",
+  "publisher": "suvadadepolo-blip",
+  "website": "https://removeduplicates.org/",
+  "repository": "https://github.com/suvadadepolo-blip/remove-duplicates",
+  "url": "https://removeduplicates.org/mcp",
+  "category": "productivity",
+  "signIn": ["none"],
+  "stars": 0
+}

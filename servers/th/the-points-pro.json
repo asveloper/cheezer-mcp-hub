@@ -1,0 +1,11 @@
+{
+  "name": "The Points Pro",
+  "description": "See which of your US credit cards to use for a purchase with The Points Pro. It only reads.",
+  "publisher": "The Points Pro",
+  "website": "https://www.thepointspro.us/connect-ai/",
+  "url": "https://mcp.thepointspro.us/mcp",
+  "category": "finance",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "The Points Pro. For US members of The Points Pro: card rewards, credits, and points for your own wallet. Read only."
+}

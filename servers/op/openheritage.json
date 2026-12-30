@@ -1,0 +1,12 @@
+{
+  "name": "OpenHeritage",
+  "description": "Search records, memorials and cemeteries for your family history.",
+  "publisher": "OpenHeritage",
+  "website": "https://openheritage.online/",
+  "repository": "https://github.com/OpenHeritageOnline/agent-tooling",
+  "url": "https://openheritage.online/mcp",
+  "category": "knowledge",
+  "signIn": ["oauth", "none"],
+  "reviewed": true,
+  "searchText": "OpenHeritage Public Search. Read-only OpenHeritage search for genealogy and cultural heritage records."
+}

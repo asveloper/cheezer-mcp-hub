@@ -1,0 +1,11 @@
+{
+  "name": "SendSeven",
+  "description": "WhatsApp, Instagram, Telegram, SMS, Messenger & email support inbox.",
+  "publisher": "SendSeven-GmbH",
+  "website": "https://sendseven.com/",
+  "repository": "https://github.com/SendSeven-GmbH/sendseven-mcp-server",
+  "url": "https://mcp.sendseven.com/mcp",
+  "category": "communication",
+  "signIn": ["oauth"],
+  "stars": 2
+}

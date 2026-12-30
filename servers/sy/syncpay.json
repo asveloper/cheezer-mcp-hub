@@ -1,0 +1,10 @@
+{
+  "name": "SyncPay",
+  "description": "Take payments by Pix and card, make payment links and see reports in SyncPay, from Brazil.",
+  "publisher": "SyncPay",
+  "website": "https://syncpayments.com.br/",
+  "url": "https://mcp.syncpayments.com.br/mcp",
+  "category": "finance",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

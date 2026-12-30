@@ -1,0 +1,26 @@
+{
+  "name": "Hugging Face",
+  "description": "Search models, datasets, Spaces and papers on Hugging Face and use its hosted apps.",
+  "publisher": "Hugging Face",
+  "website": "https://huggingface.co/",
+  "repository": "https://github.com/huggingface/skills",
+  "url": "https://huggingface.co/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "token",
+      "label": "Hugging Face access token",
+      "hint": "On huggingface.co under Settings, Access Tokens.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "reviewed": true,
+  "known": 7,
+  "stars": 11589,
+  "searchText": "Hugging Face. Connect to Hugging Face Hub and thousands of Gradio AI Applications"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Content Calendar Agent by Nova (CIVAI)",
+  "description": "Write content calendars and export them as PDF.",
+  "publisher": "civai-technologies",
+  "website": "https://nova.civai.co/agent/content-calendar-agent",
+  "repository": "https://github.com/civai-technologies/content-calendar-agent-mcp-by-nova-civai",
+  "url": "https://nova.civai.co/mcp/agents/content-calendar-agent",
+  "category": "marketing",
+  "signIn": ["oauth", "none"],
+  "stars": 0
+}

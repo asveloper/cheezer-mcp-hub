@@ -1,0 +1,11 @@
+{
+  "name": "Revid",
+  "description": "Research what goes viral, make finished short videos and post them to TikTok, YouTube, Instagram, X.",
+  "publisher": "tmakersas",
+  "website": "https://www.revid.ai/",
+  "repository": "https://github.com/tmakersas/revid-skills",
+  "url": "https://www.revid.ai/api/mcp",
+  "category": "media",
+  "signIn": ["oauth"],
+  "stars": 15
+}

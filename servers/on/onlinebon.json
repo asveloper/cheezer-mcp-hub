@@ -1,0 +1,10 @@
+{
+  "name": "OnlineBon",
+  "description": "See the receipts, goods and sales of your cash register OnlineBon in Austria. It only reads.",
+  "publisher": "OnlineBon",
+  "website": "https://onlinebon.at/",
+  "url": "https://mcp.onlinebon.at/mcp",
+  "category": "commerce",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

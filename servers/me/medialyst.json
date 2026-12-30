@@ -1,0 +1,10 @@
+{
+  "name": "Medialyst",
+  "description": "Find journalists who fit your story and keep lists of them in Medialyst.",
+  "publisher": "Medialyst",
+  "website": "https://medialyst.ai/",
+  "url": "https://medialyst.ai/api/mcp",
+  "category": "marketing",
+  "signIn": ["oauth"],
+  "reviewed": true
+}

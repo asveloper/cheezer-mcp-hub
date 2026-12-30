@@ -1,0 +1,22 @@
+{
+  "name": "PublicWWW",
+  "description": "Search the source code (HTML, JavaScript, CSS) of web pages.",
+  "publisher": "PublicWWW",
+  "website": "https://publicwww.com/",
+  "repository": "https://github.com/publicwww-com/publicwww-mcp",
+  "url": "https://api.publicwww.com/mcp",
+  "category": "development",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "publicwww_token",
+      "label": "Public WWW token",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 2
+}

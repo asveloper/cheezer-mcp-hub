@@ -1,0 +1,11 @@
+{
+  "name": "GuestDrop",
+  "description": "Collect the photos your guests take at a party with a QR code, sort them and save them.",
+  "publisher": "GuestDrop",
+  "website": "https://guestdrop.app/",
+  "url": "https://guestdrop.app/api/mcp",
+  "category": "lifestyle",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "GuestDrop. Create event photo-sharing QR codes, manage events, and moderate and export guest photos."
+}

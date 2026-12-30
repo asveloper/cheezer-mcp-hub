@@ -1,0 +1,11 @@
+{
+  "name": "Gastronaut",
+  "description": "Work with the bookings, tickets and vouchers of your restaurant in Gastronaut.",
+  "publisher": "Gastronaut",
+  "website": "https://gastronaut.ai/",
+  "url": "https://mcp.gastronaut.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 1
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Screen Compositor",
+  "description": "Replaces the green phone, laptop or TV screen in a video with your own screen recording.",
+  "publisher": "MisterZiv",
+  "website": "https://screencompositor.app/docs",
+  "repository": "https://github.com/MisterZiv/screen-compositor-gemini",
+  "url": "https://screencompositor.app/api/mcp",
+  "category": "media",
+  "signIn": ["oauth", "none", "key"],
+  "fields": [
+    {
+      "id": "key",
+      "label": "API key",
+      "hint": "Your Screen Compositor API key, sent. Make one in the dashboard at screencompositor.app/app. Only list_samples and get_price work without it.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
+  "stars": 0
+}

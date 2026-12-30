@@ -1,0 +1,11 @@
+{
+  "name": "Heptabase",
+  "description": "Search the cards, whiteboards and journal of your Heptabase and add to them.",
+  "publisher": "Heptabase",
+  "website": "https://heptabase.com/",
+  "url": "https://api.heptabase.com/mcp",
+  "category": "productivity",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "known": 2
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Auto.dev",
+  "description": "Look up cars by VIN with details, offers, recalls, payments and taxes from Auto.dev.",
+  "publisher": "Auto.dev",
+  "website": "https://www.auto.dev/agents",
+  "url": "https://mcp.auto.dev/mcp",
+  "category": "data",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "Auto.dev. Automotive data for AI agents: VIN decode, listings, specs, build data, recalls, payments, taxes."
+}

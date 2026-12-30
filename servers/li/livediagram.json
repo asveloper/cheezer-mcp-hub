@@ -1,0 +1,12 @@
+{
+  "name": "livediagram",
+  "description": "Draw diagrams, mind maps and whiteboards together with others in livediagram.",
+  "publisher": "livediagram",
+  "website": "https://livediagram.app/",
+  "repository": "https://github.com/livediagram-app/livediagram.app",
+  "url": "https://mcp.livediagram.app/mcp",
+  "category": "design",
+  "signIn": ["oauth"],
+  "reviewed": true,
+  "searchText": "livediagram. Create, edit, share and render real-time collaborative diagrams and mindmaps on livediagram.app."
+}
