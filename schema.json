@@ -1,0 +1,120 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/bytevibeio/cheezer-mcp-hub/main/schema.json",
+  "title": "An MCP server in the Cheezer MCP Hub",
+  "description": "servers/<first two characters of the id>/<id>.json. CONTRIBUTING.md explains each line.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "description", "category", "signIn"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": {
+      "description": "What people call the service. Without \"MCP server\".",
+      "type": "string", "minLength": 1, "maxLength": 60
+    },
+    "description": {
+      "description": "One English sentence: what one can do with it. Plain words, no advertising.",
+      "type": "string", "minLength": 1, "maxLength": 240
+    },
+    "publisher": {
+      "description": "Who makes the server.",
+      "type": "string", "minLength": 1, "maxLength": 80
+    },
+    "website": {
+      "description": "The service's home page.",
+      "type": "string", "maxLength": 500, "pattern": "^https://[^\\s]+$"
+    },
+    "repository": {
+      "description": "The server's code.",
+      "type": "string", "maxLength": 500, "pattern": "^https://[^\\s]+$"
+    },
+    "url": {
+      "description": "The server's address. May hold the {id} of a field with \"in\": \"url\". Never a key or an account of yours.",
+      "type": "string", "maxLength": 500, "pattern": "^https://[^\\s]+$"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "productivity", "communication", "development", "data", "search", "knowledge", "design", "media", "marketing", "sales",
+        "finance", "crypto", "commerce", "business", "security", "science", "travel", "lifestyle", "other"
+      ]
+    },
+    "signIn": {
+      "description": "How one gets in, the best way first: none (open to everyone), oauth (a sign-in page), key (the user enters a key), own_app (the user registers an app at the provider first).",
+      "type": "array", "minItems": 1, "maxItems": 4, "uniqueItems": true,
+      "items": { "type": "string", "enum": ["none", "oauth", "key", "own_app"] }
+    },
+    "access": {
+      "description": "Leave it out, unless the provider lets in only apps it has approved, or a company's administrator has to allow it first.",
+      "type": "string", "enum": ["open", "company_admin", "approval"]
+    },
+    "fields": {
+      "description": "What the user has to enter, such as a key.",
+      "type": "array", "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "secret", "in"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,39}$" },
+          "label": { "description": "What the user reads over the field.", "type": "string", "minLength": 1, "maxLength": 60 },
+          "hint": { "description": "One sentence: where to find it.", "type": "string", "minLength": 1, "maxLength": 200 },
+          "secret": { "description": "true for a key or a password.", "type": "boolean" },
+          "optional": { "description": "true if the server also works without it.", "type": "boolean" },
+          "in": { "description": "Where it goes: into a header, into the address, or (programs only) into a variable.", "type": "string", "enum": ["header", "url", "env"] },
+          "header": { "description": "The header's name, such as Authorization.", "type": "string", "pattern": "^[A-Za-z0-9!#$%&'*+.^_`|~-]{1,64}$" },
+          "template": { "description": "The value, with {value} once: \"Bearer {value}\".", "type": "string", "maxLength": 300 },
+          "variable": { "description": "Of a program: the variable's name.", "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,99}$" }
+        }
+      }
+    },
+    "includeTools": {
+      "description": "Only these tools are offered.",
+      "type": "array", "maxItems": 200, "items": { "type": "string", "maxLength": 128 }
+    },
+    "excludeTools": {
+      "description": "These tools are never offered.",
+      "type": "array", "maxItems": 200, "items": { "type": "string", "maxLength": 128 }
+    },
+    "searchText": {
+      "description": "More words people may search for. Nobody sees them.",
+      "type": "string", "minLength": 1, "maxLength": 300
+    },
+    "aliases": {
+      "description": "Set by the maintainers: other names Cheezer's skills call it by.",
+      "type": "array", "maxItems": 20, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,79}$" }
+    },
+    "reviewed": { "description": "Set by the maintainers: we looked at it.", "type": "boolean" },
+    "known": { "description": "Set by the maintainers: how well known its maker is, 7 the most.", "type": "integer", "minimum": 0, "maximum": 7 },
+    "stars": { "description": "Set by the maintainers: stars of its code on GitHub.", "type": "integer", "minimum": 0 },
+    "program": {
+      "description": "Set by the maintainers: a server that is a program, started in its user's own sandbox.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "command", "args", "env", "lives", "bytes"],
+      "properties": {
+        "source": { "type": "object", "required": ["kind", "before"], "properties": { "kind": { "type": "string", "enum": ["npm", "python", "git"] } } },
+        "command": { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9._-]{0,99}$" },
+        "args": { "type": "array", "maxItems": 64, "items": { "type": "string", "maxLength": 500 } },
+        "env": { "type": "object" },
+        "lives": { "description": "true if it forgets what a user needs as soon as it ends.", "type": "boolean" },
+        "bytes": { "description": "What it took on the disk.", "type": "integer", "minimum": 1 }
+      }
+    },
+    "tools": {
+      "description": "Set by the maintainers: a program's tools, as we found them.",
+      "type": "array", "minItems": 1, "maxItems": 1500,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "description"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "title": { "type": "string", "maxLength": 200 },
+          "description": { "type": "string", "maxLength": 300 },
+          "readOnly": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

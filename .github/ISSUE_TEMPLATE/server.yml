@@ -1,0 +1,50 @@
+name: Propose a server
+description: For a program people install, or if you would rather not write a file yourself.
+title: "Server: "
+labels: ["new server"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: What people call the service.
+      placeholder: Acme
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Address or package
+      description: The server's address, or where its program comes from (npm, PyPI or a repository on GitHub).
+      placeholder: https://mcp.acme.com/mcp, or npm @acme/mcp
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where its maker names it
+      description: The page of the docs or the site that shows this address or package.
+      placeholder: https://acme.com/docs/mcp
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What can one do with it?
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: sign_in
+    attributes:
+      label: How does one get in?
+      description: Nothing to enter, a sign-in page, or a key. If it is a key, where does one get it, and in which header or variable does it go? Never write a real key here.
+  - type: dropdown
+    id: maker
+    attributes:
+      label: Do you make this server?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true

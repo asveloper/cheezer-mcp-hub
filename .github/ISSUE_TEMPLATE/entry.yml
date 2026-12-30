@@ -1,0 +1,28 @@
+name: Correct or remove an entry
+description: Something about a server in the list is wrong, or it should not be here.
+title: "Entry: "
+labels: ["entry"]
+body:
+  - type: input
+    id: server
+    attributes:
+      label: Server
+      description: Its name, or its file such as servers/ac/acme.json.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: And how it should be, if you know. Never write a key or a password here.
+    validations:
+      required: true
+  - type: dropdown
+    id: maker
+    attributes:
+      label: Do you make this server?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
